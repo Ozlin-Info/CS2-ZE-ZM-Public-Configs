@@ -1,0 +1,507 @@
+[
+  {
+    "Name": "Sword",
+    "ShortName": "Sword",
+    "HammerID": "164",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "350",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 45,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Torch 1",
+    "ShortName": "Torch 1",
+    "HammerID": "1094",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1471",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 40,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Torch 2",
+    "ShortName": "Torch 2",
+    "HammerID": "1099",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1470",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 40,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Bow & Arrow",
+    "ShortName": "Bow",
+    "HammerID": "1262",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1465",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 9,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Heal",
+    "ShortName": "Heal",
+    "HammerID": "316",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1466",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 4,
+        "MaxUses": 1,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Firemines",
+    "ShortName": "Firemines",
+    "HammerID": "654",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "661",
+        "ButtonClass": "math_counter",
+        "Event": "OutValue",
+        "MathID": "661",
+        "Mode": 7,
+        "MaxUses": 0,
+        "CoolDown": 0,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Block Builder",
+    "ShortName": "Block",
+    "HammerID": "666",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1467",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 3,
+        "MaxUses": 13,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "River Axe",
+    "ShortName": "Axe",
+    "HammerID": "207",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Diamond Pickaxe",
+    "ShortName": "Pickaxe",
+    "HammerID": "237",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Flint",
+    "ShortName": "Flint",
+    "HammerID": "436",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Steel",
+    "ShortName": "Steel",
+    "HammerID": "434",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Diamond",
+    "ShortName": "Diamond",
+    "HammerID": "1319",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1355",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1357",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1356",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1345",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1343",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1344",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1373",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1371",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Redstone Torch",
+    "ShortName": "R.Torch",
+    "HammerID": "1372",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  }
+]

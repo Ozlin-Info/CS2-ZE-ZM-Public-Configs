@@ -1,0 +1,66 @@
+[
+  {
+    "Name": "Ammo",
+    "ShortName": "Ammo",
+    "HammerID": "1401",
+    "Color": "{olive}",
+    "GlowColor": [
+      184,
+      220,
+      63,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1402",
+        "ButtonClass": "",
+        "Event": "OnPlayerUse",
+        "Mode": 4,
+        "MaxUses": 1,
+        "CoolDown": 12,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Book",
+    "ShortName": "Book",
+    "HammerID": "1406",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1407",
+        "ButtonClass": "",
+        "Event": "OnPlayerUse",
+        "Mode": 4,
+        "MaxUses": 1,
+        "CoolDown": 15,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

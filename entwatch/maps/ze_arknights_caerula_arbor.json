@@ -1,0 +1,642 @@
+[
+  {
+    "Name": "Anti-Gravity",
+    "ShortName": "Anti-Gravity",
+    "HammerID": "38800",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38801",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Gravity",
+    "ShortName": "Gravity",
+    "HammerID": "38796",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38797",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Ice",
+    "ShortName": "Ice",
+    "HammerID": "46066",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38728",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Immunity",
+    "ShortName": "Immunity",
+    "HammerID": "38808",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38809",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Lantern",
+    "ShortName": "Lantern",
+    "HammerID": "46621",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "46624",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 80,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Light",
+    "ShortName": "Light",
+    "HammerID": "38734",
+    "Color": "{yellow}",
+    "GlowColor": [
+      250,
+      250,
+      25,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38737",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Reaction",
+    "ShortName": "Reaction",
+    "HammerID": "38624",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38709",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Sample",
+    "ShortName": "Sample",
+    "HammerID": "38812",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38813",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Slow",
+    "ShortName": "Slow",
+    "HammerID": "38710",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38713",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Wall",
+    "ShortName": "Wall",
+    "HammerID": "38744",
+    "Color": "{yellow}",
+    "GlowColor": [
+      250,
+      250,
+      25,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38747",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 70,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Wind",
+    "ShortName": "Wind",
+    "HammerID": "38756",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38757",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Heal 1",
+    "ShortName": "Heal 1",
+    "HammerID": "38699",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38702",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Heal 2",
+    "ShortName": "Heal 2",
+    "HammerID": "38804",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38805",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Rage",
+    "ShortName": "ZM Rage",
+    "HammerID": "38625",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "38627",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38633",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Ice",
+    "ShortName": "ZM Ice",
+    "HammerID": "38666",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "38667",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38658",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Invisible",
+    "ShortName": "ZM Invis",
+    "HammerID": "38673",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "38674",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38672",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Curse",
+    "ShortName": "ZM Curse",
+    "HammerID": "38678",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "38690",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38689",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Rejection",
+    "ShortName": "ZM Rejection",
+    "HammerID": "44783",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "44785",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "44787",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 120,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Shield",
+    "ShortName": "ZM Shield",
+    "HammerID": "46067",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "38640",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38638",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Fireball",
+    "ShortName": "ZM Fireball",
+    "HammerID": "46077",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "38645",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "38644",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

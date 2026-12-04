@@ -1,0 +1,119 @@
+[
+  {
+    "Name": "Flamethrower",
+    "ShortName": "Flamethrower",
+    "HammerID": "46",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "56",
+        "ButtonClass": "math_counter",
+        "Event": "OutValue",
+        "MathID": "56",
+        "Mode": 7,
+        "MaxUses": 0,
+        "CoolDown": 0,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Chainsaw",
+    "ShortName": "Chainsaw",
+    "HammerID": "162",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Cade",
+    "ShortName": "Cade",
+    "HammerID": "263",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "263",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Big Cade",
+    "ShortName": "Big Cade",
+    "HammerID": "13",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "13",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

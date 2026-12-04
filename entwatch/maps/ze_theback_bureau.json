@@ -1,0 +1,194 @@
+[
+  {
+    "Name": "Push",
+    "ShortName": "Push",
+    "HammerID": "8839",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8849",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Wall",
+    "ShortName": "Wall",
+    "HammerID": "8827",
+    "Color": "{yellow}",
+    "GlowColor": [
+      250,
+      250,
+      25,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8851",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Heal",
+    "ShortName": "Heal",
+    "HammerID": "12026",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "12032",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 30,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Gravity",
+    "ShortName": "ZM Gravity",
+    "HammerID": "8878",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "8879",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8887",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 90,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Speed",
+    "ShortName": "ZM Speed",
+    "HammerID": "8863",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "8869",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8873",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 90,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Ball",
+    "ShortName": "ZM Ball",
+    "HammerID": "12000",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "12001",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "12012",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 15,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

@@ -4,7 +4,12 @@
     "ShortName": "Heal",
     "Color": "{default}",
     "HammerID": "532",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -32,7 +37,12 @@
     "ShortName": "Ammo",
     "Color": "{default}",
     "HammerID": "535",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -60,7 +70,12 @@
     "ShortName": "Beam",
     "Color": "{default}",
     "HammerID": "652",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -85,10 +100,15 @@
   },
   {
     "Name": "风/Wind",
-    "ShortName": "Wind",
+    "ShortName": "Push",
     "Color": "{default}",
     "HammerID": "656",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -116,7 +136,12 @@
     "ShortName": "l0v0l",
     "Color": "{default}",
     "HammerID": "795",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -144,7 +169,12 @@
     "ShortName": "Slow",
     "Color": "{default}",
     "HammerID": "853",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -172,7 +202,12 @@
     "ShortName": "Fire",
     "Color": "{default}",
     "HammerID": "931",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -200,7 +235,12 @@
     "ShortName": "Ice",
     "Color": "{default}",
     "HammerID": "936",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -228,7 +268,12 @@
     "ShortName": "Electro",
     "Color": "{default}",
     "HammerID": "941",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -256,7 +301,12 @@
     "ShortName": "Poison",
     "Color": "{default}",
     "HammerID": "950",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -284,7 +334,12 @@
     "ShortName": "Gravity",
     "Color": "{default}",
     "HammerID": "955",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -312,7 +367,12 @@
     "ShortName": "Earth",
     "Color": "{default}",
     "HammerID": "961",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -340,7 +400,12 @@
     "ShortName": "Water",
     "Color": "{default}",
     "HammerID": "966",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -368,7 +433,12 @@
     "ShortName": "Wind",
     "Color": "{default}",
     "HammerID": "975",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -396,7 +466,12 @@
     "ShortName": "ZM Gravity",
     "Color": "{default}",
     "HammerID": "548",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -424,7 +499,12 @@
     "ShortName": "ZM Heal",
     "Color": "{default}",
     "HammerID": "569",
-    "GlowColor": [255,255,255,255],
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,

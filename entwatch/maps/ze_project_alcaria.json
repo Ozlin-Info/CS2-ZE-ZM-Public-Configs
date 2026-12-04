@@ -1,0 +1,258 @@
+[
+  {
+    "Name": "Ammo Box",
+    "ShortName": "Ammo",
+    "HammerID": "478",
+    "Color": "{olive}",
+    "GlowColor": [
+      184,
+      220,
+      63,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "9171",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Bio Bomb",
+    "ShortName": "Bio",
+    "HammerID": "407",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "418",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 150,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Flamethrower",
+    "ShortName": "Flamethrower",
+    "HammerID": "490",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "483",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 120,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Medic Kit",
+    "ShortName": "Heal",
+    "HammerID": "425",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "427",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 90,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Death Coffin",
+    "ShortName": "Coffin",
+    "HammerID": "10340",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "10335",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 4,
+        "MaxUses": 1,
+        "CoolDown": 15,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Bazooka",
+    "ShortName": "ZM Bazooka",
+    "HammerID": "46",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "9174",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "50",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 120,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Sarin Gas",
+    "ShortName": "ZM Gas",
+    "HammerID": "592",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "567",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "591",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 120,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Mini Nuke",
+    "ShortName": "ZM Nuke",
+    "HammerID": "657",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "565",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "656",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 4,
+        "MaxUses": 1,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

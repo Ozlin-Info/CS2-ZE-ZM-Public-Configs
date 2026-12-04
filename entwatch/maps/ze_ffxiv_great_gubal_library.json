@@ -4,7 +4,12 @@
     "ShortName": "Black Mage",
     "Color": "{default}",
     "HammerID": "15754",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -48,7 +53,12 @@
     "ShortName": "Summoner",
     "Color": "{default}",
     "HammerID": "15788",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -76,7 +86,12 @@
     "ShortName": "Ice",
     "Color": "{default}",
     "HammerID": "15839",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -104,7 +119,12 @@
     "ShortName": "Gravity",
     "Color": "{default}",
     "HammerID": "15866",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -132,7 +152,12 @@
     "ShortName": "Sage",
     "Color": "{default}",
     "HammerID": "15874",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -176,7 +201,12 @@
     "ShortName": "Fire",
     "Color": "{default}",
     "HammerID": "24577",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -204,7 +234,12 @@
     "ShortName": "Electro",
     "Color": "{default}",
     "HammerID": "24669",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -229,10 +264,15 @@
   },
   {
     "Name": "Bio",
-    "ShortName": "Bio",
+    "ShortName": "Wind",
     "Color": "{default}",
     "HammerID": "24683",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -256,11 +296,16 @@
     ]
   },
   {
-    "Name": "Speed",
-    "ShortName": "Speed",
+    "Name": "Heal",
+    "ShortName": "Heal",
     "Color": "{default}",
     "HammerID": "24713",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -288,7 +333,12 @@
     "ShortName": "ZM Gravity",
     "Color": "{default}",
     "HammerID": "24853",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -316,7 +366,12 @@
     "ShortName": "ZM Heal",
     "Color": "{default}",
     "HammerID": "24910",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -344,7 +399,12 @@
     "ShortName": "ZM Shield",
     "Color": "{default}",
     "HammerID": "24952",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -372,7 +432,12 @@
     "ShortName": "ZM Silent",
     "Color": "{default}",
     "HammerID": "24970",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -400,7 +465,12 @@
     "ShortName": "Knight",
     "Color": "{default}",
     "HammerID": "25107",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -428,7 +498,12 @@
     "ShortName": "ZM Ice",
     "Color": "{default}",
     "HammerID": "25064",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,

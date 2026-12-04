@@ -1,0 +1,258 @@
+[
+  {
+    "Name": "Wind Blaster",
+    "ShortName": "Wind",
+    "HammerID": "4854",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4852",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Icy Vortex",
+    "ShortName": "Ice",
+    "HammerID": "4821",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4816",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Electric Beam Cannon",
+    "ShortName": "Beam",
+    "HammerID": "4664",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4667",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 10,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Flame Beam Cannon",
+    "ShortName": "Fire",
+    "HammerID": "4290",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4288",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 12,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Venom Beam Cannon",
+    "ShortName": "Venom",
+    "HammerID": "4295",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4293",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 12,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Blue Spark",
+    "ShortName": "Electro",
+    "HammerID": "4299",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4297",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Heal",
+    "ShortName": "Heal",
+    "HammerID": "4304",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4302",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Ammo",
+    "ShortName": "Ammo",
+    "HammerID": "14967",
+    "Color": "{olive}",
+    "GlowColor": [
+      184,
+      220,
+      63,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "14970",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

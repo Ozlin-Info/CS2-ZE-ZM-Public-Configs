@@ -1,0 +1,605 @@
+[
+  {
+    "Name": "Astrologian",
+    "ShortName": "Astrologian",
+    "HammerID": "1327",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "Heal",
+        "ButtonID": "1322",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Play Card",
+        "ButtonID": "1325",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 40,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Dark Knight",
+    "ShortName": "Dark Knight",
+    "HammerID": "1343",
+    "Color": "{darkblue}",
+    "GlowColor": [
+      45,
+      75,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1335",
+        "ButtonClass": "math_counter",
+        "Event": "OutValue",
+        "MathID": "1335",
+        "Mode": 7,
+        "MaxUses": 0,
+        "CoolDown": 0,
+        "Chat_Uses": false,
+        "Ignore": false
+      },
+      {
+        "Name": "Unleash",
+        "ButtonID": "1340",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 20,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Provoke",
+        "ButtonID": "5265",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 12,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Black Mage",
+    "ShortName": "Black Mage",
+    "HammerID": "1310",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "Ley Lines",
+        "ButtonID": "1304",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 120,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Ninja",
+    "ShortName": "Ninja",
+    "HammerID": "1283",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1280",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 70,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Switch",
+        "ButtonID": "1277",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Red Mage",
+    "ShortName": "Red Mage",
+    "HammerID": "5458",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4421",
+        "ButtonClass": "",
+        "Event": "OnEntitySpawned",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 40,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Samurai",
+    "ShortName": "Samurai",
+    "HammerID": "4435",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "4552",
+        "ButtonClass": "math_counter",
+        "Event": "OutValue",
+        "MathID": "4552",
+        "Mode": 7,
+        "MaxUses": 0,
+        "CoolDown": 0,
+        "Chat_Uses": false,
+        "Ignore": false
+      },
+      {
+        "Name": "",
+        "ButtonID": "4553",
+        "ButtonClass": "math_counter",
+        "Event": "OutValue",
+        "MathID": "4553",
+        "Mode": 7,
+        "MaxUses": 0,
+        "CoolDown": 0,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Scholar",
+    "ShortName": "Scholar",
+    "HammerID": "4459",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "Heal",
+        "ButtonID": "4468",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 70,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Shield",
+        "ButtonID": "4467",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 105,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Warrior of Light",
+    "ShortName": "Warrior",
+    "HammerID": "1718",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "Switch",
+        "ButtonID": "1688",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "",
+        "ButtonID": "1689",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 4,
+        "MaxUses": 2,
+        "CoolDown": 20,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Storm",
+    "ShortName": "ZM Storm",
+    "HammerID": "1701",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1827",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1810",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 70,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Warp",
+    "ShortName": "ZM Warp",
+    "HammerID": "1739",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1721",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1720",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Heal",
+    "ShortName": "ZM Heal",
+    "HammerID": "1376",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1748",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1731",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Ahriman",
+    "ShortName": "ZM Ahriman",
+    "HammerID": "1837",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1838",
+    "AbilityList": [
+      {
+        "Name": "Attack",
+        "ButtonID": "1834",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 15,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Fly",
+        "ButtonID": "1835",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 25,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Diabolos Hollow",
+    "ShortName": "ZM Diabolos",
+    "HammerID": "5407",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "5411",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "5409",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 80,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Cloud of Darkness",
+    "ShortName": "ZM Darkness",
+    "HammerID": "5617",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "5620",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "5618",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 40,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Flying Sprites",
+    "ShortName": "ZM Sprite",
+    "HammerID": "5657",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "5660",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "5658",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Easter Egg",
+    "ShortName": "Egg",
+    "HammerID": "6832",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": false,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "6833",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 45,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

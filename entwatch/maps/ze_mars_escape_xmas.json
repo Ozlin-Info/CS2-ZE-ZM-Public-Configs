@@ -4,7 +4,12 @@
     "ShortName": "Fire",
     "Color": "{default}",
     "HammerID": "52950",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -32,7 +37,12 @@
     "ShortName": "Wind",
     "Color": "{default}",
     "HammerID": "52965",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -60,7 +70,12 @@
     "ShortName": "Electro",
     "Color": "{default}",
     "HammerID": "53008",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -88,7 +103,12 @@
     "ShortName": "Earth",
     "Color": "{default}",
     "HammerID": "52978",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -116,7 +136,12 @@
     "ShortName": "Ice",
     "Color": "{default}",
     "HammerID": "52929",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -144,7 +169,12 @@
     "ShortName": "Ultima",
     "Color": "{default}",
     "HammerID": "52915",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -172,7 +202,12 @@
     "ShortName": "Heal",
     "Color": "{default}",
     "HammerID": "52987",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -200,7 +235,12 @@
     "ShortName": "Gravity",
     "Color": "{default}",
     "HammerID": "53036",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -220,6 +260,302 @@
         "Mode": 2,
         "MaxUses": 0,
         "CoolDown": 55
+      }
+    ]
+  },
+  {
+    "Name": "Trolltima",
+    "ShortName": "Trolltima",
+    "HammerID": "72223",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Zombie Trolltima",
+    "ShortName": "ZM Trolltima",
+    "HammerID": "72241",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Zombie Earth",
+    "ShortName": "ZM Earth",
+    "HammerID": "72333",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72337",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Ice",
+    "ShortName": "ZM Ice",
+    "HammerID": "72390",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72396",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Gravity",
+    "ShortName": "ZM Gravity",
+    "HammerID": "72458",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72454",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Heal",
+    "ShortName": "ZM Heal",
+    "HammerID": "72537",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72538",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Electro",
+    "ShortName": "ZM Electro",
+    "HammerID": "72584",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72589",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Wind Materia",
+    "ShortName": "ZM Wind",
+    "HammerID": "72645",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72651",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Fire Materia",
+    "ShortName": "ZM Fire",
+    "HammerID": "72691",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72703",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 55,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Ultima Materia",
+    "ShortName": "ZM Ultima",
+    "HammerID": "72723",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "72733",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 4,
+        "MaxUses": 1,
+        "CoolDown": 20,
+        "Chat_Uses": true,
+        "Ignore": false
       }
     ]
   }

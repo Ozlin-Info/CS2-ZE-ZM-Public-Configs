@@ -1,0 +1,290 @@
+[
+  {
+    "Name": "Heal",
+    "ShortName": "Heal",
+    "HammerID": "276",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "272",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Golden Gun",
+    "ShortName": "Gun",
+    "HammerID": "1916",
+    "Color": "{yellow}",
+    "GlowColor": [
+      250,
+      250,
+      25,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1914",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Throwing Knife",
+    "ShortName": "Knife",
+    "HammerID": "2104",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "2102",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 15,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "RPG",
+    "ShortName": "RPG",
+    "HammerID": "2180",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "2162",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 4,
+        "MaxUses": 10,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Moonraker",
+    "ShortName": "Moonraker",
+    "HammerID": "8568",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8565",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Heal",
+    "ShortName": "ZM Heal",
+    "HammerID": "7176",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "2574",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Throwing Knife",
+    "ShortName": "ZM Knife",
+    "HammerID": "7180",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "2145",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 15,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie RPG",
+    "ShortName": "ZM RPG",
+    "HammerID": "7246",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1367",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 4,
+        "MaxUses": 10,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Moonraker",
+    "ShortName": "ZM Moonraker",
+    "HammerID": "8594",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8586",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 5,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

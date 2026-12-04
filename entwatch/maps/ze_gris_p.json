@@ -1,0 +1,82 @@
+[
+  {
+    "Name": "Outline",
+    "ShortName": "Outline",
+    "HammerID": "928",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Zombie Item 1",
+    "ShortName": "ZM Item 1",
+    "HammerID": "580",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "571",
+    "AbilityList": []
+  },
+  {
+    "Name": "Zombie Item 2",
+    "ShortName": "ZM Item 2",
+    "HammerID": "529",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "573",
+    "AbilityList": []
+  },
+  {
+    "Name": "Zombie Item 3",
+    "ShortName": "ZM Item 3",
+    "HammerID": "505",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "588",
+    "AbilityList": []
+  }
+]

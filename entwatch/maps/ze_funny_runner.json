@@ -1,0 +1,258 @@
+[
+  {
+    "Name": "Push",
+    "ShortName": "Push",
+    "HammerID": "65",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "48",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Heal",
+    "ShortName": "Heal",
+    "HammerID": "528",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "526",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Fire",
+    "ShortName": "Fire",
+    "HammerID": "511",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "517",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Gravity",
+    "ShortName": "Gravity",
+    "HammerID": "127",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "129",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Mines",
+    "ShortName": "Mines",
+    "HammerID": "1742",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1751",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1744",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Runner",
+    "ShortName": "Runner",
+    "HammerID": "419",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "417",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "424",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 5,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Spider",
+    "ShortName": "ZM Spider",
+    "HammerID": "286",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "283",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "289",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 32,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Dragon",
+    "ShortName": "ZM Dragon",
+    "HammerID": "402",
+    "Color": "{darkblue}",
+    "GlowColor": [
+      45,
+      75,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "400",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "399",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 33,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

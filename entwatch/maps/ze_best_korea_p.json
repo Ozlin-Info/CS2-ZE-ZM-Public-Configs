@@ -1,0 +1,162 @@
+[
+  {
+    "Name": "Ikea Castle Assembly Box",
+    "ShortName": "Box",
+    "HammerID": "8953",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Patreon 1",
+    "ShortName": "Patreon 1",
+    "HammerID": "2287",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": false,
+    "Hud": false,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Patreon 2",
+    "ShortName": "Patreon 2",
+    "HammerID": "1693",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": false,
+    "Hud": false,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Patreon 3",
+    "ShortName": "Patreon 3",
+    "HammerID": "2967",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": false,
+    "Hud": false,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Patreon 5",
+    "ShortName": "Patreon 5",
+    "HammerID": "2763",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": false,
+    "Hud": false,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Patreon 6",
+    "ShortName": "Patreon 6",
+    "HammerID": "2708",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": false,
+    "Hud": false,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Patreon 7",
+    "ShortName": "Patreon 7",
+    "HammerID": "2482",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": false,
+    "Hud": false,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  },
+  {
+    "Name": "Patreon 8",
+    "ShortName": "Patreon 8",
+    "HammerID": "28",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": false,
+    "Hud": false,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  }
+]

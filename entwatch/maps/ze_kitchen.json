@@ -1,0 +1,162 @@
+[
+  {
+    "Name": "Toast",
+    "ShortName": "Toast",
+    "HammerID": "399",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "397",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Ham",
+    "ShortName": "Ham",
+    "HammerID": "341",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "339",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Cheese",
+    "ShortName": "Cheese",
+    "HammerID": "332",
+    "Color": "{yellow}",
+    "GlowColor": [
+      250,
+      250,
+      25,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "333",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Spicebox",
+    "ShortName": "Spicebox",
+    "HammerID": "322",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "328",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Sponge",
+    "ShortName": "Sponge",
+    "HammerID": "319",
+    "Color": "{yellow}",
+    "GlowColor": [
+      250,
+      250,
+      25,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "315",
+        "ButtonClass": "",
+        "Event": "OnUser1",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

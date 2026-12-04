@@ -1,0 +1,182 @@
+[
+  {
+    "Name": "2B",
+    "ShortName": "2B",
+    "HammerID": "2028",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "2029",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "2039",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Black Mage",
+    "ShortName": "Black Mage",
+    "HammerID": "2048",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "2045",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "2047",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Tank",
+    "ShortName": "Tank",
+    "HammerID": "1843",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1844",
+    "AbilityList": []
+  },
+  {
+    "Name": "Zombie Ifrit Summon",
+    "ShortName": "ZM Ifrit",
+    "HammerID": "1199",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1201",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1212",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 90,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Leviathan Summon",
+    "ShortName": "ZM Leviathan",
+    "HammerID": "1003",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1005",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1015",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 90,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Shiva Summon",
+    "ShortName": "ZM Shiva",
+    "HammerID": "1175",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1176",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1184",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 90,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

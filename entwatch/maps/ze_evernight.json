@@ -1,0 +1,366 @@
+[
+  {
+    "Name": "Fire Magick",
+    "ShortName": "Fire",
+    "HammerID": "6424",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8173",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Ice Magick",
+    "ShortName": "Ice",
+    "HammerID": "6406",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8171",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Wind Magick",
+    "ShortName": "Wind",
+    "HammerID": "6398",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8174",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Thunder Magick",
+    "ShortName": "Thunder",
+    "HammerID": "6414",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8176",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Light Magick",
+    "ShortName": "Light",
+    "HammerID": "6386",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8172",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Shadow Magick",
+    "ShortName": "Shadow",
+    "HammerID": "6376",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "8175",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Ice Magick",
+    "ShortName": "ZM Ice",
+    "HammerID": "6359",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "6363",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "5756",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Self-Heal",
+        "ButtonID": "6300",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 120,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Fire Magick",
+    "ShortName": "ZM Fire",
+    "HammerID": "6342",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "6353",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "5755",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Fire Ball",
+        "ButtonID": "6316",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 20,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Wind Magick",
+    "ShortName": "ZM Wind",
+    "HammerID": "6302",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "6307",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "5736",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Wind Wall",
+        "ButtonID": "6313",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Thunder Magick",
+    "ShortName": "ZM Thunder",
+    "HammerID": "5709",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "5712",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "5704",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "",
+        "ButtonID": "5708",
+        "ButtonClass": "",
+        "Event": "OnTrigger",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

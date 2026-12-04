@@ -2,9 +2,14 @@
   {
     "Name": "Snow",
     "ShortName": "Snow",
-    "Color": "{default}",
+    "Color": "{blue}",
     "HammerID": "1775",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -32,7 +37,12 @@
     "ShortName": "Wind",
     "Color": "{default}",
     "HammerID": "2041",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -60,7 +70,12 @@
     "ShortName": "Heal",
     "Color": "{default}",
     "HammerID": "2048",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -88,7 +103,12 @@
     "ShortName": "Freezer",
     "Color": "{default}",
     "HammerID": "1969",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -116,7 +136,12 @@
     "ShortName": "ZM Heal",
     "Color": "{default}",
     "HammerID": "1317",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -144,7 +169,12 @@
     "ShortName": "ZM Nuke",
     "Color": "{default}",
     "HammerID": "1804",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -172,7 +202,12 @@
     "ShortName": "ZM Gravity",
     "Color": "{default}",
     "HammerID": "1801",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -200,7 +235,12 @@
     "ShortName": "ZM Ice",
     "Color": "{default}",
     "HammerID": "1325",
-    "GlowColor": [250,2,246,255],
+    "GlowColor": [
+      250,
+      2,
+      246,
+      255
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,

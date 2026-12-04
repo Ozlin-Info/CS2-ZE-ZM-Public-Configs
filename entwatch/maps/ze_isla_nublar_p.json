@@ -4,7 +4,12 @@
     "ShortName": "Shotgun2",
     "Color": "{default}",
     "HammerID": "738",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -34,11 +39,16 @@
     ]
   },
   {
-    "Name": "Shotgun",
+    "Name": "Muldoon's Shotgun",
     "ShortName": "Shotgun",
     "Color": "{default}",
     "HammerID": "745",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -72,7 +82,12 @@
     "ShortName": "MedKit",
     "Color": "{default}",
     "HammerID": "1273",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,

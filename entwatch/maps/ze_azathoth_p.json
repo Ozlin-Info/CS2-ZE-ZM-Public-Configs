@@ -1,0 +1,34 @@
+[
+  {
+    "Name": "Sword",
+    "ShortName": "Sword",
+    "HammerID": "287",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "950",
+        "ButtonClass": "",
+        "Event": "OnPass",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 4,
+        "Chat_Uses": false,
+        "Ignore": false
+      }
+    ]
+  }
+]

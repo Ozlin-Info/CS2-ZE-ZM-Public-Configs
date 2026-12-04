@@ -1,0 +1,86 @@
+[
+  {
+    "Name": "Propulsion Gel",
+    "ShortName": "Propulsion",
+    "HammerID": "554",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "563",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 40,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Repulsion Gel",
+    "ShortName": "Repulsion",
+    "HammerID": "551",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "564",
+        "ButtonClass": "",
+        "Event": "OnTrue",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 50,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Portal Gun",
+    "ShortName": "Portal",
+    "HammerID": "452",
+    "Color": "{grey}",
+    "GlowColor": [
+      175,
+      180,
+      180,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": []
+  }
+]

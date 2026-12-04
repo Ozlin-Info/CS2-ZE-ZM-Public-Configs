@@ -1,0 +1,558 @@
+[
+  {
+    "Name": "Frost Nova",
+    "ShortName": "Frost",
+    "HammerID": "855",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1054",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Singularity",
+    "ShortName": "Singularity",
+    "HammerID": "14019",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "840",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Flame Shadow",
+    "ShortName": "Flame",
+    "HammerID": "1343",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1580",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Earth",
+    "ShortName": "Earth",
+    "HammerID": "185",
+    "Color": "{orange}",
+    "GlowColor": [
+      255,
+      178,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "2006",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Thunder",
+    "ShortName": "Thunder",
+    "HammerID": "1637",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "452",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Heal Light",
+    "ShortName": "Heal",
+    "HammerID": "1292",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1177",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Wind",
+    "ShortName": "Wind",
+    "HammerID": "1338",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "27",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Release",
+    "ShortName": "Release",
+    "HammerID": "1593",
+    "Color": "{yellow}",
+    "GlowColor": [
+      250,
+      250,
+      25,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "487",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Purifying Javelin",
+    "ShortName": "Javelin",
+    "HammerID": "1542",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1585",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 35,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Time Piercing Sword",
+    "ShortName": "Sword",
+    "HammerID": "1467",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1648",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Fortress Magic",
+    "ShortName": "ZM Fortress",
+    "HammerID": "807",
+    "Color": "{darkblue}",
+    "GlowColor": [
+      45,
+      75,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1754",
+    "AbilityList": [
+      {
+        "Name": "Immortal",
+        "ButtonID": "1008",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 90,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Shield",
+        "ButtonID": "1721",
+        "ButtonClass": "",
+        "Event": "OnEqualTo",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 75,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Dark Magic",
+    "ShortName": "ZM Dark",
+    "HammerID": "1695",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1019",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "790",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 70,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Devastation",
+    "ShortName": "ZM Devastation",
+    "HammerID": "1383",
+    "Color": "{darkred}",
+    "GlowColor": [
+      220,
+      0,
+      0,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "644",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "986",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "",
+        "ButtonID": "486",
+        "ButtonClass": "",
+        "Event": "OnEqualTo",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 20,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Poison Nova",
+    "ShortName": "ZM Poison",
+    "HammerID": "997",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "881",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "433",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Acceleration",
+    "ShortName": "ZM Acceleration",
+    "HammerID": "1157",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1188",
+    "AbilityList": [
+      {
+        "Name": "Speed",
+        "ButtonID": "1038",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "Heal",
+        "ButtonID": "1384",
+        "ButtonClass": "",
+        "Event": "OnEqualTo",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 45,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Frozen Crystal",
+    "ShortName": "ZM Ice",
+    "HammerID": "455",
+    "Color": "{blue}",
+    "GlowColor": [
+      114,
+      188,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1052",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "407",
+        "ButtonClass": "",
+        "Event": "OnUser4",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 65,
+        "Chat_Uses": true,
+        "Ignore": false
+      },
+      {
+        "Name": "",
+        "ButtonID": "2075",
+        "ButtonClass": "",
+        "Event": "OnEqualTo",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 20,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "Name": "Salvation",
+    "ShortName": "Salvation",
+    "HammerID": "143",
+    "Color": "{white}",
+    "GlowColor": [
+      255,
+      255,
+      255,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": true,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "0",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "144",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 3,
+        "MaxUses": 1,
+        "CoolDown": 0,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Brute",
+    "ShortName": "ZM Brute",
+    "HammerID": "162",
+    "Color": "{pink}",
+    "GlowColor": [
+      210,
+      43,
+      229,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "168",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "163",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 100,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Fling",
+    "ShortName": "ZM Fling",
+    "HammerID": "1242",
+    "Color": "{red}",
+    "GlowColor": [
+      255,
+      65,
+      65,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1248",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1243",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 40,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  },
+  {
+    "Name": "Zombie Wing",
+    "ShortName": "ZM Wing",
+    "HammerID": "1273",
+    "Color": "{green}",
+    "GlowColor": [
+      30,
+      255,
+      30,
+      255
+    ],
+    "Chat": true,
+    "Hud": true,
+    "AllowTransfer": false,
+    "ForceDrop": false,
+    "BlockPickup": false,
+    "UsePriority": false,
+    "TriggerID": "1281",
+    "AbilityList": [
+      {
+        "Name": "",
+        "ButtonID": "1275",
+        "ButtonClass": "",
+        "Event": "OnPressed",
+        "Mode": 2,
+        "MaxUses": 0,
+        "CoolDown": 60,
+        "Chat_Uses": true,
+        "Ignore": false
+      }
+    ]
+  }
+]

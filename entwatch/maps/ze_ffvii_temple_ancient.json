@@ -4,7 +4,12 @@
     "ShortName": "Electro",
     "Color": "{default}",
     "HammerID": "1617",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -28,11 +33,16 @@
     ]
   },
   {
-    "Name": "Heal",
+    "Name": "Heal Materia",
     "ShortName": "Heal",
     "Color": "{default}",
     "HammerID": "1623",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -56,11 +66,16 @@
     ]
   },
   {
-    "Name": "Wind",
+    "Name": "Wind Materia",
     "ShortName": "Wind",
     "Color": "{default}",
     "HammerID": "1628",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -84,11 +99,16 @@
     ]
   },
   {
-    "Name": "Fire",
+    "Name": "Fire Materia",
     "ShortName": "Fire",
     "Color": "{default}",
     "HammerID": "1633",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -116,7 +136,12 @@
     "ShortName": "Gravity",
     "Color": "{default}",
     "HammerID": "1638",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -140,11 +165,16 @@
     ]
   },
   {
-    "Name": "Ice",
+    "Name": "Ice Materia",
     "ShortName": "Ice",
     "Color": "{default}",
     "HammerID": "1649",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
@@ -172,7 +202,12 @@
     "ShortName": "Crystal",
     "Color": "{default}",
     "HammerID": "632",
-    "GlowColor": [0,255,0,1],
+    "GlowColor": [
+      0,
+      255,
+      0,
+      1
+    ],
     "FilterID": 0,
     "FilterValue": "",
     "BlockPickup": false,
