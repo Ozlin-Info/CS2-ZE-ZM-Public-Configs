@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "COMPLEX GATE OPENING IN 20 SECONDS": {
     "Translation": "COMPLEX GATE OPENING IN 20 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "COMPLEX GATE OPENING IN 5 SECONDS": {
     "Translation": "COMPLEX GATE OPENING IN 5 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "SEWER OPENING IN 20 SECONDS": {
     "Translation": "SEWER OPENING IN 20 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "SEWER OPENING IN 5 SECONDS": {
     "Translation": "SEWER OPENING IN 5 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

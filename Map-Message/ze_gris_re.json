@@ -2,13 +2,13 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "20s": {
     "Translation": "20s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
