@@ -2,38 +2,38 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "地图: 热血物语": {
     "Translation": "Map: Passionate Story",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "版本: Beta 1.0": {
     "Translation": "Version: Beta 1.0",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "作者: CD意识.": {
     "Translation": "Author: CD Consciousness.",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "版本: Beta 1.7": {
     "Translation": "版本: Beta 1.7",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "检测到服务器无Lua解锁插件，地图部分功能禁用": {
     "Translation": "No Lua Unlocker plugin detected, disabling some map functions",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "'Lua脚本加载成功,版本1.2'": {
     "Translation": "'Lua脚本加载成功,版本1.2'",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

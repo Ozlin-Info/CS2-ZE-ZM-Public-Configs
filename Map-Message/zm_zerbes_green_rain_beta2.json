@@ -2,13 +2,13 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " the final elevator gets activated in 5 minutes ": {
     "Translation": " the final elevator gets activated in 5 minutes ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
