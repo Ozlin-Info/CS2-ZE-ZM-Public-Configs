@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "最后一段之前，先守 50 秒！",
+      "TW": "最後一段之前，先守 50 秒！",
       "US": "Prefinal Hold 50secs",
       "JP": "プレファイナル 50secs",
-      "KR": ""
+      "KR": "최종 구간 진입 전 50초간 방어하세요!"
     }
   },
   "Zombies teleporting in 15 secs. Get ready.": {
@@ -57,8 +57,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 15 秒后传送，做好准备。",
+      "TW": "殭屍將在 15 秒後傳送，做好準備。",
       "US": "Zombies teleporting in 15 secs. Get ready.",
       "JP": "ゾンビは15秒でテレポートする。",
       "KR": "15초에 텔레포트하는 좀비, 준비하세요."
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快跑啊！！！",
+      "TW": "快跑啊！！！",
       "US": "RUUUUUUUUUN!!!",
       "JP": "こんにちは!!!",
       "KR": "망설임을  ⁇ 니다!!"

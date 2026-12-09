@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "已拾取僵尸礼物放置器。按使用键（E）放置礼物。",
+      "TW": "已拾取殭屍禮物放置器。按使用鍵（E）放置禮物。",
       "US": "Zombie present placer has been picked up. Press +USE (E) to place a present.",
       "JP": "ゾンビのプレゼントポジションが取り上げられました. プレゼントを置くためにプレッシャー +USE (E) を押します。",
-      "KR": ""
+      "KR": "좀비 선물 설치기를 주웠습니다. 사용 키(E)를 눌러 선물을 설치하세요."
     }
   },
   " The door opens in 30 seconds ": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "已拾取僵尸迷雾。按使用键（E）启动。",
+      "TW": "已拾取殭屍迷霧。按使用鍵（E）啟動。",
       "US": "Zombie fog has been picked up. Press +USE (E) to activate",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビの霧を拾った。使用キー（E）で発動。",
+      "KR": "좀비 안개를 주웠습니다. 사용 키(E)로 발동하세요."
     }
   }
 }

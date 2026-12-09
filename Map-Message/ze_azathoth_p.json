@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 战即将开始！",
+      "TW": "Boss 戰即將開始！",
       "US": "Boss Starting Soon",
       "JP": "ボスはもうすぐ始まる。",
       "KR": "곧 시작하는 보스"
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "距离核爆还有 1 分 30 秒！",
+      "TW": "距離核爆還有 1 分 30 秒！",
       "US": "NUKE 1m 30s",
       "JP": "ノキ 1m 30s",
-      "KR": ""
+      "KR": "핵폭발까지 1분 30초!"
     }
   },
   "Keep Zombies In The Temple!!!": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "距离核爆还有 1 分钟！",
+      "TW": "距離核爆還有 1 分鐘！",
       "US": "NUKE 1m",
       "JP": "1メートル",
-      "KR": ""
+      "KR": "핵폭발까지 1분!"
     }
   }
 }

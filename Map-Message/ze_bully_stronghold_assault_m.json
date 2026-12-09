@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[B] Boss 战将在 5 秒后开始！",
+      "TW": "[B] Boss 戰將在 5 秒後開始！",
       "US": "[B]  BOSS STARTING FOR 5 SECONDS",
       "JP": "ボス・スタート 5秒",
-      "KR": ""
+      "KR": "[B] 5초 후 보스전 시작!"
     }
   },
   "[B] Shoot Boss!": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[B] 开火打 Boss！",
+      "TW": "[B] 開火打 Boss！",
       "US": "[B] Shoot Boss!",
       "JP": "ボスを撃つ!",
-      "KR": ""
+      "KR": "[B] 보스를 쏴!"
     }
   },
   "[B] Boss Hp: +++++": {
@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[B] Boss 血量：+++++",
+      "TW": "[B] Boss 血量：+++++",
       "US": "[B] Boss Hp: +++++",
       "JP": "[B] ボス Hp: +++++",
       "KR": "[B] 보스 Hp : + + + + + + + +"
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[B] Boss 血量：++++",
+      "TW": "[B] Boss 血量：++++",
       "US": "[B] Boss Hp: ++++",
       "JP": "[B] ボス Hp: ++++",
       "KR": "[B] 보스 Hp : + + + + +"
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[B] Boss 血量：+++",
+      "TW": "[B] Boss 血量：+++",
       "US": "[B] Boss Hp: +++",
       "JP": "[B] ボス Hp: +++",
       "KR": "[B] 보스 Hp : + + + +"
@@ -122,8 +122,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[B] Boss 血量：++",
+      "TW": "[B] Boss 血量：++",
       "US": "[B] Boss Hp: ++",
       "JP": "[B] ボス Hp: ++",
       "KR": "[B] 보스 Hp : +"
@@ -135,8 +135,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[B] Boss 血量：+",
+      "TW": "[B] Boss 血量：+",
       "US": "[B] Boss Hp: +",
       "JP": "[B] ボス Hp: +",
       "KR": "[B] 보스 Hp : +"

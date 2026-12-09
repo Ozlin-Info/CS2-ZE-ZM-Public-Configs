@@ -616,8 +616,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "电梯正在过来！",
+      "TW": "電梯正在過來！",
       "US": "ELEVATOR IS COMING",
       "JP": "エレベーターが来る",
       "KR": "엘리베이터가 다가오고 있습니다."
@@ -1487,11 +1487,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸滑翔保护已启动！",
+      "TW": "殭屍滑翔保護已啟動！",
       "US": "ZOMBIE SURF PROTECTOR IS NOW ACTIVE",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビのサーフ保護が作動した！",
+      "KR": "좀비 서프 보호 장치가 작동했습니다!"
     }
   },
   "DEFEND FOR SOME TIME": {

@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "### 僵尸到了！！ ###",
+      "TW": "### 殭屍到了！！ ###",
       "US": "### ZOMBIES ARE HERE !! ###",
       "JP": "「ゾンビはここにいる!」",
-      "KR": ""
+      "KR": "### 좀비가 왔다!! ###"
     }
   },
   "### 30 SECONDS REMAINING ###": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "### 塔就要炸了！！ ###",
+      "TW": "### 塔就要炸了！！ ###",
       "US": "### THE TOWER IS GONNA EXPLODE !! ###",
       "JP": "タワーは絶滅する!!",
-      "KR": ""
+      "KR": "### 탑이 곧 폭발한다!! ###"
     }
   },
   "### WARNING  TOWER WILL EXPLODE IN 30 SECONDS ###": {

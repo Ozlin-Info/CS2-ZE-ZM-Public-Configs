@@ -239,8 +239,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "S1 和 S2 逃生门正在开启。",
+      "TW": "S1 和 S2 逃生門正在開啟。",
       "US": "ESCAPE DOORS S1 & S2 OPENING",
       "JP": "S1&S2 ドアオープン",
       "KR": "S1 & S2 문을 열어보세요"
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "E1 和 E3 逃生门已开启。",
+      "TW": "E1 和 E3 逃生門已開啟。",
       "US": "ESCAPE DOORS E1 & E3 OPENED",
       "JP": "E1とE3のドアがオープン",
-      "KR": ""
+      "KR": "E1과 E3 탈출문이 열렸습니다."
     }
   },
   " ANTI TOXINS BEING RELEASED ": {
