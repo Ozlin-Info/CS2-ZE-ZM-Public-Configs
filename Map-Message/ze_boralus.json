@@ -1,209 +1,522 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "tp in 20 seconds": {
     "Translation": "tp in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 秒后传送！",
+      "TW": "20 秒後傳送！",
+      "US": "Teleport in 20 seconds!",
+      "JP": "20秒後に転送される！",
+      "KR": "20초 후 순간이동합니다!"
+    }
   },
   "door open in 20 seconds": {
     "Translation": "door open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "tp in 10 seconds": {
     "Translation": "tp in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10 秒后传送！",
+      "TW": "10 秒後傳送！",
+      "US": "Teleport in 10 seconds!",
+      "JP": "10秒後に転送される！",
+      "KR": "10초 후 순간이동합니다!"
+    }
   },
   "tp in 30 seconds": {
     "Translation": "tp in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30 秒后传送！",
+      "TW": "30 秒後傳送！",
+      "US": "Teleport in 30 seconds!",
+      "JP": "30秒後に転送される！",
+      "KR": "30초 후 순간이동합니다!"
+    }
   },
   "钥匙已经找到": {
     "Translation": "The key has been found",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "钥匙已经找到",
+      "TW": "鑰匙已經找到",
+      "US": "The key has been found",
+      "JP": "鍵が見つかった。",
+      "KR": "열쇠를 찾았습니다."
+    }
   },
   "找到钥匙！": {
     "Translation": "Find the key!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到钥匙！",
+      "TW": "找到鑰匙！",
+      "US": "Find the key!",
+      "JP": "鍵を探せ！",
+      "KR": "열쇠를 찾으세요!"
+    }
   },
   "door open in 30 seconds": {
     "Translation": "door open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "干的漂亮，离开这座监狱": {
     "Translation": "Well done, leave this prison",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "干的漂亮，离开这座监狱",
+      "TW": "乾的漂亮，離開這座監獄",
+      "US": "Well done, leave this prison",
+      "JP": "よくやった。この牢獄から脱出しよう。",
+      "KR": "잘했습니다. 이 감옥에서 탈출하세요."
+    }
   },
   "我们的船已经来接我们了，但还要一些准备": {
     "Translation": "Our ship has come to pick us up, but some preparation is still needed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的船已经来接我们了，但还要一些准备",
+      "TW": "我們的船已經來接我們了，但還要一些準備",
+      "US": "Our ship has come to pick us up, but some preparation is still needed",
+      "JP": "迎えの船が来たが、出発にはまだ準備が必要だ。",
+      "KR": "우리를 태울 배가 왔지만, 아직 준비가 필요합니다."
+    }
   },
   "在天台最后防守 30 seconds": {
     "Translation": "Last defense on the rooftop, 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在屋顶最后防守 30 秒！",
+      "TW": "在屋頂最後防守 30 秒！",
+      "US": "Last defense on the rooftop, 30 seconds",
+      "JP": "屋上で最後の30秒を守り抜け！",
+      "KR": "옥상에서 마지막 30초를 버티세요!"
+    }
   },
   "所有传送已关闭": {
     "Translation": "All teleportation has been disabled",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有传送已关闭",
+      "TW": "所有傳送已關閉",
+      "US": "All teleportation has been disabled",
+      "JP": "すべての転送が停止した。",
+      "KR": "모든 순간이동이 비활성화되었습니다."
+    }
   },
   "快上船!": {
     "Translation": "Get on the ship!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快上船!",
+      "TW": "快上船!",
+      "US": "Get on the ship!",
+      "JP": "急いで船に乗れ！",
+      "KR": "어서 배에 타세요!"
+    }
   },
   "nuke in 20 seconds": {
     "Translation": "nuke in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内NUKE",
+      "TW": "20秒內NUKE",
+      "US": "nuke in 20 seconds",
+      "JP": "20秒でノック",
+      "KR": "20초 안에 노크"
+    }
   },
   "stage 1 complete": {
     "Translation": "stage 1 complete. EN Translation: AllenW @ Ozlin Server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1 已完成！",
+      "TW": "階段 1 已完成！",
+      "US": "stage 1 complete. EN Translation: AllenW @ Ozlin Server",
+      "JP": "ステージ 1 クリア！",
+      "KR": "스테이지 1 완료!"
+    }
   },
   "给我点时间搭一座木桥, 10 seconds left": {
     "Translation": "Give me some time to build a wooden bridge, 10 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我点时间搭座木桥，还剩 10 秒。",
+      "TW": "給我點時間搭座木橋，還剩 10 秒。",
+      "US": "Give me some time to build a wooden bridge, 10 seconds left",
+      "JP": "木の橋を架ける時間をくれ。残り10秒。",
+      "KR": "나무다리를 놓을 시간을 주세요. 10초 남았습니다."
+    }
   },
   "10 seconds left": {
     "Translation": "10 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "我们要通过港务长办公室进入伯拉勒斯, 40 seconds left": {
     "Translation": "We need to pass through the dockmaster's office to enter Boralus, 40 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们要通过港务长办公室进入伯拉勒斯，还剩 40 秒。",
+      "TW": "我們要透過港務長辦公室進入伯拉勒斯，還剩 40 秒。",
+      "US": "We need to pass through the dockmaster's office to enter Boralus, 40 seconds left",
+      "JP": "港務長の事務所を通って Boralus に入る。残り40秒。",
+      "KR": "항만장 사무실을 지나 Boralus로 진입해야 합니다. 40초 남았습니다."
+    }
   },
   "正在清理障碍, 30 seconds left": {
     "Translation": "Clearing obstacles, 30 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在清理障碍，还剩 30 秒。",
+      "TW": "正在清理障礙，還剩 30 秒。",
+      "US": "Clearing obstacles, 30 seconds left",
+      "JP": "障害物を片付けている。残り30秒。",
+      "KR": "장애물을 치우고 있습니다. 30초 남았습니다."
+    }
   },
   "这儿是伯拉勒斯的汇帆市场": {
     "Translation": "Here is the Boralus Tradewinds Market",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这儿是伯拉勒斯的汇帆市场",
+      "TW": "這兒是伯拉勒斯的匯帆市場",
+      "US": "Here is the Boralus Tradewinds Market",
+      "JP": "ここは Boralus の Tradewinds Market だ。",
+      "KR": "이곳은 Boralus의 Tradewinds Market입니다."
+    }
   },
   "door open in 30 seconds left": {
     "Translation": "door open in 30 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内开放",
+      "TW": "門在30秒內開放",
+      "US": "door open in 30 seconds left",
+      "JP": "オープンドアは30秒で",
+      "KR": "30초만에 문을 열어 놓습니다."
+    }
   },
   "1/7": {
     "Translation": "1/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1/7",
+      "TW": "1/7",
+      "US": "1/7",
+      "JP": "1/7",
+      "KR": "1/7"
+    }
   },
   "前方是戴姆维克街区": {
     "Translation": "Ahead is the Dampwick Ward",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方是戴姆维克街区",
+      "TW": "前方是戴姆維克街區",
+      "US": "Ahead is the Dampwick Ward",
+      "JP": "前方は Dampwick Ward だ。",
+      "KR": "앞은 Dampwick Ward입니다."
+    }
   },
   "那里是流浪汉的居所": {
     "Translation": "That is the dwelling of the homeless",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那里是流浪汉的居所",
+      "TW": "那裡是流浪漢的居所",
+      "US": "That is the dwelling of the homeless",
+      "JP": "あそこには家のない人々が住んでいる。",
+      "KR": "그곳은 집 없는 사람들이 사는 곳입니다."
+    }
   },
   "我们必须穿过这片街区": {
     "Translation": "We must pass through this ward",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须穿过这片街区",
+      "TW": "我們必須穿過這片街區",
+      "US": "We must pass through this ward",
+      "JP": "この地区を通り抜けなければならない。",
+      "KR": "이 구역을 통과해야 합니다."
+    }
   },
   "有一面墙壁碎了": {
     "Translation": "A wall has collapsed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一面墙壁碎了",
+      "TW": "有一面牆壁碎了",
+      "US": "A wall has collapsed",
+      "JP": "壁が一枚崩れた。",
+      "KR": "벽 하나가 무너졌습니다."
+    }
   },
   "20 seconds left": {
     "Translation": "20 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "终于从这恶心的街区出来了": {
     "Translation": "Finally out of this disgusting ward",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终于从这恶心的街区出来了",
+      "TW": "終於從這噁心的街區出來了",
+      "US": "Finally out of this disgusting ward",
+      "JP": "やっとこのひどい地区から出られた。",
+      "KR": "드디어 이 끔찍한 구역에서 벗어났습니다."
+    }
   },
   "防守到门关, 20 seconds left": {
     "Translation": "Defend until the door closes, 20 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守到门关上，还剩 20 秒。",
+      "TW": "守到門關上，還剩 20 秒。",
+      "US": "Defend until the door closes, 20 seconds left",
+      "JP": "扉が閉まるまで守れ。残り20秒。",
+      "KR": "문이 닫힐 때까지 방어하세요. 20초 남았습니다."
+    }
   },
   "stage 2 complete": {
     "Translation": "stage 2 complete. EN Translation: AllenW @ Ozlin Server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 2 已完成！",
+      "TW": "階段 2 已完成！",
+      "US": "stage 2 complete. EN Translation: AllenW @ Ozlin Server",
+      "JP": "ステージ 2 クリア！",
+      "KR": "스테이지 2 완료!"
+    }
   },
   "30 seconds left": {
     "Translation": "30 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   "找到钥匙": {
     "Translation": "Found the key",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到钥匙",
+      "TW": "找到鑰匙",
+      "US": "Found the key",
+      "JP": "鍵を見つけた。",
+      "KR": "열쇠를 찾았습니다."
+    }
   },
   "找到地窖的钥匙我们才能继续前进": {
     "Translation": "We need to find the cellar key to proceed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到地窖的钥匙我们才能继续前进",
+      "TW": "找到地窖的鑰匙我們才能繼續前進",
+      "US": "We need to find the cellar key to proceed",
+      "JP": "先に進むには地下室の鍵が必要だ。",
+      "KR": "계속 가려면 지하실 열쇠를 찾아야 합니다."
+    }
   },
   "2/7": {
     "Translation": "2/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2/7",
+      "TW": "2/7",
+      "US": "2/7",
+      "JP": "2/7",
+      "KR": "2/7"
+    }
   },
   "40 seconds left": {
     "Translation": "40 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   },
   "stage 3 complete": {
     "Translation": "stage 3 complete. EN Translation: AllenW @ Ozlin Server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 3 已完成！",
+      "TW": "階段 3 已完成！",
+      "US": "stage 3 complete. EN Translation: AllenW @ Ozlin Server",
+      "JP": "ステージ 3 クリア！",
+      "KR": "스테이지 3 완료!"
+    }
   },
   "回到汇帆市场": {
     "Translation": "Return to the Tradewinds Market",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回到汇帆市场",
+      "TW": "回到匯帆市場",
+      "US": "Return to the Tradewinds Market",
+      "JP": "Tradewinds Market に戻れ。",
+      "KR": "Tradewinds Market으로 돌아가세요."
+    }
   },
   "上边的路已经不通了，我们要走水路了": {
     "Translation": "The road above is blocked; we need to take the water route",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上边的路已经不通了，我们要走水路了",
+      "TW": "上邊的路已經不通了，我們要走水路了",
+      "US": "The road above is blocked; we need to take the water route",
+      "JP": "上の道は通れない。水路を進もう。",
+      "KR": "위쪽 길이 막혔습니다. 물길로 이동해야 합니다."
+    }
   },
   "是时候离开伯拉勒斯了, 30 seconds left": {
     "Translation": "It's time to leave Boralus, 30 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该离开伯拉勒斯了，还剩 30 秒。",
+      "TW": "該離開伯拉勒斯了，還剩 30 秒。",
+      "US": "It's time to leave Boralus, 30 seconds left",
+      "JP": "そろそろ Boralus を離れるぞ。残り30秒。",
+      "KR": "이제 Boralus를 떠날 때입니다. 30초 남았습니다."
+    }
   },
   "最后60秒，活下去就是胜利, 60 seconds left": {
     "Translation": "Last 60 seconds, surviving is victory, 60 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后 60 秒，活下去就是胜利。还剩 60 秒！",
+      "TW": "最後 60 秒，活下去就是勝利。還剩 60 秒！",
+      "US": "Last 60 seconds, surviving is victory, 60 seconds left",
+      "JP": "最後の60秒だ。生き残れば勝利。残り60秒！",
+      "KR": "마지막 60초입니다. 살아남으면 승리합니다. 60초 남았습니다!"
+    }
   },
   "stage 4 complete": {
     "Translation": "stage 4 complete. EN Translation: AllenW @ Ozlin Server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 4 已完成！",
+      "TW": "階段 4 已完成！",
+      "US": "stage 4 complete. EN Translation: AllenW @ Ozlin Server",
+      "JP": "ステージ 4 クリア！",
+      "KR": "스테이지 4 완료!"
+    }
   }
 }
