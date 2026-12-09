@@ -1,194 +1,574 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_Requiem ": {
     "Translation": "ze_Requiem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ze_Requiem",
+      "JP": "",
+      "KR": ""
+    }
   },
   " ACT 1 : 罪厅 ": {
     "Translation": "ACT 1: Sin Hall, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ACT 1: Sin Hall, EN Translation: Allenw @ Ozlin server",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Map by @Seth ": {
     "Translation": "Map by @Seth",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Map by @Seth",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 地图作者 @Seth. ": {
     "Translation": "Map author @Seth. EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Map author @Seth. EN Translation: Allenw @ Ozlin server",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 逝者的太刀: 正面按E斩出剑气定身僵尸5秒,60秒CD. ": {
     "Translation": "Blade of the Deceased: Press E to unleash a blade of energy that stuns zombies for 5 seconds, 60 seconds cooldown.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Blade of the Deceased: Press E to unleash a blade of energy that stuns zombies for 5 seconds, 60 seconds cooldown.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "...": {
     "Translation": "...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "...",
+      "JP": "",
+      "KR": ""
+    }
   },
   "此非汝等血肉之躯接近的地方.": {
     "Translation": "This is not a place for your flesh and blood to approach.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "This is not a place for your flesh and blood to approach.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "回头吧.": {
     "Translation": "Turn back.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Turn back.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "..还是说，你和其他人一样.": {
     "Translation": "..Or are you just like the others.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "..Or are you just like the others.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "饱受罪孽,悔恨,痛苦的折磨.": {
     "Translation": "Tormented by sin, remorse, and pain.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Tormented by sin, remorse, and pain.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "踏入炼狱,渴望获得救赎？..": {
     "Translation": "Step into purgatory, yearning for redemption? ..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Step into purgatory, yearning for redemption? ..",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 15 ": {
     "Translation": "15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "15",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 5 ": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5",
+      "JP": "",
+      "KR": ""
+    }
   },
   "你真的相信救赎吗.": {
     "Translation": "Do you really believe in redemption?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Do you really believe in redemption?",
+      "JP": "",
+      "KR": ""
+    }
   },
   "或许,前方等待你的,会是更大的痛楚？..": {
     "Translation": "Perhaps what awaits you ahead is even greater pain? ..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Perhaps what awaits you ahead is even greater pain? ..",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 20 ": {
     "Translation": "20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20",
+      "JP": "",
+      "KR": ""
+    }
   },
   "那么,但愿你做好了觉悟.": {
     "Translation": "Then, I hope you are prepared for this.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Then, I hope you are prepared for this.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "去面对由你的意识形成的阻碍.": {
     "Translation": "Face the obstacles formed by your own consciousness.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Face the obstacles formed by your own consciousness.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "给我记好了,人类...": {
     "Translation": "Remember this well, human...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Remember this well, human...",
+      "JP": "",
+      "KR": ""
+    }
   },
   "所有的奇迹,都需要牺牲.": {
     "Translation": "All miracles require sacrifice.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "All miracles require sacrifice.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "去意已决呢,": {
     "Translation": "Are you resolved,",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Are you resolved,",
+      "JP": "",
+      "KR": ""
+    }
   },
   "那么,让我们继续吧.": {
     "Translation": "Then, let us continue.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Then, let us continue.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " ACT 2 : 霓渊 ": {
     "Translation": "ACT 2: Abyss of Rainbows, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ACT 2: Abyss of Rainbows, EN Translation: Allenw @ Ozlin server",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 10 ": {
     "Translation": "10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 虹锥: 放置棱锥阻挡僵尸5秒,60秒CD. ": {
     "Translation": "Rainbow Prism: Place a prism to block zombies for 5 seconds, 60 seconds cooldown.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Rainbow Prism: Place a prism to block zombies for 5 seconds, 60 seconds cooldown.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 就凭这个...也想得到救赎吗? ": {
     "Translation": "With this... do you really think you can attain redemption?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "With this... do you really think you can attain redemption?",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 抬头看看吧,向我证明... ": {
     "Translation": "Look up and prove it to me...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Look up and prove it to me...",
+      "JP": "",
+      "KR": ""
+    }
   },
   " ..证明你的资格. ": {
     "Translation": "..proving your worth.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "..proving your worth.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "...她说的没错..": {
     "Translation": "...she wasn't wrong..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "...she wasn't wrong..",
+      "JP": "",
+      "KR": ""
+    }
   },
   "你确实是个很特殊的人..": {
     "Translation": "You truly are a special person..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "You truly are a special person..",
+      "JP": "",
+      "KR": ""
+    }
   },
   "未完待续.": {
     "Translation": "To be continued.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "To be continued.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "to be continued.": {
     "Translation": "To be continued.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "To be continued.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " RTV A ": {
     "Translation": "RTV A",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "RTV A",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 拥抱虚空 ": {
     "Translation": "Embrace the Void",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Embrace the Void",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 恭喜你击败了RTV A. ": {
     "Translation": "Congratulations, you have defeated RTV A.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Congratulations, you have defeated RTV A.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 你的显卡一定承担了不少. ": {
     "Translation": "Your graphics card must have taken quite a toll.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Your graphics card must have taken quite a toll.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 休息下吧. ": {
     "Translation": "Take a break.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Take a break.",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "< 15 >": {
+    "Translation": "15",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "15",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "< 5 >": {
+    "Translation": "5",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "> 逝者的太刀: 正面按E斩出剑气定身僵尸5秒,60秒CD. <": {
+    "Translation": "Blade of the Deceased: Press E to unleash a blade of energy that stuns zombies for 5 seconds, 60 seconds cooldown.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Blade of the Deceased: Press E to unleash a blade of energy that stuns zombies for 5 seconds, 60 seconds cooldown.",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "< ACT 1 : 罪厅 >": {
+    "Translation": "ACT 1: Sin Hall, EN Translation: Allenw @ Ozlin server",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ACT 1: Sin Hall, EN Translation: Allenw @ Ozlin server",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "< Map by @Seth >": {
+    "Translation": "Map by @Seth",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Map by @Seth",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "< 地图作者 @Seth. >": {
+    "Translation": "Map author @Seth. EN Translation: Allenw @ Ozlin server",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Map author @Seth. EN Translation: Allenw @ Ozlin server",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "< ze_Requiem >": {
+    "Translation": "ze_Requiem",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ze_Requiem",
+      "JP": "",
+      "KR": ""
+    }
   }
 }
