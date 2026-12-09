@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Map:Zm_Lostcities  Mapper:Jayson": {
     "Translation": "Map:Zm_Lostcities  Mapper:Jayson",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Map Change:Kirisame": {
     "Translation": "Map Change:Kirisame",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Special Thanks:UUZ": {
     "Translation": "Special Thanks:UUZ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Map Test:Hatedtong and Otaku": {
     "Translation": "Map Test:Hatedtong and Otaku",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

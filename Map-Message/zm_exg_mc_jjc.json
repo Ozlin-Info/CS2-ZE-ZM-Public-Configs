@@ -2,38 +2,38 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "天气:暴雨": {
     "Translation": "Weather: Heavy Rain",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "天气:风和日丽": {
     "Translation": "Weather: Sunny and Pleasant",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "天气:黑夜": {
     "Translation": "Weather: Night",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "天气:小雨": {
     "Translation": "Weather: Light Rain",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "天气:迷雾": {
     "Translation": "Weather: Fog",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "天气:雾世界": {
     "Translation": "Weather: Fog World",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
