@@ -2,23 +2,23 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "15s": {
     "Translation": "15s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "afk 8s": {
     "Translation": "afk 8s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "25s": {
     "Translation": "25s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

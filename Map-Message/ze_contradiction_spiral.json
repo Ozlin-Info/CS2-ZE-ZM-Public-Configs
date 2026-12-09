@@ -2,13 +2,13 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "World Level 01": {
     "Translation": "World Level 01",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

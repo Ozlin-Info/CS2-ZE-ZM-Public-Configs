@@ -2,13 +2,13 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "10秒后将会传送": {
     "Translation": "Teleport in 10 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
