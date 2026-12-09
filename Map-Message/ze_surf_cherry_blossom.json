@@ -165,7 +165,7 @@
       "TW": "殭屍在15秒內到來",
       "US": "~ Zombies come in 15sec ~",
       "JP": "ゾンビは15秒で来る",
-      "KR": ""
+      "KR": "좀비가 15초 후에 도착합니다!"
     }
   },
   "~ Glass blocking the way ~": {
@@ -486,8 +486,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "上方的传送门将在35秒后开启",
+      "TW": "上方的傳送門將在35秒後開啟",
       "US": "~ Upper portal open in 35sec ~",
       "JP": "トップポータル 35秒でオープン",
       "KR": "~ 위 포털은 35sec에서 열립니다 ~"

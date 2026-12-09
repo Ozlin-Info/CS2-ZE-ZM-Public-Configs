@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 1] 撤退！",
+      "TW": "[LEVEL 1] 撤退！",
       "US": "[LEVEL 1]  FALL BACK!",
       "JP": "【レベル1】戻ってくる!",
-      "KR": ""
+      "KR": "[LEVEL 1] 후퇴하세요!"
     }
   },
   "[LEVEL 1]  Defend at door 2 for another 10 seconds. ": {
@@ -70,10 +70,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 2] 前往员工室，门将在 20 秒后打开。",
+      "TW": "[LEVEL 2] 前往員工室，門將在 20 秒後打開。",
       "US": "[LEVEL 2]  Go to the STAFF ROOM, door will open in 20 seconds.",
-      "JP": "",
+      "JP": "[LEVEL 2] 職員室へ行け。扉は 20 秒後に開く。",
       "KR": "[LEVEL 2] 직원 방으로 가면 20초 안에 문이 열립니다."
     }
   },
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 右转，再守 20 秒。",
+      "TW": "[LEVEL 3] 右轉，再守 20 秒。",
       "US": "[LEVEL 3]  Turn right and defend for another 20 seconds.",
       "JP": "[レベル 3] 右を振り回し、さらに20秒間防御します。",
       "KR": "[LEVEL 3] 오른쪽으로 돌아가서 20초 더 방어하십시오."
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 打开手电，可能有点吓人，撑住 10 秒。",
+      "TW": "[LEVEL 3] 打開手電，可能有點嚇人，撐住 10 秒。",
       "US": "[LEVEL 3]  Turn on your flashlights because it can be scary, hold on for 10 seconds.",
       "JP": "[レベル 3] 恐ろしいものになるので、フラッシュライトをオープンし、10秒間続けてください。",
-      "KR": ""
+      "KR": "[LEVEL 3] 무서울 수 있으니 손전등을 켜고 10초 동안 버티세요."
     }
   },
   "[LEVEL 3]  Go to the CHIEF CONSTABLE for 5 seconds. ": {
@@ -187,10 +187,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 僵尸已经传送离开，回去走上层楼梯。",
+      "TW": "[LEVEL 3] 殭屍已經傳送離開，回去走上層樓梯。",
       "US": "[LEVEL 3]  The zombies have teleported away, go back and use the upper stairs.",
-      "JP": "",
+      "JP": "[LEVEL 3] ゾンビは転送された。戻って上の階段を使え。",
       "KR": "[LEVEL 3] 좀비는 멀리 텔레포트하고, 뒤로 돌아가서 상단 계단을 사용합니다."
     }
   },
@@ -226,10 +226,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 别碰火，从 Boss 房间继续前进，不要停下。",
+      "TW": "[LEVEL 4] 別碰火，從 Boss 房間繼續前進，不要停下。",
       "US": "[LEVEL 4]  Without touching the fire, continue from the boss room, there is no stopping.",
-      "JP": "",
+      "JP": "[LEVEL 4] 火に触れず、ボス部屋から先へ進め。止まるな。",
       "KR": "[LEVEL 4] 화재를 만지지 않고, 보스 방에서 계속, 멈추지 않습니다."
     }
   },
@@ -239,8 +239,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 门很快就会打开。",
+      "TW": "[LEVEL 4] 門很快就會打開。",
       "US": "[LEVEL 4]  The door will open soon.",
       "JP": "4 ドアはすぐに開きます。",
       "KR": "[위기 4] 문은 곧 열릴 것입니다."
@@ -252,10 +252,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 前往审讯室，僵尸正在秘书室传送。",
+      "TW": "[LEVEL 4] 前往審訊室，殭屍正在秘書室傳送。",
       "US": "[LEVEL 4]  Go to the QUESTIONING. Zombies Teleporting in SECRETARY Room.",
-      "JP": "",
+      "JP": "[LEVEL 4] 尋問室へ行け。秘書室でゾンビの転送が進行中だ。",
       "KR": "[레벨 4] 질문에 가십시오. 좀비는 비서실에서 전송합니다."
     }
   },
@@ -291,8 +291,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 5] +10 秒。 :ujel:",
+      "TW": "[LEVEL 5] +10 秒。 :ujel:",
       "US": "[LEVEL 5] +10 Seconds. :ujel:",
       "JP": "[レベル 5] +10秒 :ujel:",
       "KR": "[ 레벨 5] + 10 초 :ujel :"
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 1] 前往警察局旁边的警用停车场。",
+      "TW": "[LEVEL 1] 前往警察局旁邊的警用停車場。",
       "US": "[LEVEL 1] | Go to the Police car park next to the Police Station. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 1] 警察署の隣の警察用駐車場へ向かえ。",
+      "KR": "[LEVEL 1] 경찰서 옆 경찰 주차장으로 가세요."
     }
   },
   "[LEVEL 1] | Enter the Police Lower Tunnel Car Park. |": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 1] 进入警察局下层隧道停车场。",
+      "TW": "[LEVEL 1] 進入警察局下層隧道停車場。",
       "US": "[LEVEL 1] | Enter the Police Lower Tunnel Car Park. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 1] 警察署下層のトンネル駐車場に入れ。",
+      "KR": "[LEVEL 1] 경찰서 아래쪽 터널 주차장으로 들어가세요."
     }
   },
   "[LEVEL 1] | FALL BACK! |": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 1] 撤退！",
+      "TW": "[LEVEL 1] 撤退！",
       "US": "[LEVEL 1] | FALL BACK! |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 1] 後退しろ！",
+      "KR": "[LEVEL 1] 후퇴하세요!"
     }
   },
   "[LEVEL 1] | Defend at door 2 for another 10 seconds. |": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 1] 在 2 号门再守 10 秒。",
+      "TW": "[LEVEL 1] 在 2 號門再守 10 秒。",
       "US": "[LEVEL 1] | Defend at door 2 for another 10 seconds. |",
       "JP": "[LEVEL 1] ワイド ドア2でさらに10秒間防衛",
-      "KR": ""
+      "KR": "[LEVEL 1] 2번 문에서 10초 더 방어하세요."
     }
   },
   "[LEVEL 2] | Enter through the window on the 3 wooden boxes on the left (for zombies). |": {
@@ -421,11 +421,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 2] 僵尸从左侧 3 个木箱上的窗户进入。",
+      "TW": "[LEVEL 2] 殭屍從左側 3 個木箱上的窗戶進入。",
       "US": "[LEVEL 2] | Enter through the window on the 3 wooden boxes on the left (for zombies). |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 2] ゾンビは左側の木箱 3 個の上にある窓から入れ。",
+      "KR": "[LEVEL 2] 좀비는 왼쪽 나무 상자 3개 위의 창문으로 들어가세요."
     }
   },
   "[LEVEL 2] | Go to the STAFF ROOM, door will open in 20 seconds.": {
@@ -434,10 +434,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 2] 前往员工室，门将在 20 秒后打开。",
+      "TW": "[LEVEL 2] 前往員工室，門將在 20 秒後打開。",
       "US": "[LEVEL 2] | Go to the STAFF ROOM, door will open in 20 seconds.",
-      "JP": "",
+      "JP": "[LEVEL 2] 職員室へ行け。扉は 20 秒後に開く。",
       "KR": "[LEVEL 2]  ⁇  룸에 가서, 문은 20 초 안에 열립니다."
     }
   },
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 2] 撤退！",
+      "TW": "[LEVEL 2] 撤退！",
       "US": "[LEVEL 2] | FALL BACK! |",
       "JP": "【レベル2】 ワイヤーが戻ってくる!ワイヤーが戻ってくる",
-      "KR": ""
+      "KR": "[LEVEL 2] 후퇴하세요!"
     }
   },
   "[LEVEL 2] | Prepare to Enter the Secret Library Room. |": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 2] 准备进入秘密图书室。",
+      "TW": "[LEVEL 2] 準備進入秘密圖書室。",
       "US": "[LEVEL 2] | Prepare to Enter the Secret Library Room. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 2] 秘密の図書室に入る準備をしろ。",
+      "KR": "[LEVEL 2] 비밀 도서실에 들어갈 준비를 하세요."
     }
   },
   "[LEVEL 3] | Turn right and defend for another 20 seconds. |": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 右转，再守 20 秒。",
+      "TW": "[LEVEL 3] 右轉，再守 20 秒。",
       "US": "[LEVEL 3] | Turn right and defend for another 20 seconds. |",
       "JP": "[レベル 3] ワイヤー 右を振り回し、さらに20秒間防御します。",
-      "KR": ""
+      "KR": "[LEVEL 3] 오른쪽으로 돌아서 20초 더 방어하세요."
     }
   },
   "[LEVEL 3] | FALL BACK! |": {
@@ -486,11 +486,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 撤退！",
+      "TW": "[LEVEL 3] 撤退！",
       "US": "[LEVEL 3] | FALL BACK! |",
       "JP": "【レベル3】 ワイヤーが戻ってくる!ワイヤーが戻ってくる",
-      "KR": ""
+      "KR": "[LEVEL 3] 후퇴하세요!"
     }
   },
   "[LEVEL 3] | Stick to the Door and defend for another 10 seconds. |": {
@@ -499,11 +499,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 紧贴着门，再守 10 秒。",
+      "TW": "[LEVEL 3] 緊貼著門，再守 10 秒。",
       "US": "[LEVEL 3] | Stick to the Door and defend for another 10 seconds. |",
       "JP": "[LEVEL 3]  ⁇  ドアに押し付け、さらに10秒間防御します。",
-      "KR": ""
+      "KR": "[LEVEL 3] 문에 붙어서 10초 더 방어하세요."
     }
   },
   "[LEVEL 3] | Turn on your flashlights because it can be scary, hold on for 10 seconds. |": {
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 打开手电，可能有点吓人，撑住 10 秒。",
+      "TW": "[LEVEL 3] 打開手電，可能有點嚇人，撐住 10 秒。",
       "US": "[LEVEL 3] | Turn on your flashlights because it can be scary, hold on for 10 seconds. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 3] 怖いなら懐中電灯をつけろ。あと 10 秒持ちこたえろ。",
+      "KR": "[LEVEL 3] 무서울 수 있으니 손전등을 켜고 10초 동안 버티세요."
     }
   },
   "[LEVEL 3] | Go to the CHIEF CONSTABLE for 5 seconds. |": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 坚守 20 秒！",
+      "TW": "[LEVEL 3] 堅守 20 秒！",
       "US": "[LEVEL 3] | 20 Seconds Strong Defend. |",
       "JP": "【レベル3】 ⁇  20秒 強力な防衛",
-      "KR": ""
+      "KR": "[LEVEL 3] 20초 동안 단단히 방어하세요!"
     }
   },
   "[LEVEL 3] | The zombies have teleported away, go back and use the upper stairs. |": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] 僵尸已经传送离开，回去走上层楼梯。",
+      "TW": "[LEVEL 3] 殭屍已經傳送離開，回去走上層樓梯。",
       "US": "[LEVEL 3] | The zombies have teleported away, go back and use the upper stairs. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 3] ゾンビは転送された。戻って上の階段を使え。",
+      "KR": "[LEVEL 3] 좀비가 순간이동했습니다. 돌아가서 위쪽 계단을 이용하세요."
     }
   },
   "[LEVEL 4] | Defend the report room for 20 seconds. |": {
@@ -564,11 +564,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 守住报告室 20 秒。",
+      "TW": "[LEVEL 4] 守住報告室 20 秒。",
       "US": "[LEVEL 4] | Defend the report room for 20 seconds. |",
       "JP": "[レベル 4] ラウンジ レポートルームを20秒間守る",
-      "KR": ""
+      "KR": "[LEVEL 4] 보고실을 20초 동안 지키세요."
     }
   },
   "[LEVEL 4] | FALL BACK! |": {
@@ -577,11 +577,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 撤退！",
+      "TW": "[LEVEL 4] 撤退！",
       "US": "[LEVEL 4] | FALL BACK! |",
       "JP": "レベル4: ラッキー・ラッキー・ラッキー・ラッキー",
-      "KR": ""
+      "KR": "[LEVEL 4] 후퇴하세요!"
     }
   },
   "[LEVEL 4] | Without touching the fire, continue from the boss room, there is no stopping. |": {
@@ -590,11 +590,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 别碰火，从 Boss 房间继续前进，不要停下。",
+      "TW": "[LEVEL 4] 別碰火，從 Boss 房間繼續前進，不要停下。",
       "US": "[LEVEL 4] | Without touching the fire, continue from the boss room, there is no stopping. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 4] 火に触れず、ボス部屋から先へ進め。止まるな。",
+      "KR": "[LEVEL 4] 불에 닿지 말고 보스 방에서 계속 전진하세요. 멈추지 마세요."
     }
   },
   "[LEVEL 4] | The door will open soon. |": {
@@ -603,11 +603,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 门很快就会打开。",
+      "TW": "[LEVEL 4] 門很快就會打開。",
       "US": "[LEVEL 4] | The door will open soon. |",
       "JP": "4位 ドアがすぐに開きます。",
-      "KR": ""
+      "KR": "[LEVEL 4] 곧 문이 열립니다."
     }
   },
   "[LEVEL 4] | Go to the QUESTIONING. Zombies Teleporting in SECRETARY Room. |": {
@@ -616,11 +616,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 4] 前往审讯室，僵尸正在秘书室传送。",
+      "TW": "[LEVEL 4] 前往審訊室，殭屍正在秘書室傳送。",
       "US": "[LEVEL 4] | Go to the QUESTIONING. Zombies Teleporting in SECRETARY Room. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 4] 尋問室へ行け。秘書室でゾンビの転送が進行中だ。",
+      "KR": "[LEVEL 4] 심문실로 가세요. 비서실에서 좀비 순간이동이 진행 중입니다."
     }
   },
   "[LEVEL 5] | 20 Second Defend in room. |": {
@@ -633,7 +633,7 @@
       "TW": "[級別 5] 雅克 20 二次防守室內。",
       "US": "[LEVEL 5] | 20 Second Defend in room. |",
       "JP": "[レベル 5] ダイア 20 二度目の防衛 ダイア",
-      "KR": ""
+      "KR": "[LEVEL 5] 방에서 20초 동안 방어하세요!"
     }
   },
   "[LEVEL 5] | FALL BACK! |": {
@@ -659,7 +659,7 @@
       "TW": "[級別 5] ♰ + 10 秒. :ujel:♰",
       "US": "[LEVEL 5] |+10 Seconds. :ujel: |",
       "JP": "[レベル 5] ♰ + 10 秒. :ujel:♰",
-      "KR": ""
+      "KR": "[LEVEL 5] +10초. :ujel:"
     }
   },
   "[LEVEL 5] | 30 Second Defend in room. |": {
@@ -707,8 +707,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL FINAL] 留在绿色区域，守住 30 秒！",
+      "TW": "[LEVEL FINAL] 留在綠色區域，守住 30 秒！",
       "US": "[LEVEL FINAL] | Stay in the green and defend. 30 Seconds |",
       "JP": "【レベル・ファイナル】  ⁇  緑に留まり、守る 30秒  ⁇",
       "KR": "[LEVEL FINAL]  ⁇  녹색에 머무르고 방어하십시오. 30 초  ⁇"
@@ -723,7 +723,7 @@
       "CN": "[高级决赛] ♰ GG! 每个人 RTV! for ze_mars_escape 3♰",
       "TW": "[高階決賽] ♰ GG! 每個人 RTV! for ze_mars_escape 3♰",
       "US": "[LEVEL FINAL] | GG! Everyone RTV! for ze_mars_escape 3 |",
-      "JP": "",
+      "JP": "[LEVEL FINAL] GG！全員 RTV で ze_mars_escape 3 に投票しよう！",
       "KR": "[LEVEL FINAL]  ⁇  GG! 모두 RTV! for ze_mars_escape 3  ⁇"
     }
   }

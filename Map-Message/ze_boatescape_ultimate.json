@@ -122,10 +122,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 玩家将在 10 秒后传送！",
+      "TW": "AFK 玩家將在 10 秒後傳送！",
       "US": "Teleporting AFK player in 10 seconds.",
-      "JP": "",
+      "JP": "10 秒後に AFK プレイヤーを転送！",
       "KR": "텔레포트 AFK 플레이어 10초"
     }
   },
@@ -317,10 +317,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "20 秒后启动传送！",
+      "TW": "20 秒後啟動傳送！",
       "US": "Teleport in 20 seconds.",
-      "JP": "",
+      "JP": "20 秒後に転送が作動する！",
       "KR": "텔레포트 20초"
     }
   },
@@ -330,10 +330,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "10 秒后启动传送！",
+      "TW": "10 秒後啟動傳送！",
       "US": "Teleport in 10 seconds.",
-      "JP": "",
+      "JP": "10 秒後に転送が作動する！",
       "KR": "텔레포트 10초"
     }
   },

@@ -190,8 +190,8 @@
       "CN": "只剩下5秒!抵抗!",
       "TW": "只剩下5秒!抵抗!",
       "US": "Only 5 seconds left! RESIST!",
-      "JP": "",
-      "KR": ""
+      "JP": "残りわずか5秒！持ちこたえろ！",
+      "KR": "딱 5초 남았다! 버텨!"
     }
   },
   " We have to hold this area for 40 seconds until the doors open! ": {
@@ -217,7 +217,7 @@
       "TW": "保持防守!剩下15秒!",
       "US": "Keep defending! 15 seconds left!",
       "JP": "続けて!15秒も残ります!",
-      "KR": ""
+      "KR": "계속 막아! 15초 남았다!"
     }
   },
   " 5 seconds! RESIST!!! ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "5秒！撑住！",
+      "TW": "5秒！撐住！",
       "US": "5 seconds! RESIST!!!",
       "JP": "5分! 抵抗!!!",
-      "KR": ""
+      "KR": "5초다! 버텨!"
     }
   },
   " Storage area door opening in 15 seconds. HOLD! ": {
@@ -268,7 +268,7 @@
       "CN": "保持10秒!第二扇门很快就打开了!",
       "TW": "保持10秒!第二扇門很快就開啟了!",
       "US": "Hold 10 more seconds! The second doors will open soon!",
-      "JP": "",
+      "JP": "あと10秒守れ！もうすぐ二つ目の扉が開く！",
       "KR": "10 초 더 유지하십시오!두 번째 문은 곧 열립니다!"
     }
   },
@@ -321,7 +321,7 @@
       "TW": "15秒!點選此處!!!",
       "US": "15 SECONDS! KEEP IT UP!!!",
       "JP": "15秒! 気をつけてください!!!",
-      "KR": ""
+      "KR": "15초다! 계속 버텨!"
     }
   },
   " LAST 5 SECONDS! RESIST!!! ": {
@@ -333,8 +333,8 @@
       "CN": "最后5秒!抵抗!!!",
       "TW": "最後5秒!抵抗!!!",
       "US": "LAST 5 SECONDS! RESIST!!!",
-      "JP": "",
-      "KR": ""
+      "JP": "残り5秒！持ちこたえろ！",
+      "KR": "마지막 5초다! 버텨!"
     }
   },
   " You have beaten easy mode... Let's see now how you do in MEDIUM! ": {

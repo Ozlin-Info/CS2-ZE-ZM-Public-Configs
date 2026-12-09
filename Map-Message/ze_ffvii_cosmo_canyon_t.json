@@ -538,8 +538,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Gi Nattak 正在传送",
+      "TW": "Gi Nattak 正在傳送",
       "US": "Gi Nattak is using teleport",
       "JP": "ジ・ナタックがテレポートを利用",
       "KR": "Gi Nattak은 텔레포트를 사용하고 있습니다."
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Gi Nattak 恢复了 300 HP。",
+      "TW": "Gi Nattak 恢復了 300 HP。",
       "US": "Gi Nattak has healed 300 hp",
-      "JP": "",
-      "KR": ""
+      "JP": "ギ・ナタタクは 300 HP 回復した。",
+      "KR": "기 나타크가 300 HP를 회복했습니다."
     }
   },
   "Gi Nattak is using silence": {

@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送即将启动！",
+      "TW": "AFK 傳送即將啟動！",
       "US": "afk teleport active soon!!",
-      "JP": "",
-      "KR": ""
+      "JP": "まもなく AFK 転送が作動する！",
+      "KR": "곧 AFK 순간이동이 활성화됩니다!"
     }
   },
   " Go!! ": {
@@ -174,10 +174,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "将在15秒后开始传送",
+      "TW": "將在15秒後開始傳送",
       "US": "Teleport starts in 15 seconds",
-      "JP": "",
+      "JP": "15秒後に転送が始まります",
       "KR": "텔레포트는 15초 만에 시작됩니다."
     }
   },
@@ -200,8 +200,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "干得好！人类将在5秒后传送",
+      "TW": "幹得好！人類將在5秒後傳送",
       "US": "Nice! Humans teleport in 5 seconds",
       "JP": "5秒で人間のテレポート",
       "KR": "5초 만에 인간의 텔레포트"
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 战将在10秒后开始",
+      "TW": "Boss 戰將在10秒後開始",
       "US": "Boss fight in 10 seconds",
       "JP": "ボスは10秒で戦う。",
-      "KR": ""
+      "KR": "보스전 시작까지 10초 남았습니다"
     }
   },
   " Shoot! ": {
@@ -304,8 +304,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "所有玩家将在6秒后传送",
+      "TW": "所有玩家將在6秒後傳送",
       "US": "All players teleport in 6 seconds",
       "JP": "プレイヤー全員6秒でテレポート",
       "KR": "모든 플레이어는 6초 만에 텔레포트합니다."
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 战将在8秒后开始",
+      "TW": "Boss 戰將在8秒後開始",
       "US": "Boss fight in 8 seconds",
       "JP": "ボスは8秒で戦う。",
-      "KR": ""
+      "KR": "보스전 시작까지 8초 남았습니다"
     }
   },
   " Watch out Lasers!!! ": {
@@ -343,8 +343,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "攻击 Boss！",
+      "TW": "攻擊 Boss！",
       "US": "Shoot Boss!!",
       "JP": "ボスショット!!",
       "KR": "쏘기 보스!!"

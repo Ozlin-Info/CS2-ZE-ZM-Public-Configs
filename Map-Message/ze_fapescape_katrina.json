@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 玩家将在 20 秒后传送！",
+      "TW": "AFK 玩家將在 20 秒後傳送！",
       "US": "AFK player will teleport in 20seconds",
-      "JP": "",
+      "JP": "20 秒後に AFK 転送！",
       "KR": "AFK 플레이어는 20초 안에 텔레포트를 할 것입니다."
     }
   },
@@ -57,8 +57,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸即将传送到城堡里",
+      "TW": "殭屍即將傳送到城堡裡",
       "US": "zombies will teleport into castle soon",
       "JP": "ゾンビはすぐに城にテレポートする。",
       "KR": "좀비는 곧 성으로 텔레포트 할 것입니다."
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 房的门将在25秒后打开",
+      "TW": "Boss 房的門將在25秒後開啟",
       "US": "boss door opening in 25sec",
-      "JP": "",
-      "KR": ""
+      "JP": "ボス部屋の扉が25秒後に開きます",
+      "KR": "보스방 문이 25초 후 열립니다"
     }
   },
   "Final door will appear in 20 Seconds": {
@@ -733,8 +733,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "最终 Boss 房的门将在20秒后打开",
+      "TW": "最終 Boss 房的門將在20秒後開啟",
       "US": "final boss door will open in 20second",
       "JP": "最後のボスドアは20秒で開きます。",
       "KR": "최종 보스 문은 20초 안에 열립니다."
@@ -746,10 +746,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "最终 Boss 房的门将在10秒后打开",
+      "TW": "最終 Boss 房的門將在10秒後開啟",
       "US": "final boss door will open in 10second",
-      "JP": "",
+      "JP": "最終ボス部屋の扉が10秒後に開きます",
       "KR": "최종 보스 문은 10초 안에 열립니다."
     }
   },
@@ -759,10 +759,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "最终 Boss 房的门将在5秒后打开",
+      "TW": "最終 Boss 房的門將在5秒後開啟",
       "US": "final boss door will open in 5second",
-      "JP": "",
+      "JP": "最終ボス部屋の扉が5秒後に開きます",
       "KR": "최종 보스 문은 5초 안에 열립니다."
     }
   },

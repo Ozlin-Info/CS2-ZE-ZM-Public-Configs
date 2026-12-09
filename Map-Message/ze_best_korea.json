@@ -672,7 +672,7 @@
       "TW": "最佳韓國門在5秒內關閉",
       "US": "BEST KOREA DOOR IS CLOSING IN 5 SECONDS",
       "JP": "韓国最良のドアが5秒で閉鎖",
-      "KR": ""
+      "KR": "BEST KOREA 문이 5초 후 닫힙니다"
     }
   },
   "BEST KOREA DOOR IS CLOSING": {
@@ -694,8 +694,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "第 1 关已通过！",
+      "TW": "第 1 關已通過！",
       "US": "STAGE 1 WON",
       "JP": "ステージ1 WON",
       "KR": "단계 1 WON"
@@ -1084,8 +1084,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "巷口大门将在5秒后打开",
+      "TW": "巷口大門將在5秒後開啟",
       "US": "ALLEYWAY GATE IS OPENING IN 5 SECONDS",
       "JP": "アレイウェイゲートが5秒でオープン",
       "KR": "알리웨이 게이트는 5초 만에 열립니다."
@@ -1201,11 +1201,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "DADDY 门将在30秒后打开",
+      "TW": "DADDY 門將在30秒後開啟",
       "US": "DADDY DOOR IS OPENING IN 30 SECONDS",
       "JP": "ダディ・ドアは30秒で開きます。",
-      "KR": ""
+      "KR": "DADDY 문이 30초 후 열립니다"
     }
   },
   "DEFEND HARD": {
@@ -1253,11 +1253,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "DADDY 门将在5秒后打开",
+      "TW": "DADDY 門將在5秒後開啟",
       "US": "DADDY DOOR IS OPENING IN 5 SECONDS",
       "JP": "ダディ・ドアが5秒で開きます。",
-      "KR": ""
+      "KR": "DADDY 문이 5초 후 열립니다"
     }
   },
   "DADDY DOOR IS OPENING": {
@@ -1266,8 +1266,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "DADDY 门正在打开",
+      "TW": "DADDY 門正在開啟",
       "US": "DADDY DOOR IS OPENING",
       "JP": "ダディ・ドアがオープン",
       "KR": "다디 문이 열려 있습니다."
@@ -1409,8 +1409,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 3 秒后被放出来！",
+      "TW": "殭屍將在 3 秒後被放出來！",
       "US": "ZOMBIES RELEASE IN 3 SECONDS",
       "JP": "ゾンビが3秒でリリース",
       "KR": "좀비가 3초 만에 풀려나간다."
@@ -1422,8 +1422,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 2 秒后被放出来！",
+      "TW": "殭屍將在 2 秒後被放出來！",
       "US": "ZOMBIES RELEASE IN 2 SECONDS",
       "JP": "ゾンビが2秒でリリース",
       "KR": "좀비가 2초 만에 풀려나간다."
@@ -1435,8 +1435,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 1 秒后被放出来！",
+      "TW": "殭屍將在 1 秒後被放出來！",
       "US": "ZOMBIES RELEASE IN 1 SECONDS",
       "JP": "ゾンビが1秒でリリース",
       "KR": "좀비가 1초 만에 풀려나간다."
@@ -2033,8 +2033,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "导弹发射井的门将在60秒后打开",
+      "TW": "導彈發射井的門將在60秒後開啟",
       "US": "MISSILE SILO DOOR OPENS IN 60 SECONDS",
       "JP": "ミサイル・シロ・ドアが60秒で開く",
       "KR": "미사일 실로 문은 60초 만에 열립니다."
@@ -2059,8 +2059,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "导弹发射井的门将在30秒后打开",
+      "TW": "導彈發射井的門將在30秒後開啟",
       "US": "MISSILE SILO DOOR OPENS IN 30 SECONDS",
       "JP": "ミサイル・シロ・ドアが30秒で開く",
       "KR": "미사일 실로 문 30초 만에 열립니다."
@@ -2072,11 +2072,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "导弹发射井的门将在20秒后打开",
+      "TW": "導彈發射井的門將在20秒後開啟",
       "US": "MISSILE SILO DOOR OPENS IN 20 SECONDS",
       "JP": "ミサイル・シロ・ドアが20秒で開く",
-      "KR": ""
+      "KR": "미사일 격납고 문이 20초 후 열립니다"
     }
   },
   "MISSILE SILO DOOR OPENS IN 10 SECONDS": {
@@ -2127,7 +2127,7 @@
       "CN": "15秒内打开外门",
       "TW": "15秒內開啟外門",
       "US": "OUTER DOOR OPENS IN 15 SECONDS",
-      "JP": "",
+      "JP": "外側の扉が15秒後に開きます",
       "KR": "15초 안에 문이 열립니다."
     }
   },
@@ -2140,7 +2140,7 @@
       "CN": "5秒内打开外门",
       "TW": "5秒內開啟外門",
       "US": "OUTER DOOR OPENS IN 5 SECONDS",
-      "JP": "",
+      "JP": "外側の扉が5秒後に開きます",
       "KR": "5초 안에 문이 열립니다."
     }
   },
@@ -2284,7 +2284,7 @@
       "TW": "太空火箭之門開放",
       "US": "SPACE ROCKET DOOR IS OPENING",
       "JP": "宇宙ロケットドアがオープン",
-      "KR": ""
+      "KR": "우주 로켓 문이 열리고 있습니다"
     }
   },
   "GET INSIDE THE SPACE ROCKET": {
@@ -2345,8 +2345,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "第 3 关已通过！",
+      "TW": "第 3 關已通過！",
       "US": "STAGE 3 WON",
       "JP": "ステージ3 WON",
       "KR": "단계 3 WON"

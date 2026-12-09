@@ -125,7 +125,7 @@
       "CN": "第二个墙倒塌了",
       "TW": "第二個牆倒塌了",
       "US": "Second wall has collapsed",
-      "JP": "",
+      "JP": "二つ目の壁が崩れた。",
       "KR": "두 번째 벽이 무너졌다."
     }
   },
@@ -200,10 +200,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "第二部主升降机将在10秒后离开",
+      "TW": "第二部主升降機將在10秒後離開",
       "US": "Second Main Lift is leaving in 10 seconds",
-      "JP": "",
+      "JP": "二基目のメインリフトが10秒後に出発します",
       "KR": "두 번째 주요 엘리베이터는 10 초 만에 떠납니다."
     }
   },
@@ -226,8 +226,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "前往另一座岛的传送门将在20秒后开放",
+      "TW": "前往另一座島的傳送門將在20秒後開放",
       "US": "Teleport to other island available in 20 seconds",
       "JP": "",
       "KR": "다른 섬으로 전송 20초 만에 이용 가능"
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "现在可以传送到另一座岛了",
+      "TW": "現在可以傳送到另一座島了",
       "US": "Teleport to other island is now available",
-      "JP": "",
-      "KR": ""
+      "JP": "別の島へ転送できるようになりました",
+      "KR": "이제 다른 섬으로 순간이동할 수 있습니다"
     }
   },
   "Hold here for 35 seconds while the boats refuel": {

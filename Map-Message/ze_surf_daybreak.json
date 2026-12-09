@@ -83,10 +83,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 玩家将在 20 秒后传送！",
+      "TW": "AFK 玩家將在 20 秒後傳送！",
       "US": "~ Afk tele in 20sec ~",
-      "JP": "",
+      "JP": "20 秒後に AFK 転送！",
       "KR": "~ Afk 텔레 에 20sec ~"
     }
   },
@@ -100,7 +100,7 @@
       "TW": "殭屍在15秒內到來",
       "US": "~ Zombies come in 15sec ~",
       "JP": "ゾンビは15秒で来る",
-      "KR": ""
+      "KR": "좀비가 15초 후에 도착합니다!"
     }
   },
   "~ Find me ~": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 11 秒后到来！",
+      "TW": "殭屍將在 11 秒後到來！",
       "US": "~ Zombies come in 11sec ~",
       "JP": "『ゾンビが11秒で来る』",
-      "KR": ""
+      "KR": "좀비가 11초 후에 도착합니다!"
     }
   },
   "~ Last afk tele in 20 sec ~": {

@@ -57,8 +57,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在20秒后可用",
+      "TW": "傳送門將在20秒後可用",
       "US": "Teleport will be useable in 20 sec",
       "JP": "テレポートは20秒で利用可能になります。",
       "KR": "텔레포트는 20초 안에 사용할 수 있습니다."
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在30秒后可用",
+      "TW": "傳送門將在30秒後可用",
       "US": "Teleport will be useable in 30 sec",
       "JP": "テレポートは30秒で利用可能になります。",
       "KR": "텔레포트는 30초 안에 사용할 수 있습니다."
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸梯子！还有 10 秒！",
+      "TW": "殭屍梯子！還有 10 秒！",
       "US": "Zombie ladder!!! 10 sec",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビ側のはしご！あと 10 秒！",
+      "KR": "좀비 쪽 사다리! 10초!"
     }
   },
   "Playing Time Will Catch Me First": {

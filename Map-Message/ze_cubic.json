@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "25 秒后启动传送！",
+      "TW": "25 秒後啟動傳送！",
       "US": "Teleports enabling in 25 seconds",
-      "JP": "",
+      "JP": "25 秒後に転送が作動する！",
       "KR": "텔레포트는 25초 만에 가능하다."
     }
   },
@@ -44,10 +44,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门开了，分头行动！",
+      "TW": "傳送門開了，分頭行動！",
       "US": "Teleports are open, split up!",
-      "JP": "",
+      "JP": "転送ゲートが開いた。分かれて進め！",
       "KR": "텔레포트는 열려 있고, 분열되어 있습니다!"
     }
   },
@@ -73,7 +73,7 @@
       "CN": "第二次封锁将在10秒内破裂",
       "TW": "第二次封鎖將在10秒內破裂",
       "US": "Second blockade will break in 10 seconds",
-      "JP": "",
+      "JP": "二つ目の障害物が10秒後に壊れます",
       "KR": "두 번째 차단은 10 초 안에 끊어질 것입니다."
     }
   },
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "下水道通道将在 10 秒后开启！",
+      "TW": "下水道通道將在 10 秒後開啟！",
       "US": "Sewer path opens in 10 seconds!",
-      "JP": "",
-      "KR": ""
+      "JP": "下水道への道が 10 秒後に開く！",
+      "KR": "하수도 통로가 10초 후에 열립니다!"
     }
   },
   " Door will open in 25 seconds ": {

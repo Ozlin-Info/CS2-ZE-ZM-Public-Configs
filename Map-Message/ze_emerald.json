@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "箱子将在35秒后爆炸",
+      "TW": "箱子將在35秒後爆炸",
       "US": "||| Crate explodes in 35 seconds |||",
-      "JP": "",
-      "KR": ""
+      "JP": "木箱が35秒後に爆発します",
+      "KR": "상자가 35초 후 폭발합니다"
     }
   },
   "||| Gate opens in 15 seconds |||": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "生存20秒",
+      "TW": "生存20秒",
       "US": "||| Survive for 20 seconds |||",
-      "JP": "",
-      "KR": ""
+      "JP": "20秒間生き延びろ",
+      "KR": "20초 동안 살아남아!"
     }
   },
   "||| Bring the Emerald to the rescue zone |||": {

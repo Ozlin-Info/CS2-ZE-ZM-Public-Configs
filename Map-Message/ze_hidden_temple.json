@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 50 秒。",
+      "TW": "熱身還剩 50 秒。",
       "US": "### WARMUP  50 SECONDS LEFT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップは残り 50 秒。",
+      "KR": "워밍업이 50초 남았습니다."
     }
   },
   "### MAP CREATED BY NARAKA ###": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 40 秒。",
+      "TW": "熱身還剩 40 秒。",
       "US": "### WARMUP  40 SECONDS LEFT ###",
       "JP": "温暖化(40秒間)",
-      "KR": ""
+      "KR": "워밍업이 40초 남았습니다."
     }
   },
   "### WARMUP  30 SECONDS LEFT ###": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 30 秒。",
+      "TW": "熱身還剩 30 秒。",
       "US": "### WARMUP  30 SECONDS LEFT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップは残り 30 秒。",
+      "KR": "워밍업이 30초 남았습니다."
     }
   },
   "### WARMUP  20 SECONDS LEFT ###": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 20 秒。",
+      "TW": "熱身還剩 20 秒。",
       "US": "### WARMUP  20 SECONDS LEFT ###",
       "JP": "温暖化(20秒間)",
       "KR": "# # # 뜨거운 20 초 왼쪽 # # # #"
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 10 秒。",
+      "TW": "熱身還剩 10 秒。",
       "US": "### WARMUP  10 SECONDS LEFT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップは残り 10 秒。",
+      "KR": "워밍업이 10초 남았습니다."
     }
   },
   "### WARMUP OVER  RESTARTING ROUND ###": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身结束，回合即将重启。",
+      "TW": "熱身結束，回合即將重啟。",
       "US": "### WARMUP OVER  RESTARTING ROUND ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップ終了。ラウンドを再開します。",
+      "KR": "워밍업 종료. 라운드를 다시 시작합니다."
     }
   },
   "### GATES OPEN IN 30 SECONDS ###": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "守到大门关闭",
+      "TW": "守到大門關閉",
       "US": "### DEFEND UNTIL GATES CLOSED ###",
-      "JP": "",
-      "KR": ""
+      "JP": "門が閉まるまで守れ",
+      "KR": "문이 닫힐 때까지 방어해!"
     }
   },
   "### HOLD THIS AREA FOR 30 SECONDS ###": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 50 秒。",
+      "TW": "熱身還剩 50 秒。",
       "US": "### WARMUP - 50 SECONDS LEFT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップは残り 50 秒。",
+      "KR": "워밍업이 50초 남았습니다."
     }
   },
   "### WARMUP - 40 SECONDS LEFT ###": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 40 秒。",
+      "TW": "熱身還剩 40 秒。",
       "US": "### WARMUP - 40 SECONDS LEFT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップは残り 40 秒。",
+      "KR": "워밍업이 40초 남았습니다."
     }
   },
   "### WARMUP - 30 SECONDS LEFT ###": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 30 秒。",
+      "TW": "熱身還剩 30 秒。",
       "US": "### WARMUP - 30 SECONDS LEFT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップは残り 30 秒。",
+      "KR": "워밍업이 30초 남았습니다."
     }
   },
   "### WARMUP - 20 SECONDS LEFT ###": {
@@ -226,10 +226,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 20 秒。",
+      "TW": "熱身還剩 20 秒。",
       "US": "### WARMUP - 20 SECONDS LEFT ###",
-      "JP": "",
+      "JP": "ウォームアップは残り 20 秒。",
       "KR": "# # # 뜨거운 - 20 초 왼쪽 # # # #"
     }
   },
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身还剩 10 秒。",
+      "TW": "熱身還剩 10 秒。",
       "US": "### WARMUP - 10 SECONDS LEFT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップは残り 10 秒。",
+      "KR": "워밍업이 10초 남았습니다."
     }
   },
   "### WARMUP OVER - RESTARTING ROUND ###": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身结束，回合即将重启。",
+      "TW": "熱身結束，回合即將重啟。",
       "US": "### WARMUP OVER - RESTARTING ROUND ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ウォームアップ終了。ラウンドを再開します。",
+      "KR": "워밍업 종료. 라운드를 다시 시작합니다."
     }
   }
 }

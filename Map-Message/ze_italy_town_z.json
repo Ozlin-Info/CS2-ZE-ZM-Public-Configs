@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "门正在打开",
+      "TW": "門正在開啟",
       "US": "+++ The door is opening +++",
       "JP": "+++ ドアが開いている +++",
       "KR": "+ + + 문이 열려 있습니다 + + + +"
@@ -109,10 +109,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "门正在打开……撤退！",
+      "TW": "門正在開啟……撤退！",
       "US": "+++ The door is opening... RETREAT!!! +++",
-      "JP": "",
+      "JP": "扉が開き始めた……撤退しろ！",
       "KR": "+ + + 문이 열리고 있습니다... RETREAT!!! + + +"
     }
   },
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "双扇门将在 10 秒后打开！",
+      "TW": "雙扇門將在 10 秒後打開！",
       "US": "+++ Double doors open in 10 seconds +++",
-      "JP": "",
-      "KR": ""
+      "JP": "10 秒後に両開き扉が開く！",
+      "KR": "10초 후 양문이(가) 열립니다!"
     }
   },
   "+++ Double doors are opening!!! +++": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "双扇门正在打开！",
+      "TW": "雙扇門正在開啟！",
       "US": "+++ Double doors are opening!!! +++",
-      "JP": "",
-      "KR": ""
+      "JP": "両開きの扉が開き始めた！",
+      "KR": "양쪽 문이 열리고 있다!"
     }
   },
   "+++ Keep the zombies out while the doors close +++": {
@@ -151,8 +151,8 @@
       "CN": "+++ 保持僵尸在门关闭时 +++",
       "TW": "+++ 保持殭屍在門關閉時 +++",
       "US": "+++ Keep the zombies out while the doors close +++",
-      "JP": "",
-      "KR": ""
+      "JP": "扉が閉まるまでゾンビを入れるな！",
+      "KR": "문이 닫힐 때까지 좀비를 막으세요!"
     }
   },
   "+++ Second double doors open in 15 seconds +++": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "第二道双扇门将在15秒后打开",
+      "TW": "第二道雙扇門將在15秒後開啟",
       "US": "+++ Second double doors open in 15 seconds +++",
-      "JP": "",
-      "KR": ""
+      "JP": "二つ目の両開き扉が15秒後に開きます",
+      "KR": "두 번째 양쪽 문이 15초 후 열립니다"
     }
   },
   "++ Nuke launched. Impact in 30 seconds ++": {

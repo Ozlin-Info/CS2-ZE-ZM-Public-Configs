@@ -83,10 +83,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "5 秒后传送门外的所有玩家。",
+      "TW": "5 秒後傳送門外的所有玩家。",
       "US": "Teleport all players outside the door in 5seconds",
-      "JP": "",
+      "JP": "5 秒後、扉の外にいる全員を転送する。",
       "KR": "모든 플레이어를 5초 안에 문 밖으로 전송합니다."
     }
   },
@@ -122,8 +122,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 正在靠近！",
+      "TW": "Boss 正在靠近！",
       "US": "Boss approaching",
       "JP": "ボスが近づく",
       "KR": "보스가 가까이 다가오는"
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 已被击败，撤退！",
+      "TW": "Boss 已被擊敗，撤退！",
       "US": "Boss is dead,Fall Back!!!",
-      "JP": "",
-      "KR": ""
+      "JP": "ボスを撃破した！後退しろ！",
+      "KR": "보스를 쓰러뜨렸습니다! 후퇴하세요!"
     }
   },
   "Hold For 25seconds,Teleport all players not in the glowing range in 5seconds": {

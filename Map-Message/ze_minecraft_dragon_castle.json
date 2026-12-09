@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "治疗枪：冷却 50 秒。",
+      "TW": "治療槍：冷卻 50 秒。",
       "US": "HEAL GUN - 50 sec cooldown",
       "JP": "ヘール・ガン - 50 秒の冷蔵庫",
       "KR": "건강한 가운 - 50 초 냉동"
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 2 栋房屋在燃烧。",
+      "TW": "還有 2 棟房屋在燃燒。",
       "US": "2 houses continue to burn.",
       "JP": "2軒の家が燃え続けている。",
-      "KR": ""
+      "KR": "집 2채가 계속 불타고 있습니다."
     }
   },
   "1 houses continue to burn.": {
@@ -187,8 +187,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 1 栋房屋在燃烧。",
+      "TW": "還有 1 棟房屋在燃燒。",
       "US": "1 houses continue to burn.",
       "JP": "1軒の家が燃え続けている。",
       "KR": "1개의 집이 계속 불타고 있다."
@@ -217,7 +217,7 @@
       "TW": "開門5 SEC!回來吧!",
       "US": "Door Open 5 SEC! go back!",
       "JP": "ドアオープン5セック!戻ってくる!",
-      "KR": ""
+      "KR": "문이 5초 후 열립니다! 돌아가세요!"
     }
   },
   "Door Open ! RUN!": {
@@ -373,7 +373,7 @@
       "TW": "最後一門關閉5秒!",
       "US": "FINAL DOOR CLOSING 5 SEC!",
       "JP": "最後のドアは5セックを閉じる!",
-      "KR": ""
+      "KR": "마지막 문이 5초 후 닫힙니다!"
     }
   },
   "FINAL DOOR CLOSING": {
@@ -616,8 +616,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸的捷径已开启！",
+      "TW": "殭屍的捷徑已開啟！",
       "US": "Zombie short way open !",
       "JP": "ゾンビの短い道が開かれる!",
       "KR": "좀비 짧은 길을 열어!"
@@ -733,11 +733,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 5 栋房屋在燃烧。",
+      "TW": "還有 5 棟房屋在燃燒。",
       "US": "5 houses continue to burn.",
       "JP": "5 家が燃え続けている。",
-      "KR": ""
+      "KR": "집 5채가 계속 불타고 있습니다."
     }
   },
   "4 houses continue to burn.": {
@@ -746,8 +746,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 4 栋房屋在燃烧。",
+      "TW": "還有 4 棟房屋在燃燒。",
       "US": "4 houses continue to burn.",
       "JP": "4軒の家が燃え続けている。",
       "KR": "4개의 집이 계속 불타고 있다."
@@ -759,8 +759,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 3 栋房屋在燃烧。",
+      "TW": "還有 3 棟房屋在燃燒。",
       "US": "3 houses continue to burn.",
       "JP": "3軒の家が燃え続けている。",
       "KR": "3개의 집이 계속 불타고 있다."
@@ -772,11 +772,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 区域的门将在 30 秒后打开！",
+      "TW": "Boss 區域的門將在 30 秒後打開！",
       "US": "THE BOSS DOOR WILL OPEN IN 30 SECONDS!",
       "JP": "ボスドアは30秒で開きます!",
-      "KR": ""
+      "KR": "보스 방 문이 30초 후 열립니다!"
     }
   },
   "Last 5 sec ! READY !": {
@@ -798,11 +798,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 区域的门开了，快走！",
+      "TW": "Boss 區域的門開了，快走！",
       "US": "BOSS DOOR OPEN! GO!",
       "JP": "ボスドアオープン!",
-      "KR": ""
+      "KR": "보스 방 문이 열렸습니다! 이동하세요!"
     }
   },
   "BOSS DOOR CLOSING 10 SEC!": {
@@ -811,11 +811,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 区域的门将在 10 秒后关闭！",
+      "TW": "Boss 區域的門將在 10 秒後關閉！",
       "US": "BOSS DOOR CLOSING 10 SEC!",
       "JP": "ボス・ドア 閉鎖 10 SEC!",
-      "KR": ""
+      "KR": "보스 방 문이 10초 후 닫힙니다!"
     }
   },
   "BOSS DOOR CLOSED!": {
@@ -824,11 +824,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 区域的门关了！",
+      "TW": "Boss 區域的門關了！",
       "US": "BOSS DOOR CLOSED!",
       "JP": "ボスドア閉鎖!",
-      "KR": ""
+      "KR": "보스 방 문이 닫혔습니다!"
     }
   },
   "###  GHOST BOSS ###": {
@@ -840,8 +840,8 @@
       "CN": "主持人:GHOST BOSS",
       "TW": "主持人:GHOST BOSS",
       "US": "###  GHOST BOSS ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ゴーストボス",
+      "KR": "유령 보스"
     }
   },
   "###  LASER ACTIVATED ###": {
@@ -928,11 +928,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸门正在打开！",
+      "TW": "殭屍門正在打開！",
       "US": "ZOMBIE DOOR OPENING !",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビ側の扉が開き始めた！",
+      "KR": "좀비 쪽 문이 열리고 있습니다!"
     }
   },
   "BOSS OVER !!": {
@@ -971,7 +971,7 @@
       "TW": "最後一門關閉10秒!!!",
       "US": "FINAL DOOR CLOSING 10 SEC!!",
       "JP": "最後のドアは10セックを閉じる!!",
-      "KR": ""
+      "KR": "마지막 문이 10초 후 닫힙니다!"
     }
   },
   " HUMAN WIN ": {
@@ -1006,8 +1006,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "水桶 1 已被捡起！",
+      "TW": "水桶 1 已被撿起！",
       "US": "Bucket 1 pickup",
       "JP": "パッケージ 1 パッケージ",
       "KR": "팩트 1 픽업"
@@ -1162,8 +1162,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在 20 秒后开启！",
+      "TW": "傳送門將在 20 秒後開啟！",
       "US": "The teleport will open in 20 seconds.",
       "JP": "テレポートは20秒で開きます。",
       "KR": "텔레포트는 20초 안에 열립니다."
@@ -1188,8 +1188,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门开启，快走！",
+      "TW": "傳送門開啟，快走！",
       "US": "Teleport Open! GO !",
       "JP": "オープンテレポート!",
       "KR": "텔레포트 오픈!"
@@ -1240,8 +1240,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 区域的传送将在 25 秒后开启！",
+      "TW": "Boss 區域的傳送將在 25 秒後開啟！",
       "US": "Boss teleportation will open in 25 seconds.",
       "JP": "ボス・テレポートは25秒で開きます。",
       "KR": "보스 텔레포트는 25초 안에 열립니다."
@@ -1383,8 +1383,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在 25 秒后开启！",
+      "TW": "傳送門將在 25 秒後開啟！",
       "US": "The teleport will open in 25 seconds.",
       "JP": "テレポートは25秒で開きます。",
       "KR": "텔레포트는 25초 안에 열립니다."
@@ -1396,8 +1396,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸的捷径已开启！",
+      "TW": "殭屍的捷徑已開啟！",
       "US": "Zombie short way open.",
       "JP": "ゾンビは短い道を開く。",
       "KR": "좀비는 짧은 길을 열었다."
@@ -1422,10 +1422,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 区域的传送已开启，快走！",
+      "TW": "Boss 區域的傳送已開啟，快走！",
       "US": "BOSS teleportation is Open! GO!",
-      "JP": "",
+      "JP": "ボスエリアへの転送が開いた！進め！",
       "KR": "BOSS 텔레포트가 열려 있습니다! GO!"
     }
   },
@@ -1461,11 +1461,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸门将在 5 秒后打开！",
+      "TW": "殭屍門將在 5 秒後打開！",
       "US": "ZOMBIE DOOR OPEN 5 SEC!",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビ側の扉が 5 秒後に開く！",
+      "KR": "좀비 쪽 문이 5초 후 열립니다!"
     }
   },
   " 3 ": {
@@ -1517,7 +1517,7 @@
       "TW": "ZM 門開放",
       "US": "ZM DOOR OPEN",
       "JP": "ドアオープン",
-      "KR": ""
+      "KR": "ZM 쪽 문이 열렸습니다!"
     }
   },
   " ZM DOOR CLOSED ": {
@@ -1552,10 +1552,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门开启！",
+      "TW": "傳送門開啟！",
       "US": "Teleport Open!",
-      "JP": "",
+      "JP": "転送ゲートが開いた！",
       "KR": "텔레포트 오픈!"
     }
   },
@@ -1647,7 +1647,7 @@
       "TW": "爆炸了,跑了。",
       "US": "Tnt exploded. RUN RUN.",
       "JP": "爆発、走り回る。",
-      "KR": ""
+      "KR": "TNT가 터졌습니다! 달리세요!"
     }
   },
   "The doors will open in 30 seconds.": {
@@ -1695,8 +1695,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "通往 Boss 的桥将在 25 秒后开放！",
+      "TW": "通往 Boss 的橋將在 25 秒後開放！",
       "US": "The boss bridge will open in 25 seconds.",
       "JP": "ボス・ブリッジは25秒で開きます。",
       "KR": "25초 안에 보스 브릿지가 열릴 예정입니다."
@@ -1799,10 +1799,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在 20 秒后开启！",
+      "TW": "傳送門將在 20 秒後開啟！",
       "US": "The teleport will open in 20 seconds!",
-      "JP": "",
+      "JP": "転送ゲートは 20 秒後に開く！",
       "KR": "텔레포트는 20초 안에 열립니다!"
     }
   },
@@ -1825,8 +1825,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门开启，快跑！",
+      "TW": "傳送門開啟，快跑！",
       "US": "The teleport OPEN! RUN !",
       "JP": "テレポートオープン!走る!",
       "KR": "텔레포트는 열려있다!"
@@ -1877,10 +1877,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "镐 1 已被捡起！",
+      "TW": "鎬 1 已被撿起！",
       "US": "pickaxe 1 pickup",
-      "JP": "",
+      "JP": "つるはし 1 が拾われた！",
       "KR": "픽업 1 픽업"
     }
   },
@@ -1907,7 +1907,7 @@
       "TW": "皮卡克斯2 pickup",
       "US": "pickaxe 2 pickup",
       "JP": "ピカクス2ピカクス",
-      "KR": ""
+      "KR": "곡괭이 2번을 획득했습니다!"
     }
   },
   "Road 2, all the stones are broken. Get back!": {
@@ -2050,7 +2050,7 @@
       "TW": "最後5秒! 回覆!!",
       "US": "Last 5 sec ! reday!!",
       "JP": "最後の5日目! レイアウト!!",
-      "KR": ""
+      "KR": "마지막 5초, 준비하세요!"
     }
   },
   "Barrier Break ! GO BOSS AREA !": {
@@ -2059,8 +2059,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "屏障破了，前往 Boss 区域！",
+      "TW": "屏障破了，前往 Boss 區域！",
       "US": "Barrier Break ! GO BOSS AREA !",
       "JP": "ブレイク・ブレイク!ボス・エリアへ!",
       "KR": "바리어 브레이크!Go boss area!"
@@ -2072,11 +2072,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "通往 Boss 的道路将在 10 秒后断裂！",
+      "TW": "通往 Boss 的道路將在 10 秒後斷裂！",
       "US": "THE BOSS PATH WILL BE BROKEN IN 10 SEC!",
       "JP": "ボスパスは10セクションで破壊される!",
-      "KR": ""
+      "KR": "보스로 가는 길이 10초 후 무너집니다!"
     }
   },
   " DRAGON BOSS ": {
@@ -2085,8 +2085,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "巨龙 Boss",
+      "TW": "巨龍 Boss",
       "US": "DRAGON BOSS",
       "JP": "ドラゴンボス",
       "KR": "드래곤 보스"
@@ -2111,10 +2111,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "NPC 发动攻击！",
+      "TW": "NPC 發動攻擊！",
       "US": "NPC ATTACK!",
-      "JP": "",
+      "JP": "NPC が攻撃してくる！",
       "KR": "NPC 공격!"
     }
   },
@@ -2189,8 +2189,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "火把 1 已被捡起！",
+      "TW": "火把 1 已被撿起！",
       "US": "Torch 1 pickup",
       "JP": "トーク 1 ピカップ",
       "KR": "픽업 1 픽업"

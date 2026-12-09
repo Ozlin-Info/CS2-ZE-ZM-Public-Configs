@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在 10 秒后开启。",
+      "TW": "傳送門將在 10 秒後開啟。",
       "US": "After 10 seconds, the teleport will open.",
       "JP": "10秒後、テレポートが開きます。",
       "KR": "10초 후에는 텔레포트가 열립니다."
@@ -83,10 +83,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送系统正在恢复。",
+      "TW": "傳送系統正在恢復。",
       "US": "THE TELEPORT SYSTEM IS BEING REINTRODUCED.",
-      "JP": "",
+      "JP": "転送システムを復旧中。",
       "KR": "텔레포트 시스템이 다시 입력되고 있습니다."
     }
   },

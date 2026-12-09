@@ -447,10 +447,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
       "US": "Zombie tp at 10 seconds",
-      "JP": "",
+      "JP": "10 秒後にゾンビが転送される！",
       "KR": "10초 만에 좀비 tp"
     }
   },
@@ -567,8 +567,8 @@
       "CN": "走上楼梯右边",
       "TW": "走上樓梯右邊",
       "US": "Now go up the ladder on the right",
-      "JP": "",
-      "KR": ""
+      "JP": "右側のはしごを登れ。",
+      "KR": "이제 오른쪽 사다리로 올라가세요."
     }
   },
   "Now you need to break two holders, they are marked in blue": {

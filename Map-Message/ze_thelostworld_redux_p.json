@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 玩家将在 20 秒后传送！",
+      "TW": "AFK 玩家將在 20 秒後傳送！",
       "US": "AFK TELE 20 SECONDS",
-      "JP": "",
-      "KR": ""
+      "JP": "20 秒後に AFK 転送！",
+      "KR": "20초 후 AFK 플레이어가 순간이동합니다!"
     }
   },
   "AFK TELE 10 SECONDS": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 玩家将在 10 秒后传送！",
+      "TW": "AFK 玩家將在 10 秒後傳送！",
       "US": "AFK TELE 10 SECONDS",
-      "JP": "",
-      "KR": ""
+      "JP": "10 秒後に AFK 転送！",
+      "KR": "10초 후 AFK 플레이어가 순간이동합니다!"
     }
   }
 }

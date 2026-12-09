@@ -31,8 +31,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在20秒后启动",
+      "TW": "傳送門將在20秒後啟動",
       "US": "Activating teleport in 20 seconds",
       "JP": "20秒でテレポートを起動する",
       "KR": "20초 만에 텔레포트를 활성화"
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门已启动",
+      "TW": "傳送門已啟動",
       "US": "Teleport activated",
       "JP": "",
       "KR": "텔레포트 활동"

@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸会陆续出现，撑到传送为止！你们会被传到 9 张地图中的 1 张。",
+      "TW": "殭屍會陸續出現，撐到傳送為止！你們會被傳到 9 張地圖中的 1 張。",
       "US": "Hold off as the zombies spawn until you're teleport to 1 of the 9 maps!",
       "JP": "ゾンビがスパイするように、9つの地図の1つにテレポートされるまで止めましょう!",
-      "KR": ""
+      "KR": "좀비가 나타나면 버텨! 9개 맵 중 1곳으로 순간이동할 거야!"
     }
   },
   "Teleporting in 20secs!": {
@@ -122,8 +122,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "关卡：僵尸死亡跑酷",
+      "TW": "關卡：殭屍死亡跑酷",
       "US": "LEVEL  ZOMBIE DEATHRUN",
       "JP": "レベル ゾンビ デアトルーン",
       "KR": "레벨 좀비 죽음"
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸们，想办法困住 CT！",
+      "TW": "殭屍們，想辦法困住 CT！",
       "US": "Zombies try to trap the CTs!",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビ側はCTを閉じ込めろ！",
+      "KR": "좀비 팀은 CT를 가둬라!"
     }
   },
   "CTs have 120secs to escape as the temple's curse spreads! ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "神庙的诅咒正在蔓延，CT 有 120 秒逃出去！",
+      "TW": "神廟的詛咒正在蔓延，CT 有 120 秒逃出去！",
       "US": "CTs have 120secs to escape as the temple's curse spreads!",
       "JP": "CTsは、寺院の呪いが広がるにつれて逃げるために120秒を持っています!",
-      "KR": ""
+      "KR": "사원의 저주가 퍼지고 있다. CT는 120초 안에 탈출해야 해!"
     }
   },
   "The curse has reached spawn! ": {
@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "诅咒已蔓延到出生点！",
+      "TW": "詛咒已蔓延到出生點！",
       "US": "The curse has reached spawn!",
       "JP": "呪いがスパイに到達した!",
       "KR": "저주가  ⁇ 에 이르렀다!"
@@ -204,7 +204,7 @@
       "TW": "殭屍將在10秒內到達!",
       "US": "Zombie will arrive in 10secs!",
       "JP": "ゾンビは10秒で到着!",
-      "KR": ""
+      "KR": "좀비가 10초 후에 도착합니다!"
     }
   },
   "Split up on each side or group up on one! Just keep the zombies back until the valves on both sides are unlocked! ": {
@@ -252,8 +252,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "要是有一边守不住了，就往那边扔手雷，把阀门炸掉！",
+      "TW": "要是有一邊守不住了，就往那邊丟手榴彈，把閥門炸掉！",
       "US": "If one side overrun start chucking nades over to break the valve!",
       "JP": "片側が乗り越えれば、バルバルを壊すためにナードを切るようになります!",
       "KR": "만약 한쪽이 지나가면 밸브를 깨뜨리기 위해 꼬리를 흔들기 시작한다!"
@@ -551,10 +551,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "正在传送到下一张地图！",
+      "TW": "正在傳送到下一張地圖！",
       "US": "Teleporting to next map!",
-      "JP": "",
+      "JP": "次のマップに転送中！",
       "KR": "다음 지도로 전송!"
     }
   },
@@ -590,8 +590,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "断电了。开枪打门！",
+      "TW": "斷電了。開槍打門！",
       "US": "Power lost. Shoot the doors!",
       "JP": "パワーを失い、ドアを撃つ!",
       "KR": "힘을 잃어버린다 - 문을 쏘라!"
@@ -658,7 +658,7 @@
       "CN": "啊啊啊啊啊啊!",
       "TW": "啊啊啊啊啊啊!",
       "US": "OH SH!!",
-      "JP": "",
+      "JP": "や、やばい！！",
       "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
     }
   },
@@ -772,10 +772,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "正在传送到最后一张地图！",
+      "TW": "正在傳送到最後一張地圖！",
       "US": "Teleporting to FINAL MAP!",
-      "JP": "",
+      "JP": "最後のマップに転送中！",
       "KR": "최종 지도로 전송!"
     }
   },
@@ -824,11 +824,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "最终 Boss 要来了！",
+      "TW": "最終 Boss 要來了！",
       "US": "FINAL BOSS INCOMING!",
-      "JP": "",
-      "KR": ""
+      "JP": "ラスボスが来るぞ！",
+      "KR": "최종 보스가 온다!"
     }
   },
   "ZOMBIE is about to collapse! GET OFF!": {
@@ -837,8 +837,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸快倒了！快从上面下来！",
+      "TW": "殭屍快倒了！快從上面下來！",
       "US": "ZOMBIE is about to collapse! GET OFF!",
       "JP": "ゾンビが崩壊する! 消え去る!",
       "KR": "좀비가 붕괴될 예정입니다! 멈추세요!"
@@ -902,8 +902,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 被削弱了，但 60 秒后会恢复，并发动最后一击！",
+      "TW": "Boss 被削弱了，但 60 秒後會恢復，並發動最後一擊！",
       "US": "The Boss has been weakened But it will recover in 60secs and use its final attack!",
       "JP": "ボスは弱体化したが、60秒で回復し、最終攻撃を利用する!",
       "KR": "보스는 약해졌지만 60초 안에 회복하고 최종 공격을 이용할 것입니다!"
@@ -915,11 +915,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "CT 必须跳下去启动开关！",
+      "TW": "CT 必須跳下去啟動開關！",
       "US": "CT's will have to jump off and activate the switches!",
-      "JP": "",
-      "KR": ""
+      "JP": "CTは飛び降りてスイッチを入れろ！",
+      "KR": "CT는 뛰어내려 스위치를 켜야 해!"
     }
   },
   "Turn on all 4 to FINISH IT OFF and activate the Orb Teleport!": {
@@ -928,11 +928,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "打开全部 4 个开关，解决它并启动宝珠传送！",
+      "TW": "打開全部 4 個開關，解決它並啟動寶珠傳送！",
       "US": "Turn on all 4 to FINISH IT OFF and activate the Orb Teleport!",
-      "JP": "",
-      "KR": ""
+      "JP": "4つ全部オンにして、とどめを刺せ！ オーブ転送も起動するぞ！",
+      "KR": "스위치 4개를 모두 켜서 끝장을 내고 보주 순간이동을 작동시켜!"
     }
   },
   "Switch 1 Unlocked!": {
@@ -967,8 +967,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快点！！！",
+      "TW": "快點！！！",
       "US": "HURRY UP!!!",
       "JP": "ハンターアップ!!!",
       "KR": "고급스러워 하세요!!"
@@ -1048,7 +1048,7 @@
       "CN": "快点下!僵尸在15秒内破裂!",
       "TW": "快點下!殭屍在15秒內破裂!",
       "US": "Hurry under! Zombie block planks breaking in 15secs!",
-      "JP": "",
+      "JP": "急いで下へ！ ゾンビをせき止めている板が15秒後に壊れる！",
       "KR": "좀비 블록 플래크가 15초 안에 붕괴!"
     }
   },
@@ -1061,7 +1061,7 @@
       "CN": "只好! 就好! 就好! 就好!",
       "TW": "只好! 就好! 就好! 就好!",
       "US": "Couch Only! Take the alleyway!",
-      "JP": "",
+      "JP": "ソファ限定！ 路地を進め！",
       "KR": "오직 침대만 챙겨주세요!"
     }
   },
@@ -1240,11 +1240,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "关卡：僵尸死亡跑酷",
+      "TW": "關卡：殭屍死亡跑酷",
       "US": "LEVEL -- ZOMBIE DEATHRUN",
       "JP": "レベル - ゾンビ・デアトルーン",
-      "KR": ""
+      "KR": "스테이지: 좀비 데스런"
     }
   },
   "LEVEL -- INTERSTELLAR ESCAPE 9": {

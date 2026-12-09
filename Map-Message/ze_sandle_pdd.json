@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸正在传送",
+      "TW": "殭屍正在傳送",
       "US": "ZOMBIES TELEPORTING",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビを転送中",
+      "KR": "좀비 순간이동 중"
     }
   },
   "DEFEND FOR 50 SECONDS": {
@@ -970,7 +970,7 @@
       "CN": "哦不",
       "TW": "哦不",
       "US": "OH NO",
-      "JP": "",
+      "JP": "しまった！",
       "KR": "아니오 아니오"
     }
   },

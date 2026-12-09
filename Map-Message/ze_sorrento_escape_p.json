@@ -22,7 +22,7 @@
       "TW": "+ 門 1 將在 60 秒內開啟 +",
       "US": "++ GATE 1 WILL OPEN IN 60 SECONDS ++",
       "JP": "ゲート1は60秒で開きます。",
-      "KR": ""
+      "KR": "1번 문이 60초 후 열립니다"
     }
   },
   "++ GATE 1 WILL OPEN IN 45 SECONDS ++": {
@@ -48,7 +48,7 @@
       "TW": "+ 門 1 將在 30 秒內開啟 +",
       "US": "++ GATE 1 WILL OPEN IN 30 SECONDS ++",
       "JP": "ゲート1は30秒で開きます。",
-      "KR": ""
+      "KR": "1번 문이 30초 후 열립니다"
     }
   },
   "++ GATE 1 WILL OPEN IN 15 SECONDS ++": {
@@ -61,7 +61,7 @@
       "TW": "+ 1 門將在 15 秒內開啟 +",
       "US": "++ GATE 1 WILL OPEN IN 15 SECONDS ++",
       "JP": "+ 1 ゲートは 15 秒で開きます +",
-      "KR": ""
+      "KR": "1번 문이 15초 후 열립니다"
     }
   },
   "++ GATE 1 WILL OPEN IN 10 SECONDS ++": {
@@ -113,7 +113,7 @@
       "TW": "+ 門2將在10秒內開啟 +",
       "US": "++ GATE 2 WILL OPEN IN 10 SECONDS ++",
       "JP": "ゲート2は10秒で開きます。",
-      "KR": ""
+      "KR": "2번 문이 10초 후 열립니다"
     }
   },
   "++ GATE 2 WILL OPEN IN 5 SECONDS ++": {
@@ -139,7 +139,7 @@
       "TW": "+ 門2 現在開放了!!! +",
       "US": "++ GATE 2 IS NOW OPEN!! ++",
       "JP": "+ ゲート2は今すぐオープン!! +",
-      "KR": ""
+      "KR": "2번 문이 열렸습니다!"
     }
   },
   "++ BOATS ARE LEAVING IN 30 SECONDS ++": {

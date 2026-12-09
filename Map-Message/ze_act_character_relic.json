@@ -31,8 +31,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送将在 50 秒后开放！",
+      "TW": "AFK 傳送將在 50 秒後開放！",
       "US": "[Map] AFK teleport open in 50 seconds",
       "JP": "AFK テレポートが50秒でオープン",
       "KR": "[지도] AFK 텔레포트 50초 만에 열립니다."
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸传送门将在40秒后开启",
+      "TW": "殭屍傳送門將在40秒後開啟",
       "US": "[Map] Zombie teleport open in 40 seconds",
       "JP": "ゾンビテレポートが40秒でオープン",
-      "KR": ""
+      "KR": "좀비 순간이동 포털이 40초 후 열립니다"
     }
   },
   "[Map] Human teleport open in 10 seconds": {
@@ -57,8 +57,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "人类传送门将在10秒后开启",
+      "TW": "人類傳送門將在10秒後開啟",
       "US": "[Map] Human teleport open in 10 seconds",
       "JP": "【地図】人間のテレポートが10秒で開く",
       "KR": "[지도] 인간 텔레포트 10초 만에 열립니다"
@@ -499,8 +499,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送将在 15 秒后开放！",
+      "TW": "AFK 傳送將在 15 秒後開放！",
       "US": "[Map] AFK teleport open in 15 seconds",
       "JP": "[マップ] AFK テレポート 15 秒でオープン",
       "KR": "[지도] AFK 텔레포트 15초 만에 열립니다."
