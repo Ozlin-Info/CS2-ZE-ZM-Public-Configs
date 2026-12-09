@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "储藏室门将在 20 秒后打开！",
+      "TW": "儲藏室門將在 20 秒後打開！",
       "US": "||| STORAGE door opens in 20 seconds |||",
-      "JP": "",
-      "KR": ""
+      "JP": "20 秒後に倉庫の扉が開く！",
+      "KR": "20초 후 창고 문이(가) 열립니다!"
     }
   },
   "||| STORAGE door opens in 5 seconds |||": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "储藏室门将在 5 秒后打开！",
+      "TW": "儲藏室門將在 5 秒後打開！",
       "US": "||| STORAGE door opens in 5 seconds |||",
-      "JP": "",
-      "KR": ""
+      "JP": "5 秒後に倉庫の扉が開く！",
+      "KR": "5초 후 창고 문이(가) 열립니다!"
     }
   },
   "||| Door opens in 5 seconds |||": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "防爆门将在 20 秒后打开！",
+      "TW": "防爆門將在 20 秒後打開！",
       "US": "||| Blastdoor opens in 20 seconds |||",
-      "JP": "",
-      "KR": ""
+      "JP": "20 秒後に防爆扉が開く！",
+      "KR": "20초 후 방폭문이(가) 열립니다!"
     }
   },
   "||| Blastdoor opens in 40 seconds |||": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "防爆门将在 40 秒后打开！",
+      "TW": "防爆門將在 40 秒後打開！",
       "US": "||| Blastdoor opens in 40 seconds |||",
-      "JP": "",
-      "KR": ""
+      "JP": "40 秒後に防爆扉が開く！",
+      "KR": "40초 후 방폭문이(가) 열립니다!"
     }
   },
   "||| Fencedoor opens in 10 seconds |||": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "防爆门将在 10 秒后打开！",
+      "TW": "防爆門將在 10 秒後打開！",
       "US": "||| Blastdoor opens in 10 seconds |||",
-      "JP": "",
-      "KR": ""
+      "JP": "10 秒後に防爆扉が開く！",
+      "KR": "10초 후 방폭문이(가) 열립니다!"
     }
   },
   "||| Fencegate opens in 20 seconds |||": {

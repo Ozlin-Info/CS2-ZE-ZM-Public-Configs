@@ -31,8 +31,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送将在 50 秒后开放！",
+      "TW": "AFK 傳送將在 50 秒後開放！",
       "US": "[Map] AFK teleport open in 50 seconds",
       "JP": "AFK テレポートが50秒でオープン",
       "KR": "[지도] AFK 텔레포트 50초 만에 열립니다."
@@ -499,8 +499,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送将在 15 秒后开放！",
+      "TW": "AFK 傳送將在 15 秒後開放！",
       "US": "[Map] AFK teleport open in 15 seconds",
       "JP": "[マップ] AFK テレポート 15 秒でオープン",
       "KR": "[지도] AFK 텔레포트 15초 만에 열립니다."

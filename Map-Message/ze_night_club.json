@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 守住左右两边的房间。 | 3",
+      "TW": "3 | 守住左右兩邊的房間。 | 3",
       "US": "3  Defend the Right and Left rooms.  3",
-      "JP": "",
-      "KR": ""
+      "JP": "3 | 左右両方の部屋を守れ。 | 3",
+      "KR": "3 | 왼쪽과 오른쪽 방을 모두 지키세요. | 3"
     }
   },
   "3  Last 10 Seconds...  3": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 僵尸已传送到夜店！ | 3",
+      "TW": "3 | 殭屍已傳送到夜店！ | 3",
       "US": "3  Zombies Teleported in Night Club!  3",
-      "JP": "",
-      "KR": ""
+      "JP": "3 | ゾンビがナイトクラブに転送された！ | 3",
+      "KR": "3 | 좀비가 나이트클럽으로 순간이동했습니다! | 3"
     }
   },
   "3  Enter the room with the HARDWIRED Logo.  3": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 进入有 HARDWIRED 标志的房间。 | 3",
+      "TW": "3 | 進入有 HARDWIRED 標誌的房間。 | 3",
       "US": "3  Enter the room with the HARDWIRED Logo.  3",
       "JP": "3 ハードウェアロゴで部屋に入る 3",
-      "KR": ""
+      "KR": "3 | HARDWIRED 로고가 있는 방으로 들어가세요. | 3"
     }
   },
   "3  30 Seconds Defend For (2 Door)  3": {
@@ -122,8 +122,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 守住这 2 扇门，持续 30 秒！ | 3",
+      "TW": "3 | 守住這 2 扇門，持續 30 秒！ | 3",
       "US": "3  30 Seconds Defend For (2 Door)  3",
       "JP": "3 30 Seconds Defend For (2 ドア) 3",
       "KR": "3 30 초 방어 (2 문) 3"
@@ -135,10 +135,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 僵尸已传送到 HARDWIRED 房间！ | 3",
+      "TW": "3 | 殭屍已傳送到 HARDWIRED 房間！ | 3",
       "US": "3  Zombies Teleported in Hardwired Room!  3",
-      "JP": "",
+      "JP": "3 | ゾンビが HARDWIRED の部屋に転送された！ | 3",
       "KR": "3 개의 좀비가 하드웨어 방에 전송되었습니다! 3"
     }
   },
@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 人类已传送！ | 3",
+      "TW": "3 | 人類已傳送！ | 3",
       "US": "3  Humans Teleported  3",
       "JP": "3 人類 テレポート 3",
       "KR": "3 인류 전송 3"
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 僵尸已传送到绿色房间！ | 3",
+      "TW": "3 | 殭屍已傳送到綠色房間！ | 3",
       "US": "3  Zombies Teleported in Green Room!  3",
-      "JP": "",
-      "KR": ""
+      "JP": "3 | ゾンビが緑の部屋に転送された！ | 3",
+      "KR": "3 | 좀비가 초록색 방으로 순간이동했습니다! | 3"
     }
   },
   "3  Hard Defense  3": {
@@ -252,8 +252,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 最后 10 秒，留在终点线！ | 3",
+      "TW": "3 | 最後 10 秒，留在終點線！ | 3",
       "US": "3  Last 10 Seconds, Stay Finish Line  3",
       "JP": "3 Last 10 Seconds, Stay Finish ライン3",
       "KR": "3 지난 10 초, 마무리 라인 3"
@@ -304,8 +304,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 10 秒后开门！ | 3",
+      "TW": "3 | 10 秒後開門！ | 3",
       "US": "3 | 10 Seconds for opening door | 3",
       "JP": "3 ドアを開けるための 10 秒 ドアを開けるための 3 秒",
       "KR": "3  ⁇  10 초 문 열기  ⁇  3"
@@ -317,8 +317,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 5 秒后开门！ | 3",
+      "TW": "3 | 5 秒後開門！ | 3",
       "US": "3 | 5 Seconds for opening door | 3",
       "JP": "3 ドアを開くための 5 秒 ドアを開くための 3",
       "KR": "3  ⁇  5 초  ⁇  문 열기 3"
@@ -343,10 +343,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 守住左右两边的房间。 | 3",
+      "TW": "3 | 守住左右兩邊的房間。 | 3",
       "US": "3 | Defend the Right and Left rooms. | 3",
-      "JP": "",
+      "JP": "3 | 左右両方の部屋を守れ。 | 3",
       "KR": "3  ⁇  방어 오른쪽과 왼쪽 방.  ⁇  3"
     }
   },
@@ -356,10 +356,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 最后 10 秒！ | 3",
+      "TW": "3 | 最後 10 秒！ | 3",
       "US": "3 | Last 10 Seconds... | 3",
-      "JP": "",
+      "JP": "3 | 残り 10 秒！ | 3",
       "KR": "3  ⁇  마지막 10 초...  ⁇  3"
     }
   },
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 僵尸已传送到夜店！ | 3",
+      "TW": "3 | 殭屍已傳送到夜店！ | 3",
       "US": "3 | Zombies Teleported in Night Club! | 3",
       "JP": "3 ゾンビ ナイトクラブでテレポート! 3 ゾンビ",
-      "KR": ""
+      "KR": "3 | 좀비가 나이트클럽으로 순간이동했습니다! | 3"
     }
   },
   "3 | Enter the room with the HARDWIRED Logo. | 3": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 进入有 HARDWIRED 标志的房间。 | 3",
+      "TW": "3 | 進入有 HARDWIRED 標誌的房間。 | 3",
       "US": "3 | Enter the room with the HARDWIRED Logo. | 3",
-      "JP": "",
-      "KR": ""
+      "JP": "3 | HARDWIRED のロゴがある部屋に入れ。 | 3",
+      "KR": "3 | HARDWIRED 로고가 있는 방으로 들어가세요. | 3"
     }
   },
   "3 | 30 Seconds Defend For (2 Door) | 3": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 守住这 2 扇门，持续 30 秒！ | 3",
+      "TW": "3 | 守住這 2 扇門，持續 30 秒！ | 3",
       "US": "3 | 30 Seconds Defend For (2 Door) | 3",
       "JP": "3 ドア 30 Seconds Defend For (2 ドア) ドア 3",
-      "KR": ""
+      "KR": "3 | 2개 문을 30초 동안 지키세요! | 3"
     }
   },
   "3 | Zombies Teleported in Hardwired Room! | 3": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 僵尸已传送到 HARDWIRED 房间！ | 3",
+      "TW": "3 | 殭屍已傳送到 HARDWIRED 房間！ | 3",
       "US": "3 | Zombies Teleported in Hardwired Room! | 3",
       "JP": "3 ゾンビ ハードウェア ルームでテレポート! 3 ゾンビ",
-      "KR": ""
+      "KR": "3 | 좀비가 HARDWIRED 방으로 순간이동했습니다! | 3"
     }
   },
   "3 | 30 Seconds Long Defend | 3": {
@@ -421,8 +421,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 坚守 30 秒！ | 3",
+      "TW": "3 | 堅守 30 秒！ | 3",
       "US": "3 | 30 Seconds Long Defend | 3",
       "JP": "3位 30秒 長い防衛 3位",
       "KR": "3  ⁇  30 초 길게 방어  ⁇  3"
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 最后 10 秒，留在绿色圆形标记处！ | 3",
+      "TW": "3 | 最後 10 秒，留在綠色圓形標記處！ | 3",
       "US": "3 | Last 10 Seconds, Stay Green Circle Marker | 3",
       "JP": "3位 最後の10秒, グリーンサークル マーク グリーンサークル 3位",
-      "KR": ""
+      "KR": "3 | 마지막 10초, 초록색 원형 표시에 머무르세요! | 3"
     }
   },
   "3 | Humans Teleported | 3": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 人类已传送！ | 3",
+      "TW": "3 | 人類已傳送！ | 3",
       "US": "3 | Humans Teleported | 3",
       "JP": "3位 人類 テレポート 3位 人類",
-      "KR": ""
+      "KR": "3 | 인간이 순간이동했습니다! | 3"
     }
   },
   "3 | Zombies Teleported in Green Room! | 3": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 僵尸已传送到绿色房间！ | 3",
+      "TW": "3 | 殭屍已傳送到綠色房間！ | 3",
       "US": "3 | Zombies Teleported in Green Room! | 3",
-      "JP": "",
-      "KR": ""
+      "JP": "3 | ゾンビが緑の部屋に転送された！ | 3",
+      "KR": "3 | 좀비가 초록색 방으로 순간이동했습니다! | 3"
     }
   },
   "3 | Hard Defense | 3": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 高强度防守！ | 3",
+      "TW": "3 | 高強度防守！ | 3",
       "US": "3 | Hard Defense | 3",
       "JP": "3 ハード 防御 3",
-      "KR": ""
+      "KR": "3 | 어려운 방어 구간입니다! | 3"
     }
   },
   "3 | 40 Seconds Long Defend, For Sexy Girls... | 3": {
@@ -499,10 +499,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 最终阶段 | 3",
+      "TW": "3 | 最終階段 | 3",
       "US": "3 | Final | 3",
-      "JP": "",
+      "JP": "3 | 最終ステージ | 3",
       "KR": "3  ⁇   ⁇  마지막  ⁇  3"
     }
   },
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "3 | 最后 10 秒，留在终点线！ | 3",
+      "TW": "3 | 最後 10 秒，留在終點線！ | 3",
       "US": "3 | Last 10 Seconds, Stay Finish Line | 3",
-      "JP": "",
-      "KR": ""
+      "JP": "3 | 残り 10 秒、ゴールラインで待機！ | 3",
+      "KR": "3 | 마지막 10초, 결승선에 머무르세요! | 3"
     }
   },
   "3 | Map Over! | 3": {

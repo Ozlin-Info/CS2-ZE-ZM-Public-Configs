@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 20 秒传送！",
+      "TW": "還有 20 秒傳送！",
       "US": "20 SECONDS FOR TELEPORT",
-      "JP": "",
-      "KR": ""
+      "JP": "転送まであと 20 秒！",
+      "KR": "순간이동까지 20초 남았습니다!"
     }
   },
   "5 SECONDS FOR TELEPORT": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 5 秒传送！",
+      "TW": "還有 5 秒傳送！",
       "US": "5 SECONDS FOR TELEPORT",
-      "JP": "",
-      "KR": ""
+      "JP": "転送まであと 5 秒！",
+      "KR": "순간이동까지 5초 남았습니다!"
     }
   },
   "ZOMBIES WILL BE TELEPORTED IN 5 SECONDS": {

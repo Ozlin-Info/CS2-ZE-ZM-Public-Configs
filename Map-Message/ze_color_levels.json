@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 玩家将在 5 秒后传送！",
+      "TW": "AFK 玩家將在 5 秒後傳送！",
       "US": "AFK TP AFTER 5 SECONDS",
-      "JP": "",
-      "KR": ""
+      "JP": "5 秒後に AFK 転送！",
+      "KR": "5초 후 AFK 플레이어가 순간이동합니다!"
     }
   },
   "BREAK THE CUBE": {
@@ -86,8 +86,8 @@
       "CN": "保持10秒以上",
       "TW": "保持10秒以上",
       "US": "HOLD ONE MORE 10 SECONDS",
-      "JP": "",
-      "KR": ""
+      "JP": "あと 10 秒持ちこたえろ！",
+      "KR": "10초만 더 버티세요!"
     }
   },
   "DEFEND 30 SECONDS ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 玩家将在 5 秒后传送！",
+      "TW": "AFK 玩家將在 5 秒後傳送！",
       "US": "AFK TELEPORT AFTER 5 SECONDS",
-      "JP": "",
-      "KR": ""
+      "JP": "5 秒後に AFK 転送！",
+      "KR": "5초 후 AFK 플레이어가 순간이동합니다!"
     }
   }
 }
