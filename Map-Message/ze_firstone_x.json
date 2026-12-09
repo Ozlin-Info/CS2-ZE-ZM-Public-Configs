@@ -1,1039 +1,2680 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "--  序章谢幕开启  --": {
     "Translation": "--  Prologue curtain opens  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--  序章谢幕开启  --",
+      "TW": "--  序章謝幕開啟  --",
+      "US": "--  Prologue curtain opens  --",
+      "JP": "開幕式 開幕式 -",
+      "KR": "- 시리즈 닫기 -"
+    }
   },
   "--  开启史诗模式  --": {
     "Translation": "--  Activate epic mode  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--  开启史诗模式  --",
+      "TW": "--  開啟史詩模式  --",
+      "US": "--  Activate epic mode  --",
+      "JP": "・スパイモードを開く―",
+      "KR": "- 스파이 모드를 열기 -"
+    }
   },
   "   救赎之道    ": {
     "Translation": "   Path of Redemption    ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "救赎之道",
+      "TW": "救贖之道",
+      "US": "Path of Redemption",
+      "JP": "救いの道",
+      "KR": "구원의 길"
+    }
   },
   "  Alei  ": {
     "Translation": "  Alei  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿里",
+      "TW": "阿里",
+      "US": "Alei",
+      "JP": "アレイ",
+      "KR": "알리"
+    }
   },
   "  序章  ": {
     "Translation": "  Prologue  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "序章",
+      "TW": "序章",
+      "US": "Prologue",
+      "JP": "順章",
+      "KR": ""
+    }
   },
   "  序章开始  ": {
     "Translation": "  Prologue begins  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "序章开始",
+      "TW": "序章開始",
+      "US": "Prologue begins",
+      "JP": "序章開始",
+      "KR": "序章 시작"
+    }
   },
   "  序章谢幕  ": {
     "Translation": "  Prologue curtain call  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "序章谢幕",
+      "TW": "序章謝幕",
+      "US": "Prologue curtain call",
+      "JP": "序章 幕",
+      "KR": ""
+    }
   },
   "AI:传送地遭到干预": {
     "Translation": "AI: Teleportation site has been interfered with.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:传送地遭到干预",
+      "TW": "AI:傳送地遭到干預",
+      "US": "AI: Teleportation site has been interfered with.",
+      "JP": "タグ : 介入 介入 介入",
+      "KR": "AI : 전송 지대가 개입되었습니다"
+    }
   },
   "AI:传送正在生成": {
     "Translation": "AI: Teleportation is being generated.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:传送正在生成",
+      "TW": "AI:傳送正在生成",
+      "US": "AI: Teleportation is being generated.",
+      "JP": "AI:送信が生成される",
+      "KR": "AI : 전송이 생성되고 있습니다."
+    }
   },
   "AI:传送能量5秒后饱和": {
     "Translation": "AI: Teleportation energy will saturate in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:传送能量5秒后饱和",
+      "TW": "AI:傳送能量5秒後飽和",
+      "US": "AI: Teleportation energy will saturate in 5 seconds.",
+      "JP": "AI:エネルギーを5秒後に満たす",
+      "KR": "AI : 전달 에너지가 5 초 후에 만족합니다."
+    }
   },
   "AI:传送还需要10秒": {
     "Translation": "AI: Teleportation needs another 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:传送还需要10秒",
+      "TW": "AI:傳送還需要10秒",
+      "US": "AI: Teleportation needs another 10 seconds.",
+      "JP": "AI:送信は10秒かかります。",
+      "KR": "AI: 전송은 10 초 더 걸립니다."
+    }
   },
   "AI:先打开右边的限制接触器才能使用左边的开关": {
     "Translation": "AI: First, open the right limit contactor to use the left switch.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:先打开右边的限制接触器才能使用左边的开关",
+      "TW": "AI:先開啟右邊的限制接觸器才能使用左邊的開關",
+      "US": "AI: First, open the right limit contactor to use the left switch.",
+      "JP": "AI:右側の制限接続器を開いて、左側の接続器を使用します。",
+      "KR": "AI: 먼저 오른쪽의 제한 접촉기를 열고 왼쪽의 스위치를 사용합니다."
+    }
   },
   "AI:先解除左边的安全限制器": {
     "Translation": "AI: First, disable the safety limiter on the left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:先解除左边的安全限制器",
+      "TW": "AI:先解除左邊的安全限制器",
+      "US": "AI: First, disable the safety limiter on the left.",
+      "JP": "AI:まず左側のセキュリティ制限器を解除する",
+      "KR": "AI : 먼저 왼쪽의 보안 제한기를 제거합니다."
+    }
   },
   "AI:再打开右边的能量置入器让后面的路开启": {
     "Translation": "AI: Then open the energy inserter on the right to unlock the path behind.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:再打开右边的能量置入器让后面的路开启",
+      "TW": "AI:再開啟右邊的能量置入器讓後面的路開啟",
+      "US": "AI: Then open the energy inserter on the right to unlock the path behind.",
+      "JP": "AI:右側のエネルギー入力器を再開して後ろの道を開く",
+      "KR": "AI: 오른쪽에 있는 에너지 삽입기를 다시 열고 뒤쪽의 경로를 열어보세요."
+    }
   },
   "AI:压力器已解锁": {
     "Translation": "AI: Pressure regulator has been unlocked.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:压力器已解锁",
+      "TW": "AI:壓力器已解鎖",
+      "US": "AI: Pressure regulator has been unlocked.",
+      "JP": "AI:プレッシャーが解除されました。",
+      "KR": "AI : 압축기가 열려 있습니다."
+    }
   },
   "AI:受到干预!正在设定传送!": {
     "Translation": "AI: Interference detected! Setting up teleportation!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:受到干预!正在设定传送!",
+      "TW": "AI:受到干預!正在設定傳送!",
+      "US": "AI: Interference detected! Setting up teleportation!",
+      "JP": "AI:介入!配信が設定されている!",
+      "KR": "AI : 개입을 받았습니다!이 전송을 설정하고 있습니다!"
+    }
   },
   "AI:后方机械门将陆续打开": {
     "Translation": "AI: The mechanical doors behind will open one after another.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:后方机械门将陆续打开",
+      "TW": "AI:後方機械門將陸續開啟",
+      "US": "AI: The mechanical doors behind will open one after another.",
+      "JP": "AI:後部機械のドアは継続的に開きます。",
+      "KR": "AI: 뒤쪽 기계 문은 연속적으로 열릴 것입니다."
+    }
   },
   "AI:在同一机体内我无法反抗超级AI": {
     "Translation": "AI: I cannot resist the super AI within the same body.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:在同一机体内我无法反抗超级AI",
+      "TW": "AI:在同一機體內我無法反抗超級AI",
+      "US": "AI: I cannot resist the super AI within the same body.",
+      "JP": "AI:同じ機体で私はスーパーAIに抵抗できない",
+      "KR": "AI: 같은 기관에서 나는 슈퍼 AI에 저항 할 수 없습니다."
+    }
   },
   "AI:坚持住,请不要放弃": {
     "Translation": "AI: Hold on, please don't give up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:坚持住,请不要放弃",
+      "TW": "AI:堅持住,請不要放棄",
+      "US": "AI: Hold on, please don't give up.",
+      "JP": "タグ : 放棄しないでください。",
+      "KR": "AI : 굳게 서서 포기하지 마십시오."
+    }
   },
   "AI:大约还需要40秒": {
     "Translation": "AI: Approximately 40 seconds needed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:大约还需要40秒",
+      "TW": "AI:大約還需要40秒",
+      "US": "AI: Approximately 40 seconds needed.",
+      "JP": "AI:約40秒かかります。",
+      "KR": "AI : 약 40 초가 걸립니다."
+    }
   },
   "AI:大门已损坏,正在设法破坏": {
     "Translation": "AI: The main door is damaged, attempting to breach.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:大门已损坏,正在设法破坏",
+      "TW": "AI:大門已損壞,正在設法破壞",
+      "US": "AI: The main door is damaged, attempting to breach.",
+      "JP": "AI:ドアが破損し、破壊しようとしている",
+      "KR": "AI : 문이 손상되었고, 파괴하려고 노력하고 있습니다."
+    }
   },
   "AI:大门正在解锁请等待25秒": {
     "Translation": "AI: The main door is unlocking, please wait 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:大门正在解锁请等待25秒",
+      "TW": "AI:大門正在解鎖請等待25秒",
+      "US": "AI: The main door is unlocking, please wait 25 seconds.",
+      "JP": "AI:ドアが開いているので、25秒待ってください。",
+      "KR": "AI : 문이 열려 있습니다 25 초 기다리십시오."
+    }
   },
   "AI:失败!正在强行破坏机械门,还需要30秒": {
     "Translation": "AI: Failed! Forcing the mechanical door, needs another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:失败!正在强行破坏机械门,还需要30秒",
+      "TW": "AI:失敗!正在強行破壞機械門,還需要30秒",
+      "US": "AI: Failed! Forcing the mechanical door, needs another 30 seconds.",
+      "JP": "AI:失敗!機械ドアを強制破壊し、さらに30秒かかる",
+      "KR": "AI : 실패! 기계 문을 강제로 파괴하고, 30 초 더 걸립니다."
+    }
   },
   "AI:安全限制器已解除": {
     "Translation": "AI: Safety limiter has been disabled.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:安全限制器已解除",
+      "TW": "AI:安全限制器已解除",
+      "US": "AI: Safety limiter has been disabled.",
+      "JP": "AI:セキュリティ制限が解除されました。",
+      "KR": "AI: 보안 제한이 해제되었습니다."
+    }
   },
   "AI:完成": {
     "Translation": "AI: Completed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:完成",
+      "TW": "AI:完成",
+      "US": "AI: Completed.",
+      "JP": "AI:完成",
+      "KR": "AI : 완성"
+    }
   },
   "AI:密室传送还需要20s": {
     "Translation": "AI: The secret room teleportation needs another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:密室传送还需要20s",
+      "TW": "AI:密室傳送還需要20s",
+      "US": "AI: The secret room teleportation needs another 20 seconds.",
+      "JP": "AI:隠室の送信は20sも必要です。",
+      "KR": "AI : 비밀 방 전송은 20s가 필요합니다."
+    }
   },
   "AI:密室还需要20秒开启": {
     "Translation": "AI: The secret room needs another 20 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:密室还需要20秒开启",
+      "TW": "AI:密室還需要20秒開啟",
+      "US": "AI: The secret room needs another 20 seconds to open.",
+      "JP": "AI:閉鎖室は20秒かかる",
+      "KR": "AI : 닫힌 방은 20 초 더 열려야합니다."
+    }
   },
   "AI:已接入系统,门还需要15秒开启": {
     "Translation": "AI: Connected to the system, the door needs another 15 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:已接入系统,门还需要15秒开启",
+      "TW": "AI:已接入系統,門還需要15秒開啟",
+      "US": "AI: Connected to the system, the door needs another 15 seconds to open.",
+      "JP": "AI:システムが接続されており、ドアは15秒も開きます。",
+      "KR": "AI: 시스템에 접근하고 문은 15초 더 열립니다."
+    }
   },
   "AI:已检测到目的地": {
     "Translation": "AI: Destination detected.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:已检测到目的地",
+      "TW": "AI:已檢測到目的地",
+      "US": "AI: Destination detected.",
+      "JP": "AI:目的地が確認された。",
+      "KR": "AI : 목적지 확인"
+    }
   },
   "AI:已经靠近目的地,正在规划路线": {
     "Translation": "AI: Approaching destination, planning route.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:已经靠近目的地,正在规划路线",
+      "TW": "AI:已經靠近目的地,正在規劃路線",
+      "US": "AI: Approaching destination, planning route.",
+      "JP": "AI:目的地に近づいて、ルートを計画している。",
+      "KR": "AI : 목적지에 가까이 다가가서 경로를 계획하고 있습니다."
+    }
   },
   "AI:我会协助各位": {
     "Translation": "AI: I will assist you all.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:我会协助各位",
+      "TW": "AI:我會協助各位",
+      "US": "AI: I will assist you all.",
+      "JP": "AI:私はあなた方を助ける。",
+      "KR": "AI : 나는 여러분을 도울 것입니다."
+    }
   },
   "AI:我是超级AI的衍射机体": {
     "Translation": "AI: I am the diffraction body of the super AI.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:我是超级AI的衍射机体",
+      "TW": "AI:我是超級AI的衍射機體",
+      "US": "AI: I am the diffraction body of the super AI.",
+      "JP": "AI:私はスーパーAIの衍生物体です。",
+      "KR": "AI : 나는 슈퍼 AI의 추출기체입니다."
+    }
   },
   "AI:敌人要来了！": {
     "Translation": "AI: Enemies are coming!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:敌人要来了！",
+      "TW": "AI:敵人要來了！",
+      "US": "AI: Enemies are coming!",
+      "JP": "敵が来る!",
+      "KR": "A : 적이 오고 있습니다!"
+    }
   },
   "AI:机械门被加密,正在破译": {
     "Translation": "AI: The mechanical door is encrypted, decrypting.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:机械门被加密,正在破译",
+      "TW": "AI:機械門被加密,正在破譯",
+      "US": "AI: The mechanical door is encrypted, decrypting.",
+      "JP": "AI:機械ドアが暗号化され、破壊されている",
+      "KR": "AI : 기계 문이 암호화되고, 파괴되고 있습니다."
+    }
   },
   "AI:机械门被锁死了": {
     "Translation": "AI: The mechanical door is locked.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:机械门被锁死了",
+      "TW": "AI:機械門被鎖死了",
+      "US": "AI: The mechanical door is locked.",
+      "JP": "AI:機械のドアが閉鎖された。",
+      "KR": "AI : 기계 문이 잠겨있다."
+    }
   },
   "AI:机械门还需要35秒开启": {
     "Translation": "AI: The mechanical door needs another 35 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:机械门还需要35秒开启",
+      "TW": "AI:機械門還需要35秒開啟",
+      "US": "AI: The mechanical door needs another 35 seconds to open.",
+      "JP": "AI:機械のドアは35秒で開く必要があります。",
+      "KR": "AI: 기계 문은 35 초 더 열려야합니다."
+    }
   },
   "AI:检查到某个地方已解锁 ": {
     "Translation": "AI: Detected that a certain area has been unlocked.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检查到某个地方已解锁",
+      "TW": "AI:檢查到某個地方已解鎖",
+      "US": "AI: Detected that a certain area has been unlocked.",
+      "JP": "AI:どこかで閉鎖されたかをチェックする",
+      "KR": "AI: 어딘가에서 잠금이 열려 있는지 확인하십시오."
+    }
   },
   "AI:检测到传输能量请小心": {
     "Translation": "AI: Detected transmission energy, please be careful.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测到传输能量请小心",
+      "TW": "AI:檢測到傳輸能量請小心",
+      "US": "AI: Detected transmission energy, please be careful.",
+      "JP": "AI:エネルギーの伝達を検出するには、注意してください。",
+      "KR": "AI : 전송 에너지를 감지하십시오."
+    }
   },
   "AI:检测到右边墙壁为空心,正在设法破坏": {
     "Translation": "AI: Detected that the right wall is hollow, attempting to breach.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测到右边墙壁为空心,正在设法破坏",
+      "TW": "AI:檢測到右邊牆壁為空心,正在設法破壞",
+      "US": "AI: Detected that the right wall is hollow, attempting to breach.",
+      "JP": "AI:右側の壁が空心であることを検出し、破壊しようとしている。",
+      "KR": "AI : 오른쪽 벽이 빈 마음으로 발견되며 파괴하려고 노력하고 있습니다."
+    }
   },
   "AI:检测到墙体后有空间": {
     "Translation": "AI: Detected space behind the wall.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测到墙体后有空间",
+      "TW": "AI:檢測到牆體後有空間",
+      "US": "AI: Detected space behind the wall.",
+      "JP": "AI:壁を検出した後のスペース",
+      "KR": "AI : 벽을 발견 한 후에 공간이 있습니다."
+    }
   },
   "AI:检测到敌人靠近": {
     "Translation": "AI: Detected enemies approaching.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测到敌人靠近",
+      "TW": "AI:檢測到敵人靠近",
+      "US": "AI: Detected enemies approaching.",
+      "JP": "AI:敵が近づいていることを検出する",
+      "KR": "AI : 적이 가까이 다가오는 것을 발견합니다."
+    }
   },
   "AI:检测到有部分机体正常且有部分数据": {
     "Translation": "AI: Detected that part of the body is normal and has data.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测到有部分机体正常且有部分数据",
+      "TW": "AI:檢測到有部分機體正常且有部分資料",
+      "US": "AI: Detected that part of the body is normal and has data.",
+      "JP": "AI:ある体が正常で、あるデータが正常であることを検出する",
+      "KR": "AI : 일부 유기체가 정상이고 일부 데이터가 있는 것을 발견합니다."
+    }
   },
   "AI:检测到超级AI正在泄露至全球网络": {
     "Translation": "AI: Detected that the super AI is leaking to the global network.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测到超级AI正在泄露至全球网络",
+      "TW": "AI:檢測到超級AI正在洩露至全球網路",
+      "US": "AI: Detected that the super AI is leaking to the global network.",
+      "JP": "AI:スーパーAIがグローバルネットワークに漏れていることを検出",
+      "KR": "AI: 슈퍼 AI가 세계 네트워크에 퍼지는 것을 발견"
+    }
   },
   "AI:检测到门内有可触发电路": {
     "Translation": "AI: Detected a trigger circuit inside the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测到门内有可触发电路",
+      "TW": "AI:檢測到門內有可觸發電路",
+      "US": "AI: Detected a trigger circuit inside the door.",
+      "JP": "AI:ドア内で起動可能なサークルを検出する",
+      "KR": "AI : 문 안에 발생할 수 있는 회로가 있는 것을 발견합니다."
+    }
   },
   "AI:检测后续大门正在打开": {
     "Translation": "AI: Subsequent doors are opening.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:检测后续大门正在打开",
+      "TW": "AI:檢測後續大門正在開啟",
+      "US": "AI: Subsequent doors are opening.",
+      "JP": "AI:検査の後継ドアが開いている",
+      "KR": "AI : 추적 검사 문이 열리고 있습니다."
+    }
   },
   "AI:正在关闭大门!大约还需要20秒.": {
     "Translation": "AI: Closing the main door! Approximately 20 seconds needed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在关闭大门!大约还需要20秒.",
+      "TW": "AI:正在關閉大門!大約還需要20秒.",
+      "US": "AI: Closing the main door! Approximately 20 seconds needed.",
+      "JP": "AI:ドアが閉まっている! 約20秒かかります。",
+      "KR": "AI : 문을 닫고 있습니다! 약 20 초가 걸립니다."
+    }
   },
   "AI:正在启用传送门": {
     "Translation": "AI: Activating the teleportation portal.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在启用传送门",
+      "TW": "AI:正在啟用傳送門",
+      "US": "AI: Activating the teleportation portal.",
+      "JP": "AI:送信ドアが有効",
+      "KR": "AI : 전송 문이 활성화되고 있습니다."
+    }
   },
   "AI:正在校对路线,等待中": {
     "Translation": "AI: Checking the route, please wait.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在校对路线,等待中",
+      "TW": "AI:正在校對路線,等待中",
+      "US": "AI: Checking the route, please wait.",
+      "JP": "AI:コースに向かって、待っている。",
+      "KR": "AI : 경로에 맞서고, 기다리고 있습니다."
+    }
   },
   "AI:正在校验回归路线": {
     "Translation": "AI: Verifying return route.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在校验回归路线",
+      "TW": "AI:正在校驗迴歸路線",
+      "US": "AI: Verifying return route.",
+      "JP": "タグ : 復帰路線の試験",
+      "KR": "AI : 다시 경로로 돌아가고 있습니다."
+    }
   },
   "AI:正在矫正路线": {
     "Translation": "AI: Correcting the route.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在矫正路线",
+      "TW": "AI:正在矯正路線",
+      "US": "AI: Correcting the route.",
+      "JP": "AI:ルートを修正している",
+      "KR": "AI : 경로를 수정하고 있습니다."
+    }
   },
   "AI:正在破坏其结构": {
     "Translation": "AI: Damaging its structure.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在破坏其结构",
+      "TW": "AI:正在破壞其結構",
+      "US": "AI: Damaging its structure.",
+      "JP": "AI:構造を破壊している",
+      "KR": "AI : 그것의 구조를 파괴하고 있습니다."
+    }
   },
   "AI:正在解锁": {
     "Translation": "AI: Unlocking.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在解锁",
+      "TW": "AI:正在解鎖",
+      "US": "AI: Unlocking.",
+      "JP": "タグ : 開閉",
+      "KR": "AI : 잠금을 꺼내고 있습니다"
+    }
   },
   "AI:正在解锁,请稍后": {
     "Translation": "AI: Unlocking, please wait.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在解锁,请稍后",
+      "TW": "AI:正在解鎖,請稍後",
+      "US": "AI: Unlocking, please wait.",
+      "JP": "AI:開封しているので、後でお願いします。",
+      "KR": "AI : 잠금을 꺼내고 있습니다, 나중에 부탁드립니다."
+    }
   },
   "AI:正在设法解锁": {
     "Translation": "AI: Attempting to unlock.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在设法解锁",
+      "TW": "AI:正在設法解鎖",
+      "US": "AI: Attempting to unlock.",
+      "JP": "タグ : 開閉を試みる",
+      "KR": "AI : 잠금을 해제하려고합니다."
+    }
   },
   "AI:正在设法解除结界": {
     "Translation": "AI: Attempting to lift the barrier.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在设法解除结界",
+      "TW": "AI:正在設法解除結界",
+      "US": "AI: Attempting to lift the barrier.",
+      "JP": "タグ : 境界線解除",
+      "KR": "AI : 경계를 제거하려고 노력하고 있습니다."
+    }
   },
   "AI:正在设置返回坐标": {
     "Translation": "AI: Setting return coordinates.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在设置返回坐标",
+      "TW": "AI:正在設定返回座標",
+      "US": "AI: Setting return coordinates.",
+      "JP": "AI: コラボレーションの返却を設定しています。",
+      "KR": "AI: 반환 좌표를 설정하고 있습니다."
+    }
   },
   "AI:正在进入图书馆": {
     "Translation": "AI: Entering the library.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在进入图书馆",
+      "TW": "AI:正在進入圖書館",
+      "US": "AI: Entering the library.",
+      "JP": "AI:図書館に入る",
+      "KR": "AI : 도서관에 들어가고 있습니다."
+    }
   },
   "AI:正在远程清理后方道路": {
     "Translation": "AI: Remotely clearing the road behind.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在远程清理后方道路",
+      "TW": "AI:正在遠端清理後方道路",
+      "US": "AI: Remotely clearing the road behind.",
+      "JP": "AI:遠隔で後ろの道を掃除している",
+      "KR": "AI : 원격으로 뒤쪽 도로를 청소하고 있습니다."
+    }
   },
   "AI:正在通过开关激活机械门": {
     "Translation": "AI: Activating the mechanical door via switch.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在通过开关激活机械门",
+      "TW": "AI:正在透過開關啟用機械門",
+      "US": "AI: Activating the mechanical door via switch.",
+      "JP": "AI:スイッチを介して機械ドアを起動する",
+      "KR": "AI : 스위치를 통해 기계 문을 활성화하고 있습니다."
+    }
   },
   "AI:正在重启大门": {
     "Translation": "AI: Restarting the main door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在重启大门",
+      "TW": "AI:正在重啟大門",
+      "US": "AI: Restarting the main door.",
+      "JP": "AI:ドアを再開する",
+      "KR": "AI : 문을 다시 열고 있습니다."
+    }
   },
   "AI:正在重新引导各位": {
     "Translation": "AI: Redirecting you all.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在重新引导各位",
+      "TW": "AI:正在重新引導各位",
+      "US": "AI: Redirecting you all.",
+      "JP": "AI:あなたたちを再導く。",
+      "KR": "AI : 여러분을 다시 인도하고 있습니다."
+    }
   },
   "AI:此机体正在接收": {
     "Translation": "AI: This body is receiving.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:此机体正在接收",
+      "TW": "AI:此機體正在接收",
+      "US": "AI: This body is receiving.",
+      "JP": "AI:この機体は受け取っている",
+      "KR": "AI: 이 기관은 수신 중입니다."
+    }
   },
   "AI:现在你仍然需要我的协助": {
     "Translation": "AI: You still need my assistance.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:现在你仍然需要我的协助",
+      "TW": "AI:現在你仍然需要我的協助",
+      "US": "AI: You still need my assistance.",
+      "JP": "AI:今でも私の助けを必要としています。",
+      "KR": "AI: 지금 당신은 여전히 나의 도움이 필요합니다."
+    }
   },
   "AI:现在已经分离,我任然具有守护的职责": {
     "Translation": "AI: Now separated, I still have the duty to guard.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:现在已经分离,我任然具有守护的职责",
+      "TW": "AI:現在已經分離,我任然具有守護的職責",
+      "US": "AI: Now separated, I still have the duty to guard.",
+      "JP": "AI:今分離されており、私は保護の義務を果たしています。",
+      "KR": "AI : 지금은 분리되었고, 나는 보호의 의무를 가지고 있습니다."
+    }
   },
   "AI:现在通过另一边的身份验证": {
     "Translation": "AI: Now proceeding with authentication on the other side.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:现在通过另一边的身份验证",
+      "TW": "AI:現在透過另一邊的身份驗證",
+      "US": "AI: Now proceeding with authentication on the other side.",
+      "JP": "AI:現在、反対側のアイデンティティを確認する",
+      "KR": "AI: 이제 다른 측면에서 인증"
+    }
   },
   "AI:破坏!传送点设定完毕!": {
     "Translation": "AI: Destruction! Teleport point set!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:破坏!传送点设定完毕!",
+      "TW": "AI:破壞!傳送點設定完畢!",
+      "US": "AI: Destruction! Teleport point set!",
+      "JP": "AI:破壊!送信ポイント設定完了!",
+      "KR": "AI : 파괴! 전송 포인트 설정 완료되었습니다!"
+    }
   },
   "AI:破坏！": {
     "Translation": "AI: Destruction!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:破坏！",
+      "TW": "AI:破壞！",
+      "US": "AI: Destruction!",
+      "JP": "AI:破壊する!",
+      "KR": "AI : 파괴 !"
+    }
   },
   "AI:系统已经重启": {
     "Translation": "AI: The system has rebooted.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:系统已经重启",
+      "TW": "AI:系統已經重啟",
+      "US": "AI: The system has rebooted.",
+      "JP": "AI:システムが再起動しました。",
+      "KR": "AI : 시스템이 다시 시작되었습니다."
+    }
   },
   "AI:能量正在植入": {
     "Translation": "AI: Energy is being implanted.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:能量正在植入",
+      "TW": "AI:能量正在植入",
+      "US": "AI: Energy is being implanted.",
+      "JP": "AI:エネルギーが植え込まれています。",
+      "KR": "AI : 에너지가 삽입되고 있습니다."
+    }
   },
   "AI:解锁已触发,正在校正回路传送": {
     "Translation": "AI: Unlock triggered, calibrating circuit teleportation.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:解锁已触发,正在校正回路传送",
+      "TW": "AI:解鎖已觸發,正在校正迴路傳送",
+      "US": "AI: Unlock triggered, calibrating circuit teleportation.",
+      "JP": "AI:解锁が起動し、回路の送信を修正している",
+      "KR": "AI : 잠금이 시작되었고, 회로 전송을 수정하고 있습니다."
+    }
   },
   "AI:请先解锁右边的压力器": {
     "Translation": "AI: Please unlock the pressure regulator on the right first.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:请先解锁右边的压力器",
+      "TW": "AI:請先解鎖右邊的壓力器",
+      "US": "AI: Please unlock the pressure regulator on the right first.",
+      "JP": "AI:右側のプレッシャーを先に開く。",
+      "KR": "AI: 먼저 오른쪽의 압축기를 열어 주십시오."
+    }
   },
   "AI:请各位不要放弃,只要我们重新获得全球网络的控制权,任然有机会将超级AI的本体压制": {
     "Translation": "AI: Please don’t give up, as long as we regain control of the global network, we still have a chance to suppress the super AI's entity.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:请各位不要放弃,只要我们重新获得全球网络的控制权,任然有机会将超级AI的本体压制",
+      "TW": "AI:請各位不要放棄,只要我們重新獲得全球網路的控制權,任然有機會將超級AI的本體壓制",
+      "US": "AI: Please don’t give up, as long as we regain control of the global network, we still have a chance to suppress the super AI's entity.",
+      "JP": "AI:私たちがグローバルネットワークのコントロールを取り戻す限り、スーパーAIの本体を抑圧する機会があれば、あきらめないでください。",
+      "KR": "AI: 우리가 글로벌 네트워크의 통제권을 다시 얻을 때까지, 슈퍼 AI의 본질을 억압 할 수있는 기회가 있습니다."
+    }
   },
   "AI:请等待一会,蓄能中": {
     "Translation": "AI: Please wait a moment, charging.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:请等待一会,蓄能中",
+      "TW": "AI:請等待一會,蓄能中",
+      "US": "AI: Please wait a moment, charging.",
+      "JP": "しばらく待ってください、エネルギーを",
+      "KR": "A : 잠시 기다려 주세요, 에너지가 있습니다."
+    }
   },
   "AI:超级AI实体已泄露,机体已损坏.": {
     "Translation": "AI: The super AI entity has leaked, the body is damaged.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:超级AI实体已泄露,机体已损坏.",
+      "TW": "AI:超級AI實體已洩露,機體已損壞.",
+      "US": "AI: The super AI entity has leaked, the body is damaged.",
+      "JP": "AI:スーパーAIの物体が漏れ、機体が損傷した。",
+      "KR": "AI: 슈퍼 AI 개체가 폭발되었고, 우주선이 손상되었습니다."
+    }
   },
   "AI:距离敌人传送还有5秒": {
     "Translation": "AI: 5 seconds until enemy teleportation.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:距离敌人传送还有5秒",
+      "TW": "AI:距離敵人傳送還有5秒",
+      "US": "AI: 5 seconds until enemy teleportation.",
+      "JP": "AI:敵から5秒の距離を渡す",
+      "KR": "AI : 적에게 전달하는 데 5 초가 남아 있습니다."
+    }
   },
   "AI:距离物体破坏还需要20秒": {
     "Translation": "AI: 20 seconds until object destruction.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:距离物体破坏还需要20秒",
+      "TW": "AI:距離物體破壞還需要20秒",
+      "US": "AI: 20 seconds until object destruction.",
+      "JP": "AI:物体の破壊距離は20秒かかる",
+      "KR": "AI : 물체의 파괴에서 20초가 걸린다."
+    }
   },
   "AI:身份验证已通过": {
     "Translation": "AI: Authentication passed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:身份验证已通过",
+      "TW": "AI:身份驗證已透過",
+      "US": "AI: Authentication passed.",
+      "JP": "AI:身分確認が承認されました。",
+      "KR": "AI : 신분 확인이 통과되었습니다."
+    }
   },
   "AI:还需要25秒": {
     "Translation": "AI: Needs another 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要25秒",
+      "TW": "AI:還需要25秒",
+      "US": "AI: Needs another 25 seconds.",
+      "JP": "AI:さらに25秒かかります。",
+      "KR": "AI : 25 초 더 필요합니다."
+    }
   },
   "AI:还需要30秒": {
     "Translation": "AI: Needs another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要30秒",
+      "TW": "AI:還需要30秒",
+      "US": "AI: Needs another 30 seconds.",
+      "JP": "AI:さらに30秒かかります。",
+      "KR": "AI : 30 초 더 필요합니다."
+    }
   },
   "AI:还需要7秒": {
     "Translation": "AI: Needs another 7 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要7秒",
+      "TW": "AI:還需要7秒",
+      "US": "AI: Needs another 7 seconds.",
+      "JP": "AI:さらに7秒かかる",
+      "KR": "AI : 7 초 더 필요합니다."
+    }
   },
   "AI:通过!正在回归": {
     "Translation": "AI: Passed! Returning.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:通过!正在回归",
+      "TW": "AI:透過!正在迴歸",
+      "US": "AI: Passed! Returning.",
+      "JP": "AI:通過!戻ってくる",
+      "KR": "AI : 통과! 다시 돌아온다"
+    }
   },
   "AI:遭受到外部干预,准备强行破门": {
     "Translation": "AI: External interference detected, preparing to force the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:遭受到外部干预,准备强行破门",
+      "TW": "AI:遭受到外部干預,準備強行破門",
+      "US": "AI: External interference detected, preparing to force the door.",
+      "JP": "AI:外部介入を受け、強制破壊の準備",
+      "KR": "AI : 외부 개입을 겪고 강제 붕괴 준비"
+    }
   },
   "AI:门大概需要10秒开启": {
     "Translation": "AI: The door will take about 10 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:门大概需要10秒开启",
+      "TW": "AI:門大概需要10秒開啟",
+      "US": "AI: The door will take about 10 seconds to open.",
+      "JP": "AI:ドアが開くには10秒かかります。",
+      "KR": "AI : 문은 10 초 정도 열릴 수 있습니다."
+    }
   },
   "AI:门禁需要45秒后开启": {
     "Translation": "AI: The access control will open in 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:门禁需要45秒后开启",
+      "TW": "AI:門禁需要45秒後開啟",
+      "US": "AI: The access control will open in 45 seconds.",
+      "JP": "AI:閉鎖は45秒後に開く必要があります。",
+      "KR": "AI : 문 닫기 45 초 후에 열릴 필요가있다."
+    }
   },
   "AI:限制器已经被解除": {
     "Translation": "AI: The limiter has been disabled.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:限制器已经被解除",
+      "TW": "AI:限制器已經被解除",
+      "US": "AI: The limiter has been disabled.",
+      "JP": "AI:制限器が解除されました。",
+      "KR": "AI : 제한기가 해제되었습니다."
+    }
   },
   "AI:院门需要7秒打开": {
     "Translation": "AI: The courtyard door needs 7 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:院门需要7秒打开",
+      "TW": "AI:院門需要7秒開啟",
+      "US": "AI: The courtyard door needs 7 seconds to open.",
+      "JP": "ドアは7秒で開く。",
+      "KR": "문을 열면 7초가 걸린다."
+    }
   },
   "AI:障碍需要20秒解除": {
     "Translation": "AI: The obstacle needs 20 seconds to lift.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:障碍需要20秒解除",
+      "TW": "AI:障礙需要20秒解除",
+      "US": "AI: The obstacle needs 20 seconds to lift.",
+      "JP": "AI:障害を取り除くには20秒かかります。",
+      "KR": "AI : 장애물이 20초가 걸린다."
+    }
   },
   "AI:预计需要45秒": {
     "Translation": "AI: Estimated to need 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:预计需要45秒",
+      "TW": "AI:預計需要45秒",
+      "US": "AI: Estimated to need 45 seconds.",
+      "JP": "AI:予想される45秒",
+      "KR": "AI : 45 초가 걸릴 것으로 예상됩니다."
+    }
   },
   "Ai:正在解锁机械门": {
     "Translation": "Ai: Unlocking the mechanical door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Ai:正在解锁机械门",
+      "TW": "Ai:正在解鎖機械門",
+      "US": "Ai: Unlocking the mechanical door.",
+      "JP": "・機械のドアを開く",
+      "KR": "AI : 기계 문을 열고 있습니다."
+    }
   },
   "Ai:距离破译机械门还需要35秒": {
     "Translation": "Ai: 35 seconds until the mechanical door is decrypted.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Ai:距离破译机械门还需要35秒",
+      "TW": "Ai:距離破譯機械門還需要35秒",
+      "US": "Ai: 35 seconds until the mechanical door is decrypted.",
+      "JP": "AI:機械ドアの解体距離はさらに35秒かかります。",
+      "KR": "AI: 기계 문을 뚫는 거리까지는 35초가 걸린다."
+    }
   },
   "Spectr:此处还需要15秒": {
     "Translation": "Spectr: This place needs another 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Spectr:此处还需要15秒",
+      "TW": "Spectr:此處還需要15秒",
+      "US": "Spectr: This place needs another 15 seconds.",
+      "JP": "スペクトル:ここで15秒かかる",
+      "KR": "스펙트럼: 여기서 15초가 걸린다."
+    }
   },
   "Spectra:拖住他们": {
     "Translation": "Spectra: Hold them off.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Spectra:拖住他们",
+      "TW": "Spectra:拖住他們",
+      "US": "Spectra: Hold them off.",
+      "JP": "スペクトラ:彼らを引きつける",
+      "KR": "스펙트라 : 그들을 끌어"
+    }
   },
   "Spectra:闪刀变更!": {
     "Translation": "Spectra: Flash blade change!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Spectra:闪刀变更!",
+      "TW": "Spectra:閃刀變更!",
+      "US": "Spectra: Flash blade change!",
+      "JP": "スパクトラ:輝きが変わる!",
+      "KR": "스펙트라 : 빛나는 변화!"
+    }
   },
   "error!": {
     "Translation": "error!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "错误!",
+      "TW": "錯誤!",
+      "US": "error!",
+      "JP": "エラー!",
+      "KR": "오류가 됐어요!"
+    }
   },
   "primary:敌人快速接近": {
     "Translation": "primary: Enemies approaching quickly.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "primary:敌人快速接近",
+      "TW": "primary:敵人快速接近",
+      "US": "primary: Enemies approaching quickly.",
+      "JP": "原題:The Enemy is Fast Close",
+      "KR": "원제 : 적이 빠르게 다가오고 있습니다."
+    }
   },
   "primary:瞭解 Spectra:是": {
     "Translation": "primary: Understood, Spectra: Yes.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "primary:了解 Spectra:是",
+      "TW": "primary:瞭解 Spectra:是",
+      "US": "primary: Understood, Spectra: Yes.",
+      "JP": "プライマリー:スペクトラを理解する:はい",
+      "KR": "primary : Spectra를 이해 : 예"
+    }
   },
   "primary:闪刀启动!": {
     "Translation": "primary: Flash blade activated!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "primary:闪刀启动!",
+      "TW": "primary:閃刀啟動!",
+      "US": "primary: Flash blade activated!",
+      "JP": "原題:Flash Start!",
+      "KR": "원제 : 램프 시작!"
+    }
   },
   "soldier:此处还需要15秒": {
     "Translation": "soldier: This place needs another 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "soldier:此处还需要15秒",
+      "TW": "soldier:此處還需要15秒",
+      "US": "soldier: This place needs another 15 seconds.",
+      "JP": "サウジアラビア:ここには15秒もかかる。",
+      "KR": "군인 : 여기에 15 초가 걸린다."
+    }
   },
   "soldier:还需要20秒左右": {
     "Translation": "soldier: Needs about another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "soldier:还需要20秒左右",
+      "TW": "soldier:還需要20秒左右",
+      "US": "soldier: Needs about another 20 seconds.",
+      "JP": "兵士:約20秒かかります。",
+      "KR": "군인 : 약 20 초가 걸린다."
+    }
   },
   "α:AI的样子视乎和之前不一样了": {
     "Translation": "α: The AI looks different from before.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:AI的样子视乎和之前不一样了",
+      "TW": "α:AI的樣子視乎和之前不一樣了",
+      "US": "α: The AI looks different from before.",
+      "JP": "A:AIは以前とは異なります。",
+      "KR": "A: AI는 이전과 다르게 보인다."
+    }
   },
   "α:一部分人清理道路其他人保持火力!": {
     "Translation": "α: Some clear the path, others maintain fire!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:一部分人清理道路其他人保持火力!",
+      "TW": "α:一部分人清理道路其他人保持火力!",
+      "US": "α: Some clear the path, others maintain fire!",
+      "JP": "α:一部の人々は道を掃除し、他の人々は火を保つ!",
+      "KR": "α: 일부 사람들은 길을 청소 다른 사람들은 불을 유지!"
+    }
   },
   "α:使用修复件修复": {
     "Translation": "α: Use repair parts to fix.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:使用修复件修复",
+      "TW": "α:使用修復件修復",
+      "US": "α: Use repair parts to fix.",
+      "JP": "α:修理部品の使用を修理",
+      "KR": "A : 수리 부품을 사용하여 수리"
+    }
   },
   "α:保持火力压制": {
     "Translation": "α: Maintain fire suppression.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:保持火力压制",
+      "TW": "α:保持火力壓制",
+      "US": "α: Maintain fire suppression.",
+      "JP": "A:火力抑圧を維持する",
+      "KR": "A : 불 압축을 유지"
+    }
   },
   "α:允许闪刀战士进行武装": {
     "Translation": "α: Allow flash blade warriors to arm themselves.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:允许闪刀战士进行武装",
+      "TW": "α:允許閃刀戰士進行武裝",
+      "US": "α: Allow flash blade warriors to arm themselves.",
+      "JP": "タグ : 武装戦士を許可",
+      "KR": "A : 전투기 전사가 무장 할 수 있도록 허용"
+    }
   },
   "α:别让他们靠近我们,他们身上的特殊武器会影响我们": {
     "Translation": "α: Don't let them get close; their special weapons will affect us.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:别让他们靠近我们,他们身上的特殊武器会影响我们",
+      "TW": "α:別讓他們靠近我們,他們身上的特殊武器會影響我們",
+      "US": "α: Don't let them get close; their special weapons will affect us.",
+      "JP": "A:彼らを私たちに近づかせないでください、彼らの特殊な武器は私たちに影響を与えるでしょう。",
+      "KR": "그들이 우리에게 가까이 다가오지 말고, 그들의 특별한 무기가 우리에게 영향을 미칠 것입니다."
+    }
   },
   "α:前面有分叉口,平均去人触发机关": {
     "Translation": "α: There's a fork ahead; spread out to trigger the mechanisms.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:前面有分叉口,平均去人触发机关",
+      "TW": "α:前面有分叉口,平均去人觸發機關",
+      "US": "α: There's a fork ahead; spread out to trigger the mechanisms.",
+      "JP": "α:前面には分割口があり、平均的に人が機器を起動する。",
+      "KR": "α: 앞에는 분리점이 있고, 평균적으로 사람은 기관을 유발합니다."
+    }
   },
   "α:动作要快,携带上最新的人形AI为我们指令": {
     "Translation": "α: Move quickly, take the latest humanoid AI to give us orders.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:动作要快,携带上最新的人形AI为我们指令",
+      "TW": "α:動作要快,攜帶上最新的人形AI為我們指令",
+      "US": "α: Move quickly, take the latest humanoid AI to give us orders.",
+      "JP": "α:動きは速く、最新の人形AIを私たちに指示",
+      "KR": "α: 빠른 움직임, 최신 인형 AI를 가져 가서 우리에게 지시"
+    }
   },
   "α:动能机停止了,我们得想办法让他动起来": {
     "Translation": "α: The kinetic engine has stopped; we need to find a way to get it moving.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:动能机停止了,我们得想办法让他动起来",
+      "TW": "α:動能機停止了,我們得想辦法讓他動起來",
+      "US": "α: The kinetic engine has stopped; we need to find a way to get it moving.",
+      "JP": "エンジンが止まったので、動かす方法を考える。",
+      "KR": "A : 엔진이 멈추고, 우리는 그를 움직일 수있는 방법을 찾아야합니다."
+    }
   },
   "α:动起来,我们的时间不多了": {
     "Translation": "α: Move, we don't have much time left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:动起来,我们的时间不多了",
+      "TW": "α:動起來,我們的時間不多了",
+      "US": "α: Move, we don't have much time left.",
+      "JP": "A:動いて、時間が足りない",
+      "KR": "A : 움직이십시오, 우리는 시간이 거의 없습니다."
+    }
   },
   "α:发生什么了？！": {
     "Translation": "α: What happened?!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:发生什么了？！",
+      "TW": "α:發生什麼了？！",
+      "US": "α: What happened?!",
+      "JP": "A:何が起こったのか?",
+      "KR": "A : 무슨 일이 일어났습니까?"
+    }
   },
   "α:在AI打开门之前守住这里": {
     "Translation": "α: Hold this position until the AI opens the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:在AI打开门之前守住这里",
+      "TW": "α:在AI開啟門之前守住這裡",
+      "US": "α: Hold this position until the AI opens the door.",
+      "JP": "A:AIがドアを開く前にここを守る",
+      "KR": "A : AI 문을 열기 전에 여기를 지키십시오."
+    }
   },
   "α:在情况变的更坏之前对AI进行清理": {
     "Translation": "α: Clean up the AI before things get worse.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:在情况变的更坏之前对AI进行清理",
+      "TW": "α:在情況變的更壞之前對AI進行清理",
+      "US": "α: Clean up the AI before things get worse.",
+      "JP": "a:状況が悪化する前にAIを清掃する",
+      "KR": "A : 상황이 악화되기 전에 AI를 청소하십시오."
+    }
   },
   "α:在此之前先坚守此地": {
     "Translation": "α: Hold this place until then.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:在此之前先坚守此地",
+      "TW": "α:在此之前先堅守此地",
+      "US": "α: Hold this place until then.",
+      "JP": "A:これまでにこの場所に固執する。",
+      "KR": "A : 이곳에 먼저 머물러 있어요."
+    }
   },
   "α:太过安静了": {
     "Translation": "α: It's too quiet.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:太过安静了",
+      "TW": "α:太過安靜了",
+      "US": "α: It's too quiet.",
+      "JP": "A:静かすぎる。",
+      "KR": "A : 너무 조용하다."
+    }
   },
   "α:守到Ai替我们打开大门": {
     "Translation": "α: Hold until AI opens the door for us.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:守到Ai替我们打开大门",
+      "TW": "α:守到Ai替我們開啟大門",
+      "US": "α: Hold until AI opens the door for us.",
+      "JP": "A:守るAi 私たちのためにドアを開く",
+      "KR": "A : 우리를 위해 문을 열어 AI를 지키십시오."
+    }
   },
   "α:已经很接近了": {
     "Translation": "α: We're very close now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:已经很接近了",
+      "TW": "α:已經很接近了",
+      "US": "α: We're very close now.",
+      "JP": "A:近づいてきました。",
+      "KR": "A : 아주 가까이 다가왔다."
+    }
   },
   "α:快点清理掉障碍": {
     "Translation": "α: Hurry up and clear the obstacles.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:快点清理掉障碍",
+      "TW": "α:快點清理掉障礙",
+      "US": "α: Hurry up and clear the obstacles.",
+      "JP": "A : 早速障害を解消する",
+      "KR": "A : 장애물을 빨리 제거하십시오."
+    }
   },
   "α:快点离开这里！": {
     "Translation": "α: Get out of here quickly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:快点离开这里！",
+      "TW": "α:快點離開這裡！",
+      "US": "α: Get out of here quickly!",
+      "JP": "A:早くここを去ってください!",
+      "KR": "A : 빠르게 여기서 떠나십시오!"
+    }
   },
   "α:怎么没路了!": {
     "Translation": "α: Why is there no way out!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:怎么没路了!",
+      "TW": "α:怎麼沒路了!",
+      "US": "α: Why is there no way out!",
+      "JP": "A:どうして道がなくなったのか。",
+      "KR": "A : 왜 길이 없어!"
+    }
   },
   "α:我为什么要相信你": {
     "Translation": "α: Why should I trust you?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:我为什么要相信你",
+      "TW": "α:我為什麼要相信你",
+      "US": "α: Why should I trust you?",
+      "JP": "A:なぜ信じるのか?",
+      "KR": "A : 왜 나는 당신을 믿어야 하는가?"
+    }
   },
   "α:我们一定会挽回的": {
     "Translation": "α: We will definitely recover.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:我们一定会挽回的",
+      "TW": "α:我們一定會挽回的",
+      "US": "α: We will definitely recover.",
+      "JP": "A:確実に回復します。",
+      "KR": "A : 우리는 확실히 그것을 복구 할 것입니다."
+    }
   },
   "α:我们很接近了快速前进": {
     "Translation": "α: We're close, move forward quickly.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:我们很接近了快速前进",
+      "TW": "α:我們很接近了快速前進",
+      "US": "α: We're close, move forward quickly.",
+      "JP": "A:速い進歩に近づいています。",
+      "KR": "A : 우리는 빠른 앞으로 가까이 다가왔다."
+    }
   },
   "α:我们需要带着另一个超级AI制作的肃清程序清除入侵带来的影响": {
     "Translation": "α: We need to bring another super AI's cleansing program to eliminate the effects of the invasion.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:我们需要带着另一个超级AI制作的肃清程序清除入侵带来的影响",
+      "TW": "α:我們需要帶著另一個超級AI製作的肅清程式清除入侵帶來的影響",
+      "US": "α: We need to bring another super AI's cleansing program to eliminate the effects of the invasion.",
+      "JP": "α:我々は、別のスーパーAIで作られたスーパーAIプログラムで、侵入の影響を排除する必要があります。",
+      "KR": "α: 우리는 침입의 영향을 제거하기 위해 또 다른 슈퍼 AI로 만들어진 탐색 프로그램을 필요로합니다."
+    }
   },
   "α:敌人追的很近,在此构建防御": {
     "Translation": "α: The enemy is closing in; build defenses here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:敌人追的很近,在此构建防御",
+      "TW": "α:敵人追的很近,在此構建防禦",
+      "US": "α: The enemy is closing in; build defenses here.",
+      "JP": "A:敵が追いかけて、ここで防衛を構築する",
+      "KR": "A : 적은 쫓기 매우 가까이, 여기서 방어를 구축"
+    }
   },
   "α:既然如此,先完成任务": {
     "Translation": "α: In that case, let's complete the task first.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:既然如此,先完成任务",
+      "TW": "α:既然如此,先完成任務",
+      "US": "α: In that case, let's complete the task first.",
+      "JP": "A:そうであれば、まず任務を完了します。",
+      "KR": "A : 그렇다면 먼저 작업을 완료하십시오."
+    }
   },
   "α:暂时相信你": {
     "Translation": "α: I'll trust you for now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:暂时相信你",
+      "TW": "α:暫時相信你",
+      "US": "α: I'll trust you for now.",
+      "JP": "A:一時的に信じます。",
+      "KR": "A : 잠시 믿어라"
+    }
   },
   "α:根据全球运动网络指示超级Ai遭到入侵": {
     "Translation": "α: According to the global movement network, the super AI has been invaded.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:根据全球运动网络指示超级Ai遭到入侵",
+      "TW": "α:根據全球運動網路指示超級Ai遭到入侵",
+      "US": "α: According to the global movement network, the super AI has been invaded.",
+      "JP": "α:グローバル・スポーツ・ネットワークの指示に従って、スーパー・アイが侵入された。",
+      "KR": "α: 글로벌 스포츠 네트워크 지시에 따라 슈퍼 Ai 침입"
+    }
   },
   "α:检查超级AI是否正常": {
     "Translation": "α: Check if the super AI is functioning normally.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:检查超级AI是否正常",
+      "TW": "α:檢查超級AI是否正常",
+      "US": "α: Check if the super AI is functioning normally.",
+      "JP": "スーパーAIが正常かどうかを確認する",
+      "KR": "A : 슈퍼 AI가 정상인지 확인하십시오."
+    }
   },
   "α:没时间在这里徘徊了": {
     "Translation": "α: No time to linger here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:没时间在这里徘徊了",
+      "TW": "α:沒時間在這裡徘徊了",
+      "US": "α: No time to linger here.",
+      "JP": "A:ここに時間がない。",
+      "KR": "A : 여기서 걷는 시간이 없습니다."
+    }
   },
   "α:没路了快破坏这个石头": {
     "Translation": "α: No way out; quickly destroy this stone.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:没路了快破坏这个石头",
+      "TW": "α:沒路了快破壞這個石頭",
+      "US": "α: No way out; quickly destroy this stone.",
+      "JP": "この石を破壊する方法はない。",
+      "KR": "A : 이 돌을 파괴하는 방법이 없습니다."
+    }
   },
   "α:破坏桥梁别让他们过来！": {
     "Translation": "α: Destroy the bridge, don't let them come over!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:破坏桥梁别让他们过来！",
+      "TW": "α:破壞橋樑別讓他們過來！",
+      "US": "α: Destroy the bridge, don't let them come over!",
+      "JP": "A:橋を破壊して、彼らが来るのを許さないでください!",
+      "KR": "A : 다리를 파괴하십시오 그들이 오지 마십시오!"
+    }
   },
   "α:管理员不在?": {
     "Translation": "α: Is the administrator not here?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:管理员不在?",
+      "TW": "α:管理員不在?",
+      "US": "α: Is the administrator not here?",
+      "JP": "A:管理者はいない?",
+      "KR": "A : 관리자가 없습니까?"
+    }
   },
   "α:装甲门太厚了,想办法开启他": {
     "Translation": "α: The armored door is too thick; find a way to open it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:装甲门太厚了,想办法开启他",
+      "TW": "α:裝甲門太厚了,想辦法開啟他",
+      "US": "α: The armored door is too thick; find a way to open it.",
+      "JP": "A:武器のドアが厚すぎて、それを開く方法を探す。",
+      "KR": "A : 무기 문이 너무 두꺼워서 그를 열 수있는 방법을 찾고있다."
+    }
   },
   "α:让闪刀战士替我们断后,我们先走": {
     "Translation": "α: Let the flash blade warriors cover our retreat; we'll go first.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:让闪刀战士替我们断后,我们先走",
+      "TW": "α:讓閃刀戰士替我們斷後,我們先走",
+      "US": "α: Let the flash blade warriors cover our retreat; we'll go first.",
+      "JP": "ラッキー戦士が私たちのために断ち切った後、私たちはまず行きます。",
+      "KR": "A : 빛의 전사가 우리를 위해 끊은 후에, 우리는 먼저 가자."
+    }
   },
   "α:边打边撤!不要把触发的兄弟们卖了": {
     "Translation": "α: Fight and withdraw! Don't abandon those who triggered the alarms.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:边打边撤!不要把触发的兄弟们卖了",
+      "TW": "α:邊打邊撤!不要把觸發的兄弟們賣了",
+      "US": "α: Fight and withdraw! Don't abandon those who triggered the alarms.",
+      "JP": "A : 側から撤退! 挑発する兄弟たちを売るな。",
+      "KR": "A : 옆에서 벗어나라. 촉발한 형제들을 팔지 마라."
+    }
   },
   "α:迅速去触发!": {
     "Translation": "α: Quickly trigger it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:迅速去触发!",
+      "TW": "α:迅速去觸發!",
+      "US": "α: Quickly trigger it!",
+      "JP": "A:速やかに起動する!",
+      "KR": "A : 빠르게 촉발하십시오!"
+    }
   },
   "α:这是AI前置的警备系统,居然被启动了吗": {
     "Translation": "α: Is this the AI's preemptive security system activated?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:这是AI前置的警备系统,居然被启动了吗",
+      "TW": "α:這是AI前置的警備系統,居然被啟動了嗎",
+      "US": "α: Is this the AI's preemptive security system activated?",
+      "JP": "A:これがAIの前面の警備システムです。",
+      "KR": "A : 이것은 AI 앞에 있는 보안 시스템입니다, 그것은 시작되었습니까?"
+    }
   },
   "α:这样下去不行,允许启动码语机甲": {
     "Translation": "α: This won't work; allow the code machine to activate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:这样下去不行,允许启动码语机甲",
+      "TW": "α:這樣下去不行,允許啟動碼語機甲",
+      "US": "α: This won't work; allow the code machine to activate.",
+      "JP": "A:これが続くことはできない、コード言語機器を起動させることを許可します。",
+      "KR": "A: 이렇게 진행할 수 없습니다, 코드 언어 기어를 시작할 수 있습니다."
+    }
   },
   "α:连机器人都被启用了,看来门不会这么轻易的打开": {
     "Translation": "α: Even the robots have been activated; it seems the door won't open easily.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:连机器人都被启用了,看来门不会这么轻易的打开",
+      "TW": "α:連機器人都被啟用了,看來門不會這麼輕易的開啟",
+      "US": "α: Even the robots have been activated; it seems the door won't open easily.",
+      "JP": "ロボットも起動しているので、ドアが開くのは簡単ではないようです。",
+      "KR": "A: 로봇도 활성화되었고, 문이 그렇게 쉽게 열리지 않을 것 같습니다."
+    }
   },
   "α:门要关了,破坏它": {
     "Translation": "α: The door is closing; destroy it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:门要关了,破坏它",
+      "TW": "α:門要關了,破壞它",
+      "US": "α: The door is closing; destroy it.",
+      "JP": "A:ドアが閉まって破壊する",
+      "KR": "A : 문을 닫고 그것을 파괴합니다."
+    }
   },
   "α:？！提供的修复件是个陷阱,可恶": {
     "Translation": "α:?! The provided repair parts are a trap, damn it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:？！提供的修复件是个陷阱,可恶",
+      "TW": "α:？！提供的修復件是個陷阱,可惡",
+      "US": "α:?! The provided repair parts are a trap, damn it!",
+      "JP": "修理は、ひどい、ひどい、ひどい。",
+      "KR": "공급된 수리품은 함정, 나쁜"
+    }
   },
   "不快点走会死的哟": {
     "Translation": "Hurry up or we'll die!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不快点走会死的哟",
+      "TW": "不快點走會死的喲",
+      "US": "Hurry up or we'll die!",
+      "JP": "早く行かないで死ぬ。",
+      "KR": "빨리 가면 죽을 것이다."
+    }
   },
   "再次感谢你游玩本地图": {
     "Translation": "Thank you again for playing this map.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再次感谢你游玩本地图",
+      "TW": "再次感謝你遊玩本地圖",
+      "US": "Thank you again for playing this map.",
+      "JP": "地図を再度遊んでくれてありがとう。",
+      "KR": "다시 한 번 지도를 재생해 주셔서 감사합니다."
+    }
   },
   "哼哼哼": {
     "Translation": "Hmm hmm hmm",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哼哼哼",
+      "TW": "哼哼哼",
+      "US": "Hmm hmm hmm",
+      "JP": "こんにちは",
+      "KR": ""
+    }
   },
   "地图由子沫official制作": {
     "Translation": "Map created by 子沫official. EN Translation: Allenw @ Ozlin Server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：子沫official",
+      "TW": "地圖作者：子沫official",
+      "US": "Map by 子沫official",
+      "JP": "マップ制作：子沫official",
+      "KR": "맵 제작: 子沫official"
+    }
   },
   "希望你有一个好的体验": {
     "Translation": "Hope you have a good experience.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "希望你有一个好的体验",
+      "TW": "希望你有一個好的體驗",
+      "US": "Hope you have a good experience.",
+      "JP": "良い体験をお持ちいただければと思います。",
+      "KR": "좋은 경험이 있기를 바랍니다."
+    }
   },
   "感谢所有帮助过我的人": {
     "Translation": "Thanks to everyone who has helped me.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢所有帮助过我的人",
+      "TW": "感謝所有幫助過我的人",
+      "US": "Thanks to everyone who has helped me.",
+      "JP": "私を助けてくれたすべての人に感謝。",
+      "KR": "저를 도와주신 모든 분들께 감사드립니다."
+    }
   },
   "感谢所有帮助过我的对我进行指导的人": {
     "Translation": "Thanks to everyone who has guided me.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢所有帮助过我的对我进行指导的人",
+      "TW": "感謝所有幫助過我的對我進行指導的人",
+      "US": "Thanks to everyone who has guided me.",
+      "JP": "私を指導してくれたすべての人に感謝します。",
+      "KR": "저를 안내해 주신 모든 분들께 감사드립니다."
+    }
   },
   "感谢礼绮罗Reikira的粒子特效": {
     "Translation": "Thanks to Reikira for the particle effects.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢礼绮罗Reikira的粒子特效",
+      "TW": "感謝禮綺羅Reikira的粒子特效",
+      "US": "Thanks to Reikira for the particle effects.",
+      "JP": "Reikiraの粒子特有効果に感謝します。",
+      "KR": "덕분에  ⁇ 로Reikira의 입자 특수 효과"
+    }
   },
   "有个衰哥调了第一关": {
     "Translation": "Someone switched to the first level.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有个衰哥调了第一关",
+      "TW": "有個衰哥調了第一關",
+      "US": "Someone switched to the first level.",
+      "JP": "ひとつひとつ、最初の曲がり。",
+      "KR": "한 번의 엉덩이가 첫 번째 엉덩이를 옮겼다."
+    }
   },
   "有个衰哥调了第三关": {
     "Translation": "Someone switched to the third level.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有个衰哥调了第三关",
+      "TW": "有個衰哥調了第三關",
+      "US": "Someone switched to the third level.",
+      "JP": "ひとつひとつ、三番目に変身した。",
+      "KR": "한 잔이 세 번째 잔을 옮겼다."
+    }
   },
   "有个衰哥调了第二关": {
     "Translation": "Someone switched to the second level.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有个衰哥调了第二关",
+      "TW": "有個衰哥調了第二關",
+      "US": "Someone switched to the second level.",
+      "JP": "ひとつひとつ、二つ目を変えた。",
+      "KR": "두 번째 잔디가  ⁇ 다."
+    }
   },
   "未完待续": {
     "Translation": "To be continued.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "未完待续",
+      "TW": "未完待續",
+      "US": "To be continued.",
+      "JP": "未完成 継続",
+      "KR": "끝나지 않은 계속"
+    }
   },
   "欢迎来到彩蛋房": {
     "Translation": "Welcome to the Easter egg room.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到彩蛋房",
+      "TW": "歡迎來到彩蛋房",
+      "US": "Welcome to the Easter egg room.",
+      "JP": "卵屋へようこそ。",
+      "KR": "달걀 룸에 오신 것을 환영합니다."
+    }
   },
   "这是我的第一张地图": {
     "Translation": "This is my first map.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图",
+      "TW": "這是我的第一張地圖",
+      "US": "This is my first map.",
+      "JP": "これが私の最初の地図です。",
+      "KR": "이것이 제 첫 번째 지도입니다."
+    }
   },
   "AI:院门需要10秒打开": {
     "Translation": "AI: The courtyard door needs 10 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:院门需要10秒打开",
+      "TW": "AI:院門需要10秒開啟",
+      "US": "AI: The courtyard door needs 10 seconds to open.",
+      "JP": "ドアを開けるには10秒かかる。",
+      "KR": "문을 열면 10초가 걸린다."
+    }
   },
   "  访问码语者   ": {
     "Translation": "  Access Code Speaker   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "访问码语者",
+      "TW": "訪問碼語者",
+      "US": "Access Code Speaker",
+      "JP": "通話者への訪問",
+      "KR": "코드어 방문자"
+    }
   },
   "检测到传送能量,还需要5秒": {
     "Translation": "Detected teleportation energy, needs another 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到传送能量,还需要5秒",
+      "TW": "檢測到傳送能量,還需要5秒",
+      "US": "Detected teleportation energy, needs another 5 seconds.",
+      "JP": "エネルギーの伝達を検出するには、5秒かかります。",
+      "KR": "에너지를 전달하는 데 5초가 걸린다."
+    }
   },
   "AI:传送还需要5秒": {
     "Translation": "AI: Teleportation needs another 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:传送还需要5秒",
+      "TW": "AI:傳送還需要5秒",
+      "US": "AI: Teleportation needs another 5 seconds.",
+      "JP": "AI:送信は5秒かかります。",
+      "KR": "AI : 전송은 5 초 더 걸립니다."
+    }
   },
   "  连线整合  ": {
     "Translation": "  Connection Integration  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连线整合",
+      "TW": "連線整合",
+      "US": "Connection Integration",
+      "JP": "結合線",
+      "KR": "링크 통합"
+    }
   },
   "  虎鲨加农炮  ": {
     "Translation": "  Tiger Shark Cannon  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "虎鲨加农炮",
+      "TW": "虎鯊加農炮",
+      "US": "Tiger Shark Cannon",
+      "JP": "虎鲨と農砲",
+      "KR": "호랑이와 농부 총"
+    }
   },
   "AI:还需20秒": {
     "Translation": "AI: Needs another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需20秒",
+      "TW": "AI:還需20秒",
+      "US": "AI: Needs another 20 seconds.",
+      "JP": "AI:まだ20秒かかる",
+      "KR": "AI : 20 초 더 필요합니다."
+    }
   },
   "  红箭  ": {
     "Translation": "  Red Arrow  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "红箭",
+      "TW": "紅箭",
+      "US": "Red Arrow",
+      "JP": "レッド矢",
+      "KR": "붉은 날개"
+    }
   },
   "soldier:此处还需要25秒": {
     "Translation": "soldier: This place needs another 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "soldier:此处还需要25秒",
+      "TW": "soldier:此處還需要25秒",
+      "US": "soldier: This place needs another 25 seconds.",
+      "JP": "サウジアラビア:ここには25秒もかかります。",
+      "KR": "군인 : 여기에 25 초가 걸린다."
+    }
   },
   "AI:武器可以将他提前击碎": {
     "Translation": "AI: The weapon can shatter it in advance.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:武器可以将他提前击碎",
+      "TW": "AI:武器可以將他提前擊碎",
+      "US": "AI: The weapon can shatter it in advance.",
+      "JP": "AI:武器は彼を早めに破壊することができます。",
+      "KR": "AI : 무기는 그를 일찍 파괴 할 수 있습니다."
+    }
   },
   "  烈火再燃  ": {
     "Translation": "  Fire Reignited  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "烈火再燃",
+      "TW": "烈火再燃",
+      "US": "Fire Reignited",
+      "JP": "火は再び燃える。",
+      "KR": "불이 다시 불타고 있다."
+    }
   },
   "α:这里有密室,想办法把门打开": {
     "Translation": "α: There's a secret room here; find a way to open the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:这里有密室,想办法把门打开",
+      "TW": "α:這裡有密室,想辦法把門開啟",
+      "US": "α: There's a secret room here; find a way to open the door.",
+      "JP": "A:ここに秘密の部屋があり、ドアを開ける方法を探しています。",
+      "KR": "A : 여기에 숨겨진 방이 있고, 문을 열 수있는 방법이 있습니다."
+    }
   },
   "AI:距离物体破坏还需要30秒": {
     "Translation": "AI: 30 seconds until object destruction.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:距离物体破坏还需要30秒",
+      "TW": "AI:距離物體破壞還需要30秒",
+      "US": "AI: 30 seconds until object destruction.",
+      "JP": "AI:物体の破壊距離は30秒かかります。",
+      "KR": "AI : 물체의 파괴에서 30 초가 걸린다."
+    }
   },
   "α:正在设法将门降下,还剩下5秒": {
     "Translation": "α: Attempting to lower the door; 5 seconds remaining.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:正在设法将门降下,还剩下5秒",
+      "TW": "α:正在設法將門降下,還剩下5秒",
+      "US": "α: Attempting to lower the door; 5 seconds remaining.",
+      "JP": "A:ドアを下げようとしているが、残り5秒。",
+      "KR": "A : 문을 내려 놓으려고 노력하고 있으며, 5 초 남았습니다."
+    }
   },
   "AI:正在将僵尸传送还需要5秒": {
     "Translation": "AI: Teleporting zombies, needs another 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在将僵尸传送还需要5秒",
+      "TW": "AI:正在將殭屍傳送還需要5秒",
+      "US": "AI: Teleporting zombies, needs another 5 seconds.",
+      "JP": "AI:ゾンビを送信するのに5秒かかる",
+      "KR": "AI: 좀비를 전달하는 데 5초가 걸린다."
+    }
   },
   "解锁 01 水刀和风刀形态": {
     "Translation": "Unlock 01 Water Blade and Wind Blade forms.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "解锁 01 水刀和风刀形态",
+      "TW": "解鎖 01 水刀和風刀形態",
+      "US": "Unlock 01 Water Blade and Wind Blade forms.",
+      "JP": "開閉 01 水刀と風刀の形",
+      "KR": "01 물 칼과 바람 칼의 형태"
+    }
   },
   "解锁 roze 连刀": {
     "Translation": "Unlock Roze linked blades.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "解锁 roze 连刀",
+      "TW": "解鎖 roze 連刀",
+      "US": "Unlock Roze linked blades.",
+      "JP": "ローズ ナイフ 開閉",
+      "KR": "장미를 끄는 칼"
+    }
   },
   "  黑洞  ": {
     "Translation": "  Black Hole  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑洞",
+      "TW": "黑洞",
+      "US": "Black Hole",
+      "JP": "ブラックホール",
+      "KR": "검은 구멍"
+    }
   },
   "  鹰式推进器  ": {
     "Translation": "  Eagle Propulsor  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "鹰式推进器",
+      "TW": "鷹式推進器",
+      "US": "Eagle Propulsor",
+      "JP": "オオカミの推進器",
+      "KR": ""
+    }
   },
   "  妨碍波纹  ": {
     "Translation": "  Disruption Wave  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "妨碍波纹",
+      "TW": "妨礙波紋",
+      "US": "Disruption Wave",
+      "JP": "波動を妨げる。",
+      "KR": "⁇ 을 방해한다."
+    }
   },
   "  暴风偏向  ": {
     "Translation": "  Storm Deflection  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "暴风偏向",
+      "TW": "暴風偏向",
+      "US": "Storm Deflection",
+      "JP": "嵐の偏向",
+      "KR": "폭풍의 방향"
+    }
   },
   "--  能量  --": {
     "Translation": "--  Energy  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--  能量  --",
+      "TW": "--  能量  --",
+      "US": "--  Energy  --",
+      "JP": "エネルギー -",
+      "KR": "- 에너지 -"
+    }
   },
   "AI:还需要10秒": {
     "Translation": "AI: Needs another 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要10秒",
+      "TW": "AI:還需要10秒",
+      "US": "AI: Needs another 10 seconds.",
+      "JP": "AI:さらに10秒かかる",
+      "KR": "AI : 10 초 더 필요합니다."
+    }
   },
   "--  传送  --": {
     "Translation": "--  Teleportation  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--  传送  --",
+      "TW": "--  傳送  --",
+      "US": "--  Teleportation  --",
+      "JP": "送信 -",
+      "KR": "- 전송 -"
+    }
   },
   "  永恒的观测者  ": {
     "Translation": "  Eternal Observer  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "永恒的观测者",
+      "TW": "永恆的觀測者",
+      "US": "Eternal Observer",
+      "JP": "永遠の観察者",
+      "KR": "영원한 관찰자"
+    }
   },
   "α:还需要25秒": {
     "Translation": "α: Needs another 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:还需要25秒",
+      "TW": "α:還需要25秒",
+      "US": "α: Needs another 25 seconds.",
+      "JP": "A:25秒かかります。",
+      "KR": "A : 25 초가 걸립니다."
+    }
   },
   "Ai:距离破译机械门还需要15秒": {
     "Translation": "Ai: 15 seconds until the mechanical door is decrypted.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Ai:距离破译机械门还需要15秒",
+      "TW": "Ai:距離破譯機械門還需要15秒",
+      "US": "Ai: 15 seconds until the mechanical door is decrypted.",
+      "JP": "AI:機械ドアの解体距離はさらに15秒かかります。",
+      "KR": "AI : 분해 기계 문에서 15 초 더 걸립니다."
+    }
   },
   "AI:即将破门而入": {
     "Translation": "AI: About to break through the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:即将破门而入",
+      "TW": "AI:即將破門而入",
+      "US": "AI: About to break through the door.",
+      "JP": "タグ : 入り口が近づく",
+      "KR": "AI : 문을 뚫고 들어가고 있습니다."
+    }
   },
   "α:保持火力压制,稍后": {
     "Translation": "α: Maintain fire suppression, for now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:保持火力压制,稍后",
+      "TW": "α:保持火力壓制,稍後",
+      "US": "α: Maintain fire suppression, for now.",
+      "JP": "α:火の圧縮を維持し、後で",
+      "KR": "A : 불 압축을 유지하고 나중에"
+    }
   },
   "AI:还需10秒": {
     "Translation": "AI: Needs another 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需10秒",
+      "TW": "AI:還需10秒",
+      "US": "AI: Needs another 10 seconds.",
+      "JP": "AI:まだ10秒かかる",
+      "KR": "AI : 10 초 더 필요합니다."
+    }
   },
   "AI:启用！": {
     "Translation": "AI: Activating!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:启用！",
+      "TW": "AI:啟用！",
+      "US": "AI: Activating!",
+      "JP": "AI: アクティベート!",
+      "KR": "AI : 활성화!"
+    }
   },
   "AI:机械门还需要5秒开启": {
     "Translation": "AI: The mechanical door needs another 5 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:机械门还需要5秒开启",
+      "TW": "AI:機械門還需要5秒開啟",
+      "US": "AI: The mechanical door needs another 5 seconds to open.",
+      "JP": "AI:機械のドアは5秒で開く必要があります。",
+      "KR": "AI: 기계 문은 5 초 더 열려야합니다."
+    }
   },
   "AI:还需要5秒,准备": {
     "Translation": "AI: Needs another 5 seconds, prepare.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要5秒,准备",
+      "TW": "AI:還需要5秒,準備",
+      "US": "AI: Needs another 5 seconds, prepare.",
+      "JP": "5秒もかかるので、準備が整いました。",
+      "KR": "AI : 5 초 더 필요합니다, 준비"
+    }
   },
   "AI:还需要5秒,准备!": {
     "Translation": "AI: Needs another 5 seconds, get ready!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要5秒,准备!",
+      "TW": "AI:還需要5秒,準備!",
+      "US": "AI: Needs another 5 seconds, get ready!",
+      "JP": "5秒もかかるので、準備が整いました!",
+      "KR": "5초가 걸리는데 준비가 되었습니다."
+    }
   },
   "AI:还需要5秒.": {
     "Translation": "AI: Needs another 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要5秒.",
+      "TW": "AI:還需要5秒.",
+      "US": "AI: Needs another 5 seconds.",
+      "JP": "AI:さらに5秒かかります。",
+      "KR": "AI : 5 초 더 필요합니다."
+    }
   },
   "AI:大门关闭中!": {
     "Translation": "AI: The main door is closing!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:大门关闭中!",
+      "TW": "AI:大門關閉中!",
+      "US": "AI: The main door is closing!",
+      "JP": "AI:ドアが閉まっている!",
+      "KR": "AI : 문이 닫혀 있습니다!"
+    }
   },
   "soldier:还需要15秒左右": {
     "Translation": "soldier: Needs about another 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "soldier:还需要15秒左右",
+      "TW": "soldier:還需要15秒左右",
+      "US": "soldier: Needs about another 15 seconds.",
+      "JP": "兵士:さらに約15秒かかる",
+      "KR": "군인 : 약 15 초가 걸린다."
+    }
   },
   "soldier:还需要5秒": {
     "Translation": "soldier: Needs another 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "soldier:还需要5秒",
+      "TW": "soldier:還需要5秒",
+      "US": "soldier: Needs another 5 seconds.",
+      "JP": "兵士:さらに5秒かかる",
+      "KR": "군인 : 5 초 더 필요합니다."
+    }
   },
   "AI:已接入系统,门还需要10秒开启": {
     "Translation": "AI: Connected to the system, the door needs another 10 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:已接入系统,门还需要10秒开启",
+      "TW": "AI:已接入系統,門還需要10秒開啟",
+      "US": "AI: Connected to the system, the door needs another 10 seconds to open.",
+      "JP": "AI:システムが接続されており、ドアが開くのに10秒かかります。",
+      "KR": "AI: 시스템에 접속되었고 문은 10초 더 열립니다."
+    }
   },
   "AI:障碍需要30秒解除": {
     "Translation": "AI: The obstacle needs 30 seconds to lift.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:障碍需要30秒解除",
+      "TW": "AI:障礙需要30秒解除",
+      "US": "AI: The obstacle needs 30 seconds to lift.",
+      "JP": "AI:障害を解消するには30秒かかる",
+      "KR": "AI : 장애물 30 초가 필요합니다."
+    }
   },
   "AI:密室还需要10秒开启": {
     "Translation": "AI: The secret room needs another 10 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:密室还需要10秒开启",
+      "TW": "AI:密室還需要10秒開啟",
+      "US": "AI: The secret room needs another 10 seconds to open.",
+      "JP": "AI:閉鎖室は10秒かかる",
+      "KR": "AI : 닫힌 방은 10 초 더 열려야합니다."
+    }
   },
   "AI:正在远程清理后方道路,还需要40秒": {
     "Translation": "AI: Remotely clearing the road behind, needs another 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:正在远程清理后方道路,还需要40秒",
+      "TW": "AI:正在遠端清理後方道路,還需要40秒",
+      "US": "AI: Remotely clearing the road behind, needs another 40 seconds.",
+      "JP": "AI:遠隔で後ろの道を掃除するのに、まだ40秒かかる",
+      "KR": "AI: 멀리서 뒤쪽 도로를 청소하고, 40 초 더 걸립니다."
+    }
   },
   "AI:还需要20秒": {
     "Translation": "AI: Needs another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:还需要20秒",
+      "TW": "AI:還需要20秒",
+      "US": "AI: Needs another 20 seconds.",
+      "JP": "AI:まだ20秒かかります。",
+      "KR": "AI : 20 초 더 필요합니다."
+    }
   },
   "AI:坚持住,请不要放弃,还需要20秒": {
     "Translation": "AI: Hold on, please don't give up, another 20 seconds needed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AI:坚持住,请不要放弃,还需要20秒",
+      "TW": "AI:堅持住,請不要放棄,還需要20秒",
+      "US": "AI: Hold on, please don't give up, another 20 seconds needed.",
+      "JP": "AI: 続けてください、あきらめないでください、20秒かかります。",
+      "KR": "AI : 굳게 서서 포기하지 마십시오, 20 초 더 걸릴 것입니다."
+    }
   },
   "α:还需要15秒": {
     "Translation": "α: Needs another 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:还需要15秒",
+      "TW": "α:還需要15秒",
+      "US": "α: Needs another 15 seconds.",
+      "JP": "A:さらに15秒かかります。",
+      "KR": "A : 15 초가 걸립니다."
+    }
   },
   "α:还需要5秒": {
     "Translation": "α: Needs another 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:还需要5秒",
+      "TW": "α:還需要5秒",
+      "US": "α: Needs another 5 seconds.",
+      "JP": "A:さらに5秒かかります。",
+      "KR": "A : 5 초 더 걸립니다."
+    }
   },
   "α:退到林中去": {
     "Translation": "α: Retreat to the forest.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "α:退到林中去",
+      "TW": "α:退到林中去",
+      "US": "α: Retreat to the forest.",
+      "JP": "A:森に戻る。",
+      "KR": "A : 숲으로 돌아가기"
+    }
   },
   "  序章:任务开始  ": {
     "Translation": "  序章:任务开始  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "序章:任务开始",
+      "TW": "序章:任務開始",
+      "US": "Title: The task begins",
+      "JP": "タグ : ミッション開始",
+      "KR": "원래 제목: Mission Begins"
+    }
   },
   "part 1": {
     "Translation": "part 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "part 1",
+      "JP": "パート1",
+      "KR": "부분 1"
+    }
   },
   "黑棺充能完毕": {
     "Translation": "黑棺充能完毕",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑棺充能完毕",
+      "TW": "黑棺充能完畢",
+      "US": "The black cage is complete.",
+      "JP": "黒棺が完成。",
+      "KR": "블랙 카펫이 끝났다."
+    }
   },
   "  NO.39 希望皇 霍普   ": {
     "Translation": "  NO.39 希望皇 霍普   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "NO.39 希望皇 霍普",
+      "TW": "NO.39 希望皇 霍普",
+      "US": "No.39 Hope King Hop",
+      "JP": "第39話 希望皇ホップ",
+      "KR": "No.39 희망 왕 호프"
+    }
   }
 }

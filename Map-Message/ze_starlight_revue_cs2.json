@@ -1,299 +1,756 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "学校大门还有40秒打开": {
     "Translation": "The school gate will open in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "学校大门还有40秒打开",
+      "TW": "學校大門還有40秒開啟",
+      "US": "The school gate will open in 40 seconds.",
+      "JP": "学校の門は40秒も開いています。",
+      "KR": "학교 문은 40초 정도 열려있다."
+    }
   },
   "等待30秒迷宫的栅栏门打开": {
     "Translation": "Wait 30 seconds for the maze gate to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待30秒迷宫的栅栏门打开",
+      "TW": "等待30秒迷宮的柵欄門開啟",
+      "US": "Wait 30 seconds for the maze gate to open.",
+      "JP": "30秒待って迷宮の ⁇ 門が開かれる。",
+      "KR": "30초 기다리는 미로의 벽돌 문이 열립니다."
+    }
   },
   "走廊被东西挡住了，从教室里绕过去吧": {
     "Translation": "The corridor is blocked; go around from the classroom.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走廊被东西挡住了，从教室里绕过去吧",
+      "TW": "走廊被東西擋住了，從教室裡繞過去吧",
+      "US": "The corridor is blocked; go around from the classroom.",
+      "JP": "廊下は物に閉じ込められて、教室から周りを回る。",
+      "KR": "거리에는 물건이 막혀 있고, 교실에서 벗어나라."
+    }
   },
   "等待30秒教室后门打开": {
     "Translation": "Wait 30 seconds for the classroom back door to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待30秒教室后门打开",
+      "TW": "等待30秒教室後門開啟",
+      "US": "Wait 30 seconds for the classroom back door to open.",
+      "JP": "30秒待って教室の後ろのドアが開きます。",
+      "KR": "30초 정도 기다려서 교실 뒤쪽 문이 열립니다."
+    }
   },
   "等待30秒舞蹈室的门打开": {
     "Translation": "Wait 30 seconds for the dance room door to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待30秒舞蹈室的门打开",
+      "TW": "等待30秒舞蹈室的門開啟",
+      "US": "Wait 30 seconds for the dance room door to open.",
+      "JP": "30秒待ってダンスルームのドアが開きます。",
+      "KR": "30초 댄스 룸의 문이 열립니다."
+    }
   },
   "图书室的门还有10秒打开": {
     "Translation": "The library door will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图书室的门还有10秒打开",
+      "TW": "圖書室的門還有10秒開啟",
+      "US": "The library door will open in 10 seconds.",
+      "JP": "図書館のドアは10秒も開いています。",
+      "KR": "도서관 문은 10초 정도 열려있다."
+    }
   },
   "图书室的后门在25秒后打开": {
     "Translation": "The back door of the library will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图书室的后门在25秒后打开",
+      "TW": "圖書室的後門在25秒後開啟",
+      "US": "The back door of the library will open in 25 seconds.",
+      "JP": "図書館の後ろのドアは25秒で開きます。",
+      "KR": "도서관의 뒷문은 25초 후에 열립니다."
+    }
   },
   "等待10秒教室前门打开": {
     "Translation": "Wait 10 seconds for the classroom front door to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待10秒教室前门打开",
+      "TW": "等待10秒教室前門開啟",
+      "US": "Wait 10 seconds for the classroom front door to open.",
+      "JP": "10秒待って教室の前門が開きます。",
+      "KR": "10초 기다리며 교실 앞 문이 열립니다."
+    }
   },
   "奇怪，门怎么锁住了，我们再想想其他办法": {
     "Translation": "Strange, why is the door locked? Let's think of another way.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪，门怎么锁住了，我们再想想其他办法",
+      "TW": "奇怪，門怎麼鎖住了，我們再想想其他辦法",
+      "US": "Strange, why is the door locked? Let's think of another way.",
+      "JP": "不思議なことに、どうしてドアが閉まっているのか、私たちはもう別の方法を考える。",
+      "KR": "문이 어떻게 닫혀 있는지 궁금해, 또 다른 방법을 생각해 보자."
+    }
   },
   "那面墙好像坏了，我们看看能不能给它推倒": {
     "Translation": "That wall seems broken; let's see if we can push it down.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那面墙好像坏了，我们看看能不能给它推倒",
+      "TW": "那面牆好像壞了，我們看看能不能給它推倒",
+      "US": "That wall seems broken; let's see if we can push it down.",
+      "JP": "壁が壊れてしまい、倒れてしまい、見てみよう。",
+      "KR": "그 벽이 찢어졌던 것처럼 보이고, 그 벽을 던질 수 있는지 살펴보자."
+    }
   },
   "电梯门还有30秒打开": {
     "Translation": "The elevator door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门还有30秒打开",
+      "TW": "電梯門還有30秒開啟",
+      "US": "The elevator door will open in 30 seconds.",
+      "JP": "エレベーターのドアは30秒も開いている。",
+      "KR": "엘리베이터 문은 30초 정도 열려 있습니다."
+    }
   },
   "舞台将在10秒后开启": {
     "Translation": "The stage will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "舞台将在10秒后开启",
+      "TW": "舞臺將在10秒後開啟",
+      "US": "The stage will open in 10 seconds.",
+      "JP": "舞台は10秒後に開幕します。",
+      "KR": "무대는 10초 후에 열립니다."
+    }
   },
   "找到九名少女开启电梯": {
     "Translation": "Find nine girls to activate the elevator.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到九名少女开启电梯",
+      "TW": "找到九名少女開啟電梯",
+      "US": "Find nine girls to activate the elevator.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "找到了西条克洛迪娜": {
     "Translation": "Found Claudine Saijo.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了西条克洛迪娜",
+      "TW": "找到了西條克洛迪娜",
+      "US": "Found Claudine Saijo.",
+      "JP": "ウエスト・クラウディナを見つけた。",
+      "KR": "서부 클로디나를 찾았습니다."
+    }
   },
   "找到了天堂真矢": {
     "Translation": "Found Maya Tendo.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了天堂真矢",
+      "TW": "找到了天堂真矢",
+      "US": "Found Maya Tendo.",
+      "JP": "真の天国を見つけた。",
+      "KR": "진짜 천국을 찾았습니다."
+    }
   },
   "找到了花柳香子": {
     "Translation": "Found Kaoruko Hanayagi.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了花柳香子",
+      "TW": "找到了花柳香子",
+      "US": "Found Kaoruko Hanayagi.",
+      "JP": "花の香りを見つけました。",
+      "KR": "꽃 냄새를 찾았습니다."
+    }
   },
   "找到了神乐光": {
     "Translation": "Found Hikari Kagura.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了神乐光",
+      "TW": "找到了神樂光",
+      "US": "Found Hikari Kagura.",
+      "JP": "神の光を見つけました。",
+      "KR": "신의 빛을 찾았습니다."
+    }
   },
   "找到了露崎真昼": {
     "Translation": "Found Mahiru Tsuyuzaki.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了露崎真昼",
+      "TW": "找到了露崎真晝",
+      "US": "Found Mahiru Tsuyuzaki.",
+      "JP": "ルーザキの昼間を見つけた。",
+      "KR": "루사키를 찾았습니다."
+    }
   },
   "找到了爱城华恋": {
     "Translation": "Found Karen Aijo.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了爱城华恋",
+      "TW": "找到了愛城華戀",
+      "US": "Found Karen Aijo.",
+      "JP": "愛の街を見つけた。",
+      "KR": "사랑의 도시를 찾았습니다."
+    }
   },
   "找到了大场奈奈": {
     "Translation": "Found Nana Daiba.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了大场奈奈",
+      "TW": "找到了大場奈奈",
+      "US": "Found Nana Daiba.",
+      "JP": "ナナの大場を見つけた。",
+      "KR": "큰 니나를 찾았습니다."
+    }
   },
   "找到了星见纯那": {
     "Translation": "Found Junna Hoshimi.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了星见纯那",
+      "TW": "找到了星見純那",
+      "US": "Found Junna Hoshimi.",
+      "JP": "星を見つけたのは純粋。",
+      "KR": "별을 보니 그 순수한"
+    }
   },
   "找到了石动双叶": {
     "Translation": "Found Futaba Isurugi.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了石动双叶",
+      "TW": "找到了石動雙葉",
+      "US": "Found Futaba Isurugi.",
+      "JP": "石の二葉が見つかりました。",
+      "KR": "두 개의 돌을 찾았습니다."
+    }
   },
   "舞台将在55秒后开启": {
     "Translation": "The stage will open in 55 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "舞台将在55秒后开启",
+      "TW": "舞臺將在55秒後開啟",
+      "US": "The stage will open in 55 seconds.",
+      "JP": "舞台は55秒後に開幕します。",
+      "KR": "무대는 55초 후에 열립니다."
+    }
   },
   "v0.15": {
     "Translation": "v0.15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "v0.15",
+      "JP": "",
+      "KR": "V0.15 쪽"
+    }
   },
   "这是我的第一张地图,重置GO时期的少女歌剧": {
     "Translation": "This is my first map, a reset of the CSGO era of the Revue Starlight.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图,重置GO时期的少女歌剧",
+      "TW": "這是我的第一張地圖,重置GO時期的少女歌劇",
+      "US": "This is my first map, a reset of the CSGO era of the Revue Starlight.",
+      "JP": "これは私の最初の地図で、GO時代の少女オペラを再編しました。",
+      "KR": "이것은 내 첫 번째 지도, GO 시대의 소녀 오페라 재설정"
+    }
   },
   "如遇到地图bug，请到我创意工坊下留言": {
     "Translation": "If you encounter any map bugs, please leave a message in my Steam workshop page.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如遇到地图bug，请到我创意工坊下留言",
+      "TW": "如遇到地圖bug，請到我創意工坊下留言",
+      "US": "If you encounter any map bugs, please leave a message in my Steam workshop page.",
+      "JP": "地図バグに遭遇した場合は、私のクリエイティブワークショップにメッセージを送ってください。",
+      "KR": "만약 당신이 지도 버그를 만났다면, 내 창조적 인 워크샵 아래에 메시지를 보내 주십시오."
+    }
   },
   "建议打开地图音乐体验更佳": {
     "Translation": "It is recommended to turn on the map music for a better experience. (snd_musicvolume 0.5)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "建议打开地图音乐体验更佳",
+      "TW": "建議開啟地圖音樂體驗更佳",
+      "US": "It is recommended to turn on the map music for a better experience. (snd_musicvolume 0.5)",
+      "JP": "地図を開く音楽体験をより良くすることをお勧めします。",
+      "KR": "더 나은 음악 경험을 지도에서 열어주는 것이 좋습니다."
+    }
   },
   "祝大家玩的愉快": {
     "Translation": "Wishing everyone a great time.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝大家玩的愉快",
+      "TW": "祝大家玩的愉快",
+      "US": "Wishing everyone a great time.",
+      "JP": "みんなで遊んで楽しめますように。",
+      "KR": "모두가 즐겁게 놀기를 바랍니다."
+    }
   },
   "奇怪,学校大门怎么进不去,快进左边的小树林": {
     "Translation": "Strange, why can't we enter the school gate? Quick, go into the small bushes on the left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪,学校大门怎么进不去,快进左边的小树林",
+      "TW": "奇怪,學校大門怎麼進不去,快進左邊的小樹林",
+      "US": "Strange, why can't we enter the school gate? Quick, go into the small bushes on the left.",
+      "JP": "不思議なことに、学校のドアはどうやって入れないのか、左側の小さな森へ。",
+      "KR": "학교 문이 들어오지 못하고, 왼쪽에 있는 작은 숲으로 들어갈 수 있다."
+    }
   },
   "打碎了所有长颈鹿,守住30秒等待星星上升": {
     "Translation": "Smashed all the giraffes, hold for 30 seconds and wait for the stars to rise.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打碎了所有长颈鹿,守住30秒等待星星上升",
+      "TW": "打碎了所有長頸鹿,守住30秒等待星星上升",
+      "US": "Smashed all the giraffes, hold for 30 seconds and wait for the stars to rise.",
+      "JP": "すべての長い首のカエルを壊し、星が上昇するのを待つ30秒を維持します。",
+      "KR": "모든 긴 목구멍을 찢어 버리고, 별이 올라갈 때까지 30 초 동안 기다리고 있습니다."
+    }
   },
   "守住20秒等待平台下降": {
     "Translation": "Hold for 20 seconds and wait for the platform to descend.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住20秒等待平台下降",
+      "TW": "守住20秒等待平臺下降",
+      "US": "Hold for 20 seconds and wait for the platform to descend.",
+      "JP": "20秒待ってプラットフォームが下がる。",
+      "KR": "20초 기다리며 플랫폼이 떨어지는 것을 지키십시오."
+    }
   },
   "僵尸将在3秒后传送": {
     "Translation": "Zombies will be teleported in 3 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在3秒后传送",
+      "TW": "殭屍將在3秒後傳送",
+      "US": "Zombies will be teleported in 3 seconds.",
+      "JP": "ゾンビは3秒で送られる。",
+      "KR": "좀비는 3초 후에 전달됩니다."
+    }
   },
   "我们需要打碎两边水晶才能继续前进": {
     "Translation": "We need to smash the crystals on both sides to proceed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要打碎两边水晶才能继续前进",
+      "TW": "我們需要打碎兩邊水晶才能繼續前進",
+      "US": "We need to smash the crystals on both sides to proceed.",
+      "JP": "両側のクリスタルを壊して進む必要がある。",
+      "KR": "우리는 앞으로 나아가기 위해 두 측면의 크리스탈을 찢어야합니다."
+    }
   },
   "我们成功了!守住15秒等待道路出现": {
     "Translation": "We did it! Hold for 15 seconds and wait for the road to appear.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们成功了!守住15秒等待道路出现",
+      "TW": "我們成功了!守住15秒等待道路出現",
+      "US": "We did it! Hold for 15 seconds and wait for the road to appear.",
+      "JP": "15秒待って、道が現れる。",
+      "KR": "우리는 성공했습니다! 15 초 동안 도로가 나타나기를 기다리십시오."
+    }
   },
   "我们将在20秒后传送": {
     "Translation": "We will teleport in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将在20秒后传送",
+      "TW": "我們將在20秒後傳送",
+      "US": "We will teleport in 20 seconds.",
+      "JP": "20秒以内に送信します。",
+      "KR": "우리는 20 초 후에 전달됩니다."
+    }
   },
   "路被堵住了，守住20秒检查一下哪道门是正确的门": {
     "Translation": "The path is blocked; hold for 20 seconds and check which door is the correct one.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路被堵住了，守住20秒检查一下哪道门是正确的门",
+      "TW": "路被堵住了，守住20秒檢查一下哪道門是正確的門",
+      "US": "The path is blocked; hold for 20 seconds and check which door is the correct one.",
+      "JP": "道路が閉鎖され、20秒間、どのドアが正しいかをチェックする。",
+      "KR": "도로가 닫혀 있고, 20초 동안 지켜보고 어느 문이 올바른 문인지 확인하십시오."
+    }
   },
   "又来?继续守住20秒寻找正确的门": {
     "Translation": "Again? Continue to hold for 20 seconds to find the correct door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "又来?继续守住20秒寻找正确的门",
+      "TW": "又來?繼續守住20秒尋找正確的門",
+      "US": "Again? Continue to hold for 20 seconds to find the correct door.",
+      "JP": "20秒間、正しいドアを見つける。",
+      "KR": "20초 동안 계속 서서 올바른 문을 찾으십시오."
+    }
   },
   "快站到架子下面去守住15秒": {
     "Translation": "Quick, stand under the rack and hold for 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快站到架子下面去守住15秒",
+      "TW": "快站到架子下面去守住15秒",
+      "US": "Quick, stand under the rack and hold for 15 seconds.",
+      "JP": "⁇ に立って、15秒間保管する。",
+      "KR": "⁇  아래에 서서 15초 동안 지키십시오."
+    }
   },
   "AFK将在5秒后传送": {
     "Translation": "AFK will be teleported in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK将在5秒后传送",
+      "TW": "AFK將在5秒後傳送",
+      "US": "AFK will be teleported in 5 seconds.",
+      "JP": "AFKは5秒後に送信されます。",
+      "KR": "AFK는 5초 후에 전송됩니다."
+    }
   },
   "平台将在15秒后开始移动，注意其他平台上的僵尸": {
     "Translation": "The platform will start moving in 15 seconds; watch out for zombies on other platforms.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台将在15秒后开始移动，注意其他平台上的僵尸",
+      "TW": "平臺將在15秒後開始移動，注意其他平臺上的殭屍",
+      "US": "The platform will start moving in 15 seconds; watch out for zombies on other platforms.",
+      "JP": "プラットフォームは15秒後に動き始め、他のプラットフォームのゾンビに注意を払う",
+      "KR": "플랫폼은 15 초 후에 이동하기 시작하고 다른 플랫폼의 좀비에주의를 기울일 것입니다."
+    }
   },
   "梯子开放了，快走！": {
     "Translation": "The ladder is open; hurry up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梯子开放了，快走！",
+      "TW": "梯子開放了，快走！",
+      "US": "The ladder is open; hurry up!",
+      "JP": "階段が開いて、行こう!",
+      "KR": "계단이 열려 있고, 이제 가자!"
+    }
   },
   "AFK3秒后传送": {
     "Translation": "AFK will be teleported in 3 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK3秒后传送",
+      "TW": "AFK3秒後傳送",
+      "US": "AFK will be teleported in 3 seconds.",
+      "JP": "AFK3秒後に送信",
+      "KR": "AFK3 초 후에 전송"
+    }
   },
   "星星马上就要消失了，快走!": {
     "Translation": "The stars are about to disappear; hurry up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "星星马上就要消失了，快走!",
+      "TW": "星星馬上就要消失了，快走!",
+      "US": "The stars are about to disappear; hurry up!",
+      "JP": "星はすぐに消えていく!",
+      "KR": "별은 곧 사라지고, 곧 떠나야 한다."
+    }
   },
   "AFK将在15秒后开启": {
     "Translation": "AFK will be teleported in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK将在15秒后开启",
+      "TW": "AFK將在15秒後開啟",
+      "US": "AFK will be teleported in 15 seconds.",
+      "JP": "AFKは15秒後にオープンします。",
+      "KR": "AFK는 15초 후에 열립니다."
+    }
   },
   "鸟笼将在5秒后上升": {
     "Translation": "The birdcage will rise in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "鸟笼将在5秒后上升",
+      "TW": "鳥籠將在5秒後上升",
+      "US": "The birdcage will rise in 5 seconds.",
+      "JP": "鳥の檻は5秒で上昇する。",
+      "KR": "새의 상자는 5초 후에 상승할 것입니다."
+    }
   },
   "第一道铁门还有20秒打开": {
     "Translation": "The first iron gate will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一道铁门还有20秒打开",
+      "TW": "第一道鐵門還有20秒開啟",
+      "US": "The first iron gate will open in 20 seconds.",
+      "JP": "最初の鉄の門は20秒も開いている。",
+      "KR": "첫 번째 철도 문은 20초 정도 열려 있습니다."
+    }
   },
   "第二道铁门还有20秒打开": {
     "Translation": "The second iron gate will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二道铁门还有20秒打开",
+      "TW": "第二道鐵門還有20秒開啟",
+      "US": "The second iron gate will open in 20 seconds.",
+      "JP": "",
+      "KR": "두 번째 철도 문은 20초 더 열려 있습니다."
+    }
   },
   "第三道铁门还有5秒打开": {
     "Translation": "The third iron gate will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第三道铁门还有5秒打开",
+      "TW": "第三道鐵門還有5秒開啟",
+      "US": "The third iron gate will open in 5 seconds.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "站在鸟笼里等待30秒传送": {
     "Translation": "Stand in the birdcage and wait for 30 seconds to teleport.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "站在鸟笼里等待30秒传送",
+      "TW": "站在鳥籠裡等待30秒傳送",
+      "US": "Stand in the birdcage and wait for 30 seconds to teleport.",
+      "JP": "鳥の檻に立って30秒待って伝達する",
+      "KR": "30초 동안 포도원에 앉아서 전달을 기다리고 있습니다."
+    }
   },
   "AFK将在3秒后开启": {
     "Translation": "AFK will be activated in 3 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK将在3秒后开启",
+      "TW": "AFK將在3秒後開啟",
+      "US": "AFK will be activated in 3 seconds.",
+      "JP": "AFKは3秒後にオープンします。",
+      "KR": "AFK는 3초 후에 열립니다."
+    }
   },
   "检测到没有达成真结局解锁条件": {
     "Translation": "Detected that the conditions for unlocking the true ending have not been met.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到没有达成真结局解锁条件",
+      "TW": "檢測到沒有達成真結局解鎖條件",
+      "US": "Detected that the conditions for unlocking the true ending have not been met.",
+      "JP": "真実の結末に達していないことを確認する条件",
+      "KR": "진정한 결말에 도달하지 못한 조건을 확인합니다."
+    }
   },
   "将开启假结局......": {
     "Translation": "A false ending will be activated......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "将开启假结局......",
+      "TW": "將開啟假結局......",
+      "US": "A false ending will be activated......",
+      "JP": "偽りの終わりが始まる・・・。",
+      "KR": "가짜 끝이 열리게 될 것 같아요.."
+    }
   },
   "20秒后将开启跳刀": {
     "Translation": "Start dodging laser blades in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后将开启跳刀",
+      "TW": "20秒後將開啟跳刀",
+      "US": "Start dodging laser blades in 20 seconds.",
+      "JP": "20秒後にはスイッチが開きます。",
+      "KR": "20초 후에 발굴이 열립니다."
+    }
   },
   "梯子已碎掉": {
     "Translation": "The ladder has broken.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梯子已碎掉",
+      "TW": "梯子已碎掉",
+      "US": "The ladder has broken.",
+      "JP": "階段が壊れてしまった。",
+      "KR": "계단이 찢어졌다."
+    }
   },
   "即将重启舞台......": {
     "Translation": "The stage is about to restart......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将重启舞台......",
+      "TW": "即將重啟舞臺......",
+      "US": "The stage is about to restart......",
+      "JP": "舞台が再開する・・・。",
+      "KR": "무대가 다시 시작될 예정인데..."
+    }
   },
   "v0.19": {
     "Translation": "v0.19",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "v0.19",
+      "JP": "",
+      "KR": ""
+    }
   },
   "感谢诺漫Normann指挥测试": {
     "Translation": "感谢诺漫Normann指挥测试",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢诺漫Normann指挥测试",
+      "TW": "感謝諾漫Normann指揮測試",
+      "US": "Thanks for the Norman Orman Command Test.",
+      "JP": "ノルマンコマンドテストに感謝",
+      "KR": "노르만 노르만 명령 테스트 감사합니다."
+    }
   },
   "此版本不代表最终版本": {
     "Translation": "此版本不代表最终版本",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此版本不代表最终版本",
+      "TW": "此版本不代表最終版本",
+      "US": "This version does not represent the final version.",
+      "JP": "このバージョンは最終バージョンではありません。",
+      "KR": "이 버전은 최종 버전을 나타내지 않습니다."
+    }
   }
 }

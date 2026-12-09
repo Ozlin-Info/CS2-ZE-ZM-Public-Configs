@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Door Open in 30secs.": {
     "Translation": "Door Open in 30secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door Open in 30secs.",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "Door Open in 34secs.": {
     "Translation": "Door Open in 34secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 34 秒后打开！",
+      "TW": "門將在 34 秒後開啟！",
+      "US": "Door Open in 34secs.",
+      "JP": "34秒後に扉が開く！",
+      "KR": "34초 후 문이 열립니다!"
+    }
   },
   "Door Breaks in 30secs.": {
     "Translation": "Door Breaks in 30secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内打破门。",
+      "TW": "30秒內打破門。",
+      "US": "Door Breaks in 30secs.",
+      "JP": "30秒でドアを壊す。",
+      "KR": "30초에 문을 끊는다."
+    }
   }
 }

@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by TaskuVaras and Moltard ": {
     "Translation": " Map by TaskuVaras and Moltard ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：TaskuVaras and Moltard",
+      "TW": "地圖作者：TaskuVaras and Moltard",
+      "US": "Map by TaskuVaras and Moltard",
+      "JP": "マップ制作：TaskuVaras and Moltard",
+      "KR": "맵 제작: TaskuVaras and Moltard"
+    }
   },
   " Special Thanks to nano ": {
     "Translation": " Special Thanks to nano ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢纳米",
+      "TW": "特別感謝奈米",
+      "US": "Special Thanks to nano",
+      "JP": "特別のおかげでナノ",
+      "KR": "덕분에 나노"
+    }
   },
   " Thanks to Unloze and GFLClan.ru ": {
     "Translation": " Thanks to Unloze and GFLClan.ru ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢 Unloze 和 GFLClan.ru",
+      "TW": "感謝 Unloze 和 GFLClan.ru",
+      "US": "Thanks to Unloze and GFLClan.ru",
+      "JP": "Unloze と GFLClan.ru に感謝",
+      "KR": "Unloze와 GFLClan.ru에 감사드립니다."
+    }
   },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " LEVEL: DEAD TREE ": {
     "Translation": " LEVEL: DEAD TREE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: 死树",
+      "TW": "標籤: 死樹",
+      "US": "LEVEL: DEAD TREE",
+      "JP": "レベル:死んだ木",
+      "KR": "레벨 : 죽은 나무"
+    }
   },
   " 40 SECONDS LEFT ": {
     "Translation": " 40 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   },
   " 30 SECONDS LEFT ": {
     "Translation": " 30 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   " 20 SECONDS LEFT ": {
     "Translation": " 20 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " 10 SECONDS LEFT ": {
     "Translation": " 10 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " WARMUP ROUND END ": {
     "Translation": " WARMUP ROUND END ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身结束！",
+      "TW": "熱身結束！",
+      "US": "Warmup over!",
+      "JP": "ウォームアップ終了！",
+      "KR": "워밍업 종료!"
+    }
   },
   " Door opening in 20 seconds ": {
     "Translation": " Door opening in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " Door is open!!! ": {
     "Translation": " Door is open!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "Door is open!!!",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   " Door opening in 30 seconds ": {
     "Translation": " Door opening in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " Door opening in 5 seconds ": {
     "Translation": " Door opening in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " Door is open! RUN!! ": {
     "Translation": " Door is open! RUN!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的! 走吧!",
+      "TW": "門是開放的! 走吧!",
+      "US": "Door is open! RUN!!",
+      "JP": "ドアが開いています! 走りましょう!!",
+      "KR": "문이 열려있다!  ⁇ !"
+    }
   }
 }

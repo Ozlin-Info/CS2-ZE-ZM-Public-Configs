@@ -1,139 +1,340 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "阿罗娜钢盔团和PMC集团合作占领了阿拜多斯学校": {
     "Translation": "Arona: Steel Helmet Group has collaborated with PMC to occupy the Abydos School.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜钢盔团和PMC集团合作占领了阿拜多斯学校",
+      "TW": "阿羅娜鋼盔團和PMC集團合作佔領了阿拜多斯學校",
+      "US": "Arona: Steel Helmet Group has collaborated with PMC to occupy the Abydos School.",
+      "JP": "アロナ・スチール・ヘルメットとPMCグループが協力してアビドス・スクールを占領",
+      "KR": "아로나 스틸 헬멧과 PMC 그룹은 아바이도스 학교를 점령했습니다."
+    }
   },
   "阿罗娜比纳不知为何也来到了阿拜多斯学校": {
     "Translation": "Arona: Binah has also arrived at Abydos School for some reason.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜比纳不知为何也来到了阿拜多斯学校",
+      "TW": "阿羅娜比納不知為何也來到了阿拜多斯學校",
+      "US": "Arona: Binah has also arrived at Abydos School for some reason.",
+      "JP": "アロナ・ビーナは、なぜアビドス学校に来たのか、知らない。",
+      "KR": "아로나 비나는 왜 아바이도스 학교에 왔는지 모르겠다."
+    }
   },
   "阿罗娜好在星野她们已经安全撤出学校了": {
     "Translation": "Arona: Fortunately, Hoshino and the others have safely evacuated the school.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜好在星野她们已经安全撤出学校了",
+      "TW": "阿羅娜好在星野她們已經安全撤出學校了",
+      "US": "Arona: Fortunately, Hoshino and the others have safely evacuated the school.",
+      "JP": "アロナは星野で、彼らは安全に学校から脱退した。",
+      "KR": "아로나가 별자리에 앉아있어서 학교에서 안전하게 벗어났다."
+    }
   },
   "阿罗娜sensei，我们得想办法把学校夺回来": {
     "Translation": "Arona: sensei, we need to find a way to take back the school.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜sensei，我们得想办法把学校夺回来",
+      "TW": "阿羅娜sensei，我們得想辦法把學校奪回來",
+      "US": "Arona: sensei, we need to find a way to take back the school.",
+      "JP": "アロナ・センセイ、学校を取り戻す方法を考えなければならない",
+      "KR": "아로나 센세이, 우리는 학교를 돌려받을 수있는 방법을 찾아야합니다."
+    }
   },
   "30s": {
     "Translation": "30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "10s": {
     "Translation": "10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   "5s": {
     "Translation": "5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "阿罗娜竟然把学校破坏成这样...": {
     "Translation": "Arona: Can't believe they actually destroyed the school like this...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜竟然把学校破坏成这样...",
+      "TW": "阿羅娜竟然把學校破壞成這樣...",
+      "US": "Arona: Can't believe they actually destroyed the school like this...",
+      "JP": "アロナが学校を破壊したのは、",
+      "KR": "아로나가 학교를 이렇게 망치게 했는데.."
+    }
   },
   "无人机支援已到达": {
     "Translation": "Drone support has arrived.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无人机支援已到达",
+      "TW": "無人機支援已到達",
+      "US": "Drone support has arrived.",
+      "JP": "無人支援が到着。",
+      "KR": "무인 지원이 도착했습니다."
+    }
   },
   "20s": {
     "Translation": "20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "ZM TP 15s": {
     "Translation": "ZM TP 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
+      "US": "Zombies teleport in 15 seconds!",
+      "JP": "15秒後にゾンビが転送される！",
+      "KR": "15초 후 좀비가 순간이동합니다!"
+    }
   },
   "阿罗娜请小心，侦测到一名钢盔团成员躲在后面": {
     "Translation": "Arona: please be careful, detected a Steel Helmet Group member hiding behind.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜请小心，侦测到一名钢盔团成员躲在后面",
+      "TW": "阿羅娜請小心，偵測到一名鋼盔團成員躲在後面",
+      "US": "Arona: please be careful, detected a Steel Helmet Group member hiding behind.",
+      "JP": "アロナは、その後ろに隠れていた鉄のヘルメットのメンバーを見つけることに気をつけましょう。",
+      "KR": "아로나, 조심하십시오, 뒤에 숨어있는 스틸 헬멧의 한 구성원을 발견합니다."
+    }
   },
   "阿罗娜就从这里破墙而入吧": {
     "Translation": "Arona: let's break in through the wall here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜就从这里破墙而入吧",
+      "TW": "阿羅娜就從這裡破牆而入吧",
+      "US": "Arona: let's break in through the wall here.",
+      "JP": "アロナは、壁を壊して、ここから入る。",
+      "KR": "아로나가 벽을 뚫고 들어가야 한다."
+    }
   },
   "阿罗娜这里的门又被反锁了": {
     "Translation": "The door here has been locked again.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜这里的门又被反锁了",
+      "TW": "阿羅娜這裡的門又被反鎖了",
+      "US": "The door here has been locked again.",
+      "JP": "アロナのドアが再び閉鎖された。",
+      "KR": "아로나의 문이 다시 닫혀 있었다."
+    }
   },
   "阿罗娜请等待一下sensei": {
     "Translation": "Arona: please wait a moment, sensei.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜请等待一下sensei",
+      "TW": "阿羅娜請等待一下sensei",
+      "US": "Arona: please wait a moment, sensei.",
+      "JP": "アロナ、センスを待ってください。",
+      "KR": "아로나, 센세이를 기다리십시오."
+    }
   },
   "阿罗娜sensei清远离这里，马上要爆炸了": {
     "Translation": "Arona: sensei, clear away from here, it's about to explode.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜sensei清远离这里，马上要爆炸了",
+      "TW": "阿羅娜sensei清遠離這裡，馬上要爆炸了",
+      "US": "Arona: sensei, clear away from here, it's about to explode.",
+      "JP": "アロナ・センセイはここから遠ざかって、すぐに爆発する。",
+      "KR": "아로나 센세이는 이곳에서 멀리 떨어져서 곧 폭발할 것입니다."
+    }
   },
   "阿罗娜好，打开了！": {
     "Translation": "Arona: got it, it's open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜好，打开了！",
+      "TW": "阿羅娜好，開啟了！",
+      "US": "Arona: got it, it's open!",
+      "JP": "こんにちは、アロナ、オープン!",
+      "KR": "아로나, 오픈 하 고!"
+    }
   },
   "阿罗娜这里有个梯子能通往三楼": {
     "Translation": "Arona: there's a ladder here that leads to the third floor.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜这里有个梯子能通往三楼",
+      "TW": "阿羅娜這裡有個梯子能通往三樓",
+      "US": "Arona: there's a ladder here that leads to the third floor.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "阿罗娜请稍等sensei": {
     "Translation": "Arona: please wait a moment, sensei.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜请稍等sensei",
+      "TW": "阿羅娜請稍等sensei",
+      "US": "Arona: please wait a moment, sensei.",
+      "JP": "アロナ、ちょっと待ってください。",
+      "KR": "아로나 센세이 좀 기다려주세요."
+    }
   },
   "十连进行中.......": {
     "Translation": "Ten consecutive draws in progress.......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "十连进行中.......",
+      "TW": "十連進行中.......",
+      "US": "Ten consecutive draws in progress.......",
+      "JP": "",
+      "KR": ""
+    }
   },
   "增员来袭": {
     "Translation": "Reinforcements are coming.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "增员来袭",
+      "TW": "增員來襲",
+      "US": "Reinforcements are coming.",
+      "JP": "増員攻撃",
+      "KR": "더 많은 공격"
+    }
   },
   "僵尸将在8s后被传送": {
     "Translation": "Zombies will be teleported in 8s.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在8s后被传送",
+      "TW": "殭屍將在8s後被傳送",
+      "US": "Zombies will be teleported in 8s.",
+      "JP": "ゾンビは8S後に送信されます。",
+      "KR": "좀비는 8s 후에 전달 될 것입니다."
+    }
   },
   "阿罗娜侦测到大范围波动,sensei请找掩体躲避沙尘暴": {
     "Translation": "Arona: detected a large-scale fluctuation, sensei, please find cover to avoid the sandstorm.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿罗娜侦测到大范围波动,sensei请找掩体躲避沙尘暴",
+      "TW": "阿羅娜偵測到大範圍波動,sensei請找掩體躲避沙塵暴",
+      "US": "Arona: detected a large-scale fluctuation, sensei, please find cover to avoid the sandstorm.",
+      "JP": "アロナは大規模な波動を検出し、センセイは砂の嵐から隠れ物を探す。",
+      "KR": "아로나는 대규모 변동을 발견하고, 센세이는 모래 폭풍에서 숨어있는 물체를 찾으십시오."
+    }
   },
   "星野加入了战斗": {
     "Translation": "Hoshino has joined the battle",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "星野加入了战斗",
+      "TW": "星野加入了戰鬥",
+      "US": "Hoshino has joined the battle",
+      "JP": "星野は戦いに加わった。",
+      "KR": "별은 전투에 합류했다."
+    }
   },
   "绫音诶？星野前辈什么时候过去的？": {
     "Translation": "Ayane: Eh? When did Hoshino senpai arrived?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "绫音诶？星野前辈什么时候过去的？",
+      "TW": "綾音誒？星野前輩什麼時候過去的？",
+      "US": "Ayane: Eh? When did Hoshino senpai arrived?",
+      "JP": "星野の先祖はいつ過ぎ去ったの?",
+      "KR": "⁇ 音 ⁇ ? 星野先祖는 언제 지나갔습니까?"
+    }
   },
   "-4cost?": {
     "Translation": "-4cost?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4 成本?",
+      "TW": "4 成本?",
+      "US": "-4cost?",
+      "JP": "4 コスト?",
+      "KR": "4 비용이  ⁇ 니까?"
+    }
   }
 }

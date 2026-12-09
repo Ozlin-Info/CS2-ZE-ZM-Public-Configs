@@ -1,154 +1,379 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by: Hannibal [SPA] (Rafuron)": {
     "Translation": "Map by: Hannibal [SPA] (Rafuron)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Hannibal [SPA] (Rafuron)",
+      "TW": "地圖作者：Hannibal [SPA] (Rafuron)",
+      "US": "Map by Hannibal [SPA] (Rafuron)",
+      "JP": "マップ制作：Hannibal [SPA] (Rafuron)",
+      "KR": "맵 제작: Hannibal [SPA] (Rafuron)"
+    }
   },
   "Bring the ring to KhazadDum bridge to win easily": {
     "Translation": "Bring the ring to KhazadDum bridge to win easily",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把戒指带到KhazadDum桥,以便轻松赢得胜利",
+      "TW": "把戒指帶到KhazadDum橋,以便輕鬆贏得勝利",
+      "US": "Bring the ring to KhazadDum bridge to win easily",
+      "JP": "KhazadDum Bridge にリングを持ち込んで簡単に勝つ",
+      "KR": "쉽게 승리하기 위해 KhazadDum Bridge에 반지를 가져 오십시오."
+    }
   },
   "Gandalf staff has been picked!": {
     "Translation": "Gandalf staff has been picked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "甘道夫队员被召回!",
+      "TW": "甘道夫隊員被召回!",
+      "US": "Gandalf staff has been picked!",
+      "JP": "ガンダルフのスタッフが選ばれました!",
+      "KR": "Gandalf 직원들이 뽑혔습니다!"
+    }
   },
   "The ring has been picked!": {
     "Translation": "The ring has been picked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "戒指已被取出!",
+      "TW": "戒指已被取出!",
+      "US": "The ring has been picked!",
+      "JP": "リングが取られました!",
+      "KR": "반지가 꺼져 왔습니다!"
+    }
   },
   "Humans have reached Balin's tomb! Resist 55 s": {
     "Translation": "Humans have reached Balin's tomb! Resist 55 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已经到达了巴林的坟墓! 抵抗55秒",
+      "TW": "人類已經到達了巴林的墳墓! 抵抗55秒",
+      "US": "Humans have reached Balin's tomb! Resist 55 s",
+      "JP": "人類がバリンの墓に到達! 抵抗55秒",
+      "KR": "인류가 발린의 무덤에 도달했습니다! 55"
+    }
   },
   "Balrog coming to SPAWN CAVE AND LADDER ZONE in 15s": {
     "Translation": "Balrog coming to SPAWN CAVE AND LADDER ZONE in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Balrog coming to SPAWN CAVE AND LADDER ZONE in 15s",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Resist 30 s": {
     "Translation": "Resist 30 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗 30 s",
+      "TW": "抵抗 30 s",
+      "US": "Resist 30 s",
+      "JP": "抵抗 30S",
+      "KR": "저항 30S"
+    }
   },
   "Resist 15 s": {
     "Translation": "Resist 15 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗 15 s",
+      "TW": "抵抗 15 s",
+      "US": "Resist 15 s",
+      "JP": "抵抗 15S",
+      "KR": "저항 15 s"
+    }
   },
   "Go to the KhazadDum bridge!": {
     "Translation": "Go to the KhazadDum bridge!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到KhazadDum桥!",
+      "TW": "走到KhazadDum橋!",
+      "US": "Go to the KhazadDum bridge!",
+      "JP": "KhazadDum Bridge へ行ってください!",
+      "KR": "KhazadDum 다리로 가세요!"
+    }
   },
   "Bring the ring to Khazad-Dum bridge to win easily": {
     "Translation": "Bring the ring to Khazad-Dum bridge to win easily",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把戒指带到Khazad-Dum桥,以便轻松赢得胜利",
+      "TW": "把戒指帶到Khazad-Dum橋,以便輕鬆贏得勝利",
+      "US": "Bring the ring to Khazad-Dum bridge to win easily",
+      "JP": "Khazad-Dum Bridge にリングを持ち込んで簡単に勝つ",
+      "KR": "Khazad-Dum Bridge에 반지를 가져 가서 쉽게 이길 수 있습니다."
+    }
   },
   "Go to the Khazad-Dum bridge!": {
     "Translation": "Go to the Khazad-Dum bridge!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到Khazad-Dum Bridge!",
+      "TW": "走到Khazad-Dum Bridge!",
+      "US": "Go to the Khazad-Dum bridge!",
+      "JP": "Khazad-Dum Bridge へ行ってください!",
+      "KR": "Khazad-Dum 다리로 가세요!"
+    }
   },
   "Balin's door closing/opening in 10 s": {
     "Translation": "Balin's door closing/opening in 10 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴林的门在10秒内关闭/开放",
+      "TW": "巴林的門在10秒內關閉/開放",
+      "US": "Balin's door closing/opening in 10 s",
+      "JP": "バリンのドアの閉鎖/オープン 10秒で",
+      "KR": "발린의 문은 10초 만에 닫히고 열립니다."
+    }
   },
   "Stay in the circle! Zombies can't go in!": {
     "Translation": "Stay in the circle! Zombies can't go in!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在圈子里!僵尸不能进去!",
+      "TW": "留在圈子裡!殭屍不能進去!",
+      "US": "Stay in the circle! Zombies can't go in!",
+      "JP": "サークルに留まる!ゾンビは入れない!",
+      "KR": "서클에 머무르십시오! 좀비는 들어갈 수 없습니다!"
+    }
   },
   " Protection ring will close in 15 s ": {
     "Translation": " Protection ring will close in 15 s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防戒戒指将在15秒内关闭",
+      "TW": "防戒戒指將在15秒內關閉",
+      "US": "Protection ring will close in 15 s",
+      "JP": "防御リングは15秒で閉じます。",
+      "KR": "보호 반지는 15 s에 닫을 것입니다."
+    }
   },
   " ... ": {
     "Translation": " ... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...",
+      "TW": "...",
+      "US": "...",
+      "JP": "...",
+      "KR": "..."
+    }
   },
   " Moria is unstable! Run towards the stairs in  ": {
     "Translation": " Moria is unstable! Run towards the stairs in  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "莫里亚不稳定!走向楼梯",
+      "TW": "莫里亞不穩定!走向樓梯",
+      "US": "Moria is unstable! Run towards the stairs in",
+      "JP": "モリアは不安定!階段を走る",
+      "KR": "모리아는 불안정하다! 계단으로 달리기"
+    }
   },
   "5": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "Go!": {
     "Translation": "Go!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走！",
+      "TW": "走！",
+      "US": "Go!",
+      "JP": "行け！",
+      "KR": "가자!"
+    }
   },
   "Balrog coming to BALIN AND COLUMN ZONE in 15s": {
     "Translation": "Balrog coming to BALIN AND COLUMN ZONE in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴洛格在15年代到达巴林和科隆区",
+      "TW": "巴洛格在15年代到達巴林和科隆區",
+      "US": "Balrog coming to BALIN AND COLUMN ZONE in 15s",
+      "JP": "バルログが15年以内にバリン&コロンゾーンに到着",
+      "KR": "발로그가 15세기에 발린과 콜럼나 지역에 도착한다."
+    }
   },
   "(Zombies) The door to Khazad-Dum bridge is now open": {
     "Translation": "(Zombies) The door to Khazad-Dum bridge is now open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "(Zombies) The door to Khazad-Dum bridge is now open",
+      "JP": "(ゾンビ) Khazad-Dum 橋へのドアが今すぐオープン",
+      "KR": ""
+    }
   },
   "Balrog coming to SUPERIOR STAIRS ZONE in 15s": {
     "Translation": "Balrog coming to SUPERIOR STAIRS ZONE in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴洛格将在15年代进入超级星球区",
+      "TW": "巴洛格將在15年代進入超級星球區",
+      "US": "Balrog coming to SUPERIOR STAIRS ZONE in 15s",
+      "JP": "バログが15年以内にスーパースターズゾーンに到着",
+      "KR": "벨로그가 15세기 슈퍼스타이어스 지대에 도착한다."
+    }
   },
   "Gandalf in the middle": {
     "Translation": "Gandalf in the middle",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "甘道夫在中间",
+      "TW": "甘道夫在中間",
+      "US": "Gandalf in the middle",
+      "JP": "ギャンダルフ中間",
+      "KR": "중간에 있는 칸달라프"
+    }
   },
   "Protect Gandalf during 35s! He must break the bridge! ": {
     "Translation": "Protect Gandalf during 35s! He must break the bridge! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35年代保护甘道夫!他必须打破桥梁!",
+      "TW": "35年代保護甘道夫!他必須打破橋樑!",
+      "US": "Protect Gandalf during 35s! He must break the bridge!",
+      "JP": "35年代にガンダルフを守って、橋を破る!",
+      "KR": ""
+    }
   },
   "Gandalf is gone!": {
     "Translation": "Gandalf is gone!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "甘道夫已经离开了!",
+      "TW": "甘道夫已經離開了!",
+      "US": "Gandalf is gone!",
+      "JP": "ガンダルフは去った!",
+      "KR": "가난한 가난은 사라졌다!"
+    }
   },
   "Congratulations! The ring has reached Khazad-Dum! The wooden bridge has been destroyed": {
     "Translation": "Congratulations! The ring has reached Khazad-Dum! The wooden bridge has been destroyed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝贺!戒指已经到达Khazad-Dum!木桥已被摧毁",
+      "TW": "祝賀!戒指已經到達Khazad-Dum!木橋已被摧毀",
+      "US": "Congratulations! The ring has reached Khazad-Dum! The wooden bridge has been destroyed",
+      "JP": "おめでとう!リングがKhazad-Dumに到達しました! 木造橋が破壊されました。",
+      "KR": "축하합니다! 반지가 Khazad-Dum에 도달했습니다! 나무 다리가 파괴되었습니다."
+    }
   }
 }

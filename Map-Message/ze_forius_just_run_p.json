@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by TheIceTiger!": {
     "Translation": "Map by TheIceTiger!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：TheIceTiger",
+      "TW": "地圖作者：TheIceTiger",
+      "US": "Map by TheIceTiger",
+      "JP": "マップ制作：TheIceTiger",
+      "KR": "맵 제작: TheIceTiger"
+    }
   },
   "Door to Tunnels opens in 15 seconds!": {
     "Translation": "Door to Tunnels opens in 15 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "隧道之门在15秒内开放!",
+      "TW": "隧道之門在15秒內開放!",
+      "US": "Door to Tunnels opens in 15 seconds!",
+      "JP": "トンネルへのドアは15秒で開きます!",
+      "KR": "터널 문은 15초 만에 열립니다!"
+    }
   },
   "Survive for 25 seconds!": {
     "Translation": "Survive for 25 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存25秒!",
+      "TW": "生存25秒!",
+      "US": "Survive for 25 seconds!",
+      "JP": "25秒で生き残る!",
+      "KR": "25초 동안 살아남아라!"
+    }
   },
   "RUN!": {
     "Translation": "RUN!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "RUN!!": {
     "Translation": "RUN!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN!!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "Someone must make a climb!": {
     "Translation": "Someone must make a climb!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人要爬上楼梯!",
+      "TW": "有人要爬上樓梯!",
+      "US": "Someone must make a climb!",
+      "JP": "誰かが登るべきだ!",
+      "KR": "누군가가 꼭 올라가야 한다!"
+    }
   },
   "Once someone makes the climb the elevator will be accessible!": {
     "Translation": "Once someone makes the climb the elevator will be accessible!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一旦有人登上楼梯,电梯就可用了!",
+      "TW": "一旦有人登上樓梯,電梯就可用了!",
+      "US": "Once someone makes the climb the elevator will be accessible!",
+      "JP": "エレベーターが登ると、誰かが登る!",
+      "KR": "누군가가 올라가면 엘리베이터가 접근 할 수 있습니다!"
+    }
   },
   "Someone reached the top of the climb": {
     "Translation": "Someone reached the top of the climb",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人到达登山顶。",
+      "TW": "有人到達登山頂。",
+      "US": "Someone reached the top of the climb",
+      "JP": "誰かが登山の頂点に到達した。",
+      "KR": "누군가가 상승의 꼭대기에 도달했습니다."
+    }
   },
   "Elevator doors open": {
     "Translation": "Elevator doors open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门开放",
+      "TW": "電梯門開放",
+      "US": "Elevator doors open",
+      "JP": "エレベーターのドアがオープン",
+      "KR": "엘리베이터 문이 열려 있습니다."
+    }
   },
   "Hold for 30 seconds!": {
     "Translation": "Hold for 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds!",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "Humans have reached the mine field!": {
     "Translation": "Humans have reached the mine field!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已经到达了矿场!",
+      "TW": "人類已經到達了礦場!",
+      "US": "Humans have reached the mine field!",
+      "JP": "人類は鉱山に到達した!",
+      "KR": "인간은 광산에 도달했습니다!"
+    }
   }
 }

@@ -1,169 +1,418 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE_SIT_CAELUM_PARADISUS ": {
     "Translation": " ZE_SIT_CAELUM_PARADISUS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_SIT_CAELUM_PARADISUS",
+      "TW": "ZE_SIT_CAELUM_PARADISUS",
+      "US": "ZE_SIT_CAELUM_PARADISUS",
+      "JP": "ZE_SIT_CAELUM_PARADISUS",
+      "KR": "ZE_SIT_CAELUM_PARADISUS"
+    }
   },
   " MAP BY SATOKA": {
     "Translation": " MAP BY SATOKA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SATOKA",
+      "TW": "地圖作者：SATOKA",
+      "US": "Map by SATOKA",
+      "JP": "マップ制作：SATOKA",
+      "KR": "맵 제작: SATOKA"
+    }
   },
   " CS2 Ported by Tenshi.": {
     "Translation": " CS2 Ported by Tenshi.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：Tenshi.",
+      "TW": "CS2 移植：Tenshi.",
+      "US": "CS2 port by Tenshi.",
+      "JP": "CS2移植：Tenshi.",
+      "KR": "CS2 포팅: Tenshi."
+    }
   },
   " ENTER THE CENTER OF HALL TO ACCESS SP ITEM ROOM ": {
     "Translation": " ENTER THE CENTER OF HALL TO ACCESS SP ITEM ROOM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入Hall的中心,进入SP项目室",
+      "TW": "進入Hall的中心,進入SP專案室",
+      "US": "ENTER THE CENTER OF HALL TO ACCESS SP ITEM ROOM",
+      "JP": "",
+      "KR": "홀의 중심에 들어가 SP ITEM ROOM에 액세스"
+    }
   },
   " TRY TO USE THEM ": {
     "Translation": " TRY TO USE THEM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TRY TO USE THEM",
+      "JP": "",
+      "KR": "사용하기 위한 세 가지"
+    }
   },
   " ROUTE ONE ": {
     "Translation": " ROUTE ONE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路一",
+      "TW": "路一",
+      "US": "ROUTE ONE",
+      "JP": "",
+      "KR": "길 하나"
+    }
   },
   " TAKE FRONTLEFT DOOR ": {
     "Translation": " TAKE FRONTLEFT DOOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接前门",
+      "TW": "接前門",
+      "US": "TAKE FRONTLEFT DOOR",
+      "JP": "フロントドア",
+      "KR": "전면 문을 가져오세요"
+    }
   },
   "DOOR BREAKING IN 20 SECS": {
     "Translation": "DOOR BREAKING IN 20 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打破门",
+      "TW": "20秒內打破門",
+      "US": "DOOR BREAKING IN 20 SECS",
+      "JP": "20セクションでドアブレイク",
+      "KR": "20세기 안에 열리는 문"
+    }
   },
   "HOLD": {
     "Translation": "HOLD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住！",
+      "TW": "守住！",
+      "US": "HOLD",
+      "JP": "持ちこたえろ！",
+      "KR": "버텨!"
+    }
   },
   "DOOR BREAKING IN 25 SECS": {
     "Translation": "DOOR BREAKING IN 25 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒内打破门",
+      "TW": "25秒內打破門",
+      "US": "DOOR BREAKING IN 25 SECS",
+      "JP": "25セクションでドアブレイク",
+      "KR": "25세기 안에 문을 두드리며"
+    }
   },
   "HHOOLLDD": {
     "Translation": "HHOOLLDD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "霍尔德",
+      "TW": "霍爾德",
+      "US": "HHOOLLDD",
+      "JP": "ホールド",
+      "KR": "홀드드"
+    }
   },
   "HOLDDDD": {
     "Translation": "HOLDDDD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "HOLDDDD",
+      "JP": "ホルドド",
+      "KR": "홀드드드"
+    }
   },
   "DOOR BREAKING IN 30 SECS": {
     "Translation": "DOOR BREAKING IN 30 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内打破门",
+      "TW": "30秒內打破門",
+      "US": "DOOR BREAKING IN 30 SECS",
+      "JP": "30セクションでドアブレイク",
+      "KR": "30세기 후반에 열리는 문"
+    }
   },
   "DOOR BREAKING IN 15 SECS": {
     "Translation": "DOOR BREAKING IN 15 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内打破门",
+      "TW": "15秒內打破門",
+      "US": "DOOR BREAKING IN 15 SECS",
+      "JP": "15セクションでドアブレイク",
+      "KR": ""
+    }
   },
   "DOOR OPENING 20 SECS": {
     "Translation": "DOOR OPENING 20 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门20秒",
+      "TW": "開門20秒",
+      "US": "DOOR OPENING 20 SECS",
+      "JP": "ドアオープン20セックス",
+      "KR": "문 열기 20 세크"
+    }
   },
   "DOOR OPENING IN 35 SECS": {
     "Translation": "DOOR OPENING IN 35 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 35 秒后打开！",
+      "TW": "門將在 35 秒後開啟！",
+      "US": "Door opens in 35 seconds!",
+      "JP": "35秒後に扉が開く！",
+      "KR": "35초 후 문이 열립니다!"
+    }
   },
   "LAST HOLD 18 SECS": {
     "Translation": "LAST HOLD 18 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一支18秒",
+      "TW": "最後一支18秒",
+      "US": "LAST HOLD 18 SECS",
+      "JP": "最後の18セックス",
+      "KR": "마지막으로 18세트"
+    }
   },
   " WE SECURED ROUTE ONE ": {
     "Translation": " WE SECURED ROUTE ONE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WE SECURED ROUTE ONE",
+      "JP": "",
+      "KR": "우리는 길 하나를 확보했다."
+    }
   },
   "LETS GO TO ROUTE TWO": {
     "Translation": "LETS GO TO ROUTE TWO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要走路两次",
+      "TW": "要走路兩次",
+      "US": "LETS GO TO ROUTE TWO",
+      "JP": "二つの道を歩く",
+      "KR": "길을 두 번 가자"
+    }
   },
   " ROUTE TWO ": {
     "Translation": " ROUTE TWO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ROUTE TWO",
+      "JP": "",
+      "KR": ""
+    }
   },
   " TAKE FRONTRIGHT DOOR ": {
     "Translation": " TAKE FRONTRIGHT DOOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走右前方的门！",
+      "TW": "走右前方的門！",
+      "US": "TAKE FRONTRIGHT DOOR",
+      "JP": "右前の扉へ向かえ！",
+      "KR": "오른쪽 앞 문으로 가!"
+    }
   },
   "DOOR OPENING IN 20 SECS": {
     "Translation": "DOOR OPENING IN 20 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "WE MUST FIND AND PRESS THREE HIDDEN BUTTON": {
     "Translation": "WE MUST FIND AND PRESS THREE HIDDEN BUTTON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须找到和打印三个隐藏的按钮",
+      "TW": "我們必須找到和列印三個隱藏的按鈕",
+      "US": "WE MUST FIND AND PRESS THREE HIDDEN BUTTON",
+      "JP": "",
+      "KR": "우리는 세 개의 숨겨진 버튼을 찾아야합니다."
+    }
   },
   "TO HET OUT THIS LIBRARY": {
     "Translation": "TO HET OUT THIS LIBRARY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把这家图书馆拿出来",
+      "TW": "把這家圖書館拿出來",
+      "US": "TO HET OUT THIS LIBRARY",
+      "JP": "この図書館から抜け出す",
+      "KR": "이 도서관에서 벗어나기 위해"
+    }
   },
   "GOOD JOB!": {
     "Translation": "GOOD JOB!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好工作!",
+      "TW": "好工作!",
+      "US": "GOOD JOB!",
+      "JP": "良い仕事!",
+      "KR": "좋은 일자리!"
+    }
   },
   "NOW TIME TO HOLD": {
     "Translation": "NOW TIME TO HOLD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在是时候保留",
+      "TW": "現在是時候保留",
+      "US": "NOW TIME TO HOLD",
+      "JP": "保管する時間です。",
+      "KR": "지금은 유지할 때입니다."
+    }
   },
   "DOOR BREAKING IN 45 SECS": {
     "Translation": "DOOR BREAKING IN 45 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45秒内打破门",
+      "TW": "45秒內打破門",
+      "US": "DOOR BREAKING IN 45 SECS",
+      "JP": "45セクシーでドアブレイク",
+      "KR": "45세기 안에 끊임없는 문"
+    }
   },
   "DOOR BREAKING IN 50 SECS": {
     "Translation": "DOOR BREAKING IN 50 SECS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒内打破门",
+      "TW": "50秒內打破門",
+      "US": "DOOR BREAKING IN 50 SECS",
+      "JP": "50セクションでドアブレイク",
+      "KR": "50세기 후반에 끊임없는 문"
+    }
   },
   "RUN RUN RUN! ": {
     "Translation": "RUN RUN RUN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑！快跑！",
+      "TW": "跑！快跑！",
+      "US": "RUN RUN RUN!",
+      "JP": "走れ、走れ、走れ！",
+      "KR": "뛰어, 뛰어, 뛰어!"
+    }
   },
   "GUARDIAN OF THE RUIN AHEAD ": {
     "Translation": "GUARDIAN OF THE RUIN AHEAD ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "红头的守护者",
+      "TW": "紅頭的守護者",
+      "US": "GUARDIAN OF THE RUIN AHEAD",
+      "JP": "ルーイン・ヘッドの守護者",
+      "KR": "⁇  머리의 경비원"
+    }
   },
   "EXTRA VENTUS ACTIVATED": {
     "Translation": "EXTRA VENTUS ACTIVATED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外部VENTUS激活",
+      "TW": "外部VENTUS啟用",
+      "US": "EXTRA VENTUS ACTIVATED",
+      "JP": "エクストラ・ヴェントス アクティベート",
+      "KR": "엑스트라 벤투스 활성화"
+    }
   },
   " TAKE FRONT-LEFT DOOR ": {
     "Translation": " TAKE FRONT-LEFT DOOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向前向左门",
+      "TW": "向前向左門",
+      "US": "TAKE FRONT-LEFT DOOR",
+      "JP": "前向き左門",
+      "KR": "왼쪽 문을 가져오세요"
+    }
   }
 }

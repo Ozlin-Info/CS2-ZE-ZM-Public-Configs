@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Door opening in 15 sec ": {
     "Translation": " Door opening in 15 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " Second door opening in 10 seconds ": {
     "Translation": " Second door opening in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Second door opening in 10 seconds",
+      "JP": "",
+      "KR": "10초 만에 두 번째 문 열기"
+    }
   },
   " Boat leaving in 20 sec ": {
     "Translation": " Boat leaving in 20 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在20秒内出发",
+      "TW": "船在20秒內出發",
+      "US": "Boat leaving in 20 sec",
+      "JP": "20秒で船を離れる",
+      "KR": "20초 안에 배를 떠나다"
+    }
   }
 }

@@ -1,399 +1,1016 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "热身还有50秒结束": {
     "Translation": "Warm-up ends in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身还有50秒结束",
+      "TW": "熱身還有50秒結束",
+      "US": "Warm-up ends in 50 seconds.",
+      "JP": "温暖化は50秒で終わる。",
+      "KR": "뜨거워서 50초가 끝났다."
+    }
   },
   "地图作者: 银月筱瑶": {
     "Translation": "Map Author: 银月筱瑶, EN Translation: AllenW @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：银月筱瑶",
+      "TW": "地圖作者：銀月筱瑤",
+      "US": "Map by 银月筱瑶",
+      "JP": "マップ制作：银月筱瑶",
+      "KR": "맵 제작: 银月筱瑶"
+    }
   },
   "热身还有40秒结束": {
     "Translation": "Warm-up ends in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身还有40秒结束",
+      "TW": "熱身還有40秒結束",
+      "US": "Warm-up ends in 40 seconds.",
+      "JP": "温暖化は40秒で終わる。",
+      "KR": "뜨거워서 40초가 끝났다."
+    }
   },
   "热身还有30秒结束": {
     "Translation": "Warm-up ends in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身还有30秒结束",
+      "TW": "熱身還有30秒結束",
+      "US": "Warm-up ends in 30 seconds.",
+      "JP": "温暖化は30秒で終わる。",
+      "KR": "뜨거워서 30초가 끝났다."
+    }
   },
   "热身还有20秒结束": {
     "Translation": "Warm-up ends in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身还有20秒结束",
+      "TW": "熱身還有20秒結束",
+      "US": "Warm-up ends in 20 seconds.",
+      "JP": "温暖化は20秒で終わる。",
+      "KR": "뜨거움은 20초가 끝났다."
+    }
   },
   "热身还有10秒结束": {
     "Translation": "Warm-up ends in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身还有10秒结束",
+      "TW": "熱身還有10秒結束",
+      "US": "Warm-up ends in 10 seconds.",
+      "JP": "暑さは10秒で終わる。",
+      "KR": "뜨거워서 10초가 끝났다."
+    }
   },
   "难度: 简单": {
     "Translation": "Difficulty: Easy.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难度: 简单",
+      "TW": "難度: 簡單",
+      "US": "Difficulty: Easy.",
+      "JP": "難易度:シンプル",
+      "KR": "어려움 : 간단한"
+    }
   },
   "人类掌握了治愈元素的力量": {
     "Translation": "Humans have mastered the power of healing elements.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类掌握了治愈元素的力量",
+      "TW": "人類掌握了治癒元素的力量",
+      "US": "Humans have mastered the power of healing elements.",
+      "JP": "人間は癒しの要素の力を持っている。",
+      "KR": "인간은 치유 요소의 힘을 가지고 있습니다."
+    }
   },
   "我们需要30秒的时间来部署炸药": {
     "Translation": "We need 30 seconds to deploy the explosives.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要30秒的时间来部署炸药",
+      "TW": "我們需要30秒的時間來部署炸藥",
+      "US": "We need 30 seconds to deploy the explosives.",
+      "JP": "爆発物の配布に30秒かかる。",
+      "KR": "우리는 폭발물을 배치하는 데 30 초가 걸렸습니다."
+    }
   },
   "门开了，走了！": {
     "Translation": "The door is open, let's go!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了，走了！",
+      "TW": "門開了，走了！",
+      "US": "The door is open, let's go!",
+      "JP": "ドアが開いて、行こう!",
+      "KR": "문이 열리고 가라!"
+    }
   },
   "房子的出口有个木门，炸掉它！": {
     "Translation": "There's a wooden door at the exit of the house; blow it up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房子的出口有个木门，炸掉它！",
+      "TW": "房子的出口有個木門，炸掉它！",
+      "US": "There's a wooden door at the exit of the house; blow it up!",
+      "JP": "家の入り口には木のドアがあり、爆発します!",
+      "KR": "집의 출구에는 나무 문이 있고, 폭발하십시오!"
+    }
   },
   "快跑！！": {
     "Translation": "Run!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！！",
+      "TW": "快跑！！",
+      "US": "Run!!",
+      "JP": "早く走れ!!",
+      "KR": "빨리 달려가라!"
+    }
   },
   "没有后退的路了!!": {
     "Translation": "There's no way back now!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有后退的路了!!",
+      "TW": "沒有後退的路了!!",
+      "US": "There's no way back now!!",
+      "JP": "後退の道はない!!",
+      "KR": "뒤로 가는 길은 없다!!"
+    }
   },
   "地面的泥土很松软，快找找下面有什么": {
     "Translation": "The ground is soft; quickly see what's underneath.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地面的泥土很松软，快找找下面有什么",
+      "TW": "地面的泥土很鬆軟，快找找下面有什麼",
+      "US": "The ground is soft; quickly see what's underneath.",
+      "JP": "地面は柔らかいので、下に何があるか見つけましょう。",
+      "KR": "땅의 흙은 매우 부드럽고, 아래에 무엇이 있는지 찾아보세요."
+    }
   },
   "快走！": {
     "Translation": "Hurry up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快走！",
+      "TW": "快走！",
+      "US": "Hurry up!",
+      "JP": "早く行け!",
+      "KR": "빨리 가자!"
+    }
   },
   "地下实验室？": {
     "Translation": "An underground laboratory?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地下实验室？",
+      "TW": "地下實驗室？",
+      "US": "An underground laboratory?",
+      "JP": "地下実験室?",
+      "KR": "지하 실험실 ?"
+    }
   },
   "25秒后打开实验室大门": {
     "Translation": "The laboratory door will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒后打开实验室大门",
+      "TW": "25秒後開啟實驗室大門",
+      "US": "The laboratory door will open in 25 seconds.",
+      "JP": "25秒で実験室のドアを開く",
+      "KR": "25초 후에 실험실 문을 열다."
+    }
   },
   "门开了，快跑！": {
     "Translation": "The door is open, run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了，快跑！",
+      "TW": "門開了，快跑！",
+      "US": "The door is open, run!",
+      "JP": "ドアが開いて、走りましょう!",
+      "KR": "문이 열려서 도망가라!"
+    }
   },
   "这道门还要15秒才能打开": {
     "Translation": "This door will take another 15 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道门还要15秒才能打开",
+      "TW": "這道門還要15秒才能開啟",
+      "US": "This door will take another 15 seconds to open.",
+      "JP": "ドアを開けるのに15秒かかります。",
+      "KR": "문을 열기까지는 15초가 걸린다."
+    }
   },
   "ok,Let's gogogo": {
     "Translation": "ok, Let's gogogo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧,让我们Gogogo",
+      "TW": "好吧,讓我們Gogogo",
+      "US": "ok, Let's gogogo",
+      "JP": "やっぱりGOGO",
+      "KR": "괜찮아, 게고가"
+    }
   },
   "有一块石头挡住了去路": {
     "Translation": "A rock is blocking the way.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一块石头挡住了去路",
+      "TW": "有一塊石頭擋住了去路",
+      "US": "A rock is blocking the way.",
+      "JP": "ある石が道を止めた。",
+      "KR": "한 돌이 길을 막았다."
+    }
   },
   "想办法开路，快！": {
     "Translation": "Find a way to clear the path, hurry!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "想办法开路，快！",
+      "TW": "想辦法開路，快！",
+      "US": "Find a way to clear the path, hurry!",
+      "JP": "始める方法、早く!",
+      "KR": "길을 열어보자, 빨리!"
+    }
   },
   "再坚持10秒！": {
     "translation": "Hang on for another 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再坚持10秒！",
+      "TW": "再堅持10秒！",
+      "US": "Hang on for another 10 seconds!",
+      "JP": "続けて10秒!",
+      "KR": "10초 더 견디세요!"
+    }
   },
   "快跑！": {
     "translation": "Run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "Run!",
+      "JP": "早く走れ!",
+      "KR": "빨리 달려가세요!"
+    }
   },
   "不对，有东西，快闪开！": {
     "translation": "Wait, something's there, quick, dodge!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不对，有东西，快闪开！",
+      "TW": "不對，有東西，快閃開！",
+      "US": "Wait, something's there, quick, dodge!",
+      "JP": "いやいやいやいやいやいやいやいやいや!",
+      "KR": "뭔가 있지 않아, 빛나게 해주세요!"
+    }
   },
   "快上飞机！不要发呆了！": {
     "translation": "Get on the plane! Don't just stand there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快上飞机！不要发呆了！",
+      "TW": "快上飛機！不要發呆了！",
+      "US": "Get on the plane! Don't just stand there!",
+      "JP": "飛行機に飛び込んでいけ! 迷惑をかけないで!",
+      "KR": "비행기를 타고 가라, 걱정하지 마라!"
+    }
   },
   "给我30秒启动飞机，我们马上就能离开这个鬼地方了！": {
     "translation": "Give me 30 seconds to start the plane, and we can leave this hellhole!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我30秒启动飞机，我们马上就能离开这个鬼地方了！",
+      "TW": "給我30秒啟動飛機，我們馬上就能離開這個鬼地方了！",
+      "US": "Give me 30 seconds to start the plane, and we can leave this hellhole!",
+      "JP": "30秒で飛行機を起動させ、すぐにこの幽霊の場所を離れることができる!",
+      "KR": "30초만에 비행기를 켜고, 우리는 곧이 유령 장소를 떠날 수 있습니다!"
+    }
   },
   "最后5秒，飞机要走了！": {
     "translation": "Last 5 seconds, the plane is leaving!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒，飞机要走了！",
+      "TW": "最後5秒，飛機要走了！",
+      "US": "Last 5 seconds, the plane is leaving!",
+      "JP": "最後の5秒で、飛行機は出発する!",
+      "KR": "마지막 5초, 비행기가 떠나야 한다!"
+    }
   },
   "你完成了第一关": {
     "translation": "You have completed the first level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你完成了第一关",
+      "TW": "你完成了第一關",
+      "US": "You have completed the first level",
+      "JP": "あなたは最初の段落を完了しました。",
+      "KR": "당신은 첫 번째 링크를 완료했습니다."
+    }
   },
   "难度: 普通": {
     "translation": "Difficulty: Normal",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难度: 普通",
+      "TW": "難度: 普通",
+      "US": "Difficulty: Normal",
+      "JP": "難易度:普通",
+      "KR": "어려움 : 일반"
+    }
   },
   "冰魔法被一位小可爱学会了": {
     "translation": " A cute one has learned a Ice magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冰魔法被一位小可爱学会了",
+      "TW": "冰魔法被一位小可愛學會了",
+      "US": "A cute one has learned a Ice magic",
+      "JP": "アイスマジックは可愛い男に教えられた。",
+      "KR": "아이스크림 마법은 소년에게서 배웠다."
+    }
   },
   "僵尸掌握了神秘的力量！xing(刀声) ": {
     "translation": "The zombie has mastered mysterious powers! xing (sword sound)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸掌握了神秘的力量！xing(刀声)",
+      "TW": "殭屍掌握了神秘的力量！xing(刀聲)",
+      "US": "The zombie has mastered mysterious powers! xing (sword sound)",
+      "JP": "ゾンビは神秘的な力を支配する! xing(刀声)",
+      "KR": "좀비는 신비한 힘을 잡았습니다! xing (칼 소리)"
+    }
   },
   "僵尸神力已被拿起": {
     "translation": "Zombie divine power has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸神力已被拿起",
+      "TW": "殭屍神力已被拿起",
+      "US": "Zombie divine power has been picked up",
+      "JP": "ゾンビの神力が取り上げられました。",
+      "KR": "좀비의 신력은 빼앗겨졌다."
+    }
   },
   "僵尸毒已被拿起": {
     "translation": "Zombie poison has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸毒已被拿起",
+      "TW": "殭屍毒已被拿起",
+      "US": "Zombie poison has been picked up",
+      "JP": "ゾンビの毒が取り出された。",
+      "KR": "좀비 독이 빼앗겨졌다."
+    }
   },
   "僵尸加速已被拿起": {
     "translation": "Zombie acceleration has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸加速已被拿起",
+      "TW": "殭屍加速已被拿起",
+      "US": "Zombie acceleration has been picked up",
+      "JP": "ゾンビのスピードアップが取り上げられました。",
+      "KR": "좀비 가속화가 납치되었습니다."
+    }
   },
   "人类掌握了风元素的力量": {
     "translation": " Humans have mastered the power of wind elements ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类掌握了风元素的力量",
+      "TW": "人類掌握了風元素的力量",
+      "US": "Humans have mastered the power of wind elements",
+      "JP": "人間は風元素の力を支配する。",
+      "KR": "인간은 바람 요소의 힘을 지배한다."
+    }
   },
   "私人弹药库已被拿起 ": {
     "translation": "Private ammunition cache has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "私人弹药库已被拿起",
+      "TW": "私人彈藥庫已被拿起",
+      "US": "Private ammunition cache has been picked up",
+      "JP": "プライベート弾薬が取り上げられました。",
+      "KR": "민간 탄약은 빼앗겨졌다."
+    }
   },
   "地下的入口有许多石头 ": {
     "translation": "The underground entrance has many stones",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地下的入口有许多石头",
+      "TW": "地下的入口有許多石頭",
+      "US": "The underground entrance has many stones",
+      "JP": "地下の入り口には、たくさんの石があります。",
+      "KR": "지하 입구에는 많은 돌들이 있습니다."
+    }
   },
   "马上去清理，我们时间不多 ": {
     "translation": "Go clear it out quickly, we don't have much time",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "马上去清理，我们时间不多",
+      "TW": "馬上去清理，我們時間不多",
+      "US": "Go clear it out quickly, we don't have much time",
+      "JP": "掃除はしばらくして、時間が足りない。",
+      "KR": "깨끗하게 씻어내고, 시간이 거의 없어."
+    }
   },
   "前面似乎是死路 ": {
     "translation": "It seems like a dead end ahead",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前面似乎是死路",
+      "TW": "前面似乎是死路",
+      "US": "It seems like a dead end ahead",
+      "JP": "前面は死の道だと思う。",
+      "KR": "앞에는 죽음의 길이 보인다."
+    }
   },
   "那就干脆把路炸开，别犹豫了": {
     "translation": "Then let's just blow the path open, don't hesitate",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那就干脆把路炸开，别犹豫了",
+      "TW": "那就乾脆把路炸開，別猶豫了",
+      "US": "Then let's just blow the path open, don't hesitate",
+      "JP": "道を爆発させ、躊躇しないで。",
+      "KR": "그냥 길을 뚫고, 망설이지 마세요."
+    }
   },
   "人类掌握了火元素的力量": {
     "translation": " Humans have mastered the power of fire elements ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类掌握了火元素的力量",
+      "TW": "人類掌握了火元素的力量",
+      "US": "Humans have mastered the power of fire elements",
+      "JP": "人間は火の要素の力を支配する。",
+      "KR": "인간은 불의 요소의 힘을 지배한다."
+    }
   },
   "铁门挡住了路，解锁眼前的大门！": {
     "translation": "An iron door blocks the way, unlock the door ahead!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁门挡住了路，解锁眼前的大门！",
+      "TW": "鐵門擋住了路，解鎖眼前的大門！",
+      "US": "An iron door blocks the way, unlock the door ahead!",
+      "JP": "鉄のドアが道を閉め、目の前のドアを開く!",
+      "KR": "철 문은 길을 막고 눈 앞에 있는 문을 열었다."
+    }
   },
   "直接炸掉了，走！ ": {
     "translation": "Blow it up directly, let's go!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直接炸掉了，走！",
+      "TW": "直接炸掉了，走！",
+      "US": "Blow it up directly, let's go!",
+      "JP": "爆発して、行け!",
+      "KR": "바로 폭발하고 가라!"
+    }
   },
   "这块地板下有水流的声音，可能有水路，快想办法给这块砖砸开": {
     "translation": "There’s the sound of water flowing under this floor, there might be a waterway, quickly find a way to break this brick",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这块地板下有水流的声音，可能有水路，快想办法给这块砖砸开",
+      "TW": "這塊地板下有水流的聲音，可能有水路，快想辦法給這塊磚砸開",
+      "US": "There’s the sound of water flowing under this floor, there might be a waterway, quickly find a way to break this brick",
+      "JP": "この床の下には水流の音があり、おそらく水道があるので、この板を壊す方法を考えてみましょう。",
+      "KR": "이 바닥 아래에는 물 흐름의 소리가 있고, 물 경로가 있을지도 모른다.이 바닥을 찢어 버리는 방법을 생각해 보세요."
+    }
   },
   "水路已经被打开了, 快跑": {
     "translation": "The waterway has been opened, run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水路已经被打开了, 快跑",
+      "TW": "水路已經被開啟了, 快跑",
+      "US": "The waterway has been opened, run!",
+      "JP": "水道が開いて、走りましょう。",
+      "KR": "물길이 열려있어 빨리 달려가라."
+    }
   },
   "电梯需要45秒的时间来激活，一定要坚持住，我们马上就可以离开了": {
     "translation": "The elevator needs 45 seconds to activate, hold on, we will leave soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯需要45秒的时间来激活，一定要坚持住，我们马上就可以离开了",
+      "TW": "電梯需要45秒的時間來啟用，一定要堅持住，我們馬上就可以離開了",
+      "US": "The elevator needs 45 seconds to activate, hold on, we will leave soon",
+      "JP": "エレベーターが起動するのに45秒かかるので、直ちに立ち止まるようにしましょう。",
+      "KR": "엘리베이터는 활성화하는 데 45 초가 걸리며, 우리는 즉시 떠날 수 있습니다."
+    }
   },
   "最后10秒": {
     "translation": "Last 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后10秒",
+      "TW": "最後10秒",
+      "US": "Last 10 seconds",
+      "JP": "最後の10秒",
+      "KR": "마지막 10초"
+    }
   },
   "人类掌握了土元素的力量": {
     "translation": " Humans have mastered the power of earth elements ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类掌握了土元素的力量",
+      "TW": "人類掌握了土元素的力量",
+      "US": "Humans have mastered the power of earth elements",
+      "JP": "人間は土元素の力を支配している。",
+      "KR": "인간은 지구 요소의 힘을 지배한다."
+    }
   },
   "60秒后我们将引爆炸弹！boom！": {
     "translation": "The bomb will be detonated in 60 seconds! boom!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒后我们将引爆炸弹！boom！",
+      "TW": "60秒後我們將引爆炸彈！boom！",
+      "US": "The bomb will be detonated in 60 seconds! boom!",
+      "JP": "60秒で爆弾を爆発させる!ブーム!",
+      "KR": "60초 후에 우리는 폭탄을 폭발시킬 것입니다!"
+    }
   },
   "快跑到船上！": {
     "translation": "Run to the boat!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑到船上！",
+      "TW": "快跑到船上！",
+      "US": "Run to the boat!",
+      "JP": "すぐ船に走りましょう!",
+      "KR": "빨리 배를 타고 가자!"
+    }
   },
   "最后10秒钟": {
     "translation": "Last 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后10秒钟",
+      "TW": "最後10秒鐘",
+      "US": "Last 10 seconds",
+      "JP": "最後の10秒",
+      "KR": "마지막 10초"
+    }
   },
   "你完成了普通难度": {
     "translation": "You have completed Normal difficulty",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你完成了普通难度",
+      "TW": "你完成了普通難度",
+      "US": "You have completed Normal difficulty",
+      "JP": "普通の困難を終えた。",
+      "KR": "당신은 평범한 어려움을 완료했습니다."
+    }
   },
   "难度: 困难": {
     "translation": "Difficulty: Hard",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难度: 困难",
+      "TW": "難度: 困難",
+      "US": "Difficulty: Hard",
+      "JP": "困難:困難",
+      "KR": "어려움 : 어려움"
+    }
   },
   "这个方向有一条出路": {
     "translation": "There’s an exit in this direction",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个方向有一条出路",
+      "TW": "這個方向有一條出路",
+      "US": "There’s an exit in this direction",
+      "JP": "この方向には出路がある。",
+      "KR": "이 방향으로는 출구가 있다."
+    }
   },
   "快跟上，保护好船只！": {
     "translation": "Hurry up, protect the boat!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跟上，保护好船只！",
+      "TW": "快跟上，保護好船隻！",
+      "US": "Hurry up, protect the boat!",
+      "JP": "船を守り、船を守りましょう!",
+      "KR": "곧바로 따라, 좋은 배를 보호!"
+    }
   },
   "好大一块石头": {
     "translation": "What a huge rock",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好大一块石头",
+      "TW": "好大一塊石頭",
+      "US": "What a huge rock",
+      "JP": "大きい石。",
+      "KR": "너무 큰 돌"
+    }
   },
   "准备爆破，我们上山！": {
     "translation": "Prepare to blow it up, we’re going up the mountain!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备爆破，我们上山！",
+      "TW": "準備爆破，我們上山！",
+      "US": "Prepare to blow it up, we’re going up the mountain!",
+      "JP": "爆発する準備ができて、山に登りましょう!",
+      "KR": "폭발할 준비가 되어, 우리는 산으로 올라가야 한다!"
+    }
   },
   "路上的障碍物很多": {
     "translation": "There are many obstacles on the road",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路上的障碍物很多",
+      "TW": "路上的障礙物很多",
+      "US": "There are many obstacles on the road",
+      "JP": "道路には多くの障害がある。",
+      "KR": "도로에는 많은 장애물이 있습니다."
+    }
   },
   "快点清理掉障碍物，前面就是山顶了！冲上去！！": {
     "translation": "Quickly clear the obstacles, the mountaintop is just ahead! Charge up!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快点清理掉障碍物，前面就是山顶了！冲上去！！",
+      "TW": "快點清理掉障礙物，前面就是山頂了！衝上去！！",
+      "US": "Quickly clear the obstacles, the mountaintop is just ahead! Charge up!!",
+      "JP": "早速、障壁を解き放つ!前は山頂!上に飛び降り!",
+      "KR": "빨리 장애물을 제거하십시오, 앞에는 산 꼭대기입니다!"
+    }
   },
   "逃离岛屿的大门就在眼前": {
     "translation": "The gate to escape the island is right in front of us",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃离岛屿的大门就在眼前",
+      "TW": "逃離島嶼的大門就在眼前",
+      "US": "The gate to escape the island is right in front of us",
+      "JP": "島から逃げる扉が目の前にある。",
+      "KR": "섬에서 도망가는 문은 눈앞에 있습니다."
+    }
   },
   "坚持住，我们马上就可以离开了！": {
     "translation": "Hold on, we can leave soon!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住，我们马上就可以离开了！",
+      "TW": "堅持住，我們馬上就可以離開了！",
+      "US": "Hold on, we can leave soon!",
+      "JP": "続けて、すぐに離れる!",
+      "KR": "멈추고, 우리는 곧 떠날 수 있습니다!"
+    }
   },
   "传送点将会被移至山谷中部": {
     "translation": "The teleport point will be moved to the middle of the valley",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送点将会被移至山谷中部",
+      "TW": "傳送點將會被移至山谷中部",
+      "US": "The teleport point will be moved to the middle of the valley",
+      "JP": "転送点は谷の真ん中に移動します。",
+      "KR": "전송 지점은 계곡의 중간에 옮겨질 것입니다."
+    }
   },
   "快往下跳！！！": {
     "translation": "Jump down!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快往下跳！！！",
+      "TW": "快往下跳！！！",
+      "US": "Jump down!!!",
+      "JP": "すぐ下に飛び降り!!",
+      "KR": "빨리 내려가서 뛰어다니세요!!"
+    }
   },
   "跑向大海！！！": {
     "translation": "Run towards the sea!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑向大海！！！",
+      "TW": "跑向大海！！！",
+      "US": "Run towards the sea!!!",
+      "JP": "海に向かって走る!!!",
+      "KR": "바다로 달려 가자!!"
+    }
   },
   "你逃离了跳刀岛...": {
     "translation": "You have escaped from Jump Knife Island...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你逃离了跳刀岛...",
+      "TW": "你逃離了跳刀島...",
+      "US": "You have escaped from Jump Knife Island...",
+      "JP": "島から逃げたのは、",
+      "KR": "당신은 섬에서 도망 갔다 ..."
+    }
   },
   "感谢游玩": {
     "translation": "Thank you for playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢游玩",
+      "TW": "感謝遊玩",
+      "US": "Thank you for playing",
+      "JP": "おかげさまで遊び",
+      "KR": "놀이에 감사드립니다."
+    }
   },
   "难度：无限火力": {
     "translation": "Difficulty: Unlimited Firepower",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难度：无限火力",
+      "TW": "難度：無限火力",
+      "US": "Difficulty: Unlimited Firepower",
+      "JP": "難易度:無限の火力",
+      "KR": "힘: 무한한 화재"
+    }
   },
   "(｀⌒´メ)": {
     "translation": "(｀⌒´メ)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "“Mee”",
+      "JP": "(｀⌒´メ)",
+      "KR": ""
+    }
   },
   "我有鱼鱼枕": {
     "translation": "I have a fish pillow",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我有鱼鱼枕",
+      "TW": "我有魚魚枕",
+      "US": "I have a fish pillow",
+      "JP": "魚枕がある。",
+      "KR": "나는 물고기 베개가 있다."
+    }
   },
   "ze_laser_island天下第一": {
     "translation": "ze_laser_island is the best in the world",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_laser_island天下第一",
+      "TW": "ze_laser_island天下第一",
+      "US": "ze_laser_island天下第一",
+      "JP": "ze_laser_island天下第一",
+      "KR": "ze_laser_island天下第一"
+    }
   },
   "敢惹我，你就是惹到棉花了(つД`)": {
     "translation": "If you provoke me, you'll be messing with cotton (つД`)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "勇敢我,你就吸引了棉花。",
+      "TW": "勇敢我,你就吸引了棉花。",
+      "US": "You’ve got me, you’ve got cotton.",
+      "JP": "敢惹我，你就是惹到棉花了(つД`)",
+      "KR": "나를 끌어들이고, 너는 棉花을 끌어들이고 있다."
+    }
   },
   "Ciallo～(∠・ω )⌒☆": {
     "translation": "Ciallo～(∠・ω )⌒☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Cello ~ ( ⁇ ·ω ) 😂☆",
+      "JP": "Ciallo～(∠・ω )⌒☆",
+      "KR": ""
+    }
   },
   "吉祥物弹药库已被拿起": {
     "translation": "Mascot ammunition cache has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "吉祥物弹药库已被拿起",
+      "TW": "吉祥物彈藥庫已被拿起",
+      "US": "Mascot ammunition cache has been picked up",
+      "JP": "武装部隊が捕獲された。",
+      "KR": "혜성의 탄약 창고가 빼앗겨졌다."
+    }
   },
   "私人弹药库被V社带走了，现在的弹药只是个吉祥物，他会时不时说几句神志不清的话": {
     "translation": "The private ammo cache has been taken away by Volvo; now the ammo is just a mascot that occasionally says nonsensical things",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "私人弹药库被V社带走了，现在的弹药只是个吉祥物，他会时不时说几句神志不清的话",
+      "TW": "私人彈藥庫被V社帶走了，現在的彈藥只是個吉祥物，他會時不時說幾句神志不清的話",
+      "US": "The private ammo cache has been taken away by Volvo; now the ammo is just a mascot that occasionally says nonsensical things",
+      "JP": "プライベート弾薬倉庫はV社に連れて行かれたが、現在の弾薬はただの幸福物であり、彼は時々神志の言葉をいくつか言うだろう。",
+      "KR": "민간 탄약 창고는 V 회사에 의해 옮겨졌고, 지금의 탄약은 단지 기쁨의 물건이며, 그는 때때로 몇 가지 신성한 말을 할 것입니다."
+    }
   },
   "僵尸登上了飞机": {
     "translation": "The zombie has boarded the plane",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸登上了飞机",
+      "TW": "殭屍登上了飛機",
+      "US": "The zombie has boarded the plane",
+      "JP": "ゾンビが飛行機に乗った。",
+      "KR": "좀비가 비행기에 탑승했다."
+    }
   },
   "本关失败": {
     "translation": "Mission failed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "本关失败",
+      "TW": "本關失敗",
+      "US": "Mission failed",
+      "JP": "この関係が失敗。",
+      "KR": "이 관계는 실패했다."
+    }
   },
   "僵尸上船了，本关失败": {
     "translation": "The zombie boarded the ship, mission failed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸上船了，本关失败",
+      "TW": "殭屍上船了，本關失敗",
+      "US": "The zombie boarded the ship, mission failed",
+      "JP": "ゾンビが船に乗り、その関係は失敗した。",
+      "KR": "짐승이 배를 타고 갔다가 실패했다."
+    }
   }
 }

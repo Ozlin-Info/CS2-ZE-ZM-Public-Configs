@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Welcome to EORZEA": {
     "Translation": "Welcome to EORZEA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到欧元",
+      "TW": "歡迎來到歐元",
+      "US": "Welcome to EORZEA",
+      "JP": "エルゼアへようこそ",
+      "KR": "에어즈에 오신 것을 환영합니다."
+    }
   },
   "LEVEL 1 - THE COIL OF BAHAMUT": {
     "Translation": "LEVEL 1 - THE COIL OF BAHAMUT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVEL 1 - THE COIL OF BAHAMUT",
+      "JP": "レベル1 - バハムトの谷",
+      "KR": "레벨 1 - 바하무트의 구석"
+    }
   },
   "Reached Allagan Door. Defend for 30 seconds": {
     "Translation": "Reached Allagan Door. Defend for 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达阿拉根门 防守30秒",
+      "TW": "到達阿拉根門 防守30秒",
+      "US": "Reached Allagan Door. Defend for 30 seconds",
+      "JP": "アラガン・ドア(アラガン・ドア) 30秒間防衛",
+      "KR": "알라건 문을 찾았습니다. 30 초 동안 방어"
+    }
   },
   "Allagan Door opened. Lets Mosey!": {
     "Translation": "Allagan Door opened. Lets Mosey!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿拉加门开了,让莫西!",
+      "TW": "阿拉加門開了,讓莫西!",
+      "US": "Allagan Door opened. Lets Mosey!",
+      "JP": "オープンドア モーセ!",
+      "KR": "엘리자베스 문이 열려있어 모세가 오라!"
+    }
   }
 }

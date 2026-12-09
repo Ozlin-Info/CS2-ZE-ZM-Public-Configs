@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Taskuvaras": {
     "Translation": "Map by Taskuvaras",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Taskuvaras",
+      "TW": "地圖作者：Taskuvaras",
+      "US": "Map by Taskuvaras",
+      "JP": "マップ制作：Taskuvaras",
+      "KR": "맵 제작: Taskuvaras"
+    }
   },
   "Human door opening in 15s": {
     "Translation": "Human door opening in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15世纪人门开放",
+      "TW": "15世紀人門開放",
+      "US": "Human door opening in 15s",
+      "JP": "人間の扉が開かれる15年代",
+      "KR": "15세기에 인간의 문을 열었다."
+    }
   },
   "Survive for 1 min": {
     "Translation": "Survive for 1 min",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存1分钟",
+      "TW": "生存1分鐘",
+      "US": "Survive for 1 min",
+      "JP": "生き残る 1分",
+      "KR": "1 분 동안 살아남기"
+    }
   },
   "Zombie door opening in 6 sec": {
     "Translation": "Zombie door opening in 6 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸门在6秒内打开",
+      "TW": "殭屍門在6秒內開啟",
+      "US": "Zombie door opening in 6 sec",
+      "JP": "ゾンビのドアが6秒で開く",
+      "KR": ""
+    }
   },
   "Survive for 30 sec": {
     "Translation": "Survive for 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存30秒",
+      "TW": "生存30秒",
+      "US": "Survive for 30 sec",
+      "JP": "生き残る30秒",
+      "KR": "30초 동안 살아남기"
+    }
   },
   "Survive for 10 sec": {
     "Translation": "Survive for 10 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存10秒",
+      "TW": "生存10秒",
+      "US": "Survive for 10 sec",
+      "JP": "生き残る10秒",
+      "KR": "10초 동안 살아남기"
+    }
   },
   "Elevator leaving in 15 sec": {
     "Translation": "Elevator leaving in 15 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在15秒内离开",
+      "TW": "電梯在15秒內離開",
+      "US": "Elevator leaving in 15 sec",
+      "JP": "15秒でエレベーターを離れる",
+      "KR": "엘리베이터가 15초 만에 떠나다."
+    }
   },
   "Elevator door opening!!!": {
     "Translation": "Elevator door opening!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯开门!!!",
+      "TW": "電梯開門!!!",
+      "US": "Elevator door opening!!!",
+      "JP": "エレベーターのドアがオープン!!!",
+      "KR": "엘리베이터 문 열기!!"
+    }
   },
   "Zombies locked to cage": {
     "Translation": "Zombies locked to cage",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被锁在笼子里",
+      "TW": "殭屍被鎖在籠子裡",
+      "US": "Zombies locked to cage",
+      "JP": "檻に閉じ込められたゾンビ",
+      "KR": "상자에 갇힌 좀비"
+    }
   },
   "Break all red block to continue": {
     "Translation": "Break all red block to continue",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破所有的红色区块继续",
+      "TW": "打破所有的紅色區塊繼續",
+      "US": "Break all red block to continue",
+      "JP": "全ての赤いブロックを破り続ける。",
+      "KR": "빨간색 블록을 모두 끊어야 합니다."
+    }
   },
   "Great job... hold for 15 sec": {
     "Translation": "Great job... hold for 15 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "很棒的工作...保持15秒",
+      "TW": "很棒的工作...保持15秒",
+      "US": "Great job... hold for 15 sec",
+      "JP": "素晴らしい仕事...15秒続ける",
+      "KR": "훌륭한 작업 ... 15 초 동안 유지"
+    }
   },
   "GOGOGO!!!": {
     "Translation": "GOGOGO!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谷歌!!!",
+      "TW": "谷歌!!!",
+      "US": "GOGOGO!!!",
+      "JP": "ゴーゴー!!!",
+      "KR": "고고고 고고고!!"
+    }
   },
   "Hold for 30 sec": {
     "Translation": "Hold for 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 sec",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "Hold for 5 sec": {
     "Translation": "Hold for 5 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 5 秒！",
+      "TW": "守住 5 秒！",
+      "US": "Hold for 5 sec",
+      "JP": "5秒間持ちこたえろ！",
+      "KR": "5초 동안 버텨!"
+    }
   },
   "Break 7 red targets to continue": {
     "Translation": "Break 7 red targets to continue",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破7个红色目标",
+      "TW": "打破7個紅色目標",
+      "US": "Break 7 red targets to continue",
+      "JP": "7 赤い目標を打ち破る",
+      "KR": "7 레드 목표를 끊어야 합니다."
+    }
   },
   "Good... Now climb on the towers and wait for rescue": {
     "Translation": "Good... Now climb on the towers and wait for rescue",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好......现在登上塔,等待救援。",
+      "TW": "好......現在登上塔,等待救援。",
+      "US": "Good... Now climb on the towers and wait for rescue",
+      "JP": "タワーに登って救済を待つ。",
+      "KR": "이제 타워에 올라가서 구원을 기다리십시오."
+    }
   },
   "wait 10 sec": {
     "Translation": "wait 10 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 10 秒！",
+      "TW": "等 10 秒！",
+      "US": "wait 10 sec",
+      "JP": "10秒待て！",
+      "KR": "10초 기다려!"
+    }
   },
   "Rescue is here... Jump on!!!": {
     "Translation": "Rescue is here... Jump on!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "救生在这里......跳动!!!",
+      "TW": "救生在這裡......跳動!!!",
+      "US": "Rescue is here... Jump on!!!",
+      "JP": "救いはここに・・・ジャンプ!!!",
+      "KR": "구원은 여기에 있습니다... 점프에!!"
+    }
   }
 }

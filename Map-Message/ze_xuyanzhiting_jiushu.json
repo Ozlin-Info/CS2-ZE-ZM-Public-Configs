@@ -1,189 +1,470 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "群星灿烂 海洋汹涌 大地沉默": {
     "Translation": "The stars shine brightly, the ocean surges, the earth is silent.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "群星灿烂 海洋汹涌 大地沉默",
+      "TW": "群星燦爛 海洋洶湧 大地沉默",
+      "US": "The stars shine brightly, the ocean surges, the earth is silent.",
+      "JP": "星が輝き、海が沈黙する。",
+      "KR": "빛나는 별들 바다가 흐르고 지구가 침묵한다."
+    }
   },
   "一切有序如常 与昨日并无区别": {
     "Translation": "Everything is orderly as usual, no different from yesterday.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一切有序如常 与昨日并无区别",
+      "TW": "一切有序如常 與昨日並無區別",
+      "US": "Everything is orderly as usual, no different from yesterday.",
+      "JP": "いつものように順調に、昨日とは何の違いもない。",
+      "KR": "모든 것이 평소처럼 정리되어 어제와는 다르지 않다."
+    }
   },
   "旅途还未结束...": {
     "Translation": "The journey is not yet over...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "旅途还未结束...",
+      "TW": "旅途還未結束...",
+      "US": "The journey is not yet over...",
+      "JP": "旅はまだ終わらない・・・",
+      "KR": "여행은 아직 끝나지 않았다..."
+    }
   },
   "走廊还有30秒可以通行": {
     "Translation": "The corridor is passable for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走廊还有30秒可以通行",
+      "TW": "走廊還有30秒可以通行",
+      "US": "The corridor is passable for another 30 seconds.",
+      "JP": "廊下は30秒しか通っていません。",
+      "KR": "복도는 30초 정도 지나갈 수 있다."
+    }
   },
   "走廊还有20秒可以通行": {
     "Translation": "The corridor is passable for another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走廊还有20秒可以通行",
+      "TW": "走廊還有20秒可以通行",
+      "US": "The corridor is passable for another 20 seconds.",
+      "JP": "廊下は20秒しか通っていません。",
+      "KR": "복도는 20초 정도 지나갈 수 있다."
+    }
   },
   "走廊还有10秒可以通行": {
     "Translation": "The corridor is passable for another 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走廊还有10秒可以通行",
+      "TW": "走廊還有10秒可以通行",
+      "US": "The corridor is passable for another 10 seconds.",
+      "JP": "廊下には10秒しか通っていません。",
+      "KR": "복도는 10초 정도 지나갈 수 있다."
+    }
   },
   "走廊已开放，??还需要坚持10秒": {
     "Translation": "The corridor is open, but we still need to hold for 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走廊已开放，??还需要坚持10秒",
+      "TW": "走廊已開放，??還需要堅持10秒",
+      "US": "The corridor is open, but we still need to hold for 10 seconds.",
+      "JP": "廊下が開いていますか? まだ10秒かかりますか?",
+      "KR": "도로가 열려 있습니까? 10초 더 걸릴 필요가 있습니까?"
+    }
   },
   "再坚持30秒": {
     "Translation": "Hold for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再坚持30秒",
+      "TW": "再堅持30秒",
+      "US": "Hold for another 30 seconds.",
+      "JP": "続けて30秒。",
+      "KR": "30초 더 견디세요."
+    }
   },
   "世界在旋转 你的思绪却陷入凝固": {
     "Translation": "The world is spinning, but your thoughts are frozen.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "世界在旋转 你的思绪却陷入凝固",
+      "TW": "世界在旋轉 你的思緒卻陷入凝固",
+      "US": "The world is spinning, but your thoughts are frozen.",
+      "JP": "世界は回転しているが、あなたの思考は凝固している。",
+      "KR": "세상이 움직이고 당신의 생각이 흔들리고 있습니다."
+    }
   },
   "尽管已经察觉到了不协调的地方": {
     "Translation": "Although you have noticed the discordant elements.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尽管已经察觉到了不协调的地方",
+      "TW": "儘管已經察覺到了不協調的地方",
+      "US": "Although you have noticed the discordant elements.",
+      "JP": "不調和の場所が見つかったにもかかわらず",
+      "KR": "하지만 조화가 없는 곳을 알게 되었습니다."
+    }
   },
   "但你面对困苦与疲惫而无暇寻找": {
     "Translation": "But you are too overwhelmed by hardship and fatigue to search.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但你面对困苦与疲惫而无暇寻找",
+      "TW": "但你面對困苦與疲憊而無暇尋找",
+      "US": "But you are too overwhelmed by hardship and fatigue to search.",
+      "JP": "苦しみや疲労に直面して探す時間がない。",
+      "KR": "그러나 당신은 어려움과 피곤함에 직면하여 찾을 시간이 없습니다."
+    }
   },
   "但愿它只是狂风呼啸之下微不足道的隐患...": {
     "Translation": "Hopefully, it is just a trivial hazard beneath the howling winds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但愿它只是狂风呼啸之下微不足道的隐患...",
+      "TW": "但願它只是狂風呼嘯之下微不足道的隱患...",
+      "US": "Hopefully, it is just a trivial hazard beneath the howling winds...",
+      "JP": "しかし、それはただの悪風の下で無意味な危険なことだ・・・。",
+      "KR": "그러나 그것은 단지 바람이 흔들리는 작은 위험이 될 것입니다 ..."
+    }
   },
   "还剩10秒": {
     "Translation": "10 seconds remaining.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩10秒",
+      "TW": "還剩10秒",
+      "US": "10 seconds remaining.",
+      "JP": "残り10秒。",
+      "KR": "10초 남았습니다."
+    }
   },
   "它们从大地的深处向上攀爬": {
     "Translation": "They are climbing up from the depths of the earth.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它们从大地的深处向上攀爬",
+      "TW": "它們從大地的深處向上攀爬",
+      "US": "They are climbing up from the depths of the earth.",
+      "JP": "彼らは地の深みから上に登る。",
+      "KR": "그들은 지구의 깊은 곳에서 상승합니다."
+    }
   },
   "它们缓慢地从土壤中渗透出来": {
     "Translation": "They are slowly seeping out from the soil.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它们缓慢地从土壤中渗透出来",
+      "TW": "它們緩慢地從土壤中滲透出來",
+      "US": "They are slowly seeping out from the soil.",
+      "JP": "ゆっくりと地面から抜け出す。",
+      "KR": "그들은 천천히 땅에서 흘러나오고 있다."
+    }
   },
   "它们一直在试图改变你，试图将你变为它们的一部分……": {
     "Translation": "They have been trying to change you, trying to make you a part of them...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它们一直在试图改变你，试图将你变为它们的一部分……",
+      "TW": "它們一直在試圖改變你，試圖將你變為它們的一部分……",
+      "US": "They have been trying to change you, trying to make you a part of them...",
+      "JP": "彼らはあなたを変えようとしているし、あなたを彼らの部分に変えようとしている。",
+      "KR": "그들은 항상 당신을 바꾸려고 노력하고, 당신을 그들 중 일부로 만들려고 노력하고 있습니다."
+    }
   },
   "如今，它们又将向你耳语...": {
     "Translation": "Now, they will whisper to you again...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如今，它们又将向你耳语...",
+      "TW": "如今，它們又將向你耳語...",
+      "US": "Now, they will whisper to you again...",
+      "JP": "もう一度耳に耳を傾ける・・・。",
+      "KR": "이제 그들은 다시 당신의 귀에 말을 할 것입니다 ..."
+    }
   },
   "往后 世界的一切都将永恒统一 不复改变...": {
     "Translation": "From now on, everything in the world will be eternally unified and no longer change...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "往后 世界的一切都将永恒统一 不复改变...",
+      "TW": "往後 世界的一切都將永恆統一 不復改變...",
+      "US": "From now on, everything in the world will be eternally unified and no longer change...",
+      "JP": "世界のすべてが永遠に統一され、変わらない。",
+      "KR": "세상의 모든 것이 영원히 통일될 것이며, 다시는 변하지 않을 것이다."
+    }
   },
   "大地在流淌 群星向下腾升": {
     "Translation": "The earth flows, and the stars ascend.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大地在流淌 群星向下腾升",
+      "TW": "大地在流淌 群星向下騰昇",
+      "US": "The earth flows, and the stars ascend.",
+      "JP": "地球が流れ、星が下がる。",
+      "KR": "지구가 흐르고 별들이 아래로 올라가고 있다."
+    }
   },
   "你听到...潮湿的泥土之中有生物向上坠落的声音": {
     "Translation": "You hear... the sound of creatures falling upwards from the damp soil.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你听到...潮湿的泥土之中有生物向上坠落的声音",
+      "TW": "你聽到...潮溼的泥土之中有生物向上墜落的聲音",
+      "US": "You hear... the sound of creatures falling upwards from the damp soil.",
+      "JP": "湿った土の中に、生き物が上に落ちる音が聞こえる。",
+      "KR": "젖은 흙 속에서 생물들이 위로 떨어지는 소리가 들린다."
+    }
   },
   "故事还在延续": {
     "Translation": "The story continues.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "故事还在延续",
+      "TW": "故事還在延續",
+      "US": "The story continues.",
+      "JP": "ストーリーは続く。",
+      "KR": "이야기는 계속되고 있다."
+    }
   },
   "但它并非没有尽头...": {
     "Translation": "But it is not without an end...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但它并非没有尽头...",
+      "TW": "但它並非沒有盡頭...",
+      "US": "But it is not without an end...",
+      "JP": "しかし、それは終わりがないわけではない・・・。",
+      "KR": "그러나 그것은 끝이 없는 것이 아닙니다."
+    }
   },
   "大海凝固了 群星也不再运动": {
     "Translation": "The ocean has solidified, and the stars no longer move.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大海凝固了 群星也不再运动",
+      "TW": "大海凝固了 群星也不再運動",
+      "US": "The ocean has solidified, and the stars no longer move.",
+      "JP": "海が揺れ、星は動かない。",
+      "KR": "바다가 좁아지고 별들이 더 이상 움직이지 않는다."
+    }
   },
   "就连语言与光线也停滞在空中": {
     "Translation": "Even language and light are suspended in the air.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "就连语言与光线也停滞在空中",
+      "TW": "就連語言與光線也停滯在空中",
+      "US": "Even language and light are suspended in the air.",
+      "JP": "舌も光も空中に止まっている。",
+      "KR": "언어와 빛도 공중에 멈추고 있다."
+    }
   },
   "你知道...这就是你想要的": {
     "Translation": "You know... this is what you wanted.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你知道...这就是你想要的",
+      "TW": "你知道...這就是你想要的",
+      "US": "You know... this is what you wanted.",
+      "JP": "知ってる...それはあなたが望むことだ。",
+      "KR": "당신은 알고있다 ... 당신이 원하는 것이 바로 이것입니다."
+    }
   },
   "群星...灿烂 海洋..汹涌 大地.沉默": {
     "Translation": "Stars... shining brightly, the ocean... surging, the earth... silent.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "群星...灿烂 海洋..汹涌 大地.沉默",
+      "TW": "群星...燦爛 海洋..洶湧 大地.沉默",
+      "US": "Stars... shining brightly, the ocean... surging, the earth... silent.",
+      "JP": "星...輝く海...吹き飛ばす地球...沈黙",
+      "KR": "별들... 밝은 바다들... 흔들리는 지구들... 침묵"
+    }
   },
   "一切有序如常... 与昨日并无区别别别...": {
     "Translation": "Everything is orderly as usual... no different from yesterday...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一切有序如常... 与昨日并无区别别别...",
+      "TW": "一切有序如常... 與昨日並無區別別別...",
+      "US": "Everything is orderly as usual... no different from yesterday...",
+      "JP": "いつものように順調に...昨日とは何の違いもない...",
+      "KR": "어제와는 차이가 없고, 어제와는 차이가 없고, 어제와는 차이가 없다."
+    }
   },
   "旅途还未结束...无法结束...": {
     "Translation": "The journey is not yet over... cannot end...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "旅途还未结束...无法结束...",
+      "TW": "旅途還未結束...無法結束...",
+      "US": "The journey is not yet over... cannot end...",
+      "JP": "旅はまだ終わらない...終わらない...",
+      "KR": "여행은 아직 끝나지 않았고 끝나지 않았습니다."
+    }
   },
   "坚持20秒": {
     "Translation": "Hold for 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持20秒",
+      "TW": "堅持20秒",
+      "US": "Hold for 20 seconds.",
+      "JP": "20秒続ける。",
+      "KR": "20초 동안 견디기"
+    }
   },
   "办公室还有5秒传送": {
     "Translation": "5 seconds left for the office transmission.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "办公室还有5秒传送",
+      "TW": "辦公室還有5秒傳送",
+      "US": "5 seconds left for the office transmission.",
+      "JP": "オフィスは5秒も残ります。",
+      "KR": "사무실은 5초 정도 넘어가고 있다."
+    }
   },
   "坚持30秒...": {
     "Translation": "Hold for 30 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持30秒...",
+      "TW": "堅持30秒...",
+      "US": "Hold for 30 seconds...",
+      "JP": "30秒続けて・・・",
+      "KR": "30초 동안 견디기..."
+    }
   },
   "还有10秒！有什么东西要下来了...": {
     "Translation": "10 seconds left! Something is coming down...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有10秒！有什么东西要下来了...",
+      "TW": "還有10秒！有什麼東西要下來了...",
+      "US": "10 seconds left! Something is coming down...",
+      "JP": "10秒!何かが下がるのか・・・。",
+      "KR": "10분이 지나면 무언가가 내려오고 있다."
+    }
   },
   "30秒后传送": {
     "Translation": "Teleporting in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后传送",
+      "TW": "30秒後傳送",
+      "US": "Teleporting in 30 seconds.",
+      "JP": "30秒後に送信",
+      "KR": "30초 후에 전송"
+    }
   },
   "他们将这里称为那些幽灵缅怀过去的场所，它们临时的故乡": {
     "Translation": "They call this place a site where ghosts reminisce about the past, their temporary homeland.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他们将这里称为那些幽灵缅怀过去的场所，它们临时的故乡",
+      "TW": "他們將這裡稱為那些幽靈緬懷過去的場所，它們臨時的故鄉",
+      "US": "They call this place a site where ghosts reminisce about the past, their temporary homeland.",
+      "JP": "彼らはここを、過去の場所を思い出す幽霊と呼び、彼らの一時的な故郷を思い出す。",
+      "KR": "그들은 이곳을 과거의 장소를 기억하는 유령들, 그들의 일시적인 고향이라고 부른다."
+    }
   },
   "这里只有永不停歇的冷风在呼啸，只有绝无落下可能的悬日或者永恒慈悲的夜幕": {
     "Translation": "Here, only the ceaseless cold wind howls, with no possibility of the sun setting or the eternal mercy of the nightfall.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里只有永不停歇的冷风在呼啸，只有绝无落下可能的悬日或者永恒慈悲的夜幕",
+      "TW": "這裡只有永不停歇的冷風在呼嘯，只有絕無落下可能的懸日或者永恆慈悲的夜幕",
+      "US": "Here, only the ceaseless cold wind howls, with no possibility of the sun setting or the eternal mercy of the nightfall.",
+      "JP": "ここでは、永遠に止まらない冷たい風が吹き飛ばし、永遠に沈む可能性のある日差しや永遠の憐れみの夜の影だけが降らない。",
+      "KR": "여기서 끊임없는 차가운 바람이 흐르고, 잠재적 햇빛이나 영원한 자비의 밤이 흐르지 않는다."
+    }
   },
   "灵魂回归了摇篮，时代开始倒退，一切的一切被拉扯着回到事物最开始的起点": {
     "Translation": "Souls return to the cradle, time begins to reverse, and everything is pulled back to the very beginning of things.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灵魂回归了摇篮，时代开始倒退，一切的一切被拉扯着回到事物最开始的起点",
+      "TW": "靈魂迴歸了搖籃，時代開始倒退，一切的一切被拉扯著回到事物最開始的起點",
+      "US": "Souls return to the cradle, time begins to reverse, and everything is pulled back to the very beginning of things.",
+      "JP": "魂は岩に戻り、時代は逆転し始め、すべてが物事の始まりの始まりに戻る。",
+      "KR": "영혼은 기둥으로 돌아가고, 시대는 뒤로 물러나기 시작하고, 모든 것이 일의 시작점으로 돌아가기 시작한다."
+    }
   }
 }

@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by m4dara ": {
     "Translation": " Map by m4dara ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：m4dara",
+      "TW": "地圖作者：m4dara",
+      "US": "Map by m4dara",
+      "JP": "マップ制作：m4dara",
+      "KR": "맵 제작: m4dara"
+    }
   },
   "STRONGHOLD ENTRANCE OPENS IN 20 SECONDS": {
     "Translation": "STRONGHOLD ENTRANCE OPENS IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内开放强固入口",
+      "TW": "20秒內開放強固入口",
+      "US": "STRONGHOLD ENTRANCE OPENS IN 20 SECONDS",
+      "JP": "20秒で開放する「強力な入り口」",
+      "KR": "20초 안에 열리는 강력한 입구"
+    }
   },
   "DOOR OPENS IN 10 SECONDS": {
     "Translation": "DOOR OPENS IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "PLAYER PICKED UP FLAMETHROWER": {
     "Translation": "PLAYER PICKED UP FLAMETHROWER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家投票FlametHrower",
+      "TW": "玩家投票FlametHrower",
+      "US": "PLAYER PICKED UP FLAMETHROWER",
+      "JP": "プレイヤーがFlametHrowerにアップ",
+      "KR": "플레이어가 플라메트로버를 뽑았다."
+    }
   },
   "DOORS OPENS IN 20 SECONDS": {
     "Translation": "DOORS OPENS IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门",
+      "TW": "20秒內開啟門",
+      "US": "DOORS OPENS IN 20 SECONDS",
+      "JP": "20秒でドアを開く",
+      "KR": "20초 안에 문이 열립니다."
+    }
   }
 }

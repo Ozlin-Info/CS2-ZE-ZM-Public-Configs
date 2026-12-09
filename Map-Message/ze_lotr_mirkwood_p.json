@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Level1": {
     "Translation": "Level1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   "A LOTR Map By hotEvercLear": {
     "Translation": "A LOTR Map By hotEvercLear",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 hotEvercLear 发表的 LOTR 地图",
+      "TW": "由 hotEvercLear 發表的 LOTR 地圖",
+      "US": "A LOTR Map By hotEvercLear",
+      "JP": "A LOTR マップ By hotEvercLear",
+      "KR": "HotEvercLear에 의해 LOTR 지도"
+    }
   },
   "Gandalf: This is the forest of Mirkwood.... Be sure to stick to the path... ": {
     "Translation": "Gandalf: This is the forest of Mirkwood.... Be sure to stick to the path... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "甘道夫:这是米尔库德的森林......请确保你站在路上......",
+      "TW": "甘道夫:這是米爾庫德的森林......請確保你站在路上......",
+      "US": "Gandalf: This is the forest of Mirkwood.... Be sure to stick to the path...",
+      "JP": "ガンダルフ:これはミルクウッドの森です...その道に立ち向かうことを確実にしてください。",
+      "KR": "Gandalf : 이것은 Mirkwood의 숲입니다....길에 붙어 있어야합니다."
+    }
   },
   "Gandalf: There are plants that grow off the path that will kill you!!!!.": {
     "Translation": "Gandalf: There are plants that grow off the path that will kill you!!!!.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "甘道夫:有植物在路上生长,会杀死你!!!!。",
+      "TW": "甘道夫:有植物在路上生長,會殺死你!!!!。",
+      "US": "Gandalf: There are plants that grow off the path that will kill you!!!!.",
+      "JP": "ガンダルフ:道から成長する植物があなたを殺す!!!。",
+      "KR": "Gandalf : 길에서 자라는 식물이 당신을 죽일 것입니다!!!!"
+    }
   },
   "Gandalf: Orcs are coming... RUN!!!!!": {
     "Translation": "Gandalf: Orcs are coming... RUN!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Gandalf:Orcs即将到来......RUN!!!",
+      "TW": "Gandalf:Orcs即將到來......RUN!!!",
+      "US": "Gandalf: Orcs are coming... RUN!!!!!",
+      "JP": "オルクがやってくる・・・走る!!!",
+      "KR": "가난스 : 오르크가 오고 있습니다 ... RUN!!!"
+    }
   },
   "Thorin: The Path Is Overgrown... We must break our way through before it is too late": {
     "Translation": "Thorin: The Path Is Overgrown... We must break our way through before it is too late",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "托林:路已过大......我们必须在太晚之前打破我们的路。",
+      "TW": "託林:路已過大......我們必須在太晚之前打破我們的路。",
+      "US": "Thorin: The Path Is Overgrown... We must break our way through before it is too late",
+      "JP": "トーリン: 道は過剰に成長している... 遅すぎる前に、私たちの道を断ち切らなければならない。",
+      "KR": "토린: 길이 과장되었습니다... 너무 늦기 전에 우리는 길을 끊어야합니다."
+    }
   },
   "Thorin: Something Has Knocked Over These Trees, Quickly Now, Climb Over Them!": {
     "Translation": "Thorin: Something Has Knocked Over These Trees, Quickly Now, Climb Over Them!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "托林:有些东西在这些树上跳动,现在快点,爬上它们!",
+      "TW": "託林:有些東西在這些樹上跳動,現在快點,爬上它們!",
+      "US": "Thorin: Something Has Knocked Over These Trees, Quickly Now, Climb Over Them!",
+      "JP": "トーリン: 何かがこれらの木の上にひっくり返した、今すぐ、それらの木の上に登る!",
+      "KR": "토론: 무언가가 이 나무들 위에 흔들렸는데, 이제 빨리, 그 위에 올라가라!"
+    }
   }
 }

@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "UPPER LEFT ELEVATOR LEAVES IN 15 SECONDS": {
     "Translation": "UPPER LEFT ELEVATOR LEAVES IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "UPPER LEFT ELEVATOR LEAVES IN 15 SECONDS",
+      "JP": "エレベーターは15秒で上昇",
+      "KR": ""
+    }
   },
   "CENTRAL RIGHT ELEVATOR LEAVES IN 15 SECONDS": {
     "Translation": "CENTRAL RIGHT ELEVATOR LEAVES IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中右电梯在15秒内升降",
+      "TW": "中右電梯在15秒內升降",
+      "US": "CENTRAL RIGHT ELEVATOR LEAVES IN 15 SECONDS",
+      "JP": "中央右のエレベーターが15秒で上昇",
+      "KR": "중앙 오른쪽 엘리베이터가 15초 만에 떨어진다"
+    }
   },
   "CENTRAL LEFT ELEVATOR LEAVES IN 15 SECONDS": {
     "Translation": "CENTRAL LEFT ELEVATOR LEAVES IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中央升降机在15秒内升降",
+      "TW": "中央升降機在15秒內升降",
+      "US": "CENTRAL LEFT ELEVATOR LEAVES IN 15 SECONDS",
+      "JP": "エレベーターは15秒で降りる。",
+      "KR": "중앙 엘리베이터가 15초 만에 떨어진다."
+    }
   }
 }

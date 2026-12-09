@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "(Map Ported to CS:GO by Henry)": {
     "Translation": "(Map Ported to CS:GO by Henry)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(地图转到 CS:GO 由 Henry)",
+      "TW": "(地圖轉到 CS:GO 由 Henry)",
+      "US": "(Map Ported to CS:GO by Henry)",
+      "JP": "(地図は、HenryによってCS:GOに移行されました)",
+      "KR": "(Henry의 CS:GO에 게재된 지도)"
+    }
   },
   " Ending has been modified ": {
     "Translation": " Ending has been modified ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终结已修改",
+      "TW": "終結已修改",
+      "US": "Ending has been modified",
+      "JP": "終了が変更されました。",
+      "KR": "끝이 변경되었습니다."
+    }
   },
   " Learn more about it, in the workshop ": {
     "Translation": " Learn more about it, in the workshop ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "了解更多关于此事,在研讨会上",
+      "TW": "瞭解更多關於此事,在研討會上",
+      "US": "Learn more about it, in the workshop",
+      "JP": "詳しくは、ワークショップでご覧ください。",
+      "KR": "워크샵에서 그에 대해 더 알아보세요."
+    }
   },
   " Doors opens in 20 seconds ": {
     "Translation": " Doors opens in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在20秒内打开",
+      "TW": "門在20秒內開啟",
+      "US": "Doors opens in 20 seconds",
+      "JP": "ドアは20秒で開きます。",
+      "KR": "문은 20초 안에 열립니다."
+    }
   },
   " Press the three levers to open the door ": {
     "Translation": " Press the three levers to open the door ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下三口,打开门。",
+      "TW": "按下三口,開啟門。",
+      "US": "Press the three levers to open the door",
+      "JP": "",
+      "KR": "문을 열기 위해 세 개의 잎을 누르십시오."
+    }
   },
   " PLAYER HAS PICKED UP WIND ": {
     "Translation": " PLAYER HAS PICKED UP WIND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打得胜",
+      "TW": "玩家打得勝",
+      "US": "PLAYER HAS PICKED UP WIND",
+      "JP": "プレイヤーが勝利を獲得",
+      "KR": "플레이어가 승리했다."
+    }
   },
   " PLAYER HAS PICKED UP HEAL ": {
     "Translation": " PLAYER HAS PICKED UP HEAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家已恢复健康",
+      "TW": "玩家已恢復健康",
+      "US": "PLAYER HAS PICKED UP HEAL",
+      "JP": "プレーヤーが元気になった。",
+      "KR": "플레이어가 건강을 얻었다."
+    }
   }
 }

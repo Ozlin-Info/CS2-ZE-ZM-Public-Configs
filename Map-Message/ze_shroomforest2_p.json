@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Taskuvaras ": {
     "Translation": " Map by Taskuvaras ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Taskuvaras",
+      "TW": "地圖作者：Taskuvaras",
+      "US": "Map by Taskuvaras",
+      "JP": "マップ制作：Taskuvaras",
+      "KR": "맵 제작: Taskuvaras"
+    }
   },
   " Finished by Moltard ": {
     "Translation": " Finished by Moltard ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由Moltard完成",
+      "TW": "由Moltard完成",
+      "US": "Finished by Moltard",
+      "JP": "モルタードによる完成",
+      "KR": "Moltard에 의해 완성"
+    }
   },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " 40 SECONDS LEFT ": {
     "Translation": " 40 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   },
   " LEVEL: RAVINE ": {
     "Translation": " LEVEL: RAVINE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: 拉文",
+      "TW": "標籤: 拉文",
+      "US": "LEVEL: RAVINE",
+      "JP": "レベル:ラヴィン",
+      "KR": "레벨 : 라빈"
+    }
   },
   " LEAF LEAVING IN 20 SECONDS ": {
     "Translation": " LEAF LEAVING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内减轻",
+      "TW": "20秒內減輕",
+      "US": "LEAF LEAVING IN 20 SECONDS",
+      "JP": "20秒で軽い。",
+      "KR": "20초 안에 쉬는 쉬움"
+    }
   },
   " PLAYER HAS PICKED UP EARTH ": {
     "Translation": " PLAYER HAS PICKED UP EARTH ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了地球",
+      "TW": "玩家打了地球",
+      "US": "PLAYER HAS PICKED UP EARTH",
+      "JP": "プレーヤーが地球を打ち上げた。",
+      "KR": "플레이어가 지구를  ⁇ 다"
+    }
   },
   " PLAYER HAS PICKED UP WIND ": {
     "Translation": " PLAYER HAS PICKED UP WIND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打得胜",
+      "TW": "玩家打得勝",
+      "US": "PLAYER HAS PICKED UP WIND",
+      "JP": "プレイヤーが勝利を獲得",
+      "KR": "플레이어가 승리했다."
+    }
   },
   " HOLD FOR 30 SECONDS ": {
     "Translation": " HOLD FOR 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "HOLD FOR 30 SECONDS",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " 5 MORE SECONDS ": {
     "Translation": " 5 MORE SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 5 秒！",
+      "TW": "再等 5 秒！",
+      "US": "5 more seconds!",
+      "JP": "あと5秒！",
+      "KR": "5초만 더!"
+    }
   },
   " RUUUN! ": {
     "Translation": " RUUUN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "放松!",
+      "TW": "放鬆!",
+      "US": "RUUUN!",
+      "JP": "ラウン!",
+      "KR": "런던이야!"
+    }
   },
   " DOOR IS OPEN! RUUUN! ": {
     "Translation": " DOOR IS OPEN! RUUUN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!开门!",
+      "TW": "開門!開門!",
+      "US": "DOOR IS OPEN! RUUUN!",
+      "JP": "ドアはオープン! ドアはオープン!",
+      "KR": "문이 열려있다!  ⁇"
+    }
   },
   " ITS THE GROKE SHOOT IT !!!!  ": {
     "Translation": " ITS THE GROKE SHOOT IT !!!!  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那是火箭射了!!!",
+      "TW": "那是火箭射了!!!",
+      "US": "ITS THE GROKE SHOOT IT !!!!",
+      "JP": "グレイが撃った!!!",
+      "KR": "그리스도인들이 쏘는 거야!!"
+    }
   },
   " THE GROKE IS DEAD ": {
     "Translation": " THE GROKE IS DEAD ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "希腊人死了",
+      "TW": "希臘人死了",
+      "US": "THE GROKE IS DEAD",
+      "JP": "ギリシャは死んだ",
+      "KR": "그리스도인은 죽었다."
+    }
   },
   " ESCAPE BY THE LADDER ": {
     "Translation": " ESCAPE BY THE LADDER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ESCAPE BY THE LADDER",
+      "JP": "",
+      "KR": ""
+    }
   },
   " FLY LEAVING IN 15 SECONDS ": {
     "Translation": " FLY LEAVING IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内飞行",
+      "TW": "15秒內飛行",
+      "US": "FLY LEAVING IN 15 SECONDS",
+      "JP": "15秒で飛行",
+      "KR": "15초 만에 비행"
+    }
   },
   " ZOMBIE ABOARD !! YOU FAILED !! ": {
     "Translation": " ZOMBIE ABOARD !! YOU FAILED !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE ABOARD !! YOU FAILED !!",
+      "JP": "",
+      "KR": "좀비에 대한 이야기 !! 당신은 실패했습니다 !!"
+    }
   },
   " PLAYER HAS PICKED UP GRAVITY ": {
     "Translation": " PLAYER HAS PICKED UP GRAVITY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家重量上升",
+      "TW": "玩家重量上升",
+      "US": "PLAYER HAS PICKED UP GRAVITY",
+      "JP": "プレーヤーが重度を上げた。",
+      "KR": "플레이어는 심각성을 끌어 올렸다."
+    }
   },
   " PLAYER HAS PICKED UP ICE ": {
     "Translation": " PLAYER HAS PICKED UP ICE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了冰",
+      "TW": "玩家打了冰",
+      "US": "PLAYER HAS PICKED UP ICE",
+      "JP": "プレーヤーが氷上に",
+      "KR": "플레이어가 얼음을  ⁇ 다."
+    }
   }
 }

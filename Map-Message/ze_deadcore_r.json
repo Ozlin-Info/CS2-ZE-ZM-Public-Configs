@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map by Airvulps": {
     "Translation": "map by Airvulps",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Airvulps",
+      "TW": "地圖作者：Airvulps",
+      "US": "Map by Airvulps",
+      "JP": "マップ制作：Airvulps",
+      "KR": "맵 제작: Airvulps"
+    }
   },
   "map modify by 兎RB": {
     "Translation": "map modify by 兎RB",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "map modify by 兎RB",
+      "TW": "map modify by 兎RB",
+      "US": "map modify by  ⁇ RB",
+      "JP": "",
+      "KR": "map modify by  ⁇ RB에 의해 수정"
+    }
   },
   "map port by SIRloin": {
     "Translation": "map port by SIRloin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 港口 由 SIRloin",
+      "TW": "地圖 港口 由 SIRloin",
+      "US": "map port by SIRloin",
+      "JP": "地図 シルロイン港",
+      "KR": "지도 포트 SIRloin"
+    }
   },
   " STAGE  A ": {
     "Translation": " STAGE  A ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段A",
+      "TW": "階段A",
+      "US": "STAGE  A",
+      "JP": "ステージA",
+      "KR": "단계 A"
+    }
   },
   " STAGE  C ": {
     "Translation": " STAGE  C ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段C",
+      "TW": "階段C",
+      "US": "STAGE  C",
+      "JP": "ステージC",
+      "KR": "단계 C"
+    }
   },
   " STAGE  B ": {
     "Translation": " STAGE  B ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段B",
+      "TW": "階段B",
+      "US": "STAGE  B",
+      "JP": "ステージB",
+      "KR": "단계 B"
+    }
   },
   " 40 ": {
     "Translation": " 40 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40",
+      "TW": "40",
+      "US": "40",
+      "JP": "40",
+      "KR": "40"
+    }
   },
   " STAGE - A ": {
     "Translation": " STAGE - A ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 - A",
+      "TW": "階段 - A",
+      "US": "STAGE - A",
+      "JP": "ステージ - A",
+      "KR": "단계 - A"
+    }
   },
   " STAGE - C ": {
     "Translation": " STAGE - C ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 - C",
+      "TW": "階段 - C",
+      "US": "STAGE - C",
+      "JP": "ステージ - C",
+      "KR": "단계 - C"
+    }
   },
   " STAGE - B ": {
     "Translation": " STAGE - B ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 - B",
+      "TW": "階段 - B",
+      "US": "STAGE - B",
+      "JP": "ステージ - B",
+      "KR": "단계 - B"
+    }
   }
 }

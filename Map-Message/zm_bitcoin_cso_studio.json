@@ -1,114 +1,275 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "60 seconds until the news starts": {
     "Translation": "60 seconds until the news starts",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒,直到新闻开始",
+      "TW": "60秒,直到新聞開始",
+      "US": "60 seconds until the news starts",
+      "JP": "ニュースが始まるまで60秒。",
+      "KR": "뉴스가 시작될 때까지 60초"
+    }
   },
   "10 seconds until the news starts": {
     "Translation": "10 seconds until the news starts",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到新闻开始。",
+      "TW": "10秒,直到新聞開始。",
+      "US": "10 seconds until the news starts",
+      "JP": "ニュースが始まるまで10秒。",
+      "KR": "뉴스가 시작될 때까지 10초"
+    }
   },
   "5 seconds until the news starts": {
     "Translation": "5 seconds until the news starts",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 seconds until the news starts",
+      "JP": "ニュースが始まるまで5秒。",
+      "KR": "뉴스가 시작될 때까지 5초"
+    }
   },
   "[NEWS] Bitcoin value nosedived...": {
     "Translation": "[NEWS] Bitcoin value nosedived...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "比特币的价值被推翻了......",
+      "TW": "比特幣的價值被推翻了......",
+      "US": "[NEWS] Bitcoin value nosedived...",
+      "JP": "[ニュース] ビットコインの価値は、",
+      "KR": "[뉴스] 비트코인 가치가 나열되었습니다 ..."
+    }
   },
   "[NEWS] Dogecoin delisted...": {
     "Translation": "[NEWS] Dogecoin delisted...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Dogecoin Delisted...",
+      "TW": "此分類上一篇: Dogecoin Delisted...",
+      "US": "[NEWS] Dogecoin delisted...",
+      "JP": "[ニュース] ドッグコインが解散...",
+      "KR": "[뉴스] Dogecoin 망설임 ..."
+    }
   },
   "[NEWS] Ethereum value nosedived...": {
     "Translation": "[NEWS] Ethereum value nosedived...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[新闻] 以太坊的价值被纳入...",
+      "TW": "[新聞] 以太坊的價值被納入...",
+      "US": "[NEWS] Ethereum value nosedived...",
+      "JP": "[ニュース] Ethereum の価値は、",
+      "KR": "[뉴스] 에테리움 가치가 널리 퍼져 나가는 ..."
+    }
   },
   "[NEWS] Ripple value skyrocketed!!!": {
     "Translation": "[NEWS] Ripple value skyrocketed!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[NEWS] Ripple 价值 震撼!!!",
+      "TW": "[NEWS] Ripple 價值 震撼!!!",
+      "US": "[NEWS] Ripple value skyrocketed!!!",
+      "JP": "[ニュース] リップル価値はスカイロケット!!!",
+      "KR": "[뉴스] 리플 가치가 격렬한!!"
+    }
   },
   "survive for 60 seconds": {
     "Translation": "survive for 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存60秒",
+      "TW": "生存60秒",
+      "US": "survive for 60 seconds",
+      "JP": "60秒で生き残る",
+      "KR": "60초 동안 살아남기"
+    }
   },
   "[NEWS] Ripple delisted...": {
     "Translation": "[NEWS] Ripple delisted...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Ripple Delisted...",
+      "TW": "此分類上一篇: Ripple Delisted...",
+      "US": "[NEWS] Ripple delisted...",
+      "JP": "リップルが無事に...",
+      "KR": "[뉴스] 리플이 망설임을 겪고 있다."
+    }
   },
   "[NEWS] Bitcoin value skyrocketed!!": {
     "Translation": "[NEWS] Bitcoin value skyrocketed!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "比特币的价值被打破了!!!",
+      "TW": "比特幣的價值被打破了!!!",
+      "US": "[NEWS] Bitcoin value skyrocketed!!",
+      "JP": "[ニュース] ビットコインの価値はスカイロケット!!",
+      "KR": "[뉴스] 비트코인 가치가 흔들렸다!!"
+    }
   },
   "nuke in 10 seconds": {
     "Translation": "nuke in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 10 秒后发生！",
+      "TW": "核爆將在 10 秒後發生！",
+      "US": "Nuke in 10 seconds!",
+      "JP": "10秒後に核爆発！",
+      "KR": "10초 후 핵폭발이 발생합니다!"
+    }
   },
   "nuke in 5 seconds": {
     "Translation": "nuke in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 5 秒后发生！",
+      "TW": "核爆將在 5 秒後發生！",
+      "US": "Nuke in 5 seconds!",
+      "JP": "5秒後に核爆発！",
+      "KR": "5초 후 핵폭발이 발생합니다!"
+    }
   },
   "Kill all zombies": {
     "Translation": "Kill all zombies",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杀死所有的僵尸",
+      "TW": "殺死所有的殭屍",
+      "US": "Kill all zombies",
+      "JP": "すべてのゾンビを殺す",
+      "KR": "모든 좀비를 죽여라"
+    }
   },
   "[NEWS] Dogecoin value nosedived...": {
     "Translation": "[NEWS] Dogecoin value nosedived...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[NEWS] Dogecoin 价值 为...",
+      "TW": "[NEWS] Dogecoin 價值 為...",
+      "US": "[NEWS] Dogecoin value nosedived...",
+      "JP": "[ニュース] Dogecoin の価値は、",
+      "KR": "[뉴스] Dogecoin의 가치가 녹여있다 ..."
+    }
   },
   "[NEWS] Ripple value nosedived...": {
     "Translation": "[NEWS] Ripple value nosedived...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[新闻] Ripple 值 被推翻...",
+      "TW": "[新聞] Ripple 值 被推翻...",
+      "US": "[NEWS] Ripple value nosedived...",
+      "JP": "[ニュース] リップル 価値 ノスデビッド ...",
+      "KR": "[뉴스] 리플의 가치가 나열되었습니다 ..."
+    }
   },
   "[NEWS] Ethereum delisting...": {
     "Translation": "[NEWS] Ethereum delisting...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Ethereum Delisting...",
+      "TW": "此分類上一篇: Ethereum Delisting...",
+      "US": "[NEWS] Ethereum delisting...",
+      "JP": "ニュース: エーテリアム デリスティング...",
+      "KR": "[뉴스] 에테리움 딜리스트 ..."
+    }
   },
   "[NEWS] Bitcoin delisted...": {
     "Translation": "[NEWS] Bitcoin delisted...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 比特币被破坏...",
+      "TW": "此分類上一篇: 比特幣被破壞...",
+      "US": "[NEWS] Bitcoin delisted...",
+      "JP": "ビットコインが破壊された...",
+      "KR": "[뉴스] 비트코인은 망가졌다."
+    }
   },
   "[NEWS] Dogecoin value skyrocketed!!": {
     "Translation": "[NEWS] Dogecoin value skyrocketed!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[NEWS] Dogecoin 价值 被打破!!!",
+      "TW": "[NEWS] Dogecoin 價值 被打破!!!",
+      "US": "[NEWS] Dogecoin value skyrocketed!!",
+      "JP": "[ニュース] Dogecoin 価値はスカイロケット!!",
+      "KR": "[뉴스] Dogecoin 가치가 격추!!"
+    }
   },
   "[NEWS] Ethereum value skyrocketed!!": {
     "Translation": "[NEWS] Ethereum value skyrocketed!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[NEWS] Ethereum 价值被打破!!!",
+      "TW": "[NEWS] Ethereum 價值被打破!!!",
+      "US": "[NEWS] Ethereum value skyrocketed!!",
+      "JP": "[ニュース] Ethereum の価値がスカイロケット!!",
+      "KR": "[뉴스] 에테리움의 가치가 흔들렸다!!"
+    }
   },
   "[NEWS] Bitcoin delisting...": {
     "Translation": "[NEWS] Bitcoin delisting...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[新闻] 比特币分散...",
+      "TW": "[新聞] 比特幣分散...",
+      "US": "[NEWS] Bitcoin delisting...",
+      "JP": "ビットコインの流出が...",
+      "KR": "[뉴스] 비트코인 퇴보 ..."
+    }
   },
   "25 seconds to recharge TimeStopper": {
     "Translation": "25 seconds to recharge TimeStopper",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒重新充电TimeStopper",
+      "TW": "25秒重新充電TimeStopper",
+      "US": "25 seconds to recharge TimeStopper",
+      "JP": "タイムストップを再充電する25秒",
+      "KR": "TimeStopper를 다시 충전하는 25 초"
+    }
   }
 }

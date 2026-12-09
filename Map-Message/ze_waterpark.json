@@ -1,294 +1,743 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "bgm: feel it": {
     "Translation": "bgm: feel it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "BGM:感觉到",
+      "TW": "BGM:感覺到",
+      "US": "bgm: feel it",
+      "JP": "",
+      "KR": "bgm : 그것을 느낄 수 있습니다"
+    }
   },
   "map by 熵": {
     "Translation": "map by 熵",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：熵",
+      "TW": "地圖作者：熵",
+      "US": "Map by 熵",
+      "JP": "マップ制作：熵",
+      "KR": "맵 제작: 熵"
+    }
   },
   "这是我第一次尝试制作ze图，还有很多需要改进的地方，如果你有什么好的意见，欢迎在创意工坊给我留言OwO": {
     "Translation": "This is my first attempt at making a ze map, and there are many areas that need improvement. If you have any good suggestions, feel free to leave me a message in the workshop OwO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我第一次尝试制作ze图，还有很多需要改进的地方，如果你有什么好的意见，欢迎在创意工坊给我留言OwO",
+      "TW": "這是我第一次嘗試製作ze圖，還有很多需要改進的地方，如果你有什麼好的意見，歡迎在創意工坊給我留言OwO",
+      "US": "This is my first attempt at making a ze map, and there are many areas that need improvement. If you have any good suggestions, feel free to leave me a message in the workshop OwO",
+      "JP": "これは私がZe図を作成しようとした初めてであり、改善する必要がある場所がたくさんあり、良い意見がある場合は、クリエイティブワークショップで私にコメントを送信することを歓迎しますOwO",
+      "KR": "이것은 내가 처음으로 ZE 그림을 만들려고 시도하고, 개선 할 필요가있는 많은 장소가있다, 좋은 의견이 있다면, 창조적 인 워크샵에 오신 것을 환영합니다."
+    }
   },
   "祝你玩的开心！~": {
     "Translation": "Have fun! ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你玩的开心！~",
+      "TW": "祝你玩的開心！~",
+      "US": "Have fun! ~",
+      "JP": "楽しみに遊んでほしい!!",
+      "KR": "즐거운 게임을 해주시길 바랍니다!"
+    }
   },
   "感谢exg的各位帮助指出地图的各个bug，玩得愉快~": {
     "Translation": "Thanks to everyone from exg for helping point out the bugs in the map, enjoy your time~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢exg的各位帮助指出地图的各个bug，玩得愉快~",
+      "TW": "感謝exg的各位幫助指出地圖的各個bug，玩得愉快~",
+      "US": "Thanks to everyone from exg for helping point out the bugs in the map, enjoy your time~",
+      "JP": "exgの皆さんのおかげで、地図の各バグを指摘して、楽しんでください♪",
+      "KR": "exg의 여러분이 지도의 모든 버그를 표시하는 데 도움을 주셔서 감사합니다, 재미~"
+    }
   },
   "真倒霉！巴士抛锚了，我们必须在这个废弃的景区找到逃出去的道路！......或许我们能想办法把入口堵上，这样就能够拖延一下僵尸的进攻......": {
     "Translation": "What bad luck! The bus broke down, and we must find a way to escape this abandoned tourist spot! ... Maybe we can find a way to block the entrance to delay the zombies' attack...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "真倒霉！巴士抛锚了，我们必须在这个废弃的景区找到逃出去的道路！......或许我们能想办法把入口堵上，这样就能够拖延一下僵尸的进攻......",
+      "TW": "真倒黴！巴士拋錨了，我們必須在這個廢棄的景區找到逃出去的道路！......或許我們能想辦法把入口堵上，這樣就能夠拖延一下殭屍的進攻......",
+      "US": "What bad luck! The bus broke down, and we must find a way to escape this abandoned tourist spot! ... Maybe we can find a way to block the entrance to delay the zombies' attack...",
+      "JP": "バスが流れ、私たちはこの捨てられた景色に逃げ出す道を見つけなければなりません! もしかしたら、入り口を閉じる方法を考えて、ゾンビの攻撃を遅らせる方法を考えることができるかもしれません。",
+      "KR": "버스가 망가졌고, 우리는 이 버려진 지역에서 도망가는 길을 찾아야 한다! ... 어쩌면 우리는 입구를 막을 수 있는 방법을 찾을 수 있고, 좀비의 공격을 늦추게 할 수 있을지도 모른다..."
+    }
   },
   "保安室里的这个按钮似乎能让控制室的门打开，或许我们能在控制室找到什么线索让我们离开这个鬼地方！": {
     "Translation": "This button in the security room seems to open the control room door; maybe we can find some clues in the control room to help us leave this cursed place!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保安室里的这个按钮似乎能让控制室的门打开，或许我们能在控制室找到什么线索让我们离开这个鬼地方！",
+      "TW": "保安室裡的這個按鈕似乎能讓控制室的門開啟，或許我們能在控制室找到什麼線索讓我們離開這個鬼地方！",
+      "US": "This button in the security room seems to open the control room door; maybe we can find some clues in the control room to help us leave this cursed place!",
+      "JP": "セキュリティルームのこのボタンがコントロールルームのドアを開けるように見えるので、コントロールルームで私たちがこの幽霊の場所を離れるためのヒントを見つけることができるかもしれません!",
+      "KR": "보안실의 이 버튼이 컨트롤 룸의 문을 열 수있는 것처럼 보이고, 아마도 우리는 컨트롤 룸에서 우리가이 유령 장소를 떠날 수있는 힌트를 찾을 수 있습니다!"
+    }
   },
   "找到了！这个应该是打开停车场大门的钥匙！不过这么老旧的设备至少要耗费我们30秒的时间打开！坚持住！": {
     "Translation": "Found it! This should be the key to open the parking lot gate! But this old equipment will take us at least 30 seconds to open! Hang in there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了！这个应该是打开停车场大门的钥匙！不过这么老旧的设备至少要耗费我们30秒的时间打开！坚持住！",
+      "TW": "找到了！這個應該是開啟停車場大門的鑰匙！不過這麼老舊的裝置至少要耗費我們30秒的時間開啟！堅持住！",
+      "US": "Found it! This should be the key to open the parking lot gate! But this old equipment will take us at least 30 seconds to open! Hang in there!",
+      "JP": "これは駐車場のドアを開くための鍵でなければなりません!しかし、このような古い装置は、少なくとも私たちの30秒の時間を開くためにかかります! 続けてください!",
+      "KR": "이것은 주차장 문을 열 수있는 열쇠가 될 것입니다!그러나 그렇게 오래된 장비는 적어도 30 초 동안 우리를 열어야합니다!"
+    }
   },
   "这里貌似没什么路可走了！没办法，我们只能另辟蹊径！看到那辆巴士了么？我们把他移动到码头入口的雨棚上！从上面跳过去！": {
     "Translation": "It seems there's no way forward! We have no choice but to find another way! Do you see that bus? Let's move it to the awning at the dock entrance! Jump over from there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里貌似没什么路可走了！没办法，我们只能另辟蹊径！看到那辆巴士了么？我们把他移动到码头入口的雨棚上！从上面跳过去！",
+      "TW": "這裡貌似沒什麼路可走了！沒辦法，我們只能另闢蹊徑！看到那輛巴士了麼？我們把他移動到碼頭入口的雨棚上！從上面跳過去！",
+      "US": "It seems there's no way forward! We have no choice but to find another way! Do you see that bus? Let's move it to the awning at the dock entrance! Jump over from there!",
+      "JP": "ここには行ける道はない! 無理だ! もう別の道しか見えない! バスを見た? 港の入り口の雨屋に彼を移動させた! 上から飛び降り!",
+      "KR": "이곳에 가는 길이 없어 보인다!아무 방법도 없어,우리는 다른 길을 찾을 수밖에 없다!그 버스를 보았습니까?우리는 그를 항구 입구에 있는 비가 내리는 텐트로 옮겼다!"
+    }
   },
   "这个按钮能把码头的安全门关上！但愿不要把活着的人挡在外面！小心！码头的货运闸门打开了！僵尸会从另一边过来的！注意防守！": {
     "Translation": "This button can close the dock's security door! Hope it doesn't block the living outside! Watch out! The cargo gate at the dock has opened! Zombies will come from the other side! Stay vigilant!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个按钮能把码头的安全门关上！但愿不要把活着的人挡在外面！小心！码头的货运闸门打开了！僵尸会从另一边过来的！注意防守！",
+      "TW": "這個按鈕能把碼頭的安全門關上！但願不要把活著的人擋在外面！小心！碼頭的貨運閘門開啟了！殭屍會從另一邊過來的！注意防守！",
+      "US": "This button can close the dock's security door! Hope it doesn't block the living outside! Watch out! The cargo gate at the dock has opened! Zombies will come from the other side! Stay vigilant!",
+      "JP": "このボタンが港のセキュリティドアを閉じる!しかし、生きている人々を外に止めないでください!気をつけ!港の貨物ドアがオープン!ゾンビは反対側から来る!防衛に注意!",
+      "KR": "이 버튼은 항구의 안전 문을 닫을 수 있습니다!그러나 살아있는 사람들을 밖으로 멈추지 마십시오!주의하십시오! 항구의 배송 문이 열려 있습니다! 좀비는 다른 측면에서 올 것입니다!방어에주의하십시오!"
+    }
   },
   "这艘船已经很旧了！给我10秒！我应该能把他发动起来！坚持住！": {
     "Translation": "This boat is very old! Give me 10 seconds! I should be able to get it started! Hang in there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这艘船已经很旧了！给我10秒！我应该能把他发动起来！坚持住！",
+      "TW": "這艘船已經很舊了！給我10秒！我應該能把他發動起來！堅持住！",
+      "US": "This boat is very old! Give me 10 seconds! I should be able to get it started! Hang in there!",
+      "JP": "この船はすでに古い!10秒も与えて!私はそれを動かすことができなければならない! 続けて!",
+      "KR": "이 배는 이미 오래되었습니다! 10 초를 주십시오!나는 그것을 움직일 수 있어야합니다!"
+    }
   },
   "还有五秒船就走了！": {
     "Translation": "The boat will leave in five seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有五秒船就走了！",
+      "TW": "還有五秒船就走了！",
+      "US": "The boat will leave in five seconds!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "门开了！": {
     "Translation": "The door is open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "The door is open!",
+      "JP": "ドアが開いた!",
+      "KR": "문이 열렸다 !"
+    }
   },
   "这里看起来已经荒废了一段时间了.....看样子我们需要找到三个机关来把通往吊桥的门打开！现在先守住门！让一部分人去触发开关！": {
     "Translation": "This place seems to have been abandoned for some time... It looks like we need to find three mechanisms to open the door to the suspension bridge! For now, guard the door! Let some people trigger the switches!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里看起来已经荒废了一段时间了.....看样子我们需要找到三个机关来把通往吊桥的门打开！现在先守住门！让一部分人去触发开关！",
+      "TW": "這裡看起來已經荒廢了一段時間了.....看樣子我們需要找到三個機關來把通往吊橋的門開啟！現在先守住門！讓一部分人去觸發開關！",
+      "US": "This place seems to have been abandoned for some time... It looks like we need to find three mechanisms to open the door to the suspension bridge! For now, guard the door! Let some people trigger the switches!",
+      "JP": "ここは、しばらくの間、荒れ果てたようだ...見た目は、吊橋への扉を開けるために三つの機器を見つける必要があるようだ!今は先にドアを守ってください!一部の人々がスイッチを起動させよう!",
+      "KR": "이곳은 잠시 동안 낭비된 것처럼 보인다... 보이는 우리가  ⁇ 에 들어가는 문을 열기 위해 세 개의 기관을 찾아야 할 것처럼 보인다!"
+    }
   },
   "第一个按钮已经按下！坚持住！": {
     "Translation": "The first button has been pressed! Hang in there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一个按钮已经按下！坚持住！",
+      "TW": "第一個按鈕已經按下！堅持住！",
+      "US": "The first button has been pressed! Hang in there!",
+      "JP": "最初のボタンを押す! 続けてください!",
+      "KR": "첫 번째 버튼이 눌러있다!"
+    }
   },
   "第三个按钮按下了！坚持住！": {
     "Translation": "The third button has been pressed! Hang in there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第三个按钮按下了！坚持住！",
+      "TW": "第三個按鈕按下了！堅持住！",
+      "US": "The third button has been pressed! Hang in there!",
+      "JP": "",
+      "KR": "세 번째 버튼을 눌러 주세요!"
+    }
   },
   "第二个按钮按下了！很快门就能打开了！": {
     "Translation": "The second button has been pressed! The door will open soon!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个按钮按下了！很快门就能打开了！",
+      "TW": "第二個按鈕按下了！很快門就能開啟了！",
+      "US": "The second button has been pressed! The door will open soon!",
+      "JP": "",
+      "KR": "두 번째 버튼을 누르면 문이 곧 열릴 수 있습니다!"
+    }
   },
   "门将在十秒后开启！注意一下右边的道路！别被僵尸追上了！": {
     "Translation": "The door will open in ten seconds! Watch the road to the right! Don't get caught by the zombies!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在十秒后开启！注意一下右边的道路！别被僵尸追上了！",
+      "TW": "門將在十秒後開啟！注意一下右邊的道路！別被殭屍追上了！",
+      "US": "The door will open in ten seconds! Watch the road to the right! Don't get caught by the zombies!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "这里有一个迷宫，看来我们要穿过它！找找打开迷宫的开关吧！": {
     "Translation": "There's a maze here; it looks like we need to get through it! Let's find the switch to open the maze!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里有一个迷宫，看来我们要穿过它！找找打开迷宫的开关吧！",
+      "TW": "這裡有一個迷宮，看來我們要穿過它！找找開啟迷宮的開關吧！",
+      "US": "There's a maze here; it looks like we need to get through it! Let's find the switch to open the maze!",
+      "JP": "ここに迷宮があり、私たちはそれを通り抜けようとしているように見えます!迷宮を開くスイッチを見つけてください!",
+      "KR": "이곳에는 미로가 있고, 우리는 그것을 통과 할 것처럼 보입니다!이 미로를 열기위한 스위치를 찾으십시오!"
+    }
   },
   "坚持住！还有15秒打开迷宫门！": {
     "Translation": "Hang in there! The maze door will open in 15 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住！还有15秒打开迷宫门！",
+      "TW": "堅持住！還有15秒開啟迷宮門！",
+      "US": "Hang in there! The maze door will open in 15 seconds!",
+      "JP": "残り15秒で迷宮の扉を開けます!",
+      "KR": "15초만에 문을 열어보세요!"
+    }
   },
   "看起来这个就是迷宫的开关了！简介上说“灯光会指引一切”我想那就是找到正确道路的关键！": {
     "Translation": "It looks like this is the switch for the maze! The description says 'the light will guide everything'; I think that's the key to finding the right path!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来这个就是迷宫的开关了！简介上说“灯光会指引一切”我想那就是找到正确道路的关键！",
+      "TW": "看起來這個就是迷宮的開關了！簡介上說“燈光會指引一切”我想那就是找到正確道路的關鍵！",
+      "US": "It looks like this is the switch for the maze! The description says 'the light will guide everything'; I think that's the key to finding the right path!",
+      "JP": "「光がすべてを導く」という説明で、私はそれが正しい道を見つけるための鍵だと思う!",
+      "KR": "이것이 미로의 열쇠처럼 보인다!그것은 \"빛이 모든 것을 지시할 것\"이라고 말한다.나는 그것이 올바른 길을 찾는 열쇠라고 생각한다!"
+    }
   },
   "迷宫门还有15秒打开！打起精神！僵尸随时可能从树篱后面出现！": {
     "Translation": "The maze door will open in 15 seconds! Stay alert! Zombies may appear from behind the hedges at any moment!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "迷宫门还有15秒打开！打起精神！僵尸随时可能从树篱后面出现！",
+      "TW": "迷宮門還有15秒開啟！打起精神！殭屍隨時可能從樹籬後面出現！",
+      "US": "The maze door will open in 15 seconds! Stay alert! Zombies may appear from behind the hedges at any moment!",
+      "JP": "迷宮のドアはまだ15秒も開いています! 心を動かす! ゾンビはいつでも木の ⁇ の後ろから現れるかもしれません!",
+      "KR": "미로의 문은 15초 더 열려있다!영혼을 켜라! 좀비는 언제든지 나무 잔디 뒤에서 나타날 수 있습니다!"
+    }
   },
   "坚持住！下一个迷宫的入口还有20秒打开！": {
     "Translation": "Hang in there! The entrance to the next maze will open in 20 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住！下一个迷宫的入口还有20秒打开！",
+      "TW": "堅持住！下一個迷宮的入口還有20秒開啟！",
+      "US": "Hang in there! The entrance to the next maze will open in 20 seconds!",
+      "JP": "次の迷宮の入り口は20秒も開けます!",
+      "KR": "다음 미로의 입구는 20초 더 열려 있습니다!"
+    }
   },
   "门开了！准备丢道具撤退！": {
     "Translation": "The door is open! Get ready to throw items and retreat!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！准备丢道具撤退！",
+      "TW": "門開了！準備丟道具撤退！",
+      "US": "The door is open! Get ready to throw items and retreat!",
+      "JP": "ドアが開いた! 道具を捨てる準備が整った!",
+      "KR": "문이 열려있다!제품을 꺼내 준비!"
+    }
   },
   "门还需要15秒打开！小心僵尸追尾！": {
     "Translation": "The door needs another 15 seconds to open! Watch out for zombies behind you!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门还需要15秒打开！小心僵尸追尾！",
+      "TW": "門還需要15秒開啟！小心殭屍追尾！",
+      "US": "The door needs another 15 seconds to open! Watch out for zombies behind you!",
+      "JP": "ドアを開けるのに15秒かかります!ゾンビの追跡に注意!",
+      "KR": "문을 열기 위해서는 15초가 걸리는데 좀비를 쫓아보세요!"
+    }
   },
   "门开了！我们退到门外防守！小心！再过五秒僵尸侧路开启！": {
     "Translation": "The door is open! Let's retreat outside to defend! Be careful! In five seconds, zombies will come from the side!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！我们退到门外防守！小心！再过五秒僵尸侧路开启！",
+      "TW": "門開了！我們退到門外防守！小心！再過五秒殭屍側路開啟！",
+      "US": "The door is open! Let's retreat outside to defend! Be careful! In five seconds, zombies will come from the side!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "通往缆车的门还有15秒打开！注意防守！": {
     "Translation": "The door to the cable car will open in 15 seconds! Stay vigilant!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往缆车的门还有15秒打开！注意防守！",
+      "TW": "通往纜車的門還有15秒開啟！注意防守！",
+      "US": "The door to the cable car will open in 15 seconds! Stay vigilant!",
+      "JP": "ケーブル車へのドアは15秒も開けます!防衛注意!",
+      "KR": "케이블 트럭에 도달하는 문은 15초 더 열려 있습니다!"
+    }
   },
   "缆车将在10秒后启动！快上缆车！": {
     "Translation": "The cable car will start in 10 seconds! Get on the cable car quickly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "缆车将在10秒后启动！快上缆车！",
+      "TW": "纜車將在10秒後啟動！快上纜車！",
+      "US": "The cable car will start in 10 seconds! Get on the cable car quickly!",
+      "JP": "ケーブル車は10秒でスタート! すぐにケーブル車に!",
+      "KR": "케이블 차는 10 초 후에 시작됩니다!"
+    }
   },
   "9秒！": {
     "Translation": "9 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "9秒！",
+      "TW": "9秒！",
+      "US": "9 seconds!",
+      "JP": "9秒!",
+      "KR": "9 초 입니다!"
+    }
   },
   "8秒！": {
     "Translation": "8 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "8秒！",
+      "TW": "8秒！",
+      "US": "8 seconds!",
+      "JP": "8秒!",
+      "KR": "8 초가 되었습니다!"
+    }
   },
   "7秒！": {
     "Translation": "7 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "7秒！",
+      "TW": "7秒！",
+      "US": "7 seconds!",
+      "JP": "7秒!",
+      "KR": "7 초 입니다!"
+    }
   },
   "6秒！": {
     "Translation": "6 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "6秒！",
+      "TW": "6秒！",
+      "US": "6 seconds!",
+      "JP": "6秒!",
+      "KR": "6 초 입니다!"
+    }
   },
   "5秒！": {
     "Translation": "5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒！",
+      "TW": "5秒！",
+      "US": "5 seconds!",
+      "JP": "5秒!",
+      "KR": "5 초 입니다!"
+    }
   },
   "4秒！": {
     "Translation": "4 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4秒！",
+      "TW": "4秒！",
+      "US": "4 seconds!",
+      "JP": "4秒!",
+      "KR": "4 초 입니다!"
+    }
   },
   "3秒！": {
     "Translation": "3 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3秒！",
+      "TW": "3秒！",
+      "US": "3 seconds!",
+      "JP": "3秒!",
+      "KR": "3 초 입니다!"
+    }
   },
   "2秒！": {
     "Translation": "2 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2秒！",
+      "TW": "2秒！",
+      "US": "2 seconds!",
+      "JP": "2秒!",
+      "KR": "2 초 입니다!"
+    }
   },
   "1秒！": {
     "Translation": "1 second!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1秒！",
+      "TW": "1秒！",
+      "US": "1 second!",
+      "JP": "1秒!",
+      "KR": "1초가 되었습니다!"
+    }
   },
   "缆车启动了！": {
     "Translation": "The cable car has started!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "缆车启动了！",
+      "TW": "纜車啟動了！",
+      "US": "The cable car has started!",
+      "JP": "ケーブルが始まりました!",
+      "KR": "케이블 차가 시작되었습니다!"
+    }
   },
   "门将在15秒后开启！注意防守！小心厕所！里面可能会有僵尸出来！": {
     "Translation": "The door will open in 15 seconds! Stay vigilant! Be careful of the restroom! Zombies may come out from there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在15秒后开启！注意防守！小心厕所！里面可能会有僵尸出来！",
+      "TW": "門將在15秒後開啟！注意防守！小心廁所！裡面可能會有殭屍出來！",
+      "US": "The door will open in 15 seconds! Stay vigilant! Be careful of the restroom! Zombies may come out from there!",
+      "JP": "ドアは15秒後に開きます!防衛に注意!トイレに注意!内側にゾンビが登場する可能性があります!",
+      "KR": "15초 후에 문이 열릴 것입니다!방어에주의하십시오!욕실에주의하십시오!내부에 좀비가 나올 수 있습니다!"
+    }
   },
   "该死！这扇窗是用防弹玻璃做的！给我30秒！我应该能把它撬开！": {
     "Translation": "Damn! This window is made of bulletproof glass! Give me 30 seconds! I should be able to pry it open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死！这扇窗是用防弹玻璃做的！给我30秒！我应该能把它撬开！",
+      "TW": "該死！這扇窗是用防彈玻璃做的！給我30秒！我應該能把它撬開！",
+      "US": "Damn! This window is made of bulletproof glass! Give me 30 seconds! I should be able to pry it open!",
+      "JP": "この窓は防弾ガラスで作られました!30秒!私はそれを開くことができなければなりません!",
+      "KR": "이 창문은 방사선 유리로 만들어졌습니다! 30 초를 주세요!"
+    }
   },
   "好了！窗户打开了！撤退！": {
     "Translation": "Alright! The window is open! Retreat!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好了！窗户打开了！撤退！",
+      "TW": "好了！窗戶開啟了！撤退！",
+      "US": "Alright! The window is open! Retreat!",
+      "JP": "ウィンドウが開いた!退場!",
+      "KR": "창문이 열려있다! 퇴원!"
+    }
   },
   "咖啡馆的后门将在30秒后打开！坚持住！": {
     "Translation": "The back door of the café will open in 30 seconds! Hang in there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咖啡馆的后门将在30秒后打开！坚持住！",
+      "TW": "咖啡館的後門將在30秒後開啟！堅持住！",
+      "US": "The back door of the café will open in 30 seconds! Hang in there!",
+      "JP": "コーヒーの後ろのドアは30秒後に開きます! 続けてください!",
+      "KR": "카페의 뒷문은 30 초 후에 열릴 것입니다!"
+    }
   },
   "门开了！坚持住！胜利就在前方！": {
     "Translation": "The door is open! Hang in there! Victory is just ahead!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！坚持住！胜利就在前方！",
+      "TW": "門開了！堅持住！勝利就在前方！",
+      "US": "The door is open! Hang in there! Victory is just ahead!",
+      "JP": "ドアが開いた! 続けて! 勝利は前方!",
+      "KR": "문이 열려있다!지속하십시오!승리가 앞에 있습니다!"
+    }
   },
   "码头的门将在20秒后打开！": {
     "Translation": "The dock's door will open in 20 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "码头的门将在20秒后打开！",
+      "TW": "碼頭的門將在20秒後開啟！",
+      "US": "The dock's door will open in 20 seconds!",
+      "JP": "港のドアは20秒後に開きます!",
+      "KR": "항구의 문은 20 초 후에 열립니다!"
+    }
   },
   "船只引擎已开启！10秒后我们就离开这个鬼地方！尽量不要在船上移动！免得出事！": {
     "Translation": "The boat's engine is on! In 10 seconds, we will leave this cursed place! Try not to move on the boat to avoid accidents!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只引擎已开启！10秒后我们就离开这个鬼地方！尽量不要在船上移动！免得出事！",
+      "TW": "船隻引擎已開啟！10秒後我們就離開這個鬼地方！儘量不要在船上移動！免得出事！",
+      "US": "The boat's engine is on! In 10 seconds, we will leave this cursed place! Try not to move on the boat to avoid accidents!",
+      "JP": "船のエンジンがオープン!10秒後、私たちはこの幽霊の場所を去ります! 船で移動しないようにしよう! 何事も起こらないように!",
+      "KR": "배 엔진이 열려있다! 10 초 후에 우리는이 귀신 장소를 떠날 것입니다! 최대한 배에 움직이지 마십시오!"
+    }
   },
   "9！": {
     "Translation": "9!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "9！",
+      "TW": "9！",
+      "US": "9！",
+      "JP": "9！",
+      "KR": "9！"
+    }
   },
   "8！": {
     "Translation": "8!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "8！",
+      "TW": "8！",
+      "US": "8！",
+      "JP": "8！",
+      "KR": "8！"
+    }
   },
   "7！": {
     "Translation": "7!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "7！",
+      "TW": "7！",
+      "US": "7！",
+      "JP": "7！",
+      "KR": "7！"
+    }
   },
   "6！": {
     "Translation": "6!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "6！",
+      "TW": "6！",
+      "US": "6！",
+      "JP": "6！",
+      "KR": "6！"
+    }
   },
   "5！": {
     "Translation": "5!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5！",
+      "TW": "5！",
+      "US": "5！",
+      "JP": "5！",
+      "KR": "5！"
+    }
   },
   "4！": {
     "Translation": "4!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4！",
+      "TW": "4！",
+      "US": "4！",
+      "JP": "4！",
+      "KR": "4！"
+    }
   },
   "3！": {
     "Translation": "3!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3！",
+      "TW": "3！",
+      "US": "3！",
+      "JP": "3！",
+      "KR": "3！"
+    }
   },
   "2！": {
     "Translation": "2!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2！",
+      "TW": "2！",
+      "US": "2！",
+      "JP": "2！",
+      "KR": "2！"
+    }
   },
   "1！": {
     "Translation": "1!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1！",
+      "TW": "1！",
+      "US": "1！",
+      "JP": "1！",
+      "KR": "1！"
+    }
   },
   "走咯！": {
     "Translation": "Let's go!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走咯！",
+      "TW": "走咯！",
+      "US": "Let's go!",
+      "JP": "行って!",
+      "KR": "가서 가라!"
+    }
   },
   "核爆启动！还有5秒！": {
     "Translation": "Nuclear explosion initiated! 5 seconds remaining!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆启动！还有5秒！",
+      "TW": "核爆啟動！還有5秒！",
+      "US": "Nuclear explosion initiated! 5 seconds remaining!",
+      "JP": "原子爆発が始まる!5秒!",
+      "KR": "핵발전이 시작되면 5초가 남아있다!"
+    }
   },
   "核爆！": {
     "Translation": "Nuclear explosion!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆！",
+      "TW": "核爆！",
+      "US": "Nuclear explosion!",
+      "JP": "核爆弾!",
+      "KR": "핵 폭발 !"
+    }
   }
 }

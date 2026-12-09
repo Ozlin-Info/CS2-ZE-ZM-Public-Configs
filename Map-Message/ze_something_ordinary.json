@@ -1,194 +1,483 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "## STAGE 1/3  EASY ##": {
     "Translation": "## STAGE 1/3  EASY ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "## 步骤 1/3 方便 ##",
+      "TW": "## 步驟 1/3 方便 ##",
+      "US": "## STAGE 1/3  EASY ##",
+      "JP": "ステージ1 / 3 簡単なステージ",
+      "KR": "## 단계 1/3 간단한 ##"
+    }
   },
   "## MAP CREATED BY SILEX ##": {
     "Translation": "## MAP CREATED BY SILEX ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SILEX",
+      "TW": "地圖作者：SILEX",
+      "US": "Map by SILEX",
+      "JP": "マップ制作：SILEX",
+      "KR": "맵 제작: SILEX"
+    }
   },
   "## DOORS OPEN! ##": {
     "Translation": "## DOORS OPEN! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“门开了!”",
+      "TW": "“門開了!”",
+      "US": "## DOORS OPEN! ##",
+      "JP": "ドアが開いています!!",
+      "KR": "# 문이 열려있다 #"
+    }
   },
   "## STAGE 1/3 - EASY ##": {
     "Translation": "## STAGE 1/3 - EASY ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "## 步骤 1/3 - 方便 ##",
+      "TW": "## 步驟 1/3 - 方便 ##",
+      "US": "## STAGE 1/3 - EASY ##",
+      "JP": "ステージ1 / 3 / 簡単な方法",
+      "KR": "## 단계 1/3 - 쉽게 ##"
+    }
   },
   "## ELEVATOR LEAVING IN 20 SECONDS ##": {
     "Translation": "## ELEVATOR LEAVING IN 20 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在20秒内升降",
+      "TW": "電梯在20秒內升降",
+      "US": "## ELEVATOR LEAVING IN 20 SECONDS ##",
+      "JP": "エレベーターが20秒で上昇",
+      "KR": "# 20 초 안에 엘리베이터가 떨어지는 #"
+    }
   },
   "## ELEVATOR LEAVING IN 10 SECONDS ##": {
     "Translation": "## ELEVATOR LEAVING IN 10 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "# # 升降在10秒内 #",
+      "TW": "# # 升降在10秒內 #",
+      "US": "## ELEVATOR LEAVING IN 10 SECONDS ##",
+      "JP": "エレベーターが10秒で上昇",
+      "KR": "# # 10 초 안에 엘리베이터가 떨어지는 #"
+    }
   },
   "## ELEVATOR LEAVING IN 5 SECONDS ##": {
     "Translation": "## ELEVATOR LEAVING IN 5 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "# # 升降在5秒内 #",
+      "TW": "# # 升降在5秒內 #",
+      "US": "## ELEVATOR LEAVING IN 5 SECONDS ##",
+      "JP": "エレベーターが5秒で上昇",
+      "KR": "# 5 초 안에 엘리베이터가 떨어지는 # #"
+    }
   },
   "## ELEVATOR LEAVING ##": {
     "Translation": "## ELEVATOR LEAVING ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "# 升降 # 升降 #",
+      "TW": "# 升降 # 升降 #",
+      "US": "## ELEVATOR LEAVING ##",
+      "JP": "エレベーター・ライヴィング #",
+      "KR": "엘리베이터 리빙 ##"
+    }
   },
   "## DOOR OPENS IN 20 SECONDS ##": {
     "Translation": "## DOOR OPENS IN 20 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "## DOOR OPENS IN 10 SECONDS ##": {
     "Translation": "## DOOR OPENS IN 10 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "## DOOR OPENS IN 5 SECONDS ##": {
     "Translation": "## DOOR OPENS IN 5 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "## DOOR OPENS! RUN! ##": {
     "Translation": "## DOOR OPENS! RUN! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!开门!开门!",
+      "TW": "開門!開門!開門!",
+      "US": "## DOOR OPENS! RUN! ##",
+      "JP": "「ドアを開け!走る!」",
+      "KR": "# 문을 열어라 # 달리라 #"
+    }
   },
   "## HOLD HERE IN 30 SECONDS ##": {
     "Translation": "## HOLD HERE IN 30 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 30秒内留在这里",
+      "TW": "此分類上一篇: 30秒內留在這裡",
+      "US": "## HOLD HERE IN 30 SECONDS ##",
+      "JP": "「30秒でここに留まる」",
+      "KR": "#30 초 안에 여기에 머물러있다 #"
+    }
   },
   "## HOLD HERE IN 5 SECONDS ##": {
     "Translation": "## HOLD HERE IN 5 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#5秒内留在这里",
+      "TW": "#5秒內留在這裡",
+      "US": "## HOLD HERE IN 5 SECONDS ##",
+      "JP": "「5秒でここに留まる」",
+      "KR": "# 5 초 안에 여기에 머무르십시오 #"
+    }
   },
   "## RUN! ##": {
     "Translation": "## RUN! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“跑!”“跑!”",
+      "TW": "“跑!”“跑!”",
+      "US": "## RUN! ##",
+      "JP": "「走る!」",
+      "KR": ""
+    }
   },
   "## DOOR OPENS IN 30 SECONDS ##": {
     "Translation": "## DOOR OPENS IN 30 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "## AFK TELEPORT ACTIVATED IN 5 SECONDS ##": {
     "Translation": "## AFK TELEPORT ACTIVATED IN 5 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## AFK TELEPORT ACTIVATED IN 5 SECONDS ##",
+      "JP": "",
+      "KR": "## AFK 텔레포트가 5초 만에 활성화되었습니다."
+    }
   },
   "## AFK TELEPORT ACTIVATED! ##": {
     "Translation": "## AFK TELEPORT ACTIVATED! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## AFK TELEPORT ACTIVATED! ##",
+      "JP": "",
+      "KR": ""
+    }
   },
   "## DOOR OPENS IN 15 SECONDS ##": {
     "Translation": "## DOOR OPENS IN 15 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "## DOOR OPEN! RUN! ##": {
     "Translation": "## DOOR OPEN! RUN! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!开门!开门!",
+      "TW": "開門!開門!開門!",
+      "US": "## DOOR OPEN! RUN! ##",
+      "JP": "ドアは開け!走る!走る!",
+      "KR": "# 문을 열어라 # 달리라 #"
+    }
   },
   "## DOOR OPENS 20 SECONDS ##": {
     "Translation": "## DOOR OPENS 20 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门打开20秒",
+      "TW": "門開啟20秒",
+      "US": "## DOOR OPENS 20 SECONDS ##",
+      "JP": "ドアは20秒間開きます。",
+      "KR": "## 문은 20 초 동안 열립니다 ##"
+    }
   },
   "## ZOMBIE TELEPORT ACTIVATED IN 10 SECONDS ##": {
     "Translation": "## ZOMBIE TELEPORT ACTIVATED IN 10 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## ZOMBIE TELEPORT ACTIVATED IN 10 SECONDS ##",
+      "JP": "",
+      "KR": ""
+    }
   },
   "## ZOMBIE TELEPORT ACTIVATED! ##": {
     "Translation": "## ZOMBIE TELEPORT ACTIVATED! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## ZOMBIE TELEPORT ACTIVATED! ##",
+      "JP": "",
+      "KR": ""
+    }
   },
   "## DOOR OPENS 10 SECONDS ##": {
     "Translation": "## DOOR OPENS 10 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "## 门打开10秒",
+      "TW": "## 門開啟10秒",
+      "US": "## DOOR OPENS 10 SECONDS ##",
+      "JP": "ドアが開く10秒",
+      "KR": "## 문 열기 10 초 ##"
+    }
   },
   "## AFK TELEPORT ACTIVATED IN 15 SECONDS ##": {
     "Translation": "## AFK TELEPORT ACTIVATED IN 15 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## AFK TELEPORT ACTIVATED IN 15 SECONDS ##",
+      "JP": "",
+      "KR": "## AFK 텔레포트가 15초 만에 활성화되었습니다."
+    }
   },
   "## AFK TELEPORT ACTIVATED ##": {
     "Translation": "## AFK TELEPORT ACTIVATED ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## AFK TELEPORT ACTIVATED ##",
+      "JP": "",
+      "KR": ""
+    }
   },
   "## ELEVATOR LEAVING IN 40 SECONDS ##": {
     "Translation": "## ELEVATOR LEAVING IN 40 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降器在40秒内升降",
+      "TW": "升降器在40秒內升降",
+      "US": "## ELEVATOR LEAVING IN 40 SECONDS ##",
+      "JP": "エレベーターが40秒で上昇",
+      "KR": "# # 40 초 안에 엘리베이터가 움직인다 #"
+    }
   },
   "## ZOMBIE TELEPORT ACTIVATED IN 5 SECONDS ##": {
     "Translation": "## ZOMBIE TELEPORT ACTIVATED IN 5 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## ZOMBIE TELEPORT ACTIVATED IN 5 SECONDS ##",
+      "JP": "ゾンビ・テレポートが5秒で活性化",
+      "KR": ""
+    }
   },
   "## ELEVATOR LEAVING IN 30 SECONDS ##": {
     "Translation": "## ELEVATOR LEAVING IN 30 SECONDS ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降者在30秒内升降",
+      "TW": "升降者在30秒內升降",
+      "US": "## ELEVATOR LEAVING IN 30 SECONDS ##",
+      "JP": "エレベーターが30秒で上昇",
+      "KR": "# # 30 초 안에 엘리베이터가 떨어지는 #"
+    }
   },
   "## RUN RUN RUN!!! ##": {
     "Translation": "## RUN RUN RUN!!! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑！快跑！",
+      "TW": "跑！快跑！",
+      "US": "## RUN RUN RUN!!! ##",
+      "JP": "走れ、走れ、走れ！",
+      "KR": "뛰어, 뛰어, 뛰어!"
+    }
   },
   "## TELEPORT CLOSED IN 25 SECONDS! ##": {
     "Translation": "## TELEPORT CLOSED IN 25 SECONDS! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## TELEPORT CLOSED IN 25 SECONDS! ##",
+      "JP": "",
+      "KR": "## 25초 안에 텔레포트가 닫혀있다! ##"
+    }
   },
   "## TELEPORT CLOSED IN 20 SECONDS! ##": {
     "Translation": "## TELEPORT CLOSED IN 20 SECONDS! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## TELEPORT CLOSED IN 20 SECONDS! ##",
+      "JP": "",
+      "KR": "## 20초 안에 텔레포트가 닫혀있다! ##"
+    }
   },
   "## TELEPORT CLOSED IN 5 SECONDS! ##": {
     "Translation": "## TELEPORT CLOSED IN 5 SECONDS! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## TELEPORT CLOSED IN 5 SECONDS! ##",
+      "JP": "",
+      "KR": "## 5초 안에 텔레포트가 닫혀있다! ##"
+    }
   },
   "## TELEPORT CLOSED!!! ##": {
     "Translation": "## TELEPORT CLOSED!!! ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "## TELEPORT CLOSED!!! ##",
+      "JP": "",
+      "KR": ""
+    }
   },
   "## STAGE 1 COMPLETED ##": {
     "Translation": "## STAGE 1 COMPLETED ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1 已完成！",
+      "TW": "階段 1 已完成！",
+      "US": "Stage 1 complete!",
+      "JP": "ステージ 1 クリア！",
+      "KR": "스테이지 1 완료!"
+    }
   },
   "## STAGE 2/3 - HARD ##": {
     "Translation": "## STAGE 2/3 - HARD ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "## 步骤 2/3 - 硬 ##",
+      "TW": "## 步驟 2/3 - 硬 ##",
+      "US": "## STAGE 2/3 - HARD ##",
+      "JP": "ステージ2 / 3 / ハード",
+      "KR": "## 단계 2/3 - 단단한 ##"
+    }
   },
   "## WALL PICKED UP ##": {
     "Translation": "## WALL PICKED UP ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "# # 被打了 #",
+      "TW": "# # 被打了 #",
+      "US": "## WALL PICKED UP ##",
+      "JP": "# # ピックアップ #",
+      "KR": ""
+    }
   }
 }

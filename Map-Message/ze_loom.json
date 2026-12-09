@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "A way will open in 20 seconds": {
     "Translation": "A way will open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路在20秒内打开",
+      "TW": "路在20秒內開啟",
+      "US": "A way will open in 20 seconds",
+      "JP": "20秒で開かれる道",
+      "KR": "20초 안에 도로가 열리다."
+    }
   },
   "Defend for 15 seconds": {
     "Translation": "Defend for 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Defend for 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "Hold for 30 seconds": {
     "Translation": "Hold for 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "Hold for 20 seconds": {
     "Translation": "Hold for 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Hold for 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "A random way will open": {
     "Translation": "A random way will open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "随机的路将开启",
+      "TW": "隨機的路將開啟",
+      "US": "A random way will open",
+      "JP": "偶然の道が開かれる。",
+      "KR": "우연한 길이 열릴 것이다."
+    }
   },
   "Gate #1 opened": {
     "Translation": "Gate #1 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Gate #1 opened",
+      "JP": "",
+      "KR": "문 #1 열려있다"
+    }
   },
   "Zombie tp in 10 seconds": {
     "Translation": "Zombie tp in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "Wait for a random way to open": {
     "Translation": "Wait for a random way to open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待随机的方式打开",
+      "TW": "等待隨機的方式開啟",
+      "US": "Wait for a random way to open",
+      "JP": "開くための偶然の方法を待つ",
+      "KR": "우연한 방법을 열기 위해 기다리십시오."
+    }
   },
   "20 seconds": {
     "Translation": "20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "15 seconds": {
     "Translation": "15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
   },
   "30 seconds": {
     "Translation": "30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "Bridge will open in 20 seconds": {
     "Translation": "Bridge will open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁将在20秒内开放",
+      "TW": "橋樑將在20秒內開放",
+      "US": "Bridge will open in 20 seconds",
+      "JP": "橋は20秒で開きます。",
+      "KR": "20초 안에 다리가 열릴 예정입니다."
+    }
   },
   "Wait for something to happen": {
     "Translation": "Wait for something to happen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待会发生什么",
+      "TW": "等待會發生什麼",
+      "US": "Wait for something to happen",
+      "JP": "何かが起こるのを待つ",
+      "KR": "무언가가 일어날 때까지 기다려라."
+    }
   },
   "...": {
     "Translation": "...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...",
+      "TW": "...",
+      "US": "...",
+      "JP": "...",
+      "KR": "..."
+    }
   },
   "Zombie tp in 15 seconds": {
     "Translation": "Zombie tp in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
+      "US": "Zombies teleport in 15 seconds!",
+      "JP": "15秒後にゾンビが転送される！",
+      "KR": "15초 후 좀비가 순간이동합니다!"
+    }
   },
   "35 seconds": {
     "Translation": "35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒",
+      "TW": "35秒",
+      "US": "35s",
+      "JP": "35秒",
+      "KR": "35초"
+    }
   },
   "Gate #4 opened": {
     "Translation": "Gate #4 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Gate #4 opened",
+      "JP": "ドア #4 オープン",
+      "KR": "문 #4 열려있다"
+    }
   },
   "Gate #3 opened": {
     "Translation": "Gate #3 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Gate #3 opened",
+      "JP": "ドア #3 オープン",
+      "KR": "문 #3 열려있다"
+    }
   },
   "Gate #2 opened": {
     "Translation": "Gate #2 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Gate #2 opened",
+      "JP": "ドア #2 オープン",
+      "KR": "문 #2 열려있다"
+    }
   }
 }

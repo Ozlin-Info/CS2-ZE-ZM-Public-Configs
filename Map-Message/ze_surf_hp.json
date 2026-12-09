@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY PIROTEXNIK ": {
     "Translation": " MAP BY PIROTEXNIK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：PIROTEXNIK",
+      "TW": "地圖作者：PIROTEXNIK",
+      "US": "Map by PIROTEXNIK",
+      "JP": "マップ制作：PIROTEXNIK",
+      "KR": "맵 제작: PIROTEXNIK"
+    }
   },
   " HOLD 50 SECONDS ": {
     "Translation": " HOLD 50 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 50 秒！",
+      "TW": "守住 50 秒！",
+      "US": "HOLD 50 SECONDS",
+      "JP": "50秒間持ちこたえろ！",
+      "KR": "50초 동안 버텨!"
+    }
   },
   " AFK TELEPORT IN 30 SECONDS ": {
     "Translation": " AFK TELEPORT IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 30 秒后启动！",
+      "TW": "AFK 傳送將在 30 秒後啟動！",
+      "US": "AFK teleport in 30 seconds!",
+      "JP": "30秒後に AFK 転送が作動する！",
+      "KR": "30초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   " ZOMBIES COME OUT AT 20 SECONDS ": {
     "Translation": " ZOMBIES COME OUT AT 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在20秒内脱落",
+      "TW": "殭屍在20秒內脫落",
+      "US": "ZOMBIES COME OUT AT 20 SECONDS",
+      "JP": "ゾンビは20秒で出る。",
+      "KR": "좀비는 20초 만에 밖으로 나왔다."
+    }
   },
   " ZOMBIES ARE OUT !!! ": {
     "Translation": " ZOMBIES ARE OUT !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸已经出来了!!!",
+      "TW": "殭屍已經出來了!!!",
+      "US": "ZOMBIES ARE OUT !!!",
+      "JP": "ゾンビは出る!!!",
+      "KR": "좀비가 나왔어요!!"
+    }
   },
   " ZOMBIES COME OUT AT 25 SECONDS ": {
     "Translation": " ZOMBIES COME OUT AT 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在25秒内消失",
+      "TW": "殭屍在25秒內消失",
+      "US": "ZOMBIES COME OUT AT 25 SECONDS",
+      "JP": "ゾンビは25秒で消えた。",
+      "KR": "좀비가 25초 만에 나온다."
+    }
   },
   " HOLD 53 SECONDS ": {
     "Translation": " HOLD 53 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 53 秒！",
+      "TW": "守住 53 秒！",
+      "US": "HOLD 53 SECONDS",
+      "JP": "53秒間持ちこたえろ！",
+      "KR": "53초 동안 버텨!"
+    }
   },
   " HOLD 55 SECONDS ": {
     "Translation": " HOLD 55 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 55 秒！",
+      "TW": "守住 55 秒！",
+      "US": "HOLD 55 SECONDS",
+      "JP": "55秒間持ちこたえろ！",
+      "KR": "55초 동안 버텨!"
+    }
   },
   " ZOMBIES COME OUT AT 30 SECONDS ": {
     "Translation": " ZOMBIES COME OUT AT 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在30秒内脱落",
+      "TW": "殭屍在30秒內脫落",
+      "US": "ZOMBIES COME OUT AT 30 SECONDS",
+      "JP": "ゾンビは30秒で出る。",
+      "KR": "좀비가 30초 만에 나온다."
+    }
   },
   " PLATFORM WILL OPEN IN 46 SECONDS ": {
     "Translation": " PLATFORM WILL OPEN IN 46 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台将在46秒内开放",
+      "TW": "平臺將在46秒內開放",
+      "US": "PLATFORM WILL OPEN IN 46 SECONDS",
+      "JP": "プラットフォームは46秒でオープン",
+      "KR": "플랫폼은 46초 안에 열릴 예정입니다."
+    }
   },
   " BOSS FIGHT IN 8 SECONDS ": {
     "Translation": " BOSS FIGHT IN 8 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BOSS FIGHT IN 8 SECONDS",
+      "JP": "ボスは8秒で戦う。",
+      "KR": ""
+    }
   },
   " BOSS FIGHT !!! ": {
     "Translation": " BOSS FIGHT !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BOSS FIGHT !!!",
+      "JP": "ボスが戦う!!!",
+      "KR": ""
+    }
   },
   " BOSS DIED !!! ": {
     "Translation": " BOSS DIED !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BOSS DIED !!!",
+      "JP": "ボスが亡くなった!!!",
+      "KR": ""
+    }
   },
   " LASER BOSS FIGHT !!! ": {
     "Translation": " LASER BOSS FIGHT !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LASER BOSS FIGHT !!!",
+      "JP": "レーザーボス戦!!",
+      "KR": "레이저 보스 전투 !!!"
+    }
   },
   " BEHIND !!! ": {
     "Translation": " BEHIND !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!!!",
+      "TW": "走吧!!!",
+      "US": "BEHIND !!!",
+      "JP": "後ろに!!!",
+      "KR": "뒤로 가자!!"
+    }
   },
   " KILL ALL THE ZOMBIES! !!! ": {
     "Translation": " KILL ALL THE ZOMBIES! !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杀死所有的僵尸!!!",
+      "TW": "殺死所有的殭屍!!!",
+      "US": "KILL ALL THE ZOMBIES! !!!",
+      "JP": "すべてのゾンビを殺す!!!",
+      "KR": "모든 좀비를 죽이세요!!"
+    }
   }
 }

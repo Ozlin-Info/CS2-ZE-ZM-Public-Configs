@@ -1,164 +1,405 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY SLAYERDRAGON ": {
     "Translation": " MAP BY SLAYERDRAGON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SLAYERDRAGON",
+      "TW": "地圖作者：SLAYERDRAGON",
+      "US": "Map by SLAYERDRAGON",
+      "JP": "マップ制作：SLAYERDRAGON",
+      "KR": "맵 제작: SLAYERDRAGON"
+    }
   },
   " LEVEL 1 (EASY) ": {
     "Translation": " LEVEL 1 (EASY) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVEL 1 (EASY)",
+      "JP": "レベル1(EASY)",
+      "KR": "레벨 1 (EASY)"
+    }
   },
   " DOOR OPENS IN 10 SECONDS ": {
     "Translation": " DOOR OPENS IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   " DOOR OPENS IN 15 SECONDS ": {
     "Translation": " DOOR OPENS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " 5 MORE SECONDS LEFT ": {
     "Translation": " 5 MORE SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 MORE SECONDS LEFT",
+      "JP": "5秒以上左",
+      "KR": "5 초 더 왼쪽"
+    }
   },
   " Button A3 Pressed ": {
     "Translation": " Button A3 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按 A3 按钮",
+      "TW": "按 A3 按鈕",
+      "US": "Button A3 Pressed",
+      "JP": "ボタン A3 押す",
+      "KR": "A3 버튼을 눌러"
+    }
   },
   " DJ IN DA HOUSE !! ": {
     "Translation": " DJ IN DA HOUSE !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "家里的DJ!!",
+      "TW": "家裡的DJ!!",
+      "US": "DJ IN DA HOUSE !!",
+      "JP": "",
+      "KR": "DJ는 집에 앉아있다!!"
+    }
   },
   " AMMO GUN - 40 sec cooldown ": {
     "Translation": " AMMO GUN - 40 sec cooldown ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AMMO GUN - 40 秒冷山",
+      "TW": "AMMO GUN - 40 秒冷山",
+      "US": "AMMO GUN - 40 sec cooldown",
+      "JP": "AMMO GUN - 40 秒の冷蔵庫",
+      "KR": "AMMO GUN - 40초 차가운 산"
+    }
   },
   " Button A1 pressed ": {
     "Translation": " Button A1 pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按 A1 按钮",
+      "TW": "按 A1 按鈕",
+      "US": "Button A1 pressed",
+      "JP": "ボタン A1 押す",
+      "KR": "A1 버튼을 눌러"
+    }
   },
   " Button A2 pressed ": {
     "Translation": " Button A2 pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按 A2 按钮",
+      "TW": "按 A2 按鈕",
+      "US": "Button A2 pressed",
+      "JP": "ボタンA2を押す",
+      "KR": "A2 버튼을 눌러"
+    }
   },
   " ALL BUTTONS HAVE BEEN PRESSED ": {
     "Translation": " ALL BUTTONS HAVE BEEN PRESSED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下所有按钮",
+      "TW": "按下所有按鈕",
+      "US": "ALL BUTTONS HAVE BEEN PRESSED",
+      "JP": "すべてのボタンが圧縮されました。",
+      "KR": "모든 버튼이 압축되었습니다."
+    }
   },
   "[MUSIC] BLOODHOUND GANG - The Bad Touch": {
     "Translation": "[MUSIC] BLOODHOUND GANG - The Bad Touch",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉音乐 〉Bloodhound Gang - The Bad Touch",
+      "TW": "首頁 〉外文書 〉音樂 〉Bloodhound Gang - The Bad Touch",
+      "US": "[MUSIC] BLOODHOUND GANG - The Bad Touch",
+      "JP": "",
+      "KR": "블로드하운드 밴드 - The Bad Touch"
+    }
   },
   " DEFEND 20 SECONDS ": {
     "Translation": " DEFEND 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "DEFEND 20 SECONDS",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   " DEFEND 5 MORE SECONDS ": {
     "Translation": " DEFEND 5 MORE SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守5秒以上",
+      "TW": "防守5秒以上",
+      "US": "DEFEND 5 MORE SECONDS",
+      "JP": "防衛5秒以上",
+      "KR": "방어 5 초 더"
+    }
   },
   " Button B2 Pressed ": {
     "Translation": " Button B2 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "B2按钮",
+      "TW": "B2按鈕",
+      "US": "Button B2 Pressed",
+      "JP": "ボタンB2を押す",
+      "KR": "버튼 B2 압축"
+    }
   },
   " Button B1 Pressed ": {
     "Translation": " Button B1 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "B1按钮",
+      "TW": "B1按鈕",
+      "US": "Button B1 Pressed",
+      "JP": "ボタン B1 押す",
+      "KR": "버튼 B1 압축"
+    }
   },
   " Button B3 Pressed ": {
     "Translation": " Button B3 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下B3按钮",
+      "TW": "按下B3按鈕",
+      "US": "Button B3 Pressed",
+      "JP": "ボタンB3を押す",
+      "KR": "버튼 B3 압축"
+    }
   },
   " GO TO THE CENTRAL BUILDING... ": {
     "Translation": " GO TO THE CENTRAL BUILDING... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到中央大楼......",
+      "TW": "走到中央大樓......",
+      "US": "GO TO THE CENTRAL BUILDING...",
+      "JP": "中央建物へ行こう・・・",
+      "KR": "중앙 건물에 가서..."
+    }
   },
   " ... AND WAIT FOR EVACUATION ": {
     "Translation": " ... AND WAIT FOR EVACUATION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待避难",
+      "TW": "等待避難",
+      "US": "... AND WAIT FOR EVACUATION",
+      "JP": "避難を待つ",
+      "KR": "그리고 탈출을 기다리고 있습니다."
+    }
   },
   "[MUSIC] AQUA - BARBIE": {
     "Translation": "[MUSIC] AQUA - BARBIE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:Aqua - Barbie",
+      "TW": "音樂:Aqua - Barbie",
+      "US": "[MUSIC] AQUA - BARBIE",
+      "JP": "ミュージカル - バルビー",
+      "KR": "[음악] 아쿠아 - 바비"
+    }
   },
   " DEFEND 10 SECONDS ": {
     "Translation": " DEFEND 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "DEFEND 10 SECONDS",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   " END OF THE LINE !! ": {
     "Translation": " END OF THE LINE !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "线路的终点!!!",
+      "TW": "線路的終點!!!",
+      "US": "END OF THE LINE !!",
+      "JP": "ラインの終わり!!",
+      "KR": "라인의 끝을 맞이하라!!"
+    }
   },
   " HOLD THIS POSITION FOR 60 SECONDS !! ": {
     "Translation": " HOLD THIS POSITION FOR 60 SECONDS !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置60秒!!!",
+      "TW": "保持這個位置60秒!!!",
+      "US": "HOLD THIS POSITION FOR 60 SECONDS !!",
+      "JP": "この姿勢を60秒間保つ!!!",
+      "KR": "이 위치를 60 초 동안 유지하십시오 !!"
+    }
   },
   " 50 SECONDS REMAINING ": {
     "Translation": " 50 SECONDS REMAINING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 50 秒！",
+      "TW": "還剩 50 秒！",
+      "US": "50 seconds left!",
+      "JP": "残り50秒！",
+      "KR": "50초 남았습니다!"
+    }
   },
   " 40 SECONDS REMAINING ": {
     "Translation": " 40 SECONDS REMAINING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   },
   " 30 SECONDS REMAINING ": {
     "Translation": " 30 SECONDS REMAINING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   " 20 SECONDS REMAINING ": {
     "Translation": " 20 SECONDS REMAINING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " 10 SECONDS REMAINING ": {
     "Translation": " 10 SECONDS REMAINING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " 5 SECONDS REMAINING ": {
     "Translation": " 5 SECONDS REMAINING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " U WON LEVEL 1 (EASY) ": {
     "Translation": " U WON LEVEL 1 (EASY) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "U WON LEVEL 1 (EASY)",
+      "JP": "U WON レベル 1 (EASY)",
+      "KR": "우 윈 레벨 1 (EASY)"
+    }
   },
   " LEVEL 2 (BOSS) ": {
     "Translation": " LEVEL 2 (BOSS) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVEL 2 (BOSS)",
+      "JP": "レベル2(ボス)",
+      "KR": "레벨 2 (BOSS)"
+    }
   }
 }

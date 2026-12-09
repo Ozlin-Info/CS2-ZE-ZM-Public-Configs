@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by Puklica": {
     "Translation": "Map made by Puklica",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Puklica",
+      "TW": "地圖作者：Puklica",
+      "US": "Map by Puklica",
+      "JP": "マップ制作：Puklica",
+      "KR": "맵 제작: Puklica"
+    }
   },
   " LEVEL 1 ": {
     "Translation": " LEVEL 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " |LEVEL 1| ": {
     "Translation": " |LEVEL 1| ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   }
 }

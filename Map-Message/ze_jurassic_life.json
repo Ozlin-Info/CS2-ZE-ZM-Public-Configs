@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "HOLD 20 SECONDS": {
     "Translation": "HOLD 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "HOLD 20 SECONDS",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "GATE OPENS IN 10 SECONDS": {
     "Translation": "GATE OPENS IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   "GATE OPENS IN 5 SECONDS": {
     "Translation": "GATE OPENS IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 5 秒后打开！",
+      "TW": "大門將在 5 秒後開啟！",
+      "US": "Gate opens in 5 seconds!",
+      "JP": "5秒後にゲートが開く！",
+      "KR": "5초 후 정문이 열립니다!"
+    }
   },
   "FALL BACK TO THE KITCHEN!": {
     "Translation": "FALL BACK TO THE KITCHEN!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回到厨房吧!",
+      "TW": "回到廚房吧!",
+      "US": "FALL BACK TO THE KITCHEN!",
+      "JP": "キッチンに戻る!",
+      "KR": "다시 부엌으로 돌아가라!"
+    }
   },
   "HOLD HERE, KITCHEN DOORS OPEN SOON": {
     "Translation": "HOLD HERE, KITCHEN DOORS OPEN SOON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "HOLD HERE, KITCHEN DOORS OPEN SOON",
+      "JP": "キッチン・ドアは明日オープン",
+      "KR": "여기에 머무르십시오, KITCHEN 문은 새벽에 열립니다"
+    }
   },
   "10 SECONDS LEFT": {
     "Translation": "10 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "5 SECONDS LEFT": {
     "Translation": "5 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "GO GO GO FALL BACK": {
     "Translation": "GO GO GO FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去去去落后回去",
+      "TW": "去去去落後回去",
+      "US": "GO GO GO FALL BACK",
+      "JP": "行って行って行って行って行って行",
+      "KR": ""
+    }
   },
   "Find your way through the visitors center to the roof top!": {
     "Translation": "Find your way through the visitors center to the roof top!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通过游客中心到天花板顶部找到你的路!",
+      "TW": "透過遊客中心到天花板頂部找到你的路!",
+      "US": "Find your way through the visitors center to the roof top!",
+      "JP": "屋根の頂点まで訪問者センターを通してあなたの道を見つけてください!",
+      "KR": "지붕 꼭대기까지 방문자 센터를 통해 당신의 길을 찾으십시오!"
+    }
   },
   "HOLD HERE, DOOR OPEN 10 SEONDS": {
     "Translation": "HOLD HERE, DOOR OPEN 10 SEONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里,门开放10个赛季",
+      "TW": "留在這裡,門開放10個賽季",
+      "US": "HOLD HERE, DOOR OPEN 10 SEONDS",
+      "JP": "オープン・ドア 10 シーズン",
+      "KR": "여기에 머무르십시오, 문 열려 10 주간"
+    }
   },
   "HOLD HERE, DOOR OPENS SOON": {
     "Translation": "HOLD HERE, DOOR OPENS SOON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留下此处,大门开门",
+      "TW": "留下此處,大門開門",
+      "US": "HOLD HERE, DOOR OPENS SOON",
+      "JP": "こっちにいて、ドアを開ける。",
+      "KR": "여기에 머무르십시오, 문이 열립니다."
+    }
   },
   "HOLD HERE, GATE OPENS SOON": {
     "Translation": "HOLD HERE, GATE OPENS SOON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里,门很快就开了",
+      "TW": "留在這裡,門很快就開了",
+      "US": "HOLD HERE, GATE OPENS SOON",
+      "JP": "こっちにいて、ドアがすぐに開きます。",
+      "KR": "여기에 머무르고, 문이 곧 열립니다."
+    }
   },
   "PHONE USED, HOLD AND GET READY FOR THE ROOF TOP": {
     "Translation": "PHONE USED, HOLD AND GET READY FOR THE ROOF TOP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "手机使用,保留和准备到天花板顶部",
+      "TW": "手機使用,保留和準備到天花板頂部",
+      "US": "PHONE USED, HOLD AND GET READY FOR THE ROOF TOP",
+      "JP": "携帯電話が使用され、保管され、屋根のトップに備えています。",
+      "KR": "휴대폰 사용, 유지 및 벽 꼭대기에 준비"
+    }
   },
   "GATE OPEN": {
     "Translation": "GATE OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放",
+      "TW": "門開放",
+      "US": "GATE OPEN",
+      "JP": "ドアオープン",
+      "KR": "문이 열린다"
+    }
   },
   "HELICOPTER ON THE WAY": {
     "Translation": "HELICOPTER ON THE WAY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在路上",
+      "TW": "直升機在路上",
+      "US": "HELICOPTER ON THE WAY",
+      "JP": "ヘリコプター On The Way",
+      "KR": "헬리콥터는 길에"
+    }
   },
   "CLIMB ON TO THE ROOF TOPS!": {
     "Translation": "CLIMB ON TO THE ROOF TOPS!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气到天花板上!",
+      "TW": "天氣到天花板上!",
+      "US": "CLIMB ON TO THE ROOF TOPS!",
+      "JP": "天候は屋根の頂上に!",
+      "KR": "기후는 지붕 꼭대기에 올라간다!"
+    }
   },
   "LADDER TO ROOFTOP UNLOCKED OUTSIDE!": {
     "Translation": "LADDER TO ROOFTOP UNLOCKED OUTSIDE!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LADDER TO ROOFTOP UNLOCKED OUTSIDE!",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

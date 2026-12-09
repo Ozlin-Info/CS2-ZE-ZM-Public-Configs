@@ -1,864 +1,2225 @@
-{  
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
+{
   " 多伦岛发生了异变，情况不明 ": {
     "Translation": " Anomaly occurred on Toronto Island, situation unknown ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "多伦岛发生了异变，情况不明",
+      "TW": "多倫島發生了異變，情況不明",
+      "US": "Anomaly occurred on Toronto Island, situation unknown",
+      "JP": "トロン島に変化があり、状況は不明。",
+      "KR": "도론 섬에서 변화가 일어났고 상황은 밝혀지지 않았다."
+    }
   },
   " 洛丹伦命令我部前来查看 ": {
     "Translation": " Lordaeron has ordered our unit to investigate ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洛丹伦命令我部前来查看",
+      "TW": "洛丹倫命令我部前來檢視",
+      "US": "Lordaeron has ordered our unit to investigate",
+      "JP": "ロダンレンは私を訪問するように命じた。",
+      "KR": "로더런은 내 부서가 와서 확인하라고 명령했다."
+    }
   },
   " 我们将以这座神庙为据点 ": {
     "Translation": " We will use this temple as our stronghold ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将以这座神庙为据点",
+      "TW": "我們將以這座神廟為據點",
+      "US": "We will use this temple as our stronghold",
+      "JP": "この神殿を基礎に置く。",
+      "KR": "우리는 이 성전을 기초로 할 것입니다."
+    }
   },
   " Level 1 ": {
     "Translation": " Level 1, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1, EN Translation: Allenw @ Ozlin server",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " 坚守40s ": {
     "Translation": " Hold the position for 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守40s",
+      "TW": "堅守40s",
+      "US": "Hold the position for 40 seconds",
+      "JP": "40s を守る",
+      "KR": "40S를 지키기"
+    }
   },
   " 范围回复 治疗 ": {
     "Translation": " Area heal ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "范围回复 治疗",
+      "TW": "範圍回覆 治療",
+      "US": "Area heal",
+      "JP": "応答の範囲 治療",
+      "KR": "응답 범위 치료"
+    }
   },
   " 期待这是一个轻松的旅程 ": {
     "Translation": " Hopefully, this will be an easy journey ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "期待这是一个轻松的旅程",
+      "TW": "期待這是一個輕鬆的旅程",
+      "US": "Hopefully, this will be an easy journey",
+      "JP": "簡単な旅を期待する。",
+      "KR": "이것은 쉬운 여행을 기대합니다."
+    }
   },
   " 范围减速 雷电 ": {
     "Translation": " Area slow Lightning ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "范围减速 雷电",
+      "TW": "範圍減速 雷電",
+      "US": "Area slow Lightning",
+      "JP": "範囲 速度 雷電",
+      "KR": "속도 감소 전기"
+    }
   },
   " 法王之名 ": {
     "Translation": " In the name of the Holy King ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "法王之名",
+      "TW": "法王之名",
+      "US": "In the name of the Holy King",
+      "JP": "教皇の名前",
+      "KR": "교황의 이름"
+    }
   },
   " 大门开启，撤退  ": {
     "Translation": " The gate opens, retreat ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开启，撤退",
+      "TW": "大門開啟，撤退",
+      "US": "The gate opens, retreat",
+      "JP": "ドアを開け、撤退。",
+      "KR": "문이 열리고 퇴근합니다."
+    }
   },
   " 整顿装备，向岛屿触发 ": {
     "Translation": " Reorganise equipment, advance towards the island ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "整顿装备，向岛屿触发",
+      "TW": "整頓裝備，向島嶼觸發",
+      "US": "Reorganise equipment, advance towards the island",
+      "JP": "装備を修理し、島に引き上げる。",
+      "KR": "장비를 정리하고 섬으로 이동합니다."
+    }
   },
   " 诅咒者已被拾取 ": {
     "Translation": " The Cursed item has been picked up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诅咒者已被拾取",
+      "TW": "詛咒者已被拾取",
+      "US": "The Cursed item has been picked up",
+      "JP": "呪われた者たちを奪われた。",
+      "KR": "저주받은 자는 빼앗겨졌다."
+    }
   },
   " 诅咒者附带高额减速，并废除人类的武器 ": {
     "Translation": " The Cursed comes with a high slowdown effect and nullifies human weapons ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诅咒者附带高额减速，并废除人类的武器",
+      "TW": "詛咒者附帶高額減速，並廢除人類的武器",
+      "US": "The Cursed comes with a high slowdown effect and nullifies human weapons",
+      "JP": "呪われた者は高額のスピードを加え、人類の武器を廃止する。",
+      "KR": "저주자는 높은 속도를 가져와서 인간의 무기를 제거합니다."
+    }
   },
   " 12s ": {
     "Translation": " 12s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "12秒",
+      "TW": "12秒",
+      "US": "12s",
+      "JP": "12秒",
+      "KR": "12초"
+    }
   },
   " 这个地方有点古怪 ": {
     "Translation": " This place is a bit strange ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方有点古怪",
+      "TW": "這個地方有點古怪",
+      "US": "This place is a bit strange",
+      "JP": "この場所はちょっと不思議です。",
+      "KR": "이 곳은 조금 이상하다."
+    }
   },
   " 范围直线 风已拾取 ": {
     "Translation": " Straight Wind has been picked up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "范围直线 风已拾取",
+      "TW": "範圍直線 風已拾取",
+      "US": "Straight Wind has been picked up",
+      "JP": "直線の風が集まりました。",
+      "KR": "오른쪽 바람이 쌓여있다."
+    }
   },
   " 恶灵溃散  ": {
     "Translation": " Evil spirits disperse ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恶灵溃散",
+      "TW": "惡靈潰散",
+      "US": "Evil spirits disperse",
+      "JP": "悪霊が崩壊。",
+      "KR": "악마가 망가진다"
+    }
   },
   " 穿过大门，沿着通道向上走，我们一探究竟 ": {
     "Translation": " Pass through the gate, walk up the corridor, and let's find out ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "穿过大门，沿着通道向上走，我们一探究竟",
+      "TW": "穿過大門，沿著通道向上走，我們一探究竟",
+      "US": "Pass through the gate, walk up the corridor, and let's find out",
+      "JP": "ドアを渡って、通路を通り抜け、私たちは見つけた。",
+      "KR": "문을 통과하고, 통로를 따라 올라가서, 우리는 그것을 찾을 수 있습니다."
+    }
   },
   "铠甲勇士降临 ": {
     "Translation": " The Armored Warrior has arrived ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铠甲勇士降临",
+      "TW": "鎧甲勇士降臨",
+      "US": "The Armored Warrior has arrived",
+      "JP": "戦士が来る。",
+      "KR": "전사들이 도착했다."
+    }
   },
   " 变身期间不会受到僵尸伤害，但时间有限 ": {
     "Translation": " During transformation, you won't take damage from zombies, but the time is limited ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变身期间不会受到僵尸伤害，但时间有限",
+      "TW": "變身期間不會受到殭屍傷害，但時間有限",
+      "US": "During transformation, you won't take damage from zombies, but the time is limited",
+      "JP": "変身期間中はゾンビに傷つかないが、時間は限られている。",
+      "KR": "변형 기간 동안 좀비가 손상되지 않지만 시간이 제한됩니다."
+    }
   },
   " 左键释放普通攻击 ": {
     "Translation": " Left click to unleash a normal attack ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左键释放普通攻击",
+      "TW": "左鍵釋放普通攻擊",
+      "US": "Left click to unleash a normal attack",
+      "JP": "左のキーが普通の攻撃を解放します。",
+      "KR": "왼쪽 키는 일반적인 공격을 풀어줍니다."
+    }
   },
   " SAWDAD+右键释放八方光刃(伤害极高） ": {
     "Translation": " SAWDAD + Right click to unleash the Eight-direction Blade (high damage) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "SAWDAD+右键释放八方光刃(伤害极高）",
+      "TW": "SAWDAD+右鍵釋放八方光刃(傷害極高）",
+      "US": "SAWDAD + Right click to unleash the Eight-direction Blade (high damage)",
+      "JP": "SAWDAD+右キーが八方光矢を放出する(非常に高い損傷)",
+      "KR": ""
+    }
   },
   " 坚守25s ": {
     "Translation": " Hold the position for 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守25s",
+      "TW": "堅守25s",
+      "US": "Hold the position for 25 seconds",
+      "JP": "25S を守る",
+      "KR": "견디기 25s"
+    }
   },
   " 30s ": {
     "Translation": " 30s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   " 墙已被拾取 ": {
     "Translation": " The wall has been picked up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙已被拾取",
+      "TW": "牆已被拾取",
+      "US": "The wall has been picked up",
+      "JP": "壁が取り上げられました。",
+      "KR": "벽이 꺼져 나갔다."
+    }
   },
   " 恶灵止步 ": {
     "Translation": " Evil spirits shall not pass ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恶灵止步",
+      "TW": "惡靈止步",
+      "US": "Evil spirits shall not pass",
+      "JP": "悪霊が止まる。",
+      "KR": "악마가 멈추고"
+    }
   },
   " 这个洞穴不应该早被废弃了吗，为何还有如此规模的迷宫 ": {
     "Translation": " Shouldn't this cave have been abandoned long ago? Why is there still such a large maze? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个洞穴不应该早被废弃了吗，为何还有如此规模的迷宫",
+      "TW": "這個洞穴不應該早被廢棄了嗎，為何還有如此規模的迷宮",
+      "US": "Shouldn't this cave have been abandoned long ago? Why is there still such a large maze?",
+      "JP": "この洞窟は早めに捨てられなかったのでしょうか?なぜこんなに大きな迷宮があるのでしょうか?",
+      "KR": "이 동굴은 왜 그렇게 큰 미로가 있었는지, 왜 그렇게 오래된 미로가 있었는지?"
+    }
   },
   " 不安 ": {
     "Translation": " Unsettled ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不安",
+      "TW": "不安",
+      "US": "Unsettled",
+      "JP": "心配",
+      "KR": "걱정"
+    }
   },
   " 注意，在迷宫中，水可为指引正确方向  ": {
     "Translation": " Note that in the maze, water can guide the correct direction ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意，在迷宫中，水可为指引正确方向",
+      "TW": "注意，在迷宮中，水可為指引正確方向",
+      "US": "Note that in the maze, water can guide the correct direction",
+      "JP": "迷宮の中では、水が正しい方向を導くことが出来ます。",
+      "KR": "참고: 미로에서 물이 올바른 방향으로 인도 할 수 있습니다."
+    }
   },
   " 解锁机关，我们要离开这个地方 ": {
     "Translation": " Unlock the mechanism, we need to leave this place ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "解锁机关，我们要离开这个地方",
+      "TW": "解鎖機關，我們要離開這個地方",
+      "US": "Unlock the mechanism, we need to leave this place",
+      "JP": "機構を解体し、この場所を去る。",
+      "KR": "기관을 닫고, 우리는 이 곳을 떠나야합니다."
+    }
   },
   " 10s ": {
     "Translation": " 10s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   " 第一开关已按下  ": {
     "Translation": " The first switch has been toggled ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一开关已按下",
+      "TW": "第一開關已按下",
+      "US": "The first switch has been toggled",
+      "JP": "最初のスイッチが押されました。",
+      "KR": "첫 번째 스위치가 눌러졌습니다."
+    }
   },
   " 第二开关已按下 ": {
     "Translation": " The second switch has been toggled ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二开关已按下",
+      "TW": "第二開關已按下",
+      "US": "The second switch has been toggled",
+      "JP": "",
+      "KR": "두 번째 스위치가 눌러졌습니다."
+    }
   },
   " 请等待石门打开 ": {
     "Translation": " Please wait for the stone door to open ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请等待石门打开",
+      "TW": "請等待石門開啟",
+      "US": "Please wait for the stone door to open",
+      "JP": "石の扉を開けるのを待ってください。",
+      "KR": "돌 문을 열어 주시기 바랍니다."
+    }
   },
   " 最后开关已按下 ": {
     "Translation": " The last switch has been toggled ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后开关已按下",
+      "TW": "最後開關已按下",
+      "US": "The last switch has been toggled",
+      "JP": "最後のスイッチが押されました。",
+      "KR": "마지막 눌러서 눌러서"
+    }
   },
   " 30s后上方通道打开 ": {
     "Translation": " The upper passage will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30s后上方通道打开",
+      "TW": "30s後上方通道開啟",
+      "US": "The upper passage will open in 30 seconds",
+      "JP": "30s後、上通路が開きます。",
+      "KR": "30s 후 위 통로 열기"
+    }
   },
   " 为什么还有传送水晶，是谁在使用它 ": {
     "Translation": " Why there are teleport crystals? Who is using them? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为什么还有传送水晶，是谁在使用它",
+      "TW": "為什麼還有傳送水晶，是誰在使用它",
+      "US": "Why there are teleport crystals? Who is using them?",
+      "JP": "なぜクリスタルが伝達され、誰がそれを使用しているのか",
+      "KR": "왜 크리스탈을 전달하고 누가 그것을 사용하는가?"
+    }
   },
   " 风之护体 ": {
     "Translation": " Wind Protection ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "风之护体",
+      "TW": "風之護體",
+      "US": "Wind Protection",
+      "JP": "風の守護者",
+      "KR": "바람의 보호자"
+    }
   },
   " 坚守35s 平台传送": {
     "Translation": " Hold for 35s, platform teleport ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守35s 平台传送",
+      "TW": "堅守35s 平臺傳送",
+      "US": "Hold for 35s, platform teleport",
+      "JP": "35s プラットフォームの送信",
+      "KR": "35s 플랫폼 전송을 유지"
+    }
   },
   " 坚守10s ": {
     "Translation": " Hold for 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守10s",
+      "TW": "堅守10s",
+      "US": "Hold for 10 seconds",
+      "JP": "10S を守る",
+      "KR": "견디기 10S"
+    }
   },
   " 古老的设施，有趣 ": {
     "Translation": " An ancient facility, interesting ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "古老的设施，有趣",
+      "TW": "古老的設施，有趣",
+      "US": "An ancient facility, interesting",
+      "JP": "古い施設、面白い。",
+      "KR": "오래된 시설, 재미있는"
+    }
   },
   " 坚守20s ": {
     "Translation": " Hold for 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守20s",
+      "TW": "堅守20s",
+      "US": "Hold for 20 seconds",
+      "JP": "20S を守る",
+      "KR": "견디기 20s"
+    }
   },
   " 我们只有130s，速战速决 ": {
     "Translation": " We only have 130 seconds, let's be quick about it ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们只有130s，速战速决",
+      "TW": "我們只有130s，速戰速決",
+      "US": "We only have 130 seconds, let's be quick about it",
+      "JP": "130s しかない、スピード戦決",
+      "KR": "우리는 단지 130s, 빠른 전투 결정"
+    }
   },
   " 他就是这次异变的源头吗？ ": {
     "Translation": " Is he the source of this anomaly? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他就是这次异变的源头吗？",
+      "TW": "他就是這次異變的源頭嗎？",
+      "US": "Is he the source of this anomaly?",
+      "JP": "それがこの変動の源なのか。",
+      "KR": "이 변화의 원인은 그가 아닌가?"
+    }
   },
   " 总之，先击溃他吧": {
     "Translation": " In any case, let's take him down first ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总之，先击溃他吧",
+      "TW": "總之，先擊潰他吧",
+      "US": "In any case, let's take him down first",
+      "JP": "まず、彼を打ち砕く。",
+      "KR": "먼저 그를 망치라."
+    }
   },
   " 地震 ": {
     "Translation": " Earthquake ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地震",
+      "TW": "地震",
+      "US": "Earthquake",
+      "JP": "地震",
+      "KR": "지진"
+    }
   },
   " 昏暗飞刀 ": {
     "Translation": " Fainted lasers ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "昏暗飞刀",
+      "TW": "昏暗飛刀",
+      "US": "Fainted lasers",
+      "JP": "暗黒の刀",
+      "KR": "어두운 비둘기"
+    }
   },
   " 狂风来袭 ": {
     "Translation": " A violent wind approaches ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "狂风来袭",
+      "TW": "狂風來襲",
+      "US": "A violent wind approaches",
+      "JP": "風が襲う。",
+      "KR": "바람이 공격"
+    }
   },
   " 收割者，僵尸神力拾取 ": {
     "Translation": " Reaper, zombie divine power picked up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "收割者，僵尸神力拾取",
+      "TW": "收割者，殭屍神力拾取",
+      "US": "Reaper, zombie divine power picked up",
+      "JP": "収穫者、ゾンビの神力が収穫する",
+      "KR": "수확자, 좀비 신력 수집"
+    }
   },
   " 火焰吐息 ": {
     "Translation": " Breath of fire ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火焰吐息",
+      "TW": "火焰吐息",
+      "US": "Breath of fire",
+      "JP": "火は息を吐く。",
+      "KR": "불이 숨을 쉬고"
+    }
   },
   " 他逃走了 ": {
     "Translation": " He escaped ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他逃走了",
+      "TW": "他逃走了",
+      "US": "He escaped",
+      "JP": "逃げた。",
+      "KR": "그는 도망갔다."
+    }
   },
   " 2s ": {
     "Translation": " 2s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2秒",
+      "TW": "2秒",
+      "US": "2s",
+      "JP": "2秒",
+      "KR": "2초"
+    }
   },
   " 但他还会回来的": {
     "Translation": " But he will be back ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但他还会回来的",
+      "TW": "但他還會回來的",
+      "US": "But he will be back",
+      "JP": "しかし、彼はまた戻ってくる。",
+      "KR": "그러나 그는 다시 돌아올 것이다."
+    }
   },
   " 沿着洞穴瀑布向上 ": {
     "Translation": " Climb up along the cave waterfall ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "沿着洞穴瀑布向上",
+      "TW": "沿著洞穴瀑布向上",
+      "US": "Climb up along the cave waterfall",
+      "JP": "洞窟の滝を沿って上へ。",
+      "KR": "동굴을 따라 위로 올라가는"
+    }
   },
   " 抓紧离开这里吧": {
     "Translation": " Let's hurry and leave this place ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抓紧离开这里吧",
+      "TW": "抓緊離開這裡吧",
+      "US": "Let's hurry and leave this place",
+      "JP": "急いでここを離れ。",
+      "KR": "여기서 빨리 떠나라."
+    }
   },
   " 快上船离开这里 ": {
     "Translation": " Hurry up and get on the boat to leave this place ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快上船离开这里",
+      "TW": "快上船離開這裡",
+      "US": "Hurry up and get on the boat to leave this place",
+      "JP": "船に乗ってここへ。",
+      "KR": "배를 타고 여기서 떠나라."
+    }
   },
   " 坚守35s ": {
     "Translation": " Hold for 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守35s",
+      "TW": "堅守35s",
+      "US": "Hold for 35 seconds",
+      "JP": "35s を維持する",
+      "KR": "견디기 35s"
+    }
   },
   " Level 2 ": {
     "Translation": " Level 2, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 2 关",
+      "TW": "第 2 關",
+      "US": "Level 2, EN Translation: Allenw @ Ozlin server",
+      "JP": "レベル 2",
+      "KR": "레벨 2"
+    }
   },
   " 第二章_序幕 ": {
     "Translation": " Chapter Two: Prologue, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二章_序幕",
+      "TW": "第二章_序幕",
+      "US": "Chapter Two: Prologue, EN Translation: Allenw @ Ozlin server",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 鉴于之前的探索，这次的异变非同一般 ": {
     "Translation": " Given the previous explorations, this anomaly is unusual ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "鉴于之前的探索，这次的异变非同一般",
+      "TW": "鑑於之前的探索，這次的異變非同一般",
+      "US": "Given the previous explorations, this anomaly is unusual",
+      "JP": "前回の調査によると、この変異は一般的ではない。",
+      "KR": "이전에 발견된 바와 같이, 이 변화는 일반적인 것이 아니다."
+    }
   },
   " 我们蒙受损失，必须撤退并向洛丹伦汇报情况 ": {
     "Translation": " We have suffered losses; we must retreat and report to Lordaeron ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们蒙受损失，必须撤退并向洛丹伦汇报情况",
+      "TW": "我們蒙受損失，必須撤退並向洛丹倫彙報情況",
+      "US": "We have suffered losses; we must retreat and report to Lordaeron",
+      "JP": "私たちは損失を負い、撤退し、ロダンレンに報告しなければならない。",
+      "KR": "우리는 손실을 겪고, 철수해야하고 로덴런에게 보고해야합니다."
+    }
   },
   " 一定会回来的，一定 ": {
     "Translation": " We will definitely come back, definitely ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一定会回来的，一定",
+      "TW": "一定會回來的，一定",
+      "US": "We will definitely come back, definitely",
+      "JP": "きっと戻ってくる、きっと。",
+      "KR": "반드시 돌아올 거야, 반드시"
+    }
   },
   " 这次我们将借道西边的洞穴，向洛丹伦撤退 ": {
     "Translation": " This time we will retreat to Lordaeron through the cave to the west ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这次我们将借道西边的洞穴，向洛丹伦撤退",
+      "TW": "這次我們將借道西邊的洞穴，向洛丹倫撤退",
+      "US": "This time we will retreat to Lordaeron through the cave to the west",
+      "JP": "今回は、西側の洞窟を通ってロダンランに戻ります。",
+      "KR": "이번에 우리는 서쪽에있는 동굴을 통해 로덴런으로 돌아가야합니다."
+    }
   },
   " 那地方尘封多年，可能还会有守护者 ": {
     "Translation": " That place has been sealed for years; there might still be guardians there ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那地方尘封多年，可能还会有守护者",
+      "TW": "那地方塵封多年，可能還會有守護者",
+      "US": "That place has been sealed for years; there might still be guardians there",
+      "JP": "長年にわたって、その場所が汚れていて、守護者もいるかもしれない。",
+      "KR": "수년간 덮여 있었고, 수호자가 있을 수도 있다."
+    }
   },
   " 行动一定要万分小心 ": {
     "Translation": " We must proceed with extreme caution ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "行动一定要万分小心",
+      "TW": "行動一定要萬分小心",
+      "US": "We must proceed with extreme caution",
+      "JP": "行動は慎重でなければならない。",
+      "KR": "행동은 조심해야 합니다."
+    }
   },
   " 40s ": {
     "Translation": " 40s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   " 整顿装备，整装待发  ": {
     "Translation": " Reorganise equipment, ready for departure ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "整顿装备，整装待发",
+      "TW": "整頓裝備，整裝待發",
+      "US": "Reorganise equipment, ready for departure",
+      "JP": "装備を整理し、準備を整える。",
+      "KR": "장비를 정리하고, 준비를 기다리고 있습니다."
+    }
   },
   " 15s后爆炸 ": {
     "Translation": " Will explode in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15s后爆炸",
+      "TW": "15s後爆炸",
+      "US": "Will explode in 15 seconds",
+      "JP": "15秒後の爆発",
+      "KR": "15S 후 폭발"
+    }
   },
   " 闪开，我们把一切挡路的障碍都炸开 ": {
     "Translation": " Get out of the way; we're going to blow up everything blocking our path ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "闪开，我们把一切挡路的障碍都炸开",
+      "TW": "閃開，我們把一切擋路的障礙都炸開",
+      "US": "Get out of the way; we're going to blow up everything blocking our path",
+      "JP": "輝いて、我々はすべての障壁を爆発させる。",
+      "KR": "빛나고, 우리는 모든 장애물을 폭발시킵니다."
+    }
   },
   " 正在解锁 ": {
     "Translation": " Unlocking ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在解锁",
+      "TW": "正在解鎖",
+      "US": "Unlocking",
+      "JP": "開閉している。",
+      "KR": "잠금을 꺼내고 있다."
+    }
   },
   " 10s放下吊桥": {
     "Translation": " Lowering the drawbridge in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10s放下吊桥",
+      "TW": "10s放下吊橋",
+      "US": "Lowering the drawbridge in 10 seconds",
+      "JP": "10S 吊り橋を下ろす",
+      "KR": "10S  ⁇ 을 내려 놓습니다."
+    }
   },
   " 开关还能用，万幸 ": {
     "Translation": " The switch still works, fortunately ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开关还能用，万幸",
+      "TW": "開關還能用，萬幸",
+      "US": "The switch still works, fortunately",
+      "JP": "つながりも使えるよ、幸い。",
+      "KR": "닫기도 가능해요, 다행히"
+    }
   },
   " 这些石板年久失修了，小心点，士兵 ": {
     "Translation": " These stone slabs have not been maintained for years; be careful, soldiers ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这些石板年久失修了，小心点，士兵",
+      "TW": "這些石板年久失修了，小心點，士兵",
+      "US": "These stone slabs have not been maintained for years; be careful, soldiers",
+      "JP": "長年にわたって、この石は修理されていましたが、気をつけて、兵士。",
+      "KR": "이 벽돌은 몇 년 동안 망가졌습니다, 조심하십시오, 군인"
+    }
   },
   " 20s后铁门破碎 ": {
     "Translation": " The iron gate will break in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20s后铁门破碎",
+      "TW": "20s後鐵門破碎",
+      "US": "The iron gate will break in 20 seconds",
+      "JP": "20秒後、鉄の門が壊れた。",
+      "KR": "20S 후 철 문이 찢어졌다."
+    }
   },
   " 20s ": {
     "Translation": " 20s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   " 为什么有这么多机关，这里发生过什么？ ": {
     "Translation": " Why are there so many mechanisms? What happened here? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为什么有这么多机关，这里发生过什么？",
+      "TW": "為什麼有這麼多機關，這裡發生過什麼？",
+      "US": "Why are there so many mechanisms? What happened here?",
+      "JP": "何故こんなに多くの機関があり、ここで何が起こったのか。",
+      "KR": "왜 이렇게 많은 기관이 있었고, 여기서 무슨 일이 일어났습니까?"
+    }
   },
   " 20s后铁门打开 ": {
     "Translation": " The iron gate will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20s后铁门打开",
+      "TW": "20s後鐵門開啟",
+      "US": "The iron gate will open in 20 seconds",
+      "JP": "20年後、鉄の門が開かれる。",
+      "KR": "20S 후 철 문이 열립니다."
+    }
   },
   " 25s ": {
     "Translation": " 25s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒",
+      "TW": "25秒",
+      "US": "25s",
+      "JP": "25秒",
+      "KR": "25초"
+    }
   },
   " 20s后炸开墙壁 ": {
     "Translation": " The wall will explode in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20s后炸开墙壁",
+      "TW": "20s後炸開牆壁",
+      "US": "The wall will explode in 20 seconds",
+      "JP": "20年後、壁が爆発する。",
+      "KR": "20년 후에 벽이 폭발한다."
+    }
   },
   " 是前哨站，我们就快到了 ": {
     "Translation": " It's a forward base; we're almost there ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是前哨站，我们就快到了",
+      "TW": "是前哨站，我們就快到了",
+      "US": "It's a forward base; we're almost there",
+      "JP": "前立場で、近づいてきた。",
+      "KR": "옆에 앉아서 우리는 가까이 다가왔다."
+    }
   },
   " 30s后炸开石头 ": {
     "Translation": " The stones will explode in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30s后炸开石头",
+      "TW": "30s後炸開石頭",
+      "US": "The stones will explode in 30 seconds",
+      "JP": "30分後、石が爆発する。",
+      "KR": "30년 후에 돌을  ⁇ 다."
+    }
   },
   " 是守护者，这老东西还在这里 ": {
     "Translation": " It's the guardian; this old thing is still here ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是守护者，这老东西还在这里",
+      "TW": "是守護者，這老東西還在這裡",
+      "US": "It's the guardian; this old thing is still here",
+      "JP": "守護者だし、この古いものはまだここにいる。",
+      "KR": "늙은이, 이 늙은이 여전히 여기에 있다."
+    }
   },
   " 没办法了，强行突破 ": {
     "Translation": " There's no other choice; we must force our way through ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没办法了，强行突破",
+      "TW": "沒辦法了，強行突破",
+      "US": "There's no other choice; we must force our way through",
+      "JP": "無理、強制突破。",
+      "KR": "할 수 없어 강제 붕괴"
+    }
   },
   " 剩余120s ": {
     "Translation": " Remaining 120s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余120s",
+      "TW": "剩餘120s",
+      "US": "Remaining 120s",
+      "JP": "残り120s",
+      "KR": "나머지 120S"
+    }
   },
   " 虹吸 ": {
     "Translation": " Siphon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "虹吸",
+      "TW": "虹吸",
+      "US": "Siphon",
+      "JP": "虹吸",
+      "KR": "기름 흡수"
+    }
   },
   " 闪电 ": {
     "Translation": " Lightning ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "闪电",
+      "TW": "閃電",
+      "US": "Lightning",
+      "JP": "閃光",
+      "KR": "번개"
+    }
   },
   " 驱逐者 僵尸刀拾取": {
     "Translation": " Exile, Zombie Blade picked up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "驱逐者 僵尸刀拾取",
+      "TW": "驅逐者 殭屍刀拾取",
+      "US": "Exile, Zombie Blade picked up",
+      "JP": "追放者 ゾンビのナイフを収集",
+      "KR": "추방자 좀비 칼을 잡고"
+    }
   },
   " 3s ": {
     "Translation": " 3s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3秒",
+      "TW": "3秒",
+      "US": "3s",
+      "JP": "3秒",
+      "KR": "3초"
+    }
   },
   " 20s后开启传送 ": {
     "Translation": " The teleport will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20s后开启传送",
+      "TW": "20s後開啟傳送",
+      "US": "The teleport will open in 20 seconds",
+      "JP": "20s 後で送信開始",
+      "KR": "20S 후에 전송을 시작합니다."
+    }
   },
   " 传送已经开启，快走 ": {
     "Translation": " The teleport is open, hurry up! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送已经开启，快走",
+      "TW": "傳送已經開啟，快走",
+      "US": "The teleport is open, hurry up!",
+      "JP": "配信が開いて、すぐに出て。",
+      "KR": "전송이 열려 있고, 곧 떠나야 한다."
+    }
   },
   " 感谢miluli提供的模型": {
     "Translation": " Thanks to miluli for providing the model ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢miluli提供的模型",
+      "TW": "感謝miluli提供的模型",
+      "US": "Thanks to miluli for providing the model",
+      "JP": "ミルリが提供したモデルに感謝します。",
+      "KR": "Miluli가 제공 한 모델에 감사드립니다."
+    }
   },
   " 前 ": {
     "Translation": " Forward ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前",
+      "TW": "前",
+      "US": "Forward",
+      "JP": "前",
+      "KR": "이전에"
+    }
   },
   " 右 ": {
     "Translation": " Right ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右",
+      "TW": "右",
+      "US": "Right",
+      "JP": "右",
+      "KR": "오른쪽"
+    }
   },
   " 他消失了，但我们仍被他玩弄于鼓掌之中 ": {
     "Translation": " He has disappeared, but we are still being toyed with by him ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他消失了，但我们仍被他玩弄于鼓掌之中",
+      "TW": "他消失了，但我們仍被他玩弄於鼓掌之中",
+      "US": "He has disappeared, but we are still being toyed with by him",
+      "JP": "彼は消えてしまったが、私たちは彼の褒め言葉で遊んでいた。",
+      "KR": "그는 사라졌지만 우리는 여전히 그를 칭찬하는 동안 놀고있다."
+    }
   },
   " 5s后传送 ": {
     "Translation": " Teleporting in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5s后传送",
+      "TW": "5s後傳送",
+      "US": "Teleporting in 5 seconds",
+      "JP": "5S後送信",
+      "KR": "5S 후 전송"
+    }
   },
   " 25s后开启传送 ": {
     "Translation": " The teleport will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25s后开启传送",
+      "TW": "25s後開啟傳送",
+      "US": "The teleport will open in 25 seconds",
+      "JP": "25S後、送信開始。",
+      "KR": "25S 후에 전송을 시작합니다."
+    }
   },
   " 坚持37s ": {
     "Translation": " Hold for 37 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持37s",
+      "TW": "堅持37s",
+      "US": "Hold for 37 seconds",
+      "JP": "37s を押し付け",
+      "KR": "37S 를 지키고 있습니다."
+    }
   },
   " T3增益者已被拾取 ": {
     "Translation": " T3 Enhancer has picked up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "T3增益者已被拾取",
+      "TW": "T3增益者已被拾取",
+      "US": "T3 Enhancer has picked up",
+      "JP": "T3の受益者が引き出された。",
+      "KR": "T3 수익이 늘어났다."
+    }
   },
   " 增益者提升范围内恶灵的能力，强化身体体能  ": {
     "Translation": "Enhancer increases the abilities of evil spirits within the range and strengthens their physical fitness.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "增益者提升范围内恶灵的能力，强化身体体能",
+      "TW": "增益者提升範圍內惡靈的能力，強化身體體能",
+      "US": "Enhancer increases the abilities of evil spirits within the range and strengthens their physical fitness.",
+      "JP": "利益の増加者が範囲内で悪霊の能力を高め、身体のエネルギーを強化",
+      "KR": "혜택을 높이는 사람은 범위 내에서 악령의 능력을 향상시키고 신체 능력을 강화시킵니다."
+    }
   },
   " 整顿装备，向岛屿出发 ": {
     "Translation": " 整顿装备，向岛屿出发 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "整顿装备，向岛屿出发",
+      "TW": "整頓裝備，向島嶼出發",
+      "US": "Repair equipment and depart to the island.",
+      "JP": "装備を整え、島へ出発。",
+      "KR": "장비를 정리하고 섬으로 출발합니다."
+    }
   },
   " WAD+右键施展地震波，击飞面前的僵尸 ": {
     "Translation": "WAD + Right-click to unleash a shockwave, knocking back zombies in front.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "WAD+右键施展地震波，击飞面前的僵尸",
+      "TW": "WAD+右鍵施展地震波，擊飛面前的殭屍",
+      "US": "WAD + Right-click to unleash a shockwave, knocking back zombies in front.",
+      "JP": "WAD+右のキーが地震波を示し、前面のゾンビを打つ。",
+      "KR": "WAD+ 오른쪽 키가 지진 파도를 실행하여 앞에있는 좀비를 공격합니다."
+    }
   },
   " SAWDAD+右键释放八方光刃(只有一次） ": {
     "Translation": "SAWDAD + Right-click to unleash the Eight-Direction Blade (only once).",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "SAWDAD+右键释放八方光刃(只有一次）",
+      "TW": "SAWDAD+右鍵釋放八方光刃(只有一次）",
+      "US": "SAWDAD + Right-click to unleash the Eight-Direction Blade (only once).",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 这个山洞有些危险，等待兵力集结一并进入吧 ": {
     "Translation": "This cave is a bit dangerous; let's wait for the troops to gather before entering.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个山洞有些危险，等待兵力集结一并进入吧",
+      "TW": "這個山洞有些危險，等待兵力集結一併進入吧",
+      "US": "This cave is a bit dangerous; let's wait for the troops to gather before entering.",
+      "JP": "この洞窟は危険だし、軍隊が集まって入るのを待つ。",
+      "KR": "이 구멍은 약간 위험하다, 군대가 모여 들어가기를 기다리십시오."
+    }
   },
   " 道路已经通畅，我们出发 ": {
     "Translation": "The road is clear; let's set off.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "道路已经通畅，我们出发",
+      "TW": "道路已經通暢，我們出發",
+      "US": "The road is clear; let's set off.",
+      "JP": "道はきれいで、出発。",
+      "KR": "길이 맑고 우리는 떠나고 있습니다."
+    }
   },
   " 剩余150s ": {
     "Translation": "150 seconds remaining.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余150s",
+      "TW": "剩餘150s",
+      "US": "150 seconds remaining.",
+      "JP": "残り150s",
+      "KR": "나머지 150S"
+    }
   },
   " 感谢miluli_提供的模型 ": {
     "Translation": "Thanks to miluli_ for providing the model.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢miluli_提供的模型",
+      "TW": "感謝miluli_提供的模型",
+      "US": "Thanks to miluli_ for providing the model.",
+      "JP": "ありがとう、MILULI_が提供したモデル。",
+      "KR": "Miluli_가 제공 한 모델에 감사드립니다."
+    }
   },
   " 这是？？ ": {
     "Translation": "What is this??",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是？？",
+      "TW": "這是？？",
+      "US": "What is this??",
+      "JP": "これですか?",
+      "KR": "이게 뭐야?"
+    }
   },
   " 恶魔！他怎么会在这里，开枪击溃他 ": {
     "Translation": "Demon! How could he be here? Shoot him down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恶魔！他怎么会在这里，开枪击溃他",
+      "TW": "惡魔！他怎麼會在這裡，開槍擊潰他",
+      "US": "Demon! How could he be here? Shoot him down!",
+      "JP": "悪魔!どうして彼がここにいるのか、銃撃して彼を破壊する",
+      "KR": "악마는 어떻게 그를 쏘고 그를 망칠 수 있습니까?"
+    }
   },
   " 他逃走了. ": {
     "Translation": "He escaped.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他逃走了.",
+      "TW": "他逃走了.",
+      "US": "He escaped.",
+      "JP": "彼は逃げた。",
+      "KR": "그는 도망갔다."
+    }
   },
   " 10s后门开 ": {
     "Translation": "The door will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10s后门开",
+      "TW": "10s後門開",
+      "US": "The door will open in 10 seconds.",
+      "JP": "10S 後ろのドア",
+      "KR": "10S 뒷문 열기"
+    }
   },
   " 但是这一切都太过蹊跷了 ": {
     "Translation": "But everything seems too suspicious.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但是这一切都太过蹊跷了",
+      "TW": "但是這一切都太過蹊蹺了",
+      "US": "But everything seems too suspicious.",
+      "JP": "しかし、これらはすべて過剰なものだ。",
+      "KR": "그러나 이 모든 것이 너무  ⁇ 니다."
+    }
   },
   " 坚守60s ": {
     "Translation": "Hold for 60 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守60s",
+      "TW": "堅守60s",
+      "US": "Hold for 60 seconds.",
+      "JP": "60s を守る",
+      "KR": "60세를 지키는"
+    }
   },
   " 那个恶魔一定在筹划着什么，决不能让他得逞 ": {
     "Translation": "That demon must be plotting something; we cannot let him succeed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那个恶魔一定在筹划着什么，决不能让他得逞",
+      "TW": "那個惡魔一定在籌劃著什麼，決不能讓他得逞",
+      "US": "That demon must be plotting something; we cannot let him succeed.",
+      "JP": "悪魔が何を計画しているのか、決して成功させない。",
+      "KR": "악마가 계획하고 있는 것은 그가 성공할 수 없다는 것입니다."
+    }
   },
   " Level 3 ": {
     "Translation": "Level 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 3 关",
+      "TW": "第 3 關",
+      "US": "Level 3",
+      "JP": "レベル 3",
+      "KR": "레벨 3"
+    }
   },
   " 第二关_通关 ": {
     "Translation": "Second Level_Completion",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二关_通关",
+      "TW": "第二關_通關",
+      "US": "Second Level_Completion",
+      "JP": "",
+      "KR": "두 번째 링크 - 연결"
+    }
   },
   " 第三章 ": {
     "Translation": "Chapter 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第三章",
+      "TW": "第三章",
+      "US": "Chapter 3",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 因为恶魔的出现，我们的计划被彻底打乱 ": {
     "Translation": "Our plan has been completely disrupted by the demon's appearance.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "因为恶魔的出现，我们的计划被彻底打乱",
+      "TW": "因為惡魔的出現，我們的計劃被徹底打亂",
+      "US": "Our plan has been completely disrupted by the demon's appearance.",
+      "JP": "悪魔の出現により、私たちの計画は完全に混乱しました。",
+      "KR": "악마의 출현으로 인해 우리의 계획은 완전히 망가졌습니다."
+    }
   },
   " 那家伙一定和这次的异变有关，十分危险 ": {
     "Translation": "That guy must be related to this mutation; he's very dangerous.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那家伙一定和这次的异变有关，十分危险",
+      "TW": "那傢伙一定和這次的異變有關，十分危險",
+      "US": "That guy must be related to this mutation; he's very dangerous.",
+      "JP": "この男は、この変異に関連しているはず、非常に危険です。",
+      "KR": "그 사람은 이 변화와 관련이 있어야, 매우 위험합니다."
+    }
   },
   " 我们放弃回到洛丹伦，再次来到这里 ": {
     "Translation": "We gave up returning to Lordaeron and came back here again.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们放弃回到洛丹伦，再次来到这里",
+      "TW": "我們放棄回到洛丹倫，再次來到這裡",
+      "US": "We gave up returning to Lordaeron and came back here again.",
+      "JP": "ロダンレンに戻って、またここに来ました。",
+      "KR": "우리는 로덴런으로 돌아가서 다시 여기로 돌아 왔습니다."
+    }
   },
   " 根据情报，恶魔就盘踞在岛屿的地下城内 ": {
     "Translation": "According to intelligence, the demon is lurking in the underground city of the island.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "根据情报，恶魔就盘踞在岛屿的地下城内",
+      "TW": "根據情報，惡魔就盤踞在島嶼的地下城內",
+      "US": "According to intelligence, the demon is lurking in the underground city of the island.",
+      "JP": "情報によると、悪魔は島の地下都市に埋め込まれた。",
+      "KR": "정보에 따르면, 사탄은 섬의 지하 도시에 묻혀있다."
+    }
   },
   " 我们要发动攻击，击败恶魔 ": {
     "Translation": "We need to launch an attack and defeat the demon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们要发动攻击，击败恶魔",
+      "TW": "我們要發動攻擊，擊敗惡魔",
+      "US": "We need to launch an attack and defeat the demon.",
+      "JP": "攻撃を起こし、悪魔を打ち負かす。",
+      "KR": "우리는 공격을 시작하고 악마를 물리치고 싶습니다."
+    }
   },
   " 但愿这是最后一战，为了洛丹伦 ": {
     "Translation": "I hope this is the final battle, for Lordaeron.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但愿这是最后一战，为了洛丹伦",
+      "TW": "但願這是最後一戰，為了洛丹倫",
+      "US": "I hope this is the final battle, for Lordaeron.",
+      "JP": "それが最後の戦いであり、ロダンレンのために",
+      "KR": "하지만 이것이 마지막 전투가 되기를 바란다."
+    }
   },
   " 坚守45s ": {
     "Translation": "Hold for 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守45s",
+      "TW": "堅守45s",
+      "US": "Hold for 45 seconds.",
+      "JP": "45s を維持する",
+      "KR": "견디기 45s"
+    }
   },
   " 双子大门15s后打开": {
     "Translation": "The Twin Gates will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "双子大门15s后打开",
+      "TW": "雙子大門15s後開啟",
+      "US": "The Twin Gates will open in 15 seconds.",
+      "JP": "双子のドアは15s後に開きます。",
+      "KR": "쌍둥이 문 15s 후에 열립니다."
+    }
   },
   " 废弃的地下城仍在运行 ": {
     "Translation": "The abandoned underground city is still operational.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "废弃的地下城仍在运行",
+      "TW": "廢棄的地下城仍在執行",
+      "US": "The abandoned underground city is still operational.",
+      "JP": "廃棄された地下都市はまだ動いている。",
+      "KR": "버려진 지하 도시가 여전히 운영되고 있습니다."
+    }
   },
   " 不安.. ": {
     "Translation": "Uneasy..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不安..",
+      "TW": "不安..",
+      "US": "Uneasy..",
+      "JP": "心配・・・",
+      "KR": "걱정..."
+    }
   },
   " 20s铁门打开 ": {
     "Translation": "The iron gate will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20s铁门打开",
+      "TW": "20s鐵門開啟",
+      "US": "The iron gate will open in 20 seconds.",
+      "JP": "20 鉄の扉が開かれる",
+      "KR": "20S 철 문 열기"
+    }
   },
   " 录入访客信息... ": {
     "Translation": "Entering visitor information...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "录入访客信息...",
+      "TW": "錄入訪客資訊...",
+      "US": "Entering visitor information...",
+      "JP": "訪問者情報入力...",
+      "KR": "방문자 정보를 입력하십시오."
+    }
   },
   " 信息上传中... ": {
     "Translation": "Uploading information...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "信息上传中...",
+      "TW": "資訊上傳中...",
+      "US": "Uploading information...",
+      "JP": "情報のアップロード...",
+      "KR": "업로드된 정보는 ..."
+    }
   },
   " 解锁下一个大门，等待15s ": {
     "Translation": "Unlock the next gate, wait for 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "解锁下一个大门，等待15s",
+      "TW": "解鎖下一個大門，等待15s",
+      "US": "Unlock the next gate, wait for 15 seconds.",
+      "JP": "次のドアを開け、15sを待つ。",
+      "KR": "다음 문을 열고 15s를 기다립니다."
+    }
   },
   " 注意测路的恶灵 ": {
     "Translation": "Beware of the path-testing spirits.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意测路的恶灵",
+      "TW": "注意測路的惡靈",
+      "US": "Beware of the path-testing spirits.",
+      "JP": "道の悪霊に注意。",
+      "KR": "길을 탐구하는 악마를 조심하라."
+    }
   },
   " 解锁失败，大门被锁定 ": {
     "Translation": "Unlock failed, the gate is locked.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "解锁失败，大门被锁定",
+      "TW": "解鎖失敗，大門被鎖定",
+      "US": "Unlock failed, the gate is locked.",
+      "JP": "開閉が失敗し、ドアが閉鎖された。",
+      "KR": "열쇠가 실패하고 문이 잠겨있다."
+    }
   },
   " 更换方式..大门破译中.. ": {
     "Translation": "Changing method.. decrypting the gate..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "更换方式..大门破译中..",
+      "TW": "更換方式..大門破譯中..",
+      "US": "Changing method.. decrypting the gate..",
+      "JP": "変更方法・・・ドアの解釈で",
+      "KR": "교체 방법 : 문 붕괴에 ..."
+    }
   },
   " 访问成功，大门10s后开启 ": {
     "Translation": "Access successful, the gate will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "访问成功，大门10s后开启",
+      "TW": "訪問成功，大門10s後開啟",
+      "US": "Access successful, the gate will open in 10 seconds.",
+      "JP": "アクセスが成功し、ドアは10s後に開きます。",
+      "KR": "방문 성공, 문 10s 후에 열립니다."
+    }
   },
   " 道路被切断了，这是个阴谋 ": {
     "Translation": "The road has been cut off; this is a conspiracy.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "道路被切断了，这是个阴谋",
+      "TW": "道路被切斷了，這是個陰謀",
+      "US": "The road has been cut off; this is a conspiracy.",
+      "JP": "道が切断され、陰謀だ。",
+      "KR": "도로가 끊어졌고, 그것은 음모였습니다."
+    }
   },
   " 未获得许可 等待.. ": {
     "Translation": "Permission not granted; waiting..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "未获得许可 等待..",
+      "TW": "未獲得許可 等待..",
+      "US": "Permission not granted; waiting..",
+      "JP": "許可が無いので待ってます。",
+      "KR": "허가를 받지 않고 기다려야 한다."
+    }
   },
   " 前方未知，但我们只能继续前进": {
     "Translation": "Unknown ahead, but we can only move forward.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方未知，但我们只能继续前进",
+      "TW": "前方未知，但我們只能繼續前進",
+      "US": "Unknown ahead, but we can only move forward.",
+      "JP": "前進は不明ですが、前進は続くだけです。",
+      "KR": "앞으로는 알 수 없지만 앞으로는 계속할 수 있다."
+    }
   },
   " 已准许，可进入 ": {
     "Translation": "Permission granted; you may enter.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已准许，可进入",
+      "TW": "已准許，可進入",
+      "US": "Permission granted; you may enter.",
+      "JP": "許可され、入ることができます。",
+      "KR": "허용되었으므로 들어갈 수 있습니다."
+    }
   },
   " 20s后大门打开 ": {
     "Translation": "The gate will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20s后大门打开",
+      "TW": "20s後大門開啟",
+      "US": "The gate will open in 20 seconds.",
+      "JP": "20年後、ドアが開きます。",
+      "KR": "20시 후에 문이 열립니다."
+    }
   },
   " 该死，我们被包围了 ": {
     "Translation": "Damn it, we are surrounded.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死，我们被包围了",
+      "TW": "該死，我們被包圍了",
+      "US": "Damn it, we are surrounded.",
+      "JP": "クソ、私たちは包囲されている。",
+      "KR": "미친 놈이 우리를 둘러싸고 있다."
+    }
   },
   " 第一开关按下，解锁大门 ": {
     "Translation": "First switch pressed, unlocking the gate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一开关按下，解锁大门",
+      "TW": "第一開關按下，解鎖大門",
+      "US": "First switch pressed, unlocking the gate.",
+      "JP": "最初のスイッチを押し、ドアを開ける。",
+      "KR": "첫 번째 스위치를 누르고 문을 열어주세요."
+    }
   },
   " 大门即将锁闭，阻挡他们 ": {
     "Translation": "The gate is about to close; block them.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门即将锁闭，阻挡他们",
+      "TW": "大門即將鎖閉，阻擋他們",
+      "US": "The gate is about to close; block them.",
+      "JP": "ドアが閉まって止まる。",
+      "KR": "문이 닫히고 그들을 막는다."
+    }
   },
   " 第二开关已按下，解锁大门 ": {
     "Translation": "Second switch pressed, unlocking the gate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二开关已按下，解锁大门",
+      "TW": "第二開關已按下，解鎖大門",
+      "US": "Second switch pressed, unlocking the gate.",
+      "JP": "",
+      "KR": "두 번째 스위치가 눌러서 문을 열었습니다."
+    }
   },
   " 不要让他们穿过大门，坚持 ": {
     "Translation": "Don't let them through the gate; hold firm.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要让他们穿过大门，坚持",
+      "TW": "不要讓他們穿過大門，堅持",
+      "US": "Don't let them through the gate; hold firm.",
+      "JP": "ドアを通り抜け、押し付けてはいけません。",
+      "KR": "그들이 문을 통과하지 말고 굳게 서있게하십시오."
+    }
   },
   " 大门5s后开启 ": {
     "Translation": "The gate will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门5s后开启",
+      "TW": "大門5s後開啟",
+      "US": "The gate will open in 5 seconds.",
+      "JP": "ドアが5Sで開きます。",
+      "KR": "문 5S 후에 열립니다."
+    }
   },
   " 后 ": {
     "Translation": "Back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "后",
+      "TW": "後",
+      "US": "Back",
+      "JP": "後",
+      "KR": "후에"
+    }
   },
   " 左 ": {
     "Translation": "Left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左",
+      "TW": "左",
+      "US": "Left",
+      "JP": "左",
+      "KR": "왼쪽"
+    }
   },
   " 又是他，为什么还活着 ": {
     "Translation": "It's him again; why is he still alive?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "又是他，为什么还活着",
+      "TW": "又是他，為什麼還活著",
+      "US": "It's him again; why is he still alive?",
+      "JP": "なぜ、彼は生きているのか。",
+      "KR": "그가 왜 살아 있는지, 그가 왜 살아 있는지"
+    }
   },
   " 他想要折磨我们 ": {
     "Translation": "He wants to torment us.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他想要折磨我们",
+      "TW": "他想要折磨我們",
+      "US": "He wants to torment us.",
+      "JP": "彼は私たちを拷問しようとしている。",
+      "KR": "그는 우리를 괴롭히고 싶어한다."
+    }
   },
   " 暂时击退他了，快跑 ": {
     "Translation": "We temporarily pushed him back; run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "暂时击退他了，快跑",
+      "TW": "暫時擊退他了，快跑",
+      "US": "We temporarily pushed him back; run!",
+      "JP": "しばらくして、逃げろ。",
+      "KR": "잠시 멈추고 달려가라."
+    }
   },
   " 快去激活传送水晶 ": {
     "Translation": "Quick, activate the teleport crystal!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快去激活传送水晶",
+      "TW": "快去啟用傳送水晶",
+      "US": "Quick, activate the teleport crystal!",
+      "JP": "クリスタル送信を活性化する",
+      "KR": "크리스탈 전송을 활성화하십시오."
+    }
   },
   " 40s后将对恶灵降下天罚 ": {
     "Translation": "After 40 seconds, divine punishment will befall the evil spirit.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40s后将对恶灵降下天罚",
+      "TW": "40s後將對惡靈降下天罰",
+      "US": "After 40 seconds, divine punishment will befall the evil spirit.",
+      "JP": "40年後には悪霊に罰を下す。",
+      "KR": "40년 후에 악마에게 벌을 내리리라."
+    }
   },
   " 似乎有不洁者在干扰施法 ": {
     "Translation": "It seems there are unclean beings interfering with the spell.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "似乎有不洁者在干扰施法",
+      "TW": "似乎有不潔者在干擾施法",
+      "US": "It seems there are unclean beings interfering with the spell.",
+      "JP": "汚れが法律に干渉しているようだ。",
+      "KR": "불안한 사람들이 법을 방해하는 것처럼 보인다."
+    }
   },
   " 坚持住，我们以另一种方法转移 ": {
     "Translation": "Hold on; we will transfer using another method.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住，我们以另一种方法转移",
+      "TW": "堅持住，我們以另一種方法轉移",
+      "US": "Hold on; we will transfer using another method.",
+      "JP": "続けて、別の方法で移行します。",
+      "KR": "멈추고, 우리는 다른 방법으로 전환합니다."
+    }
   },
   " 10s后打开传送水晶 ": {
     "Translation": "The teleport crystal will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10s后打开传送水晶",
+      "TW": "10s後開啟傳送水晶",
+      "US": "The teleport crystal will open in 10 seconds.",
+      "JP": "10s後、クリスタル送信を開く",
+      "KR": "10s 후에 열기 전송 크리스탈"
+    }
   },
   " 第三关_结束 ": {
     "Translation": "Level 3_End",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第三关_结束",
+      "TW": "第三關_結束",
+      "US": "Level 3_End",
+      "JP": "",
+      "KR": "세 번째 - 끝"
+    }
   },
   " Level 4 ": {
     "Translation": "Level 4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 4 关",
+      "TW": "第 4 關",
+      "US": "Level 4",
+      "JP": "レベル 4",
+      "KR": "레벨 4"
+    }
   },
   " 坚守50s ": {
     "Translation": "Hold for 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守50s",
+      "TW": "堅守50s",
+      "US": "Hold for 50 seconds.",
+      "JP": "50s を守る",
+      "KR": "견디기 50s"
+    }
   },
   " 娱乐关 ": {
     "Translation": "Fun Level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "娱乐关",
+      "TW": "娛樂關",
+      "US": "Fun Level",
+      "JP": "エンターテイメント",
+      "KR": "재미 닫기"
+    }
   },
   " 坚守30s ": {
     "Translation": "Hold for 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守30s",
+      "TW": "堅守30s",
+      "US": "Hold for 30 seconds.",
+      "JP": "30s を守る",
+      "KR": "30S를 유지합니다."
+    }
   },
   " 不要让僵尸靠近，10s后传送 ": {
     "Translation": "Do not let the zombies get close; teleport in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要让僵尸靠近，10s后传送",
+      "TW": "不要讓殭屍靠近，10s後傳送",
+      "US": "Do not let the zombies get close; teleport in 10 seconds.",
+      "JP": "ゾンビに近づかないで、10s後に送信します。",
+      "KR": "좀비가 가까이 다가오지 말고 10s 후에 전달"
+    }
   },
   " 坚守47s ": {
     "Translation": "Hold for 47 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守47s",
+      "TW": "堅守47s",
+      "US": "Hold for 47 seconds.",
+      "JP": "続く47s",
+      "KR": "견디기 47s"
+    }
   },
   " 30s后石墙爆炸 ": {
     "Translation": "The stone wall will explode in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30s后石墙爆炸",
+      "TW": "30s後石牆爆炸",
+      "US": "The stone wall will explode in 30 seconds.",
+      "JP": "30s後の石の壁爆発",
+      "KR": "30s 후 돌 벽 폭발"
+    }
   },
   " 10s后门关 ": {
     "Translation": "The door will close in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10s后门关",
+      "TW": "10s後門關",
+      "US": "The door will close in 10 seconds.",
+      "JP": "10S 後ろのドア",
+      "KR": "10S 뒷문"
+    }
   },
   " 门50s后开启 ": {
     "Translation": "The door will open in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门50s后开启",
+      "TW": "門50s後開啟",
+      "US": "The door will open in 50 seconds.",
+      "JP": "ドアは50s後に開きます。",
+      "KR": "문 50s 후에 열립니다."
+    }
   },
   " Level ZM ": {
     "Translation": "Level ZM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM 级别",
+      "TW": "ZM 級別",
+      "US": "Level ZM",
+      "JP": "レベル ZM",
+      "KR": "ZM 수준"
+    }
   },
   " 娱乐关_结束  ": {
     "Translation": "Fun Level_End",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "娱乐关_结束",
+      "TW": "娛樂關_結束",
+      "US": "Fun Level_End",
+      "JP": "楽しみの終わり",
+      "KR": "즐거움이 끝나고"
+    }
   },
   " [ZM]  ": {
     "Translation": "[ZM]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[ZM]",
+      "JP": "",
+      "KR": "[ZM의 숫자]"
+    }
   },
   " 坚守200s ": {
     "Translation": "Hold for 200 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守200s",
+      "TW": "堅守200s",
+      "US": "Hold for 200 seconds.",
+      "JP": "200s を守る",
+      "KR": "견디기 200s"
+    }
   },
   " 增益启动 ": {
     "Translation": "Buff (low gravity) activated.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "增益启动",
+      "TW": "增益啟動",
+      "US": "Buff (low gravity) activated.",
+      "JP": "利益増加開始",
+      "KR": "이익이 늘어나기 시작했다."
+    }
   },
   " [ZM] 结束 ": {
     "Translation": "[ZM] End",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ZM] 结束",
+      "TW": "[ZM] 結束",
+      "US": "[ZM] End",
+      "JP": "[ZM] 終了",
+      "KR": "[ZM] 마무리"
+    }
   }
 }

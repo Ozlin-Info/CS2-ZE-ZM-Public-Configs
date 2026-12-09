@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "...我们怎么昏迷了这么久...NPST事件才过去几小时": {
     "Translation": "...How could we have been unconscious for so long... The NPST incident was only a few hours ago.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...我们怎么昏迷了这么久...NPST事件才过去几小时",
+      "TW": "...我們怎麼昏迷了這麼久...NPST事件才過去幾小時",
+      "US": "...How could we have been unconscious for so long... The NPST incident was only a few hours ago.",
+      "JP": "どうしてこんなに長い間、NPST事件が何時間も経ったのか。",
+      "KR": "우리는 왜 이렇게 오랫동안 혼수 상태에 있었는지 ... NPST 사건은 몇 시간 만에 지나갔다."
+    }
   },
   "总部...请求回复": {
     "Translation": "Headquarters... Requesting a response.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部...请求回复",
+      "TW": "總部...請求回覆",
+      "US": "Headquarters... Requesting a response.",
+      "JP": "本部... 返信を求める",
+      "KR": "본부 ... 응답 요청"
+    }
   },
   "长官，我们在": {
     "Translation": "Commander, we are at",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官，我们在",
+      "TW": "長官，我們在",
+      "US": "Commander, we are at",
+      "JP": "社長、我々は",
+      "KR": "장관님, 저희는"
+    }
   },
   "总部士兵们，干得好，我以为要再也见不到你们了呢，接下来我复述本次行动目标...": {
     "Translation": "Headquarters: soldiers, good job, I thought I would never see you again. Now, I will reiterate the objectives of this mission...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部士兵们，干得好，我以为要再也见不到你们了呢，接下来我复述本次行动目标...",
+      "TW": "總部士兵們，幹得好，我以為要再也見不到你們了呢，接下來我複述本次行動目標...",
+      "US": "Headquarters: soldiers, good job, I thought I would never see you again. Now, I will reiterate the objectives of this mission...",
+      "JP": "ベースの兵士たちよ、うまく行って、私はもう二度とあなたがたを見るつもりはないと思うが、次に私はこの作戦の目標を再検討するつもりだ。",
+      "KR": "본부 군인 여러분, 잘해요, 나는 여러분을 다시는 볼 수 없을 것이라고 생각했고, 다음에 이 작전의 목표를 다시 이야기 할 것입니다."
+    }
   },
   "等会？...他妈的，左边办公室里好像有什么动静...": {
     "Translation": "Wait? ... Damn it, it seems like there’s something moving in the left office...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等会？...他妈的，左边办公室里好像有什么动静...",
+      "TW": "等會？...他媽的，左邊辦公室裡好像有什麼動靜...",
+      "US": "Wait? ... Damn it, it seems like there’s something moving in the left office...",
+      "JP": "左側のオフィスに何か動きがあるかのように...",
+      "KR": "왼쪽 사무실에서 뭔가 움직이는 것처럼 보인다..."
+    }
   },
   "总部发生了什么？": {
     "Translation": "What happened at headquarters?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部发生了什么？",
+      "TW": "總部發生了什麼？",
+      "US": "What happened at headquarters?",
+      "JP": "本部で何が起きているのか。",
+      "KR": "본부에서 무슨 일이 일어났습니까?"
+    }
   },
   "报告，有不知名生物在攻击我们...": {
     "Translation": "Report: Unknown creatures are attacking us...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "报告，有不知名生物在攻击我们...",
+      "TW": "報告，有不知名生物在攻擊我們...",
+      "US": "Report: Unknown creatures are attacking us...",
+      "JP": "未知の生物が私たちを攻撃していると報告されています。",
+      "KR": "알려지지 않은 생물들이 우리를 공격하고 있다는 보고서가 있습니다."
+    }
   },
   "总部...鉴于目前情况，我部现将你们的行动代号更改为“GooseStep”，你们的任务不变...": {
     "Translation": "Headquarters... In light of the current situation, we are changing your operation code to 'GooseStep'. Your mission remains unchanged...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部...鉴于目前情况，我部现将你们的行动代号更改为“GooseStep”，你们的任务不变...",
+      "TW": "總部...鑑於目前情況，我部現將你們的行動代號更改為“GooseStep”，你們的任務不變...",
+      "US": "Headquarters... In light of the current situation, we are changing your operation code to 'GooseStep'. Your mission remains unchanged...",
+      "JP": "本部...現在の状況を考慮して、我が部門は現在、あなたの行動コードを「GooseStep」に変更し、あなたの任務は変わらない。",
+      "KR": "본부 ... 현재 상황을 감안할 때, 저희 사무실은 현재 여러분의 행동 코드를 “GooseStep”로 바꾸고 있으며, 여러분의 임무는 변하지 않습니다."
+    }
   },
   "总部收集一切在哈夫克设施内有关NPST协议的情报，然后活着带回总部...去其他有收音电台的地方再联系我": {
     "Translation": "Headquarters: collect all intelligence related to the NPST protocol within the Havoc facility, and return alive... Contact me again from another location with a radio.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部收集一切在哈夫克设施内有关NPST协议的情报，然后活着带回总部...去其他有收音电台的地方再联系我",
+      "TW": "總部收集一切在哈夫克設施內有關NPST協議的情報，然後活著帶回總部...去其他有收音電臺的地方再聯絡我",
+      "US": "Headquarters: collect all intelligence related to the NPST protocol within the Havoc facility, and return alive... Contact me again from another location with a radio.",
+      "JP": "本部はハフクの施設内でNPSTプロトコルに関するすべての情報を収集し、その後、本部に連れて行き、その他のラジオステーションの場所に連れて行き、私に連絡する。",
+      "KR": "본부는 하프크 시설 내에서 NPST 프로토콜에 관한 모든 정보를 수집 한 다음 살아있는 본부로 가서 ... 라디오 방송국이있는 다른 장소로 나에게 연락하십시오."
+    }
   },
   "遵命，长官！": {
     "Translation": "Understood, Commander!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "遵命，长官！",
+      "TW": "遵命，長官！",
+      "US": "Understood, Commander!",
+      "JP": "命令に従い、上司!",
+      "KR": "명령을 따르라, 장관"
+    }
   },
   "总部祝武运昌隆": {
     "Translation": "Headquarters: wishes you victory in your mission.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部祝武运昌隆",
+      "TW": "總部祝武運昌隆",
+      "US": "Headquarters: wishes you victory in your mission.",
+      "JP": "首都 祝福 武運チャロン",
+      "KR": "본부는 샤오미 샤오미 샤오미를 축하합니다."
+    }
   }
 }

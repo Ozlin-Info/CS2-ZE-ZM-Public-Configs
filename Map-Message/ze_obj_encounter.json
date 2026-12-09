@@ -1,315 +1,795 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Special thanks to MOEUB server for testing and people who guided me on anything": {
     "Translation": "Special thanks to MOEUB server for testing and people who guided me on anything. EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢MOEUB服务器进行测试和指导我任何事情的人",
+      "TW": "特別感謝MOEUB伺服器進行測試和指導我任何事情的人",
+      "US": "Special thanks to MOEUB server for testing and people who guided me on anything. EN Translation: Allenw @ Ozlin server",
+      "JP": "テストのためのMOEUBサーバーと、何でも私を導いた人々に特別に感謝します。",
+      "KR": "테스트를 위한 MOEUB 서버 및 모든 것에 나를 안내해 주신 사람들에 대한 특별한 감사"
+    }
   },
   "正在加载未知作战记录v0.24": {
     "Translation": "Loading unknown combat record v0.24",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在加载未知作战记录v0.24",
+      "TW": "正在載入未知作戰記錄v0.24",
+      "US": "Loading unknown combat record v0.24",
+      "JP": "未知の作戦記録をアップロードしているv0.24",
+      "KR": "업로드하는 알려지지 않은 전투 기록 v0.24"
+    }
   },
   "..": {
     "Translation": "..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "..",
+      "TW": "..",
+      "US": "..",
+      "JP": "..",
+      "KR": ".."
+    }
   },
   ".": {
     "Translation": ".",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": ".",
+      "TW": ".",
+      "US": ".",
+      "JP": ".",
+      "KR": "."
+    }
   },
   "": {
     "Translation": "",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "",
+      "JP": "",
+      "KR": ""
+    }
   },
   "行动代号：Encounter": {
     "Translation": "Codename: Encounter",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "行动代号：Encounter",
+      "TW": "行動代號：Encounter",
+      "US": "Codename: Encounter",
+      "JP": "アクションコード:Encounter",
+      "KR": "액션 코드 : Encounter"
+    }
   },
   "正在加载任务数据": {
     "Translation": "Loading mission data",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在加载任务数据",
+      "TW": "正在載入任務資料",
+      "US": "Loading mission data",
+      "JP": "タスクデータをアップロードしている。",
+      "KR": "작업 데이터를 업로드하고 있습니다."
+    }
   },
   "加载成功": {
     "Translation": "Load successful",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加载成功",
+      "TW": "載入成功",
+      "US": "Load successful",
+      "JP": "充電成功",
+      "KR": "성공적인 충전"
+    }
   },
   "位置：[数据删除]基地": {
     "Translation": "Location: [Data Deleted] Base",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "位置：[数据删除]基地",
+      "TW": "位置：[資料刪除]基地",
+      "US": "Location: [Data Deleted] Base",
+      "JP": "場所: [データ削除] ベース",
+      "KR": "위치: [ 데이터 삭제] 기지"
+    }
   },
   "当地时间：[数据删除]": {
     "Translation": "Local time: [Data Deleted]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当地时间：[数据删除]",
+      "TW": "當地時間：[資料刪除]",
+      "US": "Local time: [Data Deleted]",
+      "JP": "地元時間:[データ削除]",
+      "KR": "현지 시간: [ 데이터 삭제]"
+    }
   },
   "距离不明类型灾害发生的时间：01:23": {
     "Translation": "Time until an unknown type of disaster occurs: 01:23",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "距离不明类型灾害发生的时间：01:23",
+      "TW": "距離不明型別災害發生的時間：01:23",
+      "US": "Time until an unknown type of disaster occurs: 01:23",
+      "JP": "未知の種類の災害が発生する時間の距離: 01:23",
+      "KR": "멀리 알려지지 않은 종류의 재해가 발생하는 시간 01:23"
+    }
   },
   "正在加载语音....成功": {
     "Translation": "Loading audio.... Success",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在加载语音....成功",
+      "TW": "正在載入語音....成功",
+      "US": "Loading audio.... Success",
+      "JP": "音声を積み重ねて・・・成功。",
+      "KR": "음성이 녹음되었는데, 성공"
+    }
   },
   "咳咳，该死的": {
     "Translation": "Cough, damn it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咳咳，该死的",
+      "TW": "咳咳，該死的",
+      "US": "Cough, damn it",
+      "JP": "咳、クソ",
+      "KR": "엉덩이 엉덩이 엉덩이"
+    }
   },
   "地图显示我们从这里坐电梯可以撤离": {
     "Translation": "The map shows we can evacuate by taking the elevator from here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图显示我们从这里坐电梯可以撤离",
+      "TW": "地圖顯示我們從這裡坐電梯可以撤離",
+      "US": "The map shows we can evacuate by taking the elevator from here.",
+      "JP": "地図では、ここからエレベーターで逃げることができる。",
+      "KR": "지도에서 우리는 엘리베이터에서 탈출 할 수 있습니다."
+    }
   },
   "从小就教我们火灾不能坐电梯...但管他呢": {
     "Translation": "We've been taught since childhood not to use the elevator during a fire... but who cares.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从小就教我们火灾不能坐电梯...但管他呢",
+      "TW": "從小就教我們火災不能坐電梯...但管他呢",
+      "US": "We've been taught since childhood not to use the elevator during a fire... but who cares.",
+      "JP": "子供の頃から、火は私たちにエレベーターに乗ることはできないと教えてくれました...しかし、彼を大切にしてください。",
+      "KR": "어린 시절부터 화재가 우리에게 엘리베이터를 타지 않는다는 것을 가르쳐 주었지만, 그를 돌보는 것은 무엇입니까?"
+    }
   },
   "这该死的安全系统挡不住感染者反而挡住我们了": {
     "Translation": "This damn security system can't stop the infected but blocks us instead.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这该死的安全系统挡不住感染者反而挡住我们了",
+      "TW": "這該死的安全系統擋不住感染者反而擋住我們了",
+      "US": "This damn security system can't stop the infected but blocks us instead.",
+      "JP": "この汚れたセキュリティシステムは感染者を止めることができず、私たちを止める。",
+      "KR": "이 저주받은 보안 시스템은 감염된 사람들을 막을 수 없고 우리를 막을 수 있습니다."
+    }
   },
   "给我点时间": {
     "Translation": "Give me some time.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我点时间",
+      "TW": "給我點時間",
+      "US": "Give me some time.",
+      "JP": "少し時間を与えて",
+      "KR": "좀 시간을 주세요."
+    }
   },
   "僵尸扒开了侧门": {
     "Translation": "The zombies have pried open the side door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸扒开了侧门",
+      "TW": "殭屍扒開了側門",
+      "US": "The zombies have pried open the side door.",
+      "JP": "ゾンビがドアを開けた。",
+      "KR": "좀비가 문을 열었다."
+    }
   },
   "快走": {
     "Translation": "Hurry up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快走",
+      "TW": "快走",
+      "US": "Hurry up!",
+      "JP": "早く行こう",
+      "KR": "빨리 가라"
+    }
   },
   "我们只需要坐电梯向上，就能摆脱这一切了": {
     "Translation": "We just need to take the elevator up to escape all this.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们只需要坐电梯向上，就能摆脱这一切了",
+      "TW": "我們只需要坐電梯向上，就能擺脫這一切了",
+      "US": "We just need to take the elevator up to escape all this.",
+      "JP": "エレベーターを乗り越えれば、それだけを解き放つ。",
+      "KR": "우리는 단지 엘리베이터를 타고 올라가서 이 모든 것에서 벗어날 수 있습니다."
+    }
   },
   "电梯正在赶来": {
     "Translation": "The elevator is on its way.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯正在赶来",
+      "TW": "電梯正在趕來",
+      "US": "The elevator is on its way.",
+      "JP": "エレベーターがやってくる。",
+      "KR": "엘리베이터가 다가오고 있다."
+    }
   },
   "马上就到": {
     "Translation": "It will be here soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "马上就到",
+      "TW": "馬上就到",
+      "US": "It will be here soon.",
+      "JP": "すぐに到着。",
+      "KR": "즉시 도착합니다."
+    }
   },
   "快进来": {
     "Translation": "Get in quickly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快进来",
+      "TW": "快進來",
+      "US": "Get in quickly!",
+      "JP": "早く入る。",
+      "KR": "빨리 들어오세요."
+    }
   },
   "怎么回事": {
     "Translation": "What's going on?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "怎么回事",
+      "TW": "怎麼回事",
+      "US": "What's going on?",
+      "JP": "何が起きているのか。",
+      "KR": "무슨 일이"
+    }
   },
   "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊": {
     "Translation": "Aaaaaaaaaaaaaaaaaaaa",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "TW": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "US": "Aaaaaaaaaaaaaaaaaaaa",
+      "JP": "あああああああああああああああ",
+      "KR": ""
+    }
   },
   " 20 ": {
     "Translation": "20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " 10 ": {
     "Translation": "10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10",
+      "TW": "10",
+      "US": "10",
+      "JP": "10",
+      "KR": "10"
+    }
   },
   " 5 ": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   " 40 ": {
     "Translation": "40",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40",
+      "TW": "40",
+      "US": "40",
+      "JP": "40",
+      "KR": "40"
+    }
   },
   "感觉这个玻璃不是很稳固": {
     "Translation": "Feels like the glass isn't very stable.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感觉这个玻璃不是很稳固",
+      "TW": "感覺這個玻璃不是很穩固",
+      "US": "Feels like the glass isn't very stable.",
+      "JP": "ガラスが安定していないような気がします。",
+      "KR": "이 유리가 안정적이지 않다는 느낌이 들었다."
+    }
   },
   " 30 ": {
     "Translation": "30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   "小心玻璃": {
     "Translation": "Watch out for the glass.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心玻璃",
+      "TW": "小心玻璃",
+      "US": "Watch out for the glass.",
+      "JP": "ガラスに気をつけろ",
+      "KR": "유리 조심"
+    }
   },
   "-..": {
     "Translation": "-..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-..",
+      "TW": "-..",
+      "US": "-..",
+      "JP": "-..",
+      "KR": "-.."
+    }
   },
   "--.": {
     "Translation": "--.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--.",
+      "TW": "--.",
+      "US": "--.",
+      "JP": "--.",
+      "KR": "--."
+    }
   },
   "---": {
     "Translation": "---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "---",
+      "TW": "---",
+      "US": "---",
+      "JP": "---",
+      "KR": "---"
+    }
   },
   ".......发生了不明类型灾害": {
     "Translation": ".......An unidentified disaster occurred",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": ".......发生了不明类型灾害",
+      "TW": ".......發生了不明型別災害",
+      "US": ".......An unidentified disaster occurred",
+      "JP": "未知の種類の災害が発生した。",
+      "KR": "알려지지 않은 종류의 재앙이 발생했습니다."
+    }
   },
   "各类供电与通讯系统严重损坏或失效": {
     "Translation": "All power and communication systems severely damaged or failing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "各类供电与通讯系统严重损坏或失效",
+      "TW": "各類供電與通訊系統嚴重損壞或失效",
+      "US": "All power and communication systems severely damaged or failing",
+      "JP": "各種電力供給および通信システムが深刻に損傷または失敗",
+      "KR": "다양한 전기 공급 및 통신 시스템이 심각하게 손상되거나 실패합니다."
+    }
   },
   "现在已对当前地区实施全面隔离检疫": {
     "Translation": "The current area has been fully isolated and quarantined",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在已对当前地区实施全面隔离检疫",
+      "TW": "現在已對當前地區實施全面隔離檢疫",
+      "US": "The current area has been fully isolated and quarantined",
+      "JP": "現在の地域に完全な隔離検査が実施されている。",
+      "KR": "현재 지역에 대한 완전한 분리 검사가 진행되고 있습니다."
+    }
   },
   "为了安全起见 建议收听到此广播的人员立即撤离": {
     "Translation": "For safety, it is advised that anyone receiving this broadcast evacuate immediately",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为了安全起见 建议收听到此广播的人员立即撤离",
+      "TW": "為了安全起見 建議收聽到此廣播的人員立即撤離",
+      "US": "For safety, it is advised that anyone receiving this broadcast evacuate immediately",
+      "JP": "この放送を聴いた人には、すぐに撤退することをお勧めします。",
+      "KR": "안전을 위해 일어나는 것이 좋습니다.이 방송을 듣는 사람들은 즉시 탈출하는 것이 좋습니다."
+    }
   },
   "如果你出现发烧、咳嗽、恶心、气喘、皮肤脱落或任何类似症状": {
     "Translation": "If you experience fever, coughing, nausea, shortness of breath, skin peeling, or any similar symptoms",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你出现发烧、咳嗽、恶心、气喘、皮肤脱落或任何类似症状",
+      "TW": "如果你出現發燒、咳嗽、噁心、氣喘、皮膚脫落或任何類似症狀",
+      "US": "If you experience fever, coughing, nausea, shortness of breath, skin peeling, or any similar symptoms",
+      "JP": "発熱、咳、うつ病、喘息、皮膚の落下、または類似の症状がある場合",
+      "KR": "열, 기침, 불쾌감, 아스마스, 피부 탈모 또는 이와 유사한 증상이있는 경우"
+    }
   },
   "请立即报告给随行的军官、警察或安保人员": {
     "Translation": "Please report immediately to accompanying officers, police, or security personnel",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请立即报告给随行的军官、警察或安保人员",
+      "TW": "請立即報告給隨行的軍官、警察或安保人員",
+      "US": "Please report immediately to accompanying officers, police, or security personnel",
+      "JP": "警官、警官、または警備員に直ちに報告してください。",
+      "KR": "즉시 군인, 경찰 또는 보안 담당자에게 보고하십시오."
+    }
   },
   "因为这些症状可能与最近的事件有关": {
     "Translation": "As these symptoms may be related to recent events",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "因为这些症状可能与最近的事件有关",
+      "TW": "因為這些症狀可能與最近的事件有關",
+      "US": "As these symptoms may be related to recent events",
+      "JP": "これらの症状は最近の出来事と関連している可能性があります。",
+      "KR": "이러한 증상은 최근의 사건과 관련이있을 수 있기 때문에"
+    }
   },
   " 无线电终止 ": {
     "Translation": " Radio communication terminated ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电终止",
+      "TW": "無線電終止",
+      "US": "Radio communication terminated",
+      "JP": "ラジオ停止",
+      "KR": "라디오가 끊어지기"
+    }
   },
   "沟槽的破无线电": {
     "Translation": "Damn broken radio in the trench",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "沟槽的破无线电",
+      "TW": "溝槽的破無線電",
+      "US": "Damn broken radio in the trench",
+      "JP": "穴のラジオ破壊",
+      "KR": "망막의 라디오 붕괴"
+    }
   },
   "给我10秒": {
     "Translation": "Give me 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我10秒",
+      "TW": "給我10秒",
+      "US": "Give me 10 seconds",
+      "JP": "10秒を与える。",
+      "KR": "10초를 주세요"
+    }
   },
   "小心触电": {
     "Translation": "Be careful of electric shock",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心触电",
+      "TW": "小心觸電",
+      "US": "Be careful of electric shock",
+      "JP": "電気に気をつけて",
+      "KR": "전기를 조심하세요."
+    }
   },
   "呼，终于摆脱掉这些感染者了": {
     "Translation": "Whew, finally got rid of those infected",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "呼，终于摆脱掉这些感染者了",
+      "TW": "呼，終於擺脫掉這些感染者了",
+      "US": "Whew, finally got rid of those infected",
+      "JP": "ようやく、これらの感染者を解放します。",
+      "KR": "마침내 이 감염된 사람들을 벗어나게 되었습니다."
+    }
   },
   " 50 ": {
     "Translation": " 50 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50",
+      "TW": "50",
+      "US": "50",
+      "JP": "50",
+      "KR": "50"
+    }
   },
   " 60 ": {
     "Translation": " 60 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60",
+      "TW": "60",
+      "US": "60",
+      "JP": "60",
+      "KR": "60"
+    }
   },
   "我正在想办法关闭这个破门": {
     "Translation": "I'm trying to close this damned door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我正在想办法关闭这个破门",
+      "TW": "我正在想辦法關閉這個破門",
+      "US": "I'm trying to close this damned door",
+      "JP": "このドアを閉じる方法を考えている。",
+      "KR": "나는 이 문을 닫는 방법을 찾고있다."
+    }
   },
   "这个门看样子支撑不了多久": {
     "Translation": "Looks like this door won't hold for long",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个门看样子支撑不了多久",
+      "TW": "這個門看樣子支撐不了多久",
+      "US": "Looks like this door won't hold for long",
+      "JP": "このドアは、どのくらい持続できないのか。",
+      "KR": "이 문은 얼마나 오래 지속될 수 있는지 알 수 없었다."
+    }
   },
   "不管了，我们先撤": {
     "Translation": "Forget it, let's retreat first",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不管了，我们先撤",
+      "TW": "不管了，我們先撤",
+      "US": "Forget it, let's retreat first",
+      "JP": "いやいや、先に撤退します。",
+      "KR": "그렇지 않으면 먼저 철수하자."
+    }
   },
   "我们的权限不够打开这扇门": {
     "Translation": "Our access level isn't high enough to open this door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的权限不够打开这扇门",
+      "TW": "我們的許可權不夠開啟這扇門",
+      "US": "Our access level isn't high enough to open this door",
+      "JP": "このドアを開ける権限は足りない。",
+      "KR": "이 문을 열기 위해서는 우리의 권한이 충분하지 않다."
+    }
   },
   "看我大力出奇迹": {
     "Translation": "Watch me perform a miracle with brute force",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看我大力出奇迹",
+      "TW": "看我大力出奇跡",
+      "US": "Watch me perform a miracle with brute force",
+      "JP": "奇跡を強く見て",
+      "KR": "나를 기적으로 보라."
+    }
   },
   "快去控制室启动开关": {
     "Translation": "Quick, go to the control room and activate the switch",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快去控制室启动开关",
+      "TW": "快去控制室啟動開關",
+      "US": "Quick, go to the control room and activate the switch",
+      "JP": "コントロールルームに移動し、スイッチを起動します。",
+      "KR": "즉시 컨트롤 룸으로 가서 스위치를 시작합니다."
+    }
   },
   "备用供电系统正在开启": {
     "Translation": "Backup power system is being activated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "备用供电系统正在开启",
+      "TW": "備用供電系統正在開啟",
+      "US": "Backup power system is being activated",
+      "JP": "電源供給システムがオープン。",
+      "KR": "전기 공급 시스템이 열리고 있습니다."
+    }
   },
   "50%": {
     "Translation": "50%",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50%",
+      "TW": "50%",
+      "US": "50%",
+      "JP": "50%",
+      "KR": "50%"
+    }
   },
   "大门正在打开": {
     "Translation": "The gate is opening",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门正在打开",
+      "TW": "大門正在開啟",
+      "US": "The gate is opening",
+      "JP": "ドアが開いている。",
+      "KR": "문이 열리고 있다."
+    }
   },
   "撑住！电梯即将就位": {
     "Translation": "Hold on! The elevator is about to arrive",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撑住！电梯即将就位",
+      "TW": "撐住！電梯即將就位",
+      "US": "Hold on! The elevator is about to arrive",
+      "JP": "エレベーターが近づいてくる!",
+      "KR": "엘리베이터가 다가오고 있습니다!"
+    }
   },
   "小心电梯": {
     "Translation": "Watch out for the elevator",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心电梯",
+      "TW": "小心電梯",
+      "US": "Watch out for the elevator",
+      "JP": "エレベーターに気をつけて",
+      "KR": "엘리베이터에 조심하세요."
+    }
   },
   "未完待续.....": {
     "Translation": "To be continued.....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "未完待续.....",
+      "TW": "未完待續.....",
+      "US": "To be continued.....",
+      "JP": "まだ終わらない・・・。",
+      "KR": "끝나지 않은 계속..."
+    }
   }
-
 }

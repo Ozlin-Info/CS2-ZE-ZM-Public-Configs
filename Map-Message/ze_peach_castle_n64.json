@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY BLUE BLUE": {
     "Translation": "MAP BY BLUE BLUE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：BLUE BLUE",
+      "TW": "地圖作者：BLUE BLUE",
+      "US": "Map by BLUE BLUE",
+      "JP": "マップ制作：BLUE BLUE",
+      "KR": "맵 제작: BLUE BLUE"
+    }
   },
   " DEFEND ! THE CASTLE WILL OPEN SOON ": {
     "Translation": " DEFEND ! THE CASTLE WILL OPEN SOON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇:城堡明天开幕",
+      "TW": "下一篇:城堡明天開幕",
+      "US": "DEFEND ! THE CASTLE WILL OPEN SOON",
+      "JP": "城は明日から開かれる。",
+      "KR": "곧 성이 열리게 될 거예요!"
+    }
   },
   " VOTE FOR THE LEVEL YOU WANT TO PLAY BY JUMPING THROUGH THE PAINTINGS ": {
     "Translation": " VOTE FOR THE LEVEL YOU WANT TO PLAY BY JUMPING THROUGH THE PAINTINGS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "投票支持你想通过绘画跳跃的水平",
+      "TW": "投票支援你想透過繪畫跳躍的水平",
+      "US": "VOTE FOR THE LEVEL YOU WANT TO PLAY BY JUMPING THROUGH THE PAINTINGS",
+      "JP": "レベルを投票する あなたが絵を通してジャンプすることによってプレイしたいレベル",
+      "KR": "당신이 그림을 통해 뛰어 올려야 할 레벨에 대한 투표"
+    }
   },
   " WE, THE PINK BOB-OMBS, ARE ON YOUR SIDE ! BUT DON'T TOUCH THE BLACK ONES ! ": {
     "Translation": " WE, THE PINK BOB-OMBS, ARE ON YOUR SIDE ! BUT DON'T TOUCH THE BLACK ONES ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WE, THE PINK BOB-OMBS, ARE ON YOUR SIDE ! BUT DON'T TOUCH THE BLACK ONES !",
+      "JP": "私たち、ピンクのボブ・オムズはあなたのそばにいます!しかし、黒いオナスを触れないでください!",
+      "KR": "우리는, 핑크 밥 - 엠브스, 당신의 옆에 있습니다!그러나 흑인 둥지를 만지지 마십시오!"
+    }
   }
 }

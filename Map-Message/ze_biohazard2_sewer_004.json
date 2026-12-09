@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY AERIS_004 ": {
     "Translation": " MAP BY AERIS_004 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：AERIS_004",
+      "TW": "地圖作者：AERIS_004",
+      "US": "Map by AERIS_004",
+      "JP": "マップ制作：AERIS_004",
+      "KR": "맵 제작: AERIS_004"
+    }
   },
   "WWW.SUPREMEELITE.FR ": {
     "Translation": "WWW.SUPREMEELITE.FR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉文学 〉WWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "TW": "首頁 〉外文書 〉文學 〉文學 〉WWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "US": "WWW.SUPREMEELITE.FR",
+      "JP": "",
+      "KR": "WWW.SUPREMEELITE.FR 에서"
+    }
   },
   "WWW.SUPREME-ELITE.FR ": {
     "Translation": "WWW.SUPREME-ELITE.FR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉文学 〉SUPREME-ELITE.FR",
+      "TW": "首頁 〉外文書 〉文學 〉文學 〉SUPREME-ELITE.FR",
+      "US": "WWW.SUPREME-ELITE.FR",
+      "JP": "",
+      "KR": "WWW.SUPREME - 엘리트"
+    }
   },
   "START ELEVATOR 15 SEC": {
     "Translation": "START ELEVATOR 15 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降器 15 SEC",
+      "TW": "升降器 15 SEC",
+      "US": "START ELEVATOR 15 SEC",
+      "JP": "スタートエレベーター 15 SEC",
+      "KR": "엘리베이터 15 SEC"
+    }
   },
   "ELEVATOR UP 14 SEC": {
     "Translation": "ELEVATOR UP 14 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ELEVATOR UP 14 SEC",
+      "JP": "エレベーターアップ 14 SEC",
+      "KR": "엘리베이터 Up 14 SEC"
+    }
   }
 }

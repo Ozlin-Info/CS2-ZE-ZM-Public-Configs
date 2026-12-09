@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_Illusory_World ": {
     "Translation": " ze_Illusory_World ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_Illusory_World",
+      "TW": "ze_Illusory_World",
+      "US": "ze_Illusory_World",
+      "JP": "ze_Illusory_World",
+      "KR": "ze_Illusory_World"
+    }
   },
   " Map by BlackRock. ": {
     "Translation": " Map by BlackRock. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：BlackRock.",
+      "TW": "地圖作者：BlackRock.",
+      "US": "Map by BlackRock.",
+      "JP": "マップ制作：BlackRock.",
+      "KR": "맵 제작: BlackRock."
+    }
   },
   " CS2 Port by @Seth. ": {
     "Translation": " CS2 Port by @Seth. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：@Seth.",
+      "TW": "CS2 移植：@Seth.",
+      "US": "CS2 port by @Seth.",
+      "JP": "CS2移植：@Seth.",
+      "KR": "CS2 포팅: @Seth."
+    }
   },
   "Zombie Speed Speed up zombie around you for 3 sec. 60 cd": {
     "Translation": "Zombie Speed Speed up zombie around you for 3 sec. 60 cd",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Speed Speed up zombie around you for 3 sec. 60 cd",
+      "JP": "",
+      "KR": "좀비 속도 속도 당신 주위에 좀비 3 초 60 CD"
+    }
   },
   "Human Fire Freeze zombie 9 sec. 50 cd.": {
     "Translation": "Human Fire Freeze zombie 9 sec. 50 cd.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Human Fire Freeze zombie 9 sec. 50 cd.",
+      "JP": "",
+      "KR": "인간 화재 냉동 좀비 9 초 50 CD."
+    }
   },
   "Open the hole in 40 seconds": {
     "Translation": "Open the hole in 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒内打开洞",
+      "TW": "40秒內開啟洞",
+      "US": "Open the hole in 40 seconds",
+      "JP": "40秒で穴を開ける",
+      "KR": "40초 만에 구멍을 열어라."
+    }
   },
   "Transfer AFK player in 10 seconds": {
     "Translation": "Transfer AFK player in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内转换 AFK 玩家",
+      "TW": "10秒內轉換 AFK 玩家",
+      "US": "Transfer AFK player in 10 seconds",
+      "JP": "",
+      "KR": "AFK 플레이어를 10초 만에 전송"
+    }
   },
   "Human Heal Heal 200 hp,speed up 3 sec and Immune infection 5 sec. 65 cd.": {
     "Translation": "Human Heal Heal 200 hp,speed up 3 sec and Immune infection 5 sec. 65 cd.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Human Heal Heal 200 hp,speed up 3 sec and Immune infection 5 sec. 65 cd.",
+      "JP": "",
+      "KR": "인간 치유 치유 200 hp,속도 3 초 및 면역 감염 5 초 65 cd."
+    }
   },
   "Zombie Snow Slow human around you for 3 sec. 30 cd": {
     "Translation": "Zombie Snow Slow human around you for 3 sec. 30 cd",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Snow Slow human around you for 3 sec. 30 cd",
+      "JP": "",
+      "KR": "좀비 스노우 천천히 당신 주위에 사람 3 초 30 CD"
+    }
   },
   "Zombie Speed -Speed up zombie around you for 3 sec. 60 cd": {
     "Translation": "Zombie Speed -Speed up zombie around you for 3 sec. 60 cd",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Speed -Speed up zombie around you for 3 sec. 60 cd",
+      "JP": "ゾンビスピード - あなたの周りのゾンビをスピードアップ 3 秒 60 CD",
+      "KR": "좀비 속도 - 3 초 동안 주위에 좀비를 가속화 60 CD"
+    }
   }
 }

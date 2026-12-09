@@ -1,220 +1,548 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
+  " level1 ": {
+    "Translation": " Level 1 ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
     }
   },
-  
-    " level1 ": {
-      "Translation": " Level 1 ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " level2 ": {
-      "Translation": " Level 2 ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " level3 ": {
-      "Translation": " Level 3 ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 10秒 ": {
-      "Translation": " 10 Seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 10秒后传送僵尸 ": {
-      "Translation": " Zombies teleport in 10 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 10秒后将会传送僵尸 ": {
-      "Translation": " Zombies will teleport in 10 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 10秒后打开门 ": {
-      "Translation": " Door opens in 10 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 10秒后门会关闭 ": {
-      "Translation": " Door closes in 10 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 15秒后会打开大门 ": {
-      "Translation": " Main gate opens in 15 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 15秒后僵尸传送 ": {
-      "Translation": " Zombies teleport in 15 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 20 Seconds": {
-      "Translation": " 20 Seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 20秒后僵尸传送 ": {
-      "Translation": " Zombies teleport in 20 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 20秒后打开门 ": {
-      "Translation": " Door opens in 20 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 20秒后開門 ": {
-      "Translation": " Door opens in 20 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 30秒后打开门 ": {
-      "Translation": " Door opens in 30 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 30秒后激活传送 ": {
-      "Translation": " Teleport activates in 30 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 40秒后门会打开 ": {
-      "Translation": " Door opens in 40 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 50秒后开门 ": {
-      "Translation": " Door opens in 50 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 5秒后僵尸传送 ": {
-      "Translation": " Zombies teleport in 5 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 5秒后光明会带我们离开 ": {
-      "Translation": " The light will take us away in 5 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 60秒后离开 ": {
-      "Translation": " Escape in 60 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 8秒后僵尸传送 ": {
-      "Translation": " Zombies teleport in 8 seconds ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 为什么 光会出现在这里? ": {
-      "Translation": " Why is the light here? ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 光明将会带我们离开 最后的防守 ": {
-      "Translation": " The light will take us away - Final defense ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 最后 15秒？ ": {
-      "Translation": " Final 15 seconds? ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 还有20秒 ": {
-      "Translation": " 20 seconds remaining ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    " 这是光..? ": {
-      "Translation": " Is this... light? ",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "10 Seconds": {
-      "Translation": "10 Seconds",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "15 Seconds": {
-      "Translation": "15 Seconds",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "20 Seconds": {
-      "Translation": "20 Seconds",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "35 Seconds": {
-      "Translation": "35 Seconds",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "40 Seconds": {
-      "Translation": "40 Seconds",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "END Defend": {
-      "Translation": "FINAL DEFENSE",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "也许两边都需要前往?": {
-      "Translation": "Maybe we need to go both ways?",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "关卡一已经完成": {
-      "Translation": "Level 1 completed",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "寻找光": {
-      "Translation": "Seek the light",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "寻找出路": {
-      "Translation": "Find the way out",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "朝着光": {
-      "Translation": "Toward the light",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "破碎": {
-      "Translation": "Broken",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "跟随光": {
-      "Translation": "Follow the light",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "Map by Kuro": {
-      "Translation": "Map by Kuro",
-      "M-Bool": true,
-      "Value": 0
-    },
-    "Thanks:Eternity": {
-      "Translation": "Thanks: Eternity",
-      "M-Bool": true,
-      "Value": 0
+  " level2 ": {
+    "Translation": " Level 2 ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 2 关",
+      "TW": "第 2 關",
+      "US": "Level 2",
+      "JP": "レベル 2",
+      "KR": "레벨 2"
+    }
+  },
+  " level3 ": {
+    "Translation": " Level 3 ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 3 关",
+      "TW": "第 3 關",
+      "US": "Level 3",
+      "JP": "レベル 3",
+      "KR": "레벨 3"
+    }
+  },
+  " 10秒 ": {
+    "Translation": " 10 Seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
+  },
+  " 10秒后传送僵尸 ": {
+    "Translation": " Zombies teleport in 10 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后传送僵尸",
+      "TW": "10秒後傳送殭屍",
+      "US": "Zombies teleport in 10 seconds",
+      "JP": "10秒でゾンビを送る。",
+      "KR": "10초 후에 좀비를 전달한다."
+    }
+  },
+  " 10秒后将会传送僵尸 ": {
+    "Translation": " Zombies will teleport in 10 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后将会传送僵尸",
+      "TW": "10秒後將會傳送殭屍",
+      "US": "Zombies will teleport in 10 seconds",
+      "JP": "10秒後にはゾンビが送られる。",
+      "KR": "10초 후에 좀비가 전달될 예정입니다."
+    }
+  },
+  " 10秒后打开门 ": {
+    "Translation": " Door opens in 10 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后打开门",
+      "TW": "10秒後開啟門",
+      "US": "Door opens in 10 seconds",
+      "JP": "10秒でドアを開ける。",
+      "KR": "10초 후에 문을 열다."
+    }
+  },
+  " 10秒后门会关闭 ": {
+    "Translation": " Door closes in 10 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后门会关闭",
+      "TW": "10秒後門會關閉",
+      "US": "Door closes in 10 seconds",
+      "JP": "10秒後にはドアが閉まります。",
+      "KR": "10초 후에 문이 닫혀있다."
+    }
+  },
+  " 15秒后会打开大门 ": {
+    "Translation": " Main gate opens in 15 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒后会打开大门",
+      "TW": "15秒後會開啟大門",
+      "US": "Main gate opens in 15 seconds",
+      "JP": "15秒でドアが開きます。",
+      "KR": "15초 후에 문이 열립니다."
+    }
+  },
+  " 15秒后僵尸传送 ": {
+    "Translation": " Zombies teleport in 15 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒后僵尸传送",
+      "TW": "15秒後殭屍傳送",
+      "US": "Zombies teleport in 15 seconds",
+      "JP": "15秒後、ゾンビが送られました。",
+      "KR": "15초 후에 좀비가 전달되었습니다."
+    }
+  },
+  " 20 Seconds": {
+    "Translation": " 20 Seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
+  },
+  " 20秒后僵尸传送 ": {
+    "Translation": " Zombies teleport in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后僵尸传送",
+      "TW": "20秒後殭屍傳送",
+      "US": "Zombies teleport in 20 seconds",
+      "JP": "20秒後、ゾンビが発射される。",
+      "KR": "20초 후에 좀비가 전달되었습니다."
+    }
+  },
+  " 20秒后打开门 ": {
+    "Translation": " Door opens in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后打开门",
+      "TW": "20秒後開啟門",
+      "US": "Door opens in 20 seconds",
+      "JP": "20秒でドアを開ける。",
+      "KR": "20초 후에 문을 열어보세요."
+    }
+  },
+  " 20秒后開門 ": {
+    "Translation": " Door opens in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后开门",
+      "TW": "20秒後開門",
+      "US": "Door opens in 20 seconds",
+      "JP": "20秒でオープン。",
+      "KR": "20초 후에 문이 열립니다."
+    }
+  },
+  " 30秒后打开门 ": {
+    "Translation": " Door opens in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后打开门",
+      "TW": "30秒後開啟門",
+      "US": "Door opens in 30 seconds",
+      "JP": "30秒でドアを開ける。",
+      "KR": "30초 후에 문을 열어보세요."
+    }
+  },
+  " 30秒后激活传送 ": {
+    "Translation": " Teleport activates in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后激活传送",
+      "TW": "30秒後啟用傳送",
+      "US": "Teleport activates in 30 seconds",
+      "JP": "30秒後、送信を起動します。",
+      "KR": "30초 후에 전송을 활성화합니다."
+    }
+  },
+  " 40秒后门会打开 ": {
+    "Translation": " Door opens in 40 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒后门会打开",
+      "TW": "40秒後門會開啟",
+      "US": "Door opens in 40 seconds",
+      "JP": "40秒後にはドアが開きます。",
+      "KR": "40초 뒤에 문이 열립니다."
+    }
+  },
+  " 50秒后开门 ": {
+    "Translation": " Door opens in 50 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒后开门",
+      "TW": "50秒後開門",
+      "US": "Door opens in 50 seconds",
+      "JP": "50秒で開きます。",
+      "KR": "50초 후에 문이 열립니다."
+    }
+  },
+  " 5秒后僵尸传送 ": {
+    "Translation": " Zombies teleport in 5 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后僵尸传送",
+      "TW": "5秒後殭屍傳送",
+      "US": "Zombies teleport in 5 seconds",
+      "JP": "5秒後、ゾンビが発送される。",
+      "KR": "5초 후에 좀비가 전달되었습니다."
+    }
+  },
+  " 5秒后光明会带我们离开 ": {
+    "Translation": " The light will take us away in 5 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后光明会带我们离开",
+      "TW": "5秒後光明會帶我們離開",
+      "US": "The light will take us away in 5 seconds",
+      "JP": "5秒後には光が私たちを連れて行きます。",
+      "KR": "5초 후에 빛이 우리를 떠날 것입니다."
+    }
+  },
+  " 60秒后离开 ": {
+    "Translation": " Escape in 60 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒后离开",
+      "TW": "60秒後離開",
+      "US": "Escape in 60 seconds",
+      "JP": "60秒で離れる。",
+      "KR": "60초 후에 떠난다."
+    }
+  },
+  " 8秒后僵尸传送 ": {
+    "Translation": " Zombies teleport in 8 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "8秒后僵尸传送",
+      "TW": "8秒後殭屍傳送",
+      "US": "Zombies teleport in 8 seconds",
+      "JP": "8秒後、ゾンビが送られました。",
+      "KR": "8초 후에 좀비가 전달되었습니다."
+    }
+  },
+  " 为什么 光会出现在这里? ": {
+    "Translation": " Why is the light here? ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为什么 光会出现在这里?",
+      "TW": "為什麼 光會出現在這裡?",
+      "US": "Why is the light here?",
+      "JP": "なぜ光がここに現れるのか。",
+      "KR": "왜 여기서 빛이 나타나고 있습니까?"
+    }
+  },
+  " 光明将会带我们离开 最后的防守 ": {
+    "Translation": " The light will take us away - Final defense ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明将会带我们离开 最后的防守",
+      "TW": "光明將會帶我們離開 最後的防守",
+      "US": "The light will take us away - Final defense",
+      "JP": "光は私たちを最後の防衛から引き離すでしょう。",
+      "KR": "빛이 우리를 떠날 것입니다 마지막 방어"
+    }
+  },
+  " 最后 15秒？ ": {
+    "Translation": " Final 15 seconds? ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后 15秒？",
+      "TW": "最後 15秒？",
+      "US": "Final 15 seconds?",
+      "JP": "最後の15秒?",
+      "KR": "마지막 15초?"
+    }
+  },
+  " 还有20秒 ": {
+    "Translation": " 20 seconds remaining ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有20秒",
+      "TW": "還有20秒",
+      "US": "20 seconds remaining",
+      "JP": "残り20秒。",
+      "KR": "20초 더 남았습니다."
+    }
+  },
+  " 这是光..? ": {
+    "Translation": " Is this... light? ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是光..?",
+      "TW": "這是光..?",
+      "US": "Is this... light?",
+      "JP": "これが光・・・?",
+      "KR": "이게 빛인가요?"
+    }
+  },
+  "10 Seconds": {
+    "Translation": "10 Seconds",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
+  },
+  "15 Seconds": {
+    "Translation": "15 Seconds",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
+  },
+  "20 Seconds": {
+    "Translation": "20 Seconds",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
+  },
+  "35 Seconds": {
+    "Translation": "35 Seconds",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒",
+      "TW": "35秒",
+      "US": "35s",
+      "JP": "35秒",
+      "KR": "35초"
+    }
+  },
+  "40 Seconds": {
+    "Translation": "40 Seconds",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
+  },
+  "END Defend": {
+    "Translation": "FINAL DEFENSE",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的防守",
+      "TW": "最後的防守",
+      "US": "FINAL DEFENSE",
+      "JP": "最終防衛",
+      "KR": "마지막 방어"
+    }
+  },
+  "也许两边都需要前往?": {
+    "Translation": "Maybe we need to go both ways?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许两边都需要前往?",
+      "TW": "也許兩邊都需要前往?",
+      "US": "Maybe we need to go both ways?",
+      "JP": "両側に旅行する必要があるのかもしれません。",
+      "KR": "어쩌면 두 측면 모두 가야 할 것일까?"
+    }
+  },
+  "关卡一已经完成": {
+    "Translation": "Level 1 completed",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡一已经完成",
+      "TW": "關卡一已經完成",
+      "US": "Level 1 completed",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "寻找光": {
+    "Translation": "Seek the light",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寻找光",
+      "TW": "尋找光",
+      "US": "Seek the light",
+      "JP": "光を探す",
+      "KR": "빛을 찾고"
+    }
+  },
+  "寻找出路": {
+    "Translation": "Find the way out",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寻找出路",
+      "TW": "尋找出路",
+      "US": "Find the way out",
+      "JP": "出る道を見つける。",
+      "KR": "출구를 찾기"
+    }
+  },
+  "朝着光": {
+    "Translation": "Toward the light",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "朝着光",
+      "TW": "朝著光",
+      "US": "Toward the light",
+      "JP": "光に向かって",
+      "KR": "빛을 향해"
+    }
+  },
+  "破碎": {
+    "Translation": "Broken",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破碎",
+      "TW": "破碎",
+      "US": "Broken",
+      "JP": "壊れた",
+      "KR": "깨진"
+    }
+  },
+  "跟随光": {
+    "Translation": "Follow the light",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随光",
+      "TW": "跟隨光",
+      "US": "Follow the light",
+      "JP": "光に従う。",
+      "KR": "빛을 따르라"
+    }
+  },
+  "Map by Kuro": {
+    "Translation": "Map by Kuro",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Kuro",
+      "TW": "地圖作者：Kuro",
+      "US": "Map by Kuro",
+      "JP": "マップ制作：Kuro",
+      "KR": "맵 제작: Kuro"
+    }
+  },
+  "Thanks:Eternity": {
+    "Translation": "Thanks: Eternity",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感恩:永恒",
+      "TW": "感恩:永恆",
+      "US": "Thanks: Eternity",
+      "JP": "感謝:永遠",
+      "KR": "고마워 : 영원함"
     }
   }
+}

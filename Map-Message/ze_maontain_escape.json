@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "普通模式": {
     "Translation": "普通模式",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "普通模式",
+      "TW": "普通模式",
+      "US": "The ordinary model.",
+      "JP": "普通のモデル",
+      "KR": "일반 모드"
+    }
   },
   "但...": {
     "Translation": "但...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但...",
+      "TW": "但...",
+      "US": "But...",
+      "JP": "しかし...",
+      "KR": "하지만..."
+    }
   },
   "无事发生": {
     "Translation": "无事发生",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无事发生",
+      "TW": "無事發生",
+      "US": "Nothing happened.",
+      "JP": "何も起こらない。",
+      "KR": "아무 일도 일어나지 않았다."
+    }
   },
   "但......": {
     "Translation": "但......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但......",
+      "TW": "但......",
+      "US": "But...",
+      "JP": "しかし...",
+      "KR": "하지만..."
+    }
   },
   "DIO在朝你扔压路机": {
     "Translation": "DIO在朝你扔压路机",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "DIO在朝你扔压路机",
+      "TW": "DIO在朝你扔壓路機",
+      "US": "God is throwing the road to you.",
+      "JP": "神はあなたに向かってマッサージを投げる。",
+      "KR": "하느님께서 당신에게 던져 주시는 길을 던져 주십니다."
+    }
   },
   "那是什么....": {
     "Translation": "那是什么....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那是什么....",
+      "TW": "那是什麼....",
+      "US": "What is that...",
+      "JP": "それは何...",
+      "KR": "그것이 무엇인가..."
+    }
   },
   "地图出现了大飞板": {
     "Translation": "地图出现了大飞板",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图出现了大飞板",
+      "TW": "地圖出現了大飛板",
+      "US": "The map appears a big board.",
+      "JP": "地図に大きな飛行板が現れました。",
+      "KR": "지도에 큰 플레이트가 나타났다."
+    }
   },
   "黑雾四起": {
     "Translation": "黑雾四起",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑雾四起",
+      "TW": "黑霧四起",
+      "US": "The dark clouds four.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "雾气消失": {
     "Translation": "雾气消失",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "雾气消失",
+      "TW": "霧氣消失",
+      "US": "The clouds disappear.",
+      "JP": "霧が消える。",
+      "KR": "구름이 사라진다."
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "雾气再起": {
     "Translation": "雾气再起",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "雾气再起",
+      "TW": "霧氣再起",
+      "US": "The cloud again.",
+      "JP": "霧が再び",
+      "KR": "다시 구름이 흐른다."
+    }
   }
 }

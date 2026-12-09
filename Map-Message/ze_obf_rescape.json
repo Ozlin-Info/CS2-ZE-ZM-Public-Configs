@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Welcome on Objective Fire Rescape": {
     "Translation": "Welcome on Objective Fire Rescape",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到客观火灾救援",
+      "TW": "歡迎來到客觀火災救援",
+      "US": "Welcome on Objective Fire Rescape",
+      "JP": "客観火災救出へようこそ",
+      "KR": "목표 화재 구조에 오신 것을 환영합니다."
+    }
   },
   "Map by Trazix & How Super Terrible": {
     "Translation": "Map by Trazix & How Super Terrible",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Trazix & How Super Terrible",
+      "TW": "地圖作者：Trazix & How Super Terrible",
+      "US": "Map by Trazix & How Super Terrible",
+      "JP": "マップ制作：Trazix & How Super Terrible",
+      "KR": "맵 제작: Trazix & How Super Terrible"
+    }
   },
   "CS2 Port by @Seth": {
     "Translation": "CS2 Port by @Seth",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：@Seth",
+      "TW": "CS2 移植：@Seth",
+      "US": "CS2 port by @Seth",
+      "JP": "CS2移植：@Seth",
+      "KR": "CS2 포팅: @Seth"
+    }
   },
   "CSGO Port & Update by Nino": {
     "Translation": "CSGO Port & Update by Nino",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CSGO Port & Update 由 Nino",
+      "TW": "CSGO Port & Update 由 Nino",
+      "US": "CSGO Port & Update by Nino",
+      "JP": "CSGO ポート&アップデート by Nino",
+      "KR": "CSGO 포트 & 업데이트 by 니노"
+    }
   },
   "Special thank for ClouNine & Trazix for Updated helps": {
     "Translation": "Special thank for ClouNine & Trazix for Updated helps",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 ClouNine & Trazix 更新帮助",
+      "TW": "特別感謝 ClouNine & Trazix 更新幫助",
+      "US": "Special thank for ClouNine & Trazix for Updated helps",
+      "JP": "ClouNine & Trazix に特別に感謝します 更新サポート",
+      "KR": "ClouNine & Trazix에 대한 특별한 감사 업데이트 도움말"
+    }
   },
   "Unkown Radio ... ...": {
     "Translation": "Unkown Radio ... ...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不知不觉的电台......",
+      "TW": "不知不覺的電臺......",
+      "US": "Unkown Radio ... ...",
+      "JP": "知らないラジオ...",
+      "KR": "알려지지 않은 라디오 ..."
+    }
   },
   "Unkown Radio The world is in chaos": {
     "Translation": "Unkown Radio The world is in chaos",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无人电 世界陷入混乱",
+      "TW": "無人電 世界陷入混亂",
+      "US": "Unkown Radio The world is in chaos",
+      "JP": "ラジオ 世界は混沌としている",
+      "KR": "널리 알려진 라디오 세계는 혼란에 빠져있다"
+    }
   },
   "Unkown Radio It's time to wake up, soldiers with a burning heart": {
     "Translation": "Unkown Radio It's time to wake up, soldiers with a burning heart",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无知的广播电台 是时候醒来,有燃烧的心脏的士兵",
+      "TW": "無知的廣播電臺 是時候醒來,有燃燒的心臟計程車兵",
+      "US": "Unkown Radio It's time to wake up, soldiers with a burning heart",
+      "JP": "Unkown ラジオ 目覚める時、燃える心を持つ兵士たち",
+      "KR": "Unkown 라디오 깨어날 때, 불타는 마음을 가진 군인"
+    }
   },
   "Unkown Radio Leave this place, Find me on the edge of the world": {
     "Translation": "Unkown Radio Leave this place, Find me on the edge of the world",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Unkown Radio 放下这个地方,在世界边缘找到我",
+      "TW": "Unkown Radio 放下這個地方,在世界邊緣找到我",
+      "US": "Unkown Radio Leave this place, Find me on the edge of the world",
+      "JP": "Unkown Radio この場所を離れ、世界の端に私を見つけてください",
+      "KR": "Unkown 라디오 이 장소를 떠나, 세계의 가장자리에 나를 찾으십시오"
+    }
   },
   "Good Luck !": {
     "Translation": "Good Luck !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运！",
+      "TW": "祝你好運！",
+      "US": "Good luck!",
+      "JP": "幸運を祈る！",
+      "KR": "행운을 빕니다!"
+    }
   },
   "Steam Off": {
     "Translation": "Steam Off",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Steam 关闭",
+      "TW": "Steam 關閉",
+      "US": "Steam Off",
+      "JP": "Steam オフ",
+      "KR": "스테임 오프"
+    }
   },
   "DOOR OPEN   20 ": {
     "Translation": "DOOR OPEN   20 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放20",
+      "TW": "門開放20",
+      "US": "DOOR OPEN   20",
+      "JP": "ドアオープン20",
+      "KR": "문 열기 20"
+    }
   },
   "DOOR OPEN   15 ": {
     "Translation": "DOOR OPEN   15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第15章 开门",
+      "TW": "第15章 開門",
+      "US": "DOOR OPEN   15",
+      "JP": "ドアオープン 15",
+      "KR": "열려 있는 문 15"
+    }
   },
   "DOOR OPEN   10 ": {
     "Translation": "DOOR OPEN   10 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10 门开放",
+      "TW": "10 門開放",
+      "US": "DOOR OPEN   10",
+      "JP": "ドアオープン10",
+      "KR": "문 열기 10"
+    }
   },
   "DOOR OPEN   05 ": {
     "Translation": "DOOR OPEN   05 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门 05",
+      "TW": "開門 05",
+      "US": "DOOR OPEN   05",
+      "JP": "ドアオープン 05",
+      "KR": ""
+    }
   }
 }

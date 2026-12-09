@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by (Marisa_Kirisame) ": {
     "Translation": " Map by (Marisa_Kirisame) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：(Marisa_Kirisame)",
+      "TW": "地圖作者：(Marisa_Kirisame)",
+      "US": "Map by (Marisa_Kirisame)",
+      "JP": "マップ制作：(Marisa_Kirisame)",
+      "KR": "맵 제작: (Marisa_Kirisame)"
+    }
   },
   " Special Thanks : Bantu Shino Nostar Henry ": {
     "Translation": " Special Thanks : Bantu Shino Nostar Henry ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "专辑中文名: Bantu Shino Nostar Henry",
+      "TW": "專輯中文名: Bantu Shino Nostar Henry",
+      "US": "Special Thanks : Bantu Shino Nostar Henry",
+      "JP": "特別感謝:バンタ・シノ・ノスター・ヘンリー",
+      "KR": "특수 감사 : Bantu Shino Nostar 헨리"
+    }
   },
   " The boat control room will open in 30 sec ": {
     "Translation": " The boat control room will open in 30 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船控制室将在30秒内开放",
+      "TW": "船控制室將在30秒內開放",
+      "US": "The boat control room will open in 30 sec",
+      "JP": "船のコントロールルームは30秒で開きます。",
+      "KR": "보트 컨트롤룸은 30초 안에 열립니다."
+    }
   },
   " The boat control room is opening ": {
     "Translation": " The boat control room is opening ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船控制室开放",
+      "TW": "船控制室開放",
+      "US": "The boat control room is opening",
+      "JP": "船のコントロールルームがオープン。",
+      "KR": "보트 컨트롤 룸이 열리고 있습니다."
+    }
   },
   "The boats leave in 30 sec": {
     "Translation": "The boats leave in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只在30秒内离开",
+      "TW": "船隻在30秒內離開",
+      "US": "The boats leave in 30 sec",
+      "JP": "船は30秒で出る。",
+      "KR": "30초 안에 배를 떠나다."
+    }
   },
   "The boats leave in 10 sec": {
     "Translation": "The boats leave in 10 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只在10秒内离开",
+      "TW": "船隻在10秒內離開",
+      "US": "The boats leave in 10 sec",
+      "JP": "船は10秒で出る。",
+      "KR": "10초 안에 배를 떠나다."
+    }
   },
   "The boats are leaving": {
     "Translation": "The boats are leaving",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只离开",
+      "TW": "船隻離開",
+      "US": "The boats are leaving",
+      "JP": "ボートは離れる。",
+      "KR": "배들이 떠나고 있다."
+    }
   },
   "Nuke incoming": {
     "Translation": "Nuke incoming",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚进来",
+      "TW": "諾基亞進來",
+      "US": "Nuke incoming",
+      "JP": "ヌーキが来る",
+      "KR": "NUKE 도착"
+    }
   }
 }

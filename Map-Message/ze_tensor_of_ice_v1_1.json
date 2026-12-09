@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_Tensor_of_Ice - ver.1.1.2 ": {
     "Translation": " ze_Tensor_of_Ice - ver.1.1.2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_Tensor_of_Ice - 参见1.1.2",
+      "TW": "ze_Tensor_of_Ice - 參見1.1.2",
+      "US": "ze_Tensor_of_Ice - ver.1.1.2",
+      "JP": "ze_Tensor_of_Ice - 参照1.1.2",
+      "KR": ""
+    }
   },
   " 30 ": {
     "Translation": " 30 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   " 5 ": {
     "Translation": " 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   " 35 ": {
     "Translation": " 35 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35",
+      "TW": "35",
+      "US": "35",
+      "JP": "35",
+      "KR": "35"
+    }
   },
   " ze_Tensor_of_Ice - ver.1.1.3b ": {
     "Translation": " ze_Tensor_of_Ice - ver.1.1.3b ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_Tensor_of_Ice - 参见1.1.3b",
+      "TW": "ze_Tensor_of_Ice - 參見1.1.3b",
+      "US": "ze_Tensor_of_Ice - ver.1.1.3b",
+      "JP": "ze_Tensor_of_Ice - 参照1.1.3b",
+      "KR": ""
+    }
   }
 }

@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map By HooKaSmoKa ": {
     "Translation": " Map By HooKaSmoKa ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：HooKaSmoKa",
+      "TW": "地圖作者：HooKaSmoKa",
+      "US": "Map by HooKaSmoKa",
+      "JP": "マップ制作：HooKaSmoKa",
+      "KR": "맵 제작: HooKaSmoKa"
+    }
   },
   " Survive for 40 seconds until teleport is active ": {
     "Translation": " Survive for 40 seconds until teleport is active ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Survive for 40 seconds until teleport is active",
+      "JP": "テレポートが活性化するまで40秒間生き延びる",
+      "KR": "텔레포트가 활성화 될 때까지 40초 동안 생존하십시오."
+    }
   },
   " Zombies teleporting in 10 seconds ": {
     "Translation": " Zombies teleporting in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " Door Opens in 40 Seconds ": {
     "Translation": " Door Opens in 40 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 40 秒后打开！",
+      "TW": "門將在 40 秒後開啟！",
+      "US": "Door opens in 40 seconds!",
+      "JP": "40秒後に扉が開く！",
+      "KR": "40초 후 문이 열립니다!"
+    }
   },
   " teleporting all players in 20 seconds ": {
     "Translation": " teleporting all players in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "teleporting all players in 20 seconds",
+      "JP": "20秒で全てのプレイヤーをテレポート",
+      "KR": "20초 만에 모든 플레이어를 텔레포트"
+    }
   },
   " Choose a frog to open the path! ": {
     "Translation": " Choose a frog to open the path! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "选择一个小鼠,开启路线!",
+      "TW": "選擇一個小鼠,開啟路線!",
+      "US": "Choose a frog to open the path!",
+      "JP": "道を開くためのクジラを選びましょう!",
+      "KR": "길을 열기 위해 곰팡이를 선택하십시오!"
+    }
   },
   " Door opens in 5 seconds ": {
     "Translation": " Door opens in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " Door closes in 15 seconds! ": {
     "Translation": " Door closes in 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在15秒内关闭!",
+      "TW": "門在15秒內關閉!",
+      "US": "Door closes in 15 seconds!",
+      "JP": "15秒でドアが閉まります!",
+      "KR": "15초 안에 문을 닫습니다!"
+    }
   }
 }

@@ -1,194 +1,483 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Airvulpes ": {
     "Translation": " Map by Airvulpes ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Airvulpes",
+      "TW": "地圖作者：Airvulpes",
+      "US": "Map by Airvulpes",
+      "JP": "マップ制作：Airvulpes",
+      "KR": "맵 제작: Airvulpes"
+    }
   },
   " css port by xen ": {
     "Translation": " css port by xen ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CSS 端口 由 XEN",
+      "TW": "CSS 埠 由 XEN",
+      "US": "css port by xen",
+      "JP": "CSS ポート によって XEN",
+      "KR": "CSS 포트 by XEN"
+    }
   },
   " csgo backport by koen ": {
     "Translation": " csgo backport by koen ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CSGO Backport 由 Koen",
+      "TW": "CSGO Backport 由 Koen",
+      "US": "csgo backport by koen",
+      "JP": "CSGO バックポート by koen",
+      "KR": "CSGO Backport 에 의해 KEN"
+    }
   },
   " cs2 port by Tenshi. ": {
     "Translation": " cs2 port by Tenshi. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：Tenshi.",
+      "TW": "CS2 移植：Tenshi.",
+      "US": "CS2 port by Tenshi.",
+      "JP": "CS2移植：Tenshi.",
+      "KR": "CS2 포팅: Tenshi."
+    }
   },
   " Stage - B ": {
     "Translation": " Stage - B ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 - B",
+      "TW": "階段 - B",
+      "US": "Stage - B",
+      "JP": "ステージ - B",
+      "KR": "단계 - B"
+    }
   },
   " Stage - C ": {
     "Translation": " Stage - C ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 - C",
+      "TW": "階段 - C",
+      "US": "Stage - C",
+      "JP": "ステージ - C",
+      "KR": "단계 - C"
+    }
   },
   " Stage - A ": {
     "Translation": " Stage - A ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 - A",
+      "TW": "階段 - A",
+      "US": "Stage - A",
+      "JP": "ステージ - A",
+      "KR": "단계 - A"
+    }
   },
   " Hold 40 seconds ": {
     "Translation": " Hold 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "Hold 40 seconds",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   " 30 seconds left ": {
     "Translation": " 30 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   " 20 seconds left ": {
     "Translation": " 20 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " 10 seconds left ": {
     "Translation": " 10 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " Hold 30 seconds ": {
     "Translation": " Hold 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " 10 ": {
     "Translation": " 10 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10",
+      "TW": "10",
+      "US": "10",
+      "JP": "10",
+      "KR": "10"
+    }
   },
   " 9 ": {
     "Translation": " 9 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "9",
+      "TW": "9",
+      "US": "9",
+      "JP": "9",
+      "KR": "9"
+    }
   },
   " 8 ": {
     "Translation": " 8 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "8",
+      "TW": "8",
+      "US": "8",
+      "JP": "8",
+      "KR": "8"
+    }
   },
   " 7 ": {
     "Translation": " 7 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "7",
+      "TW": "7",
+      "US": "7",
+      "JP": "7",
+      "KR": "7"
+    }
   },
   " 6 ": {
     "Translation": " 6 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "6",
+      "TW": "6",
+      "US": "6",
+      "JP": "6",
+      "KR": "6"
+    }
   },
   " 5 ": {
     "Translation": " 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   " 4 ": {
     "Translation": " 4 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   " 3 ": {
     "Translation": " 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   " 2 ": {
     "Translation": " 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   " Hold 20 seconds ": {
     "Translation": " Hold 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Hold 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   " Hold 10 seconds ": {
     "Translation": " Hold 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "Hold 10 seconds",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   " Hold 5 seconds ": {
     "Translation": " Hold 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 5 秒！",
+      "TW": "守住 5 秒！",
+      "US": "Hold 5 seconds",
+      "JP": "5秒間持ちこたえろ！",
+      "KR": "5초 동안 버텨!"
+    }
   },
   " 5 seconds left ": {
     "Translation": " 5 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " Hold 15 seconds ": {
     "Translation": " Hold 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Hold 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " 100 ": {
     "Translation": " 100 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "100",
+      "TW": "100",
+      "US": "100",
+      "JP": "100",
+      "KR": "100"
+    }
   },
   " 90 ": {
     "Translation": " 90 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "90",
+      "TW": "90",
+      "US": "90",
+      "JP": "90",
+      "KR": "90"
+    }
   },
   " 80 ": {
     "Translation": " 80 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "80",
+      "TW": "80",
+      "US": "80",
+      "JP": "80",
+      "KR": "80"
+    }
   },
   " 70 ": {
     "Translation": " 70 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "70",
+      "TW": "70",
+      "US": "70",
+      "JP": "70",
+      "KR": "70"
+    }
   },
   " 60 ": {
     "Translation": " 60 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60",
+      "TW": "60",
+      "US": "60",
+      "JP": "60",
+      "KR": "60"
+    }
   },
   " 50 ": {
     "Translation": " 50 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50",
+      "TW": "50",
+      "US": "50",
+      "JP": "50",
+      "KR": "50"
+    }
   },
   " 40 ": {
     "Translation": " 40 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40",
+      "TW": "40",
+      "US": "40",
+      "JP": "40",
+      "KR": "40"
+    }
   },
   " 30 ": {
     "Translation": " 30 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   " 20 ": {
     "Translation": " 20 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " Stage - D ": {
     "Translation": " Stage - D ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 - D",
+      "TW": "階段 - D",
+      "US": "Stage - D",
+      "JP": "ステージ - D",
+      "KR": "단계 - D"
+    }
   }
 }

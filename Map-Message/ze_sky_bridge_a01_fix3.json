@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_sky_bridge_a01_fix3 ": {
     "Translation": " ze_sky_bridge_a01_fix3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_sky_bridge_a01_fix3",
+      "TW": "ze_sky_bridge_a01_fix3",
+      "US": "ze_sky_bridge_a01_fix3",
+      "JP": "ze_sky_bridge_a01_fix3",
+      "KR": "ze_sky_bridge_a01_fix3"
+    }
   },
   " Map by kur4yam1 ": {
     "Translation": " Map by kur4yam1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：kur4yam1",
+      "TW": "地圖作者：kur4yam1",
+      "US": "Map by kur4yam1",
+      "JP": "マップ制作：kur4yam1",
+      "KR": "맵 제작: kur4yam1"
+    }
   },
   " Defend for 20 seconds ": {
     "Translation": " Defend for 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Defend for 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   " 10 seconds left ": {
     "Translation": " 10 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " Defend for 40 seconds ": {
     "Translation": " Defend for 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "Defend for 40 seconds",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   " zm teleport in 10 seconds ": {
     "Translation": " zm teleport in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zm teleport in 10 seconds",
+      "JP": "10秒でテレポート",
+      "KR": "10초만에 텔레포트"
+    }
   },
   " Defend for 30 seconds ": {
     "Translation": " Defend for 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Defend for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " Lift move in 10 seconds ": {
     "Translation": " Lift move in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降台将在 10 秒后移动！",
+      "TW": "升降臺將在 10 秒後移動！",
+      "US": "Lift moves in 10 seconds!",
+      "JP": "10秒後にリフトが動く！",
+      "KR": "10초 후 승강기가 움직입니다!"
+    }
   },
   " zm teleport in 5 seconds ": {
     "Translation": " zm teleport in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zm teleport in 5 seconds",
+      "JP": "5秒でテレポート",
+      "KR": "5초 만에 텔레포트"
+    }
   },
   " Press all buttons ": {
     "Translation": " Press all buttons ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下所有按钮",
+      "TW": "按下所有按鈕",
+      "US": "Press all buttons",
+      "JP": "すべてのボタンを押す",
+      "KR": "모든 버튼을 눌러"
+    }
   },
   " Button 3 Pressed ": {
     "Translation": " Button 3 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下按钮3",
+      "TW": "按下按鈕3",
+      "US": "Button 3 Pressed",
+      "JP": "ボタン3 押す",
+      "KR": "버튼 3 압축"
+    }
   },
   " Button 4 Pressed ": {
     "Translation": " Button 4 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下按钮4",
+      "TW": "按下按鈕4",
+      "US": "Button 4 Pressed",
+      "JP": "ボタン4 押す",
+      "KR": "버튼 4 압축"
+    }
   },
   " Button 2 Pressed ": {
     "Translation": " Button 2 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下按钮2",
+      "TW": "按下按鈕2",
+      "US": "Button 2 Pressed",
+      "JP": "ボタン2 押す",
+      "KR": "버튼 2 압축"
+    }
   },
   " Button 1 Pressed ": {
     "Translation": " Button 1 Pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下1按钮",
+      "TW": "按下1按鈕",
+      "US": "Button 1 Pressed",
+      "JP": "ボタン1 押す",
+      "KR": "버튼 1 눌러"
+    }
   },
   " All button pressed ": {
     "Translation": " All button pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下所有按钮",
+      "TW": "按下所有按鈕",
+      "US": "All button pressed",
+      "JP": "すべてのボタンを押す",
+      "KR": "모든 버튼을 눌러"
+    }
   },
   " Defend for 10 seconds ": {
     "Translation": " Defend for 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "Defend for 10 seconds",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   " Shoot the cube or Cross the bridge! ": {
     "Translation": " Shoot the cube or Cross the bridge! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开枪或穿越桥梁!",
+      "TW": "開槍或穿越橋樑!",
+      "US": "Shoot the cube or Cross the bridge!",
+      "JP": "キューブを撃つか、橋を渡るか。",
+      "KR": "큐브를 쏘거나 다리를 건너라!"
+    }
   },
   " Laser coming! ": {
     "Translation": " Laser coming! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光来了!",
+      "TW": "鐳射來了!",
+      "US": "Laser coming!",
+      "JP": "レーザーが来る!",
+      "KR": "레이저가 다가오고 있습니다!"
+    }
   }
 }

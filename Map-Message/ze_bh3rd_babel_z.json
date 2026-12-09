@@ -1,259 +1,652 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "我们已经进入了琪亚娜的记忆中": {
     "Translation": "We have entered Kiana's memory.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们已经进入了琪亚娜的记忆中",
+      "TW": "我們已經進入了琪亞娜的記憶中",
+      "US": "We have entered Kiana's memory.",
+      "JP": "キアナの思い出に入りました。",
+      "KR": "우리는 이미 키아나의 기억에 들어갔다."
+    }
   },
   "环境数据匹配中.....": {
     "Translation": "Matching environmental data.....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "环境数据匹配中.....",
+      "TW": "環境資料匹配中.....",
+      "US": "Matching environmental data.....",
+      "JP": "環境データが合致して・・・",
+      "KR": "환경 데이터에 해당하는 ..."
+    }
   },
   "环境数据匹配完成": {
     "Translation": "Environmental data matching completed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "环境数据匹配完成",
+      "TW": "環境資料匹配完成",
+      "US": "Environmental data matching completed.",
+      "JP": "環境データの調整が完了",
+      "KR": "환경 데이터가 완성되었습니다."
+    }
   },
   "匹配结果:巴比伦实验室!!!!!": {
     "Translation": "Match result: Babylon Laboratory!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "匹配结果:巴比伦实验室!!!!!",
+      "TW": "匹配結果:巴比倫實驗室!!!!!",
+      "US": "Match result: Babylon Laboratory!!!!!",
+      "JP": "バビロン実験室(Babylon Laboratory)!!",
+      "KR": "결과와 일치 : 바빌론 실험실!!!"
+    }
   },
   "该死,琪亚娜怎么会有巴比伦实验室的记忆?": {
     "Translation": "Damn it, how does Kiana have memories of the Babylon Laboratory?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死,琪亚娜怎么会有巴比伦实验室的记忆?",
+      "TW": "該死,琪亞娜怎麼會有巴比倫實驗室的記憶?",
+      "US": "Damn it, how does Kiana have memories of the Babylon Laboratory?",
+      "JP": "バビロン・ラボの記憶はどうやって、キアナに残るのか?",
+      "KR": "미친 짓으로, 키아나는 어떻게 바빌론 실험실의 기억을 얻을 수 있습니까?"
+    }
   },
   "检测到大量死士出没!": {
     "Translation": "Detected a large number of undead approaching!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到大量死士出没!",
+      "TW": "檢測到大量死士出沒!",
+      "US": "Detected a large number of undead approaching!",
+      "JP": "死者数が多かった!",
+      "KR": "많은 사망자들을 발견했습니다!"
+    }
   },
   "准备迎战坚守到舱门关闭!": {
     "Translation": "Prepare for battle; hold until the hatch closes!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备迎战坚守到舱门关闭!",
+      "TW": "準備迎戰堅守到艙門關閉!",
+      "US": "Prepare for battle; hold until the hatch closes!",
+      "JP": "戦闘の準備が整って、キャビンのドアが閉まるまで!",
+      "KR": "전투에 대비할 준비가 닫혀있을 때까지 견디기!"
+    }
   },
   "舱门已成功关闭!": {
     "Translation": "The hatch has been successfully closed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "舱门已成功关闭!",
+      "TW": "艙門已成功關閉!",
+      "US": "The hatch has been successfully closed!",
+      "JP": "キャビンのドアは成功した!",
+      "KR": "객실 문이 성공적으로 닫혔습니다!"
+    }
   },
   "检测到大量死士从后方接近中......": {
     "Translation": "Detected a large number of undead approaching from behind......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到大量死士从后方接近中......",
+      "TW": "檢測到大量死士從後方接近中......",
+      "US": "Detected a large number of undead approaching from behind......",
+      "JP": "後ろから死者数が多くなり、",
+      "KR": "뒷면에서 죽은 사람들의 숫자가 많이 발견되었는데..."
+    }
   },
   "该死!这些死士到底是从哪里来的?": {
     "Translation": "Damn it! Where are these undead coming from?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死!这些死士到底是从哪里来的?",
+      "TW": "該死!這些死士到底是從哪裡來的?",
+      "US": "Damn it! Where are these undead coming from?",
+      "JP": "死者はどこから来たのか?",
+      "KR": "이 죽은 자들은 어디서 왔는가?"
+    }
   },
   "是第二律者,她正向我们这边传送死士!": {
     "Translation": "It's the Second Herrscher; she is sending undead our way!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是第二律者,她正向我们这边传送死士!",
+      "TW": "是第二律者,她正向我們這邊傳送死士!",
+      "US": "It's the Second Herrscher; she is sending undead our way!",
+      "JP": "二番目の弁護士で、彼女は私たちに死者を送り込んでいます!",
+      "KR": "두 번째 변호사, 그녀는 우리에게 죽은 사람을 전달하고있다!"
+    }
   },
   "往上跑,快快快!": {
     "Translation": "Run up, hurry hurry hurry!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "往上跑,快快快!",
+      "TW": "往上跑,快快快!",
+      "US": "Run up, hurry hurry hurry!",
+      "JP": "走り上げて、早く!",
+      "KR": "위로 달려가서 빨리!"
+    }
   },
   "该死,上面也有死士出现!": {
     "Translation": "Damn it, there are undead appearing above too!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死,上面也有死士出现!",
+      "TW": "該死,上面也有死士出現!",
+      "US": "Damn it, there are undead appearing above too!",
+      "JP": "やっぱり、死者も登場!",
+      "KR": "그 위에 죽은 자들도 나타났다!"
+    }
   },
   "快到桥上!": {
     "Translation": "Quick, to the bridge!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快到桥上!",
+      "TW": "快到橋上!",
+      "US": "Quick, to the bridge!",
+      "JP": "橋に近づく!",
+      "KR": "곧 다리로 가자!"
+    }
   },
   "趁下一波攻击到来前,赶紧离开这里": {
     "Translation": "Hurry and leave before the next wave of attacks comes!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "趁下一波攻击到来前,赶紧离开这里",
+      "TW": "趁下一波攻擊到來前,趕緊離開這裡",
+      "US": "Hurry and leave before the next wave of attacks comes!",
+      "JP": "次回の攻撃が来る前に、すぐにここを去ってください。",
+      "KR": "다음 공격이 오기 전에, 여기서 서둘러 떠나십시오."
+    }
   },
   "门被锁住了,我们没有磁卡需要时间破解!": {
     "Translation": "The door is locked, we don't have the key card; we need time to hack it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门被锁住了,我们没有磁卡需要时间破解!",
+      "TW": "門被鎖住了,我們沒有磁卡需要時間破解!",
+      "US": "The door is locked, we don't have the key card; we need time to hack it!",
+      "JP": "ドアが閉じられており、磁気カードがなく、解体するのに時間がかかります!",
+      "KR": "문은 잠겨 있고, 우리는 마그네틱 카드가 없어서 붕괴 할 시간이 필요합니다!"
+    }
   },
   "闸门破解完成!": {
     "Translation": "The gate has been hacked successfully!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "闸门破解完成!",
+      "TW": "閘門破解完成!",
+      "US": "The gate has been hacked successfully!",
+      "JP": "ドアの破壊が完了!",
+      "KR": "문이 찢어지면 완료되었습니다!"
+    }
   },
   "这么高的崩坏能浓度是怎么回事!": {
     "Translation": "What is with this high concentration of Herrscher energy!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这么高的崩坏能浓度是怎么回事!",
+      "TW": "這麼高的崩壞能濃度是怎麼回事!",
+      "US": "What is with this high concentration of Herrscher energy!",
+      "JP": "こんなに高濃度の崩壊がどうなっているのか。",
+      "KR": "이렇게 높은 붕괴의 집중력이 무슨 일이 일어나고 있는가!"
+    }
   },
   "快启动安全系统降低崩坏能浓度不然我们无法继续前进!": {
     "Translation": "Quick, activate the safety system to lower the Herrscher energy concentration, or we can't proceed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快启动安全系统降低崩坏能浓度不然我们无法继续前进!",
+      "TW": "快啟動安全系統降低崩壞能濃度不然我們無法繼續前進!",
+      "US": "Quick, activate the safety system to lower the Herrscher energy concentration, or we can't proceed!",
+      "JP": "早速スタート セキュリティ システム 崩壊の濃度を減らす もしくは我々は進むことができない!",
+      "KR": "빠른 시작 보안 시스템 파괴 능력 농도를 줄이거나 우리는 앞으로 나아갈 수 없습니다!"
+    }
   },
   "系统启动中.......崩坏能浓度正在下降......": {
     "Translation": "System starting....... Herrscher energy concentration is decreasing......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "系统启动中.......崩坏能浓度正在下降......",
+      "TW": "系統啟動中.......崩壞能濃度正在下降......",
+      "US": "System starting....... Herrscher energy concentration is decreasing......",
+      "JP": "システムが起動している・・・崩壊能力の濃度が下がっている...",
+      "KR": "시스템 시작 중에 ... 붕괴 능력 농도가 떨어지고 있습니다 ..."
+    }
   },
   "崩坏能浓度已降低至安全水平!": {
     "Translation": "Herrscher energy concentration has been reduced to safe levels!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "崩坏能浓度已降低至安全水平!",
+      "TW": "崩壞能濃度已降低至安全水平!",
+      "US": "Herrscher energy concentration has been reduced to safe levels!",
+      "JP": "崩壊能力の濃度が安全レベルに下がった!",
+      "KR": "붕괴 능력의 농도는 안전 수준으로 떨어졌습니다!"
+    }
   },
   "ok!现在我们去把那个该死的崩坏炉关掉否者第二律者会更加强大": {
     "Translation": "Ok! Now let's go shut down that damn Herrscher reactor, or the Second Herrscher will become even more powerful!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ok!现在我们去把那个该死的崩坏炉关掉否者第二律者会更加强大",
+      "TW": "ok!現在我們去把那個該死的崩壞爐關掉否者第二律者會更加強大",
+      "US": "Ok! Now let's go shut down that damn Herrscher reactor, or the Second Herrscher will become even more powerful!",
+      "JP": "さて、今、あの邪悪な崩壊炉を消すと、二番目の裁判官はもっと強くなるだろう。",
+      "KR": "이제 우리는 그 거짓 붕괴 오븐을 꺼내고, 두 번째 변호사가 더 강해질 것입니다."
+    }
   },
   "崩坏炉关闭程序启动中!": {
     "Translation": "Herrscher reactor shutdown procedure is starting!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "崩坏炉关闭程序启动中!",
+      "TW": "崩壞爐關閉程式啟動中!",
+      "US": "Herrscher reactor shutdown procedure is starting!",
+      "JP": "崩壊炉閉鎖プログラムがスタート!",
+      "KR": "붕괴 오븐 닫기 프로그램이 시작됩니다!"
+    }
   },
   "守住这里,直到崩坏炉彻底关闭!": {
     "Translation": "Hold this position until the Herrscher reactor is completely shut down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里,直到崩坏炉彻底关闭!",
+      "TW": "守住這裡,直到崩壞爐徹底關閉!",
+      "US": "Hold this position until the Herrscher reactor is completely shut down!",
+      "JP": "ここを守って、崩壊炉が完全に閉じるまで!",
+      "KR": "붕괴 오븐이 완전히 닫을 때까지 여기에 머무르십시오!"
+    }
   },
   "崩坏炉已关闭": {
     "Translation": "The Herrscher reactor has been shut down.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "崩坏炉已关闭",
+      "TW": "崩壞爐已關閉",
+      "US": "The Herrscher reactor has been shut down.",
+      "JP": "崩壊炉は閉鎖。",
+      "KR": "붕괴 기어가 닫혀있다."
+    }
   },
   "检测到虚数空间波动大量死士接近中!": {
     "Translation": "Detected fluctuations in the imaginary space; a large number of undead are approaching!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到虚数空间波动大量死士接近中!",
+      "TW": "檢測到虛數空間波動大量死士接近中!",
+      "US": "Detected fluctuations in the imaginary space; a large number of undead are approaching!",
+      "JP": "虚数空間の波動を検出し、大量の死者が近づいている!",
+      "KR": "숫자 공간의 흐름을 감지하고 많은 죽은 사람들이 가까이 다가오고 있습니다!"
+    }
   },
   "已呼叫电梯！等待40秒": {
     "Translation": "Elevator called! Waiting 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已呼叫电梯！等待40秒",
+      "TW": "已呼叫電梯！等待40秒",
+      "US": "Elevator called! Waiting 40 seconds.",
+      "JP": "エレベーターを呼び出した!40秒待つ",
+      "KR": "엘리베이터가 전화를 받았습니다! 40초 기다리십시오."
+    }
   },
   "去控制中心调查一下是怎么回事!": {
     "Translation": "Go to the control center and investigate what's going on!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去控制中心调查一下是怎么回事!",
+      "TW": "去控制中心調查一下是怎麼回事!",
+      "US": "Go to the control center and investigate what's going on!",
+      "JP": "コントロールセンターに行って、何が起きているかを調べる。",
+      "KR": "컨트롤 센터에 가서 무슨 일이 일어나고 있는지 확인하십시오!"
+    }
   },
   "守住!等待电梯到来!": {
     "Translation": "Hold the position! Wait for the elevator to arrive!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住!等待电梯到来!",
+      "TW": "守住!等待電梯到來!",
+      "US": "Hold the position! Wait for the elevator to arrive!",
+      "JP": "エレベーターが来るのを待つ!",
+      "KR": "엘리베이터가 오기를 기다리세요!"
+    }
   },
   "里面就是控制中心了坚持到闸门破解完成!": {
     "Translation": "Inside is the control center; hold on until the gate is hacked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "里面就是控制中心了坚持到闸门破解完成!",
+      "TW": "裡面就是控制中心了堅持到閘門破解完成!",
+      "US": "Inside is the control center; hold on until the gate is hacked!",
+      "JP": "内側はコントロールセンターで、ドアが破壊されるまで続く!",
+      "KR": "내부는 컨트롤 센터가 문을 파괴 할 때까지 굳게 서있다!"
+    }
   },
   "快利用控制台关闭闸门": {
     "Translation": "Quick, use the console to close the gate!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快利用控制台关闭闸门",
+      "TW": "快利用控制檯關閉閘門",
+      "US": "Quick, use the console to close the gate!",
+      "JP": "コントロールを使ってドアを閉じる。",
+      "KR": "컨트롤러를 사용하여 문을 닫습니다."
+    }
   },
   "闸门已关闭数据传输中......": {
     "Translation": "The gate is closed; data transmission in progress......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "闸门已关闭数据传输中......",
+      "TW": "閘門已關閉資料傳輸中......",
+      "US": "The gate is closed; data transmission in progress......",
+      "JP": "ドアはデータ転送に閉じられています。",
+      "KR": "문은 데이터 전송 중에 닫혀 있습니다 ..."
+    }
   },
   "该死!她发现我们了": {
     "Translation": "Damn it! She has discovered us.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死!她发现我们了",
+      "TW": "該死!她發現我們了",
+      "US": "Damn it! She has discovered us.",
+      "JP": "かわいそう! 彼女は私たちを見つけました。",
+      "KR": "그녀는 우리를 발견했습니다!"
+    }
   },
   "守住,等待数据传输完成": {
     "Translation": "Hold the position, wait for the data transmission to complete.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住,等待数据传输完成",
+      "TW": "守住,等待資料傳輸完成",
+      "US": "Hold the position, wait for the data transmission to complete.",
+      "JP": "保存して、データ転送が完了するのを待つ。",
+      "KR": "지키고, 데이터 전송이 완료되기를 기다립니다."
+    }
   },
   "数据传输已完成!": {
     "Translation": "Data transmission completed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "数据传输已完成!",
+      "TW": "資料傳輸已完成!",
+      "US": "Data transmission completed!",
+      "JP": "データ転送が完了!",
+      "KR": "데이터 전송이 완료되었습니다!"
+    }
   },
   "守住这里!等待电梯到来": {
     "Translation": "Hold this position! Wait for the elevator to arrive.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里!等待电梯到来",
+      "TW": "守住這裡!等待電梯到來",
+      "US": "Hold this position! Wait for the elevator to arrive.",
+      "JP": "エレベーターが来るのを待つ!",
+      "KR": "엘리베이터가 오기를 기다리세요!"
+    }
   },
   "快撤!快撤!赶紧进电梯!": {
     "Translation": "Quick retreat! Quick retreat! Get into the elevator!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快撤!快撤!赶紧进电梯!",
+      "TW": "快撤!快撤!趕緊進電梯!",
+      "US": "Quick retreat! Quick retreat! Get into the elevator!",
+      "JP": "エレベーターへ! エレベーターへ!",
+      "KR": "엘리베이터로 가라! 엘리베이터로 가라!"
+    }
   },
   "上面被不知名的力量封锁了,正在尝试破解": {
     "Translation": "The upper area is sealed by an unknown force; attempting to hack it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上面被不知名的力量封锁了,正在尝试破解",
+      "TW": "上面被不知名的力量封鎖了,正在嘗試破解",
+      "US": "The upper area is sealed by an unknown force; attempting to hack it.",
+      "JP": "上は未知の勢力によって封鎖され、破壊しようとしている。",
+      "KR": "그 위에 알려지지 않은 힘에 의해 차단되고, 파괴하려고 노력하고있다."
+    }
   },
   "封锁已解除！": {
     "Translation": "The seal has been lifted!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封锁已解除！",
+      "TW": "封鎖已解除！",
+      "US": "The seal has been lifted!",
+      "JP": "封鎖が解除されました!",
+      "KR": "막대기가 해제되었습니다!"
+    }
   },
   "是琪亚娜!": {
     "Translation": "It's Kiana!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是琪亚娜!",
+      "TW": "是琪亞娜!",
+      "US": "It's Kiana!",
+      "JP": "キアナです!",
+      "KR": "그것은 케이나입니다!"
+    }
   },
   "她的情况不对劲！": {
     "Translation": "Her condition is not right!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "她的情况不对劲！",
+      "TW": "她的情況不對勁！",
+      "US": "Her condition is not right!",
+      "JP": "彼女の状況は悪くない!",
+      "KR": "그녀의 상황은 괜찮지 않다!"
+    }
   },
   "她向我们发动攻击了！ ": {
     "Translation": "She is attacking us!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "她向我们发动攻击了！",
+      "TW": "她向我們發動攻擊了！",
+      "US": "She is attacking us!",
+      "JP": "彼女は私たちを攻撃しました!",
+      "KR": "그녀는 우리를 공격했다!"
+    }
   },
   "快还击她是第二律者！": {
     "Translation": "Quick, strike back! She is the Second Herrscher!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快还击她是第二律者！",
+      "TW": "快還擊她是第二律者！",
+      "US": "Quick, strike back! She is the Second Herrscher!",
+      "JP": "二番目の弁護士に打つ!",
+      "KR": "두 번째 변호사가 되기 위해서, 두 번째 변호사가 되기 위해서!"
+    }
   },
   "封锁已解除！ ": {
     "Translation": "The lockdown has been lifted!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封锁已解除！",
+      "TW": "封鎖已解除！",
+      "US": "The lockdown has been lifted!",
+      "JP": "封鎖が解除されました!",
+      "KR": "막대기가 해제되었습니다!"
+    }
   },
   "我们击败她了": {
     "Translation": "We defeated her.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们击败她了",
+      "TW": "我們擊敗她了",
+      "US": "We defeated her.",
+      "JP": "私たちは彼女を打ち負かした。",
+      "KR": "우리는 그녀를 이겼다."
+    }
   },
   "现在,守住这里!": {
     "Translation": "Now, hold this position!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在,守住这里!",
+      "TW": "現在,守住這裡!",
+      "US": "Now, hold this position!",
+      "JP": "今、ここを守ってください!",
+      "KR": "이제 여기서 지켜라!"
+    }
   },
   "返回请求已应答！": {
     "Translation": "Return request has been acknowledged!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "返回请求已应答！",
+      "TW": "返回請求已應答！",
+      "US": "Return request has been acknowledged!",
+      "JP": "返却の要請が回答されました!",
+      "KR": "반환 요청이 응답되었습니다!"
+    }
   },
   "赶紧上飞机！": {
     "Translation": "Hurry, get on the plane!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "赶紧上飞机！",
+      "TW": "趕緊上飛機！",
+      "US": "Hurry, get on the plane!",
+      "JP": "飛行機に急いで!",
+      "KR": "비행기에 빠져 가라!"
+    }
   },
   "我们成功活下来了": {
     "Translation": "We survived successfully.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们成功活下来了",
+      "TW": "我們成功活下來了",
+      "US": "We survived successfully.",
+      "JP": "成功して生き残った。",
+      "KR": "우리는 성공적으로 살아남았다."
+    }
   },
   "现在,我们得让亲爱的主教大人好好解释一下这是怎么回事  ": {
     "Translation": "Now, we need our dear Bishop to explain what happened.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在,我们得让亲爱的主教大人好好解释一下这是怎么回事",
+      "TW": "現在,我們得讓親愛的主教大人好好解釋一下這是怎麼回事",
+      "US": "Now, we need our dear Bishop to explain what happened.",
+      "JP": "今、私たちは、親愛なる主教の長老に、それが何であるかを説明しなければなりません。",
+      "KR": "이제 우리는 사랑하는 주교인들에게 이것이 무엇인지 잘 설명해 주어야 합니다."
+    }
   }
 }

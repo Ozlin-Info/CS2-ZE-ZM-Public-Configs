@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " stage set to [Ring] ": {
     "Translation": " stage set to [Ring] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: [Ring]",
+      "TW": "此分類上一篇: [Ring]",
+      "US": "stage set to [Ring]",
+      "JP": "ステージを設定する [リング]",
+      "KR": ""
+    }
   },
   " Map creat by lopb,Port by linyan ": {
     "Translation": " Map creat by lopb,Port by linyan ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图片来源:Lopb,Port by linyan",
+      "TW": "圖片來源:Lopb,Port by linyan",
+      "US": "Map creat by lopb,Port by linyan",
+      "JP": "地図 によって作成された lopb,Port by linyan",
+      "KR": "지도에 의해 만들어진 lopb,Port by linyan"
+    }
   },
   " Map is currently being tested ": {
     "Translation": " Map is currently being tested ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前正在测试地图。",
+      "TW": "目前正在測試地圖。",
+      "US": "Map is currently being tested",
+      "JP": "地図は現在テスト中です。",
+      "KR": "현재 지도가 테스트되고 있습니다."
+    }
   },
   " Maybe one day, shadow will be really defeated ": {
     "Translation": " Maybe one day, shadow will be really defeated ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许有一天,阴影会真正被打败。",
+      "TW": "也許有一天,陰影會真正被打敗。",
+      "US": "Maybe one day, shadow will be really defeated",
+      "JP": "ある日、影が本当に打ち負かされるかもしれない。",
+      "KR": "어쩌면 언젠가 그림자가 진정으로 패배할지도 모른다."
+    }
   },
   " stage set to [Core] ": {
     "Translation": " stage set to [Core] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: [Core]",
+      "TW": "此分類上一篇: [Core]",
+      "US": "stage set to [Core]",
+      "JP": "ステージを設定する [Core]",
+      "KR": "[중고] [중고] [중고] [중고] [중고] [중고]"
+    }
   },
   " Shadow ruled the world a long time ago ": {
     "Translation": " Shadow ruled the world a long time ago ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "影子统治了世界很久以前",
+      "TW": "影子統治了世界很久以前",
+      "US": "Shadow ruled the world a long time ago",
+      "JP": "久しぶりに世界を支配した影。",
+      "KR": "그림자는 오래 전에 세상을 지배했습니다."
+    }
   },
   " 20 seconds left ": {
     "Translation": " 20 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " Camouflage weakens shadow ": {
     "Translation": " Camouflage weakens shadow ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑暗削弱阴影",
+      "TW": "黑暗削弱陰影",
+      "US": "Camouflage weakens shadow",
+      "JP": "カムフラージュは影を弱める",
+      "KR": "카모플레이가 그림자를 약화시킨다."
+    }
   },
   " People only respect the light ": {
     "Translation": " People only respect the light ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人只尊重光",
+      "TW": "人只尊重光",
+      "US": "People only respect the light",
+      "JP": "人々は光だけを尊重する。",
+      "KR": "사람들은 단지 빛을 존중한다."
+    }
   },
   " Light has been gone for a long time ": {
     "Translation": " Light has been gone for a long time ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光已经过去了很久了。",
+      "TW": "光已經過去了很久了。",
+      "US": "Light has been gone for a long time",
+      "JP": "光は長い間消えてきた。",
+      "KR": "빛은 오랫동안 사라졌습니다."
+    }
   },
   " Shadow disguises light ": {
     "Translation": " Shadow disguises light ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "影子描绘光",
+      "TW": "影子描繪光",
+      "US": "Shadow disguises light",
+      "JP": "影は光を描く",
+      "KR": "그림자는 빛을 묘사한다"
+    }
   },
   " A zombie get Gravity ": {
     "Translation": " A zombie get Gravity ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸得到重力",
+      "TW": "一個殭屍得到重力",
+      "US": "A zombie get Gravity",
+      "JP": "ゾンビは重力を得る",
+      "KR": "좀비가 중력을 얻는다."
+    }
   },
   " A zombie get Freeze ": {
     "Translation": " A zombie get Freeze ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸被冻结",
+      "TW": "一個殭屍被凍結",
+      "US": "A zombie get Freeze",
+      "JP": "ゾンビが冷凍する",
+      "KR": "좀비가 얼어붙어"
+    }
   }
 }

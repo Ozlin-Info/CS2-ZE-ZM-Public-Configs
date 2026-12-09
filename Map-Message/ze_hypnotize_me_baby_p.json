@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " WELCOME TO : HYPNOTIZE ME BABY ": {
     "Translation": " WELCOME TO : HYPNOTIZE ME BABY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到:Hypnotize me baby",
+      "TW": "歡迎來到:Hypnotize me baby",
+      "US": "WELCOME TO : HYPNOTIZE ME BABY",
+      "JP": "こんにちは! こんにちは! こんにちは! こんにちは!",
+      "KR": "안녕하세요 : 하이프노티즈 나 아기"
+    }
   },
   " MAP CREATED BY : NARAKA ": {
     "Translation": " MAP CREATED BY : NARAKA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：NARAKA",
+      "TW": "地圖作者：NARAKA",
+      "US": "Map by NARAKA",
+      "JP": "マップ制作：NARAKA",
+      "KR": "맵 제작: NARAKA"
+    }
   },
   " TELEPORT IN 10 SECONDS ": {
     "Translation": " TELEPORT IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10 秒后传送！",
+      "TW": "10 秒後傳送！",
+      "US": "Teleport in 10 seconds!",
+      "JP": "10秒後に転送される！",
+      "KR": "10초 후 순간이동합니다!"
+    }
   }
 }

@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Avoid black ": {
     "Translation": " Avoid black ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "避免黑色",
+      "TW": "避免黑色",
+      "US": "Avoid black",
+      "JP": "ブラックを避ける",
+      "KR": "검은색을 피하라"
+    }
   },
   "Wall will break in 15sec": {
     "Translation": "Wall will break in 15sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内将墙破裂",
+      "TW": "15秒內將牆破裂",
+      "US": "Wall will break in 15sec",
+      "JP": "15秒で壁が壊れる。",
+      "KR": "벽이 15초 안에 붕괴될 것이다."
+    }
   },
   "StageWhite": {
     "Translation": "StageWhite",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白色",
+      "TW": "白色",
+      "US": "StageWhite",
+      "JP": "ステージホワイト",
+      "KR": "단계 흰색"
+    }
   },
   "Port by Creal ": {
     "Translation": "Port by Creal ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：Creal",
+      "TW": "移植者：Creal",
+      "US": "Port by Creal",
+      "JP": "移植：Creal",
+      "KR": "포팅: Creal"
+    }
   },
   " MAP by NK ": {
     "Translation": " MAP by NK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：NK",
+      "TW": "地圖作者：NK",
+      "US": "Map by NK",
+      "JP": "マップ制作：NK",
+      "KR": "맵 제작: NK"
+    }
   },
   "-- Avoid black --": {
     "Translation": "-- Avoid black --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "避免黑色 -",
+      "TW": "避免黑色 -",
+      "US": "-- Avoid black --",
+      "JP": "ブラックを避け、",
+      "KR": "- 검은 색을 피하십시오 -"
+    }
   },
   "-Stage-White-": {
     "Translation": "-Stage-White-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白色白色 -",
+      "TW": "白色白色 -",
+      "US": "-Stage-White-",
+      "JP": "ホワイトステージ -",
+      "KR": "흰색 -"
+    }
   },
   "--Port by Creal --": {
     "Translation": "--Port by Creal --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "● 由 Creal 提供 -",
+      "TW": "● 由 Creal 提供 -",
+      "US": "--Port by Creal --",
+      "JP": "●ポート・ビー・クリエル -",
+      "KR": "- 포트 by Creal -"
+    }
   },
   "-- MAP by NK --": {
     "Translation": "-- MAP by NK --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 地图 由 NK -",
+      "TW": "- 地圖 由 NK -",
+      "US": "-- MAP by NK --",
+      "JP": "地図は、NK",
+      "KR": "- 지도에서 NK -"
+    }
   }
 }

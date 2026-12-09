@@ -1,229 +1,574 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " DOOR #1 OPENING IN 30 SECONDS ": {
     "Translation": " DOOR #1 OPENING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #1 在 30 秒内打开",
+      "TW": "門 #1 在 30 秒內開啟",
+      "US": "DOOR #1 OPENING IN 30 SECONDS",
+      "JP": "ドア #1 30秒でオープン",
+      "KR": "문 #1 30초 만에 열립니다."
+    }
   },
   " DOOR #1 OPENING IN 20 SECONDS ": {
     "Translation": " DOOR #1 OPENING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #1 在20秒内打开",
+      "TW": "門 #1 在20秒內開啟",
+      "US": "DOOR #1 OPENING IN 20 SECONDS",
+      "JP": "ドア #1 20秒でオープン",
+      "KR": "문 #1 20초 만에 열립니다."
+    }
   },
   " DOOR #1 OPENING IN 10 SECONDS ": {
     "Translation": " DOOR #1 OPENING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #1 在 10 秒内打开",
+      "TW": "門 #1 在 10 秒內開啟",
+      "US": "DOOR #1 OPENING IN 10 SECONDS",
+      "JP": "ドア #1 10秒でオープン",
+      "KR": "문 #1 10초 만에 열립니다."
+    }
   },
   " DOOR #1 OPENING IN 5 SECONDS ": {
     "Translation": " DOOR #1 OPENING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #1 OPENING IN 5 SECONDS",
+      "JP": "ドア #1 5秒でオープン",
+      "KR": "문 #1 5초 만에 열립니다."
+    }
   },
   " DOOR #2 OPENING IN 50 SECONDS ": {
     "Translation": " DOOR #2 OPENING IN 50 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2在50秒内打开",
+      "TW": "門2在50秒內開啟",
+      "US": "DOOR #2 OPENING IN 50 SECONDS",
+      "JP": "ドア #2 50秒でオープン",
+      "KR": "문 #2 50초 만에 열립니다."
+    }
   },
   " TELEPORT #1 ACTIVATE IN 10 SECONDS ": {
     "Translation": " TELEPORT #1 ACTIVATE IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #1 ACTIVATE IN 10 SECONDS",
+      "JP": "テレポート #1 10秒でアクティベート",
+      "KR": "텔레포트 #1 10초 만에 활성화"
+    }
   },
   " DOOR #2 OPENING IN 40 SECONDS ": {
     "Translation": " DOOR #2 OPENING IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2在40秒内打开",
+      "TW": "門2在40秒內開啟",
+      "US": "DOOR #2 OPENING IN 40 SECONDS",
+      "JP": "ドア #2 40秒でオープン",
+      "KR": "문 #2 40초 만에 열립니다."
+    }
   },
   " TELEPORT #1 ON ": {
     "Translation": " TELEPORT #1 ON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #1 ON",
+      "JP": "",
+      "KR": "텔레포트 #1"
+    }
   },
   " DOOR #2 OPENING IN 30 SECONDS ": {
     "Translation": " DOOR #2 OPENING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2在30秒内打开",
+      "TW": "門2在30秒內開啟",
+      "US": "DOOR #2 OPENING IN 30 SECONDS",
+      "JP": "ドア #2 30秒でオープン",
+      "KR": "문 #2 30초 만에 열립니다."
+    }
   },
   " DOOR #2 OPENING IN 20 SECONDS ": {
     "Translation": " DOOR #2 OPENING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2在20秒内打开",
+      "TW": "門2在20秒內開啟",
+      "US": "DOOR #2 OPENING IN 20 SECONDS",
+      "JP": "ドア #2 20秒でオープン",
+      "KR": "문 #2 20초 만에 열립니다."
+    }
   },
   " DOOR #2 OPENING IN 10 SECONDS ": {
     "Translation": " DOOR #2 OPENING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2在10秒内打开",
+      "TW": "門2在10秒內開啟",
+      "US": "DOOR #2 OPENING IN 10 SECONDS",
+      "JP": "ドア #2 10秒でオープン",
+      "KR": "문 #2 10초 만에 열립니다."
+    }
   },
   " DOOR #2 OPENING IN 5 SECONDS ": {
     "Translation": " DOOR #2 OPENING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #2 OPENING IN 5 SECONDS",
+      "JP": "ドア #2 5秒でオープン",
+      "KR": "문 #2 5초 만에 열립니다."
+    }
   },
   " DOOR #3 OPENING IN 50 SECONDS ": {
     "Translation": " DOOR #3 OPENING IN 50 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #3 在 50 秒内打开",
+      "TW": "門 #3 在 50 秒內開啟",
+      "US": "DOOR #3 OPENING IN 50 SECONDS",
+      "JP": "ドア #3 50秒で開く",
+      "KR": "문 #3 50초 만에 열립니다."
+    }
   },
   " TELEPORT #2 ACTIVATE IN 10 SECONDS ": {
     "Translation": " TELEPORT #2 ACTIVATE IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #2 ACTIVATE IN 10 SECONDS",
+      "JP": "",
+      "KR": "텔레포트 #2 10초 만에 활성화"
+    }
   },
   " DOOR #3 OPENING IN 40 SECONDS ": {
     "Translation": " DOOR #3 OPENING IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #3 在40秒内打开",
+      "TW": "門 #3 在40秒內開啟",
+      "US": "DOOR #3 OPENING IN 40 SECONDS",
+      "JP": "ドア #3 40秒で開く",
+      "KR": "문 #3 40초 만에 열립니다."
+    }
   },
   " TELEPORT #2 ON ": {
     "Translation": " TELEPORT #2 ON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #2 ON",
+      "JP": "",
+      "KR": "텔레포트 #2"
+    }
   },
   " DOOR #3 OPENING IN 30 SECONDS ": {
     "Translation": " DOOR #3 OPENING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #3 OPENING IN 30 SECONDS",
+      "JP": "ドア #3 30秒で開く",
+      "KR": "문 #3 30초 만에 열립니다."
+    }
   },
   " DOOR #3 OPENING IN 20 SECONDS ": {
     "Translation": " DOOR #3 OPENING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #3 在20秒内打开",
+      "TW": "門 #3 在20秒內開啟",
+      "US": "DOOR #3 OPENING IN 20 SECONDS",
+      "JP": "ドア #3 20秒でオープン",
+      "KR": "문 #3 20초 만에 열립니다."
+    }
   },
   " DOOR #3 OPENING IN 10 SECONDS ": {
     "Translation": " DOOR #3 OPENING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #3 在10秒内打开",
+      "TW": "門 #3 在10秒內開啟",
+      "US": "DOOR #3 OPENING IN 10 SECONDS",
+      "JP": "ドア #3 10秒でオープン",
+      "KR": "문 #3 10초 만에 열립니다."
+    }
   },
   " DOOR #3 OPENING IN 5 SECONDS ": {
     "Translation": " DOOR #3 OPENING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #3 在5秒内打开",
+      "TW": "門 #3 在5秒內開啟",
+      "US": "DOOR #3 OPENING IN 5 SECONDS",
+      "JP": "ドア #3 5秒でオープン",
+      "KR": "문 #3 5초 만에 열립니다."
+    }
   },
   " DOOR #4 OPENING IN 50 SECONDS ": {
     "Translation": " DOOR #4 OPENING IN 50 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #4 OPENING IN 50 SECONDS",
+      "JP": "ドア #4 50秒で開く",
+      "KR": "문 #4 50초 만에 열립니다."
+    }
   },
   " TELEPORT #3 ACTIVATE IN 10 SECONDS ": {
     "Translation": " TELEPORT #3 ACTIVATE IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #3 ACTIVATE IN 10 SECONDS",
+      "JP": "テレポート #3 10秒でアクティベート",
+      "KR": "텔레포트 #3 10초 만에 활성화"
+    }
   },
   " DOOR #4 OPENING IN 40 SECONDS ": {
     "Translation": " DOOR #4 OPENING IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第4章 40秒内开门",
+      "TW": "第4章 40秒內開門",
+      "US": "DOOR #4 OPENING IN 40 SECONDS",
+      "JP": "ドア #4 40秒で開く",
+      "KR": "문 #4 40 초 안에 열립니다."
+    }
   },
   " TELEPORT #3 ON ": {
     "Translation": " TELEPORT #3 ON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #3 ON",
+      "JP": "",
+      "KR": "텔레포트 #3"
+    }
   },
   " DOOR #4 OPENING IN 30 SECONDS ": {
     "Translation": " DOOR #4 OPENING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #4 OPENING IN 30 SECONDS",
+      "JP": "ドア #4 30秒で開く",
+      "KR": "문 #4 30초 만에 열립니다."
+    }
   },
   " DOOR #4 OPENING IN 20 SECONDS ": {
     "Translation": " DOOR #4 OPENING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #4 OPENING IN 20 SECONDS",
+      "JP": "ドア #4 20秒で開く",
+      "KR": "문 #4 20 초 안에 열립니다."
+    }
   },
   " DOOR #4 OPENING IN 10 SECONDS ": {
     "Translation": " DOOR #4 OPENING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #4 OPENING IN 10 SECONDS",
+      "JP": "ドア #4 10秒で開く",
+      "KR": "문 #4 10 초 안에 열립니다."
+    }
   },
   " DOOR #4 OPENING IN 5 SECONDS ": {
     "Translation": " DOOR #4 OPENING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #4 OPENING IN 5 SECONDS",
+      "JP": "ドア #4 5秒で開く",
+      "KR": "문 #4 5초 만에 열립니다."
+    }
   },
   " DOOR #5 OPENING IN 50 SECONDS ": {
     "Translation": " DOOR #5 OPENING IN 50 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #5 OPENING IN 50 SECONDS",
+      "JP": "ドア #5 50秒で開く",
+      "KR": "문 #5 50 초 만에 열립니다."
+    }
   },
   " TELEPORT #4 ACTIVATE IN 10 SECONDS ": {
     "Translation": " TELEPORT #4 ACTIVATE IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #4 ACTIVATE IN 10 SECONDS",
+      "JP": "",
+      "KR": "텔레포트 #4 10초 만에 활성화"
+    }
   },
   " DOOR #5 OPENING IN 40 SECONDS ": {
     "Translation": " DOOR #5 OPENING IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #5 OPENING IN 40 SECONDS",
+      "JP": "ドア #5 40秒で開く",
+      "KR": "문 #5 40 초 안에 열립니다."
+    }
   },
   " TELEPORT #4 ON ": {
     "Translation": " TELEPORT #4 ON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #4 ON",
+      "JP": "",
+      "KR": "텔레포트 #4"
+    }
   },
   " DOOR #5 OPENING IN 30 SECONDS ": {
     "Translation": " DOOR #5 OPENING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #5 OPENING IN 30 SECONDS",
+      "JP": "ドア #5 30秒で開く",
+      "KR": "문 #5 30 초 안에 열립니다."
+    }
   },
   " DOOR #5 OPENING IN 20 SECONDS ": {
     "Translation": " DOOR #5 OPENING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #5 OPENING IN 20 SECONDS",
+      "JP": "ドア #5 20秒で開く",
+      "KR": "문 #5 20 초 만에 열립니다."
+    }
   },
   " DOOR #5 OPENING IN 10 SECONDS ": {
     "Translation": " DOOR #5 OPENING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #5 OPENING IN 10 SECONDS",
+      "JP": "ドア #5 10秒で開く",
+      "KR": "문 #5 10 초 안에 열립니다."
+    }
   },
   " DOOR #5 OPENING IN 5 SECONDS ": {
     "Translation": " DOOR #5 OPENING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #5 OPENING IN 5 SECONDS",
+      "JP": "ドア #5 5秒で開く",
+      "KR": "문 #5 5 초 안에 열립니다."
+    }
   },
   " DOOR #6 OPENING IN 50 SECONDS ": {
     "Translation": " DOOR #6 OPENING IN 50 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #6 在50秒内打开",
+      "TW": "門 #6 在50秒內開啟",
+      "US": "DOOR #6 OPENING IN 50 SECONDS",
+      "JP": "ドア #6 50秒で開く",
+      "KR": "문 #6 50 초 안에 열립니다."
+    }
   },
   " TELEPORT #5 ACTIVATE IN 10 SECONDS ": {
     "Translation": " TELEPORT #5 ACTIVATE IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #5 ACTIVATE IN 10 SECONDS",
+      "JP": "テレポート #5 10秒でアクティベート",
+      "KR": "텔레포트 #5 10초 만에 활성화"
+    }
   },
   " DOOR #6 OPENING IN 40 SECONDS ": {
     "Translation": " DOOR #6 OPENING IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #6 在40秒内打开",
+      "TW": "門 #6 在40秒內開啟",
+      "US": "DOOR #6 OPENING IN 40 SECONDS",
+      "JP": "ドア #6 40秒で開く",
+      "KR": "문 #6 40 초 안에 열립니다."
+    }
   },
   " TELEPORT #5 ON ": {
     "Translation": " TELEPORT #5 ON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT #5 ON",
+      "JP": "",
+      "KR": "텔레포트 #5"
+    }
   },
   " DOOR #6 OPENING IN 30 SECONDS ": {
     "Translation": " DOOR #6 OPENING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 #6 在30秒内打开",
+      "TW": "門 #6 在30秒內開啟",
+      "US": "DOOR #6 OPENING IN 30 SECONDS",
+      "JP": "ドア #6 30秒で開く",
+      "KR": "문 #6 30 초 안에 열립니다."
+    }
   },
   " DOOR #6 OPENING IN 20 SECONDS ": {
     "Translation": " DOOR #6 OPENING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #6 OPENING IN 20 SECONDS",
+      "JP": "ドア #6 20秒で開く",
+      "KR": "문 #6 20 초 안에 열립니다."
+    }
   },
   " DOOR #6 OPENING IN 10 SECONDS ": {
     "Translation": " DOOR #6 OPENING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #6 OPENING IN 10 SECONDS",
+      "JP": "ドア #6 10秒でオープン",
+      "KR": "문 #6 10 초 안에 열립니다."
+    }
   },
   " DOOR #6 OPENING IN 5 SECONDS ": {
     "Translation": " DOOR #6 OPENING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR #6 OPENING IN 5 SECONDS",
+      "JP": "ドア #6 5秒でオープン",
+      "KR": "문 #6 5 초 안에 열립니다."
+    }
   }
 }

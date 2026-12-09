@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "有坂 詩織 - Shiori Arisaka :": {
     "Translation": "有坂 詩織 - Shiori Arisaka :",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有坂 诗织 - Shiori Arisaka :",
+      "TW": "有坂 詩織 - Shiori Arisaka :",
+      "US": "There is a poem by Shiori Arisaka:",
+      "JP": "有坂 詩織 - Shiori Arisaka :",
+      "KR": "⁇ 사카 詩織 - Shiori Arisaka :"
+    }
   },
   "(アタシは今日渡木トンネルへ行く)": {
     "Translation": "(アタシは今日渡木トンネルへ行く)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "今天,我要去渡木隧道。",
+      "TW": "今天,我要去渡木隧道。",
+      "US": "I am going to the tunnel today.",
+      "JP": "(アタシは今日渡木トンネルへ行く)",
+      "KR": "(오늘은 옥수수 튜너로 가고 싶다)"
+    }
   },
   "(噂が本当なのか確かめたいから)": {
     "Translation": "(噂が本当なのか確かめたいから)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要知道谣言是真实的。",
+      "TW": "要知道謠言是真實的。",
+      "US": "I want to see if the rumors are true.",
+      "JP": "(噂が本当なのか確かめたいから)",
+      "KR": "소문이 진실인지 확인하고 싶습니다."
+    }
   },
   "(トンネル傍の山地には昔、新興宗教団体が裏拠点にしていた旅館があったんだけど": {
     "Translation": "(トンネル傍の山地には昔、新興宗教団体が裏拠点にしていた旅館があったんだけど",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "隧道旁边的山地上曾经有一家新兴宗教团体在背面设立的酒店。",
+      "TW": "隧道旁邊的山地上曾經有一家新興宗教團體在背面設立的酒店。",
+      "US": "There was a hotel near the tunnel in the mountains where a newly established religious group was backed.",
+      "JP": "(トンネル傍の山地には昔、新興宗教団体が裏拠点にしていた旅館があったんだけど",
+      "KR": "(토너 근처의 산악지에는 옛날에 새롭게 일어난 종교 단체가 배경에 있는 호텔이 있었다."
+    }
   },
   "それがとある事件で閉鎖して解体されちゃったのよね)": {
     "Translation": "それがとある事件で閉鎖して解体されちゃったのよね)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它在某种情况下被关闭并被拆除。",
+      "TW": "它在某種情況下被關閉並被拆除。",
+      "US": "It was closed and dissolved in a case.",
+      "JP": "それがとある事件で閉鎖して解体されちゃったのよね)",
+      "KR": "한 사건으로 닫히고 붕괴되었습니다."
+    }
   },
   "(解体後になぜか怪奇現象が多発して、トンネルはおろかこの地方一帯が": {
     "Translation": "(解体後になぜか怪奇現象が多発して、トンネルはおろかこの地方一帯が",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为什么在破坏后,奇怪的现象发生了多,隧道在这个区域",
+      "TW": "為什麼在破壞後,奇怪的現象發生了多,隧道在這個區域",
+      "US": "(Why is it that after the disintegration there are many strange phenomena, and the tunnel is out of this area.",
+      "JP": "(解体後になぜか怪奇現象が多発して、トンネルはおろかこの地方一帯が",
+      "KR": "왜 이 지역이 붕괴된 후에 이상한 현상이 많이 발생하고, 터널은 이 지역의 한가운데에"
+    }
   },
   "呪われた地として誰も足を踏み入れなくなったのよね)": {
     "Translation": "呪われた地として誰も足を踏み入れなくなったのよね)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "As a land of forgiveness, no one has been able to walk on his feet.",
+      "JP": "呪われた地として誰も足を踏み入れなくなったのよね)",
+      "KR": "저주받은 땅으로서 아무도 발을 내딛지 못했습니다."
+    }
   },
   "(だからこそ、あそこのトンネルにはまだ旅館に関わる「何か」があるに違いない！": {
     "Translation": "(だからこそ、あそこのトンネルにはまだ旅館に関わる「何か」があるに違いない！",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(这就是为什么在那条隧道里,一定还有关于酒店的“东西”!",
+      "TW": "(這就是為什麼在那條隧道里,一定還有關於酒店的“東西”!",
+      "US": "That’s why there’s still something about the hotel in the tunnel!",
+      "JP": "(だからこそ、あそこのトンネルにはまだ旅館に関わる「何か」があるに違いない！",
+      "KR": "(그러므로 그 밖의 터널에는 여전히 호텔과 관련된 \"어떤\"이 있어야합니다!"
+    }
   },
   "今回のアタシのミッションはそれを探しだすことが目的ね)": {
     "Translation": "今回のアタシのミッションはそれを探しだすことが目的ね)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这次的任务是寻找它。",
+      "TW": "這次的任務是尋找它。",
+      "US": "My mission is to find it.",
+      "JP": "今回のアタシのミッションはそれを探しだすことが目的ね)",
+      "KR": "이번 임무의 목적은 그것을 찾는 것입니다."
+    }
   }
 }

@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " EASY ": {
     "Translation": " EASY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "方便",
+      "TW": "方便",
+      "US": "EASY",
+      "JP": "簡単",
+      "KR": "쉬운"
+    }
   },
   " BLAST DOORS OPEN IN 40 SECONDS ": {
     "Translation": " BLAST DOORS OPEN IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒内开启布莱斯门",
+      "TW": "40秒內開啟布萊斯門",
+      "US": "BLAST DOORS OPEN IN 40 SECONDS",
+      "JP": "ブラストドアは40秒で開きます。",
+      "KR": "블라스트 문은 40초 만에 열립니다."
+    }
   },
   " BLAST DOORS OPEN IN 5 SECONDS ": {
     "Translation": " BLAST DOORS OPEN IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BLAST DOORS OPEN IN 5 SECONDS",
+      "JP": "ブラストドアは5秒で開きます。",
+      "KR": "5초 만에 문을 열어보세요."
+    }
   },
   " ELECTRO Materia has been found. ": {
     "Translation": " ELECTRO Materia has been found. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电气物质已被发现",
+      "TW": "電氣物質已被發現",
+      "US": "ELECTRO Materia has been found.",
+      "JP": "電気物質が発見された。",
+      "KR": "전기 물질이 발견되었습니다."
+    }
   },
   " WIND Materia has been found. ": {
     "Translation": " WIND Materia has been found. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "WIND Materia 已被发现。",
+      "TW": "WIND Materia 已被發現。",
+      "US": "WIND Materia has been found.",
+      "JP": "ウィンド・マテリアが見つかりました。",
+      "KR": "윈드 물질이 발견되었습니다."
+    }
   },
   "ELEVATOR DOORS: 5 SECONDS": {
     "Translation": "ELEVATOR DOORS: 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降门:5秒",
+      "TW": "升降門:5秒",
+      "US": "ELEVATOR DOORS: 5 SECONDS",
+      "JP": "エレベータードア: 5秒",
+      "KR": "엘리베이터 문 : 5초"
+    }
   },
   "ELEVATOR LEAVING: 10 SECONDS": {
     "Translation": "ELEVATOR LEAVING: 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降时间:10秒",
+      "TW": "升降時間:10秒",
+      "US": "ELEVATOR LEAVING: 10 SECONDS",
+      "JP": "エレベーター: 10秒",
+      "KR": "엘리베이터 탑승 시간 : 10초"
+    }
   },
   "MANUAL OVERRIDE: 5 SECONDS": {
     "Translation": "MANUAL OVERRIDE: 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "手动交付:5秒",
+      "TW": "手動交付:5秒",
+      "US": "MANUAL OVERRIDE: 5 SECONDS",
+      "JP": "手動回収:5秒",
+      "KR": "매뉴얼 오버리드 : 5초"
+    }
   },
   " Congratulations! You have beaten [EASY] ": {
     "Translation": " Congratulations! You have beaten [EASY] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恭喜!你打了(EASY)",
+      "TW": "恭喜!你打了(EASY)",
+      "US": "Congratulations! You have beaten [EASY]",
+      "JP": "こんにちは! 打ち負かされました(EASY)",
+      "KR": "축하드려요 ᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒ"
+    }
   },
   " CARGO LIFT STARTS IN 5 SECONDS ": {
     "Translation": " CARGO LIFT STARTS IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CARGO LIFT STARTS IN 5 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   " BARRIER Materia has been found. ": {
     "Translation": " BARRIER Materia has been found. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Barrier Materia 已被发现",
+      "TW": "Barrier Materia 已被發現",
+      "US": "BARRIER Materia has been found.",
+      "JP": "物質の障壁が見つかりました。",
+      "KR": "배리어 물질이 발견되었습니다."
+    }
   },
   " Round failed! Zombies have reached the objective! ": {
     "Translation": " Round failed! Zombies have reached the objective! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回合失败！僵尸已抵达目标！",
+      "TW": "回合失敗！殭屍已抵達目標！",
+      "US": "Round failed! Zombies have reached the objective!",
+      "JP": "ラウンド失敗！ゾンビが目標地点に到達した！",
+      "KR": "라운드 실패! 좀비가 목표 지점에 도착했습니다!"
+    }
   },
   " MIMIC Materia has been found. ": {
     "Translation": " MIMIC Materia has been found. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "MIMIC Materia 已被发现。",
+      "TW": "MIMIC Materia 已被發現。",
+      "US": "MIMIC Materia has been found.",
+      "JP": "ミミック・マテリアが見つかりました。",
+      "KR": "미미크 물질이 발견되었습니다."
+    }
   },
   " FIRE Materia has been found. ": {
     "Translation": " FIRE Materia has been found. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火物被发现了。",
+      "TW": "火物被發現了。",
+      "US": "FIRE Materia has been found.",
+      "JP": "火の物質が見つかりました。",
+      "KR": "화재 물질이 발견되었습니다."
+    }
   }
 }

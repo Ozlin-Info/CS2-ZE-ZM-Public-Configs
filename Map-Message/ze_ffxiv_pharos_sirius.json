@@ -1,214 +1,535 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 最终幻想14：天狼星灯塔": {
     "Translation": "Final Fantasy XIV: Sirius Lighthouse",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最终幻想14：天狼星灯塔",
+      "TW": "最終幻想14：天狼星燈塔",
+      "US": "Final Fantasy XIV: Sirius Lighthouse",
+      "JP": "最終幻想14:天狼星のランプタワー",
+      "KR": "최종 환상 14 : 늑대 스타 램프 타워"
+    }
   },
   " 地图和模型：史克威尔": {
     "Translation": "Map and Models: Square Enix",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图和模型：史克威尔",
+      "TW": "地圖和模型：史克威爾",
+      "US": "Map and Models: Square Enix",
+      "JP": "地図とモデル:スコール",
+      "KR": "지도 및 모델: 스크웰"
+    }
   },
   " 其他：天笠": {
     "Translation": "Others: Tianli",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "其他：天笠",
+      "TW": "其他：天笠",
+      "US": "Others: Tianli",
+      "JP": "他の:天坂",
+      "KR": "다른 것 : 天坂"
+    }
   },
   " 讨伐目标：保镖": {
     "Translation": "Target: Bodyguard",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "讨伐目标：保镖",
+      "TW": "討伐目標：保鏢",
+      "US": "Target: Bodyguard",
+      "JP": "目標:守護者",
+      "KR": "목적지 : 경비원"
+    }
   },
   " 一名玩家获得了火元素": {
     "Translation": "A player has obtained the Fire Element.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了火元素",
+      "TW": "一名玩家獲得了火元素",
+      "US": "A player has obtained the Fire Element.",
+      "JP": "プレイヤーが火の要素を獲得",
+      "KR": "플레이어가 화재 요소를 얻었습니다."
+    }
   },
   " 一名玩家获得了黑元素": {
     "Translation": "A player has obtained the Dark Element.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了黑元素",
+      "TW": "一名玩家獲得了黑元素",
+      "US": "A player has obtained the Dark Element.",
+      "JP": "プレイヤーが黒い要素を獲得",
+      "KR": "한 플레이어가 검은 요소를 얻었습니다."
+    }
   },
   " 黑元素已被升级 !": {
     "Translation": "The Dark Element has been upgraded!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑元素已被升级 !",
+      "TW": "黑元素已被升級 !",
+      "US": "The Dark Element has been upgraded!",
+      "JP": "ブラックエレメントがアップグレードされました!",
+      "KR": "블랙 엘리트는 업그레이드되었습니다!"
+    }
   },
   " 一名玩家获得了电元素": {
     "Translation": "A player has obtained the Electric Element.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了电元素",
+      "TW": "一名玩家獲得了電元素",
+      "US": "A player has obtained the Electric Element.",
+      "JP": "プレイヤーが電気元素を獲得",
+      "KR": "한 플레이어가 전기 요소를 얻었습니다."
+    }
   },
   " 这道栅栏门将于30秒后打开": {
     "Translation": "This barrier gate will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道栅栏门将于30秒后打开",
+      "TW": "這道柵欄門將於30秒後開啟",
+      "US": "This barrier gate will open in 30 seconds.",
+      "JP": "このドアは30秒後に開きます。",
+      "KR": "이 벽돌 문은 30초 후에 열립니다."
+    }
   },
   " 一名玩家获得了奶元素": {
     "Translation": "A player has obtained the Healing Element.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了奶元素",
+      "TW": "一名玩家獲得了奶元素",
+      "US": "A player has obtained the Healing Element.",
+      "JP": "プレイヤーがミルクを手に入れた。",
+      "KR": "한 플레이어가 우유 요소를 얻었습니다."
+    }
   },
   " 奶可以对抗吞噬魔法": {
     "Translation": "Healing can counter devouring magic.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奶可以对抗吞噬魔法",
+      "TW": "奶可以對抗吞噬魔法",
+      "US": "Healing can counter devouring magic.",
+      "JP": "ミルクは魔法に抵抗できる。",
+      "KR": "우유는 마법을 섭취 할 수 있습니다."
+    }
   },
   " 这道门将于25秒后打开": {
     "Translation": "This door will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道门将于25秒后打开",
+      "TW": "這道門將於25秒後開啟",
+      "US": "This door will open in 25 seconds.",
+      "JP": "このドアは25秒後に開きます。",
+      "KR": "이 문은 25초 후에 열립니다."
+    }
   },
   " 一名玩家获得了冰元素": {
     "Translation": "A player has obtained the Ice Element.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了冰元素",
+      "TW": "一名玩家獲得了冰元素",
+      "US": "A player has obtained the Ice Element.",
+      "JP": "プレイヤーがアイスエレメントを獲得",
+      "KR": "한 선수가 얼음 요소를 얻었습니다."
+    }
   },
   " 手雷可以造成更高伤害": {
     "Translation": "Grenades can deal higher damage.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "手雷可以造成更高伤害",
+      "TW": "手雷可以造成更高傷害",
+      "US": "Grenades can deal higher damage.",
+      "JP": "弾丸は、より大きな損傷を引き起こす可能性があります。",
+      "KR": "광산은 더 큰 손상을 일으킬 수 있습니다."
+    }
   },
   " 这道屏障将于20秒后解除": {
     "Translation": "This barrier will be lifted in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道屏障将于20秒后解除",
+      "TW": "這道屏障將於20秒後解除",
+      "US": "This barrier will be lifted in 20 seconds.",
+      "JP": "この障壁は20秒後に解除されます。",
+      "KR": "이 장애물은 20초 후에 제거됩니다."
+    }
   },
   " 最后的栅栏门将于30秒后打开": {
     "Translation": "The final barrier gate will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的栅栏门将于30秒后打开",
+      "TW": "最後的柵欄門將於30秒後開啟",
+      "US": "The final barrier gate will open in 30 seconds.",
+      "JP": "最後のドアは30秒後に開きます。",
+      "KR": "마지막 벽돌 문은 30초 후에 열립니다."
+    }
   },
   " 【保镖】讨伐成功？": {
     "Translation": "Is the target 【Bodyguard】 defeated?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【保镖】讨伐成功？",
+      "TW": "【保鏢】討伐成功？",
+      "US": "Is the target 【Bodyguard】 defeated?",
+      "JP": "成功の対話?",
+      "KR": "성공에 대한 논쟁?"
+    }
   },
   " 讨伐目标：暴君": {
     "Translation": "Target: Tyrant",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "讨伐目标：暴君",
+      "TW": "討伐目標：暴君",
+      "US": "Target: Tyrant",
+      "JP": "ターゲット:暴君",
+      "KR": "원래 제목: TIRON"
+    }
   },
   " 冰元素已被升级 !": {
     "Translation": "The Ice Element has been upgraded!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冰元素已被升级 !",
+      "TW": "冰元素已被升級 !",
+      "US": "The Ice Element has been upgraded!",
+      "JP": "アイスクリームがアップグレードされました!",
+      "KR": "얼음 요소가 업그레이드되었습니다!"
+    }
   },
   " 这道屏障将于40秒后解除": {
     "Translation": "This barrier will be lifted in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道屏障将于40秒后解除",
+      "TW": "這道屏障將於40秒後解除",
+      "US": "This barrier will be lifted in 40 seconds.",
+      "JP": "この障壁は40秒後に解除されます。",
+      "KR": "이 장애물은 40초 후에 제거됩니다."
+    }
   },
   " 这道屏障将于25秒后解除": {
     "Translation": "This barrier will be lifted in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道屏障将于25秒后解除",
+      "TW": "這道屏障將於25秒後解除",
+      "US": "This barrier will be lifted in 25 seconds.",
+      "JP": "この障壁は25秒後に解除されます。",
+      "KR": "이 장애물은 25초 후에 제거됩니다."
+    }
   },
   " 这道屏障将于35秒后解除": {
     "Translation": "This barrier will be lifted in 35 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道屏障将于35秒后解除",
+      "TW": "這道屏障將於35秒後解除",
+      "US": "This barrier will be lifted in 35 seconds.",
+      "JP": "この障壁は35秒後に解除されます。",
+      "KR": "이 장애물은 35초 후에 제거됩니다."
+    }
   },
   " 这道屏障将于30秒后解除": {
     "Translation": "This barrier will be lifted in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道屏障将于30秒后解除",
+      "TW": "這道屏障將於30秒後解除",
+      "US": "This barrier will be lifted in 30 seconds.",
+      "JP": "この障壁は30秒後に解除されます。",
+      "KR": "이 장애물은 30초 후에 제거됩니다."
+    }
   },
   " 【暴君】讨伐成功！": {
     "Translation": "Target 【Tyrant】 defeated!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【暴君】讨伐成功！",
+      "TW": "【暴君】討伐成功！",
+      "US": "Target 【Tyrant】 defeated!",
+      "JP": "タイトル: 成功の戦い!",
+      "KR": "성공을 거두고 싸우세요!"
+    }
   },
   " 讨伐目标：罗波那": {
     "Translation": "Target: Robona",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "讨伐目标：罗波那",
+      "TW": "討伐目標：羅波那",
+      "US": "Target: Robona",
+      "JP": "目標:ロポナ",
+      "KR": "목적지 : 로포나"
+    }
   },
   " 火元素已被升级 !": {
     "Translation": "The Fire Element has been upgraded!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火元素已被升级 !",
+      "TW": "火元素已被升級 !",
+      "US": "The Fire Element has been upgraded!",
+      "JP": "火元素がアップグレードされました!",
+      "KR": "화재 요소가 업그레이드되었습니다!"
+    }
   },
   " 电元素已被升级 !": {
     "Translation": "The Electric Element has been upgraded!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电元素已被升级 !",
+      "TW": "電元素已被升級 !",
+      "US": "The Electric Element has been upgraded!",
+      "JP": "電気元素がアップグレード!",
+      "KR": "전기 요소가 업그레이드되었습니다!"
+    }
   },
   " 与罗波那的战斗将在40秒后开始": {
     "Translation": "The battle with Robona will begin in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "与罗波那的战斗将在40秒后开始",
+      "TW": "與羅波那的戰鬥將在40秒後開始",
+      "US": "The battle with Robona will begin in 40 seconds.",
+      "JP": "ロポナとの戦いは40秒後に始まる。",
+      "KR": "로포나와의 전투는 40초 후에 시작될 예정이다."
+    }
   },
   " 罗波那处于进攻姿态时免疫手雷伤害！": {
     "Translation": "Robona is immune to grenade damage while in an offensive stance!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "罗波那处于进攻姿态时免疫手雷伤害！",
+      "TW": "羅波那處於進攻姿態時免疫手雷傷害！",
+      "US": "Robona is immune to grenade damage while in an offensive stance!",
+      "JP": "ロポナが攻撃姿勢にいる間に免疫弾が傷ついた!",
+      "KR": "로포나가 공격 상태에있을 때 면역 광산이 상처를 입었습니다!"
+    }
   },
   " 你能看穿这个体势？！": {
     "Translation": "Can you see through this stance?!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你能看穿这个体势？！",
+      "TW": "你能看穿這個體勢？！",
+      "US": "Can you see through this stance?!",
+      "JP": "あなたはこの姿勢を見ることができますか?",
+      "KR": "이 상황을 볼 수 있습니까?"
+    }
   },
   " 这就是后发制人！": {
     "Translation": "This is counter-attacking!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这就是后发制人！",
+      "TW": "這就是後發制人！",
+      "US": "This is counter-attacking!",
+      "JP": "これが後編者です!",
+      "KR": "이것이 후계자입니다!"
+    }
   },
   " 攻势如火！": {
     "Translation": "The offensive is fierce!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "攻势如火！",
+      "TW": "攻勢如火！",
+      "US": "The offensive is fierce!",
+      "JP": "攻撃は火のように!",
+      "KR": "공격은 불처럼!"
+    }
   },
   " 起始于“序”！": {
     "Translation": "Begins with 'Prologue'!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "起始于“序”！",
+      "TW": "起始於“序”！",
+      "US": "Begins with 'Prologue'!",
+      "JP": "「順序」から始まる!",
+      "KR": "시작은 ‘정치’로 시작한다."
+    }
   },
   " 经流至“破”！": {
     "Translation": "Flows through to 'Break'!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "经流至“破”！",
+      "TW": "經流至“破”！",
+      "US": "Flows through to 'Break'!",
+      "JP": "「壊れ」へ向かう!",
+      "KR": "‘깨진’으로 가는 길!"
+    }
   },
   " 做好觉悟！": {
     "Translation": "Be prepared!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "做好觉悟！",
+      "TW": "做好覺悟！",
+      "US": "Be prepared!",
+      "JP": "意識するよ!",
+      "KR": "깨달음을 잘 하라!"
+    }
   },
   " 武学真髓！": {
     "Translation": "The essence of martial arts!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "武学真髓！",
+      "TW": "武學真髓！",
+      "US": "The essence of martial arts!",
+      "JP": "武学の真実!",
+      "KR": "진정한 훈련을 받으세요!"
+    }
   },
   " 守势如土！": {
     "Translation": "Defend like earth!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守势如土！",
+      "TW": "守勢如土！",
+      "US": "Defend like earth!",
+      "JP": "守りは地のように!",
+      "KR": "지구를 지키는 것처럼!"
+    }
   },
   " 咆哮吧，我的斗气！": {
     "Translation": "Roar, my fighting spirit!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咆哮吧，我的斗气！",
+      "TW": "咆哮吧，我的鬥氣！",
+      "US": "Roar, my fighting spirit!",
+      "JP": "呼び出し、私の戦い!",
+      "KR": "나의 싸움, 나의 싸움!"
+    }
   },
   " 你无法跳过最高的刀光！": {
     "Translation": "You cannot jump over the highest blade light!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你无法跳过最高的刀光！",
+      "TW": "你無法跳過最高的刀光！",
+      "US": "You cannot jump over the highest blade light!",
+      "JP": "最高の剣を飛び越えることはできない!",
+      "KR": "당신은 가장 높은 칼을 뛰어 넘을 수 없습니다!"
+    }
   },
   " 【罗波那】讨伐成功！": {
     "Translation": "Target 【Robona】 defeated!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【罗波那】讨伐成功！",
+      "TW": "【羅波那】討伐成功！",
+      "US": "Target 【Robona】 defeated!",
+      "JP": "ロボン 成功を決める!",
+      "KR": "[로포나] 성공에 대한 논쟁!"
+    }
   },
   " 奶元素已被升级 !": {
     "Translation": "The Healing Element has been upgraded!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奶元素已被升级 !",
+      "TW": "奶元素已被升級 !",
+      "US": "The Healing Element has been upgraded!",
+      "JP": "ミルクはアップグレードされました!",
+      "KR": "우유 요소가 업그레이드되었습니다!"
+    }
   }
 }

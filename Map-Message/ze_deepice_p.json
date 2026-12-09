@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " STEAMGAMERS.COM ": {
     "Translation": " STEAMGAMERS.COM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "SteamGamers.com 公司",
+      "TW": "SteamGamers.com 公司",
+      "US": "STEAMGAMERS.COM",
+      "JP": "",
+      "KR": "스테임가머스.COM"
+    }
   },
   " Mapper: yardy ": {
     "Translation": " Mapper: yardy ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图:Yardy",
+      "TW": "地圖:Yardy",
+      "US": "Mapper: yardy",
+      "JP": "カテゴリー:Yardy",
+      "KR": "원제 : YARDY"
+    }
   },
   " CoMapper: starbucks ": {
     "Translation": " CoMapper: starbucks ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: 星巴克",
+      "TW": "標籤: 星巴克",
+      "US": "CoMapper: starbucks",
+      "JP": "タグ : スターバックス",
+      "KR": "원제 : Starbucks"
+    }
   },
   " Alien Reactor Overload 100%  ": {
     "Translation": " Alien Reactor Overload 100%  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外星反应堆 超负载 100%",
+      "TW": "外星反應堆 超負載 100%",
+      "US": "Alien Reactor Overload 100%",
+      "JP": "エイリアン・レイクター 100%",
+      "KR": "외계인 반응기 100 %"
+    }
   },
   " TO BE CONTINUED ": {
     "Translation": " TO BE CONTINUED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "未完待续。",
+      "TW": "未完待續。",
+      "US": "TO BE CONTINUED",
+      "JP": "つづく。",
+      "KR": "계속됩니다."
+    }
   },
   " Co-Mapper: starbucks ": {
     "Translation": " Co-Mapper: starbucks ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主条目:Starbucks",
+      "TW": "主條目:Starbucks",
+      "US": "Co-Mapper: starbucks",
+      "JP": "カテゴリー: スターバックス",
+      "KR": "원제 : Starbucks"
+    }
   }
 }

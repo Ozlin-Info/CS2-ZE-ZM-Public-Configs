@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Ported by KratosMafia": {
     "Translation": "Map Ported by KratosMafia",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图片来源:KratosMafia",
+      "TW": "圖片來源:KratosMafia",
+      "US": "Map Ported by KratosMafia",
+      "JP": "地図 によって提供される KratosMafia",
+      "KR": "지도 KratosMafia에 의해 가져온"
+    }
   },
   "Visit OpticalGaming.net": {
     "Translation": "Visit OpticalGaming.net",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "访问 OpticalGaming.net",
+      "TW": "訪問 OpticalGaming.net",
+      "US": "Visit OpticalGaming.net",
+      "JP": "OpticalGaming.net を参照",
+      "KR": "방문 OpticalGaming.net"
+    }
   }
 }

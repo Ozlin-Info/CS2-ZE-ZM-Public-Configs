@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "# 30 SECONDS GREEN GLOW IN DEFEND #": {
     "Translation": "# 30 SECONDS GREEN GLOW IN DEFEND #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#30秒绿色球在防守 #",
+      "TW": "#30秒綠色球在防守 #",
+      "US": "# 30 SECONDS GREEN GLOW IN DEFEND #",
+      "JP": "",
+      "KR": "# 30 초 녹색 점프 방어 #"
+    }
   },
   "# 5 SECONDS HUMANS TELEPORTING... #": {
     "Translation": "# 5 SECONDS HUMANS TELEPORTING... #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "# 5 SECONDS HUMANS TELEPORTING... #",
+      "JP": "",
+      "KR": ""
+    }
   },
   "# (1/5) Map Tip: Jump after the door opens, don't jump too early. #": {
     "Translation": "# (1/5) Map Tip: Jump after the door opens, don't jump too early. #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "# (1/5) Map Tip: Jump after the door opens, don't jump too early. #",
+      "JP": "#(1/5) 地図のヒント:ドアが開いた後にジャンプし、あまり早くジャンプしないでください。",
+      "KR": "# (1/5) 지도 팁 : 문이 열리면 점프하지 마십시오. #"
+    }
   },
   "# (2/5) Map Tip: Defend in the area surrounded by white neon light, so, defend in the bright area.. #": {
     "Translation": "# (2/5) Map Tip: Defend in the area surrounded by white neon light, so, defend in the bright area.. #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "# (2/5) Map Tip: Defend in the area surrounded by white neon light, so, defend in the bright area.. #",
+      "JP": "",
+      "KR": "# (2/5) 지도 팁 : 흰색 니온 빛으로 둘러싸인 지역에서 방어하십시오, 그래서 밝은 지역에서 방어하십시오. #"
+    }
   },
   "# (3/5) Map Tip: Humans have to stand in the bright area, if you stand in the dark place, you cannot teleport. #": {
     "Translation": "# (3/5) Map Tip: Humans have to stand in the bright area, if you stand in the dark place, you cannot teleport. #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "# (3/5) Map Tip: Humans have to stand in the bright area, if you stand in the dark place, you cannot teleport. #",
+      "JP": "",
+      "KR": ""
+    }
   },
   "# (4/5) Map Tip: If you are next to the defensive area, gravity becomes normal. If you are farther away, gravity decreases. #": {
     "Translation": "# (4/5) Map Tip: If you are next to the defensive area, gravity becomes normal. If you are farther away, gravity decreases. #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "# (4/5) Map Tip: If you are next to the defensive area, gravity becomes normal. If you are farther away, gravity decreases. #",
+      "JP": "",
+      "KR": "# (4/5) 지도 팁 : 당신이 방어 영역 옆에 있다면, 중력이 정상이됩니다."
+    }
   },
   "# (5/5) Map Tip: Good Lucks! #": {
     "Translation": "# (5/5) Map Tip: Good Lucks! #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#5/5) 地图提示: 好人! #",
+      "TW": "#5/5) 地圖提示: 好人! #",
+      "US": "# (5/5) Map Tip: Good Lucks! #",
+      "JP": "5 / 5 マップ ヒント: 良い ラッキー! #",
+      "KR": "# (5/5) 지도 팁 : 좋은 루크! #"
+    }
   },
   "# ZOMBIES TELEPORTED! #": {
     "Translation": "# ZOMBIES TELEPORTED! #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸已传送！",
+      "TW": "殭屍已傳送！",
+      "US": "# ZOMBIES TELEPORTED! #",
+      "JP": "ゾンビが転送された！",
+      "KR": "좀비가 순간이동했습니다!"
+    }
   },
   "# LAST 20 SECONDS #": {
     "Translation": "# LAST 20 SECONDS #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后20秒",
+      "TW": "最後20秒",
+      "US": "# LAST 20 SECONDS #",
+      "JP": "最後の20秒",
+      "KR": "# 마지막 20 초 #"
+    }
   },
   "# 30 SECONDS DEFEND #": {
     "Translation": "# 30 SECONDS DEFEND #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#30秒防守",
+      "TW": "#30秒防守",
+      "US": "# 30 SECONDS DEFEND #",
+      "JP": "30秒 防御",
+      "KR": "# 30 초 방어 #"
+    }
   },
   "# MAP: zombies are being helped. #": {
     "Translation": "# MAP: zombies are being helped. #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#MAP:僵尸正在得到帮助。",
+      "TW": "#MAP:殭屍正在得到幫助。",
+      "US": "# MAP: zombies are being helped. #",
+      "JP": "#MAP:ゾンビは助けられている。",
+      "KR": "#MAP : 좀비가 도움이됩니다. #"
+    }
   },
   "# HUMANS FALL BACK  DOOR OPENING FOR 10 SECONDS #": {
     "Translation": "# HUMANS FALL BACK  DOOR OPENING FOR 10 SECONDS #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "# HUMANS FALL BACK  DOOR OPENING FOR 10 SECONDS #",
+      "JP": "ヒューマンズが10秒間ドアを開ける",
+      "KR": "#인간은 10 초 동안 문을 열고 뒤로 떨어집니다 #"
+    }
   },
   "# TOUCH THE WHITE NEON LIGHT WALL #": {
     "Translation": "# TOUCH THE WHITE NEON LIGHT WALL #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "触摸白色光线墙",
+      "TW": "觸控白色光線牆",
+      "US": "# TOUCH THE WHITE NEON LIGHT WALL #",
+      "JP": "白い光の壁に触れましょう♪",
+      "KR": "# 화이트 네온 빛 벽에 접촉 #"
+    }
   },
   "# ZOMBIES TELEPORTED!!! #": {
     "Translation": "# ZOMBIES TELEPORTED!!! #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸已传送！",
+      "TW": "殭屍已傳送！",
+      "US": "# ZOMBIES TELEPORTED!!! #",
+      "JP": "ゾンビが転送された！",
+      "KR": "좀비가 순간이동했습니다!"
+    }
   },
   "# 20 SECONDS DEFEND #": {
     "Translation": "# 20 SECONDS DEFEND #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#20秒防守",
+      "TW": "#20秒防守",
+      "US": "# 20 SECONDS DEFEND #",
+      "JP": "20秒 防御",
+      "KR": "# 20 초 방어 #"
+    }
   },
   "# MAP: zombies are being helped... #": {
     "Translation": "# MAP: zombies are being helped... #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#MAP:僵尸正在得到帮助......",
+      "TW": "#MAP:殭屍正在得到幫助......",
+      "US": "# MAP: zombies are being helped... #",
+      "JP": "#MAP:ゾンビが助けられている...",
+      "KR": "#MAP : 좀비가 도움을 받고 있습니다. #"
+    }
   },
   "# 5 SECONDS DEFEND #": {
     "Translation": "# 5 SECONDS DEFEND #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#5秒防守",
+      "TW": "#5秒防守",
+      "US": "# 5 SECONDS DEFEND #",
+      "JP": "#5秒 防御",
+      "KR": "# 5 초 방어 #"
+    }
   },
   "# ALL HUMANS FALL BACK #": {
     "Translation": "# ALL HUMANS FALL BACK #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有人都落后了。",
+      "TW": "所有人都落後了。",
+      "US": "# ALL HUMANS FALL BACK #",
+      "JP": "「すべての人間が戻ってくる」",
+      "KR": "#모든 인간은 뒤로 떨어진다"
+    }
   },
   "# HUMANS FALL BACK - DOOR OPENING FOR 10 SECONDS #": {
     "Translation": "# HUMANS FALL BACK - DOOR OPENING FOR 10 SECONDS #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "# HUMANS FALL BACK - DOOR OPENING FOR 10 SECONDS #",
+      "JP": "",
+      "KR": "#인간이 뒤로 떨어지는 - 10 초 동안 문을 열어 #"
+    }
   },
   "# 20 Seconds For Door Opening... #": {
     "Translation": "# 20 Seconds For Door Opening... #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#20秒为门打开",
+      "TW": "#20秒為門開啟",
+      "US": "# 20 Seconds For Door Opening... #",
+      "JP": "ドアを開けるための20秒間・・・",
+      "KR": "# 20 초 문을 열기 위해 #"
+    }
   },
   "# 5 Seconds For Door Opening... #": {
     "Translation": "# 5 Seconds For Door Opening... #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "# 5 秒钟为门打开",
+      "TW": "# 5 秒鐘為門開啟",
+      "US": "# 5 Seconds For Door Opening... #",
+      "JP": "ドアを開けるための5秒間・・・",
+      "KR": "# 5 초 문을 열기 위해 #"
+    }
   },
   "# All Humans Fall Back! #": {
     "Translation": "# All Humans Fall Back! #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有人都落后了!",
+      "TW": "所有人都落後了!",
+      "US": "# All Humans Fall Back! #",
+      "JP": "「すべての人間が倒れてくる!」",
+      "KR": "# 모든 인간이 뒤로 떨어지는 것! #"
+    }
   }
 }

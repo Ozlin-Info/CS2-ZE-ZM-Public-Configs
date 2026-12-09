@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "++ Ze Temple Escape ++": {
     "Translation": "++ Ze Temple Escape ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 神庙逃避 +",
+      "TW": "+ 神廟逃避 +",
+      "US": "++ Ze Temple Escape ++",
+      "JP": "神殿からの脱出 ++",
+      "KR": "+ + 제 템플릿 탈출 +"
+    }
   },
   "++ Map by Matias-TM ++": {
     "Translation": "++ Map by Matias-TM ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Matias-TM",
+      "TW": "地圖作者：Matias-TM",
+      "US": "Map by Matias-TM",
+      "JP": "マップ制作：Matias-TM",
+      "KR": "맵 제작: Matias-TM"
+    }
   },
   "++ Ported to CS:GO by Matias-TM ++": {
     "Translation": "++ Ported to CS:GO by Matias-TM ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "++ 引入 CS:GO 由 Matias-TM ++",
+      "TW": "++ 引入 CS:GO 由 Matias-TM ++",
+      "US": "++ Ported to CS:GO by Matias-TM ++",
+      "JP": "++ マティアス・TM ++ によって CS:GO に導入",
+      "KR": "++ Matias-TM에 의해 CS:GO로 전송 ++"
+    }
   },
   "++ Torch prefab by Fibbs ++": {
     "Translation": "++ Torch prefab by Fibbs ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ Torch Prefab 由 Fibbs ++",
+      "TW": "+ Torch Prefab 由 Fibbs ++",
+      "US": "++ Torch prefab by Fibbs ++",
+      "JP": "+ トーク プレファブ によって Fibbs ++",
+      "KR": "+ 토크 프레파브 Fibbs ++"
+    }
   },
   "++ Modified textures by Matias-TM ++": {
     "Translation": "++ Modified textures by Matias-TM ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "++ 由Matias-TM ++ 修改的文本",
+      "TW": "++ 由Matias-TM ++ 修改的文字",
+      "US": "++ Modified textures by Matias-TM ++",
+      "JP": "++ Matias-TM によって変更されたテキスト ++",
+      "KR": "++ Matias-TM에 의해 수정 된 텍스트 ++"
+    }
   },
   "++ Crates breaks in 30 seconds ++": {
     "Translation": "++ Crates breaks in 30 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 克拉特在 30 秒内断裂 +",
+      "TW": "+ 克拉特在 30 秒內斷裂 +",
+      "US": "++ Crates breaks in 30 seconds ++",
+      "JP": "+ 30秒でクレーターが切断する +",
+      "KR": "+ 30 초 만에 크라테스가 끊어집니다 +"
+    }
   },
   "++ 5 seconds left! ++": {
     "Translation": "++ 5 seconds left! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "++ Fall back! ++": {
     "Translation": "++ Fall back! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ + 回归! +",
+      "TW": "+ + 迴歸! +",
+      "US": "++ Fall back! ++",
+      "JP": "+ 戻ってくる! +",
+      "KR": "+ + 다시 가져오세요! +"
+    }
   },
   "++ Wall breaks in 60 seconds ++": {
     "Translation": "++ Wall breaks in 60 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 墙壁在60秒内破裂 +",
+      "TW": "+ 牆壁在60秒內破裂 +",
+      "US": "++ Wall breaks in 60 seconds ++",
+      "JP": "+ 壁は60秒で壊れる +",
+      "KR": "+ 벽은 60 초 만에 붕괴됩니다 ++"
+    }
   }
 }

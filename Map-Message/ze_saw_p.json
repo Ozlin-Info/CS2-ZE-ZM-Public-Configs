@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By TaskuVaras": {
     "Translation": "Map By TaskuVaras",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：TaskuVaras",
+      "TW": "地圖作者：TaskuVaras",
+      "US": "Map by TaskuVaras",
+      "JP": "マップ制作：TaskuVaras",
+      "KR": "맵 제작: TaskuVaras"
+    }
   },
   "Watch out for traps!!!": {
     "Translation": "Watch out for traps!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看不见的陷阱!!!",
+      "TW": "看不見的陷阱!!!",
+      "US": "Watch out for traps!!!",
+      "JP": "トラップを見る!!!",
+      "KR": "트랙을 보세요!!"
+    }
   },
   " 1 Player needs to get into furnace  ": {
     "Translation": " 1 Player needs to get into furnace  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1 玩家需要进入炉子",
+      "TW": "1 玩家需要進入爐子",
+      "US": "1 Player needs to get into furnace",
+      "JP": "1 プレイヤーはオーブンに入る必要があります。",
+      "KR": "1 플레이어는 오븐에 들어가야합니다."
+    }
   },
   " keep zombies away for 45 seconds  ": {
     "Translation": " keep zombies away for 45 seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持僵尸45秒",
+      "TW": "保持殭屍45秒",
+      "US": "keep zombies away for 45 seconds",
+      "JP": "ゾンビを45秒間守る",
+      "KR": "좀비를 45초 동안 멀리하십시오."
+    }
   },
   " 5 more seconds  ": {
     "Translation": " 5 more seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 5 秒！",
+      "TW": "再等 5 秒！",
+      "US": "5 more seconds!",
+      "JP": "あと5秒！",
+      "KR": "5초만 더!"
+    }
   },
   " Keep ZOMBIES away for 60 second ": {
     "Translation": " Keep ZOMBIES away for 60 second ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持僵尸60秒",
+      "TW": "保持殭屍60秒",
+      "US": "Keep ZOMBIES away for 60 second",
+      "JP": "ゾンビを60秒間遠ざける",
+      "KR": "좀비를 60초 동안 멀리하십시오."
+    }
   },
   " nervegas released in spawn area  ": {
     "Translation": " nervegas released in spawn area  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经病毒释放在沙漠区",
+      "TW": "神經病毒釋放在沙漠區",
+      "US": "nervegas released in spawn area",
+      "JP": "スパウンエリアでリリース",
+      "KR": "스파우나 지역에서 풀려난 신경"
+    }
   },
   "Elevator coming in 30 sec": {
     "Translation": "Elevator coming in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯到达30秒",
+      "TW": "電梯到達30秒",
+      "US": "Elevator coming in 30 sec",
+      "JP": "エレベーター 30秒で到着",
+      "KR": "엘리베이터가 30초 안에 도착합니다."
+    }
   },
   "Elevator leaving in 7 sec": {
     "Translation": "Elevator leaving in 7 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在7秒内离开",
+      "TW": "電梯在7秒內離開",
+      "US": "Elevator leaving in 7 sec",
+      "JP": "7秒でエレベーターを離れる",
+      "KR": "엘리베이터가 7초 만에 떠난다."
+    }
   },
   " nervegas released in first traps  ": {
     "Translation": " nervegas released in first traps  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经病在第一陷阱中释放",
+      "TW": "神經病在第一陷阱中釋放",
+      "US": "nervegas released in first traps",
+      "JP": "神経ガスが最初のトラップでリリース",
+      "KR": "신경은 첫 엉덩이에서 풀려난다."
+    }
   },
   " Door opening in 30 seconds  ": {
     "Translation": " Door opening in 30 seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " Hold for 50 seconds  ": {
     "Translation": " Hold for 50 seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 50 秒！",
+      "TW": "守住 50 秒！",
+      "US": "Hold for 50 seconds",
+      "JP": "50秒間持ちこたえろ！",
+      "KR": "50초 동안 버텨!"
+    }
   },
   " nervegas released in elevator area  ": {
     "Translation": " nervegas released in elevator area  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经病在电梯区释放",
+      "TW": "神經病在電梯區釋放",
+      "US": "nervegas released in elevator area",
+      "JP": "エレベーターでリリースされた神経ガス",
+      "KR": "엘리베이터 구역에서 풀려난 신경기"
+    }
   },
   " generator room exploding in 75 seconds  ": {
     "Translation": " generator room exploding in 75 seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电源室在75秒内爆炸",
+      "TW": "電源室在75秒內爆炸",
+      "US": "generator room exploding in 75 seconds",
+      "JP": "75秒で爆発する発電所",
+      "KR": "75초 만에 폭발하는 발전기 방"
+    }
   },
   " 30 more seconds  ": {
     "Translation": " 30 more seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 30 秒！",
+      "TW": "再等 30 秒！",
+      "US": "30 more seconds!",
+      "JP": "あと30秒！",
+      "KR": "30초만 더!"
+    }
   },
   " 10 more seconds  ": {
     "Translation": " 10 more seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 10 秒！",
+      "TW": "再等 10 秒！",
+      "US": "10 more seconds!",
+      "JP": "あと10秒！",
+      "KR": "10초만 더!"
+    }
   },
   " bomb shelter opening ": {
     "Translation": " bomb shelter opening ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸避难所开放",
+      "TW": "爆炸避難所開放",
+      "US": "bomb shelter opening",
+      "JP": "爆弾 避難所開設",
+      "KR": "폭탄 쉼터 개방"
+    }
   },
   " shelter door closing!!  ": {
     "Translation": " shelter door closing!!  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "避难所门关闭!!",
+      "TW": "避難所門關閉!!",
+      "US": "shelter door closing!!",
+      "JP": "入口ドア閉鎖!!",
+      "KR": "옥수수 문 닫기!!"
+    }
   },
   " keep zombies away for 30 seconds  ": {
     "Translation": " keep zombies away for 30 seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持僵尸30秒",
+      "TW": "保持殭屍30秒",
+      "US": "keep zombies away for 30 seconds",
+      "JP": "ゾンビを30秒間守る",
+      "KR": "30초 동안 좀비를 벗어나라."
+    }
   },
   " furnace door opening in 20 sec  ": {
     "Translation": " furnace door opening in 20 sec  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内开门",
+      "TW": "20秒內開門",
+      "US": "furnace door opening in 20 sec",
+      "JP": "",
+      "KR": "오븐 문 열기 20초"
+    }
   },
   "-Map By TaskuVaras-": {
     "Translation": "-Map By TaskuVaras-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 TaskuVaras-",
+      "TW": "地圖 由 TaskuVaras-",
+      "US": "-Map By TaskuVaras-",
+      "JP": "地図 タスカウラス -",
+      "KR": "-지도 에 의해 TaskuVaras-"
+    }
   },
   "-Watch out for traps!!!-": {
     "Translation": "-Watch out for traps!!!-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待陷阱!!!",
+      "TW": "等待陷阱!!!",
+      "US": "-Watch out for traps!!!-",
+      "JP": "トラップをチェック!!",
+      "KR": "⁇ 을 쳐다보세요!!"
+    }
   }
 }

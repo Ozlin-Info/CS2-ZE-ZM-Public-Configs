@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "地图作者：ze探险家": {
     "Translation": "Mapper：ze探险家, EN translation: AllenW @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ze探险家",
+      "TW": "地圖作者：ze探險家",
+      "US": "Map by ze探险家",
+      "JP": "マップ制作：ze探险家",
+      "KR": "맵 제작: ze探险家"
+    }
   },
   "欢迎来到炽蓝仙野": {
     "Translation": "Welcome to the Ardenweald",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到炽蓝仙野",
+      "TW": "歡迎來到熾藍仙野",
+      "US": "Welcome to the Ardenweald",
+      "JP": "こんにちは、青い ⁇ 野へ。",
+      "KR": "블루  ⁇ 에 오신 것을 환영합니다."
+    }
   },
   "找出不同图案解锁机关": {
     "Translation": "Find the different patterns to unlock the mechanism",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找出不同图案解锁机关",
+      "TW": "找出不同圖案解鎖機關",
+      "US": "Find the different patterns to unlock the mechanism",
+      "JP": "さまざまなパターンを発見する オブロック機器",
+      "KR": "다양한 모델을 찾고 장치를 해제합니다."
+    }
   },
   "祝你好运": {
     "Translation": "Good luck",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运",
+      "TW": "祝你好運",
+      "US": "Good luck",
+      "JP": "おめでとうございます。",
+      "KR": "당신에게 행운을 바랍니다."
+    }
   },
   "还需要再等一会哦,10second left": {
     "Translation": "Need to wait a bit, 10 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等一下，还剩 10 秒。",
+      "TW": "再等一下，還剩 10 秒。",
+      "US": "Need to wait a bit, 10 seconds left",
+      "JP": "もう少し待って。残り10秒。",
+      "KR": "조금만 더 기다리세요. 10초 남았습니다."
+    }
   },
   "还需要再等一会哦,30second left": {
     "Translation": "Need to wait a bit, 30 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等一下，还剩 30 秒。",
+      "TW": "再等一下，還剩 30 秒。",
+      "US": "Need to wait a bit, 30 seconds left",
+      "JP": "もう少し待って。残り30秒。",
+      "KR": "조금만 더 기다리세요. 30초 남았습니다."
+    }
   },
   "石碑印记，指明道路。独一无二，引领前路": {
     "Translation": "The stone tablet marks the way. Unique and leads the path",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "石碑印记，指明道路。独一无二，引领前路",
+      "TW": "石碑印記，指明道路。獨一無二，引領前路",
+      "US": "The stone tablet marks the way. Unique and leads the path",
+      "JP": "石の印、道を示す。ユニークで、前道を導く。",
+      "KR": "벽돌 표지판, 길을 나타냅니다. 독특한, 전선을 인도"
+    }
   },
   "你好像走错了": {
     "Translation": "It seems you took a wrong turn",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你好像走错了",
+      "TW": "你好像走錯了",
+      "US": "It seems you took a wrong turn",
+      "JP": "間違っているように見える。",
+      "KR": "당신은 잘못된 것처럼 보입니다."
+    }
   },
   "前方的路很难走，要仔细辨别哦，5 seconds left": {
     "Translation": "The road ahead is difficult, be careful, 5 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方的路很难走，要仔细辨别哦，5 seconds left",
+      "TW": "前方的路很難走，要仔細辨別哦，5 seconds left",
+      "US": "The road ahead is difficult, be careful, 5 seconds left",
+      "JP": "前進の道は難しく、慎重に区別する 5 seconds left",
+      "KR": "걷는 길은 걷는 길이 쉬운 길인데, 걷는 길은 걷는 길인데, 걷는 길은 걷는 길인데, 5 seconds left."
+    }
   },
   "太好了，你找到了": {
     "Translation": "Great, you found it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太好了，你找到了",
+      "TW": "太好了，你找到了",
+      "US": "Great, you found it",
+      "JP": "素晴らしい、見つけました。",
+      "KR": "정말 좋았는데 찾았어요."
+    }
   },
   "你需要找到机关才能打开迷雾之门": {
     "Translation": "You need to find the mechanism to open the Mist Gate",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要找到机关才能打开迷雾之门",
+      "TW": "你需要找到機關才能開啟迷霧之門",
+      "US": "You need to find the mechanism to open the Mist Gate",
+      "JP": "霧の扉を開くために機器を見つける必要があります。",
+      "KR": "당신은 구름의 문을 열기 위해 기계를 찾아야합니다."
+    }
   },
   "同类同形，虚无之路。唯一印记，唯一正途": {
     "Translation": "Same kind, same shape, the path of nothingness. Unique mark, the only right way",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "同类同形，虚无之路。唯一印记，唯一正途",
+      "TW": "同類同形，虛無之路。唯一印記，唯一正途",
+      "US": "Same kind, same shape, the path of nothingness. Unique mark, the only right way",
+      "JP": "同様の形、無途の道、唯一の印、唯一の正しい道",
+      "KR": "유일한 흔적, 유일한 올바른 길"
+    }
   },
   "被你发现了": {
     "Translation": "You found it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "被你发现了",
+      "TW": "被你發現了",
+      "US": "You found it",
+      "JP": "あなたが発見した。",
+      "KR": "당신이 발견했습니다."
+    }
   }
 }

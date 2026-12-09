@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "keep 25S": {
     "Translation": "keep 25S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持25S",
+      "TW": "保持25S",
+      "US": "keep 25S",
+      "JP": "25S 続く",
+      "KR": "25S를 유지하기"
+    }
   },
   "keep 30S": {
     "Translation": "keep 30S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持30S",
+      "TW": "保持30S",
+      "US": "keep 30S",
+      "JP": "30S 続く",
+      "KR": "30S를 유지하기"
+    }
   },
   "we can get on the bridge in 30S": {
     "Translation": "we can get on the bridge in 30S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以在30S中到达桥梁。",
+      "TW": "我們可以在30S中到達橋樑。",
+      "US": "we can get on the bridge in 30S",
+      "JP": "橋に到着できるのは30年。",
+      "KR": "우리는 30S에서 다리에 도달 할 수 있습니다."
+    }
   },
   "we can get out in 30S": {
     "Translation": "we can get out in 30S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以在30S中获取",
+      "TW": "我們可以在30S中獲取",
+      "US": "we can get out in 30S",
+      "JP": "30Sで出ることができます。",
+      "KR": "우리는 30S에서 나올 수 있습니다."
+    }
   },
   "we should keep 30S": {
     "Translation": "we should keep 30S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们应该保持30S。",
+      "TW": "我們應該保持30S。",
+      "US": "we should keep 30S",
+      "JP": "30Sを維持する",
+      "KR": "우리는 30S를 유지해야합니다."
+    }
   },
   "boat wil leave in 10S": {
     "Translation": "boat wil leave in 10S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船要离开10S",
+      "TW": "船要離開10S",
+      "US": "boat wil leave in 10S",
+      "JP": "ボートは10Sで離れる。",
+      "KR": "배는 10S에서 떠나고 싶어합니다."
+    }
   },
   "we can get in to the garden 30S": {
     "Translation": "we can get in to the garden 30S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以进入30S花园。",
+      "TW": "我們可以進入30S花園。",
+      "US": "we can get in to the garden 30S",
+      "JP": "30Sの庭園に入ることができます。",
+      "KR": "우리는 정원 30S에 들어갈 수 있습니다."
+    }
   },
   "we should keep 45S": {
     "Translation": "we should keep 45S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须保持45S",
+      "TW": "我們必須保持45S",
+      "US": "we should keep 45S",
+      "JP": "45Sを維持する",
+      "KR": "우리는 45S를 유지해야합니다."
+    }
   },
   "nuke in 60s": {
     "Translation": "nuke in 60s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 60 秒后发生！",
+      "TW": "核爆將在 60 秒後發生！",
+      "US": "Nuke in 60 seconds!",
+      "JP": "60秒後に核爆発！",
+      "KR": "60초 후 핵폭발이 발생합니다!"
+    }
   },
   "map by zombielandsaga,hope you like this map of Chinese style.": {
     "Translation": "map by zombielandsaga,hope you like this map of Chinese style.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：zombielandsaga,hope you like this map of Chinese style.",
+      "TW": "地圖作者：zombielandsaga,hope you like this map of Chinese style.",
+      "US": "Map by zombielandsaga,hope you like this map of Chinese style.",
+      "JP": "マップ制作：zombielandsaga,hope you like this map of Chinese style.",
+      "KR": "맵 제작: zombielandsaga,hope you like this map of Chinese style."
+    }
   }
 }

@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Door will open in 20 sec ": {
     "Translation": "Door will open in 20 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "Go! ": {
     "Translation": "Go! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走！",
+      "TW": "走！",
+      "US": "Go!",
+      "JP": "行け！",
+      "KR": "가자!"
+    }
   },
   "metal gate open in 15 sec ": {
     "Translation": "metal gate open in 15 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金属门在15秒内开放",
+      "TW": "金屬門在15秒內開放",
+      "US": "metal gate open in 15 sec",
+      "JP": "金属ゲート 15秒で開放",
+      "KR": "금속 문은 15초 만에 열립니다."
+    }
   },
   "Tram departs in 20 sec ": {
     "Translation": "Tram departs in 20 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车在20秒内出发",
+      "TW": "電車在20秒內出發",
+      "US": "Tram departs in 20 sec",
+      "JP": "電車は20秒で出発。",
+      "KR": "트램은 20초 안에 출발합니다."
+    }
   },
   "Go open the door!! ": {
     "Translation": "Go open the door!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打开门吧!!!",
+      "TW": "開啟門吧!!!",
+      "US": "Go open the door!!",
+      "JP": "ドアを開け!!",
+      "KR": "문을 열어 주세요!!"
+    }
   },
   "Stair door opens in 15 sec ": {
     "Translation": "Stair door opens in 15 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "楼梯门在15秒内打开",
+      "TW": "樓梯門在15秒內開啟",
+      "US": "Stair door opens in 15 sec",
+      "JP": "階段ドアは15秒で開きます。",
+      "KR": "계단 문은 15초 안에 열립니다."
+    }
   },
   "Door open. Run! ": {
     "Translation": "Door open. Run! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,跑吧!",
+      "TW": "開門,跑吧!",
+      "US": "Door open. Run!",
+      "JP": "ドアが開いて走る!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   "Train will leave in 35 sec ": {
     "Translation": "Train will leave in 35 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车将在35秒内离开",
+      "TW": "火車將在35秒內離開",
+      "US": "Train will leave in 35 sec",
+      "JP": "電車は35秒で出発する。",
+      "KR": "기차는 35초 안에 출발한다."
+    }
   },
   "Door open by zombies": {
     "Translation": "Door open by zombies",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "被僵尸打开的门",
+      "TW": "被殭屍開啟的門",
+      "US": "Door open by zombies",
+      "JP": "ドアはゾンビに開かれる。",
+      "KR": ""
+    }
   },
   "Door will open in 20 sec or zombies trigger at once ": {
     "Translation": "Door will open in 20 sec or zombies trigger at once ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在20秒内打开,或者僵尸会立即启动",
+      "TW": "門將在20秒內開啟,或者殭屍會立即啟動",
+      "US": "Door will open in 20 sec or zombies trigger at once",
+      "JP": "ドアは20秒以内に開くか、ゾンビが一瞬で起動するか。",
+      "KR": "문은 20 초 안에 열리거나 좀비가 한 번에 발사됩니다."
+    }
   }
 }

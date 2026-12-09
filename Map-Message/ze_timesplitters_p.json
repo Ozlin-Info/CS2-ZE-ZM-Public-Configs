@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "## Doors Will Open in 30 Seconds ##": {
     "Translation": "## Doors Will Open in 30 Seconds ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##门将在30秒内打开",
+      "TW": "##門將在30秒內開啟",
+      "US": "## Doors Will Open in 30 Seconds ##",
+      "JP": "ドアは30秒で開きます♪",
+      "KR": "## 문은 30 초 안에 열립니다 ##"
+    }
   },
   "## Doors Will Open in 10 Seconds ##": {
     "Translation": "## Doors Will Open in 10 Seconds ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##门将在10秒内打开",
+      "TW": "##門將在10秒內開啟",
+      "US": "## Doors Will Open in 10 Seconds ##",
+      "JP": "ドアは10秒で開きます♪",
+      "KR": "## 문은 10 초 안에 열립니다 ##"
+    }
   },
   "## Doors Will Open in 5 Seconds ##": {
     "Translation": "## Doors Will Open in 5 Seconds ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##门将在5秒内打开",
+      "TW": "##門將在5秒內開啟",
+      "US": "## Doors Will Open in 5 Seconds ##",
+      "JP": "ドアは5秒で開きます♪",
+      "KR": "## 문은 5 초 안에 열립니다 ##"
+    }
   },
   "## Doors Open RUN ##": {
     "Translation": "## Doors Open RUN ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "## 门开放 跑步#",
+      "TW": "## 門開放 跑步#",
+      "US": "## Doors Open RUN ##",
+      "JP": "ドア・オープン・ルーン ##",
+      "KR": "# 문을 열어 # #"
+    }
   }
 }

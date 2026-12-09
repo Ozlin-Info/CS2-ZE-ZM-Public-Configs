@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "warmup": {
     "Translation": "warmup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖",
+      "TW": "溫暖",
+      "US": "warmup",
+      "JP": "温暖化",
+      "KR": "뜨거운"
+    }
   },
   "warmup 50s": {
     "Translation": "warmup 50s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖50年代",
+      "TW": "溫暖50年代",
+      "US": "warmup 50s",
+      "JP": "温暖化50",
+      "KR": "뜨거운 50"
+    }
   },
   "warmup 40s": {
     "Translation": "warmup 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖40",
+      "TW": "溫暖40",
+      "US": "warmup 40s",
+      "JP": "温暖化40",
+      "KR": "뜨거운 40"
+    }
   },
   "warmup 30s": {
     "Translation": "warmup 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖30",
+      "TW": "溫暖30",
+      "US": "warmup 30s",
+      "JP": "温暖化30",
+      "KR": "뜨거운 30"
+    }
   },
   "warmup 10s": {
     "Translation": "warmup 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖10S",
+      "TW": "溫暖10S",
+      "US": "warmup 10s",
+      "JP": "温暖化 10S",
+      "KR": "뜨거운 10S"
+    }
   },
   "warmup done": {
     "Translation": "warmup done",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖完成",
+      "TW": "溫暖完成",
+      "US": "warmup done",
+      "JP": "温暖化",
+      "KR": "뜨거운 일"
+    }
   },
   "OPENING IN 25s": {
     "Translation": "OPENING IN 25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25年代开放",
+      "TW": "25年代開放",
+      "US": "OPENING IN 25s",
+      "JP": "25年代のオープン",
+      "KR": "25년대에 열리는"
+    }
   },
   "OPENING": {
     "Translation": "OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开放",
+      "TW": "開放",
+      "US": "OPENING",
+      "JP": "オープン",
+      "KR": "오픈"
+    }
   },
   "OPENING IN 20s": {
     "Translation": "OPENING IN 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20年代开放",
+      "TW": "20年代開放",
+      "US": "OPENING IN 20s",
+      "JP": "20年代のオープン",
+      "KR": "20년대에 열리는"
+    }
   },
   "OPENING IN 5s": {
     "Translation": "OPENING IN 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5s 开幕式",
+      "TW": "5s 開幕式",
+      "US": "OPENING IN 5s",
+      "JP": "オープン 5S",
+      "KR": "오픈 5S"
+    }
   },
   "looks like these tubes can be broken": {
     "Translation": "looks like these tubes can be broken",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来这些管可以被打破。",
+      "TW": "看起來這些管可以被打破。",
+      "US": "looks like these tubes can be broken",
+      "JP": "これらの管が壊れるようだ。",
+      "KR": "이 튜브가 찢어질 수 있는 것 같아요."
+    }
   },
   "ok we broke all the tubes": {
     "Translation": "ok we broke all the tubes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们打破了所有的管道。",
+      "TW": "我們打破了所有的管道。",
+      "US": "ok we broke all the tubes",
+      "JP": "すべてのチューブを壊す。",
+      "KR": "우리는 모든 튜브를 찢어 버렸다."
+    }
   },
   "Erm looks like its flooding": {
     "Translation": "Erm looks like its flooding",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿尔及利亚看起来像洪水",
+      "TW": "阿爾及利亞看起來像洪水",
+      "US": "Erm looks like its flooding",
+      "JP": "エルムは洪水のように見える。",
+      "KR": "에르마는 홍수처럼 보인다."
+    }
   },
   "uh oh the doors are opening again": {
     "Translation": "uh oh the doors are opening again",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哦,哦,门又打开了。",
+      "TW": "哦,哦,門又開啟了。",
+      "US": "uh oh the doors are opening again",
+      "JP": "ドアが再び開きます。",
+      "KR": ""
+    }
   },
   " Pillar ascending in 60s ": {
     "Translation": " Pillar ascending in 60s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60年代升起的柱子",
+      "TW": "60年代升起的柱子",
+      "US": "Pillar ascending in 60s",
+      "JP": "60年代に上昇する柱",
+      "KR": "60년대에 상승하는 기둥"
+    }
   },
   " Pillar ascending in 45s ": {
     "Translation": " Pillar ascending in 45s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Pillar ascending in 45s",
+      "JP": "45年代に上昇するピアノ",
+      "KR": "45년대에 상승하는 기둥"
+    }
   },
   " Pillar ascending in 30s ": {
     "Translation": " Pillar ascending in 30s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30年代升起的柱子",
+      "TW": "30年代升起的柱子",
+      "US": "Pillar ascending in 30s",
+      "JP": "30年代に上昇する柱",
+      "KR": "30년대에 상승하는 기둥"
+    }
   },
   " Pillar ascending in 15s ": {
     "Translation": " Pillar ascending in 15s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Pillar ascending in 15s",
+      "JP": "15年代にピアノが上昇",
+      "KR": "15세기에 상승하는 기둥"
+    }
   },
   " Pillar ascending in 5s ": {
     "Translation": " Pillar ascending in 5s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5S上涨的柱子",
+      "TW": "5S上漲的柱子",
+      "US": "Pillar ascending in 5s",
+      "JP": "5Sでピアノアップ",
+      "KR": "5S에서 상승하는 기둥"
+    }
   }
 }

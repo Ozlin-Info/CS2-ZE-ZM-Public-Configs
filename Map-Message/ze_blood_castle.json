@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " This map is based on CSO ze_bloodcastle ": {
     "Translation": " This map is based on CSO ze_bloodcastle ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此地图基于 CSO ze_bloodcastle",
+      "TW": "此地圖基於 CSO ze_bloodcastle",
+      "US": "This map is based on CSO ze_bloodcastle",
+      "JP": "この地図は CSO ze_bloodcastle に基づいています。",
+      "KR": ""
+    }
   },
   " Map by Hestia ": {
     "Translation": " Map by Hestia ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Hestia",
+      "TW": "地圖作者：Hestia",
+      "US": "Map by Hestia",
+      "JP": "マップ制作：Hestia",
+      "KR": "맵 제작: Hestia"
+    }
   },
   " Door Will Open In 25 Seconds ": {
     "Translation": " Door Will Open In 25 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   }
 }

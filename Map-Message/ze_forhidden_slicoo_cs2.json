@@ -1,689 +1,1770 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 禁地斯狄科 ": {
     "Translation": "Forhidden Slicoo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "禁地斯狄科",
+      "TW": "禁地斯狄科",
+      "US": "Forhidden Slicoo",
+      "JP": "禁止スティーブ",
+      "KR": "금지 스티커"
+    }
   },
   " 本地图处于公开测试阶段,可能存在部分BUG,欢迎前往steam创意工坊留言反馈 ": {
     "Translation": "This map is in open testing phase, there may be some bugs. Please leave feedback on the Steam Workshop.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "本地图处于公开测试阶段,可能存在部分BUG,欢迎前往steam创意工坊留言反馈",
+      "TW": "本地圖處於公開測試階段,可能存在部分BUG,歡迎前往steam創意工坊留言反饋",
+      "US": "This map is in open testing phase, there may be some bugs. Please leave feedback on the Steam Workshop.",
+      "JP": "この地図は公開テストの段階であり、BUGの一部が存在する可能性があります、Steamクリエイティブワークショップへのご訪問をお待ちしております。",
+      "KR": "이 지도는 공개 테스트 단계에 있으며 일부 BUG가 있을 수 있습니다.Steam Creative Workshop에 오신 것을 환영합니다."
+    }
   },
   "--地图作者:黑岩,Fong|感谢tenshi.,mdxzl,lemon,tianli,气流对地图制作及移植的帮助,移植者:lopb,本地图需要cs2fix插件和lua解锁才能正常游玩--": {
     "Translation": "Map author: Heiyan. Thanks to tenshi, mdxzl, lemon, tianli, and Qi Liu for their help in map creation and porting. Porter: lopb. This map requires cs2fixes and lua unlocker to play properly. EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--地图作者:黑岩,Fong|感谢tenshi.,mdxzl,lemon,tianli,气流对地图制作及移植的帮助,移植者:lopb,本地图需要cs2fix插件和lua解锁才能正常游玩--",
+      "TW": "--地圖作者:黑巖,Fong|感謝tenshi.,mdxzl,lemon,tianli,氣流對地圖製作及移植的幫助,移植者:lopb,本地圖需要cs2fix外掛和lua解鎖才能正常遊玩--",
+      "US": "Map author: Heiyan. Thanks to tenshi, mdxzl, lemon, tianli, and Qi Liu for their help in map creation and porting. Porter: lopb. This map requires cs2fixes and lua unlocker to play properly. EN Translation: Allenw @ Ozlin server",
+      "JP": "-- 地図の著者: ブラック岩、Fong♰ ありがとうtenshi.,mdxzl、lemon、tianli、地図の作成と移植のためのエアストリームの助け、移植者:lopb、地図は、CS2fix プラグインとlua オープンを必要とし、正常にプレイするために--",
+      "KR": "-- 지도 저자: 블랙 스톤, Fong♰ 감사 tenshi.,mdxzl,lemon,tianli, 지도의 제작 및 이식에 대한 공기 흐름의 도움, 이식자:lopb, 현지 지도가 필요cs2fix 플러그인과lua 열쇠를 정상적으로 재생할 수 있도록--"
+    }
   },
   " 拉法库巴封印了石碑的魔力,我们必须找到他! ": {
     "Translation": "Rafakuba has sealed the magic of the stone tablet; we must find him!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拉法库巴封印了石碑的魔力,我们必须找到他!",
+      "TW": "拉法庫巴封印了石碑的魔力,我們必須找到他!",
+      "US": "Rafakuba has sealed the magic of the stone tablet; we must find him!",
+      "JP": "ラファクバは石の彫刻の魔法を封印し、私たちは彼を見つけなければなりません!",
+      "KR": "라파쿠바는 기적의 마법을 닫았고, 우리는 그를 찾아야합니다!"
+    }
   },
   "传送25秒后将被打开": {
     "Translation": "The teleportation will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送25秒后将被打开",
+      "TW": "傳送25秒後將被開啟",
+      "US": "The teleportation will open in 25 seconds.",
+      "JP": "送信後25秒で開きます。",
+      "KR": "전송 후 25 초 후에 열립니다."
+    }
   },
   "一名玩家拾取了【寒风】": {
     "Translation": "A player has picked up [Cold Wind].",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【寒风】",
+      "TW": "一名玩家拾取了【寒風】",
+      "US": "A player has picked up [Cold Wind].",
+      "JP": "プレイヤーが取り上げた。",
+      "KR": "한 명의 선수가 그를 잡았다."
+    }
   },
   "晶体被破坏，周围的空气变得异常": {
     "Translation": "The crystal is destroyed, and the surrounding air becomes unusual.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "晶体被破坏，周围的空气变得异常",
+      "TW": "晶體被破壞，周圍的空氣變得異常",
+      "US": "The crystal is destroyed, and the surrounding air becomes unusual.",
+      "JP": "水晶が壊れて、周りの空気が異常になる。",
+      "KR": "크리스탈이 파괴되고 주변의 공기가 비정상화됩니다."
+    }
   },
   "净化水晶已经解封": {
     "Translation": "The Purification Crystal has been unsealed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "净化水晶已经解封",
+      "TW": "淨化水晶已經解封",
+      "US": "The Purification Crystal has been unsealed.",
+      "JP": "クリスタルクリーニングが解除されました。",
+      "KR": "크리스탈 청소가 폐쇄되었습니다."
+    }
   },
   "有一名玩家化身成为了【精灵法师】": {
     "Translation": "A player has transformed into a [Spirit Mage].",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一名玩家化身成为了【精灵法师】",
+      "TW": "有一名玩家化身成為了【精靈法師】",
+      "US": "A player has transformed into a [Spirit Mage].",
+      "JP": "一人のプレイヤーが現れました。",
+      "KR": "한 명의 플레이어가 움직이게 되었습니다."
+    }
   },
   "一名玩家拾取了【暴风雪】": {
     "Translation": "A player has picked up [Blizzard].",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【暴风雪】",
+      "TW": "一名玩家拾取了【暴風雪】",
+      "US": "A player has picked up [Blizzard].",
+      "JP": "プレイヤーが取り上げた。",
+      "KR": "한 명의 선수가 그를 잡았다."
+    }
   },
   "一名玩家拾取了【治疗法杖】": {
     "Translation": "A player has picked up [Healing Staff].",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【治疗法杖】",
+      "TW": "一名玩家拾取了【治療法杖】",
+      "US": "A player has picked up [Healing Staff].",
+      "JP": "プレイヤーが取り上げた。",
+      "KR": "한 명의 선수가 그를 잡았다."
+    }
   },
   "斯狄科雪域大门将在60秒后打开": {
     "Translation": "The gate to the Slicco Snowfield will open in 60 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "斯狄科雪域大门将在60秒后打开",
+      "TW": "斯狄科雪域大門將在60秒後開啟",
+      "US": "The gate to the Slicco Snowfield will open in 60 seconds.",
+      "JP": "スティコの雪地のドアは60秒で開きます。",
+      "KR": "스디코 스노우도나 문은 60초 후에 열립니다."
+    }
   },
   "一名玩家拾取了【冰垒】": {
     "Translation": "A player has picked up [Ice Barrier].",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【冰垒】",
+      "TW": "一名玩家拾取了【冰壘】",
+      "US": "A player has picked up [Ice Barrier].",
+      "JP": "一人のプレイヤーがアイスを取り出した。",
+      "KR": "한 플레이어가 아이스크림을 꺼냈다."
+    }
   },
   "斯狄科雪域大门将在10秒后打开": {
     "Translation": "The gate to the Slicco Snowfield will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "斯狄科雪域大门将在10秒后打开",
+      "TW": "斯狄科雪域大門將在10秒後開啟",
+      "US": "The gate to the Slicco Snowfield will open in 10 seconds.",
+      "JP": "スティコの雪地のドアは10秒後に開きます。",
+      "KR": "스디코 스노우도나 문은 10초 후에 열립니다."
+    }
   },
   "攻击岩石的脆弱部分!": {
     "Translation": "Attack the weak part of the rock!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "攻击岩石的脆弱部分!",
+      "TW": "攻擊岩石的脆弱部分!",
+      "US": "Attack the weak part of the rock!",
+      "JP": "岩の脆弱な部分を攻撃!",
+      "KR": "바위의 취약한 부분을 공격!"
+    }
   },
   "也许冰磊可以帮助我们": {
     "Translation": "Maybe Ice Barrier Cube can help us.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许冰磊可以帮助我们",
+      "TW": "也許冰磊可以幫助我們",
+      "US": "Maybe Ice Barrier Cube can help us.",
+      "JP": "アイスクリームが私たちを助けるかもしれない。",
+      "KR": "아이스크림이 우리를 도울 수 있을지도 모른다."
+    }
   },
   "斯狄科雪域大门将在5秒后关闭": {
     "Translation": "The gate to the Slicco Snowfield will close in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "斯狄科雪域大门将在5秒后关闭",
+      "TW": "斯狄科雪域大門將在5秒後關閉",
+      "US": "The gate to the Slicco Snowfield will close in 5 seconds.",
+      "JP": "スティコの雪地門は5秒後に閉鎖される。",
+      "KR": "스디코 스노우도나 문은 5초 후에 닫혀있다."
+    }
   },
   "20秒后打开石门": {
     "Translation": "The stone door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后打开石门",
+      "TW": "20秒後開啟石門",
+      "US": "The stone door will open in 20 seconds.",
+      "JP": "20秒で石の扉を開ける。",
+      "KR": "20초 후에 돌 문을 열어보세요."
+    }
   },
   "等待5秒封锁解除": {
     "Translation": "Wait 5 seconds for the blockade to be lifted.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待5秒封锁解除",
+      "TW": "等待5秒封鎖解除",
+      "US": "Wait 5 seconds for the blockade to be lifted.",
+      "JP": "ブロック解除を待つ5秒",
+      "KR": "5초를 기다리며 잠금을 해제합니다."
+    }
   },
   "封锁已解除，我们继续前进!": {
     "Translation": "The blockade has been lifted, let's move forward!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封锁已解除，我们继续前进!",
+      "TW": "封鎖已解除，我們繼續前進!",
+      "US": "The blockade has been lifted, let's move forward!",
+      "JP": "ブロックが解除され、我々は前進する!",
+      "KR": "막대기가 해제되었고, 앞으로 나아가자!"
+    }
   },
   "一名玩家拾取了【圣盾】": {
     "Translation": "A player has picked up [Holy Shield].",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【圣盾】",
+      "TW": "一名玩家拾取了【聖盾】",
+      "US": "A player has picked up [Holy Shield].",
+      "JP": "プレイヤーが捕まえた。",
+      "KR": "한 명의 선수가 그를 잡았다."
+    }
   },
   " 20秒后升起石柱 ": {
     "Translation": "The stone pillar will rise in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后升起石柱",
+      "TW": "20秒後升起石柱",
+      "US": "The stone pillar will rise in 20 seconds.",
+      "JP": "20秒で石柱を上げる。",
+      "KR": "20초 후에 돌을 올리다."
+    }
   },
   "大门将在40秒后打开": {
     "Translation": "The gate will open in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在40秒后打开",
+      "TW": "大門將在40秒後開啟",
+      "US": "The gate will open in 40 seconds.",
+      "JP": "ドアは40秒後に開きます。",
+      "KR": "문은 40초 후에 열립니다."
+    }
   },
   "圣盾消失了": {
     "Translation": "The Holy Shield has disappeared.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣盾消失了",
+      "TW": "聖盾消失了",
+      "US": "The Holy Shield has disappeared.",
+      "JP": "神聖な盾が消えた。",
+      "KR": "성전이 사라졌다."
+    }
   },
   "右侧拉杆已拉动": {
     "Translation": "The right lever has been pulled.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右侧拉杆已拉动",
+      "TW": "右側拉桿已拉動",
+      "US": "The right lever has been pulled.",
+      "JP": "右側のスイッチが引っ張られています。",
+      "KR": "오른쪽 끈이 끌려 갔다."
+    }
   },
   "左侧拉杆已拉动": {
     "Translation": "The left lever has been pulled.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左侧拉杆已拉动",
+      "TW": "左側拉桿已拉動",
+      "US": "The left lever has been pulled.",
+      "JP": "左側のスイッチが引っ張られています。",
+      "KR": "왼쪽 꼬리가 끌려 갔다."
+    }
   },
   "大门将在50秒后被摧毁": {
     "Translation": "The gate will be destroyed in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在50秒后被摧毁",
+      "TW": "大門將在50秒後被摧毀",
+      "US": "The gate will be destroyed in 50 seconds.",
+      "JP": "ドアは50秒後に破壊される。",
+      "KR": "문은 50초 후에 파괴될 것이다."
+    }
   },
   " 10秒后僵尸传送 ": {
     "Translation": "Zombies will teleport in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后僵尸传送",
+      "TW": "10秒後殭屍傳送",
+      "US": "Zombies will teleport in 10 seconds.",
+      "JP": "10秒後、ゾンビが送られました。",
+      "KR": "10초 후에 좀비가 전달되었습니다."
+    }
   },
   "大门将在10秒后打开": {
     "Translation": "The gate will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在10秒后打开",
+      "TW": "大門將在10秒後開啟",
+      "US": "The gate will open in 10 seconds.",
+      "JP": "ドアは10秒後に開きます。",
+      "KR": "문은 10초 후에 열립니다."
+    }
   },
   "炸弹将在20秒后爆炸": {
     "Translation": "The bomb will explode in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "炸弹将在20秒后爆炸",
+      "TW": "炸彈將在20秒後爆炸",
+      "US": "The bomb will explode in 20 seconds.",
+      "JP": "爆弾は20秒後に爆発する。",
+      "KR": "폭탄은 20초 후에 폭발할 것이다."
+    }
   },
   "5秒后右侧门开放": {
     "Translation": "The right door will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后右侧门开放",
+      "TW": "5秒後右側門開放",
+      "US": "The right door will open in 5 seconds.",
+      "JP": "5秒後、右側のドアが開きます。",
+      "KR": "5초 후 오른쪽 문이 열립니다."
+    }
   },
   "5秒后左侧门开放": {
     "Translation": "The left door will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后左侧门开放",
+      "TW": "5秒後左側門開放",
+      "US": "The left door will open in 5 seconds.",
+      "JP": "5秒後、左側のドアが開きます。",
+      "KR": "5초 후에 왼쪽 문이 열립니다."
+    }
   },
   "大门将在30秒后被摧毁": {
     "Translation": "The gate will be destroyed in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在30秒后被摧毁",
+      "TW": "大門將在30秒後被摧毀",
+      "US": "The gate will be destroyed in 30 seconds.",
+      "JP": "ドアは30秒後に破壊される。",
+      "KR": "문은 30초 후에 파괴됩니다."
+    }
   },
   "大门将在30秒后打开": {
     "Translation": "The gate will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在30秒后打开",
+      "TW": "大門將在30秒後開啟",
+      "US": "The gate will open in 30 seconds.",
+      "JP": "ドアは30秒後に開きます。",
+      "KR": "문은 30초 후에 열립니다."
+    }
   },
   "大门将在10秒后被摧毁": {
     "Translation": "The gate will be destroyed in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在10秒后被摧毁",
+      "TW": "大門將在10秒後被摧毀",
+      "US": "The gate will be destroyed in 10 seconds.",
+      "JP": "ドアは10秒後に破壊される。",
+      "KR": "문은 10초 후에 파괴됩니다."
+    }
   },
   "传送将在20秒后打开": {
     "Translation": "The teleport will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送将在20秒后打开",
+      "TW": "傳送將在20秒後開啟",
+      "US": "The teleport will open in 20 seconds.",
+      "JP": "送信は20秒後に開きます。",
+      "KR": "전송은 20초 후에 열립니다."
+    }
   },
   "大门将在5秒后被摧毁": {
     "Translation": "The gate will be destroyed in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在5秒后被摧毁",
+      "TW": "大門將在5秒後被摧毀",
+      "US": "The gate will be destroyed in 5 seconds.",
+      "JP": "ドアは5秒後に破壊される。",
+      "KR": "문은 5초 후에 파괴됩니다."
+    }
   },
   "晶体被破坏,周围的空气变得猛烈": {
     "Translation": "The crystal is destroyed, and the surrounding air becomes intense.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "晶体被破坏,周围的空气变得猛烈",
+      "TW": "晶體被破壞,周圍的空氣變得猛烈",
+      "US": "The crystal is destroyed, and the surrounding air becomes intense.",
+      "JP": "水晶が壊れ、周囲の空気が激しくなった。",
+      "KR": "크리스탈이 파괴되었고, 주변의 공기가 강해졌다."
+    }
   },
   "大门将在5秒后打开": {
     "Translation": "The gate will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在5秒后打开",
+      "TW": "大門將在5秒後開啟",
+      "US": "The gate will open in 5 seconds.",
+      "JP": "ドアは5秒後に開きます。",
+      "KR": "문은 5초 후에 열립니다."
+    }
   },
   "传送将在5秒后打开": {
     "Translation": "The teleport will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送将在5秒后打开",
+      "TW": "傳送將在5秒後開啟",
+      "US": "The teleport will open in 5 seconds.",
+      "JP": "送信は5秒後に開きます。",
+      "KR": "전송은 5초 후에 열립니다."
+    }
   },
   " 凡人!止步于此! ": {
     "Translation": "Mortal! Stop here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "凡人!止步于此!",
+      "TW": "凡人!止步於此!",
+      "US": "Mortal! Stop here!",
+      "JP": "やめろ!ここでやめろ!",
+      "KR": "이곳을 멈추라! - 이곳을 멈추라"
+    }
   },
   "40秒后炸毁岩石": {
     "Translation": "Rocks will be destroyed in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒后炸毁岩石",
+      "TW": "40秒後炸燬岩石",
+      "US": "Rocks will be destroyed in 40 seconds.",
+      "JP": "40秒で岩を爆発させた。",
+      "KR": "40초 후에 바위가 폭발했다."
+    }
   },
   " 瞭望塔的玻璃以及悬崖的石头7秒后碎开 ": {
     "Translation": "The glass of the lookout tower and the rocks of the cliff will shatter in 7 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "瞭望塔的玻璃以及悬崖的石头7秒后碎开",
+      "TW": "瞭望塔的玻璃以及懸崖的石頭7秒後碎開",
+      "US": "The glass of the lookout tower and the rocks of the cliff will shatter in 7 seconds.",
+      "JP": "塔のガラスと岩の石が7秒後に壊れた。",
+      "KR": "탑의 유리와 바위의 돌이 7초 후에 찢어졌다."
+    }
   },
   " 瞭望塔玻璃以及悬崖的石头碎开! ": {
     "Translation": "The glass of the lookout tower and the rocks of the cliff have shattered!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "瞭望塔玻璃以及悬崖的石头碎开!",
+      "TW": "瞭望塔玻璃以及懸崖的石頭碎開!",
+      "US": "The glass of the lookout tower and the rocks of the cliff have shattered!",
+      "JP": "タワーのガラスと岩の岩が壊れて見る!",
+      "KR": "탑의 유리와 바위의 돌이 찢어지는 것을 보십시오!"
+    }
   },
   " 这将是最后一次警告! ": {
     "Translation": "This will be the last warning!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这将是最后一次警告!",
+      "TW": "這將是最後一次警告!",
+      "US": "This will be the last warning!",
+      "JP": "これが最後の警告です!",
+      "KR": "이것은 마지막 경고가 될 것입니다!"
+    }
   },
   "45秒后进入埃洛斯宫殿": {
     "Translation": "Enter the Elos Palace in 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45秒后进入埃洛斯宫殿",
+      "TW": "45秒後進入埃洛斯宮殿",
+      "US": "Enter the Elos Palace in 45 seconds.",
+      "JP": "45秒でエロス宮殿に入る。",
+      "KR": "45초 후에 엘로스 궁전에 들어가기"
+    }
   },
   "5秒后炸毁岩石": {
     "Translation": "Rocks will be destroyed in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后炸毁岩石",
+      "TW": "5秒後炸燬岩石",
+      "US": "Rocks will be destroyed in 5 seconds.",
+      "JP": "5秒で岩を爆発させた。",
+      "KR": "5초 후에 바위가 폭발했다."
+    }
   },
   "5秒后进入埃洛斯宫殿": {
     "Translation": "Enter the Elos Palace in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后进入埃洛斯宫殿",
+      "TW": "5秒後進入埃洛斯宮殿",
+      "US": "Enter the Elos Palace in 5 seconds.",
+      "JP": "5秒後、エロス宮殿に入る。",
+      "KR": "5초 후에 엘로스 궁전에 들어갑니다."
+    }
   },
   "5秒后捷径路开放": {
     "Translation": "The shortcut will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后捷径路开放",
+      "TW": "5秒後捷徑路開放",
+      "US": "The shortcut will open in 5 seconds.",
+      "JP": "5秒後、短い道が開かれます。",
+      "KR": "5초 후에 짧은 도로가 열립니다."
+    }
   },
   "35秒后门打开": {
     "Translation": "The door will open in 35 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒后门打开",
+      "TW": "35秒後門開啟",
+      "US": "The door will open in 35 seconds.",
+      "JP": "35秒後ドアがオープン。",
+      "KR": "35초 뒤에 문이 열려있다."
+    }
   },
   "5秒后门打开": {
     "Translation": "The door will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后门打开",
+      "TW": "5秒後門開啟",
+      "US": "The door will open in 5 seconds.",
+      "JP": "5秒後、ドアが開きます。",
+      "KR": "5초 뒤에 문이 열립니다."
+    }
   },
   "发生了意料之外的事情，水开始上涨了！": {
     "Translation": "Something unexpected happened, the water is starting to rise!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发生了意料之外的事情，水开始上涨了！",
+      "TW": "發生了意料之外的事情，水開始上漲了！",
+      "US": "Something unexpected happened, the water is starting to rise!",
+      "JP": "意外なことが起こり、水が上がり始めた。",
+      "KR": "예기치 않은 일이 일어났고, 물이 올라가기 시작했습니다!"
+    }
   },
   "25秒后门打开": {
     "Translation": "The door will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒后门打开",
+      "TW": "25秒後門開啟",
+      "US": "The door will open in 25 seconds.",
+      "JP": "25秒後、ドアが開きます。",
+      "KR": "25초 뒤에 문이 열려있다."
+    }
   },
   "40秒后门打开": {
     "Translation": "The door will open in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒后门打开",
+      "TW": "40秒後門開啟",
+      "US": "The door will open in 40 seconds.",
+      "JP": "40秒後ドアがオープン。",
+      "KR": "40초 뒤에 문이 열려있다."
+    }
   },
   "20秒后门打开": {
     "Translation": "The door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后门打开",
+      "TW": "20秒後門開啟",
+      "US": "The door will open in 20 seconds.",
+      "JP": "20秒後ドアがオープン。",
+      "KR": "20초 뒤에 문이 열려있다."
+    }
   },
   "50秒后门打开": {
     "Translation": "The door will open in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒后门打开",
+      "TW": "50秒後門開啟",
+      "US": "The door will open in 50 seconds.",
+      "JP": "50秒後ドアがオープン。",
+      "KR": "50초 뒤쪽 문이 열려 있습니다."
+    }
   },
   "门将在20秒后打开": {
     "Translation": "The door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在20秒后打开",
+      "TW": "門將在20秒後開啟",
+      "US": "The door will open in 20 seconds.",
+      "JP": "ドアは20秒後に開きます。",
+      "KR": "문은 20초 후에 열립니다."
+    }
   },
   "也许还需要防守最多10秒 :3 ": {
     "Translation": "We may need to defend for 10 more seconds :3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许还需要防守最多10秒 :3",
+      "TW": "也許還需要防守最多10秒 :3",
+      "US": "We may need to defend for 10 more seconds :3",
+      "JP": "",
+      "KR": "최대 10초 정도의 방어가 필요할 수 있습니다. :3"
+    }
   },
   "15秒后门打开": {
     "Translation": "The door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒后门打开",
+      "TW": "15秒後門開啟",
+      "US": "The door will open in 15 seconds.",
+      "JP": "15秒後、ドアが開きます。",
+      "KR": "15초 뒤에 문이 열려있다."
+    }
   },
   "传送20秒后打开": {
     "Translation": "The teleport will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送20秒后打开",
+      "TW": "傳送20秒後開啟",
+      "US": "The teleport will open in 20 seconds.",
+      "JP": "送信後20秒で開きます。",
+      "KR": "전송 후 20초 후에 열립니다."
+    }
   },
   " 人类!别碰我! ": {
     "Translation": "Human! Dont touch me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类!别碰我!",
+      "TW": "人類!別碰我!",
+      "US": "Human! Dont touch me!",
+      "JP": "人間!私に触れないで!",
+      "KR": "인류, 저를 만지지 마세요!"
+    }
   },
   "僵尸已经拾取了【冰环】": {
     "Translation": " A zombie has picked up the [Ice Ring] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸已经拾取了【冰环】",
+      "TW": "殭屍已經拾取了【冰環】",
+      "US": "A zombie has picked up the [Ice Ring]",
+      "JP": "ゾンビはすでに取り上げられています。",
+      "KR": "좀비는 이미 잡혔다."
+    }
   },
   "【雷沃尔熊人】已经苏醒了": {
     "Translation": " The [Revor Bear] has awakened ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【雷沃尔熊人】已经苏醒了",
+      "TW": "【雷沃爾熊人】已經甦醒了",
+      "US": "The [Revor Bear] has awakened",
+      "JP": "レヴァル・クマが目覚めた。",
+      "KR": "⁇ 은 깨어났다."
+    }
   },
   "我们需要摧毁岩石": {
     "Translation": " We need to destroy the rock ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要摧毁岩石",
+      "TW": "我們需要摧毀岩石",
+      "US": "We need to destroy the rock",
+      "JP": "岩を破壊する必要がある。",
+      "KR": "우리는 바위를 파괴해야합니다."
+    }
   },
   "僵尸已经拾取了【生命分离】": {
     "Translation": " A zombie has picked up [Life Separation] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸已经拾取了【生命分离】",
+      "TW": "殭屍已經拾取了【生命分離】",
+      "US": "A zombie has picked up [Life Separation]",
+      "JP": "ゾンビはすでに取り上げられています。",
+      "KR": "좀비는 이미 구출되었습니다."
+    }
   },
   "等待封锁解除": {
     "Translation": " Waiting for the seal to be unlocked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待封锁解除",
+      "TW": "等待封鎖解除",
+      "US": "Waiting for the seal to be unlocked",
+      "JP": "封鎖解除を待つ。",
+      "KR": "폐쇄를 기다리며"
+    }
   },
   " 狩猎!开始了! ": {
     "Translation": " Hunt! It has begun! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "狩猎!开始了!",
+      "TW": "狩獵!開始了!",
+      "US": "Hunt! It has begun!",
+      "JP": "狩り!始まりました!",
+      "KR": "사냥이 시작되었습니다!"
+    }
   },
   "右侧门已开放": {
     "Translation": " The right door has been opened ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右侧门已开放",
+      "TW": "右側門已開放",
+      "US": "The right door has been opened",
+      "JP": "右側のドアが開いています。",
+      "KR": "오른쪽 문이 열려 있습니다."
+    }
   },
   "瞭望塔的玻璃会在10秒后破碎": {
     "Translation": " The glass of the watchtower will shatter in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "瞭望塔的玻璃会在10秒后破碎",
+      "TW": "瞭望塔的玻璃會在10秒後破碎",
+      "US": "The glass of the watchtower will shatter in 10 seconds",
+      "JP": "見る塔のガラスは10秒で壊れる。",
+      "KR": "시각 탑의 유리가 10초 후에 찢어질 것이다."
+    }
   },
   "捷径路开放": {
     "Translation": " The shortcut is open ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "捷径路开放",
+      "TW": "捷徑路開放",
+      "US": "The shortcut is open",
+      "JP": "短路開通",
+      "KR": "짧은 길이 열려있다."
+    }
   },
   "精灵法师被击败!": {
     "Translation": " The Spirit Mage has been defeated! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "精灵法师被击败!",
+      "TW": "精靈法師被擊敗!",
+      "US": "The Spirit Mage has been defeated!",
+      "JP": "魔法使いが敗北!",
+      "KR": "마법사가 패배했다!"
+    }
   },
   "一名玩家拾取了【寒霜剑】": {
     "Translation": " A player has picked up the [Frost Sword] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【寒霜剑】",
+      "TW": "一名玩家拾取了【寒霜劍】",
+      "US": "A player has picked up the [Frost Sword]",
+      "JP": "プレイヤーが捕まえた。",
+      "KR": "한 명의 선수가 그를 잡았습니다."
+    }
   },
   "晶体被破坏，周围的空气开始凝结": {
     "Translation": " The crystal has been destroyed, and the surrounding air begins to condense ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "晶体被破坏，周围的空气开始凝结",
+      "TW": "晶體被破壞，周圍的空氣開始凝結",
+      "US": "The crystal has been destroyed, and the surrounding air begins to condense",
+      "JP": "クリスタルが壊れて、周囲の空気が凝固し始める。",
+      "KR": "크리스탈이 파괴되었고, 주변의 공기가 흔들리기 시작했습니다."
+    }
   },
   "当心!阿拉斯的幻影摧毁了桥梁!": {
     "Translation": " Beware! Alass's apparition has destroyed the bridge! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当心!阿拉斯的幻影摧毁了桥梁!",
+      "TW": "當心!阿拉斯的幻影摧毀了橋樑!",
+      "US": "Beware! Alass's apparition has destroyed the bridge!",
+      "JP": "アラスの幻想が橋を破壊!",
+      "KR": "아라스의 환상이 다리를 파괴했습니다!"
+    }
   },
   "剩余20秒": {
     "Translation": " 20 seconds remaining ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余20秒",
+      "TW": "剩餘20秒",
+      "US": "20 seconds remaining",
+      "JP": "残り20秒。",
+      "KR": "나머지 20초"
+    }
   },
   "剩余15秒": {
     "Translation": " 15 seconds remaining ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余15秒",
+      "TW": "剩餘15秒",
+      "US": "15 seconds remaining",
+      "JP": "残り15秒。",
+      "KR": "나머지 15초"
+    }
   },
   " 你们犯下了弥天之罪,回来迎接你们的审判吧! ": {
     "Translation": " You have committed a heinous crime, come back to face your judgment! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你们犯下了弥天之罪,回来迎接你们的审判吧!",
+      "TW": "你們犯下了彌天之罪,回來迎接你們的審判吧!",
+      "US": "You have committed a heinous crime, come back to face your judgment!",
+      "JP": "あなたがたは罪を犯したので、あなたがたの裁きに戻って来なさい。",
+      "KR": "너희가 죄를 짓고 다시 너희의 심판을 받으라."
+    }
   },
   " 阿拉斯正在注视着你! ": {
     "Translation": " Arras is watching you! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿拉斯正在注视着你!",
+      "TW": "阿拉斯正在注視著你!",
+      "US": "Arras is watching you!",
+      "JP": "アラスはあなたを見ている!",
+      "KR": "알라스는 당신을 지켜보고 있습니다!"
+    }
   },
   "70秒后关闭斯狄科雪域大门": {
     "Translation": " The Slicco Snowfield gate will close in 70 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "70秒后关闭斯狄科雪域大门",
+      "TW": "70秒後關閉斯狄科雪域大門",
+      "US": "The Slicco Snowfield gate will close in 70 seconds",
+      "JP": "70秒後、スティコの雪地のドアを閉じる。",
+      "KR": "70초 후 스디코 스노우도나 문을 닫습니다."
+    }
   },
   "20秒后迎接最终决战": {
     "Translation": " Prepare for the final battle in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后迎接最终决战",
+      "TW": "20秒後迎接最終決戰",
+      "US": "Prepare for the final battle in 20 seconds",
+      "JP": "20秒で決勝戦。",
+      "KR": "20초 후에 최종 결승전을 치른다."
+    }
   },
   "星落风暴": {
     "Translation": " Starfall Storm ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "星落风暴",
+      "TW": "星落風暴",
+      "US": "Starfall Storm",
+      "JP": "星の嵐",
+      "KR": "별자리 폭풍"
+    }
   },
   "尾部扫击": {
     "Translation": " Tail Sweep ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尾部扫击",
+      "TW": "尾部掃擊",
+      "US": "Tail Sweep",
+      "JP": "尾のスキャン",
+      "KR": "엉덩이 스캔"
+    }
   },
   "飞龙吐息": {
     "Translation": " Dragon's Breath ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞龙吐息",
+      "TW": "飛龍吐息",
+      "US": "Dragon's Breath",
+      "JP": "ライオン 息",
+      "KR": "호랑이 숨을 쉬고"
+    }
   },
   "大暴雪": {
     "Translation": " Blizzards ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大暴雪",
+      "TW": "大暴雪",
+      "US": "Blizzards",
+      "JP": "大きな雪",
+      "KR": "큰 빙하"
+    }
   },
   "幻影龙车": {
     "Translation": " Phantom Dragon Cart ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "幻影龙车",
+      "TW": "幻影龍車",
+      "US": "Phantom Dragon Cart",
+      "JP": "幻想車",
+      "KR": "환상 트럭"
+    }
   },
   "寒流": {
     "Translation": " Cold Wave ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒流",
+      "TW": "寒流",
+      "US": "Cold Wave",
+      "JP": "寒い流",
+      "KR": "추운 흐름"
+    }
   },
   "龙刀": {
     "Translation": " Dragon Blade ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "龙刀",
+      "TW": "龍刀",
+      "US": "Dragon Blade",
+      "JP": "ナイフ",
+      "KR": "드론 칼"
+    }
   },
   "龙息": {
     "Translation": " Dragon Breath ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "龙息",
+      "TW": "龍息",
+      "US": "Dragon Breath",
+      "JP": "息",
+      "KR": "호흡"
+    }
   },
   "僵尸10秒后到来": {
     "Translation": " Zombies will arrive in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸10秒后到来",
+      "TW": "殭屍10秒後到來",
+      "US": "Zombies will arrive in 10 seconds",
+      "JP": "ゾンビが10秒後に到着。",
+      "KR": "좀비가 10초 후에 도착했다."
+    }
   },
   "由于魔力流失，精灵耗尽最后的魔力,变为普通人,最后仅剩的魔力传输给了[随机]神器": {
     "Translation": " Due to magic depletion, the elf has exhausted their last magic, turning into a normal person, and the last remaining magic is transferred to a [random] artifact ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由于魔力流失，精灵耗尽最后的魔力,变为普通人,最后仅剩的魔力传输给了[随机]神器",
+      "TW": "由於魔力流失，精靈耗盡最後的魔力,變為普通人,最後僅剩的魔力傳輸給了[隨機]神器",
+      "US": "Due to magic depletion, the elf has exhausted their last magic, turning into a normal person, and the last remaining magic is transferred to a [random] artifact",
+      "JP": "魔法が失われたため、精霊は最後の魔法を消し去り、普通の人となり、最後に残った魔法だけが神器に伝達される。",
+      "KR": "마술이 잃어버린 후에, 엘리트는 마지막 마술을 낭비하고, 평범한 사람으로 변하며, 마지막으로 남은 마술만이 [자연스러운] 신기에게 전달됩니다."
+    }
   },
   "僵尸神器：冰环": {
     "Translation": " Zombie Artifact: Ice Ring ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸神器：冰环",
+      "TW": "殭屍神器：冰環",
+      "US": "Zombie Artifact: Ice Ring",
+      "JP": "ゾンビの神器:氷の輪",
+      "KR": "좀비 신기 : 얼음 반지"
+    }
   },
   "人类神器：冰垒": {
     "Translation": " Human Artifact: Ice Barrier ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类神器：冰垒",
+      "TW": "人類神器：冰壘",
+      "US": "Human Artifact: Ice Barrier",
+      "JP": "人間の神器:氷の壁",
+      "KR": "인간의 신기 : 얼음 막대기"
+    }
   },
   " 法阵正在积蓄魔力,再争取一点时间! ": {
     "Translation": " The magic circle is accumulating power, we need a little more time! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "法阵正在积蓄魔力,再争取一点时间!",
+      "TW": "法陣正在積蓄魔力,再爭取一點時間!",
+      "US": "The magic circle is accumulating power, we need a little more time!",
+      "JP": "魔法を節約し、もう少し時間をかけて戦う!",
+      "KR": "마법을 지키고, 시간을 좀 더 빼앗아 가고 있다."
+    }
   },
   " 我们马上就要离开这里了!坚持住! ": {
     "Translation": " We're about to leave here! Hold on! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们马上就要离开这里了!坚持住!",
+      "TW": "我們馬上就要離開這裡了!堅持住!",
+      "US": "We're about to leave here! Hold on!",
+      "JP": "あっという間にここを離れよう! 続けて!",
+      "KR": "우리는 곧 이곳을 떠날 것입니다!"
+    }
   },
   " 传送门已开启,快离开这里! ": {
     "Translation": " The portal has opened, hurry and leave! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送门已开启,快离开这里!",
+      "TW": "傳送門已開啟,快離開這裡!",
+      "US": "The portal has opened, hurry and leave!",
+      "JP": "ドアが開いたので、ここから出かけましょう!",
+      "KR": "전송 문이 열려 있으니 여기서 떠나보세요!"
+    }
   },
   " 传送门正在瓦解,离开这里! ": {
     "Translation": " The portal is collapsing, leave now! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送门正在瓦解,离开这里!",
+      "TW": "傳送門正在瓦解,離開這裡!",
+      "US": "The portal is collapsing, leave now!",
+      "JP": "ドアが壊れて、ここを去る!",
+      "KR": "전송 문이 붕괴되고, 여기서 떠나십시오!"
+    }
   },
   " 这不是斯狄科,这是哪里? ": {
     "Translation": " This is not Slicoo, where is this? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这不是斯狄科,这是哪里?",
+      "TW": "這不是斯狄科,這是哪裡?",
+      "US": "This is not Slicoo, where is this?",
+      "JP": "スティーブンじゃなくて、どこ?",
+      "KR": "이게 스티커가 아니고, 이게 어디에 있나요?"
+    }
   },
   " 无人涉足之地,好在我们已经脱离了危险! ": {
     "Translation": " An untraveled place, luckily we have escaped danger! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无人涉足之地,好在我们已经脱离了危险!",
+      "TW": "無人涉足之地,好在我們已經脫離了危險!",
+      "US": "An untraveled place, luckily we have escaped danger!",
+      "JP": "誰も関わらない場所で、私たちはすでに危険から脱出しました!",
+      "KR": "아무도 참여하지 않는 곳, 그래서 우리는 위험에서 벗어났다!"
+    }
   },
   " 敬请期待!感谢您的游玩! ": {
     "Translation": " Stay tuned! Thank you for playing! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敬请期待!感谢您的游玩!",
+      "TW": "敬請期待!感謝您的遊玩!",
+      "US": "Stay tuned! Thank you for playing!",
+      "JP": "楽しみに!お楽しみありがとうございました!",
+      "KR": "즐거운 시간을 보내주셔서 감사합니다!더 보기"
+    }
   },
   "僵尸神器：生命分离": {
     "Translation": " Zombie Artifact: Life Tap ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸神器：生命分离",
+      "TW": "殭屍神器：生命分離",
+      "US": "Zombie Artifact: Life Tap",
+      "JP": "ゾンビ神器:生命分離",
+      "KR": "좀비 신기 : 삶의 분리"
+    }
   },
   "剑上的冰已经融化了": {
     "Translation": " The ice on the sword has melted ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剑上的冰已经融化了",
+      "TW": "劍上的冰已經融化了",
+      "US": "The ice on the sword has melted",
+      "JP": "剣の氷はすでに溶けた。",
+      "KR": "검의 얼음이 녹아있다."
+    }
   },
   "尸体中隐藏的秘密（x2）": {
     "Translation": " Secrets hidden in the corpse (x2) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尸体中隐藏的秘密（x2）",
+      "TW": "屍體中隱藏的秘密（x2）",
+      "US": "Secrets hidden in the corpse (x2)",
+      "JP": "遺体に隠された秘密(x2)",
+      "KR": "시체에 숨겨진 비밀 (x2)"
+    }
   },
   "【雷沃尔熊人】已被消灭 ": {
     "Translation": " The [Revor Bear] has been eliminated ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【雷沃尔熊人】已被消灭",
+      "TW": "【雷沃爾熊人】已被消滅",
+      "US": "The [Revor Bear] has been eliminated",
+      "JP": "レヴァル熊は消滅した。",
+      "KR": "[레보르 熊人] 멸종되었습니다"
+    }
   },
   "尸体中隐藏的秘密(x1)": {
     "Translation": " Secrets hidden in the corpse (x1) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尸体中隐藏的秘密(x1)",
+      "TW": "屍體中隱藏的秘密(x1)",
+      "US": "Secrets hidden in the corpse (x1)",
+      "JP": "遺体に隠された秘密(x1)",
+      "KR": "시체에 숨겨진 비밀 (x1)"
+    }
   },
   "尸体中隐藏的秘密（x3）": {
     "Translation": " Secrets hidden in the corpse (x3) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尸体中隐藏的秘密（x3）",
+      "TW": "屍體中隱藏的秘密（x3）",
+      "US": "Secrets hidden in the corpse (x3)",
+      "JP": "遺体に隠された秘密(x3)",
+      "KR": "시체에 숨겨진 비밀(x3)"
+    }
   },
   "找到部分神奇的水晶": {
     "Translation": " Found some magical crystals ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到部分神奇的水晶",
+      "TW": "找到部分神奇的水晶",
+      "US": "Found some magical crystals",
+      "JP": "奇跡的なクリスタルを見つける",
+      "KR": "마법의 크리스탈을 찾을 수 있습니다."
+    }
   },
   "尸体中隐藏的秘密（x4）": {
     "Translation": " Secrets hidden in the corpse (x4) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尸体中隐藏的秘密（x4）",
+      "TW": "屍體中隱藏的秘密（x4）",
+      "US": "Secrets hidden in the corpse (x4)",
+      "JP": "遺体に隠された秘密(x4)",
+      "KR": "시체에 숨겨진 비밀 (x4)"
+    }
   },
   "一名玩家拾取了【恶魔契约】": {
     "Translation": " A player has picked up the [Demon Contract] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【恶魔契约】",
+      "TW": "一名玩家拾取了【惡魔契約】",
+      "US": "A player has picked up the [Demon Contract]",
+      "JP": "プレイヤーが取った(悪魔の契約)",
+      "KR": "한 플레이어가 빼앗아갔다."
+    }
   },
   "一名玩家与恶魔签订了契约": {
     "Translation": " A player has made a contract with a demon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家与恶魔签订了契约",
+      "TW": "一名玩家與惡魔簽訂了契約",
+      "US": "A player has made a contract with a demon",
+      "JP": "プレイヤーが悪魔との契約を締結",
+      "KR": "한 선수가 악마와 계약을 맺었다."
+    }
   },
   "僵尸神器：冰刺": {
     "Translation": " Zombie Artifact: Ice Spike ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸神器：冰刺",
+      "TW": "殭屍神器：冰刺",
+      "US": "Zombie Artifact: Ice Spike",
+      "JP": "ゾンビの神器:アイスクリーム",
+      "KR": "좀비 신기 : 얼음 덩어리"
+    }
   },
   "人类神器：寒风": {
     "Translation": " Human Artifact: Cold Wind ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类神器：寒风",
+      "TW": "人類神器：寒風",
+      "US": "Human Artifact: Cold Wind",
+      "JP": "人間の神器:寒風",
+      "KR": "인간의 신기 : 추운 바람"
+    }
   },
   "人类神器：寒霜剑": {
     "Translation": " Human Artifact: Frost Sword ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类神器：寒霜剑",
+      "TW": "人類神器：寒霜劍",
+      "US": "Human Artifact: Frost Sword",
+      "JP": "人類の神器:寒冷の剣",
+      "KR": "인간의 신기 : 추운 추운 검"
+    }
   },
   "人类神器：精灵法师": {
     "Translation": " Human Artifact: Spirit Mage ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类神器：精灵法师",
+      "TW": "人類神器：精靈法師",
+      "US": "Human Artifact: Spirit Mage",
+      "JP": "人間の神器:精霊マスター",
+      "KR": "인간의 신기 : 엘리트 마스터"
+    }
   },
   "找到部分暗淡的水晶": {
     "Translation": " Found some dim crystals ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到部分暗淡的水晶",
+      "TW": "找到部分暗淡的水晶",
+      "US": "Found some dim crystals",
+      "JP": "暗い水晶の一部を見つける",
+      "KR": "어두운 크리스탈의 일부를 찾으십시오."
+    }
   },
   "起暴雪了!我们要多加小心!": {
     "Translation": "A blizzard is starting! We need to be extra careful!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "起暴雪了!我们要多加小心!",
+      "TW": "起暴雪了!我們要多加小心!",
+      "US": "A blizzard is starting! We need to be extra careful!",
+      "JP": "雪が降ってきて、気をつけましょう!",
+      "KR": "빙하가 흐르고, 우리는 더 조심해야합니다!"
+    }
   },
   "找到隐藏的净化水晶!": {
     "Translation": "Found the hidden purification crystal!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到隐藏的净化水晶!",
+      "TW": "找到隱藏的淨化水晶!",
+      "US": "Found the hidden purification crystal!",
+      "JP": "隠されたクリスタルを発見!",
+      "KR": "숨겨진 정화 크리스탈을 찾으십시오!"
+    }
   },
   "一名玩家拾取了【寒霜剑2】": {
     "Translation": " A player has picked up the [Frost Sword 2] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拾取了【寒霜剑2】",
+      "TW": "一名玩家拾取了【寒霜劍2】",
+      "US": "A player has picked up the [Frost Sword 2]",
+      "JP": "プレイヤーが捕まえた(冷凍剣2)",
+      "KR": ""
+    }
   },
   "阿拉斯已被击败,我们需要尽快去净化精灵身上的诅咒!": {
     "Translation": "Alass has been defeated; we need to purify the curse on the elf as soon as possible!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿拉斯已被击败,我们需要尽快去净化精灵身上的诅咒!",
+      "TW": "阿拉斯已被擊敗,我們需要儘快去淨化精靈身上的詛咒!",
+      "US": "Alass has been defeated; we need to purify the curse on the elf as soon as possible!",
+      "JP": "アラスは打ち負かされ、私たちはできるだけ早く悪霊の呪いを清めなければなりません!",
+      "KR": "알라스는 패배하고, 우리는 가능한 한 빨리 헬멧의 저주를 정화해야합니다!"
+    }
   },
   "正在净化祭坛[20]": {
     "Translation": "Purifying the altar [20]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在净化祭坛[20]",
+      "TW": "正在淨化祭壇[20]",
+      "US": "Purifying the altar [20]",
+      "JP": "祭壇を清掃している(20)",
+      "KR": "祭壇을 청소하고 있다 [20]"
+    }
   },
   "净化水晶已准备就绪!": {
     "Translation": "The purification crystal is ready!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "净化水晶已准备就绪!",
+      "TW": "淨化水晶已準備就緒!",
+      "US": "The purification crystal is ready!",
+      "JP": "クリスタルクリスタルは準備が整いました!",
+      "KR": "크리스탈 청소가 준비되어 있습니다!"
+    }
   },
   "僵尸传送点10秒后移动!": {
     "Translation": "Zombie teleportation point will move in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸传送点10秒后移动!",
+      "TW": "殭屍傳送點10秒後移動!",
+      "US": "Zombie teleportation point will move in 10 seconds!",
+      "JP": "ゾンビが10秒後に移動!",
+      "KR": "좀비는 10초 후에 전송점으로 이동합니다!"
+    }
   },
   "getin!": {
     "Translation": "get in!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "get in!",
+      "JP": "ゲットン!",
+      "KR": "가져오세요 !"
+    }
   },
   "剑指权力顶峰,不死不朽!": {
     "Translation": "The sword points to the peak of power, immortal and undying!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剑指权力顶峰,不死不朽!",
+      "TW": "劍指權力頂峰,不死不朽!",
+      "US": "The sword points to the peak of power, immortal and undying!",
+      "JP": "剣は権力の頂点を指し、不死は不死!",
+      "KR": "칼은 권력의 꼭대기, 불멸의 불멸!"
+    }
   },
   "开始突袭!": {
     "Translation": "Start the raid!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开始突袭!",
+      "TW": "開始突襲!",
+      "US": "Start the raid!",
+      "JP": "攻撃を始める!",
+      "KR": "공격을 시작하라!"
+    }
   },
   "我不擅长捉弄人,但这次,祝你好运!": {
     "Translation": "I'm not good at teasing, but this time, good luck!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我不擅长捉弄人,但这次,祝你好运!",
+      "TW": "我不擅長捉弄人,但這次,祝你好運!",
+      "US": "I'm not good at teasing, but this time, good luck!",
+      "JP": "うまくいかないけど、今回はおめでとうございます!",
+      "KR": "나는 사람을 잡을 수 없지만, 이번에 당신에게 행운을 바랍니다!"
+    }
   },
   "我接受挑战，来吧，稍后我会追逐你!": {
     "Translation": "I accept the challenge, come on, I'll chase you later!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我接受挑战，来吧，稍后我会追逐你!",
+      "TW": "我接受挑戰，來吧，稍後我會追逐你!",
+      "US": "I accept the challenge, come on, I'll chase you later!",
+      "JP": "挑戦を受け入れて来て、後で追いかける!",
+      "KR": "나는 도전을 받아들이고, 나중에 나는 당신을 쫓아낼 것이다!"
+    }
   },
   "魔王会迎难而上，我亦是如此!": {
     "Translation": "The Demon Lord will face the challenge, and so will I!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔王会迎难而上，我亦是如此!",
+      "TW": "魔王會迎難而上，我亦是如此!",
+      "US": "The Demon Lord will face the challenge, and so will I!",
+      "JP": "悪魔は苦しむだろうし、私もそうだ。",
+      "KR": "악마가 나를 괴롭히고, 나도 그럴 것이다."
+    }
   },
   "臣服于我!": {
     "Translation": "Submit to me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "臣服于我!",
+      "TW": "臣服於我!",
+      "US": "Submit to me!",
+      "JP": "わたしに従いなさい!",
+      "KR": "나를 순종하라!"
+    }
   },
   "不再是不死之身了，为什么是我": {
     "Translation": "No longer an immortal being, why is it me?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不再是不死之身了，为什么是我",
+      "TW": "不再是不死之身了，為什麼是我",
+      "US": "No longer an immortal being, why is it me?",
+      "JP": "もう死ぬわけではない、なぜ私なのか。",
+      "KR": "더이상 죽지 않아도, 왜 내가"
+    }
   },
   "僵尸神器：雷沃尔熊人": {
     "Translation": " Zombie Artifact: Revor Bear ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸神器：雷沃尔熊人",
+      "TW": "殭屍神器：雷沃爾熊人",
+      "US": "Zombie Artifact: Revor Bear",
+      "JP": "ゾンビの神器:レヴォール熊人",
+      "KR": "좀비 신기 : 레보르 곰"
+    }
   },
   "我们来到了什么地方?": {
     "Translation": "Where have we arrived?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们来到了什么地方?",
+      "TW": "我們來到了什麼地方?",
+      "US": "Where have we arrived?",
+      "JP": "どこに到着したの?",
+      "KR": "우리는 어디로 왔습니까?"
+    }
   },
   "这里看上去一片死寂": {
     "Translation": "It looks eerily silent here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里看上去一片死寂",
+      "TW": "這裡看上去一片死寂",
+      "US": "It looks eerily silent here.",
+      "JP": "ここは静けさのように見える。",
+      "KR": "이곳은 죽음의 한 조각처럼 보인다."
+    }
   },
   "亡城的屏障将在55秒后升起": {
     "Translation": "The barrier of the dead city will rise in 55 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "亡城的屏障将在55秒后升起",
+      "TW": "亡城的屏障將在55秒後升起",
+      "US": "The barrier of the dead city will rise in 55 seconds.",
+      "JP": "死城の障壁は55秒後に上昇する。",
+      "KR": "죽은 도시의 장벽은 55 초 후에 상승 할 것입니다."
+    }
   },
   "我们再坚持一会,屏障将于10秒后形成!": {
     "Translation": "Let's hold on a little longer; the barrier will form in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们再坚持一会,屏障将于10秒后形成!",
+      "TW": "我們再堅持一會,屏障將於10秒後形成!",
+      "US": "Let's hold on a little longer; the barrier will form in 10 seconds!",
+      "JP": "しばらく続けて、障壁は10秒後に形成される!",
+      "KR": "우리는 잠시 멈추고, 장애물은 10 초 후에 형성됩니다!"
+    }
   },
   "在天罚面前,跪下!": {
     "Translation": "Kneel before divine punishment!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在天罚面前,跪下!",
+      "TW": "在天罰面前,跪下!",
+      "US": "Kneel before divine punishment!",
+      "JP": "天の罰の前で、膝を下ろしなさい。",
+      "KR": ""
+    }
   },
   "命定之死前的苟延残喘罢了!": {
     "Translation": "Just a struggle before the destined death!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "命定之死前的苟延残喘罢了!",
+      "TW": "命定之死前的苟延殘喘罷了!",
+      "US": "Just a struggle before the destined death!",
+      "JP": "命令の死の前で、息が止まります!",
+      "KR": "죽기 전의 잔혹한 잔혹한 잔혹함!"
+    }
   }
 }

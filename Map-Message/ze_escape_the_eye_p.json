@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "+++  MAP MADE BY GARGANTUA +++": {
     "Translation": "+++  MAP MADE BY GARGANTUA +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：GARGANTUA",
+      "TW": "地圖作者：GARGANTUA",
+      "US": "Map by GARGANTUA",
+      "JP": "マップ制作：GARGANTUA",
+      "KR": "맵 제작: GARGANTUA"
+    }
   },
   "+++ FIXED BY CISNEROS +++": {
     "Translation": "+++ FIXED BY CISNEROS +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ FIXED BY CISNEROS +++",
+      "JP": "",
+      "KR": "+++ CISNEROS에 의해 고정 +++"
+    }
   },
   "+++ THE DOOR IS OPENING IN 45 SECONDS+++": {
     "Translation": "+++ THE DOOR IS OPENING IN 45 SECONDS+++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ THE DOOR IS OPENING IN 45 SECONDS+++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ RESIST IN THIS ZONE +++": {
     "Translation": "+++ RESIST IN THIS ZONE +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ RESIST IN THIS ZONE +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ THE DOOR IS OPENING IN 25 SECONDS +++": {
     "Translation": "+++ THE DOOR IS OPENING IN 25 SECONDS +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ THE DOOR IS OPENING IN 25 SECONDS +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ THE DOOR IS OPENING IN 5 SECONDS +++": {
     "Translation": "+++ THE DOOR IS OPENING IN 5 SECONDS +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ THE DOOR IS OPENING IN 5 SECONDS +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ THE DOOR IS OPEN +++": {
     "Translation": "+++ THE DOOR IS OPEN +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ THE DOOR IS OPEN +++",
+      "JP": "",
+      "KR": "+ + + 문이 열려 있습니다 + + + +"
+    }
   }
 }

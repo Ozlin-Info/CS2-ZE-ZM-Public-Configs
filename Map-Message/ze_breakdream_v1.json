@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "15s": {
     "Translation": "15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
   },
   "afk 8s": {
     "Translation": "afk 8s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "afk 8s",
+      "JP": "",
+      "KR": ""
+    }
   },
   "25s": {
     "Translation": "25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒",
+      "TW": "25秒",
+      "US": "25s",
+      "JP": "25秒",
+      "KR": "25초"
+    }
   }
 }

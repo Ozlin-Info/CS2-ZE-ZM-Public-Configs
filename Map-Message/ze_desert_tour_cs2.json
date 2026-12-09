@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Stage1": {
     "Translation": "Stage1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   "Map By artesurf": {
     "Translation": "Map By artesurf",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：artesurf",
+      "TW": "地圖作者：artesurf",
+      "US": "Map by artesurf",
+      "JP": "マップ制作：artesurf",
+      "KR": "맵 제작: artesurf"
+    }
   },
   "hold here until a door is open somewhere": {
     "Translation": "hold here until a door is open somewhere",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里,直到门在某个地方打开。",
+      "TW": "留在這裡,直到門在某個地方開啟。",
+      "US": "hold here until a door is open somewhere",
+      "JP": "どこかでドアが開くまでここに留まる。",
+      "KR": "어딘가에 문이 열릴 때까지 여기에 머무르십시오."
+    }
   },
   "The Door is open in 25seconds": {
     "Translation": "The Door is open in 25seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在25秒内打开",
+      "TW": "門在25秒內開啟",
+      "US": "The Door is open in 25seconds",
+      "JP": "ドアは25秒で開きます。",
+      "KR": "문은 25초 안에 열립니다."
+    }
   },
   "Teleporter is open in 10seconds": {
     "Translation": "Teleporter is open in 10seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电视台在10秒内开放",
+      "TW": "電視臺在10秒內開放",
+      "US": "Teleporter is open in 10seconds",
+      "JP": "テレビは10秒で開きます。",
+      "KR": "텔레비전은 10초 만에 열립니다."
+    }
   },
   "Hold here untile the rock explodes": {
     "Translation": "Hold here untile the rock explodes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守在这里，直到岩石炸开！",
+      "TW": "守在這裡，直到岩石炸開！",
+      "US": "Hold here until the rock explodes!",
+      "JP": "岩が爆発するまでここを守れ！",
+      "KR": "바위가 폭발할 때까지 여기서 버텨!"
+    }
   }
 }

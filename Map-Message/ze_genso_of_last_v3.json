@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[WARM-UP ROUND 50SECONDS]": {
     "Translation": "[WARM-UP ROUND 50SECONDS]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(重定向自50秒)",
+      "TW": "(重定向自50秒)",
+      "US": "[WARM-UP ROUND 50SECONDS]",
+      "JP": "[WARM-UP ラウンド 50 秒]",
+      "KR": "[위기 50세기 전망]"
+    }
   },
   " ze_genso_of_last_v3 ": {
     "Translation": " ze_genso_of_last_v3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_genso_of_last_v3",
+      "TW": "ze_genso_of_last_v3",
+      "US": "ze_genso_of_last_v3",
+      "JP": "ze_genso_of_last_v3",
+      "KR": "ze_genso_of_last_v3"
+    }
   },
   "Map by Pohmian/Mochi": {
     "Translation": "Map by Pohmian/Mochi",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Pohmian/Mochi",
+      "TW": "地圖作者：Pohmian/Mochi",
+      "US": "Map by Pohmian/Mochi",
+      "JP": "マップ制作：Pohmian/Mochi",
+      "KR": "맵 제작: Pohmian/Mochi"
+    }
   },
   "Port by 三百度幸运12121": {
     "Translation": "Port by 三百度幸运12121",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：三百度幸运12121",
+      "TW": "移植者：三百度幸運12121",
+      "US": "Port by 三百度幸运12121",
+      "JP": "移植：三百度幸运12121",
+      "KR": "포팅: 三百度幸运12121"
+    }
   },
   "[NORMAL MODE - Welcome to the Genso]": {
     "Translation": "[NORMAL MODE - Welcome to the Genso]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[正常时尚 - 欢迎来到Genso]",
+      "TW": "[正常時尚 - 歡迎來到Genso]",
+      "US": "[NORMAL MODE - Welcome to the Genso]",
+      "JP": "[NORMAL MODE - Gensoへようこそ]",
+      "KR": "[정상적인 패션 - 젠소에 오신 것을 환영합니다]"
+    }
   },
   "[Normal Mode]": {
     "Translation": "[Normal Mode]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(正常模式)",
+      "TW": "(正常模式)",
+      "US": "[Normal Mode]",
+      "JP": "(通常のモード)",
+      "KR": "[정상적인 모드]"
+    }
   }
 }

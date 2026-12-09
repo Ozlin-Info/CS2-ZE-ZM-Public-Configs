@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Welcome to Minas Tirith - City of Kings": {
     "Translation": "Welcome to Minas Tirith - City of Kings",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到Minas Tirith - 国王之城",
+      "TW": "歡迎來到Minas Tirith - 國王之城",
+      "US": "Welcome to Minas Tirith - City of Kings",
+      "JP": "ミナス・ティリス(Minas Tirith) - City of Kings",
+      "KR": "Minas Tirith - 왕의 도시에 오신 것을 환영합니다."
+    }
   },
   " MAP BY Limon. [Russian] ": {
     "Translation": " MAP BY Limon. [Russian] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Limon. [Russian]",
+      "TW": "地圖作者：Limon. [Russian]",
+      "US": "Map by Limon. [Russian]",
+      "JP": "マップ制作：Limon. [Russian]",
+      "KR": "맵 제작: Limon. [Russian]"
+    }
   },
   "Your mission: don't let zombies capture all city": {
     "Translation": "Your mission: don't let zombies capture all city",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你的使命:不要让僵尸抓住整个城市",
+      "TW": "你的使命:不要讓殭屍抓住整個城市",
+      "US": "Your mission: don't let zombies capture all city",
+      "JP": "あなたの使命:ゾンビがすべての都市を捕まえることを許さないでください。",
+      "KR": "당신의 임무 : 좀비가 도시 전체를 잡지 않도록하십시오."
+    }
   },
   "Gate will open in 35 seconds": {
     "Translation": "Gate will open in 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 35 秒后打开！",
+      "TW": "大門將在 35 秒後開啟！",
+      "US": "Gate opens in 35 seconds!",
+      "JP": "35秒後にゲートが開く！",
+      "KR": "35초 후 정문이 열립니다!"
+    }
   },
   "The Gate will open in 5 seconds!": {
     "Translation": "The Gate will open in 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 5 秒后打开！",
+      "TW": "大門將在 5 秒後開啟！",
+      "US": "Gate opens in 5 seconds!",
+      "JP": "5秒後にゲートが開く！",
+      "KR": "5초 후 정문이 열립니다!"
+    }
   },
   "Gate is now open!": {
     "Translation": "Gate is now open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在门已经开放了!",
+      "TW": "現在門已經開放了!",
+      "US": "Gate is now open!",
+      "JP": "ドアは今開いています!",
+      "KR": "이제 문이 열려 있습니다!"
+    }
   }
 }

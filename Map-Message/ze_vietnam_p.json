@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Door will break in 30 sec": {
     "Translation": "Door will break in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内打破",
+      "TW": "門在30秒內打破",
+      "US": "Door will break in 30 sec",
+      "JP": "30秒でドアが壊れます。",
+      "KR": "문이 30초 안에 깨질 것이다."
+    }
   },
   "Wing will break in 30 sec": {
     "Translation": "Wing will break in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "翅膀将在30秒内破裂",
+      "TW": "翅膀將在30秒內破裂",
+      "US": "Wing will break in 30 sec",
+      "JP": "翼は30秒で壊れる。",
+      "KR": "30초 안에 날개가 찢어질 것이다."
+    }
   },
   "Wing will break in 10 sec": {
     "Translation": "Wing will break in 10 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "翅膀将在10秒内破裂",
+      "TW": "翅膀將在10秒內破裂",
+      "US": "Wing will break in 10 sec",
+      "JP": "10秒で翼が壊れる。",
+      "KR": "10초 안에 날개가 찢어질 것이다."
+    }
   },
   "Bars will break in 30 sec": {
     "Translation": "Bars will break in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "酒吧将在30秒内破裂",
+      "TW": "酒吧將在30秒內破裂",
+      "US": "Bars will break in 30 sec",
+      "JP": "30秒でバラが壊れる。",
+      "KR": "30초 안에 바가 붕괴될 것이다."
+    }
   },
   "Boat leaving in 60 sec": {
     "Translation": "Boat leaving in 60 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船出发60秒",
+      "TW": "船出發60秒",
+      "US": "Boat leaving in 60 sec",
+      "JP": "船は60秒で出る。",
+      "KR": "60초 안에 배를 떠나다"
+    }
   },
   "Get in the boat!!!": {
     "Translation": "Get in the boat!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走进船上!!!",
+      "TW": "走進船上!!!",
+      "US": "Get in the boat!!!",
+      "JP": "ボートに乗り込む!!!",
+      "KR": "배에 들어가야 할 것 같아요!!"
+    }
   },
   " Use the console to launch nuke ": {
     "Translation": " Use the console to launch nuke ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用控制台启动 nuke",
+      "TW": "使用控制檯啟動 nuke",
+      "US": "Use the console to launch nuke",
+      "JP": "コンソールを使用してNUKEを起動する",
+      "KR": "Nuke를 시작하기 위해 콘솔을 사용하십시오."
+    }
   },
   " NUKE exploding in 50 sec": {
     "Translation": " NUKE exploding in 50 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "NUKE在50秒内爆炸",
+      "TW": "NUKE在50秒內爆炸",
+      "US": "NUKE exploding in 50 sec",
+      "JP": "50秒で爆発",
+      "KR": "50초 만에 폭발"
+    }
   },
   " NUKE exploding in 10 sec": {
     "Translation": " NUKE exploding in 10 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内爆炸",
+      "TW": "10秒內爆炸",
+      "US": "NUKE exploding in 10 sec",
+      "JP": "10秒で爆発",
+      "KR": "10초 만에 폭발"
+    }
   }
 }

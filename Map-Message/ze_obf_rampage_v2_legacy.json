@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Objective Rampage  Chapter Fire": {
     "Translation": "Objective Rampage  Chapter Fire",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客观火灾 火灾 火灾 火灾",
+      "TW": "客觀火災 火災 火災 火災",
+      "US": "Objective Rampage  Chapter Fire",
+      "JP": "ラッパージャップ ファイア",
+      "KR": "원제 : Rampage Chapter Fire"
+    }
   },
   "Rise and shine, Soldiers with burning heart.": {
     "Translation": "Rise and shine, Soldiers with burning heart.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升起和闪耀,燃烧心灵的士兵。",
+      "TW": "升起和閃耀,燃燒心靈計程車兵。",
+      "US": "Rise and shine, Soldiers with burning heart.",
+      "JP": "立ち上がって輝く、燃える心を持つ兵士たち。",
+      "KR": "일어나서 빛나고, 불타는 마음을 가진 군인들."
+    }
   },
   "No one is more deserving of a rest, all the effort in the world would have gone to waste.": {
     "Translation": "No one is more deserving of a rest, all the effort in the world would have gone to waste.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有人更值得休息,世界上所有的努力都将被浪费。",
+      "TW": "沒有人更值得休息,世界上所有的努力都將被浪費。",
+      "US": "No one is more deserving of a rest, all the effort in the world would have gone to waste.",
+      "JP": "誰ももう休憩に値するものではなく、世界のすべての努力は無駄になっていただろう。",
+      "KR": "아무도 더 이상 휴식을받을 자격이 없으며, 세상의 모든 노력은 낭비되었습니다."
+    }
   },
   "your hour is come again.": {
     "Translation": "your hour is come again.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你的时间又来了。",
+      "TW": "你的時間又來了。",
+      "US": "your hour is come again.",
+      "JP": "あなたの時がまた来る。",
+      "KR": "당신의 시계가 다시 오고 있습니다."
+    }
   },
   "The right man in the wrong place can make all the difference in the world.": {
     "Translation": "The right man in the wrong place can make all the difference in the world.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正确的人在错误的地方,能在世界上做出所有的差异。",
+      "TW": "正確的人在錯誤的地方,能在世界上做出所有的差異。",
+      "US": "The right man in the wrong place can make all the difference in the world.",
+      "JP": "間違った場所にいる正しい人は、世界のすべての違いを成し遂げることができる。",
+      "KR": "잘못된 곳에 있는 올바른 사람은 세상의 모든 차이를 만들 수 있다."
+    }
   },
   "Wake up and smell the Ashes.": {
     "Translation": "Wake up and smell the Ashes.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "醒来,闻到灰尘的气味。",
+      "TW": "醒來,聞到灰塵的氣味。",
+      "US": "Wake up and smell the Ashes.",
+      "JP": "目が覚めて灰の匂いをします。",
+      "KR": "일어나서 옥수수 냄새를 맡는다."
+    }
   },
   "Good luck.": {
     "Translation": "Good luck.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好运。",
+      "TW": "好運。",
+      "US": "Good luck.",
+      "JP": "幸運。",
+      "KR": "좋은 행운을"
+    }
   },
   "The door opening in 15s": {
     "Translation": "The door opening in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "Power will be cut off in a few moments": {
     "Translation": "Power will be cut off in a few moments",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "权力将在几分钟内被切断",
+      "TW": "權力將在幾分鐘內被切斷",
+      "US": "Power will be cut off in a few moments",
+      "JP": "力は数分で切り落とされる。",
+      "KR": "힘은 몇 순간에 끊어질 것이다."
+    }
   },
   "Power is OFF": {
     "Translation": "Power is OFF",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "权力停止了",
+      "TW": "權力停止了",
+      "US": "Power is OFF",
+      "JP": "パワーは消える",
+      "KR": "권력은 꺼진다"
+    }
   },
   "Find a way to turn off the gas": {
     "Translation": "Find a way to turn off the gas",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找出一种方法来解开气体",
+      "TW": "找出一種方法來解開氣體",
+      "US": "Find a way to turn off the gas",
+      "JP": "ガスを切断する方法を見つける",
+      "KR": "가스를 끄는 방법을 찾으십시오."
+    }
   },
   "Objective Rampage - Chapter Fire": {
     "Translation": "Objective Rampage - Chapter Fire",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客观火焰 - 第四章 火",
+      "TW": "客觀火焰 - 第四章 火",
+      "US": "Objective Rampage - Chapter Fire",
+      "JP": "ラッパージャング - 章 火",
+      "KR": "원래 제목: Objective Rampage - Chapter Fire"
+    }
   }
 }

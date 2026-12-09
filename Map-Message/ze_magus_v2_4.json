@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "20 seconds until the gate opens": {
     "Translation": "20 seconds until the gate opens",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒,门开门。",
+      "TW": "20秒,門開門。",
+      "US": "20 seconds until the gate opens",
+      "JP": "門が開くまで20秒。",
+      "KR": "문이 열리기 전까지 20초"
+    }
   },
   "Open": {
     "Translation": "Open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开放",
+      "TW": "開放",
+      "US": "Open",
+      "JP": "オープン",
+      "KR": "오픈"
+    }
   },
   "55 seconds until the gate opens": {
     "Translation": "55 seconds until the gate opens",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "55秒,门开门。",
+      "TW": "55秒,門開門。",
+      "US": "55 seconds until the gate opens",
+      "JP": "門が開くまで55秒。",
+      "KR": "문이 열리기 전까지 55초"
+    }
   },
   "10 seconds until the gate opens": {
     "Translation": "10 seconds until the gate opens",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒钟,门开门",
+      "TW": "10秒鐘,門開門",
+      "US": "10 seconds until the gate opens",
+      "JP": "ドアが開くまで10秒。",
+      "KR": "문이 열릴 때까지 10초"
+    }
   },
   "30 seconds until the wall breaks": {
     "Translation": "30 seconds until the wall breaks",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒钟,直到墙壁崩溃",
+      "TW": "30秒鐘,直到牆壁崩潰",
+      "US": "30 seconds until the wall breaks",
+      "JP": "壁が壊れるまで30秒。",
+      "KR": "벽이 붕괴 될 때까지 30초"
+    }
   },
   "break!!": {
     "Translation": "break!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破了!!",
+      "TW": "打破了!!",
+      "US": "break!!",
+      "JP": "ブレイク!!",
+      "KR": "끊어버리세요!!"
+    }
   },
   "13 seconds until the boat leaves": {
     "Translation": "13 seconds until the boat leaves",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "13秒,直到船出发",
+      "TW": "13秒,直到船出發",
+      "US": "13 seconds until the boat leaves",
+      "JP": "船が出るまで13秒。",
+      "KR": "배가 떠날 때까지 13초"
+    }
   },
   "30 seconds until the gate opens": {
     "Translation": "30 seconds until the gate opens",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒,门开门。",
+      "TW": "30秒,門開門。",
+      "US": "30 seconds until the gate opens",
+      "JP": "門が開くまで30秒。",
+      "KR": "문이 열릴 때까지 30초"
+    }
   },
   "15 seconds until the gate opens": {
     "Translation": "15 seconds until the gate opens",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒,门开门。",
+      "TW": "15秒,門開門。",
+      "US": "15 seconds until the gate opens",
+      "JP": "門が開くまで15秒。",
+      "KR": "문이 열리기 전까지 15초"
+    }
   }
 }

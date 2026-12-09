@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " THIS MAP HAS BEEN CREATED BY   FuTuRe ": {
     "Translation": " THIS MAP HAS BEEN CREATED BY   FuTuRe ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此地图由 FuTuRe 创建",
+      "TW": "此地圖由 FuTuRe 建立",
+      "US": "THIS MAP HAS BEEN CREATED BY   FuTuRe",
+      "JP": "この地図はFuTuReによって作成されました。",
+      "KR": "이 지도는 FuTuRe에 의해 만들어졌다."
+    }
   },
   " THERE 3 GUNS THAT GIVE A COLOURED TRAIL, GL FINDING THEM ": {
     "Translation": " THERE 3 GUNS THAT GIVE A COLOURED TRAIL, GL FINDING THEM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里有 3 点,给了一个彩色轨道,GL 寻找它",
+      "TW": "這裡有 3 點,給了一個彩色軌道,GL 尋找它",
+      "US": "THERE 3 GUNS THAT GIVE A COLOURED TRAIL, GL FINDING THEM",
+      "JP": "",
+      "KR": "여기 3 개의 색깔 트랙을 제공하는 골, GL 그것을 찾고"
+    }
   },
   " THERE IS ALSO A SPECIAL SKIN THANKS TO [Pompje] ": {
     "Translation": " THERE IS ALSO A SPECIAL SKIN THANKS TO [Pompje] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有一个特殊的皮肤感谢(Pompje)",
+      "TW": "還有一個特殊的皮膚感謝(Pompje)",
+      "US": "THERE IS ALSO A SPECIAL SKIN THANKS TO [Pompje]",
+      "JP": "また、特別な皮膚のおかげです(ポンペ)",
+      "KR": "또한 [Pompje]에 대한 특별한 피부 감사"
+    }
   },
   " ELEVATOR LEAVING IN 15 SECONDS ": {
     "Translation": " ELEVATOR LEAVING IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在15秒内升降",
+      "TW": "電梯在15秒內升降",
+      "US": "ELEVATOR LEAVING IN 15 SECONDS",
+      "JP": "エレベーターが15秒で上昇",
+      "KR": "엘리베이터가 15초 안에 떨어진다"
+    }
   },
   " ELEVATOR LEAVING IN 5 SECONDS ": {
     "Translation": " ELEVATOR LEAVING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在5秒内升降",
+      "TW": "電梯在5秒內升降",
+      "US": "ELEVATOR LEAVING IN 5 SECONDS",
+      "JP": "エレベーターが5秒で上昇",
+      "KR": "엘리베이터가 5초 안에 떨어진다"
+    }
   },
   " GO TO WHERE THE GREEN LIGHT IS SHINING! ": {
     "Translation": " GO TO WHERE THE GREEN LIGHT IS SHINING! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到绿灯闪烁的地方!",
+      "TW": "走到綠燈閃爍的地方!",
+      "US": "GO TO WHERE THE GREEN LIGHT IS SHINING!",
+      "JP": "緑の光が輝く場所へ行ってください!",
+      "KR": "녹색 빛이 빛나는 곳으로 가라!"
+    }
   },
   " ZOMBIES WILL BE RELEASED SOON, SURF AWAY! ": {
     "Translation": " ZOMBIES WILL BE RELEASED SOON, SURF AWAY! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸会很快被释放,快点!",
+      "TW": "殭屍會很快被釋放,快點!",
+      "US": "ZOMBIES WILL BE RELEASED SOON, SURF AWAY!",
+      "JP": "ゾンビはすぐにリリースされます!",
+      "KR": "좀비가 곧 풀려나오고, 서프 아와이!"
+    }
   },
   " ACTIVATE C4 ON THE DOOR TO CONTINUE ": {
     "Translation": " ACTIVATE C4 ON THE DOOR TO CONTINUE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "启动 C4 在门口继续",
+      "TW": "啟動 C4 在門口繼續",
+      "US": "ACTIVATE C4 ON THE DOOR TO CONTINUE",
+      "JP": "C4 はドアで動作します。",
+      "KR": ""
+    }
   },
   " PLAYER HAS PICKED UP RED TRAIL ": {
     "Translation": " PLAYER HAS PICKED UP RED TRAIL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了红色轨道",
+      "TW": "玩家打了紅色軌道",
+      "US": "PLAYER HAS PICKED UP RED TRAIL",
+      "JP": "プレイヤーがレッド・トライルに突入",
+      "KR": "플레이어가 레드 트레일을 획득했다."
+    }
   },
   " THIS MAP HAS BEEN CREATED BY  --- FuTuRe ---": {
     "Translation": " THIS MAP HAS BEEN CREATED BY  --- FuTuRe ---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此地图由 --- FuTuRe --- 创建",
+      "TW": "此地圖由 --- FuTuRe --- 建立",
+      "US": "THIS MAP HAS BEEN CREATED BY  --- FuTuRe ---",
+      "JP": "この地図が作成されました --- FuTuRe ---",
+      "KR": "이 카드가 만들어졌습니다 --- FuTuRe ---"
+    }
   },
   " WOODEN BLOCK WILL BE DESTROYED SOON, ACTIVATE C4 WHEN POSSIBLE! ": {
     "Translation": " WOODEN BLOCK WILL BE DESTROYED SOON, ACTIVATE C4 WHEN POSSIBLE! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将破坏的区块,随时随地启动C4!",
+      "TW": "即將破壞的區塊,隨時隨地啟動C4!",
+      "US": "WOODEN BLOCK WILL BE DESTROYED SOON, ACTIVATE C4 WHEN POSSIBLE!",
+      "JP": "ブロックが破壊されるとすぐに、可能な限りC4を起動します!",
+      "KR": "블록이 파괴되면 가능한 한 C4를 활성화하십시오!"
+    }
   },
   " EXPLOSIVES HAVE BEEN SET, DETONATION WILL FOLLOW SOON! ": {
     "Translation": " EXPLOSIVES HAVE BEEN SET, DETONATION WILL FOLLOW SOON! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸物已经准备好了,爆炸将很快继续下去!",
+      "TW": "爆炸物已經準備好了,爆炸將很快繼續下去!",
+      "US": "EXPLOSIVES HAVE BEEN SET, DETONATION WILL FOLLOW SOON!",
+      "JP": "爆発物が発生し、爆発物はもうすぐ続く!",
+      "KR": "폭발물이 정해졌고, 폭발은 곧 계속될 것입니다!"
+    }
   },
   " 5 SECONDS LEFT UNTIL DETONATION! ": {
     "Translation": " 5 SECONDS LEFT UNTIL DETONATION! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 SECONDS LEFT UNTIL DETONATION!",
+      "JP": "5秒間の無駄なデトナーション!",
+      "KR": "5초간의 퇴근을 멈추게 되었습니다!"
+    }
   },
   " C4 DETONATED, GO GO GO! ": {
     "Translation": " C4 DETONATED, GO GO GO! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第4章 打破了,走吧!",
+      "TW": "第4章 打破了,走吧!",
+      "US": "C4 DETONATED, GO GO GO!",
+      "JP": "C4 解体、行って行け!",
+      "KR": "C4 망설임, 가서 가라!"
+    }
   },
   " ACTIVATE THE CONSOLE AFTER THE LAVA": {
     "Translation": " ACTIVATE THE CONSOLE AFTER THE LAVA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激活Lava之后的控制台",
+      "TW": "啟用Lava之後的控制檯",
+      "US": "ACTIVATE THE CONSOLE AFTER THE LAVA",
+      "JP": "ラヴァの後のコンソールを起動する",
+      "KR": "라바 후 콘솔을 활성화합니다."
+    }
   },
   " WALL WILL BREAK DOWN IN 30 SECONDS  DEFEND THE LAVA ": {
     "Translation": " WALL WILL BREAK DOWN IN 30 SECONDS  DEFEND THE LAVA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "威尔将在30秒内打破,将防御狮子",
+      "TW": "威爾將在30秒內打破,將防禦獅子",
+      "US": "WALL WILL BREAK DOWN IN 30 SECONDS  DEFEND THE LAVA",
+      "JP": "30秒以内に破壊するだろう、ライオンを守る。",
+      "KR": "30초 안에 붕괴될 것 이다 라바를 방어할 것이다."
+    }
   },
   " WALL BREAKS IN 5 SECONDS ": {
     "Translation": " WALL BREAKS IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内墙崩溃",
+      "TW": "5秒內牆崩潰",
+      "US": "WALL BREAKS IN 5 SECONDS",
+      "JP": "ウォールが5秒で崩壊",
+      "KR": "벽이 5초 안에 붕괴된다."
+    }
   },
   " WALL HAS BROKEN DOWN, RUN TO THE TELEPORT ": {
     "Translation": " WALL HAS BROKEN DOWN, RUN TO THE TELEPORT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙塌了，快跑向传送点！",
+      "TW": "牆塌了，快跑向傳送點！",
+      "US": "The wall is down! Run to the teleport!",
+      "JP": "壁が崩れた！転送地点へ走れ！",
+      "KR": "벽이 무너졌습니다! 순간이동 지점으로 달리세요!"
+    }
   },
   " ZOMBIE TELEPORT IN 16 SECONDS ": {
     "Translation": " ZOMBIE TELEPORT IN 16 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 16 秒后传送！",
+      "TW": "殭屍將在 16 秒後傳送！",
+      "US": "Zombies teleport in 16 seconds!",
+      "JP": "16秒後にゾンビが転送される！",
+      "KR": "16초 후 좀비가 순간이동합니다!"
+    }
   }
 }

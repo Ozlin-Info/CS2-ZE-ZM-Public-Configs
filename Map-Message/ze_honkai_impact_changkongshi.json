@@ -1,184 +1,457 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By 一夜回到解放前,由artesurf移植并重做触发": {
     "Translation": "Map By 一夜回到解放前, ported and re-triggered by artesurf. EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：一夜回到解放前,由artesurf移植并重做触发",
+      "TW": "地圖作者：一夜回到解放前,由artesurf移植並重做觸發",
+      "US": "Map by 一夜回到解放前,由artesurf移植并重做触发",
+      "JP": "マップ制作：一夜回到解放前,由artesurf移植并重做触发",
+      "KR": "맵 제작: 一夜回到解放前,由artesurf移植并重做触发"
+    }
   },
   "守住这里,直到水面安全": {
     "Translation": "Hold this position until the water surface is safe.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里,直到水面安全",
+      "TW": "守住這裡,直到水面安全",
+      "US": "Hold this position until the water surface is safe.",
+      "JP": "水面が安全になるまでここに保管する。",
+      "KR": "물이 안전할 때까지 여기서 유지하십시오."
+    }
   },
   "水面暂时安全了，我们先暂时躲在房间里面!": {
     "Translation": "The water surface is temporarily safe; let's hide in the room for now!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水面暂时安全了，我们先暂时躲在房间里面!",
+      "TW": "水面暫時安全了，我們先暫時躲在房間裡面!",
+      "US": "The water surface is temporarily safe; let's hide in the room for now!",
+      "JP": "水面は一時的に安全で、私たちは一時的に部屋の中に隠れています!",
+      "KR": "물이 잠시 안전하고 우리는 잠시 방 안에 숨어있다!"
+    }
   },
   "守住这里": {
     "Translation": "Hold this position.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里",
+      "TW": "守住這裡",
+      "US": "Hold this position.",
+      "JP": "ここを守る。",
+      "KR": "여기서 지켜라."
+    }
   },
   "10秒后传送房间外面的所有玩家": {
     "Translation": "In 10 seconds, teleport all players outside the room.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后传送房间外面的所有玩家",
+      "TW": "10秒後傳送房間外面的所有玩家",
+      "US": "In 10 seconds, teleport all players outside the room.",
+      "JP": "10秒後、部屋外のすべてのプレイヤーを送る",
+      "KR": "10 초 후에 방 밖의 모든 플레이어를 전달합니다."
+    }
   },
   "在这里守住一会!!!": {
     "Translation": "Hold this position for a while!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在这里守住一会!!!",
+      "TW": "在這裡守住一會!!!",
+      "US": "Hold this position for a while!!!",
+      "JP": "ここでしばらく待つ!!!",
+      "KR": "여기서 잠시 머물러 있어요!!"
+    }
   },
   "Fall Back": {
     "Translation": "Fall Back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "Fall Back",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "守住这里直到桥被炸毁!!!": {
     "Translation": "Hold this position until the bridge is destroyed!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里直到桥被炸毁!!!",
+      "TW": "守住這裡直到橋被炸燬!!!",
+      "US": "Hold this position until the bridge is destroyed!!!",
+      "JP": "橋が爆発するまでここを守ってください!!!",
+      "KR": "다리가 폭발할 때까지 이곳을 지키십시오!!"
+    }
   },
   "5秒后传送不在桥上的玩家": {
     "Translation": "In 5 seconds, teleport players not on the bridge.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后传送不在桥上的玩家",
+      "TW": "5秒後傳送不在橋上的玩家",
+      "US": "In 5 seconds, teleport players not on the bridge.",
+      "JP": "5秒後には、橋の上でプレイヤーを送る。",
+      "KR": "5초 후에는 다리에 있지 않은 플레이어가 전달됩니다."
+    }
   },
   "守住这里直到车子移动": {
     "Translation": "Hold this position until the vehicle moves.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里直到车子移动",
+      "TW": "守住這裡直到車子移動",
+      "US": "Hold this position until the vehicle moves.",
+      "JP": "車が動くまでここに留まる。",
+      "KR": "차가 움직일 때까지 여기에 머무르십시오."
+    }
   },
   "在德丽莎附近守住30秒，注意不要让僵尸靠近!!!": {
     "Translation": "Hold near Theresa for 30 seconds, and make sure zombies don't get close!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在德丽莎附近守住30秒，注意不要让僵尸靠近!!!",
+      "TW": "在德麗莎附近守住30秒，注意不要讓殭屍靠近!!!",
+      "US": "Hold near Theresa for 30 seconds, and make sure zombies don't get close!!!",
+      "JP": "デリサの近くに30秒間滞在し、ゾンビに近づかないようにしてください!!!",
+      "KR": "드리사 근처에서 30 초 동안 보관하십시오, 좀비가 가까이 오지 않도록 조심하십시오!!!"
+    }
   },
   "有玩家拾取了神器(在这一回合中只允许第一个拾取手枪的人使用)": {
     "Translation": "A player has picked up the artifact (only the first player to pick up the pistol can use it in this round).",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有玩家拾取了神器(在这一回合中只允许第一个拾取手枪的人使用)",
+      "TW": "有玩家拾取了神器(在這一回閤中只允許第一個拾取手槍的人使用)",
+      "US": "A player has picked up the artifact (only the first player to pick up the pistol can use it in this round).",
+      "JP": "プレイヤーが神器を収集した(このラウンドでは、銃を収集する最初の人だけが使用することを許可)",
+      "KR": "어떤 플레이어는 신기구를 꺼내 (이 라운드에서 총을 꺼내는 첫 번째 사람만 사용할 수 있습니다)"
+    }
   },
   "注意，10秒后传送光圈外的所有玩家": {
     "Translation": "Attention, all players outside the teleportation circle will be teleported in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意，10秒后传送光圈外的所有玩家",
+      "TW": "注意，10秒後傳送光圈外的所有玩家",
+      "US": "Attention, all players outside the teleportation circle will be teleported in 10 seconds.",
+      "JP": "注:10秒以内に光輪外のすべてのプレイヤーを送信します。",
+      "KR": "참고, 10 초 후에 빛 회로 밖의 모든 플레이어를 전송합니다."
+    }
   },
   "最后的60秒": {
     "Translation": "Last 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的60秒",
+      "TW": "最後的60秒",
+      "US": "Last 60 seconds",
+      "JP": "最後の60秒",
+      "KR": "마지막 60초"
+    }
   },
   "最后的10秒": {
     "Translation": "Last 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的10秒",
+      "TW": "最後的10秒",
+      "US": "Last 10 seconds",
+      "JP": "最後の10秒",
+      "KR": "마지막 10초"
+    }
   },
   "安全屋里面没有人类，任务失败!!!": {
     "Translation": "There are no humans in the safe house, mission failed!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全屋里面没有人类，任务失败!!!",
+      "TW": "安全屋裡面沒有人類，任務失敗!!!",
+      "US": "There are no humans in the safe house, mission failed!!!",
+      "JP": "セキュリティハウスには人間がいない、ミッションは失敗!!!",
+      "KR": "안전집 안에는 인간이 없고 임무는 실패했습니다!!"
+    }
   },
   "第一关完成!!!": {
     "Translation": "Chapter One completed!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一关完成!!!",
+      "TW": "第一關完成!!!",
+      "US": "Chapter One completed!!!",
+      "JP": "最初は完成しました!!!",
+      "KR": "첫 번째 포인트가 완료되었습니다!!"
+    }
   },
   "30秒后传送(不在桥上的都会被传送)": {
     "Translation": "In 30 seconds, teleport (everyone not on the bridge will be teleported).",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后传送(不在桥上的都会被传送)",
+      "TW": "30秒後傳送(不在橋上的都會被傳送)",
+      "US": "In 30 seconds, teleport (everyone not on the bridge will be teleported).",
+      "JP": "30秒後に送信(橋上では送信されません)",
+      "KR": "30 초 후에 전송 (그것은 다리에 전송되지 않습니다)"
+    }
   },
   "前面的车挡住我们了，先守住这里!!!": {
     "Translation": "The car ahead is blocking us; hold this position!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前面的车挡住我们了，先守住这里!!!",
+      "TW": "前面的車擋住我們了，先守住這裡!!!",
+      "US": "The car ahead is blocking us; hold this position!!!",
+      "JP": "車が先に止まって、先に止まって!!",
+      "KR": "차가 우리를 막고, 먼저 여기서 지켜라!!"
+    }
   },
   "守住这里，楼梯马上会下降": {
     "Translation": "Hold this position, the stairs will descend soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里，楼梯马上会下降",
+      "TW": "守住這裡，樓梯馬上會下降",
+      "US": "Hold this position, the stairs will descend soon.",
+      "JP": "ここを守って、階段はすぐに下がる。",
+      "KR": "계단이 곧 내려가고 계단이 곧 내려가고 있다."
+    }
   },
   "这里没有路了，我们先想办法修好梯子，在这里守一会": {
     "Translation": "There's no way here; let's find a way to fix the ladder and hold this position for a while.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里没有路了，我们先想办法修好梯子，在这里守一会",
+      "TW": "這裡沒有路了，我們先想辦法修好梯子，在這裡守一會",
+      "US": "There's no way here; let's find a way to fix the ladder and hold this position for a while.",
+      "JP": "階段を修理し、ここでしばらく待つ。",
+      "KR": "여기에는 길이 없고, 우리는 먼저 계단을 정리하고, 여기서 잠시 머물러 있습니다."
+    }
   },
   "梯子修好了,快上楼梯": {
     "Translation": "The ladder is fixed, quick, go up the stairs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梯子修好了,快上楼梯",
+      "TW": "梯子修好了,快上樓梯",
+      "US": "The ladder is fixed, quick, go up the stairs!",
+      "JP": "階段は修理し、階段を登る。",
+      "KR": "계단이 정리되면 계단으로 올라가야 한다."
+    }
   },
   "电梯门正在打开，在这里守一会": {
     "Translation": "The elevator door is opening; hold this position for a while.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门正在打开，在这里守一会",
+      "TW": "電梯門正在開啟，在這裡守一會",
+      "US": "The elevator door is opening; hold this position for a while.",
+      "JP": "エレベーターのドアが開いて、ここでしばらく待つ。",
+      "KR": "엘리베이터 문이 열리고, 잠시 동안 여기에 머물러 있습니다."
+    }
   },
   "传送在10秒后": {
     "Translation": "Teleporting in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送在10秒后",
+      "TW": "傳送在10秒後",
+      "US": "Teleporting in 10 seconds.",
+      "JP": "10秒後に送信。",
+      "KR": "10초 후에 전송"
+    }
   },
   "防守20秒": {
     "Translation": "Defend for 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守20秒",
+      "TW": "防守20秒",
+      "US": "Defend for 20 seconds.",
+      "JP": "防御20秒",
+      "KR": "방어 20초"
+    }
   },
   "10秒后传送房间外的所有玩家": {
     "Translation": "In 10 seconds, teleport all players outside the room.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后传送房间外的所有玩家",
+      "TW": "10秒後傳送房間外的所有玩家",
+      "US": "In 10 seconds, teleport all players outside the room.",
+      "JP": "10秒後、部屋外のプレイヤーをすべて送る。",
+      "KR": "10초 후에 방 밖으로 나온 모든 플레이어를 전달합니다."
+    }
   },
   "20秒后打破玻璃": {
     "Translation": "Break the glass in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后打破玻璃",
+      "TW": "20秒後打破玻璃",
+      "US": "Break the glass in 20 seconds.",
+      "JP": "20秒でガラスを壊す。",
+      "KR": "20초 후에 유리를 깨뜨린다."
+    }
   },
   "快跳在桥上!!!": {
     "Translation": "Jump on the bridge!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跳在桥上!!!",
+      "TW": "快跳在橋上!!!",
+      "US": "Jump on the bridge!!!",
+      "JP": "橋に飛び降りる!!!",
+      "KR": "다리 위로 뛰어 올라가라!!"
+    }
   },
   "10秒后传送顶层玩家": {
     "Translation": "In 10 seconds, teleport players on the top floor.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后传送顶层玩家",
+      "TW": "10秒後傳送頂層玩家",
+      "US": "In 10 seconds, teleport players on the top floor.",
+      "JP": "10秒後、トッププレイヤーを送る。",
+      "KR": "10초 후에 상단 플레이어를 전달합니다."
+    }
   },
   "最后20秒,坚持住": {
     "Translation": "Last 20 seconds, hold on.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后20秒,坚持住",
+      "TW": "最後20秒,堅持住",
+      "US": "Last 20 seconds, hold on.",
+      "JP": "最後の20秒、続けてください。",
+      "KR": "마지막 20초, 멈추게 하라"
+    }
   },
   "直升机离开还剩20秒": {
     "Translation": "20 seconds left until the helicopter leaves.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机离开还剩20秒",
+      "TW": "直升機離開還剩20秒",
+      "US": "20 seconds left until the helicopter leaves.",
+      "JP": "ヘリコプターは20秒しか残っていない。",
+      "KR": "헬리콥터는 20초가 남았습니다."
+    }
   },
   "第二关完成!!!": {
     "Translation": "Chapter Two completed!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二关完成!!!",
+      "TW": "第二關完成!!!",
+      "US": "Chapter Two completed!!!",
+      "JP": "",
+      "KR": "두 번째 포인트가 완료되었습니다!!"
+    }
   },
   "自由模式,300秒后核爆，等待rtv换图(Survive for 300seconds)": {
     "Translation": "Free mode, nuclear explosion in 300 seconds, waiting for RTV to change the map (Survive for 300 seconds).",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "自由模式,300秒后核爆，等待rtv换图(Survive for 300seconds)",
+      "TW": "自由模式,300秒後核爆，等待rtv換圖(Survive for 300seconds)",
+      "US": "Free mode, nuclear explosion in 300 seconds, waiting for RTV to change the map (Survive for 300 seconds).",
+      "JP": "自由モード、300秒後に核爆発、RTV変換を待つ(Survive for 300seconds)",
+      "KR": ""
+    }
   },
   "电梯门被禁用，一些道路将开放(the elevator door button has been Disable)": {
     "Translation": "The elevator door has been disabled; some paths will open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门被禁用，一些道路将开放(the elevator door button has been Disable)",
+      "TW": "電梯門被禁用，一些道路將開放(the elevator door button has been Disable)",
+      "US": "The elevator door has been disabled; some paths will open.",
+      "JP": "エレベータードアボタンがオープンしました(The elevator door button has been disable)",
+      "KR": "엘리베이터 문 버튼이 차단되었으며 일부 도로가 열려 있습니다. ( elevator door button has been disable)"
+    }
   },
   "安全屋里面好像有奇怪的东西进来了，任务失败!!": {
     "Translation": "Detected something weird in the safehouse. Mission failed!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全屋里面好像有奇怪的东西进来了，任务失败!!",
+      "TW": "安全屋裡面好像有奇怪的東西進來了，任務失敗!!",
+      "US": "Detected something weird in the safehouse. Mission failed!!",
+      "JP": "セキュリティハウスの中には奇妙なものが入ってきて、ミッションが失敗したように見える!!",
+      "KR": "안전집 안에 이상한 것이 들어왔던 것처럼 보였고, 임무는 실패했습니다!!"
+    }
   }
 }

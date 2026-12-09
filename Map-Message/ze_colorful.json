@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_colorful": {
     "Translation": "ze_colorful",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_colorful",
+      "TW": "ze_colorful",
+      "US": "ze_colorful",
+      "JP": "ze_colorful",
+      "KR": "ze_colorful"
+    }
   },
   "Special thanks : thas and kune": {
     "Translation": "Special thanks : thas and kune",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢:Tas和Kune",
+      "TW": "特別感謝:Tas和Kune",
+      "US": "Special thanks : thas and kune",
+      "JP": "特別感謝:TasとKune",
+      "KR": "특별 감사 : thas와 kune"
+    }
   },
   "Thanks to all players in PSE for testing.": {
     "Translation": "Thanks to all players in PSE for testing.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢PSE的所有球员进行测试。",
+      "TW": "感謝PSE的所有球員進行測試。",
+      "US": "Thanks to all players in PSE for testing.",
+      "JP": "PSEの試験に感謝。",
+      "KR": "시험에 대한 PSE의 모든 플레이어에게 감사드립니다."
+    }
   },
   "Map by maqu": {
     "Translation": "Map by maqu",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：maqu",
+      "TW": "地圖作者：maqu",
+      "US": "Map by maqu",
+      "JP": "マップ制作：maqu",
+      "KR": "맵 제작: maqu"
+    }
   },
   "Resist for 30 sec.": {
     "Translation": "Resist for 30 sec.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "耐用30秒。",
+      "TW": "耐用30秒。",
+      "US": "Resist for 30 sec.",
+      "JP": "耐久性 30秒",
+      "KR": "30초 동안 견딜 수 있습니다."
+    }
   },
   "Wait for 15sec.": {
     "Translation": "Wait for 15sec.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 15 秒！",
+      "TW": "等 15 秒！",
+      "US": "Wait for 15sec.",
+      "JP": "15秒待て！",
+      "KR": "15초 기다려!"
+    }
   },
   "Afk tp in 10 sec.": {
     "Translation": "Afk tp in 10 sec.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Afk tp in 10 sec.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Wait for 30 sec.": {
     "Translation": "Wait for 30 sec.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 30 秒！",
+      "TW": "等 30 秒！",
+      "US": "Wait for 30 sec.",
+      "JP": "30秒待て！",
+      "KR": "30초 기다려!"
+    }
   },
   "Afk teleport in 10 sec.": {
     "Translation": "Afk teleport in 10 sec.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Afk teleport in 10 sec.",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

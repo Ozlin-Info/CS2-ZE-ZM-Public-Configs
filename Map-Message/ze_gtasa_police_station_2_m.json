@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[MAP] Game Starting For 10 Seconds...": {
     "Translation": "[MAP] Game Starting For 10 Seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游戏开始10秒",
+      "TW": "遊戲開始10秒",
+      "US": "[MAP] Game Starting For 10 Seconds...",
+      "JP": "ゲームは10秒で始まる・・・。",
+      "KR": "[MAP] 게임 시작 10 초 동안 ..."
+    }
   },
   "[MAP] You will not be able to (compression) the zombies in this map.": {
     "Translation": "[MAP] You will not be able to (compression) the zombies in this map.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[MAP] 您将无法(压缩)这个地图上的僵尸。",
+      "TW": "[MAP] 您將無法(壓縮)這個地圖上的殭屍。",
+      "US": "[MAP] You will not be able to (compression) the zombies in this map.",
+      "JP": "[MAP] この地図のゾンビを圧縮することはできません。",
+      "KR": "[MAP] 이 지도에서 좀비를 압축 할 수 없습니다."
+    }
   },
   "[MAP]  If you try to take advantage of the weaknesses of the map and defend it in positions that will squeeze the zombies, the game will teleport you to the beginning.": {
     "Translation": "[MAP]  If you try to take advantage of the weaknesses of the map and defend it in positions that will squeeze the zombies, the game will teleport you to the beginning.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[MAP]  If you try to take advantage of the weaknesses of the map and defend it in positions that will squeeze the zombies, the game will teleport you to the beginning.",
+      "JP": "[MAP] あなたが地図の弱点を活用し、ゾンビを揺るがすポジションでそれを守ろうとするなら、ゲームはあなたを最初にテレポートします。",
+      "KR": "[MAP] 당신이 지도의 약점을 활용하고 좀비를 흔들 수있는 위치에서 그것을 방어하려고한다면, 게임은 처음까지 당신을 텔레포트합니다."
+    }
   },
   "[MAP] [CT] (Humans Fall Back) If you see this console message, it means there are 5 seconds left until the door opens.": {
     "Translation": "[MAP] [CT] (Humans Fall Back) If you see this console message, it means there are 5 seconds left until the door opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[MAP] [CT] (Humans Fall Back) 如果你看到这个控制台消息,这意味着在门打开之前还有5秒。",
+      "TW": "[MAP] [CT] (Humans Fall Back) 如果你看到這個控制檯訊息,這意味著在門開啟之前還有5秒。",
+      "US": "[MAP] [CT] (Humans Fall Back) If you see this console message, it means there are 5 seconds left until the door opens.",
+      "JP": "[MAP] [CT] (Humans Fall Back) このコンソールのメッセージが表示される場合は、ドアが開くまで5秒残ります。",
+      "KR": "[MAP] [CT] (Humans Fall Back) 이 콘솔 메시지를 보면 문이 열리기까지 5초가 남아 있습니다."
+    }
   },
   "[GTA:SA] ZM TP For 5 Seconds": {
     "Translation": "[GTA:SA] ZM TP For 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[GTA:SA] ZM TP 5 秒",
+      "TW": "[GTA:SA] ZM TP 5 秒",
+      "US": "[GTA:SA] ZM TP For 5 Seconds",
+      "JP": "【GTA:SA】ZM TP 5秒間",
+      "KR": "[GTA:SA] ZM TP 5 초 동안"
+    }
   },
   "[GTA:SA] GO! GO! GO!": {
     "Translation": "[GTA:SA] GO! GO! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Go!Go!Go!",
+      "TW": "此分類上一篇: Go!Go!Go!",
+      "US": "[GTA:SA] GO! GO! GO!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "[CT] Humans need to retreat defensively in the long corridor.": {
     "Translation": "[CT] Humans need to retreat defensively in the long corridor.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[CT] Humans need to retreat defensively in the long corridor.",
+      "JP": "",
+      "KR": "[CT] 인간은 긴 복도에서 방어적으로 퇴각해야합니다."
+    }
   },
   "[T] Zombies can crawl in through the window, and sneak in through the secret path at the bus stop.": {
     "Translation": "[T] Zombies can crawl in through the window, and sneak in through the secret path at the bus stop.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸可以通过窗口冲进,并在公交车站的秘密路线冲进。",
+      "TW": "殭屍可以透過視窗衝進,並在公交車站的秘密路線衝進。",
+      "US": "[T] Zombies can crawl in through the window, and sneak in through the secret path at the bus stop.",
+      "JP": "[T] ゾンビは窓を通り抜け、バス停の秘密の道を通り抜けることができます。",
+      "KR": "[T] 좀비는 창문을 통과하고 버스 정류장에서 비밀 경로를 통과 할 수 있습니다."
+    }
   }
 }

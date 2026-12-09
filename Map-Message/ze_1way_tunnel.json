@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ALRIGHT, THE TUNNEL TO ESCAPE THE CITY IS JUST ABOVE OUR HEADS ": {
     "Translation": " ALRIGHT, THE TUNNEL TO ESCAPE THE CITY IS JUST ABOVE OUR HEADS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正确的,逃避城市的隧道只是在我们的头上。",
+      "TW": "正確的,逃避城市的隧道只是在我們的頭上。",
+      "US": "ALRIGHT, THE TUNNEL TO ESCAPE THE CITY IS JUST ABOVE OUR HEADS",
+      "JP": "街から逃げるためのトンネルは、ただ私たちの頭の向こうにあります。",
+      "KR": "도시를 탈출하는 터널은 우리의 머리 위에 있습니다."
+    }
   },
   " WE HAVE TO MAKE IT FAST, THEY'RE ABOUT TO NUKE IT TO CONTAIN THE INFECTION ": {
     "Translation": " WE HAVE TO MAKE IT FAST, THEY'RE ABOUT TO NUKE IT TO CONTAIN THE INFECTION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须快速进行,他们是关于消除感染的。",
+      "TW": "我們必須快速進行,他們是關於消除感染的。",
+      "US": "WE HAVE TO MAKE IT FAST, THEY'RE ABOUT TO NUKE IT TO CONTAIN THE INFECTION",
+      "JP": "私たちはそれを早めにしなければならない、彼らは感染を止めるためにそれを消すことについてです",
+      "KR": "우리는 그것을 빨리해야합니다, 그들은 감염을 억제하기 위해 그것을 꺼내야합니다."
+    }
   }
 }

@@ -1,404 +1,1029 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " NY MARATHON: GET READY TO RUN! ": {
     "Translation": " NY MARATHON: GET READY TO RUN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "新马拉松:准备好跑步!",
+      "TW": "新馬拉松:準備好跑步!",
+      "US": "NY MARATHON: GET READY TO RUN!",
+      "JP": "マラソン:走る準備が整った!",
+      "KR": "새로운 마라톤 : 달리기 위해 준비하십시오!"
+    }
   },
   " marathon ": {
     "Translation": " marathon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "马拉松",
+      "TW": "馬拉松",
+      "US": "marathon",
+      "JP": "マラソン",
+      "KR": "마라톤"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Granicus  Cleveland Ohio ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Granicus  Cleveland Ohio ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ NYCRockRadio FM 81.2 :: Granicus 克利夫兰俄亥俄州 ]",
+      "TW": "[ NYCRockRadio FM 81.2 :: Granicus 克利夫蘭俄亥俄州 ]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Granicus  Cleveland Ohio ]]",
+      "JP": "[NYCRockRadio FM 81.2 :: グラニクス クリブランド オハイオ ]",
+      "KR": "[ 뉴크로크 라디오 FM 81.2 :: 그라니쿠스 클리블랜드 오하이오 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: M.O.D.  Surfin' USA ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: M.O.D.  Surfin' USA ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: M.O.D.  Surfin' USA ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: M.O.D. サーフィン' USA ]]",
+      "KR": "[위크로크 라디오 FM 81.2 :: M.O.D. 서핑 '미국 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: The Doors  Roadhouse Blues ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: The Doors  Roadhouse Blues ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: The Doors  Roadhouse Blues ]]",
+      "JP": "[NYCRockRadio FM 81.2 :: ドア・ロードハウス・ブルース ]",
+      "KR": ""
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Deep Purple  Highway Star ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Deep Purple  Highway Star ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Deep Purple  Highway Star ]]",
+      "JP": "",
+      "KR": "[위키크로크 라디오 FM 81.2 : 깊은 푸르플 고속도로 스타 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Sir Lord Baltimore  Hell Hound ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Sir Lord Baltimore  Hell Hound ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 广播电台 FM 81.2 :: 伯爵·巴尔蒂莫尔(Sir Lord Baltimore) 地狱  ⁇  ]",
+      "TW": "[ 廣播電臺 FM 81.2 :: 伯爵·巴爾蒂莫爾(Sir Lord Baltimore) 地獄  ⁇  ]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Sir Lord Baltimore  Hell Hound ]]",
+      "JP": "[ニュークロックラジオ FM 81.2 :: サー・ロッド・バルティモア 地獄のハウンド ]",
+      "KR": "[위키크로크 라디오 FM 81.2 :: Sir Lord Baltimore Hell Hound ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Buffalo  Shylock ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Buffalo  Shylock ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Buffalo  Shylock ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: バッファロ・シロック ]]",
+      "KR": "[위크로크 라디오 FM 81.2 :: 부팔로 샤일록 ]]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Warpig  Rock Star ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Warpig  Rock Star ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Warpig  Rock Star ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: ウォーピング・ロック・スター ]]",
+      "KR": "[위크로크 라디오 FM 81.2 :: 워피그 록 스타 ]]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: The Gun  Race With The Devil ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: The Gun  Race With The Devil ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: The Gun  Race With The Devil ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 : 악마와의 총 경주]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Ram Jam  Black Betty ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Ram Jam  Black Betty ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Ram Jam  Black Betty ]]",
+      "JP": "",
+      "KR": ""
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Steppenwolf  Born To Be Wild ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Steppenwolf  Born To Be Wild ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Steppenwolf  Born To Be Wild ]]",
+      "JP": "",
+      "KR": "[위키크로크 라디오 FM 81.2 :: 스테펜 울프는 야생으로 태어났다 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Leaf Hound  Growers Of Mushroom ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Leaf Hound  Growers Of Mushroom ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Leaf Hound  Growers Of Mushroom ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: ミツバチの生産者を引きずり出す]",
+      "KR": "[위크로크 라디오 FM 81.2 :: 곰팡이의 잎이 쌓여있는 농부]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Motorhead  Ace of Spades ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Motorhead  Ace of Spades ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Motorhead  Ace of Spades ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: モーターヘッド・エース・オブ・スパイズ ]",
+      "KR": "[ 뉴크로크 라디오 FM 81.2 :: Motorhead Ace of Spades ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Arzachel  Leg ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Arzachel  Leg ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Arzachel  Leg ]]",
+      "JP": "",
+      "KR": "[위키크로크 라디오 FM 81.2 :: 아르사켈 레그 ]]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Arthur Brown  I've Got Money ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Arthur Brown  I've Got Money ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Arthur Brown  I've Got Money ]]",
+      "JP": "[NYCRockRadio FM 81.2 :: アーサー・ブラウン I've Got Money ]]",
+      "KR": "[위크로크 라디오 FM 81.2 :: 아서 브라운 나는 돈을 얻었다 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Girlschool  C'mon Let's Go! ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Girlschool  C'mon Let's Go! ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Girlschool  C'mon Let's Go! ]]",
+      "JP": "",
+      "KR": "[위키크로크 라디오 FM 81.2 :: 소녀학교 C'mon Let's Go! ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Flower Travellin' Band  Satori PT1 ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Flower Travellin' Band  Satori PT1 ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Flower Travellin' Band  Satori PT1 ]]",
+      "JP": "",
+      "KR": "[ 뉴크로크 라디오 FM 81.2 :: Flower Travellin' Band Satori PT1 ]"
+    }
   },
   " 再守5秒 !!! ": {
     "Translation": "Defend for another 5 seconds!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再守5秒 !!!",
+      "TW": "再守5秒 !!!",
+      "US": "Defend for another 5 seconds!!!",
+      "JP": "もう5秒!!",
+      "KR": "5초 더 지켜보세요!!"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Girlschool - C'mon Let's Go! ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Girlschool - C'mon Let's Go! ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Girlschool - C'mon Let's Go! ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 :: 소녀학교 - C'mon Let's Go! ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Ram Jam - Black Betty ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Ram Jam - Black Betty ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 广播电台 FM 81.2 :: Ram Jam - Black Betty ]]",
+      "TW": "[ 廣播電臺 FM 81.2 :: Ram Jam - Black Betty ]]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Ram Jam - Black Betty ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 :: Ram Jam - 블랙 베티 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Leaf Hound - Growers Of Mushroom ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Leaf Hound - Growers Of Mushroom ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 福音广播电台 81.2 :: Leaf Hound - Growers Of Mushroom ]]",
+      "TW": "[ 福音廣播電臺 81.2 :: Leaf Hound - Growers Of Mushroom ]]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Leaf Hound - Growers Of Mushroom ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 :: Leaf Hound - Mushroom Growers ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Flower Travellin' Band - Satori PT1 ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Flower Travellin' Band - Satori PT1 ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Flower Travellin' Band - Satori PT1 ]]",
+      "JP": "",
+      "KR": "[ 뉴크로크 라디오 FM 81.2 :: Flower Travellin' Band - Satori PT1 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Motorhead - Ace of Spades ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Motorhead - Ace of Spades ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Motorhead - Ace of Spades ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 :: 모터 헤드 - 스파드의 에이스 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Sir Lord Baltimore - Hell Hound ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Sir Lord Baltimore - Hell Hound ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 广播电台 FM 81.2 :: 伯爵·巴尔蒂莫尔 - 地狱 休德 ]]",
+      "TW": "[ 廣播電臺 FM 81.2 :: 伯爵·巴爾蒂莫爾 - 地獄 休德 ]]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Sir Lord Baltimore - Hell Hound ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: サー・ロード・バルティモア - 地獄のハウンド ]",
+      "KR": "[위키크로크 라디오 FM 81.2 :: Sir Lord Baltimore - Hell Hound ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: The Doors - Roadhouse Blues ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: The Doors - Roadhouse Blues ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: The Doors - Roadhouse Blues ]]",
+      "JP": "[NYCRockRadio FM 81.2 :: ドア - ロードハウスブルース ]",
+      "KR": ""
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: The Gun - Race With The Devil ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: The Gun - Race With The Devil ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: The Gun - Race With The Devil ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 : 총 - 악마와의 경주]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Warpig - Rock Star ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Warpig - Rock Star ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 广播电台 FM 81.2 :: Warpig - Rock Star ]]",
+      "TW": "[ 廣播電臺 FM 81.2 :: Warpig - Rock Star ]]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Warpig - Rock Star ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: ウォーピグ - ロックスター ]]",
+      "KR": "[위크로크 라디오 FM 81.2 :: 워피그 - 록 스타 ]"
+    }
   },
   " 公园大门将在20秒后打开! ": {
     "Translation": " The park gate will open in 20 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "公园大门将在20秒后打开!",
+      "TW": "公園大門將在20秒後開啟!",
+      "US": "The park gate will open in 20 seconds!",
+      "JP": "公園のドアは20秒後に開きます!",
+      "KR": "공원 문은 20 초 후에 열립니다!"
+    }
   },
   " 走吧! 我们得守住公园，直到找到出路! ": {
     "Translation": "Let's go! We need to defend the park until we find a way out!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧! 我们得守住公园，直到找到出路!",
+      "TW": "走吧! 我們得守住公園，直到找到出路!",
+      "US": "Let's go! We need to defend the park until we find a way out!",
+      "JP": "公園を守って、出る道を見つけるまで!",
+      "KR": "우리는 공원을 지켜야 할 때까지 출구를 찾을 수 있습니다!"
+    }
   },
   " We could call a Penis-UFO and split the fare... ": {
     "Translation": " We could call a Penis-UFO and split the fare... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以叫一个阴茎UFO,并分开价格。",
+      "TW": "我們可以叫一個陰莖UFO,並分開價格。",
+      "US": "We could call a Penis-UFO and split the fare...",
+      "JP": "ペニス・UFOを呼び出し、価格を分割することができる。",
+      "KR": "우리는 Penis-UFO를 부르고 가격을 분할 할 수 있습니다 ..."
+    }
   },
   " 快了！ Penis-UFO is coming! 坚持住 !!! ": {
     "Translation": " Almost there! Penis-UFO is coming! Hold on!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快了！ Penis-UFO is coming! 坚持住 !!!",
+      "TW": "快了！ Penis-UFO is coming! 堅持住 !!!",
+      "US": "Almost there! Penis-UFO is coming! Hold on!!!",
+      "JP": "Penis-UFO is coming! 続けてください!!!",
+      "KR": "가속! Penis-UFO is coming! 견디기 !!!"
+    }
   },
   " GO! The penis UFO 的门开了，快进来!!! ": {
     "Translation": " GO! The penis UFO's door is open, get in quickly!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "GO! The penis UFO 的门开了，快进来!!!",
+      "TW": "GO! The penis UFO 的門開了，快進來!!!",
+      "US": "GO! The penis UFO's door is open, get in quickly!!!",
+      "JP": "ペニスのUFOのドアが開いて、すぐに入ってください!!!",
+      "KR": "펜스 UFO의 문이 열려있어, 빨리 들어가십시오!!"
+    }
   },
   " 坚守20秒!!! ": {
     "Translation": " Defend 20 seconds!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守20秒!!!",
+      "TW": "堅守20秒!!!",
+      "US": "Defend 20 seconds!!!",
+      "JP": "20秒続けて!!!",
+      "KR": "20초 동안 견딜 수 있어요!!"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: M.O.D. - Surfin' USA ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: M.O.D. - Surfin' USA ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: M.O.D. - Surfin' USA ]]",
+      "JP": "[ニュークロックラジオFM 81.2 :: M.O.D. - サーフィン' USA ]]",
+      "KR": "[ 뉴크로크 라디오 FM 81.2 :: M.O.D. - 서핑 미국 ]"
+    }
   },
   " 我们需要坚守住!公园的大门将在20秒后打开! ": {
     "Translation": " We need to hold on! The park gate will open in 20 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要坚守住!公园的大门将在20秒后打开!",
+      "TW": "我們需要堅守住!公園的大門將在20秒後開啟!",
+      "US": "We need to hold on! The park gate will open in 20 seconds!",
+      "JP": "パークのドアは20秒後に開きます!",
+      "KR": "공원 문은 20 초 후에 열릴 것입니다!"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Arzachel - Leg ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Arzachel - Leg ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ [ 福音 广播电台 FM 81.2 :: Arzachel - Leg ]]",
+      "TW": "[ [ 福音 廣播電臺 FM 81.2 :: Arzachel - Leg ]]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Arzachel - Leg ]]",
+      "JP": "",
+      "KR": "[위키크로크라디오 FM 81.2 :: 아르자켈 - 펜 ]"
+    }
   },
   " 最后再坚守5秒! ": {
     "Translation": " Hold on for 5 more seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后再坚守5秒!",
+      "TW": "最後再堅守5秒!",
+      "US": "Hold on for 5 more seconds!",
+      "JP": "最後に5秒続ける!",
+      "KR": "마지막으로 5초 더 견디세요!"
+    }
   },
   " 守住那堵破墙! 大门将会在25秒后打开! ": {
     "Translation": " Hold that broken wall! The gate will open in 25 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住那堵破墙! 大门将会在25秒后打开!",
+      "TW": "守住那堵破牆! 大門將會在25秒後開啟!",
+      "US": "Hold that broken wall! The gate will open in 25 seconds!",
+      "JP": "壁を守って! ドアは25秒で開きます!",
+      "KR": "벽을 지키십시오! 25 초 후에 문이 열립니다!"
+    }
   },
   " 在坚守10秒!!! ": {
     "Translation": " Hold on for 10 seconds!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在坚守10秒!!!",
+      "TW": "在堅守10秒!!!",
+      "US": "Hold on for 10 seconds!!!",
+      "JP": "10秒間続ける!!!",
+      "KR": "10초 동안 견딜 수 있어요!!"
+    }
   },
   " 到达检查点，站在白圈上来解锁大门 ": {
     "Translation": " Reach the checkpoint and stand on the white circle to unlock the gate ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达检查点，站在白圈上来解锁大门",
+      "TW": "到達檢查點，站在白圈上來解鎖大門",
+      "US": "Reach the checkpoint and stand on the white circle to unlock the gate",
+      "JP": "チェックポイントに到着し、ホワイトサークルに立ってドアを開ける。",
+      "KR": "검사점에 도착하고, 흰색 회로에 서서 문을 열었습니다."
+    }
   },
   " 检查点已启用! ": {
     "Translation": " Checkpoint activated! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查点已启用!",
+      "TW": "檢查點已啟用!",
+      "US": "Checkpoint activated!",
+      "JP": "チェックポイントが起動しました!",
+      "KR": "검사 포인트가 활성화되었습니다!"
+    }
   },
   " Afk和乌龟将在20秒内传送到检查点 ": {
     "Translation": " Afk and turtles will be teleported to the checkpoint in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Afk和乌龟将在20秒内传送到检查点",
+      "TW": "Afk和烏龜將在20秒內傳送到檢查點",
+      "US": "Afk and turtles will be teleported to the checkpoint in 20 seconds",
+      "JP": "Afkとカエルは20秒以内に検査点に送られます。",
+      "KR": "Afk와 거북이는 20 초 이내에 검사 지점에 전송됩니다."
+    }
   },
   " 坚守住!车站门将在25秒后打开!! ": {
     "Translation": " Hold on! The station gate will open in 25 seconds!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守住!车站门将在25秒后打开!!",
+      "TW": "堅守住!車站門將在25秒後開啟!!",
+      "US": "Hold on! The station gate will open in 25 seconds!!",
+      "JP": "駅のドアは25秒で開きます!!",
+      "KR": "기차역 문은 25초 후에 열립니다!"
+    }
   },
   " 坚守住!车站门将在10秒后打开! ": {
     "Translation": " Hold on! The station gate will open in 10 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚守住!车站门将在10秒后打开!",
+      "TW": "堅守住!車站門將在10秒後開啟!",
+      "US": "Hold on! The station gate will open in 10 seconds!",
+      "JP": "駅のドアは10秒で開きます!",
+      "KR": "멈추십시오!역 문은 10 초 후에 열립니다!"
+    }
   },
   " 跳过火车!我们得去另一边!!! ": {
     "Translation": " Jump over the train! We need to get to the other side!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳过火车!我们得去另一边!!!",
+      "TW": "跳過火車!我們得去另一邊!!!",
+      "US": "Jump over the train! We need to get to the other side!!!",
+      "JP": "列車を乗り越えよう! もう一方へ行こう!!!",
+      "KR": "우리는 기차를 타고 다른 쪽으로 가야합니다!!"
+    }
   },
   " 我们必须在这里抵抗，直到门打开!(25s) ": {
     "Translation": " We must resist here until the gate opens! (25s) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须在这里抵抗，直到门打开!(25s)",
+      "TW": "我們必須在這裡抵抗，直到門開啟!(25s)",
+      "US": "We must resist here until the gate opens! (25s)",
+      "JP": "ドアが開くまでここで抵抗しなければならない!(25s)",
+      "KR": "우리는 문이 열릴 때까지 여기서 저항해야합니다! (25s)"
+    }
   },
   " 再坚守10秒! ": {
     "Translation": " Hold on for 10 more seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再坚守10秒!",
+      "TW": "再堅守10秒!",
+      "US": "Hold on for 10 more seconds!",
+      "JP": "続けて10秒!",
+      "KR": "10초 더 견디세요!"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Steppenwolf - Born To Be Wild ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Steppenwolf - Born To Be Wild ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Steppenwolf - Born To Be Wild ]]",
+      "JP": "",
+      "KR": "[위키크로크 라디오 FM 81.2 :: Steppenwolf - Born To Be Wild ]"
+    }
   },
   " 引擎区域大门30秒后打开 ": {
     "Translation": " The engine area gate will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "引擎区域大门30秒后打开",
+      "TW": "引擎區域大門30秒後開啟",
+      "US": "The engine area gate will open in 30 seconds",
+      "JP": "エンジンエリアのドアは30秒後に開きます。",
+      "KR": "엔진 영역 문은 30초 후에 열립니다."
+    }
   },
   " Afk和乌龟将在20秒内传送到检查点. ": {
     "Translation": " Afk and turtles will be teleported to the checkpoint in 20 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Afk和乌龟将在20秒内传送到检查点.",
+      "TW": "Afk和烏龜將在20秒內傳送到檢查點.",
+      "US": "Afk and turtles will be teleported to the checkpoint in 20 seconds.",
+      "JP": "Afkとカエルは20秒以内に検査点に送られます。",
+      "KR": "Afk와 거북이는 20 초 이내에 검사 지점에 전달됩니다."
+    }
   },
   " 引擎区域大门将在15秒后打开 ": {
     "Translation": " The engine area gate will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "引擎区域大门将在15秒后打开",
+      "TW": "引擎區域大門將在15秒後開啟",
+      "US": "The engine area gate will open in 15 seconds",
+      "JP": "エンジンエリアのドアは15秒後に開きます。",
+      "KR": "엔진 영역 문은 15초 후에 열립니다."
+    }
   },
   " 引擎区域的大门将在5秒后打开，坚守住!!! ": {
     "Translation": " The engine area gate will open in 5 seconds, hold on!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "引擎区域的大门将在5秒后打开，坚守住!!!",
+      "TW": "引擎區域的大門將在5秒後開啟，堅守住!!!",
+      "US": "The engine area gate will open in 5 seconds, hold on!!!",
+      "JP": "エンジンエリアのドアは5秒後に開きます!!!",
+      "KR": "엔진 영역의 문은 5 초 후에 열릴 것입니다, 견디기!!!"
+    }
   },
   " 阀门室的门将在15秒后打开 ": {
     "Translation": " The valve room door will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阀门室的门将在15秒后打开",
+      "TW": "閥門室的門將在15秒後開啟",
+      "US": "The valve room door will open in 15 seconds",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "밸브 룸의 문은 15 초 후에 열립니다."
+    }
   },
   " 阀室门将在5秒后开启。坚守住!!! ": {
     "Translation": " The valve room door will open in 5 seconds. Hold on!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阀室门将在5秒后开启。坚守住!!!",
+      "TW": "閥室門將在5秒後開啟。堅守住!!!",
+      "US": "The valve room door will open in 5 seconds. Hold on!!!",
+      "JP": "5秒後にドアが開きます!!!",
+      "KR": "밸브 룸 문은 5 초 후에 열립니다.지속하십시오!!!"
+    }
   },
   " 点按E启动阀门!我们需要把有毒废物排出去!!! ": {
     "Translation": " Press E to activate the valve! We need to vent the toxic waste!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "点按E启动阀门!我们需要把有毒废物排出去!!!",
+      "TW": "點按E啟動閥門!我們需要把有毒廢物排出去!!!",
+      "US": "Press E to activate the valve! We need to vent the toxic waste!!!",
+      "JP": "タップEを押してスタートバルト!私たちは毒の廃棄物を排出する必要があります!!!",
+      "KR": "E를 눌러 시작 밸브를 눌러!우리는 독성 쓰레기를 제거해야합니다!!!"
+    }
   },
   " 这能消灭那些该死的僵尸! ": {
     "Translation": " This will destroy those damned zombies! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这能消灭那些该死的僵尸!",
+      "TW": "這能消滅那些該死的殭屍!",
+      "US": "This will destroy those damned zombies!",
+      "JP": "こういう悪魔のゾンビを滅ぼす!",
+      "KR": "이 거짓 좀비를 멸망시킬 수 있다!"
+    }
   },
   " 左阀门已完全打开! ": {
     "Translation": " The left valve is fully open! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左阀门已完全打开!",
+      "TW": "左閥門已完全開啟!",
+      "US": "The left valve is fully open!",
+      "JP": "左のドアが完全に開いています!",
+      "KR": "왼쪽 밸브 문이 완전히 열려 있습니다!"
+    }
   },
   " 右阀门已完全打开! ": {
     "Translation": " The right valve is fully open! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右阀门已完全打开!",
+      "TW": "右閥門已完全開啟!",
+      "US": "The right valve is fully open!",
+      "JP": "右のドアが完全に開いています!",
+      "KR": "오른쪽 밸브 문이 완전히 열려 있습니다!"
+    }
   },
   " 两个阀门都已解锁!!! ": {
     "Translation": " Both valves have been unlocked!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "两个阀门都已解锁!!!",
+      "TW": "兩個閥門都已解鎖!!!",
+      "US": "Both valves have been unlocked!!!",
+      "JP": "両門が閉じられました!!!",
+      "KR": "두 개의 밸브가 열려 있습니다!!"
+    }
   },
   " 防守15秒!!! ": {
     "Translation": " Defend for 15 seconds!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守15秒!!!",
+      "TW": "防守15秒!!!",
+      "US": "Defend for 15 seconds!!!",
+      "JP": "防衛15秒!!!",
+      "KR": "15초간의 방어!!"
+    }
   },
   "5": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "0": {
     "Translation": "0",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "0",
+      "TW": "0",
+      "US": "0",
+      "JP": "0",
+      "KR": "0"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Deep Purple - Highway Star ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Deep Purple - Highway Star ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Deep Purple - Highway Star ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 :: Deep Purple - 고속도로 스타 ]"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Arthur Brown - I've Got Money ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Arthur Brown - I've Got Money ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Arthur Brown - I've Got Money ]]",
+      "JP": "[NYCRockRadio FM 81.2 :: アーサー・ブラウン - I've Got Money ]]",
+      "KR": "[위키크로크 라디오 FM 81.2 :: 아서 브라운 - 나는 돈을 얻었다 ]"
+    }
   },
   " 噢,不!隧道被锁上了!我们得等一会儿(30s) ": {
     "Translation": " Oh no! The tunnel is locked! We have to wait a while (30s) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "噢,不!隧道被锁上了!我们得等一会儿(30s)",
+      "TW": "噢,不!隧道被鎖上了!我們得等一會兒(30s)",
+      "US": "Oh no! The tunnel is locked! We have to wait a while (30s)",
+      "JP": "トンネルは閉鎖! しばらく待つべきだ(30s)",
+      "KR": "오, 아니요! 터널은 잠겨있다!우리는 잠시 기다려야합니다 (30s)"
+    }
   },
   " 还剩15秒!继续防守! ": {
     "Translation": " 15 seconds remaining! Keep defending! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩15秒!继续防守!",
+      "TW": "還剩15秒!繼續防守!",
+      "US": "15 seconds remaining! Keep defending!",
+      "JP": "残り15分!防衛を続ける!",
+      "KR": "15초가 남아있다!더 보기"
+    }
   },
   " 最后5秒 ": {
     "Translation": " Last 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒",
+      "TW": "最後5秒",
+      "US": "Last 5 seconds",
+      "JP": "最後の5秒",
+      "KR": "마지막 5초"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Granicus - Cleveland Ohio ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Granicus - Cleveland Ohio ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ NYCRockRadio FM 81.2 :: Granicus - 克利夫兰俄亥俄州 ]",
+      "TW": "[ NYCRockRadio FM 81.2 :: Granicus - 克利夫蘭俄亥俄州 ]",
+      "US": "[[ NYCRockRadio FM 81.2 :: Granicus - Cleveland Ohio ]]",
+      "JP": "[NYCRockRadio FM 81.2 :: グラニクス - クリブランド オハイオ ]]",
+      "KR": "[ 뉴크로크 라디오 FM 81.2 :: 그라니쿠스 - 클리블랜드 오하이오 ]"
+    }
   },
   " 快启动直升机引擎！ ": {
     "Translation": " Quickly start the helicopter engine! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快启动直升机引擎！",
+      "TW": "快啟動直升機引擎！",
+      "US": "Quickly start the helicopter engine!",
+      "JP": "ヘリコプターエンジンを起動!",
+      "KR": "헬리콥터 엔진을 시작하십시오!"
+    }
   },
   " The helicopter is leaving in 30 seconds. RESIST! ": {
     "Translation": " The helicopter is leaving in 30 seconds. RESIST! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在30秒内离开,抵抗!",
+      "TW": "直升機在30秒內離開,抵抗!",
+      "US": "The helicopter is leaving in 30 seconds. RESIST!",
+      "JP": "ヘリコプターは30秒で出発!抵抗!",
+      "KR": "헬리콥터는 30초 안에 떠나고 있습니다!"
+    }
   },
   " [[ NYCRockRadio FM 81.2 :: Buffalo - Shylock ]] ": {
     "Translation": " [[ NYCRockRadio FM 81.2 :: Buffalo - Shylock ]] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[[ NYCRockRadio FM 81.2 :: Buffalo - Shylock ]]",
+      "JP": "",
+      "KR": "[위크로크 라디오 FM 81.2 :: 바팔로 - 샤일록 ]"
+    }
   },
   " C'mon! 15 more seconds! ": {
     "Translation": " C'mon! 15 more seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "多!15秒!",
+      "TW": "多!15秒!",
+      "US": "C'mon! 15 more seconds!",
+      "JP": "",
+      "KR": "⁇ ! 15초 더  ⁇ !"
+    }
   },
   " Last 5 seconds! HOLD!!! ": {
     "Translation": " Last 5 seconds! HOLD!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Last 5 seconds! HOLD!!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 坚持住，需要15秒来开门 !!! ": {
     "Translation": " Hold on, 15 seconds needed to open the door !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住，需要15秒来开门 !!!",
+      "TW": "堅持住，需要15秒來開門 !!!",
+      "US": "Hold on, 15 seconds needed to open the door !!!",
+      "JP": "開くのに15秒かかります!!!",
+      "KR": "15초 정도 걸리면 문을 열어야 할 것 같아요!!"
+    }
   }
 }

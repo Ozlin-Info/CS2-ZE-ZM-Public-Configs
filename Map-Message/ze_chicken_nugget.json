@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "这是哪？": {
     "Translation": "这是哪？",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是哪？",
+      "TW": "這是哪？",
+      "US": "What is this?",
+      "JP": "これはどこ?",
+      "KR": "이게 어디에요?"
+    }
   },
   "奇怪的地方，怎么到处都是...鸡块？不管了，找到路就行！": {
     "Translation": "奇怪的地方，怎么到处都是...鸡块？不管了，找到路就行！",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪的地方，怎么到处都是...鸡块？不管了，找到路就行！",
+      "TW": "奇怪的地方，怎麼到處都是...雞塊？不管了，找到路就行！",
+      "US": "Wonderful places, how are they everywhere...chicken? no matter, find the way!",
+      "JP": "奇妙な場所、どうしてどこにでも...鶏の塊?どうでもいい、道を見つける!",
+      "KR": "이상한 곳, 왜 어디서나... 닭고기?어쨌든, 길을 찾으십시오!"
+    }
   }
 }

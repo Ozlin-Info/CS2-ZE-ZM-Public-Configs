@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " We're stranded in Nowhere... ": {
     "Translation": " We're stranded in Nowhere... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们在任何地方都被困...",
+      "TW": "我們在任何地方都被困...",
+      "US": "We're stranded in Nowhere...",
+      "JP": "どこにもいないところで、どこにもいない...",
+      "KR": "우리는 어디서나 망가져 있지 않다..."
+    }
   },
   " Wait until something happens! ": {
     "Translation": " Wait until something happens! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等到发生了什么事!",
+      "TW": "等到發生了什麼事!",
+      "US": "Wait until something happens!",
+      "JP": "何かが起こるまで待つ!",
+      "KR": "무언가가 일어날 때까지 기다려라!"
+    }
   },
   " What journey will this binary+1 entscheidungsproblem lead us to..? ": {
     "Translation": " What journey will this binary+1 entscheidungsproblem lead us to..? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那么,这个二进制+1决策问题会导致我们走向什么?",
+      "TW": "那麼,這個二進位制+1決策問題會導致我們走向什麼?",
+      "US": "What journey will this binary+1 entscheidungsproblem lead us to..?",
+      "JP": "このバイナリー+1決定問題が私たちをどのような旅に導くだろうか?",
+      "KR": "이 바이너리 + 1 결정 문제가 우리를 어떻게 이끌 것인가?"
+    }
   },
   " Behind this door may await the Beast of All Cunning Hallways... ": {
     "Translation": " Behind this door may await the Beast of All Cunning Hallways... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在这扇门后面,可以等待所有可爱的街道的野兽。",
+      "TW": "在這扇門後面,可以等待所有可愛的街道的野獸。",
+      "US": "Behind this door may await the Beast of All Cunning Hallways...",
+      "JP": "このドアの後ろには、すべての素晴らしいホールウェイの野獣が待っているかもしれない。",
+      "KR": "이 문 뒤에는 모든 멋진 홀로의 짐승이 기다릴 수 있습니다."
+    }
   },
   " Cunning Hallways shall be of course those that contain Barely Anything or was it everything. ": {
     "Translation": " Cunning Hallways shall be of course those that contain Barely Anything or was it everything. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "令人惊叹的房间当然会是那些包含几乎任何东西或是所有。",
+      "TW": "令人驚歎的房間當然會是那些包含幾乎任何東西或是所有。",
+      "US": "Cunning Hallways shall be of course those that contain Barely Anything or was it everything.",
+      "JP": "Cunning Hallways は、もちろん、ほぼすべてを含むもの、あるいはすべてを含むものとなるでしょう。",
+      "KR": "놀라운 홀웨이는 물론 거의 모든 것을 포함하거나 모든 것을 포함하는 것입니다."
+    }
   },
   " Cunning Hallways shall be -of course- those that contain Barely Anything -or was it everything-. ": {
     "Translation": " Cunning Hallways shall be -of course- those that contain Barely Anything -or was it everything-. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "令人惊叹的房间将是 - 当然 - 包含几乎任何东西 - 或者它是所有 - 的人。",
+      "TW": "令人驚歎的房間將是 - 當然 - 包含幾乎任何東西 - 或者它是所有 - 的人。",
+      "US": "Cunning Hallways shall be -of course- those that contain Barely Anything -or was it everything-.",
+      "JP": "奇妙なホールウェイは、もちろん、ほぼすべてを含むもの、あるいはそれだけだった。",
+      "KR": "흥미로운 홀웨이들은 물론 거의 모든 것을 포함하는 것들이 될 것입니다 - 또는 그것이 모든 것이었을 것입니다."
+    }
   },
   " Wait here! A wise word might come from HIGH ": {
     "Translation": " Wait here! A wise word might come from HIGH ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等到这里!一个明智的话语可能来自高",
+      "TW": "等到這裡!一個明智的話語可能來自高",
+      "US": "Wait here! A wise word might come from HIGH",
+      "JP": "こっちを待つ! 賢い言葉が高くから来るかもしれない。",
+      "KR": "이곳에서 기다려라!하나님의 지혜로운 말씀이 오실 수 있습니다."
+    }
   },
   " Some time has passed and yet no words came... May HIGH have lied? ": {
     "Translation": " Some time has passed and yet no words came... May HIGH have lied? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一段时间过去了,但没有话来......高人可能已经撒谎了吗?",
+      "TW": "有一段時間過去了,但沒有話來......高人可能已經撒謊了嗎?",
+      "US": "Some time has passed and yet no words came... May HIGH have lied?",
+      "JP": "時間は過ぎ去り、まだ言葉が来ていない...高く嘘をついたのかもしれない。",
+      "KR": "시간이 지났고 아직도 말이 없어졌습니다... 위대한 사람들은 거짓말을 했을까?"
+    }
   },
   " ... ": {
     "Translation": " ... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...",
+      "TW": "...",
+      "US": "...",
+      "JP": "...",
+      "KR": "..."
+    }
   },
   " It opened but... no word was read or heard... Or was it that we couldn't understand? ": {
     "Translation": " It opened but... no word was read or heard... Or was it that we couldn't understand? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它打开了,但......没有一句话被阅读或听到......或者是我们无法理解的?",
+      "TW": "它開啟了,但......沒有一句話被閱讀或聽到......或者是我們無法理解的?",
+      "US": "It opened but... no word was read or heard... Or was it that we couldn't understand?",
+      "JP": "それは開いたが...一言も読まなかったし、聞こえなかった...あるいは、私たちが理解できなかったのだろうか。",
+      "KR": "그것은 열렸지만 ... 단어가 읽거나 들리지 않았거나 우리가 이해할 수 없었습니까?"
+    }
   }
 }

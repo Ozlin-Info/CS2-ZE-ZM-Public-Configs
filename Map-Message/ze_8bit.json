@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY FRENCHY ": {
     "Translation": "MAP BY FRENCHY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：FRENCHY",
+      "TW": "地圖作者：FRENCHY",
+      "US": "Map by FRENCHY",
+      "JP": "マップ制作：FRENCHY",
+      "KR": "맵 제작: FRENCHY"
+    }
   },
   "Special thanks /Ice/Storm/ for particles": {
     "Translation": "Special thanks /Ice/Storm/ for particles",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 / 冰 / 风暴 / 粒子",
+      "TW": "特別感謝 / 冰 / 風暴 / 粒子",
+      "US": "Special thanks /Ice/Storm/ for particles",
+      "JP": "アイスクリーム / アイスクリーム / アイスクリーム / アイスクリーム",
+      "KR": "특별 감사 / 얼음 / 폭풍 / 입자에 대한"
+    }
   },
   "[STAGE 1 NORMAL]": {
     "Translation": "[STAGE 1 NORMAL]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[STAGE 1 NORMAL]",
+      "JP": "(ステージ1 正常)",
+      "KR": "[정상적인 1 단계]"
+    }
   },
   " Player has picked up Fire magick. ": {
     "Translation": " Player has picked up Fire magick. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起火魔法。",
+      "TW": "玩家拿起火魔法。",
+      "US": "Player has picked up Fire magick.",
+      "JP": "プレイヤーは火の魔法を手に入れた。",
+      "KR": "플레이어는 화재 마법을 얻었습니다."
+    }
   },
   "THE MAIN DOOR OPENS IN 35 SECONDS": {
     "Translation": "THE MAIN DOOR OPENS IN 35 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首门在35秒内打开",
+      "TW": "首門在35秒內開啟",
+      "US": "THE MAIN DOOR OPENS IN 35 SECONDS",
+      "JP": "35秒でドアが開きます。",
+      "KR": "35초 안에 문이 열리다."
+    }
   },
   "THE MAIN DOOR OPENS IN 5 SECONDS": {
     "Translation": "THE MAIN DOOR OPENS IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内开门",
+      "TW": "5秒內開門",
+      "US": "THE MAIN DOOR OPENS IN 5 SECONDS",
+      "JP": "5秒でドアが開きます。",
+      "KR": "5초 안에 문이 열립니다."
+    }
   },
   "AFK TELEPORT IN 10 SECOND": {
     "Translation": "AFK TELEPORT IN 10 SECOND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 10 秒后启动！",
+      "TW": "AFK 傳送將在 10 秒後啟動！",
+      "US": "AFK teleport in 10 seconds!",
+      "JP": "10秒後に AFK 転送が作動する！",
+      "KR": "10초 후 AFK 순간이동이 시작됩니다!"
+    }
   }
 }

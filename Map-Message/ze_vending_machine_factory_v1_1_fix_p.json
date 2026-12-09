@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "This factory's fucked. Yall gotta get outta here ASAP.": {
     "Translation": "This factory's fucked. Yall gotta get outta here ASAP.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个工厂的性交. Yall Gotta 得到 外出 这里 ASAP.",
+      "TW": "這個工廠的性交. Yall Gotta 得到 外出 這裡 ASAP.",
+      "US": "This factory's fucked. Yall gotta get outta here ASAP.",
+      "JP": "この工場のファックです. Yall gotta get outta here ASAP.",
+      "KR": "이 공장의 엿. Yall gotta 여기 ASAP 밖으로 나갈 수 있습니다."
+    }
   },
   "Elevator leaving in 15 seconds.": {
     "Translation": "Elevator leaving in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在15秒内离开。",
+      "TW": "電梯在15秒內離開。",
+      "US": "Elevator leaving in 15 seconds.",
+      "JP": "エレベーターは15秒で離れる。",
+      "KR": "엘리베이터는 15초 만에 떠난다."
+    }
   },
   "Vent gate opens in 15 seconds": {
     "Translation": "Vent gate opens in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内打开门",
+      "TW": "15秒內開啟門",
+      "US": "Vent gate opens in 15 seconds",
+      "JP": "15秒で開くゲート",
+      "KR": "15초 안에 문이 열립니다."
+    }
   },
   "This slow ass door needs a few seconds to get working": {
     "Translation": "This slow ass door needs a few seconds to get working",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个缓慢的屁股门需要几秒钟才能工作。",
+      "TW": "這個緩慢的屁股門需要幾秒鐘才能工作。",
+      "US": "This slow ass door needs a few seconds to get working",
+      "JP": "このゆっくりアスドアは、働くのに数秒かかります。",
+      "KR": "이 느린 엉덩이 문은 작동하기 위해 몇 초가 걸립니다."
+    }
   },
   "You guys will have to go through the conveyor belts. Be careful of the vending machines.": {
     "Translation": "You guys will have to go through the conveyor belts. Be careful of the vending machines.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你们男孩必须穿越运输带,小心销售机。",
+      "TW": "你們男孩必須穿越運輸帶,小心銷售機。",
+      "US": "You guys will have to go through the conveyor belts. Be careful of the vending machines.",
+      "JP": "あなたがたは、運送ベルトを通過しなければなりません. 販売機械に注意してください。",
+      "KR": "당신 남자들은 운송 벨트를 통과해야합니다. 판매 기계를 조심하십시오."
+    }
   }
 }

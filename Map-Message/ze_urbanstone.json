@@ -1,149 +1,366 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "!!! BOX SPAWNER !!!": {
     "Translation": "!!! BOX SPAWNER !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,保安箱!!!",
+      "TW": "是的,保安箱!!!",
+      "US": "!!! BOX SPAWNER !!!",
+      "JP": "ボックス・スパウナー!!!",
+      "KR": "보스 스파이너!!"
+    }
   },
   " STEPS OPEN ": {
     "Translation": " STEPS OPEN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "步骤开放",
+      "TW": "步驟開放",
+      "US": "STEPS OPEN",
+      "JP": "ステップオープン",
+      "KR": "단계 오픈"
+    }
   },
   " DEFEND HERE ": {
     "Translation": " DEFEND HERE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里防守",
+      "TW": "這裡防守",
+      "US": "DEFEND HERE",
+      "JP": "ここで防御",
+      "KR": "여기서 방어"
+    }
   },
   " FALL BACK ": {
     "Translation": " FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " LEVEL 1 ": {
     "Translation": " LEVEL 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " CHECKPOINTS ": {
     "Translation": " CHECKPOINTS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查点",
+      "TW": "檢查點",
+      "US": "CHECKPOINTS",
+      "JP": "チェックポイント",
+      "KR": "체크포인트"
+    }
   },
   " CHECKPOINT 1 ": {
     "Translation": " CHECKPOINT 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查点1",
+      "TW": "檢查點1",
+      "US": "CHECKPOINT 1",
+      "JP": "チェックポイント1",
+      "KR": "체크포인트 1"
+    }
   },
   " DOOR OPEN 25 SECONDS ": {
     "Translation": " DOOR OPEN 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放25秒",
+      "TW": "門開放25秒",
+      "US": "DOOR OPEN 25 SECONDS",
+      "JP": "ドアオープン25秒",
+      "KR": "문이 열려 25초"
+    }
   },
   " DOOR OPEN ": {
     "Translation": " DOOR OPEN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "DOOR OPEN",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   " DOOR CLOSING ": {
     "Translation": " DOOR CLOSING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭",
+      "TW": "門關閉",
+      "US": "DOOR CLOSING",
+      "JP": "ドア閉鎖",
+      "KR": "문 닫기"
+    }
   },
   " PRESS AND HOLD ": {
     "Translation": " PRESS AND HOLD ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "印刷和保留",
+      "TW": "印刷和保留",
+      "US": "PRESS AND HOLD",
+      "JP": "プレスとハンド",
+      "KR": "언론과 홀드"
+    }
   },
   " CAUTION : FAN AUTOMATIC START ": {
     "Translation": " CAUTION : FAN AUTOMATIC START ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主条目:FAN AUTOMATIC START",
+      "TW": "主條目:FAN AUTOMATIC START",
+      "US": "CAUTION : FAN AUTOMATIC START",
+      "JP": "タグ : ファン 自動スタート",
+      "KR": "원래 제목: FAN AUTOMATIC START"
+    }
   },
   " CHECKPOINT 2 ": {
     "Translation": " CHECKPOINT 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查点2",
+      "TW": "檢查點2",
+      "US": "CHECKPOINT 2",
+      "JP": "チェックポイント2",
+      "KR": "체크포인트 2"
+    }
   },
   " DOOR OPEN 20 SECONDS ": {
     "Translation": " DOOR OPEN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放20秒",
+      "TW": "門開放20秒",
+      "US": "DOOR OPEN 20 SECONDS",
+      "JP": "ドアオープン20秒",
+      "KR": "문이 열려 20초"
+    }
   },
   " DOOR CLOSING 5 SECONDS ": {
     "Translation": " DOOR CLOSING 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关门5秒",
+      "TW": "關門5秒",
+      "US": "DOOR CLOSING 5 SECONDS",
+      "JP": "ドア閉鎖5秒",
+      "KR": "문을 닫고 5초"
+    }
   },
   " CHECKPOINT 3 ": {
     "Translation": " CHECKPOINT 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查点3",
+      "TW": "檢查點3",
+      "US": "CHECKPOINT 3",
+      "JP": "チェックポイント3",
+      "KR": "체크포인트 3"
+    }
   },
   " BREAK TRAM ": {
     "Translation": " BREAK TRAM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破电车",
+      "TW": "打破電車",
+      "US": "BREAK TRAM",
+      "JP": "ブレイクトラム",
+      "KR": "트램 붕괴"
+    }
   },
   " CATCH BOX  ": {
     "Translation": " CATCH BOX  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "捕捉盒子",
+      "TW": "捕捉盒子",
+      "US": "CATCH BOX",
+      "JP": "キャッチボックス",
+      "KR": "카치 박스"
+    }
   },
   " TO SPAWN CRATE ": {
     "Translation": " TO SPAWN CRATE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "以斯波恩·克莱特",
+      "TW": "以斯波恩·克萊特",
+      "US": "TO SPAWN CRATE",
+      "JP": "スパウン・クライト",
+      "KR": "스파운 크레이트"
+    }
   },
   " BOX SPAWNED ": {
     "Translation": " BOX SPAWNED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "盒子保养",
+      "TW": "盒子保養",
+      "US": "BOX SPAWNED",
+      "JP": "ボックス スパウナ",
+      "KR": "상자 정리"
+    }
   },
   " DOOR OPEN 30 SECONDS ": {
     "Translation": " DOOR OPEN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放30秒",
+      "TW": "門開放30秒",
+      "US": "DOOR OPEN 30 SECONDS",
+      "JP": "ドアオープン 30秒",
+      "KR": "문 열기 30초"
+    }
   },
   " CHECKPOINT 4 ": {
     "Translation": " CHECKPOINT 4 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查点4",
+      "TW": "檢查點4",
+      "US": "CHECKPOINT 4",
+      "JP": "チェックポイント4",
+      "KR": "체크포인트 4"
+    }
   },
   " DOOR OPENING 10 SECONDS ": {
     "Translation": " DOOR OPENING 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒开门",
+      "TW": "10秒開門",
+      "US": "DOOR OPENING 10 SECONDS",
+      "JP": "ドア開け10秒",
+      "KR": "문을 열기 10초"
+    }
   },
   " FAN ACTIVATING ": {
     "Translation": " FAN ACTIVATING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激活的粉丝",
+      "TW": "啟用的粉絲",
+      "US": "FAN ACTIVATING",
+      "JP": "ファンアクティベーション",
+      "KR": "팬 활동"
+    }
   },
   " USE BLOCKS FOR COVER  ": {
     "Translation": " USE BLOCKS FOR COVER  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用封锁覆盖",
+      "TW": "使用封鎖覆蓋",
+      "US": "USE BLOCKS FOR COVER",
+      "JP": "ブロックをカバーする",
+      "KR": "덮개를 위한 블록 사용"
+    }
   },
   " FANS STOPPED ": {
     "Translation": " FANS STOPPED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉丝停止",
+      "TW": "粉絲停止",
+      "US": "FANS STOPPED",
+      "JP": "ファン停止",
+      "KR": "팬들이 멈추었다"
+    }
   },
   " FINAL DOOR CLOSING 30 SECONDS ": {
     "Translation": " FINAL DOOR CLOSING 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终门关闭30秒",
+      "TW": "終門關閉30秒",
+      "US": "FINAL DOOR CLOSING 30 SECONDS",
+      "JP": "最終ドア 30秒閉鎖",
+      "KR": "마지막 문은 30초 닫습니다."
+    }
   },
   " LEVEL 1 - CHECKPOINTS WON ": {
     "Translation": " LEVEL 1 - CHECKPOINTS WON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVEL 1 - CHECKPOINTS WON",
+      "JP": "レベル1 - チェックポイント",
+      "KR": "레벨 1 - 체크 포인트 윈"
+    }
   }
 }

@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY MIDRAN KIDRAN": {
     "Translation": "MAP BY MIDRAN KIDRAN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：MIDRAN KIDRAN",
+      "TW": "地圖作者：MIDRAN KIDRAN",
+      "US": "Map by MIDRAN KIDRAN",
+      "JP": "マップ制作：MIDRAN KIDRAN",
+      "KR": "맵 제작: MIDRAN KIDRAN"
+    }
   },
   "SPECIAL THANKS TO MAPEADORES FOR TESTING": {
     "Translation": "SPECIAL THANKS TO MAPEADORES FOR TESTING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 Mapeadores 参与测试！",
+      "TW": "特別感謝 Mapeadores 參與測試！",
+      "US": "Special thanks to Mapeadores for testing!",
+      "JP": "テストに協力してくれた Mapeadores に感謝！",
+      "KR": "테스트에 참여해 주신 Mapeadores에게 감사드립니다!"
+    }
   }
 }

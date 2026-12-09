@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by Xquality.": {
     "Translation": "Map made by Xquality.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Xquality.",
+      "TW": "地圖作者：Xquality.",
+      "US": "Map by Xquality.",
+      "JP": "マップ制作：Xquality.",
+      "KR": "맵 제작: Xquality."
+    }
   },
   "Elevator leaving in 5 seconds.": {
     "Translation": "Elevator leaving in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在5秒内离开。",
+      "TW": "電梯在5秒內離開。",
+      "US": "Elevator leaving in 5 seconds.",
+      "JP": "エレベーターは5秒で離れる。",
+      "KR": "엘리베이터는 5초 만에 떠난다."
+    }
   },
   "Mini train leaving in 15 seconds.": {
     "Translation": "Mini train leaving in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小列车在15秒内出发",
+      "TW": "小列車在15秒內出發",
+      "US": "Mini train leaving in 15 seconds.",
+      "JP": "ミニ列車は15秒で出発。",
+      "KR": "미니 열차는 15초 만에 출발한다."
+    }
   },
   "Tracks crashed ahead": {
     "Translation": "Tracks crashed ahead",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线在前面崩溃",
+      "TW": "路線在前面崩潰",
+      "US": "Tracks crashed ahead",
+      "JP": "トラックが前進",
+      "KR": "트랙이 앞으로 붕괴"
+    }
   },
   "Door open in 30 seconds.": {
     "Translation": "Door open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door open in 30 seconds.",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "Tram leaving in 40 seconds.": {
     "Translation": "Tram leaving in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在40秒内离开。",
+      "TW": "火車在40秒內離開。",
+      "US": "Tram leaving in 40 seconds.",
+      "JP": "電車は40秒で出る。",
+      "KR": "트램은 40초 안에 출발한다."
+    }
   },
   "Tram leaving in 20 seconds.": {
     "Translation": "Tram leaving in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在20秒内离开。",
+      "TW": "火車在20秒內離開。",
+      "US": "Tram leaving in 20 seconds.",
+      "JP": "電車は20秒で出る。",
+      "KR": "트램은 20초 만에 출발한다."
+    }
   },
   "Tram leaving in 10 seconds.": {
     "Translation": "Tram leaving in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在10秒内离开。",
+      "TW": "火車在10秒內離開。",
+      "US": "Tram leaving in 10 seconds.",
+      "JP": "電車は10秒で出る。",
+      "KR": "트램은 10초 안에 출발한다."
+    }
   },
   "Door opening in 30 seconds.": {
     "Translation": "Door opening in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内打开。",
+      "TW": "門在30秒內開啟。",
+      "US": "Door opening in 30 seconds.",
+      "JP": "30秒でドアが開きます。",
+      "KR": "문은 30초 안에 열립니다."
+    }
   },
   "Door opening in 10 seconds.": {
     "Translation": "Door opening in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在10秒内打开。",
+      "TW": "門在10秒內開啟。",
+      "US": "Door opening in 10 seconds.",
+      "JP": "ドアは10秒で開きます。",
+      "KR": "문은 10초 안에 열립니다."
+    }
   },
   "Train leaving in 50 seconds.": {
     "Translation": "Train leaving in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在50秒内出发",
+      "TW": "火車在50秒內出發",
+      "US": "Train leaving in 50 seconds.",
+      "JP": "電車は50秒で出発。",
+      "KR": "기차는 50초 안에 출발한다."
+    }
   },
   "Security doors closing in 10 seconds.": {
     "Translation": "Security doors closing in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全门在10秒内关闭",
+      "TW": "安全門在10秒內關閉",
+      "US": "Security doors closing in 10 seconds.",
+      "JP": "セキュリティドアは10秒で閉じます。",
+      "KR": "보안 문은 10초 안에 닫습니다."
+    }
   },
   "Train leaving in 25 seconds.": {
     "Translation": "Train leaving in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在25秒内离开。",
+      "TW": "火車在25秒內離開。",
+      "US": "Train leaving in 25 seconds.",
+      "JP": "25秒で列車を離れる。",
+      "KR": "기차는 25초 안에 출발한다."
+    }
   },
   "Train leaving in 10 seconds.": {
     "Translation": "Train leaving in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在10秒内出发",
+      "TW": "火車在10秒內出發",
+      "US": "Train leaving in 10 seconds.",
+      "JP": "電車は10秒で出発。",
+      "KR": "열차는 10초 안에 출발한다."
+    }
   },
   "Train is leaving.": {
     "Translation": "Train is leaving.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车离开了。",
+      "TW": "火車離開了。",
+      "US": "Train is leaving.",
+      "JP": "電車は出る。",
+      "KR": "기차가 떠나고 있다."
+    }
   },
   "Get in the bunker!": {
     "Translation": "Get in the bunker!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走进公园吧!",
+      "TW": "走進公園吧!",
+      "US": "Get in the bunker!",
+      "JP": "バンクルに入る!",
+      "KR": "벤커에 들어가세요!"
+    }
   },
   "Close the bunker door or...": {
     "Translation": "Close the bunker door or...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关上公园门或...",
+      "TW": "關上公園門或...",
+      "US": "Close the bunker door or...",
+      "JP": "ブンカーのドアを閉じたり、",
+      "KR": "벤커 문을 닫거나 ..."
+    }
   },
   "10 seconds!": {
     "Translation": "10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒!",
+      "TW": "10秒!",
+      "US": "10s!",
+      "JP": "10秒!",
+      "KR": "10초!"
+    }
   },
   "Incoming nuke!!!": {
     "Translation": "Incoming nuke!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将到来的诺基亚!!!",
+      "TW": "即將到來的諾基亞!!!",
+      "US": "Incoming nuke!!!",
+      "JP": "来るノキ!!!",
+      "KR": "니키가 오고 싶어요!!"
+    }
   },
   "Tram leaving in 45 seconds.": {
     "Translation": "Tram leaving in 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在45秒内离开。",
+      "TW": "火車在45秒內離開。",
+      "US": "Tram leaving in 45 seconds.",
+      "JP": "電車は45秒で出発。",
+      "KR": "트램은 45초 만에 출발합니다."
+    }
   }
 }

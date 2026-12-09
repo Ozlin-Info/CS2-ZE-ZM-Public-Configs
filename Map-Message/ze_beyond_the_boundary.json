@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Current difficulty Hard! ": {
     "Translation": "Current difficulty Hard! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前难度：困难！",
+      "TW": "當前難度：困難！",
+      "US": "Current difficulty Hard!",
+      "JP": "現在の難易度：ハード！",
+      "KR": "현재 난이도: 어려움!"
+    }
   },
   "Break the seal in 20 seconds": {
     "Translation": "Break the seal in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 秒后破开封印！",
+      "TW": "20 秒後破開封印！",
+      "US": "Break the seal in 20 seconds",
+      "JP": "20秒後に封印を破る！",
+      "KR": "20초 후 봉인을 깹니다!"
+    }
   },
   "After 10 seconds, the left and right sides open randomly": {
     "Translation": "After 10 seconds, the left and right sides open randomly",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10 秒后左右两侧随机开启。",
+      "TW": "10 秒後左右兩側隨機開啟。",
+      "US": "After 10 seconds, the left and right sides open randomly",
+      "JP": "10秒後、左右の扉がランダムに開く。",
+      "KR": "10초 후 좌우 통로가 무작위로 열립니다."
+    }
   },
   "15 seconds later, the magic circle is disappearing": {
     "Translation": "15 seconds later, the magic circle is disappearing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔法阵将在 15 秒后消失。",
+      "TW": "魔法陣將在 15 秒後消失。",
+      "US": "15 seconds later, the magic circle is disappearing",
+      "JP": "15秒後に魔法陣が消える。",
+      "KR": "15초 후 마법진이 사라집니다."
+    }
   },
   "Someone has found the item wizard ! Go and find the item": {
     "Translation": "Someone has found the item wizard ! Go and find the item",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人发现了道具巫师！快去找那个道具。",
+      "TW": "有人發現了道具巫師！快去找那個道具。",
+      "US": "Someone has found the item wizard ! Go and find the item",
+      "JP": "アイテムの魔法使いが見つかった！アイテムを探しに行こう。",
+      "KR": "누군가 아이템 마법사를 찾았습니다! 아이템을 찾으러 가세요."
+    }
   },
   "Release the courtyard seal in 20 seconds": {
     "Translation": "Release the courtyard seal in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "庭院的封印将在 20 秒后解除。",
+      "TW": "庭院的封印將在 20 秒後解除。",
+      "US": "Release the courtyard seal in 20 seconds",
+      "JP": "20秒後に中庭の封印が解ける。",
+      "KR": "20초 후 안뜰의 봉인이 풀립니다."
+    }
   },
   "The courtyard door opens in 20 seconds": {
     "Translation": "The courtyard door opens in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "庭院的门将在 20 秒后打开。",
+      "TW": "庭院的門將在 20 秒後開啟。",
+      "US": "The courtyard door opens in 20 seconds",
+      "JP": "20秒後に中庭への扉が開く。",
+      "KR": "20초 후 안뜰 문이 열립니다."
+    }
   },
   "After 30 seconds, the platform rises. Hold on": {
     "Translation": "After 30 seconds, the platform rises. Hold on",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台将在 30 秒后升起。守住！",
+      "TW": "平臺將在 30 秒後升起。守住！",
+      "US": "After 30 seconds, the platform rises. Hold on",
+      "JP": "30秒後に足場が上がる。持ちこたえろ！",
+      "KR": "30초 후 발판이 올라갑니다. 버티세요!"
+    }
   },
   "[Spirit Pray] Guard teleport 20 seconds": {
     "Translation": "[Spirit Pray] Guard teleport 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Spirit Pray] 守卫将在 20 秒后传送。",
+      "TW": "[Spirit Pray] 守衛將在 20 秒後傳送。",
+      "US": "[Spirit Pray] Guard teleport 20 seconds",
+      "JP": "[Spirit Pray] 20秒後に衛兵が転送される。",
+      "KR": "[Spirit Pray] 20초 후 경비병이 순간이동합니다."
+    }
   },
   "The magic circle disappears after 10 seconds": {
     "Translation": "The magic circle disappears after 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔法阵将在 10 秒后消失。",
+      "TW": "魔法陣將在 10 秒後消失。",
+      "US": "The magic circle disappears after 10 seconds",
+      "JP": "10秒後に魔法陣が消える。",
+      "KR": "10초 후 마법진이 사라집니다."
+    }
   },
   "The inner gate of heaven will open in 20 seconds": {
     "Translation": "The inner gate of heaven will open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天界的内门将在 20 秒后开启。",
+      "TW": "天界的內門將在 20 秒後開啟。",
+      "US": "The inner gate of heaven will open in 20 seconds",
+      "JP": "20秒後に天界の内門が開く。",
+      "KR": "20초 후 천계의 안쪽 문이 열립니다."
+    }
   },
   "The ladder will appear in 30 seconds": {
     "Translation": "The ladder will appear in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梯子将在 30 秒后出现。",
+      "TW": "梯子將在 30 秒後出現。",
+      "US": "The ladder will appear in 30 seconds",
+      "JP": "30秒後にはしごが現れる。",
+      "KR": "30초 후 사다리가 나타납니다."
+    }
   },
   "[Spirit Pray]Guard teleport 15 seconds later": {
     "Translation": "[Spirit Pray]Guard teleport 15 seconds later",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Spirit Pray] 守卫将在 15 秒后传送。",
+      "TW": "[Spirit Pray] 守衛將在 15 秒後傳送。",
+      "US": "[Spirit Pray]Guard teleport 15 seconds later",
+      "JP": "[Spirit Pray] 15秒後に衛兵が転送される。",
+      "KR": "[Spirit Pray] 15초 후 경비병이 순간이동합니다."
+    }
   },
   "��We're at the elves castle. Kill the red elves��": {
     "Translation": "��We're at the elves castle. Kill the red elves��",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到精灵城堡了。消灭红精灵！",
+      "TW": "到精靈城堡了。消滅紅精靈！",
+      "US": "��We're at the elves castle. Kill the red elves��",
+      "JP": "エルフの城に着いた。赤いエルフを倒せ！",
+      "KR": "엘프의 성에 도착했습니다. 붉은 엘프를 쓰러뜨리세요!"
+    }
   },
   "[Spirit Pray]Transmit in 10 seconds": {
     "Translation": "[Spirit Pray]Transmit in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Spirit Pray] 10 秒后传送。",
+      "TW": "[Spirit Pray] 10 秒後傳送。",
+      "US": "[Spirit Pray]Transmit in 10 seconds",
+      "JP": "[Spirit Pray] 10秒後に転送される。",
+      "KR": "[Spirit Pray] 10초 후 순간이동합니다."
+    }
   },
   "The seal will be released in 20 seconds": {
     "Translation": "The seal will be released in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封印将在 20 秒后解除。",
+      "TW": "封印將在 20 秒後解除。",
+      "US": "The seal will be released in 20 seconds",
+      "JP": "20秒後に封印が解ける。",
+      "KR": "20초 후 봉인이 풀립니다."
+    }
   },
   "The seal will be released in 15 seconds": {
     "Translation": "The seal will be released in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封印将在 15 秒后解除。",
+      "TW": "封印將在 15 秒後解除。",
+      "US": "The seal will be released in 15 seconds",
+      "JP": "15秒後に封印が解ける。",
+      "KR": "15초 후 봉인이 풀립니다."
+    }
   },
   "Defend for 15 seconds and wait for the seal to be released": {
     "Translation": "Defend for 15 seconds and wait for the seal to be released",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守 15 秒，等待封印解除。",
+      "TW": "防守 15 秒，等待封印解除。",
+      "US": "Defend for 15 seconds and wait for the seal to be released",
+      "JP": "封印が解けるまで15秒間守れ。",
+      "KR": "봉인이 풀릴 때까지 15초 동안 방어하세요."
+    }
   }
 }

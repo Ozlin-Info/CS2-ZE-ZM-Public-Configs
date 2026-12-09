@@ -1,854 +1,2199 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Creator : Platin": {
     "Translation": "Map Creator : Platin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Platin",
+      "TW": "地圖作者：Platin",
+      "US": "Map by Platin",
+      "JP": "マップ制作：Platin",
+      "KR": "맵 제작: Platin"
+    }
   },
   "### LEVEL 1 ###": {
     "Translation": "### LEVEL 1 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   "The door will open in 20 seconds.": {
     "Translation": "The door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "The door will open in 20 seconds.",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "Last 5 sec.": {
     "Translation": "Last 5 sec.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒。",
+      "TW": "最後5秒。",
+      "US": "Last 5 sec.",
+      "JP": "最後の5秒",
+      "KR": "지난 5초"
+    }
   },
   "Door Open!": {
     "Translation": "Door Open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "Door Open!",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   "ZM TP 10 SEC!": {
     "Translation": "ZM TP 10 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " HEAL GUN - 50 sec cooldown ": {
     "Translation": " HEAL GUN - 50 sec cooldown ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "HEAL GUN - 50 sec cooldown",
+      "JP": "ヘール・ガン - 50 秒の冷蔵庫",
+      "KR": "건강한 가운 - 50 초 냉동"
+    }
   },
   "Last 5 sec!": {
     "Translation": "Last 5 sec!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!",
+      "TW": "最後5秒!",
+      "US": "Last 5 sec!",
+      "JP": "最後の5秒!",
+      "KR": "지난 5초!"
+    }
   },
   "Door Open! GO": {
     "Translation": "Door Open! GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!走吧",
+      "TW": "開門!走吧",
+      "US": "Door Open! GO",
+      "JP": "ドアオープン!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   "The door will open in 30 seconds.": {
     "Translation": "The door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "The door will open in 30 seconds.",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "Last 10 sec! GO BACK!": {
     "Translation": "Last 10 sec! GO BACK!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 10秒!回来!",
+      "TW": "上一篇: 10秒!回來!",
+      "US": "Last 10 sec! GO BACK!",
+      "JP": "最後の10秒!戻ってくる!",
+      "KR": "지난 10초가 되돌아오세요!"
+    }
   },
   "Door OPEN! GO!": {
     "Translation": "Door OPEN! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!走吧!",
+      "TW": "開門!走吧!",
+      "US": "Door OPEN! GO!",
+      "JP": "ドアは開け!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   " Bucket 2 pickup": {
     "Translation": " Bucket 2 pickup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "布克特2 pickup",
+      "TW": "布克特2 pickup",
+      "US": "Bucket 2 pickup",
+      "JP": "バケット2 ピカップ",
+      "KR": "팩트 2 픽업"
+    }
   },
   "2 houses continue to burn.": {
     "Translation": "2 houses continue to burn.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "2 houses continue to burn.",
+      "JP": "2軒の家が燃え続けている。",
+      "KR": ""
+    }
   },
   "1 houses continue to burn.": {
     "Translation": "1 houses continue to burn.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "1 houses continue to burn.",
+      "JP": "1軒の家が燃え続けている。",
+      "KR": "1개의 집이 계속 불타고 있다."
+    }
   },
   "You put out all the houses!": {
     "Translation": "You put out all the houses!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你把所有的房子都扔掉了!",
+      "TW": "你把所有的房子都扔掉了!",
+      "US": "You put out all the houses!",
+      "JP": "すべての家を捨てた!",
+      "KR": "당신은 모든 집을 꺼냈습니다!"
+    }
   },
   "Door Open 5 SEC! go back!": {
     "Translation": "Door Open 5 SEC! go back!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门5 SEC!回来吧!",
+      "TW": "開門5 SEC!回來吧!",
+      "US": "Door Open 5 SEC! go back!",
+      "JP": "ドアオープン5セック!戻ってくる!",
+      "KR": ""
+    }
   },
   "Door Open ! RUN!": {
     "Translation": "Door Open ! RUN!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!开门!",
+      "TW": "開門!開門!",
+      "US": "Door Open ! RUN!",
+      "JP": "オープンドア! 走る!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   "Press the button above to open the door.": {
     "Translation": "Press the button above to open the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下上面的按钮,打开门。",
+      "TW": "按下上面的按鈕,開啟門。",
+      "US": "Press the button above to open the door.",
+      "JP": "上のボタンを押してドアを開ける。",
+      "KR": "문을 열기 위해 위의 버튼을 누르십시오."
+    }
   },
   "go next defend area !": {
     "Translation": "go next defend area !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接下来的防守区!",
+      "TW": "接下來的防守區!",
+      "US": "go next defend area !",
+      "JP": "次の防衛区へ!",
+      "KR": "다음 방어 영역으로 가세요!"
+    }
   },
   "ZM TP 10 SEC !": {
     "Translation": "ZM TP 10 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "Door Open ! GO": {
     "Translation": "Door Open ! GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!走吧!",
+      "TW": "開門!走吧!",
+      "US": "Door Open ! GO",
+      "JP": "オープンドア!!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   "The barrier will open in 25 seconds.": {
     "Translation": "The barrier will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "屏障将在25秒内打开。",
+      "TW": "屏障將在25秒內開啟。",
+      "US": "The barrier will open in 25 seconds.",
+      "JP": "障壁は25秒で開きます。",
+      "KR": "장벽은 25초 안에 열립니다."
+    }
   },
   " short way open!": {
     "Translation": " short way open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "短途开放!",
+      "TW": "短途開放!",
+      "US": "short way open!",
+      "JP": "短い道を開く!",
+      "KR": "짧은 길을 열어보세요!"
+    }
   },
   "Open GO!": {
     "Translation": "Open GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开启吧!",
+      "TW": "開啟吧!",
+      "US": "Open GO!",
+      "JP": "オープンへ!",
+      "KR": "오픈 하세요!"
+    }
   },
   "Last 5 sec ! go back!": {
     "Translation": "Last 5 sec ! go back!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!回来吧!",
+      "TW": "最後5秒!回來吧!",
+      "US": "Last 5 sec ! go back!",
+      "JP": "5年ぶり!戻ってくる!",
+      "KR": "지난 5년간 다시 돌아오세요!"
+    }
   },
   "The Final door will open in 20 seconds.": {
     "Translation": "The Final door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门将在20秒内打开。",
+      "TW": "最後一扇門將在20秒內開啟。",
+      "US": "The Final door will open in 20 seconds.",
+      "JP": "最終ドアは20秒で開きます。",
+      "KR": "마지막 문은 20초 안에 열립니다."
+    }
   },
   "FINAL DOOR OPEN! GO": {
     "Translation": "FINAL DOOR OPEN! GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!开门!开门",
+      "TW": "開門!開門!開門",
+      "US": "FINAL DOOR OPEN! GO",
+      "JP": "オープンドア! オープンドア!",
+      "KR": "마지막 문을 열어보세요!"
+    }
   },
   "FINAL DOOR CLOSING 5 SEC!": {
     "Translation": "FINAL DOOR CLOSING 5 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一门关闭5秒!",
+      "TW": "最後一門關閉5秒!",
+      "US": "FINAL DOOR CLOSING 5 SEC!",
+      "JP": "最後のドアは5セックを閉じる!",
+      "KR": ""
+    }
   },
   "FINAL DOOR CLOSING": {
     "Translation": "FINAL DOOR CLOSING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终门关闭",
+      "TW": "終門關閉",
+      "US": "FINAL DOOR CLOSING",
+      "JP": "最終ドア閉鎖",
+      "KR": "마지막 문 닫기"
+    }
   },
   "HUMAN WIN !!!": {
     "Translation": "HUMAN WIN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类赢了!!!",
+      "TW": "人類贏了!!!",
+      "US": "HUMAN WIN !!!",
+      "JP": "ヒトが勝つ!!!",
+      "KR": "인간은 승리한다!!"
+    }
   },
   "### LEVEL 2 ###": {
     "Translation": "### LEVEL 2 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 2 关",
+      "TW": "第 2 關",
+      "US": "Level 2",
+      "JP": "レベル 2",
+      "KR": "레벨 2"
+    }
   },
   "The door will open in 25 seconds.": {
     "Translation": "The door will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "The door will open in 25 seconds.",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "Door Open !GO": {
     "Translation": "Door Open !GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门吧!",
+      "TW": "開門吧!",
+      "US": "Door Open !GO",
+      "JP": "オープンドア!!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   "go back !": {
     "Translation": "go back !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回来吧!",
+      "TW": "回來吧!",
+      "US": "go back !",
+      "JP": "戻ってくる!",
+      "KR": "다시 가라!"
+    }
   },
   "Last 5 sec! GO BACK !": {
     "Translation": "Last 5 sec! GO BACK !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!回来吧!",
+      "TW": "最後5秒!回來吧!",
+      "US": "Last 5 sec! GO BACK !",
+      "JP": "最後の5秒!戻ってくる!",
+      "KR": "지난 5초가 되돌아오세요!"
+    }
   },
   "ZM TP 10 SEC": {
     "Translation": "ZM TP 10 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "The final door will open in 30 seconds.": {
     "Translation": "The final door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门将在30秒内打开。",
+      "TW": "最後一扇門將在30秒內開啟。",
+      "US": "The final door will open in 30 seconds.",
+      "JP": "最後のドアは30秒で開きます。",
+      "KR": "마지막 문은 30초 안에 열립니다."
+    }
   },
   "ZM TP 5 SEC !": {
     "Translation": "ZM TP 5 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "FINAL DOOR OPEN": {
     "Translation": "FINAL DOOR OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终门开放",
+      "TW": "終門開放",
+      "US": "FINAL DOOR OPEN",
+      "JP": "最終ドアオープン",
+      "KR": "마지막 문 열기"
+    }
   },
   "FINAL DOOR CLOSING 10 SEC!": {
     "Translation": "FINAL DOOR CLOSING 10 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一门关闭10秒!",
+      "TW": "最後一門關閉10秒!",
+      "US": "FINAL DOOR CLOSING 10 SEC!",
+      "JP": "最後のドアは10セックを閉じる!",
+      "KR": "마지막 문은 10 세크를 닫습니다!"
+    }
   },
   "### LEVEL 3 ###": {
     "Translation": "### LEVEL 3 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 3 关",
+      "TW": "第 3 關",
+      "US": "Level 3",
+      "JP": "レベル 3",
+      "KR": "레벨 3"
+    }
   },
   "The barrier will break in 20 seconds.": {
     "Translation": "The barrier will break in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在20秒内打破。",
+      "TW": "障礙將在20秒內打破。",
+      "US": "The barrier will break in 20 seconds.",
+      "JP": "障壁は20秒で壊れる。",
+      "KR": "장벽은 20초 안에 깨질 것이다."
+    }
   },
   "Last 5 sec! GO BACK!": {
     "Translation": "Last 5 sec! GO BACK!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!回来吧!",
+      "TW": "最後5秒!回來吧!",
+      "US": "Last 5 sec! GO BACK!",
+      "JP": "最後の5秒!戻ってくる!",
+      "KR": "지난 5초가 되돌아오세요!"
+    }
   },
   "Barrier break ! RUN !": {
     "Translation": "Barrier break ! RUN !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破障碍!跑步!",
+      "TW": "打破障礙!跑步!",
+      "US": "Barrier break ! RUN !",
+      "JP": "ブレイク・ブレイク!走る!",
+      "KR": "배경이 끊어지면  ⁇ !"
+    }
   },
   "ZOMBIE TP 10 SEC!": {
     "Translation": "ZOMBIE TP 10 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "The barrier will break in 25 seconds.": {
     "Translation": "The barrier will break in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在25秒内破裂。",
+      "TW": "障礙將在25秒內破裂。",
+      "US": "The barrier will break in 25 seconds.",
+      "JP": "障壁は25秒で打ち破る。",
+      "KR": "이 장벽은 25초 안에 깨질 것이다."
+    }
   },
   "Zombie short way open !": {
     "Translation": "Zombie short way open !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie short way open !",
+      "JP": "ゾンビの短い道が開かれる!",
+      "KR": "좀비 짧은 길을 열어!"
+    }
   },
   "ZOMBIE TP 10 SEC !": {
     "Translation": "ZOMBIE TP 10 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "DONT DEFEND GO BACK !": {
     "Translation": "DONT DEFEND GO BACK !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要回去,不要回去!",
+      "TW": "不要回去,不要回去!",
+      "US": "DONT DEFEND GO BACK !",
+      "JP": "防御しないで戻ってくる!",
+      "KR": "다시 돌아오지 말고 방어하라!"
+    }
   },
   "The barrier will break in 15 seconds. GO BACK!": {
     "Translation": "The barrier will break in 15 seconds. GO BACK!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "屏障将在15秒内打破,回来吧!",
+      "TW": "屏障將在15秒內打破,回來吧!",
+      "US": "The barrier will break in 15 seconds. GO BACK!",
+      "JP": "15秒でブレーキを破る! 戻ってくる!",
+      "KR": "15초 안에 막대기가 끊어지면 다시 돌아오세요!"
+    }
   },
   "Barrier break! GO BACK !": {
     "Translation": "Barrier break! GO BACK !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破障碍!回来吧!",
+      "TW": "打破障礙!回來吧!",
+      "US": "Barrier break! GO BACK !",
+      "JP": "ブレイク・ブレイク!戻る!",
+      "KR": "배경이 끊어지면 다시 돌아오세요!"
+    }
   },
   "Barrier break ! GO !": {
     "Translation": "Barrier break ! GO !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破障碍!走吧!",
+      "TW": "打破障礙!走吧!",
+      "US": "Barrier break ! GO !",
+      "JP": "ブレイク・ブレイク!!",
+      "KR": "배경이 끊어지면 돼!"
+    }
   },
   "ZOMBIE TP 5 sec!": {
     "Translation": "ZOMBIE TP 5 sec!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "Last 10 sec! back!": {
     "Translation": "Last 10 sec! back!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后10秒!回来!",
+      "TW": "最後10秒!回來!",
+      "US": "Last 10 sec! back!",
+      "JP": "最後の10秒!戻る!",
+      "KR": "지난 10초! 다시 한번!"
+    }
   },
   "Door Open! GO !": {
     "Translation": "Door Open! GO !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!走吧!",
+      "TW": "開門!走吧!",
+      "US": "Door Open! GO !",
+      "JP": "オープンドア!!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   "5 houses continue to burn.": {
     "Translation": "5 houses continue to burn.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 houses continue to burn.",
+      "JP": "5 家が燃え続けている。",
+      "KR": ""
+    }
   },
   "4 houses continue to burn.": {
     "Translation": "4 houses continue to burn.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "4 houses continue to burn.",
+      "JP": "4軒の家が燃え続けている。",
+      "KR": "4개의 집이 계속 불타고 있다."
+    }
   },
   "3 houses continue to burn.": {
     "Translation": "3 houses continue to burn.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 houses continue to burn.",
+      "JP": "3軒の家が燃え続けている。",
+      "KR": "3개의 집이 계속 불타고 있다."
+    }
   },
   "THE BOSS DOOR WILL OPEN IN 30 SECONDS!": {
     "Translation": "THE BOSS DOOR WILL OPEN IN 30 SECONDS!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE BOSS DOOR WILL OPEN IN 30 SECONDS!",
+      "JP": "ボスドアは30秒で開きます!",
+      "KR": ""
+    }
   },
   "Last 5 sec ! READY !": {
     "Translation": "Last 5 sec ! READY !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!准备好!",
+      "TW": "最後5秒!準備好!",
+      "US": "Last 5 sec ! READY !",
+      "JP": "5日目!準備!",
+      "KR": "지난 5년간 준비가 되었습니다!"
+    }
   },
   "BOSS DOOR OPEN! GO!": {
     "Translation": "BOSS DOOR OPEN! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BOSS DOOR OPEN! GO!",
+      "JP": "ボスドアオープン!",
+      "KR": ""
+    }
   },
   "BOSS DOOR CLOSING 10 SEC!": {
     "Translation": "BOSS DOOR CLOSING 10 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BOSS DOOR CLOSING 10 SEC!",
+      "JP": "ボス・ドア 閉鎖 10 SEC!",
+      "KR": ""
+    }
   },
   "BOSS DOOR CLOSED!": {
     "Translation": "BOSS DOOR CLOSED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BOSS DOOR CLOSED!",
+      "JP": "ボスドア閉鎖!",
+      "KR": ""
+    }
   },
   "###  GHOST BOSS ###": {
     "Translation": "###  GHOST BOSS ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主持人:GHOST BOSS",
+      "TW": "主持人:GHOST BOSS",
+      "US": "###  GHOST BOSS ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "###  LASER ACTIVATED ###": {
     "Translation": "###  LASER ACTIVATED ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##激光激活##",
+      "TW": "##鐳射啟用##",
+      "US": "###  LASER ACTIVATED ###",
+      "JP": "レーザーアクティベート########################################",
+      "KR": "# # # 레이저 활성화 # # #"
+    }
   },
   "Fire Activated !": {
     "Translation": "Fire Activated !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火已启动!",
+      "TW": "火已啟動!",
+      "US": "Fire Activated !",
+      "JP": "火が起動!",
+      "KR": "화재가 활성화되었습니다!"
+    }
   },
   "THE ZOMBIE DOOR WILL OPEN IN 10 SECONDS.": {
     "Translation": "THE ZOMBIE DOOR WILL OPEN IN 10 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "《僵尸之门》将在10秒内打开",
+      "TW": "《殭屍之門》將在10秒內開啟",
+      "US": "THE ZOMBIE DOOR WILL OPEN IN 10 SECONDS.",
+      "JP": "ゾンビのドアは10秒で開きます。",
+      "KR": "좀비 문은 10초 안에 열릴 예정입니다."
+    }
   },
   "3!": {
     "Translation": "3!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3!",
+      "TW": "3!",
+      "US": "3!",
+      "JP": "3!",
+      "KR": "3!"
+    }
   },
   "2!": {
     "Translation": "2!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2!",
+      "TW": "2!",
+      "US": "2!",
+      "JP": "2!",
+      "KR": "2!"
+    }
   },
   "1!": {
     "Translation": "1!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1!",
+      "TW": "1!",
+      "US": "1!",
+      "JP": "1!",
+      "KR": "1!"
+    }
   },
   "ZOMBIE DOOR OPENING !": {
     "Translation": "ZOMBIE DOOR OPENING !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE DOOR OPENING !",
+      "JP": "",
+      "KR": ""
+    }
   },
   "BOSS OVER !!": {
     "Translation": "BOSS OVER !!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Boss 战结束！",
+      "TW": "Boss 戰結束！",
+      "US": "Boss fight over!",
+      "JP": "ボス戦終了！",
+      "KR": "보스전 종료!"
+    }
   },
   "FINAL DOOR OPENING!": {
     "Translation": "FINAL DOOR OPENING!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一门开门!",
+      "TW": "最後一門開門!",
+      "US": "FINAL DOOR OPENING!",
+      "JP": "最終ドアオープン!",
+      "KR": "마지막 문이 열립니다!"
+    }
   },
   "FINAL DOOR CLOSING 10 SEC!!": {
     "Translation": "FINAL DOOR CLOSING 10 SEC!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一门关闭10秒!!!",
+      "TW": "最後一門關閉10秒!!!",
+      "US": "FINAL DOOR CLOSING 10 SEC!!",
+      "JP": "最後のドアは10セックを閉じる!!",
+      "KR": ""
+    }
   },
   " HUMAN WIN ": {
     "Translation": " HUMAN WIN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类胜利",
+      "TW": "人類勝利",
+      "US": "HUMAN WIN",
+      "JP": "ヒューマン勝",
+      "KR": "인간이 승리"
+    }
   },
   "### LEVEL 1/5 ###": {
     "Translation": "### LEVEL 1/5 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1/5 关",
+      "TW": "第 1/5 關",
+      "US": "Level 1/5",
+      "JP": "レベル 1/5",
+      "KR": "레벨 1/5"
+    }
   },
   " Bucket 1 pickup": {
     "Translation": " Bucket 1 pickup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Bucket 1 pickup",
+      "JP": "パッケージ 1 パッケージ",
+      "KR": "팩트 1 픽업"
+    }
   },
   "Elevator Leave !!": {
     "Translation": "Elevator Leave !!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯放下!!",
+      "TW": "電梯放下!!",
+      "US": "Elevator Leave !!",
+      "JP": "エレベーターは出る!!",
+      "KR": "엘리베이터가 떠난다!!"
+    }
   },
   "### LEVEL 2/5 ###": {
     "Translation": "### LEVEL 2/5 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 2/5 关",
+      "TW": "第 2/5 關",
+      "US": "Level 2/5",
+      "JP": "レベル 2/5",
+      "KR": "레벨 2/5"
+    }
   },
   " COBWEB - 60 sec cooldown ": {
     "Translation": " COBWEB - 60 sec cooldown ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "COBWEB - 60 秒冷山",
+      "TW": "COBWEB - 60 秒冷山",
+      "US": "COBWEB - 60 sec cooldown",
+      "JP": "COBWEB - 60秒の冷蔵庫",
+      "KR": "COBWEB - 60초 냉동산"
+    }
   },
   "short way opening !": {
     "Translation": "short way opening !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "短途开放!",
+      "TW": "短途開放!",
+      "US": "short way opening !",
+      "JP": "オープニングコース短い!",
+      "KR": "짧은 길을 열어보세요!"
+    }
   },
   "The barrier will break in 10 seconds.": {
     "Translation": "The barrier will break in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在10秒内打破。",
+      "TW": "障礙將在10秒內打破。",
+      "US": "The barrier will break in 10 seconds.",
+      "JP": "障壁は10秒で壊れる。",
+      "KR": "장벽은 10초 안에 깨질 것이다."
+    }
   },
   "Barrier Break! GO BACK!": {
     "Translation": "Barrier Break! GO BACK!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破障碍!回来吧!",
+      "TW": "打破障礙!回來吧!",
+      "US": "Barrier Break! GO BACK!",
+      "JP": "ブレイク・ブレイク!戻る!",
+      "KR": "배경이 끊어지면 다시 돌아오세요!"
+    }
   },
   "The final door will close in 15 seconds.": {
     "Translation": "The final door will close in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门将在15秒内关闭。",
+      "TW": "最後一扇門將在15秒內關閉。",
+      "US": "The final door will close in 15 seconds.",
+      "JP": "最後のドアは15秒で閉まります。",
+      "KR": "마지막 문은 15초 안에 닫을 것이다."
+    }
   },
   "FINAL DOOR CLOSED": {
     "Translation": "FINAL DOOR CLOSED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终门关闭",
+      "TW": "終門關閉",
+      "US": "FINAL DOOR CLOSED",
+      "JP": "最終ドア閉鎖",
+      "KR": "마지막 문이 닫혀있다"
+    }
   },
   "### LEVEL 3/5 ###": {
     "Translation": "### LEVEL 3/5 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 3/5 关",
+      "TW": "第 3/5 關",
+      "US": "Level 3/5",
+      "JP": "レベル 3/5",
+      "KR": "레벨 3/5"
+    }
   },
   " FIRE GUN - 60 sec cooldown ": {
     "Translation": " FIRE GUN - 60 sec cooldown ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火山 - 60 秒冷山",
+      "TW": "火山 - 60 秒冷山",
+      "US": "FIRE GUN - 60 sec cooldown",
+      "JP": "ファイア・ガン - 60秒の冷蔵庫",
+      "KR": "화재 구나 - 60 초 냉동"
+    }
   },
   " Torch 2 pickup": {
     "Translation": " Torch 2 pickup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "托克2 pickup",
+      "TW": "托克2 pickup",
+      "US": "Torch 2 pickup",
+      "JP": "トーク2 ピカップ",
+      "KR": "토크 2 픽업"
+    }
   },
   "The teleport will open in 20 seconds.": {
     "Translation": "The teleport will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The teleport will open in 20 seconds.",
+      "JP": "テレポートは20秒で開きます。",
+      "KR": "텔레포트는 20초 안에 열립니다."
+    }
   },
   "Last 10 sec!": {
     "Translation": "Last 10 sec!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后10秒!",
+      "TW": "最後10秒!",
+      "US": "Last 10 sec!",
+      "JP": "最後の10秒!",
+      "KR": "지난 10초!"
+    }
   },
   "Teleport Open! GO !": {
     "Translation": "Teleport Open! GO !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport Open! GO !",
+      "JP": "オープンテレポート!",
+      "KR": "텔레포트 오픈!"
+    }
   },
   "AFK TP 10 SEC !": {
     "Translation": "AFK TP 10 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 10 秒后启动！",
+      "TW": "AFK 傳送將在 10 秒後啟動！",
+      "US": "AFK teleport in 10 seconds!",
+      "JP": "10秒後に AFK 転送が作動する！",
+      "KR": "10초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "The bridge will open in 20 seconds.": {
     "Translation": "The bridge will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁将在20秒内开放。",
+      "TW": "橋樑將在20秒內開放。",
+      "US": "The bridge will open in 20 seconds.",
+      "JP": "橋は20秒で開きます。",
+      "KR": "20초 안에 다리가 열릴 예정입니다."
+    }
   },
   "Opening !": {
     "Translation": "Opening !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开启!",
+      "TW": "開啟!",
+      "US": "Opening !",
+      "JP": "オープン!",
+      "KR": "오픈을 해보세요 !"
+    }
   },
   "Boss teleportation will open in 25 seconds.": {
     "Translation": "Boss teleportation will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss teleportation will open in 25 seconds.",
+      "JP": "ボス・テレポートは25秒で開きます。",
+      "KR": "보스 텔레포트는 25초 안에 열립니다."
+    }
   },
   "Open GO!!": {
     "Translation": "Open GO!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开启了!!!",
+      "TW": "開啟了!!!",
+      "US": "Open GO!!",
+      "JP": "オープン!!",
+      "KR": "오픈을 해보세요!!"
+    }
   },
   "### LEVEL 4/5 ###": {
     "Translation": "### LEVEL 4/5 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 4/5 关",
+      "TW": "第 4/5 關",
+      "US": "Level 4/5",
+      "JP": "レベル 4/5",
+      "KR": "레벨 4/5"
+    }
   },
   "The barrier will break in 15 seconds. GO BACK !": {
     "Translation": "The barrier will break in 15 seconds. GO BACK !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在15秒内打破,回来吧!",
+      "TW": "障礙將在15秒內打破,回來吧!",
+      "US": "The barrier will break in 15 seconds. GO BACK !",
+      "JP": "15秒でブレーキが壊れてしまいます!",
+      "KR": "15초 안에 막대기가 끊어지면 다시 돌아오세요!"
+    }
   },
   "Break the board!": {
     "Translation": "Break the board!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破板!",
+      "TW": "打破板!",
+      "US": "Break the board!",
+      "JP": "ボードを壊す!",
+      "KR": "보드를 찢어 버리세요!"
+    }
   },
   "Press the button for the boat to arrive.": {
     "Translation": "Press the button for the boat to arrive.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下按钮,让船到达。",
+      "TW": "按下按鈕,讓船到達。",
+      "US": "Press the button for the boat to arrive.",
+      "JP": "ボタンを押して船が到着する。",
+      "KR": "배가 도착하기 위해 버튼을 누릅니다."
+    }
   },
   "Defend the area": {
     "Translation": "Defend the area",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守该地区",
+      "TW": "防守該地區",
+      "US": "Defend the area",
+      "JP": "地域を守る",
+      "KR": "지역을 방어하라"
+    }
   },
   "The boat will arrive in 20 seconds.": {
     "Translation": "The boat will arrive in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只将在20秒内到达。",
+      "TW": "船隻將在20秒內到達。",
+      "US": "The boat will arrive in 20 seconds.",
+      "JP": "船は20秒で到着する。",
+      "KR": "배는 20초 안에 도착한다."
+    }
   },
   "Boat is coming.": {
     "Translation": "Boat is coming.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船来了。",
+      "TW": "船來了。",
+      "US": "Boat is coming.",
+      "JP": "船がやってくる。",
+      "KR": "배가 다가오고 있습니다."
+    }
   },
   "Last 5 sec! get on the boat": {
     "Translation": "Last 5 sec! get on the boat",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!乘船",
+      "TW": "最後5秒!乘船",
+      "US": "Last 5 sec! get on the boat",
+      "JP": "最後の5秒!船に乗る!",
+      "KR": "지난 5 초! 배에 가서"
+    }
   },
   "ZOMBIE TP 5 SEC !": {
     "Translation": "ZOMBIE TP 5 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "The teleport will open in 25 seconds.": {
     "Translation": "The teleport will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The teleport will open in 25 seconds.",
+      "JP": "テレポートは25秒で開きます。",
+      "KR": "텔레포트는 25초 안에 열립니다."
+    }
   },
   "Zombie short way open.": {
     "Translation": "Zombie short way open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie short way open.",
+      "JP": "ゾンビは短い道を開く。",
+      "KR": "좀비는 짧은 길을 열었다."
+    }
   },
   "Last 5 sec! Ready!": {
     "Translation": "Last 5 sec! Ready!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!准备好!",
+      "TW": "最後5秒!準備好!",
+      "US": "Last 5 sec! Ready!",
+      "JP": "最後の5秒!準備完了!",
+      "KR": "지난 5년간 준비가 되었습니다!"
+    }
   },
   "BOSS teleportation is Open! GO!": {
     "Translation": "BOSS teleportation is Open! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BOSS teleportation is Open! GO!",
+      "JP": "",
+      "KR": "BOSS 텔레포트가 열려 있습니다! GO!"
+    }
   },
   " WARDEN COMINGG ": {
     "Translation": " WARDEN COMINGG ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温泉到来",
+      "TW": "溫泉到來",
+      "US": "WARDEN COMINGG",
+      "JP": "ウォーデン・ウィング",
+      "KR": "윈도우 도착"
+    }
   },
   "I THINK HE A LITTLE ANGRY !!": {
     "Translation": "I THINK HE A LITTLE ANGRY !!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我想他很生气!!!",
+      "TW": "我想他很生氣!!!",
+      "US": "I THINK HE A LITTLE ANGRY !!",
+      "JP": "小さな怒りだと思う!!!",
+      "KR": "나는 그가 작은 분노라고 생각한다!!"
+    }
   },
   "ZOMBIE DOOR OPEN 5 SEC!": {
     "Translation": "ZOMBIE DOOR OPEN 5 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE DOOR OPEN 5 SEC!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 3 ": {
     "Translation": " 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   " 2 ": {
     "Translation": " 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   " ZM DOOR OPEN ": {
     "Translation": " ZM DOOR OPEN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM 门开放",
+      "TW": "ZM 門開放",
+      "US": "ZM DOOR OPEN",
+      "JP": "ドアオープン",
+      "KR": ""
+    }
   },
   " ZM DOOR CLOSED ": {
     "Translation": " ZM DOOR CLOSED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM 门关闭",
+      "TW": "ZM 門關閉",
+      "US": "ZM DOOR CLOSED",
+      "JP": "ZMドア閉鎖",
+      "KR": "닫혀 있는 문"
+    }
   },
   "### LEVEL 5/5 ###": {
     "Translation": "### LEVEL 5/5 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 5/5 关",
+      "TW": "第 5/5 關",
+      "US": "Level 5/5",
+      "JP": "レベル 5/5",
+      "KR": "레벨 5/5"
+    }
   },
   "Teleport Open!": {
     "Translation": "Teleport Open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport Open!",
+      "JP": "",
+      "KR": "텔레포트 오픈!"
+    }
   },
   "The bridge will open in 25 seconds.": {
     "Translation": "The bridge will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁将在25秒内开放。",
+      "TW": "橋樑將在25秒內開放。",
+      "US": "The bridge will open in 25 seconds.",
+      "JP": "橋は25秒で開きます。",
+      "KR": "다리가 25초 안에 열릴 예정입니다."
+    }
   },
   "Last 5 sec !": {
     "Translation": "Last 5 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!",
+      "TW": "最後5秒!",
+      "US": "Last 5 sec !",
+      "JP": "最後の5秒!",
+      "KR": "지난 5초!"
+    }
   },
   "The bridge is open. GO BACK!": {
     "Translation": "The bridge is open. GO BACK!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥已开放,回来吧!",
+      "TW": "橋已開放,回來吧!",
+      "US": "The bridge is open. GO BACK!",
+      "JP": "橋が開いています!戻ってきます!",
+      "KR": "다리가 열려있어 다시 돌아오세요!"
+    }
   },
   "Press the button to detonate the tnt.": {
     "Translation": "Press the button to detonate the tnt.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下按钮,以解散 tnt。",
+      "TW": "按下按鈕,以解散 tnt。",
+      "US": "Press the button to detonate the tnt.",
+      "JP": "ボタンを押して tnt を解体します。",
+      "KR": "TNT를 파괴하기 위해 버튼을 누릅니다."
+    }
   },
   "ZM TP 5 sec !": {
     "Translation": "ZM TP 5 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "Tnt will explode soon.": {
     "Translation": "Tnt will explode soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT很快就会爆炸。",
+      "TW": "TNT很快就會爆炸。",
+      "US": "Tnt will explode soon.",
+      "JP": "TNTはすぐに爆発する。",
+      "KR": "TNT는 곧 폭발할 것이다."
+    }
   },
   "Tnt exploded. RUN RUN.": {
     "Translation": "Tnt exploded. RUN RUN.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸了,跑了。",
+      "TW": "爆炸了,跑了。",
+      "US": "Tnt exploded. RUN RUN.",
+      "JP": "爆発、走り回る。",
+      "KR": ""
+    }
   },
   "The doors will open in 30 seconds.": {
     "Translation": "The doors will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在30秒内打开。",
+      "TW": "門將在30秒內開啟。",
+      "US": "The doors will open in 30 seconds.",
+      "JP": "ドアは30秒で開きます。",
+      "KR": "문은 30초 안에 열립니다."
+    }
   },
   "Last 5 sec ! go back !": {
     "Translation": "Last 5 sec ! go back !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!回来吧!",
+      "TW": "最後5秒!回來吧!",
+      "US": "Last 5 sec ! go back !",
+      "JP": "5年ぶり!戻ってくる!",
+      "KR": "지난 5년간 다시 돌아오세요!"
+    }
   },
   "The doors opening. RUN!": {
     "Translation": "The doors opening. RUN!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了,跑了!",
+      "TW": "門開了,跑了!",
+      "US": "The doors opening. RUN!",
+      "JP": "ドアが開いて、走りましょう!",
+      "KR": "문이 열려있다  ⁇ !"
+    }
   },
   "The boss bridge will open in 25 seconds.": {
     "Translation": "The boss bridge will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The boss bridge will open in 25 seconds.",
+      "JP": "ボス・ブリッジは25秒で開きます。",
+      "KR": "25초 안에 보스 브릿지가 열릴 예정입니다."
+    }
   },
   "Last 10 Sec! Ready!!!": {
     "Translation": "Last 10 Sec! Ready!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后10秒!准备好!!!",
+      "TW": "最後10秒!準備好!!!",
+      "US": "Last 10 Sec! Ready!!!",
+      "JP": "最後の10分!準備完了!!!",
+      "KR": "10년 전 준비가 되었어요!!"
+    }
   },
   "The bridge will be closed, stand back.": {
     "Translation": "The bridge will be closed, stand back.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥将被关闭,站起来。",
+      "TW": "橋將被關閉,站起來。",
+      "US": "The bridge will be closed, stand back.",
+      "JP": "橋が閉まって、立ち上がる。",
+      "KR": "다리가 닫히고 뒤로 물러나야 한다."
+    }
   },
   "The bridge is closing.": {
     "Translation": "The bridge is closing.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥正在关闭。",
+      "TW": "橋正在關閉。",
+      "US": "The bridge is closing.",
+      "JP": "橋が閉まっている。",
+      "KR": "다리가 닫히고 있다."
+    }
   },
   "TNT ATTACK !": {
     "Translation": "TNT ATTACK !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT攻击!",
+      "TW": "TNT攻擊!",
+      "US": "TNT ATTACK !",
+      "JP": "TNT攻撃!",
+      "KR": "TNT 공격!"
+    }
   },
   "ZM ATTACK !": {
     "Translation": "ZM ATTACK !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM攻击!",
+      "TW": "ZM攻擊!",
+      "US": "ZM ATTACK !",
+      "JP": "ZM攻撃!",
+      "KR": "ZM 공격!"
+    }
   },
   "Bridge opening!": {
     "Translation": "Bridge opening!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁开放!",
+      "TW": "橋樑開放!",
+      "US": "Bridge opening!",
+      "JP": "橋の開放!",
+      "KR": "다리가 열려있다!"
+    }
   },
   "Bridge closing!": {
     "Translation": "Bridge closing!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥关闭!",
+      "TW": "橋關閉!",
+      "US": "Bridge closing!",
+      "JP": "ブリッジ閉鎖!",
+      "KR": "다리가 닫혀있다!"
+    }
   },
   "The teleport will open in 20 seconds!": {
     "Translation": "The teleport will open in 20 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The teleport will open in 20 seconds!",
+      "JP": "",
+      "KR": "텔레포트는 20초 안에 열립니다!"
+    }
   },
   "Last 5 sec ! GO BACK !!!": {
     "Translation": "Last 5 sec ! GO BACK !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!回来吧!!!",
+      "TW": "最後5秒!回來吧!!!",
+      "US": "Last 5 sec ! GO BACK !!!",
+      "JP": "5年ぶり!また行こう!!!",
+      "KR": "지난 5초가 되돌아오세요!!"
+    }
   },
   "The teleport OPEN! RUN !": {
     "Translation": "The teleport OPEN! RUN !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The teleport OPEN! RUN !",
+      "JP": "テレポートオープン!走る!",
+      "KR": "텔레포트는 열려있다!"
+    }
   },
   "The barrier will break in 30 seconds.": {
     "Translation": "The barrier will break in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在30秒内打破。",
+      "TW": "障礙將在30秒內打破。",
+      "US": "The barrier will break in 30 seconds.",
+      "JP": "障壁は30秒で壊れる。",
+      "KR": "이 장벽은 30초 안에 깨질 것이다."
+    }
   },
   "Barrier Break! GO!": {
     "Translation": "Barrier Break! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破障碍!走吧!",
+      "TW": "打破障礙!走吧!",
+      "US": "Barrier Break! GO!",
+      "JP": "ブレイク・ブレイク!!",
+      "KR": "배경을 끊어라! →"
+    }
   },
   "Last 10 sec! go back !": {
     "Translation": "Last 10 sec! go back !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 10秒!回来!",
+      "TW": "上一篇: 10秒!回來!",
+      "US": "Last 10 sec! go back !",
+      "JP": "最後の10秒!戻ってくる!",
+      "KR": "지난 10초가 되돌아오세요!"
+    }
   },
   " pickaxe 1 pickup": {
     "Translation": " pickaxe 1 pickup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "pickaxe 1 pickup",
+      "JP": "",
+      "KR": "픽업 1 픽업"
+    }
   },
   "Road 1, all the stones are broken. Get back!": {
     "Translation": "Road 1, all the stones are broken. Get back!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路1号,所有的石头都被打破了,回来吧!",
+      "TW": "路1號,所有的石頭都被打破了,回來吧!",
+      "US": "Road 1, all the stones are broken. Get back!",
+      "JP": "道1、すべての石が壊れてしまいます!戻って来てください!",
+      "KR": "도로 1 : 모든 돌이 찢어졌습니다."
+    }
   },
   " pickaxe 2 pickup": {
     "Translation": " pickaxe 2 pickup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "皮卡克斯2 pickup",
+      "TW": "皮卡克斯2 pickup",
+      "US": "pickaxe 2 pickup",
+      "JP": "ピカクス2ピカクス",
+      "KR": ""
+    }
   },
   "Road 2, all the stones are broken. Get back!": {
     "Translation": "Road 2, all the stones are broken. Get back!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路2:所有的石头都被打破了!回来吧!",
+      "TW": "路2:所有的石頭都被打破了!回來吧!",
+      "US": "Road 2, all the stones are broken. Get back!",
+      "JP": "道2、すべての石が壊れてしまいます!戻って来てください!",
+      "KR": "도로 2 : 모든 돌이 찢어졌습니다."
+    }
   },
   "ZOMBIE TP 15 SEC !": {
     "Translation": "ZOMBIE TP 15 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
+      "US": "Zombies teleport in 15 seconds!",
+      "JP": "15秒後にゾンビが転送される！",
+      "KR": "15초 후 좀비가 순간이동합니다!"
+    }
   },
   "Last 5 sec ! go back": {
     "Translation": "Last 5 sec ! go back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!回来吧!",
+      "TW": "最後5秒!回來吧!",
+      "US": "Last 5 sec ! go back",
+      "JP": "最後の5秒!戻る!",
+      "KR": "지난 5년간 다시 돌아오세요!"
+    }
   },
   "Barrier Break !": {
     "Translation": "Barrier Break !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍打破!",
+      "TW": "障礙打破!",
+      "US": "Barrier Break !",
+      "JP": "ブレイク・ブレイク!",
+      "KR": "장벽을 끊어버린다!"
+    }
   },
   "Last 5 sec! go back": {
     "Translation": "Last 5 sec! go back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!回来吧!",
+      "TW": "最後5秒!回來吧!",
+      "US": "Last 5 sec! go back",
+      "JP": "最後の5秒!戻る!",
+      "KR": "지난 5초가 되돌아오세요!"
+    }
   },
   "DEFEND !!!": {
     "Translation": "DEFEND !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守！",
+      "TW": "防守！",
+      "US": "DEFEND !!!",
+      "JP": "守れ！",
+      "KR": "막아!"
+    }
   },
   "Activate the triggers in the left and right area.": {
     "Translation": "Activate the triggers in the left and right area.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激活在左和右区域的驱动器。",
+      "TW": "啟用在左和右區域的驅動器。",
+      "US": "Activate the triggers in the left and right area.",
+      "JP": "左と右の領域で起動する。",
+      "KR": "왼쪽과 오른쪽 지역에서 자극기를 활성화합니다."
+    }
   },
   "Laser completed.": {
     "Translation": "Laser completed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光完成。",
+      "TW": "鐳射完成。",
+      "US": "Laser completed.",
+      "JP": "レーザー完成。",
+      "KR": "레이저가 완성되었습니다."
+    }
   },
   "Go to the next area.": {
     "Translation": "Go to the next area.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到下一个区域。",
+      "TW": "走到下一個區域。",
+      "US": "Go to the next area.",
+      "JP": "次の領域へ。",
+      "KR": "다음 지역으로 가라."
+    }
   },
   "Barrier Break ! GO!": {
     "Translation": "Barrier Break ! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破障碍!走吧!",
+      "TW": "打破障礙!走吧!",
+      "US": "Barrier Break ! GO!",
+      "JP": "ブレイク・ブレイク!!",
+      "KR": "배경을 끊어라! ᅲᅲ"
+    }
   },
   "Last 5 sec ! reday!!": {
     "Translation": "Last 5 sec ! reday!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒! 回复!!",
+      "TW": "最後5秒! 回覆!!",
+      "US": "Last 5 sec ! reday!!",
+      "JP": "最後の5日目! レイアウト!!",
+      "KR": ""
+    }
   },
   "Barrier Break ! GO BOSS AREA !": {
     "Translation": "Barrier Break ! GO BOSS AREA !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Barrier Break ! GO BOSS AREA !",
+      "JP": "ブレイク・ブレイク!ボス・エリアへ!",
+      "KR": "바리어 브레이크!Go boss area!"
+    }
   },
   "THE BOSS PATH WILL BE BROKEN IN 10 SEC!": {
     "Translation": "THE BOSS PATH WILL BE BROKEN IN 10 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE BOSS PATH WILL BE BROKEN IN 10 SEC!",
+      "JP": "ボスパスは10セクションで破壊される!",
+      "KR": ""
+    }
   },
   " DRAGON BOSS ": {
     "Translation": " DRAGON BOSS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DRAGON BOSS",
+      "JP": "ドラゴンボス",
+      "KR": "드래곤 보스"
+    }
   },
   "THE DRAGON IS VERY STRONG, BE CAREFUL!": {
     "Translation": "THE DRAGON IS VERY STRONG, BE CAREFUL!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "龙很强大,你好!",
+      "TW": "龍很強大,你好!",
+      "US": "THE DRAGON IS VERY STRONG, BE CAREFUL!",
+      "JP": "ドラゴンはとても強く、優しく!",
+      "KR": "드래곤은 매우 강하다, 친절하십시오!"
+    }
   },
   " NPC ATTACK! ": {
     "Translation": " NPC ATTACK! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "NPC ATTACK!",
+      "JP": "",
+      "KR": "NPC 공격!"
+    }
   },
   " LASER ACTIVATED ": {
     "Translation": " LASER ACTIVATED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光激活",
+      "TW": "鐳射啟用",
+      "US": "LASER ACTIVATED",
+      "JP": "レーザー活性化",
+      "KR": "레이저 활동"
+    }
   },
   "LOOK UP !": {
     "Translation": "LOOK UP !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看上去!",
+      "TW": "看上去!",
+      "US": "LOOK UP !",
+      "JP": "見上げる!",
+      "KR": "위를 쳐다보세요!"
+    }
   },
   " MAP OVER ": {
     "Translation": " MAP OVER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图上",
+      "TW": "地圖上",
+      "US": "MAP OVER",
+      "JP": "地図上",
+      "KR": "위의 지도"
+    }
   },
   " WALL GUN - 80 sec cooldown ": {
     "Translation": " WALL GUN - 80 sec cooldown ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谷歌 - 80 秒冷山",
+      "TW": "谷歌 - 80 秒冷山",
+      "US": "WALL GUN - 80 sec cooldown",
+      "JP": "ウォール・ガン - 80 秒の冷蔵庫",
+      "KR": "벽난로 - 80초 냉동산"
+    }
   },
   " TNT GUN - 180 sec cooldown ": {
     "Translation": " TNT GUN - 180 sec cooldown ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT GUN - 180 秒冷山",
+      "TW": "TNT GUN - 180 秒冷山",
+      "US": "TNT GUN - 180 sec cooldown",
+      "JP": "TNT GUN - 180秒の冷蔵庫",
+      "KR": "TNT GUN - 180초 추운 산"
+    }
   },
   " Torch 1 pickup": {
     "Translation": " Torch 1 pickup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Torch 1 pickup",
+      "JP": "トーク 1 ピカップ",
+      "KR": "픽업 1 픽업"
+    }
   }
 }

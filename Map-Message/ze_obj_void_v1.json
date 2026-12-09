@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "This is it. ": {
     "Translation": "This is it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这就是它。",
+      "TW": "這就是它。",
+      "US": "This is it.",
+      "JP": "これがそれです。",
+      "KR": "이것이 바로 그것이다."
+    }
   },
   "CSGO Ported/Modified by TuPu ": {
     "Translation": "CSGO Ported/Modified by TuPu ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CSGO Ported/Modified 由 TuPu",
+      "TW": "CSGO Ported/Modified 由 TuPu",
+      "US": "CSGO Ported/Modified by TuPu",
+      "JP": "CSGO Ported/Modified by トゥプー",
+      "KR": "CSGO 포트 / TuPu에 의해 수정"
+    }
   },
   "The Source of the zombie infection...": {
     "Translation": "The Source of the zombie infection...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The Source of the zombie infection...",
+      "JP": "ゾンビ感染の原因は...",
+      "KR": "좀비 감염의 원인은 ..."
+    }
   },
   "Humans must reach the Core of the facility and destroy the lab": {
     "Translation": "Humans must reach the Core of the facility and destroy the lab",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类必须到达设施的核心,摧毁实验室。",
+      "TW": "人類必須到達設施的核心,摧毀實驗室。",
+      "US": "Humans must reach the Core of the facility and destroy the lab",
+      "JP": "人間は施設の核心に到達し、実験室を破壊しなければならない。",
+      "KR": "인간은 시설의 핵심에 도달하고 실험실을 파괴해야합니다."
+    }
   },
   "You'll have to go to the Maintenance Area to turn off the power first however.": {
     "Translation": "You'll have to go to the Maintenance Area to turn off the power first however.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您将不得不前往维护区,首先要关闭电力。",
+      "TW": "您將不得不前往維護區,首先要關閉電力。",
+      "US": "You'll have to go to the Maintenance Area to turn off the power first however.",
+      "JP": "しかし、まずパワーをオフにするために、メンテナンスエリアに行かなければならない。",
+      "KR": "당신은 유지 보수 영역에 가서 전력을 먼저 끄는 것이 필요합니다."
+    }
   },
   "And Optionally take a quick break at the armory to catch supplies before going into the labs.": {
     "Translation": "And Optionally take a quick break at the armory to catch supplies before going into the labs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "而且,选择在实验室前,在衣柜里快速休息,以捕获供应。",
+      "TW": "而且,選擇在實驗室前,在衣櫃裡快速休息,以捕獲供應。",
+      "US": "And Optionally take a quick break at the armory to catch supplies before going into the labs.",
+      "JP": "そして、選択肢として、実験室に入る前に、供給物を捕まえるために、衣類で迅速な休憩を取ります。",
+      "KR": "그리고 선택적으로 실험실에 가기 전에 공급을 잡기 위해 옷장에 빠른 휴식을 취하십시오."
+    }
   },
   "Make sure to not stay behind. The Void will consume those who remain alone.": {
     "Translation": "Make sure to not stay behind. The Void will consume those who remain alone.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要留在后面,空虚会消耗那些孤独的人。",
+      "TW": "不要留在後面,空虛會消耗那些孤獨的人。",
+      "US": "Make sure to not stay behind. The Void will consume those who remain alone.",
+      "JP": "後ろに留まらないようにしてください. 空は一人でいる人々を消費します。",
+      "KR": "뒤에 머무르지 않도록하십시오. 빈은 혼자 남아있는 사람들을 소비합니다."
+    }
   },
   "Best of luck.": {
     "Translation": "Best of luck.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "幸运的最好。",
+      "TW": "幸運的最好。",
+      "US": "Best of luck.",
+      "JP": "幸運のベスト",
+      "KR": "행운의 가장 좋은"
+    }
   },
   "Find the main Power Control Room.": {
     "Translation": "Find the main Power Control Room.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查找主电源控制室。",
+      "TW": "查詢主電源控制室。",
+      "US": "Find the main Power Control Room.",
+      "JP": "主な電力コントロールルームを検索する",
+      "KR": "주요 전원 컨트롤 룸을 찾으십시오."
+    }
   },
   "The Door will open in 30s": {
     "Translation": "The Door will open in 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   }
 }

@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Tram Leaving Momentarily": {
     "Translation": "Tram Leaving Momentarily",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车暂时离开",
+      "TW": "電車暫時離開",
+      "US": "Tram Leaving Momentarily",
+      "JP": "電車は一時的に",
+      "KR": "트램은 잠시 떠나고 있다."
+    }
   },
   "Aux Door Opening In 15 Seconds": {
     "Translation": "Aux Door Opening In 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内开门",
+      "TW": "15秒內開門",
+      "US": "Aux Door Opening In 15 Seconds",
+      "JP": "15秒でドアを開ける",
+      "KR": ""
+    }
   },
   "Airlock Door Opening In 5 Seconds": {
     "Translation": "Airlock Door Opening In 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空气锁门在5秒内打开",
+      "TW": "空氣鎖門在5秒內開啟",
+      "US": "Airlock Door Opening In 5 Seconds",
+      "JP": "5秒でエアロックドアを開く",
+      "KR": "공기 잠금 문 5초 만에 열립니다."
+    }
   },
   "Outdoor Tram Starting in 45 Seconds": {
     "Translation": "Outdoor Tram Starting in 45 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "室外电车在45秒内启动",
+      "TW": "室外電車在45秒內啟動",
+      "US": "Outdoor Tram Starting in 45 Seconds",
+      "JP": "45秒でスタートする外部トラム",
+      "KR": "외부 트램은 45초 만에 시작됩니다."
+    }
   },
   "Outdoor Tram Starting in 30 Seconds": {
     "Translation": "Outdoor Tram Starting in 30 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "室外电车30秒内启动",
+      "TW": "室外電車30秒內啟動",
+      "US": "Outdoor Tram Starting in 30 Seconds",
+      "JP": "30秒でスタートする電車",
+      "KR": "외부 트램 30초 만에 시작"
+    }
   },
   "Outdoor Tram Starting in 5 Seconds": {
     "Translation": "Outdoor Tram Starting in 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外部电车在5秒内启动",
+      "TW": "外部電車在5秒內啟動",
+      "US": "Outdoor Tram Starting in 5 Seconds",
+      "JP": "5秒でスタートする電車",
+      "KR": "5초만에 시작되는 야외 트램"
+    }
   }
 }

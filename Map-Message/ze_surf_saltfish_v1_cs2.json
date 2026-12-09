@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "~ Map Ported By Kuroki ~": {
     "Translation": "~ Map Ported By Kuroki ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "~ 由 Kuroki 带来的地图 ~",
+      "TW": "~ 由 Kuroki 帶來的地圖 ~",
+      "US": "~ Map Ported By Kuroki ~",
+      "JP": "◎ マップ コルコキによって運ばれた",
+      "KR": "~ 카드에 의해 가져온 Kuroki ~"
+    }
   },
   "~~ Keep away from the door 45S ~~": {
     "Translation": "~~ Keep away from the door 45S ~~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "～～ 远离门 45S～",
+      "TW": "～～ 遠離門 45S～",
+      "US": "~~ Keep away from the door 45S ~~",
+      "JP": "～～ ドアから遠ざかる 45S～～",
+      "KR": "~~ 문에서 멀리 떨어져 45S ~~"
+    }
   },
   "run~~~!!!": {
     "Translation": "run~~~!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!!!",
+      "TW": "走吧!!!",
+      "US": "run~~~!!!",
+      "JP": "走る～～!!!",
+      "KR": ""
+    }
   }
 }

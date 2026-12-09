@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Byelomorye Dam, Arkangelsk, USSR": {
     "Translation": "Byelomorye Dam, Arkangelsk, USSR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Byelomorye Dam, Arkangelsk, 苏联",
+      "TW": "Byelomorye Dam, Arkangelsk, 蘇聯",
+      "US": "Byelomorye Dam, Arkangelsk, USSR",
+      "JP": "Byelomorye Dam, アーカンゲルスク, ソ連",
+      "KR": "Byelomorye Dam, 아르칸젤스크, 소련"
+    }
   },
   "Nine years ago": {
     "Translation": "Nine years ago",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Nine years ago",
+      "JP": "",
+      "KR": ""
+    }
   },
   "MAP BY live action cow": {
     "Translation": "MAP BY live action cow",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：live action cow",
+      "TW": "地圖作者：live action cow",
+      "US": "Map by live action cow",
+      "JP": "マップ制作：live action cow",
+      "KR": "맵 제작: live action cow"
+    }
   },
   "SPECIAL THANKS TO KURIMU": {
     "Translation": "SPECIAL THANKS TO KURIMU",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢库里莫",
+      "TW": "特別感謝庫裡莫",
+      "US": "SPECIAL THANKS TO KURIMU",
+      "JP": "クルーミーに感謝",
+      "KR": "쿠리마에 대한 특별한 감사"
+    }
   },
   "SECURITY GATE A CLOSING": {
     "Translation": "SECURITY GATE A CLOSING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "SECURITY GATE A CLOSING",
+      "JP": "",
+      "KR": ""
+    }
   },
   " PLEASE WAIT...": {
     "Translation": " PLEASE WAIT...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请等...",
+      "TW": "請等...",
+      "US": "PLEASE WAIT...",
+      "JP": "待ってください...",
+      "KR": "기다려 주세요..."
+    }
   }
 }

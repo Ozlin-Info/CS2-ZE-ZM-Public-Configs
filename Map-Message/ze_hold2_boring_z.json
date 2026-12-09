@@ -1,169 +1,418 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by ClariceTang ": {
     "Translation": " Map by ClariceTang ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ClariceTang",
+      "TW": "地圖作者：ClariceTang",
+      "US": "Map by ClariceTang",
+      "JP": "マップ制作：ClariceTang",
+      "KR": "맵 제작: ClariceTang"
+    }
   },
   " Level 1  Easy ": {
     "Translation": " Level 1  Easy ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Level 1  Easy",
+      "JP": "レベル1 簡単",
+      "KR": "레벨 1 쉬운"
+    }
   },
   " Model by K. ": {
     "Translation": " Model by K. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "模型 K。",
+      "TW": "模型 K。",
+      "US": "Model by K.",
+      "JP": "モデル K",
+      "KR": "모델은 K"
+    }
   },
   " Music by MapleStory ": {
     "Translation": " Music by MapleStory ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐 由 MapleStory",
+      "TW": "音樂 由 MapleStory",
+      "US": "Music by MapleStory",
+      "JP": "ミュージカル MapleStory",
+      "KR": "뮤지컬 MapleStory"
+    }
   },
   " Welcome to this shit map ": {
     "Translation": " Welcome to this shit map ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到这个丑陋的地图",
+      "TW": "歡迎來到這個醜陋的地圖",
+      "US": "Welcome to this shit map",
+      "JP": "こんにちはこのクソマップへ",
+      "KR": "이 거친지도에 오신 것을 환영합니다."
+    }
   },
   " Its very boring and very hard , but end is funny .": {
     "Translation": " Its very boring and very hard , but end is funny .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它很无聊,很艰难,但结局很有趣。",
+      "TW": "它很無聊,很艱難,但結局很有趣。",
+      "US": "Its very boring and very hard , but end is funny .",
+      "JP": "とても退屈で大変ですが、結末は面白いです。",
+      "KR": "그것은 매우 지루하고 매우 어렵지만 끝은 재미있다."
+    }
   },
   " Have a good time , guys ! ": {
     "Translation": " Have a good time , guys ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好好享受,朋友们!",
+      "TW": "好好享受,朋友們!",
+      "US": "Have a good time , guys !",
+      "JP": "良い時間をお過ごしください、みなさん!",
+      "KR": "좋은 시간을 보내세요 친구들!"
+    }
   },
   " Zombie Buff : SPEED ": {
     "Translation": " Zombie Buff : SPEED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Buff : SPEED",
+      "JP": "",
+      "KR": "좀비 버프 : 속도"
+    }
   },
   " Zombie Buff : INVIS ": {
     "Translation": " Zombie Buff : INVIS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Buff : INVIS",
+      "JP": "",
+      "KR": "좀비 버프 : INVIS"
+    }
   },
   " Zombie Buff : GODMODE ": {
     "Translation": " Zombie Buff : GODMODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Buff : GODMODE",
+      "JP": "ゾンビ・バッフ:神様",
+      "KR": "좀비 버프 : 신성한"
+    }
   },
   " Door 1# will be opened in 90 seconds ! ": {
     "Translation": " Door 1# will be opened in 90 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门1#将在90秒内打开!",
+      "TW": "門1#將在90秒內開啟!",
+      "US": "Door 1# will be opened in 90 seconds !",
+      "JP": "ドア1#は90秒で開きます!",
+      "KR": "문 1#은 90 초 안에 열릴 것입니다!"
+    }
   },
   " Musicbox picker up ": {
     "Translation": " Musicbox picker up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Musicbox 播放",
+      "TW": "Musicbox 播放",
+      "US": "Musicbox picker up",
+      "JP": "ミュージカルボックスピッカーアップ",
+      "KR": "음악 박스 피커"
+    }
   },
   " Sound Playing  Snowdrop ": {
     "Translation": " Sound Playing  Snowdrop ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音频播放 Snowdrop",
+      "TW": "音訊播放 Snowdrop",
+      "US": "Sound Playing  Snowdrop",
+      "JP": "スノードロップの演奏音",
+      "KR": "스노우 드로프 스노우 드로프"
+    }
   },
   " Sound Playing  Subway ": {
     "Translation": " Sound Playing  Subway ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音频播放地铁",
+      "TW": "音訊播放地鐵",
+      "US": "Sound Playing  Subway",
+      "JP": "サウンド・プレイ・メトロ",
+      "KR": "소음 놀이 지하철"
+    }
   },
   " Door 1# will be opened in 60 seconds ! ": {
     "Translation": " Door 1# will be opened in 60 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门1#将在60秒内打开!",
+      "TW": "門1#將在60秒內開啟!",
+      "US": "Door 1# will be opened in 60 seconds !",
+      "JP": "ドア1#は60秒で開きます!",
+      "KR": "문 1#은 60초 안에 열립니다!"
+    }
   },
   " Door 1# will be opened in 30 seconds ! ": {
     "Translation": " Door 1# will be opened in 30 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门1#将在30秒内打开!",
+      "TW": "門1#將在30秒內開啟!",
+      "US": "Door 1# will be opened in 30 seconds !",
+      "JP": "ドア1#は30秒で開きます!",
+      "KR": "문 1#은 30초 안에 열립니다!"
+    }
   },
   " Door 1# will be opened in 10 seconds ! ": {
     "Translation": " Door 1# will be opened in 10 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门1#将在10秒内打开!",
+      "TW": "門1#將在10秒內開啟!",
+      "US": "Door 1# will be opened in 10 seconds !",
+      "JP": "ドア1#は10秒で開きます!",
+      "KR": "문 1#은 10초 안에 열립니다!"
+    }
   },
   " Door 2# will be opened in 90 seconds ! ": {
     "Translation": " Door 2# will be opened in 90 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2#将在90秒内打开!",
+      "TW": "門2#將在90秒內開啟!",
+      "US": "Door 2# will be opened in 90 seconds !",
+      "JP": "ドア2#は90秒で開きます!",
+      "KR": "문 2#은 90초 안에 열릴 예정입니다!"
+    }
   },
   " Door 2# will be opened in 60 seconds ! ": {
     "Translation": " Door 2# will be opened in 60 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2#将在60秒内打开!",
+      "TW": "門2#將在60秒內開啟!",
+      "US": "Door 2# will be opened in 60 seconds !",
+      "JP": "ドア2#は60秒で開きます!",
+      "KR": "문 2#는 60 초 안에 열릴 것입니다!"
+    }
   },
   " Door 2# will be opened in 30 seconds ! ": {
     "Translation": " Door 2# will be opened in 30 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2#将在30秒内打开!",
+      "TW": "門2#將在30秒內開啟!",
+      "US": "Door 2# will be opened in 30 seconds !",
+      "JP": "ドア2#は30秒で開きます!",
+      "KR": "문 2#는 30 초 안에 열릴 것입니다!"
+    }
   },
   " Door 2# will be opened in 10 seconds ! ": {
     "Translation": " Door 2# will be opened in 10 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2#将在10秒内打开!",
+      "TW": "門2#將在10秒內開啟!",
+      "US": "Door 2# will be opened in 10 seconds !",
+      "JP": "ドア2#は10秒で開きます!",
+      "KR": "문 2#는 10초 안에 열립니다!"
+    }
   },
   " Door 3# will be opened in 90 seconds ! ": {
     "Translation": " Door 3# will be opened in 90 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门3#将在90秒内打开!",
+      "TW": "門3#將在90秒內開啟!",
+      "US": "Door 3# will be opened in 90 seconds !",
+      "JP": "ドア3#は90秒で開きます!",
+      "KR": "문 3#은 90 초 안에 열릴 것입니다!"
+    }
   },
   " Door 3# will be opened in 60 seconds ! ": {
     "Translation": " Door 3# will be opened in 60 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门3#将在60秒内打开!",
+      "TW": "門3#將在60秒內開啟!",
+      "US": "Door 3# will be opened in 60 seconds !",
+      "JP": "ドア3#は60秒で開きます!",
+      "KR": "문 3#는 60초 안에 열립니다!"
+    }
   },
   " Door 3# will be opened in 30 seconds ! ": {
     "Translation": " Door 3# will be opened in 30 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门3#将在30秒内打开!",
+      "TW": "門3#將在30秒內開啟!",
+      "US": "Door 3# will be opened in 30 seconds !",
+      "JP": "ドア3#は30秒で開きます!",
+      "KR": "문 3#은 30초 안에 열립니다!"
+    }
   },
   " Door 3# will be opened in 10 seconds ! ": {
     "Translation": " Door 3# will be opened in 10 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门3#将在10秒内打开!",
+      "TW": "門3#將在10秒內開啟!",
+      "US": "Door 3# will be opened in 10 seconds !",
+      "JP": "ドア3#は10秒で開きます!",
+      "KR": "문 3# 10초 안에 열릴 예정입니다!"
+    }
   },
   " Door 4# will be opened in 90 seconds ! ": {
     "Translation": " Door 4# will be opened in 90 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门4#将在90秒内打开!",
+      "TW": "門4#將在90秒內開啟!",
+      "US": "Door 4# will be opened in 90 seconds !",
+      "JP": "ドア4#は90秒で開きます!",
+      "KR": "문 4#는 90초 안에 열릴 예정입니다!"
+    }
   },
   " Door 4# will be opened in 60 seconds ! ": {
     "Translation": " Door 4# will be opened in 60 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门4#将在60秒内打开!",
+      "TW": "門4#將在60秒內開啟!",
+      "US": "Door 4# will be opened in 60 seconds !",
+      "JP": "ドア4#は60秒で開きます!",
+      "KR": "문 4#는 60 초 안에 열릴 것입니다!"
+    }
   },
   " Door 4# will be opened in 30 seconds ! ": {
     "Translation": " Door 4# will be opened in 30 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门4#将在30秒内打开!",
+      "TW": "門4#將在30秒內開啟!",
+      "US": "Door 4# will be opened in 30 seconds !",
+      "JP": "ドア4#は30秒で開きます!",
+      "KR": "4# 문은 30초 안에 열립니다!"
+    }
   },
   " Door 4# will be opened in 10 seconds ! ": {
     "Translation": " Door 4# will be opened in 10 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门4#将在10秒内打开!",
+      "TW": "門4#將在10秒內開啟!",
+      "US": "Door 4# will be opened in 10 seconds !",
+      "JP": "ドア4#は10秒で開きます!",
+      "KR": "4# 문은 10초 안에 열립니다!"
+    }
   },
   " Hold here 20s ! ": {
     "Translation": " Hold here 20s ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Hold here 20s !",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   " Level 2  Hard ": {
     "Translation": " Level 2  Hard ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Level 2  Hard",
+      "JP": "レベル2 ハード",
+      "KR": "레벨 2 하드"
+    }
   },
   " Level 1 - Easy ": {
     "Translation": " Level 1 - Easy ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Level 1 - Easy",
+      "JP": "レベル1 - 簡単",
+      "KR": "레벨 1 - 쉬운"
+    }
   }
 }

@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "++ ZE_ITALY_TOWN ++": {
     "Translation": "++ ZE_ITALY_TOWN ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "++ ZE_ITALY_TOWN ++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ CURRENT LEVEL: EASY +++": {
     "Translation": "+++ CURRENT LEVEL: EASY +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ CURRENT LEVEL: EASY +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "++ HOLD! THE DOOR OPENS SOON! ++": {
     "Translation": "++ HOLD! THE DOOR OPENS SOON! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 保持! 门很快就打开! +",
+      "TW": "+ 保持! 門很快就開啟! +",
+      "US": "++ HOLD! THE DOOR OPENS SOON! ++",
+      "JP": "ドアはすぐに開きます! +",
+      "KR": "곧 문을 열어 주세요! +"
+    }
   },
   "+++ Defend for 25 seconds +++": {
     "Translation": "+++ Defend for 25 seconds +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "+++ Defend for 25 seconds +++",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   "+++ 10 seconds left!!! +++": {
     "Translation": "+++ 10 seconds left!!! +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "+++ The door is opening +++": {
     "Translation": "+++ The door is opening +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ The door is opening +++",
+      "JP": "+++ ドアが開いている +++",
+      "KR": "+ + + 문이 열려 있습니다 + + + +"
+    }
   },
   "+++ The door opens in 30 seconds +++": {
     "Translation": "+++ The door opens in 30 seconds +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "+++ The door opens in 10 seconds +++": {
     "Translation": "+++ The door opens in 10 seconds +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "+++ The door is opening... RETREAT!!! +++": {
     "Translation": "+++ The door is opening... RETREAT!!! +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ The door is opening... RETREAT!!! +++",
+      "JP": "",
+      "KR": "+ + + 문이 열리고 있습니다... RETREAT!!! + + +"
+    }
   },
   "+++ Double doors open in 10 seconds +++": {
     "Translation": "+++ Double doors open in 10 seconds +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ Double doors open in 10 seconds +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ Double doors are opening!!! +++": {
     "Translation": "+++ Double doors are opening!!! +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ Double doors are opening!!! +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ Keep the zombies out while the doors close +++": {
     "Translation": "+++ Keep the zombies out while the doors close +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+++ 保持僵尸在门关闭时 +++",
+      "TW": "+++ 保持殭屍在門關閉時 +++",
+      "US": "+++ Keep the zombies out while the doors close +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ Second double doors open in 15 seconds +++": {
     "Translation": "+++ Second double doors open in 15 seconds +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ Second double doors open in 15 seconds +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "++ Nuke launched. Impact in 30 seconds ++": {
     "Translation": "++ Nuke launched. Impact in 30 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ Nuke 推出. 30 秒内影响 + +",
+      "TW": "+ Nuke 推出. 30 秒內影響 + +",
+      "US": "++ Nuke launched. Impact in 30 seconds ++",
+      "JP": "+ Nuke 開始 影響 30 秒で ++",
+      "KR": "++ Nuke 출시. 30 초 만에 영향 ++"
+    }
   },
   "++ Impact in 10 seconds ++": {
     "Translation": "++ Impact in 10 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 10 秒内影响 + +",
+      "TW": "+ 10 秒內影響 + +",
+      "US": "++ Impact in 10 seconds ++",
+      "JP": "+ 10秒で効果を発揮する+",
+      "KR": "+ 10 초 만에 영향을 미칩니다 +"
+    }
   },
   "+++ NEXT LEVEL IS NORMAL +++": {
     "Translation": "+++ NEXT LEVEL IS NORMAL +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ NEXT LEVEL IS NORMAL +++",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+++ CURRENT LEVEL: NORMAL +++": {
     "Translation": "+++ CURRENT LEVEL: NORMAL +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+++ CURRENT LEVEL: NORMAL +++",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

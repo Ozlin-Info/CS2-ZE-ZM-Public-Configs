@@ -1,849 +1,2186 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 据情报,一只邪恶的眼睛正在破坏世界的和平 ": {
     "Translation": "According to intelligence, an evil eye is destroying the peace of the world.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "据情报,一只邪恶的眼睛正在破坏世界的和平",
+      "TW": "據情報,一隻邪惡的眼睛正在破壞世界的和平",
+      "US": "According to intelligence, an evil eye is destroying the peace of the world.",
+      "JP": "情報筋によると、悪の目が世界の平和を破壊している。",
+      "KR": "정보에 따르면, 악한 눈이 세계 평화를 파괴하고 있습니다."
+    }
   },
   " 我们集结了一只最优秀的小队,势必在这次击破邪恶之眼 ": {
     "Translation": "We have assembled the best squad, determined to defeat the evil eye this time.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们集结了一只最优秀的小队,势必在这次击破邪恶之眼",
+      "TW": "我們集結了一隻最優秀的小隊,勢必在這次擊破邪惡之眼",
+      "US": "We have assembled the best squad, determined to defeat the evil eye this time.",
+      "JP": "最良のチームを集め、この時点で悪の目を打ち破る。",
+      "KR": "우리는 최고의 작은 팀을 모으고, 이번에 악의 눈을 깨뜨릴 것입니다."
+    }
   },
   " 我们的任务是收集资料并找到邪恶之眼 ": {
     "Translation": "Our mission is to gather information and locate the evil eye.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的任务是收集资料并找到邪恶之眼",
+      "TW": "我們的任務是收集資料並找到邪惡之眼",
+      "US": "Our mission is to gather information and locate the evil eye.",
+      "JP": "私たちの任務は、情報を収集し、悪の目を見つけることです。",
+      "KR": "우리의 임무는 정보를 수집하고 악의 눈을 찾는 것입니다."
+    }
   },
   " 我们对工厂内部一无所知,小心行事 ": {
     "Translation": "We know nothing about the factory's interior, proceed with caution.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们对工厂内部一无所知,小心行事",
+      "TW": "我們對工廠內部一無所知,小心行事",
+      "US": "We know nothing about the factory's interior, proceed with caution.",
+      "JP": "工場内では何も知らないので、注意してください。",
+      "KR": "우리는 공장 내부에 대해 아무것도 모르고 조심스럽게 행동합니다."
+    }
   },
   " 地图作者淦and零度 ": {
     "Translation": "Map created by Gan and Zero Degree. EN Translation: Allenw @ Ozlin Server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：淦and零度",
+      "TW": "地圖作者：淦and零度",
+      "US": "Map created by Gan and Zero Degree. EN Translation: Allenw @ Ozlin Server",
+      "JP": "マップ制作：淦and零度",
+      "KR": "맵 제작: 淦and零度"
+    }
   },
   " 据情报,一只邪恶的眼睛正在破坏世界的和平": {
     "Translation": " According to intelligence, an evil eye is destroying the peace of the world.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "据情报,一只邪恶的眼睛正在破坏世界的和平",
+      "TW": "據情報,一隻邪惡的眼睛正在破壞世界的和平",
+      "US": "According to intelligence, an evil eye is destroying the peace of the world.",
+      "JP": "情報筋によると、悪の目が世界の平和を破壊している。",
+      "KR": "정보에 따르면, 악한 눈이 세계 평화를 파괴하고 있습니다."
+    }
   },
   "Don't look directly at it": {
     "Translation": "Don't look directly at it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要直接看它。",
+      "TW": "不要直接看它。",
+      "US": "Don't look directly at it",
+      "JP": "直接見てはいけません。",
+      "KR": "그것을 직접 보지 마라."
+    }
   },
   " Player has picked up Ammo. ": {
     "Translation": " A player has picked up ammo. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿到了阿姆斯。",
+      "TW": "玩家拿到了阿姆斯。",
+      "US": "A player has picked up ammo.",
+      "JP": "プレイヤーはアムを引き上げた。",
+      "KR": "플레이어는 암모를 뽑았습니다."
+    }
   },
   " c4已放置,请等待40秒 ": {
     "Translation": " C4 has been placed, please wait 40 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "c4已放置,请等待40秒",
+      "TW": "c4已放置,請等待40秒",
+      "US": "C4 has been placed, please wait 40 seconds.",
+      "JP": "c4 は置いており、40 秒待ってください。",
+      "KR": "c4는 설정되어 있으므로 40초를 기다리십시오."
+    }
   },
   " fuck,这魔眼到处都是  ": {
     "Translation": " Fuck, this magic eye is everywhere. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "fuck,这魔眼到处都是",
+      "TW": "fuck,這魔眼到處都是",
+      "US": "Fuck, this magic eye is everywhere.",
+      "JP": "こっちは、あの魔の目はどこにでも。",
+      "KR": "이 거짓말, 이 거짓말은 어디서나"
+    }
   },
   " wdf 发生了什么事情 ": {
     "Translation": " WDF, what happened? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "wdf 发生了什么事情",
+      "TW": "wdf 發生了什麼事情",
+      "US": "WDF, what happened?",
+      "JP": "WDFで何が起きているのか。",
+      "KR": "WDF에서 무슨 일이 일어났는가?"
+    }
   },
   " 一位玩家捡起了喷火器,有燃料限制 ": {
     "Translation": " A player has picked up a flamethrower, with fuel limitations. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家捡起了喷火器,有燃料限制",
+      "TW": "一位玩家撿起了噴火器,有燃料限制",
+      "US": "A player has picked up a flamethrower, with fuel limitations.",
+      "JP": "一人のプレイヤーが、燃料制限を有し、発射器を取り出した。",
+      "KR": "한 플레이어가 화재 폭발기를 잡고 연료 제한이있었습니다."
+    }
   },
   " 一位玩家捡起了治疗,90秒cd ": {
     "Translation": " A player has picked up healing, cooldown: 90 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家捡起了治疗,90秒cd",
+      "TW": "一位玩家撿起了治療,90秒cd",
+      "US": "A player has picked up healing, cooldown: 90 seconds.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 一位玩家捡起了火箭筒,可以使用八次 ": {
     "Translation": " A player has picked up a rocket launcher, can be used eight times. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家捡起了火箭筒,可以使用八次",
+      "TW": "一位玩家撿起了火箭筒,可以使用八次",
+      "US": "A player has picked up a rocket launcher, can be used eight times.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 为什么电梯会把我们带到这里?": {
     "Translation": " Why did the elevator bring us here? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为什么电梯会把我们带到这里?",
+      "TW": "為什麼電梯會把我們帶到這裡?",
+      "US": "Why did the elevator bring us here?",
+      "JP": "エレベーターは何故私たちをここに連れて行くのか?",
+      "KR": "왜 엘리베이터가 우리를 이곳으로 데려다 줄까?"
+    }
   },
   " 为坠落做好准备 ": {
     "Translation": " Prepare for the fall. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为坠落做好准备",
+      "TW": "為墜落做好準備",
+      "US": "Prepare for the fall.",
+      "JP": "落下の準備",
+      "KR": "떨어질 준비가 되어있다."
+    }
   },
   " 也许我们会有另一个结局... ": {
     "Translation": " Maybe we will have another ending... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许我们会有另一个结局...",
+      "TW": "也許我們會有另一個結局...",
+      "US": "Maybe we will have another ending...",
+      "JP": "もしかしたら別の結末が・・・。",
+      "KR": "또 다른 결말이 있을지도 모른다..."
+    }
   },
   " 传送僵尸 ": {
     "Translation": " Teleporting zombies. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送僵尸",
+      "TW": "傳送殭屍",
+      "US": "Teleporting zombies.",
+      "JP": "ゾンビを送る",
+      "KR": "좀비를 전달하는 방법"
+    }
   },
   " 伸缩桥将会在25秒后移动 ": {
     "Translation": " The drawbridge will move in 25 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "伸缩桥将会在25秒后移动",
+      "TW": "伸縮橋將會在25秒後移動",
+      "US": "The drawbridge will move in 25 seconds.",
+      "JP": "拡張橋は25秒で動く。",
+      "KR": "넓은 다리가 25초 후에 움직일 것입니다."
+    }
   },
   " 但我们在那里失去了很多队员 ": {
     "Translation": " But we lost many teammates there. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但我们在那里失去了很多队员",
+      "TW": "但我們在那裡失去了很多隊員",
+      "US": "But we lost many teammates there.",
+      "JP": "そこで多くのチームを失った。",
+      "KR": "하지만 우리는 많은 팀을 잃어버렸다."
+    }
   },
   " 但我们现在的弹药所剩无几 ": {
     "Translation": " But we have very little ammo left now. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但我们现在的弹药所剩无几",
+      "TW": "但我們現在的彈藥所剩無幾",
+      "US": "But we have very little ammo left now.",
+      "JP": "今の弾薬はまだ残っていません。",
+      "KR": "하지만 지금은 탄약이 많이 남아 있지 않다."
+    }
   },
   " 但电源被切断了 ": {
     "Translation": " But the power has been cut off. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但电源被切断了",
+      "TW": "但電源被切斷了",
+      "US": "But the power has been cut off.",
+      "JP": "しかし、電源は切断された。",
+      "KR": "그러나 전원이 끊어졌다."
+    }
   },
   " 值得一试 ": {
     "Translation": " Worth a try. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "值得一试",
+      "TW": "值得一試",
+      "US": "Worth a try.",
+      "JP": "試すに値する。",
+      "KR": "시도할 가치가 있다."
+    }
   },
   " 僵尸追上来了，摧毁他们的矿车": {
     "Translation": " Zombies are catching up, destroy their minecart. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸追上来了，摧毁他们的矿车",
+      "TW": "殭屍追上來了，摧毀他們的礦車",
+      "US": "Zombies are catching up, destroy their minecart.",
+      "JP": "ゾンビが追いかけて、彼らの鉱車を破壊した。",
+      "KR": "좀비가 그들을 추적하고 그들의 광산 차량을 파괴"
+    }
   },
   " 前方的路被门挡住...": {
     "Translation": " The way ahead is blocked by a door... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方的路被门挡住...",
+      "TW": "前方的路被門擋住...",
+      "US": "The way ahead is blocked by a door...",
+      "JP": "前方の道は、ドアに閉じ込められ、",
+      "KR": "앞쪽 도로가 문에 갇혀 있습니다."
+    }
   },
   " 发电机充能完毕 ": {
     "Translation": " Generator charged and ready. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发电机充能完毕",
+      "TW": "發電機充能完畢",
+      "US": "Generator charged and ready.",
+      "JP": "発電機は完成。",
+      "KR": "발전기는 완성되었습니다."
+    }
   },
   " 发电机正在发电,需要15秒钟的时间 ": {
     "Translation": " The generator is generating power, it will take 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发电机正在发电,需要15秒钟的时间",
+      "TW": "發電機正在發電,需要15秒鐘的時間",
+      "US": "The generator is generating power, it will take 15 seconds.",
+      "JP": "発電機は電力を生成し、15秒かかります。",
+      "KR": "발전기는 전기를 생산하고 있으며 15 초가 걸립니다."
+    }
   },
   " 哦,该死的,两边的墙正在向我们挤过来 ": {
     "Translation": " Oh damn, the walls are closing in on us. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哦,该死的,两边的墙正在向我们挤过来",
+      "TW": "哦,該死的,兩邊的牆正在向我們擠過來",
+      "US": "Oh damn, the walls are closing in on us.",
+      "JP": "ふたり側の壁が、私たちに近づいてくる。",
+      "KR": "오, 미친, 양쪽의 벽이 우리를 향해 흔들리고 있습니다."
+    }
   },
   " 奇怪的地区..看起来像办公室? ": {
     "Translation": " Strange area... looks like an office? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪的地区..看起来像办公室?",
+      "TW": "奇怪的地區..看起來像辦公室?",
+      "US": "Strange area... looks like an office?",
+      "JP": "不思議な場所...オフィスのように見える?",
+      "KR": "이상한 지역... 사무실처럼 보일까?"
+    }
   },
   " 奇怪的眼睛...": {
     "Translation": " Strange eyes... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪的眼睛...",
+      "TW": "奇怪的眼睛...",
+      "US": "Strange eyes...",
+      "JP": "奇妙な目...",
+      "KR": "이상한 눈으로..."
+    }
   },
   " 如果我们能有更多的人 ": {
     "Translation": " If only we had more people. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果我们能有更多的人",
+      "TW": "如果我們能有更多的人",
+      "US": "If only we had more people.",
+      "JP": "もっと多くの人があれば、",
+      "KR": "만약 더 많은 사람들이 있다면"
+    }
   },
   " 如果我们需要撤退的话 ": {
     "Translation": " If we need to retreat. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果我们需要撤退的话",
+      "TW": "如果我們需要撤退的話",
+      "US": "If we need to retreat.",
+      "JP": "撤退する必要がある場合",
+      "KR": "우리가 탈퇴해야 한다면"
+    }
   },
   " 它可能在某个地方  ": {
     "Translation": " It might be somewhere. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它可能在某个地方",
+      "TW": "它可能在某個地方",
+      "US": "It might be somewhere.",
+      "JP": "どこかであるかもしれない。",
+      "KR": "어딘가에 있을 수도 있다."
+    }
   },
   " 它被锁住了.无法打开 ": {
     "Translation": " It's locked. Can't open it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它被锁住了.无法打开",
+      "TW": "它被鎖住了.無法開啟",
+      "US": "It's locked. Can't open it.",
+      "JP": "閉じられ、開けません。",
+      "KR": "닫혀 있고 열 수 없습니다."
+    }
   },
   " 安全屋将在30秒后开放  ": {
     "Translation": " The safe house will open in 30 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全屋将在30秒后开放",
+      "TW": "安全屋將在30秒後開放",
+      "US": "The safe house will open in 30 seconds.",
+      "JP": "セキュリティハウスは30秒以内にオープンします。",
+      "KR": "안전실은 30초 후에 열립니다."
+    }
   },
   " 寻找一个位置防守,直到门开 ": {
     "Translation": " Find a position to defend until the door opens. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寻找一个位置防守,直到门开",
+      "TW": "尋找一個位置防守,直到門開",
+      "US": "Find a position to defend until the door opens.",
+      "JP": "ドアが開くまで防御場所を探す。",
+      "KR": "문이 열릴 때까지 방어 위치를 찾으십시오."
+    }
   },
   " 将在30秒后为您开启 ": {
     "Translation": " It will open for you in 30 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "将在30秒后为您开启",
+      "TW": "將在30秒後為您開啟",
+      "US": "It will open for you in 30 seconds.",
+      "JP": "30秒後に開きます。",
+      "KR": "30초 후에 열릴 예정입니다."
+    }
   },
   " 小心 ! ": {
     "Translation": " Be careful! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心 !",
+      "TW": "小心 !",
+      "US": "Be careful!",
+      "JP": "気をつけろ!",
+      "KR": "조심하세요 !"
+    }
   },
   " 小心梯子 ": {
     "Translation": " Watch out for the ladder. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心梯子",
+      "TW": "小心梯子",
+      "US": "Watch out for the ladder.",
+      "JP": "階段に気をつけろ。",
+      "KR": "계단을 조심하세요."
+    }
   },
   " 工厂地下室? ": {
     "Translation": " Factory basement? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "工厂地下室?",
+      "TW": "工廠地下室?",
+      "US": "Factory basement?",
+      "JP": "工場の地下室?",
+      "KR": "공장 지하실에 있나요?"
+    }
   },
   " 快上来  ": {
     "Translation": " Hurry up here. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快上来",
+      "TW": "快上來",
+      "US": "Hurry up here.",
+      "JP": "早く上",
+      "KR": "빨리 오세요"
+    }
   },
   " 快点跳上矿车 ": {
     "Translation": " Jump on the minecart quickly. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快点跳上矿车",
+      "TW": "快點跳上礦車",
+      "US": "Jump on the minecart quickly.",
+      "JP": "急いで鉱車に飛び込む。",
+      "KR": "빨리 광산에 뛰어들어"
+    }
   },
   " 快，跳下去 ": {
     "Translation": " Hurry, jump down. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快，跳下去",
+      "TW": "快，跳下去",
+      "US": "Hurry, jump down.",
+      "JP": "早く、跳ねて。",
+      "KR": "빨리, 내려가라"
+    }
   },
   " 慢着，我们来时的门正在关闭 ": {
     "Translation": " Wait, the door we came through is closing. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "慢着，我们来时的门正在关闭",
+      "TW": "慢著，我們來時的門正在關閉",
+      "US": "Wait, the door we came through is closing.",
+      "JP": "ゆっくりと、私たちが来るときのドアが閉まっている。",
+      "KR": "천천히, 우리가 도착했을 때 문이 닫혀있다."
+    }
   },
   " 我们不会忘记,我们会以眼还眼 ": {
     "Translation": " We won't forget, we will retaliate an eye for an eye. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们不会忘记,我们会以眼还眼",
+      "TW": "我們不會忘記,我們會以眼還眼",
+      "US": "We won't forget, we will retaliate an eye for an eye.",
+      "JP": "忘れずに、目を振り返る。",
+      "KR": "우리는 잊지 않을 것입니다, 우리는 눈으로 돌아갈 것입니다."
+    }
   },
   " 我们发现墙后面有一部电梯 ": {
     "Translation": " We found an elevator behind the wall. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们发现墙后面有一部电梯",
+      "TW": "我們發現牆後面有一部電梯",
+      "US": "We found an elevator behind the wall.",
+      "JP": "壁の後ろにエレベーターがあった。",
+      "KR": "우리는 벽 뒤에 엘리베이터가 있었다."
+    }
   },
   " 我们可以在这里稍作休息并补充物资 ": {
     "Translation": " We can rest here and replenish supplies. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以在这里稍作休息并补充物资",
+      "TW": "我們可以在這裡稍作休息並補充物資",
+      "US": "We can rest here and replenish supplies.",
+      "JP": "ここで少し休憩し、物資を補給することができます。",
+      "KR": "우리는 여기에서 조금 휴식을 취하고 재료를 추가 할 수 있습니다."
+    }
   },
   " 我们安全了  ": {
     "Translation": " We are safe now. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们安全了",
+      "TW": "我們安全了",
+      "US": "We are safe now.",
+      "JP": "安全です。",
+      "KR": "우리는 안전하다."
+    }
   },
   " 我们将在30秒后逃离这里 ": {
     "Translation": " We will escape from here in 30 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将在30秒后逃离这里",
+      "TW": "我們將在30秒後逃離這裡",
+      "US": "We will escape from here in 30 seconds.",
+      "JP": "30秒でここから逃げる。",
+      "KR": "우리는 30 초 후에 이곳에서 탈출 할 것입니다."
+    }
   },
   " 我们应该离开这里": {
     "Translation": " We should leave here. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们应该离开这里",
+      "TW": "我們應該離開這裡",
+      "US": "We should leave here.",
+      "JP": "ここを去らなければならない。",
+      "KR": "우리는 여기서 떠나야 한다."
+    }
   },
   " 我们成功了!电梯即将启动  ": {
     "Translation": " We succeeded! The elevator is about to start. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们成功了!电梯即将启动",
+      "TW": "我們成功了!電梯即將啟動",
+      "US": "We succeeded! The elevator is about to start.",
+      "JP": "エレベーターが始まる! エレベーターが始まる!",
+      "KR": "엘리베이터가 곧 시작되었습니다!"
+    }
   },
   " 我们成功了，逃离了工厂 ": {
     "Translation": " We succeeded, escaped from the factory. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们成功了，逃离了工厂",
+      "TW": "我們成功了，逃離了工廠",
+      "US": "We succeeded, escaped from the factory.",
+      "JP": "成功して工場から逃げた。",
+      "KR": "우리는 성공했고 공장에서 탈출했습니다."
+    }
   },
   " 我们找到了员工卡 ": {
     "Translation": " We found the employee card. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们找到了员工卡",
+      "TW": "我們找到了員工卡",
+      "US": "We found the employee card.",
+      "JP": "従業員カードを発見しました。",
+      "KR": "직원 카드를 찾았습니다."
+    }
   },
   " 我们的人数不容乐观... 是时候做出选择了 ": {
     "Translation": " Our numbers are not looking good... It's time to make a choice. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的人数不容乐观... 是时候做出选择了",
+      "TW": "我們的人數不容樂觀... 是時候做出選擇了",
+      "US": "Our numbers are not looking good... It's time to make a choice.",
+      "JP": "私たちの数は楽観的ではありません...選択する時が来ました。",
+      "KR": "우리는 낙관적이지 않을 것입니다 ... 선택할 때입니다."
+    }
   },
   " 我们脚下的地面有点软,也许下面藏着一条路 ": {
     "Translation": " The ground beneath us is a bit soft, maybe there's a path below. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们脚下的地面有点软,也许下面藏着一条路",
+      "TW": "我們腳下的地面有點軟,也許下面藏著一條路",
+      "US": "The ground beneath us is a bit soft, maybe there's a path below.",
+      "JP": "足の下の地面は少し柔らかいので、下に道が隠れているかもしれません。",
+      "KR": "우리의 발 아래의 바닥은 약간 부드럽고, 어쩌면 아래에 숨겨진 길이 있습니다."
+    }
   },
   " 我们需要先检查一下电箱并重启电力系统 ": {
     "Translation": " We need to check the electrical box and restart the power system first. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要先检查一下电箱并重启电力系统",
+      "TW": "我們需要先檢查一下電箱並重啟電力系統",
+      "US": "We need to check the electrical box and restart the power system first.",
+      "JP": "まず、電源をチェックし、電源システムを再起動する。",
+      "KR": "우선 전기 탱크를 확인하고 전기 시스템을 다시 시작해야합니다."
+    }
   },
   " 我们需要员工卡才能解锁道路 ": {
     "Translation": " We need the employee card to unlock the path. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要员工卡才能解锁道路",
+      "TW": "我們需要員工卡才能解鎖道路",
+      "US": "We need the employee card to unlock the path.",
+      "JP": "道路を閉じるにはスタッフカードが必要です。",
+      "KR": "우리는 도로를 열기 위해 직원 카드가 필요합니다."
+    }
   },
   " 我感觉门后有一个危险的陷阱 ": {
     "Translation": " I feel there’s a dangerous trap behind the door. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我感觉门后有一个危险的陷阱",
+      "TW": "我感覺門後有一個危險的陷阱",
+      "US": "I feel there’s a dangerous trap behind the door.",
+      "JP": "",
+      "KR": "문 뒤에 위험한 함정이 있었다."
+    }
   },
   " 我正在剪断栅栏线 ": {
     "Translation": " I am cutting the fence wire. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我正在剪断栅栏线",
+      "TW": "我正在剪斷柵欄線",
+      "US": "I am cutting the fence wire.",
+      "JP": "僕は壁を切っている。",
+      "KR": "나는 벽돌을 끊고 있다."
+    }
   },
   " 找到它 ": {
     "Translation": " Find it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到它",
+      "TW": "找到它",
+      "US": "Find it.",
+      "JP": "見つける",
+      "KR": "그것을 찾기"
+    }
   },
   " 找到逃生的路 ": {
     "Translation": " Find the escape route. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到逃生的路",
+      "TW": "找到逃生的路",
+      "US": "Find the escape route.",
+      "JP": "逃げる道を見つける。",
+      "KR": "도망가는 길을 찾는다."
+    }
   },
   " 拿去吧,也许有用 ": {
     "Translation": " Take it, maybe it's useful. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拿去吧,也许有用",
+      "TW": "拿去吧,也許有用",
+      "US": "Take it, maybe it's useful.",
+      "JP": "取って、役に立つかも。",
+      "KR": "가져 가라, 도움이 될 수 있습니다."
+    }
   },
   " 指挥部已经准备好让我们出去的路了 ": {
     "Translation": " The command center has prepared the way out for us. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部已经准备好让我们出去的路了",
+      "TW": "指揮部已經準備好讓我們出去的路了",
+      "US": "The command center has prepared the way out for us.",
+      "JP": "指揮部は、私たちを外に出させる道のりを準備している。",
+      "KR": "지휘관은 우리를 떠날 길을 준비하고 있습니다."
+    }
   },
   " 按钮触发器正确 ": {
     "Translation": " Button trigger correct. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按钮触发器正确",
+      "TW": "按鈕觸發器正確",
+      "US": "Button trigger correct.",
+      "JP": "ボタン起動器が正しい",
+      "KR": "버튼 스프레이가 올바른"
+    }
   },
   " 收到指挥部的消息,这家工厂下面有一条旧隧道 ": {
     "Translation": " Received word from command, there's an old tunnel beneath this factory. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "收到指挥部的消息,这家工厂下面有一条旧隧道",
+      "TW": "收到指揮部的訊息,這家工廠下面有一條舊隧道",
+      "US": "Received word from command, there's an old tunnel beneath this factory.",
+      "JP": "コマンド部門から、工場の下に古いトンネルがあるというニュースが届きました。",
+      "KR": "이 공장 아래에 오래된 터널이 있는 것으로 알려졌다."
+    }
   },
   " 无论在哪里，我们都必须前进   ": {
     "Translation": " No matter where, we must move forward. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无论在哪里，我们都必须前进",
+      "TW": "無論在哪裡，我們都必須前進",
+      "US": "No matter where, we must move forward.",
+      "JP": "どこにいても、私たちは進むべきです。",
+      "KR": "어디서나 우리는 앞으로 나아가야 한다."
+    }
   },
   " 暂时... ": {
     "Translation": " For now... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "暂时...",
+      "TW": "暫時...",
+      "US": "For now...",
+      "JP": "暫定...",
+      "KR": "일시적으로..."
+    }
   },
   " 桥出现了,后退 ": {
     "Translation": " The bridge has appeared, retreat. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥出现了,后退",
+      "TW": "橋出現了,後退",
+      "US": "The bridge has appeared, retreat.",
+      "JP": "橋が現れ、後退。",
+      "KR": "다리가 나타나고 뒤로 물러나다."
+    }
   },
   " 检查一下这扇门,也许我们可以出去 ": {
     "Translation": " Check this door, maybe we can get out. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查一下这扇门,也许我们可以出去",
+      "TW": "檢查一下這扇門,也許我們可以出去",
+      "US": "Check this door, maybe we can get out.",
+      "JP": "ドアをチェックして、外に出るかも。",
+      "KR": "이 문을 확인해 보시면 나갈 수 있을 것 같습니다."
+    }
   },
   " 检查前方的门有可能是连接到外面的门 ": {
     "Translation": " Check the door ahead, it might connect to the outside. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查前方的门有可能是连接到外面的门",
+      "TW": "檢查前方的門有可能是連線到外面的門",
+      "US": "Check the door ahead, it might connect to the outside.",
+      "JP": "前方のドアをチェックすると、外側のドアに接続する可能性があります。",
+      "KR": "앞 문을 확인하면 외부 문에 연결될 수 있습니다."
+    }
   },
   " 检查我们的武器   ": {
     "Translation": " Check our weapons. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查我们的武器",
+      "TW": "檢查我們的武器",
+      "US": "Check our weapons.",
+      "JP": "武器をチェックする。",
+      "KR": "우리의 무기를 확인하십시오."
+    }
   },
   " 检查自己的装备,接下来将会是一场苦战 ": {
     "Translation": " Check your gear, the next battle will be tough. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查自己的装备,接下来将会是一场苦战",
+      "TW": "檢查自己的裝備,接下來將會是一場苦戰",
+      "US": "Check your gear, the next battle will be tough.",
+      "JP": "自分の機器をチェックすると、次は激しい戦いになるでしょう。",
+      "KR": "자신의 장비를 검사, 다음은 어려운 전투가 될 것입니다."
+    }
   },
   " 没有电,我们需要找到绕过它的方法 ": {
     "Translation": " No power, we need to find a way around it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有电,我们需要找到绕过它的方法",
+      "TW": "沒有電,我們需要找到繞過它的方法",
+      "US": "No power, we need to find a way around it.",
+      "JP": "電気がないので、それを回避する方法を見つける必要があります。",
+      "KR": "전기가 없어서 우리는 그것을 벗어날 수있는 방법을 찾아야합니다."
+    }
   },
   " 激光已关闭 ": {
     "Translation": " The lasers are off. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光已关闭",
+      "TW": "鐳射已關閉",
+      "US": "The lasers are off.",
+      "JP": "レーザーが閉じた。",
+      "KR": "레이저가 닫혀 있습니다."
+    }
   },
   " 现在我们可以控制抓钩把集装箱搬走了 ": {
     "Translation": " Now we can control the grappling hook to move the container. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在我们可以控制抓钩把集装箱搬走了",
+      "TW": "現在我們可以控制抓鉤把集裝箱搬走了",
+      "US": "Now we can control the grappling hook to move the container.",
+      "JP": "コンテナを移動させるために、接続をコントロールすることができます。",
+      "KR": "이제 우리는 컨테이너를 옮기고 묶음을 제어 할 수 있습니다."
+    }
   },
   " 用我们的枪打碎它 ": {
     "Translation": " Break it with our guns. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "用我们的枪打碎它",
+      "TW": "用我們的槍打碎它",
+      "US": "Break it with our guns.",
+      "JP": "私たちの銃でそれを壊す。",
+      "KR": "우리의 총으로 그것을 파괴하십시오."
+    }
   },
   " 电力系统已重启 ": {
     "Translation": " The power system has been restarted. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电力系统已重启",
+      "TW": "電力系統已重啟",
+      "US": "The power system has been restarted.",
+      "JP": "電力システムが再起動",
+      "KR": "전기 시스템이 다시 시작되었습니다."
+    }
   },
   " 电梯将在20秒后离开 ": {
     "Translation": " The elevator will leave in 20 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在20秒后离开",
+      "TW": "電梯將在20秒後離開",
+      "US": "The elevator will leave in 20 seconds.",
+      "JP": "エレベーターは20秒後に離れる。",
+      "KR": "엘리베이터는 20초 후에 떠날 것입니다."
+    }
   },
   " 电梯将在30秒后启动,摧毁掉这堵墙 ": {
     "Translation": " The elevator will start in 30 seconds, destroy this wall. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在30秒后启动,摧毁掉这堵墙",
+      "TW": "電梯將在30秒後啟動,摧毀掉這堵牆",
+      "US": "The elevator will start in 30 seconds, destroy this wall.",
+      "JP": "エレベーターは30秒後に起動し、壁を破壊する。",
+      "KR": "엘리베이터는 30초 후에 시작하여 이 벽을 파괴합니다."
+    }
   },
   " 电梯将在35秒后离开! ": {
     "Translation": " The elevator will leave in 35 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在35秒后离开!",
+      "TW": "電梯將在35秒後離開!",
+      "US": "The elevator will leave in 35 seconds!",
+      "JP": "エレベーターは35秒で離れる。",
+      "KR": "엘리베이터는 35초 후에 떠날 것입니다!"
+    }
   },
   " 矿车将在10秒后启动 ": {
     "Translation": " The minecart will start in 10 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "矿车将在10秒后启动",
+      "TW": "礦車將在10秒後啟動",
+      "US": "The minecart will start in 10 seconds.",
+      "JP": "鉱山車は10秒後に起動する。",
+      "KR": "광산 차량은 10초 후에 시작됩니다."
+    }
   },
   " 离c4远点 ": {
     "Translation": " Stay away from the C4. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "离c4远点",
+      "TW": "離c4遠點",
+      "US": "Stay away from the C4.",
+      "JP": "C4から遠くへ",
+      "KR": "C4에서 멀리"
+    }
   },
   " 第一扇门将在15秒后打开,请稍候 ": {
     "Translation": " The first door will open in 15 seconds, please wait. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一扇门将在15秒后打开,请稍候",
+      "TW": "第一扇門將在15秒後開啟,請稍候",
+      "US": "The first door will open in 15 seconds, please wait.",
+      "JP": "最初のドアは15秒後に開きますので、お待ちください。",
+      "KR": "첫 번째 문은 15 초 후에 열릴 것입니다."
+    }
   },
   " 第二扇门将在10秒后打开,请稍候 ": {
     "Translation": " The second door will open in 10 seconds, please wait. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二扇门将在10秒后打开,请稍候",
+      "TW": "第二扇門將在10秒後開啟,請稍候",
+      "US": "The second door will open in 10 seconds, please wait.",
+      "JP": "",
+      "KR": "두 번째 문은 10 초 후에 열릴 것입니다."
+    }
   },
   " 等一下,我们需要时间开门 ": {
     "Translation": " Wait, we need time to open the door. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等一下,我们需要时间开门",
+      "TW": "等一下,我們需要時間開門",
+      "US": "Wait, we need time to open the door.",
+      "JP": "しばらく待って、扉を開ける時間が必要です。",
+      "KR": "잠시 기다리면 문을 열 수 있는 시간이 필요합니다."
+    }
   },
   " 等待30秒守住僵尸,直到桥升起 ": {
     "Translation": " Wait 30 seconds to hold off the zombies until the bridge rises. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待30秒守住僵尸,直到桥升起",
+      "TW": "等待30秒守住殭屍,直到橋升起",
+      "US": "Wait 30 seconds to hold off the zombies until the bridge rises.",
+      "JP": "ブリッジが上昇するまで、ゾンビを30秒待つ。",
+      "KR": "30초 정도 기다리며, 다리가 올라갈 때까지 좀비를 지키십시오."
+    }
   },
   " 等我切碎这个铁丝网 ": {
     "Translation": " Wait for me to cut through this barbed wire. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等我切碎这个铁丝网",
+      "TW": "等我切碎這個鐵絲網",
+      "US": "Wait for me to cut through this barbed wire.",
+      "JP": "鉄の網を壊す。",
+      "KR": "이 철줄을 끊을 때까지"
+    }
   },
   " 线索已经收集,但我们来时的路线已经关闭 ": {
     "Translation": " Clues have been collected, but the route we came through is closed. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "线索已经收集,但我们来时的路线已经关闭",
+      "TW": "線索已經收集,但我們來時的路線已經關閉",
+      "US": "Clues have been collected, but the route we came through is closed.",
+      "JP": "ヒントが収集されましたが、私たちが到着したときのルートは閉鎖されました。",
+      "KR": "흔적은 수집되었지만 우리가 도착했을 때 경로가 닫혀있었습니다."
+    }
   },
   " 终于出来了 ": {
     "Translation": " Finally out. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终于出来了",
+      "TW": "終於出來了",
+      "US": "Finally out.",
+      "JP": "ようやく出てきた。",
+      "KR": "마침내 나왔다."
+    }
   },
   " 给我15秒破坏这个木箱 ": {
     "Translation": " Give me 15 seconds to break this wooden box. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我15秒破坏这个木箱",
+      "TW": "給我15秒破壞這個木箱",
+      "US": "Give me 15 seconds to break this wooden box.",
+      "JP": "15秒でこの木箱を破壊する。",
+      "KR": "이 나무 상자를 15 초 동안 파괴하십시오."
+    }
   },
   " 艹,这是个陷阱 ": {
     "Translation": " Damn, it's a trap. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "艹,这是个陷阱",
+      "TW": "艹,這是個陷阱",
+      "US": "Damn, it's a trap.",
+      "JP": "",
+      "KR": "⁇ , 이것은 함정이다."
+    }
   },
   " 试着调查一下电脑,也许我们能找到一些东西 ": {
     "Translation": " Try to investigate the computer, maybe we can find something. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "试着调查一下电脑,也许我们能找到一些东西",
+      "TW": "試著調查一下電腦,也許我們能找到一些東西",
+      "US": "Try to investigate the computer, maybe we can find something.",
+      "JP": "コンピュータを調べてみると、何か見つけることができるかもしれません。",
+      "KR": "컴퓨터를 탐색해 보자, 어쩌면 우리는 뭔가를 찾을 수 있습니다."
+    }
   },
   " 请给我30秒 ": {
     "Translation": " Please give me 30 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请给我30秒",
+      "TW": "請給我30秒",
+      "US": "Please give me 30 seconds.",
+      "JP": "30秒をお願いします。",
+      "KR": "제발 30초를 주세요."
+    }
   },
   " 身份验证成功 ": {
     "Translation": " Authentication successful. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "身份验证成功",
+      "TW": "身份驗證成功",
+      "US": "Authentication successful.",
+      "JP": "身分検証成功",
+      "KR": "성공적인 인증"
+    }
   },
   " 这不是结束...  ": {
     "Translation": " This is not the end... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这不是结束...",
+      "TW": "這不是結束...",
+      "US": "This is not the end...",
+      "JP": "これは終わりではない...",
+      "KR": "이것은 끝이 아니다..."
+    }
   },
   " 这两个按钮需要同时按下 ": {
     "Translation": " These two buttons need to be pressed simultaneously. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这两个按钮需要同时按下",
+      "TW": "這兩個按鈕需要同時按下",
+      "US": "These two buttons need to be pressed simultaneously.",
+      "JP": "",
+      "KR": "두 개의 버튼을 동시에 눌러야 합니다."
+    }
   },
   " 这个按钮可以把桥吊到水上 ": {
     "Translation": " This button can lift the bridge over the water. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个按钮可以把桥吊到水上",
+      "TW": "這個按鈕可以把橋吊到水上",
+      "US": "This button can lift the bridge over the water.",
+      "JP": "このボタンは水に橋を吊るすことができます。",
+      "KR": "이 버튼은 물 위에 다리를 묶을 수 있습니다."
+    }
   },
   " 这个集装箱挡住了电梯,发电机需要足够的动力来移动它 ": {
     "Translation": " This container is blocking the elevator, the generator needs enough power to move it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个集装箱挡住了电梯,发电机需要足够的动力来移动它",
+      "TW": "這個集裝箱擋住了電梯,發電機需要足夠的動力來移動它",
+      "US": "This container is blocking the elevator, the generator needs enough power to move it.",
+      "JP": "このコンテナはエレベーターをブロックし、発電機はそれを動かすのに十分なエネルギーが必要です。",
+      "KR": "이 컨테이너는 엘리베이터를 막고, 발전기는 그것을 움직이기 위해 충분한 전력이 필요합니다."
+    }
   },
   " 这台电脑存储了一些关于眼睛的东西 ": {
     "Translation": " This computer stores some information about the eye. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这台电脑存储了一些关于眼睛的东西",
+      "TW": "這臺電腦儲存了一些關於眼睛的東西",
+      "US": "This computer stores some information about the eye.",
+      "JP": "このコンピュータは、目について何かを保存しています。",
+      "KR": "이 컴퓨터는 눈에 관한 몇 가지를 저장합니다."
+    }
   },
   " 这四个木桩卡住了门,摧毁它们 ": {
     "Translation": " These four stakes are blocking the door, destroy them. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这四个木桩卡住了门,摧毁它们",
+      "TW": "這四個木樁卡住了門,摧毀它們",
+      "US": "These four stakes are blocking the door, destroy them.",
+      "JP": "四つの木の ⁇ がドアを閉じて破壊した。",
+      "KR": "이 네 개의 나무 카드는 문을 닫고 그들을 파괴했습니다."
+    }
   },
   " 这家工厂是个陷阱,我们只能继续探索了 ": {
     "Translation": " This factory is a trap, we can only continue exploring. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这家工厂是个陷阱,我们只能继续探索了",
+      "TW": "這家工廠是個陷阱,我們只能繼續探索了",
+      "US": "This factory is a trap, we can only continue exploring.",
+      "JP": "",
+      "KR": "이 공장은 함정이며, 우리는 계속 탐험 할 수 있습니다."
+    }
   },
   " 这扇门是锁着的,给我15秒 ": {
     "Translation": " This door is locked, give me 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这扇门是锁着的,给我15秒",
+      "TW": "這扇門是鎖著的,給我15秒",
+      "US": "This door is locked, give me 15 seconds.",
+      "JP": "ドアが閉まって、15秒。",
+      "KR": "이 문은 닫혀있어 15 초를 주고"
+    }
   },
   " 这是一道电子锁，我需要30秒时间破解 ": {
     "Translation": " This is an electronic lock, I need 30 seconds to crack it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一道电子锁，我需要30秒时间破解",
+      "TW": "這是一道電子鎖，我需要30秒時間破解",
+      "US": "This is an electronic lock, I need 30 seconds to crack it.",
+      "JP": "電子ブロックで、解体するのに30秒かかります。",
+      "KR": "이것은 전기 잠금, 나는 30 초의 시간을 찢어야합니다."
+    }
   },
   " 这是哪里？  ": {
     "Translation": " Where is this? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是哪里？",
+      "TW": "這是哪裡？",
+      "US": "Where is this?",
+      "JP": "これはどこ?",
+      "KR": "이것은 어디에 있습니까?"
+    }
   },
   " 这是魔眼!!!,它不想让我们离开这里 ": {
     "Translation": " This is the magic eye!!! It doesn't want us to leave here. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是魔眼!!!,它不想让我们离开这里",
+      "TW": "這是魔眼!!!,它不想讓我們離開這裡",
+      "US": "This is the magic eye!!! It doesn't want us to leave here.",
+      "JP": "こっちを離れようとしない!! こっちを離れようとしない!!",
+      "KR": "이것은 마법의 눈!!, 그것은 우리를 떠나고 싶지 않다!"
+    }
   },
   " 这道门将在20秒后开门 ": {
     "Translation": " This door will open in 20 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这道门将在20秒后开门",
+      "TW": "這道門將在20秒後開門",
+      "US": "This door will open in 20 seconds.",
+      "JP": "このドアは20秒後に開きます。",
+      "KR": "이 문은 20초 후에 열립니다."
+    }
   },
   " 这部电梯会到达地面? ": {
     "Translation": " Will this elevator reach the ground? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这部电梯会到达地面?",
+      "TW": "這部電梯會到達地面?",
+      "US": "Will this elevator reach the ground?",
+      "JP": "エレベーターが地面に到達する?",
+      "KR": "이 엘리베이터가 지상에 도달 할 것인가?"
+    }
   },
   " 这里充满了异常...": {
     "Translation": " This place is full of anomalies... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里充满了异常...",
+      "TW": "這裡充滿了異常...",
+      "US": "This place is full of anomalies...",
+      "JP": "異常に満ちている・・・。",
+      "KR": "이곳은 이상한 곳으로 가득합니다."
+    }
   },
   " 这里面居然是一个军火库 ": {
     "Translation": " This is actually an armory. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里面居然是一个军火库",
+      "TW": "這裡面居然是一個軍火庫",
+      "US": "This is actually an armory.",
+      "JP": "ここには武器庫がある。",
+      "KR": "이곳에는 무기 창고가 있다."
+    }
   },
   " 道路打开,撤退 ": {
     "Translation": " The road is open, retreat. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "道路打开,撤退",
+      "TW": "道路開啟,撤退",
+      "US": "The road is open, retreat.",
+      "JP": "道を開け、撤退。",
+      "KR": "길이 열리고 퇴근한다."
+    }
   },
   " 门关上了...  ": {
     "Translation": " The door has closed... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关上了...",
+      "TW": "門關上了...",
+      "US": "The door has closed...",
+      "JP": "ドアが閉まっている...",
+      "KR": "문이 닫혀..."
+    }
   },
   " 门太老了 ": {
     "Translation": " The door is too old. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门太老了",
+      "TW": "門太老了",
+      "US": "The door is too old.",
+      "JP": "ドアは古い。",
+      "KR": "문이 너무 오래되었습니다."
+    }
   },
   " 门将在15秒之后打开 ": {
     "Translation": " The door will open in 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在15秒之后打开",
+      "TW": "門將在15秒之後開啟",
+      "US": "The door will open in 15 seconds.",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "문은 15초 후에 열립니다."
+    }
   },
   " 门将在15秒后打开 ": {
     "Translation": " The door will open in 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在15秒后打开",
+      "TW": "門將在15秒後開啟",
+      "US": "The door will open in 15 seconds.",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "문은 15초 후에 열립니다."
+    }
   },
   " 门将在25秒后开启 ": {
     "Translation": " The door will open in 25 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在25秒后开启",
+      "TW": "門將在25秒後開啟",
+      "US": "The door will open in 25 seconds.",
+      "JP": "ドアは25秒後に開きます。",
+      "KR": "문은 25초 후에 열립니다."
+    }
   },
   " 门将在25秒后打开 ": {
     "Translation": " The door will open in 25 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在25秒后打开",
+      "TW": "門將在25秒後開啟",
+      "US": "The door will open in 25 seconds.",
+      "JP": "ドアは25秒後に開きます。",
+      "KR": "문은 25초 후에 열립니다."
+    }
   },
   " 门将在35秒后打开 ": {
     "Translation": " The door will open in 35 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在35秒后打开",
+      "TW": "門將在35秒後開啟",
+      "US": "The door will open in 35 seconds.",
+      "JP": "ドアは35秒後に開きます。",
+      "KR": "문은 35초 후에 열립니다."
+    }
   },
   " 门很快就会打开 ": {
     "Translation": " The door will open soon. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门很快就会打开",
+      "TW": "門很快就會開啟",
+      "US": "The door will open soon.",
+      "JP": "ドアはすぐに開きます。",
+      "KR": "문은 곧 열릴 것이다."
+    }
   },
   " 门打开了,快进去 ": {
     "Translation": " The door is open, get in quickly. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门打开了,快进去",
+      "TW": "門開啟了,快進去",
+      "US": "The door is open, get in quickly.",
+      "JP": "ドアが開いて、すぐに入る。",
+      "KR": "문이 열려서 들어가서"
+    }
   },
   " 魔眼对我们做的事 ": {
     "Translation": " What the magic eye has done to us. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔眼对我们做的事",
+      "TW": "魔眼對我們做的事",
+      "US": "What the magic eye has done to us.",
+      "JP": "魔目が私たちにしたこと。",
+      "KR": "우리에게 하는 것에 대하여 눈이  ⁇ 니다."
+    }
   },
   " 魔眼逃走了 ": {
     "Translation": " The magic eye has escaped. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔眼逃走了",
+      "TW": "魔眼逃走了",
+      "US": "The magic eye has escaped.",
+      "JP": "魔の目が逃げた。",
+      "KR": "사악한 눈이 도망쳤다."
+    }
   },
   " 地图制作[淦]and[零度] ": {
     "Translation": " Map created by Gan and Zero Degree. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图制作[淦]and[零度]",
+      "TW": "地圖製作[淦]and[零度]",
+      "US": "Map created by Gan and Zero Degree.",
+      "JP": "地図作成[ ⁇ ]and[ゼロ度]",
+      "KR": ""
+    }
   },
   " 完成 ": {
     "Translation": " Completed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "完成",
+      "TW": "完成",
+      "US": "Completed",
+      "JP": "完成",
+      "KR": "완성된"
+    }
   },
   " 导弹将在五秒后投放 ": {
     "Translation": " Missiles will be launched in five seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "导弹将在五秒后投放",
+      "TW": "導彈將在五秒後投放",
+      "US": "Missiles will be launched in five seconds.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 感谢您的游玩 ": {
     "Translation": " Thank you for playing. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢您的游玩",
+      "TW": "感謝您的遊玩",
+      "US": "Thank you for playing.",
+      "JP": "おかげさまで遊びました。",
+      "KR": "게임을 해주셔서 감사합니다."
+    }
   },
   " 逃离结局 ": {
     "Translation": " Escape ending ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃离结局",
+      "TW": "逃離結局",
+      "US": "Escape ending",
+      "JP": "終わりから逃げる。",
+      "KR": "끝에서 탈출"
+    }
   },
   " PLAYER HAS PICKED UP Evil Eye": {
     "Translation": " A player has picked up the Evil Eye. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打破了邪恶的眼睛",
+      "TW": "玩家打破了邪惡的眼睛",
+      "US": "A player has picked up the Evil Eye.",
+      "JP": "プレイヤーが悪の目を打ち上げた。",
+      "KR": "플레이어는 악의 눈을  ⁇ 다."
+    }
   },
   "A player picks up a laser gun": {
     "Translation": "A player picks up a laser gun.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拿起激光枪",
+      "TW": "一名玩家拿起鐳射槍",
+      "US": "A player picks up a laser gun.",
+      "JP": "プレイヤーがレーザー銃を捕まえる",
+      "KR": "플레이어가 레이저 총을 뽑는다."
+    }
   },
   " 一位玩家捡起了火箭筒,可以使用十次 ": {
     "Translation": " A player has picked up a rocket launcher, can be used ten times. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家捡起了火箭筒,可以使用十次",
+      "TW": "一位玩家撿起了火箭筒,可以使用十次",
+      "US": "A player has picked up a rocket launcher, can be used ten times.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 炸药已放置,请等待40秒 ": {
     "Translation": " The explosives have been placed, please wait 40 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "炸药已放置,请等待40秒",
+      "TW": "炸藥已放置,請等待40秒",
+      "US": "The explosives have been placed, please wait 40 seconds.",
+      "JP": "爆発物は置いており、40秒待ってください。",
+      "KR": "폭발물이 놓여있어 40초를 기다리십시오."
+    }
   },
   " 离炸药远点 ": {
     "Translation": " Stay away from the explosives. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "离炸药远点",
+      "TW": "離炸藥遠點",
+      "US": "Stay away from the explosives.",
+      "JP": "爆発物から遠ざかる",
+      "KR": "폭발물에서 멀리"
+    }
   },
   " 感谢zed社区测试地图,以及对本图提出任何意见的人 ": {
     "Translation": " 感谢zed社区测试地图,以及对本图提出任何意见的人 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢zed社区测试地图,以及对本图提出任何意见的人",
+      "TW": "感謝zed社群測試地圖,以及對本圖提出任何意見的人",
+      "US": "Thank you for the Zed Community Testing Map, as well as for any comments on this map.",
+      "JP": "ZEDコミュニティテストマップ、およびこのマップについて意見を述べたすべての人に感謝します。",
+      "KR": "ZED 커뮤니티 테스트지도에 대한 감사와 이 그림에 대한 의견을 제시한 모든 사람들에게 감사합니다."
+    }
   },
   " The first door will open in 15 seconds, please wait ": {
     "Translation": " The first door will open in 15 seconds, please wait ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一扇门将在15秒内打开,请等待。",
+      "TW": "第一扇門將在15秒內開啟,請等待。",
+      "US": "The first door will open in 15 seconds, please wait",
+      "JP": "最初のドアは15秒で開きますので、お待ちください。",
+      "KR": "첫 번째 문은 15 초 안에 열릴 것입니다."
+    }
   },
   " The second door will open in 10 seconds, please wait ": {
     "Translation": " The second door will open in 10 seconds, please wait ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二门将在10秒内打开,请等待。",
+      "TW": "第二門將在10秒內開啟,請等待。",
+      "US": "The second door will open in 10 seconds, please wait",
+      "JP": "",
+      "KR": "두 번째 문은 10 초 안에 열릴 것입니다."
+    }
   },
   " Give me 15 seconds to destroy this wooden crate ": {
     "Translation": " Give me 15 seconds to destroy this wooden crate ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我15秒来摧毁这块木头",
+      "TW": "給我15秒來摧毀這塊木頭",
+      "US": "Give me 15 seconds to destroy this wooden crate",
+      "JP": "15秒を渡してこの木のカラスを破壊する。",
+      "KR": "나에게 이 나무 껍질을 파괴하기 위해 15 초를 주십시오."
+    }
   },
   " The elevator will start in 30 seconds and destroy this wall ": {
     "Translation": " The elevator will start in 30 seconds and destroy this wall ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在30秒内启动,摧毁这堵墙",
+      "TW": "電梯將在30秒內啟動,摧毀這堵牆",
+      "US": "The elevator will start in 30 seconds and destroy this wall",
+      "JP": "エレベーターは30秒でスタートし、この壁を破壊する。",
+      "KR": "엘리베이터는 30초 안에 시작하여 이 벽을 파괴합니다."
+    }
   },
   " This door is locked, give me 15 seconds ": {
     "Translation": " This door is locked, give me 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个门关闭了,给我15秒",
+      "TW": "這個門關閉了,給我15秒",
+      "US": "This door is locked, give me 15 seconds",
+      "JP": "このドアは閉じられ、15秒も与えてください。",
+      "KR": "이 문은 닫혀있다, 나에게 15 초"
+    }
   },
   " The door will open in 25 seconds ": {
     "Translation": " The door will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " Wait for 30 seconds to hold onto the zombies until the bridge rises ": {
     "Translation": " Wait for 30 seconds to hold onto the zombies until the bridge rises ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Wait for 30 seconds to hold onto the zombies until the bridge rises",
+      "JP": "橋が上がるまで、ゾンビに30秒待ってください。",
+      "KR": "30 초 동안 기다리십시오, 좀비가 올라갈 때까지 좀비를 잡으십시오."
+    }
   },
   " This goalkeeper will open the door in 20 seconds ": {
     "Translation": " This goalkeeper will open the door in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这位球员将在20秒内打开门。",
+      "TW": "這位球員將在20秒內開啟門。",
+      "US": "This goalkeeper will open the door in 20 seconds",
+      "JP": "このゴールゲーターは20秒でドアを開く。",
+      "KR": "이 선수는 20초 안에 문을 열어야 한다."
+    }
   },
   " The goalkeeper will open in 35 seconds ": {
     "Translation": " The goalkeeper will open in 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进球队将在35秒内开幕",
+      "TW": "進球隊將在35秒內開幕",
+      "US": "The goalkeeper will open in 35 seconds",
+      "JP": "ゴールは35秒で開きます。",
+      "KR": "골프는 35초 안에 열립니다."
+    }
   },
   " The goalkeeper will open in 25 seconds ": {
     "Translation": " The goalkeeper will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进球队将在25秒内开幕",
+      "TW": "進球隊將在25秒內開幕",
+      "US": "The goalkeeper will open in 25 seconds",
+      "JP": "ゴールは25秒で開きます。",
+      "KR": "골프는 25초 안에 열립니다."
+    }
   },
   " The explosives have been placed, please wait for 40 seconds ": {
     "Translation": " The explosives have been placed, please wait for 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸物已放置,请等待40秒",
+      "TW": "爆炸物已放置,請等待40秒",
+      "US": "The explosives have been placed, please wait for 40 seconds",
+      "JP": "爆発物が置かれたので、40秒待ってください。",
+      "KR": "폭발물이 배치되었습니다, 40 초까지 기다리십시오."
+    }
   },
   " 正在修复电力系统 ": {
     "Translation": " 正在修复电力系统 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在修复电力系统",
+      "TW": "正在修復電力系統",
+      "US": "The power system is being repaid.",
+      "JP": "電力システムを修理している。",
+      "KR": "전기 시스템을 복구하고 있습니다."
+    }
   },
   " 电力系统已修复 ": {
     "Translation": " 电力系统已修复 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电力系统已修复",
+      "TW": "電力系統已修復",
+      "US": "The power system has been repaid.",
+      "JP": "電力システムが修理された。",
+      "KR": "전기 시스템이 복구되었습니다."
+    }
   },
   " The elevator will start in 15 seconds ": {
     "Translation": " The elevator will start in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在15秒内启动",
+      "TW": "電梯將在15秒內啟動",
+      "US": "The elevator will start in 15 seconds",
+      "JP": "エレベーターは15秒で起動します。",
+      "KR": "엘리베이터는 15초 안에 시작됩니다."
+    }
   },
   " 正在破解这道门 ": {
     "Translation": " 正在破解这道门 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在破解这道门",
+      "TW": "正在破解這道門",
+      "US": "They are breaking this door.",
+      "JP": "このドアを壊す。",
+      "KR": "이 문을 깨고 있다."
+    }
   },
   " Please give me 30 seconds ": {
     "Translation": " Please give me 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请给我30秒。",
+      "TW": "請給我30秒。",
+      "US": "Please give me 30 seconds",
+      "JP": "30秒も渡して下さい。",
+      "KR": "제발 30초를 주세요."
+    }
   },
   " The goalkeeper will open in 15 seconds ": {
     "Translation": " The goalkeeper will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进球者将在15秒内打开",
+      "TW": "進球者將在15秒內開啟",
+      "US": "The goalkeeper will open in 15 seconds",
+      "JP": "ゴールは15秒で開きます。",
+      "KR": "골프는 15초 안에 열립니다."
+    }
   },
   " 门开了，撤退 ": {
     "Translation": " 门开了，撤退 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了，撤退",
+      "TW": "門開了，撤退",
+      "US": "The door opened and withdrawn.",
+      "JP": "ドアが開いて、撤退。",
+      "KR": "문이 열리고 퇴근합니다."
+    }
   },
   " The safe house will open in 30 seconds  ": {
     "Translation": " The safe house will open in 30 seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全房屋将在30秒内开放",
+      "TW": "安全房屋將在30秒內開放",
+      "US": "The safe house will open in 30 seconds",
+      "JP": "安全な家は30秒で開きます。",
+      "KR": "안전한 집은 30초 안에 열립니다."
+    }
   },
   " Player has picked up gravity. ": {
     "Translation": " Player has picked up gravity. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起重力。",
+      "TW": "玩家拿起重力。",
+      "US": "Player has picked up gravity.",
+      "JP": "プレーヤーは重力を引き上げた。",
+      "KR": "플레이어는 중력에 대해 알아보았다."
+    }
   },
   " The generator is generating electricity and will take 15 seconds ": {
     "Translation": " The generator is generating electricity and will take 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发电机正在发电,需要15秒。",
+      "TW": "發電機正在發電,需要15秒。",
+      "US": "The generator is generating electricity and will take 15 seconds",
+      "JP": "発電機は電力を生成し、15秒かかります。",
+      "KR": "발전기는 전기를 생성하고 15 초가 걸릴 것입니다."
+    }
   },
   "集装箱开始移动了,注意躲避": {
     "Translation": "集装箱开始移动了,注意躲避",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "集装箱开始移动了,注意躲避",
+      "TW": "集裝箱開始移動了,注意躲避",
+      "US": "The container begins to move, be careful to escape.",
+      "JP": "コンテナが動き始め、避けましょう。",
+      "KR": "컨테이너가 움직이기 시작하고, 피하십시오."
+    }
   },
   " The elevator will leave in 20 seconds ": {
     "Translation": " The elevator will leave in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 20 秒后离开！",
+      "TW": "電梯將在 20 秒後離開！",
+      "US": "The elevator will leave in 20 seconds",
+      "JP": "20秒後にエレベーターが出発する！",
+      "KR": "20초 후 엘리베이터가 출발합니다!"
+    }
   },
   " The telescopic bridge will move in 25 seconds ": {
     "Translation": " The telescopic bridge will move in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "望远镜桥将在25秒内移动",
+      "TW": "望遠鏡橋將在25秒內移動",
+      "US": "The telescopic bridge will move in 25 seconds",
+      "JP": "テレスコープ橋が25秒で動く",
+      "KR": "텔레스코프 브릿지는 25초 안에 움직일 것이다."
+    }
   },
   " 伸缩桥开始移动了 ": {
     "Translation": " 伸缩桥开始移动了 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "伸缩桥开始移动了",
+      "TW": "伸縮橋開始移動了",
+      "US": "The bridge began to move.",
+      "JP": "拡張橋が動き始めた。",
+      "KR": "넓은 다리가 움직이기 시작했다."
+    }
   },
   " It will be activated for you in 30 seconds ": {
     "Translation": " It will be activated for you in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它将在30秒内为您启动",
+      "TW": "它將在30秒內為您啟動",
+      "US": "It will be activated for you in 30 seconds",
+      "JP": "30秒以内にアクティベートされます。",
+      "KR": "그것은 30 초 안에 당신을 위해 활성화 될 것입니다"
+    }
   },
   " 45 seconds ": {
     "Translation": " 45 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45秒",
+      "TW": "45秒",
+      "US": "45s",
+      "JP": "45秒",
+      "KR": "45초"
+    }
   },
   " 路被杂物挡住，需要花点时间烧毁阻碍 ": {
     "Translation": " 路被杂物挡住，需要花点时间烧毁阻碍 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路被杂物挡住，需要花点时间烧毁阻碍",
+      "TW": "路被雜物擋住，需要花點時間燒燬阻礙",
+      "US": "The road is blocked by waste, it takes some time to burn the obstacle.",
+      "JP": "道路は汚れに閉じ込められ、時間は燃え尽きる障壁にかかる。",
+      "KR": "길은 쓰레기통에 의해 막혀, 불타는 장애물을 약간의 시간을 필요로합니다."
+    }
   },
   " The elevator will leave in 35 seconds! ": {
     "Translation": " The elevator will leave in 35 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 35 秒后离开！",
+      "TW": "電梯將在 35 秒後離開！",
+      "US": "The elevator will leave in 35 seconds!",
+      "JP": "35秒後にエレベーターが出発する！",
+      "KR": "35초 후 엘리베이터가 출발합니다!"
+    }
   },
   " We will escape from here in 40 seconds ": {
     "Translation": " We will escape from here in 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将在40秒内逃离这里。",
+      "TW": "我們將在40秒內逃離這裡。",
+      "US": "We will escape from here in 40 seconds",
+      "JP": "40秒でここから逃げる。",
+      "KR": "우리는 40초 안에 이곳에서 탈출할 것이다."
+    }
   },
   " This is an electronic lock, I need 30 seconds to crack it ": {
     "Translation": " This is an electronic lock, I need 30 seconds to crack it ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一个电子锁,我需要30秒才能打破它",
+      "TW": "這是一個電子鎖,我需要30秒才能打破它",
+      "US": "This is an electronic lock, I need 30 seconds to crack it",
+      "JP": "これは電子ロックで、クラッシュするには30秒が必要です。",
+      "KR": "이것은 전자 잠금입니다, 나는 그것을 찢기 위해 30 초가 필요합니다."
+    }
   },
   " 魔眼干扰了我们的武器，神器将禁止使用 ": {
     "Translation": " 魔眼干扰了我们的武器，神器将禁止使用 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔眼干扰了我们的武器，神器将禁止使用",
+      "TW": "魔眼乾擾了我們的武器，神器將禁止使用",
+      "US": "The Devil Eye interferes with our weapons, the Devil Devil will be banned from using.",
+      "JP": "魔目が私たちの武器を干渉し、神器は使用を禁止します。",
+      "KR": "사악한 눈은 우리의 무기를 방해하고, 신 장비는 사용 금지 될 것입니다."
+    }
   },
   " The mining car will start in 10 seconds ": {
     "Translation": " The mining car will start in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "采矿车将在10秒内开始",
+      "TW": "採礦車將在10秒內開始",
+      "US": "The mining car will start in 10 seconds",
+      "JP": "鉱山車は10秒で始まる。",
+      "KR": "광산 자동차는 10 초 안에 시작됩니다."
+    }
   },
   " The missile will be launched in five seconds ": {
     "Translation": " The missile will be launched in five seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The missile will be launched in five seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 这是我的第一张地图 ": {
     "Translation": " 这是我的第一张地图 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图",
+      "TW": "這是我的第一張地圖",
+      "US": "This is my first map.",
+      "JP": "これが私の最初の地図です。",
+      "KR": "이것이 제 첫 번째 지도입니다."
+    }
   },
   " 感谢僵尸乐园社区测试地图,以及对本图提出任何意见的人 ": {
     "Translation": " 感谢僵尸乐园社区测试地图,以及对本图提出任何意见的人 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢僵尸乐园社区测试地图,以及对本图提出任何意见的人",
+      "TW": "感謝殭屍樂園社群測試地圖,以及對本圖提出任何意見的人",
+      "US": "Thank you for the Zombie Park community test map, as well as anyone who has made any comments on this map.",
+      "JP": "ゾンビパークコミュニティのテストマップ、そしてこのマップについて意見を述べたすべての人に感謝します。",
+      "KR": "좀비 파크 커뮤니티 테스트지도에 감사하고, 이지도에 대한 의견을 제시하는 사람들에게 감사드립니다."
+    }
   }
 }

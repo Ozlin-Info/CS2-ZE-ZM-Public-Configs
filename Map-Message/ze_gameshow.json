@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "After buying a special weapon": {
     "Translation": "After buying a special weapon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "购买特殊武器后",
+      "TW": "購買特殊武器後",
+      "US": "After buying a special weapon",
+      "JP": "特殊兵器を購入した後",
+      "KR": "특별한 무기를 구입한 후"
+    }
   },
   "MAP BY DREAM EATER": {
     "Translation": "MAP BY DREAM EATER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：DREAM EATER",
+      "TW": "地圖作者：DREAM EATER",
+      "US": "Map by DREAM EATER",
+      "JP": "マップ制作：DREAM EATER",
+      "KR": "맵 제작: DREAM EATER"
+    }
   },
   "PICKING A RANDOM MIDDLE WALL IN 30 SECONDS!": {
     "Translation": "PICKING A RANDOM MIDDLE WALL IN 30 SECONDS!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在30秒内获取偶然的中间墙!",
+      "TW": "在30秒內獲取偶然的中間牆!",
+      "US": "PICKING A RANDOM MIDDLE WALL IN 30 SECONDS!",
+      "JP": "30秒で偶然のミッドルウォールを発見!",
+      "KR": "30초 만에 우연한 미드일 밸리를 뽑아내는 것!"
+    }
   },
   "Weapons don't damage in the lobby!": {
     "Translation": "Weapons don't damage in the lobby!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "武器不会在游乐队中受损!",
+      "TW": "武器不會在遊樂隊中受損!",
+      "US": "Weapons don't damage in the lobby!",
+      "JP": "武器はロビーにダメージを与えない!",
+      "KR": "무기는 로비에 손상되지 않습니다!"
+    }
   },
   "WALL OPENING IN 5...": {
     "Translation": "WALL OPENING IN 5...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开幕式在5...",
+      "TW": "開幕式在5...",
+      "US": "WALL OPENING IN 5...",
+      "JP": "オープンは5...",
+      "KR": ""
+    }
   },
   "WALL OPENING IN 4...": {
     "Translation": "WALL OPENING IN 4...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开幕式在4...",
+      "TW": "開幕式在4...",
+      "US": "WALL OPENING IN 4...",
+      "JP": "オープンは4...",
+      "KR": "4장에 열려 있는 ..."
+    }
   },
   "WALL OPENING IN 3...": {
     "Translation": "WALL OPENING IN 3...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开幕式在3...",
+      "TW": "開幕式在3...",
+      "US": "WALL OPENING IN 3...",
+      "JP": "オープンは3...",
+      "KR": "3에 열려있다 ..."
+    }
   },
   "WALL OPENING IN 2...": {
     "Translation": "WALL OPENING IN 2...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开幕式在2...",
+      "TW": "開幕式在2...",
+      "US": "WALL OPENING IN 2...",
+      "JP": "オープンは2...",
+      "KR": "벽이 열리면 2..."
+    }
   },
   "WALL OPENING IN 1...": {
     "Translation": "WALL OPENING IN 1...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开幕式在1...",
+      "TW": "開幕式在1...",
+      "US": "WALL OPENING IN 1...",
+      "JP": "オープンウォール 1...",
+      "KR": "벽이 열리면 1..."
+    }
   },
   "Wall 2 is open!": {
     "Translation": "Wall 2 is open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第2章 打开了!",
+      "TW": "第2章 開啟了!",
+      "US": "Wall 2 is open!",
+      "JP": "壁2がオープン!",
+      "KR": "벽 2이 열려 있습니다!"
+    }
   },
   "Wall 1 is open!": {
     "Translation": "Wall 1 is open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 打开了!",
+      "TW": "第1章 開啟了!",
+      "US": "Wall 1 is open!",
+      "JP": "ウォール1がオープン!",
+      "KR": "벽 1이 열려 있습니다!"
+    }
   },
   "Wall 3 is open!": {
     "Translation": "Wall 3 is open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第3章 打开了!",
+      "TW": "第3章 開啟了!",
+      "US": "Wall 3 is open!",
+      "JP": "壁3がオープン!",
+      "KR": "벽 3이 열려 있습니다!"
+    }
   }
 }

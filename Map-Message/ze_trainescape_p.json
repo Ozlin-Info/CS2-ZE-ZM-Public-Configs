@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Make your way to train station and leave the city. ": {
     "Translation": " Make your way to train station and leave the city. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到火车站,离开城市。",
+      "TW": "走到火車站,離開城市。",
+      "US": "Make your way to train station and leave the city.",
+      "JP": "駅へ行って、街を去る。",
+      "KR": "기차역으로 가서 도시를 떠나보세요."
+    }
   },
   " Trains are leaving in one minute. ": {
     "Translation": " Trains are leaving in one minute. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在一分钟内离开。",
+      "TW": "火車在一分鐘內離開。",
+      "US": "Trains are leaving in one minute.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Trains are leaving in 30s. ": {
     "Translation": " Trains are leaving in 30s. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在30年代出发。",
+      "TW": "火車在30年代出發。",
+      "US": "Trains are leaving in 30s.",
+      "JP": "電車は30年後に出発。",
+      "KR": "열차는 30년 후에 출발한다."
+    }
   },
   " Generator room will open in 8s. ": {
     "Translation": " Generator room will open in 8s. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发电室将在8s开放。",
+      "TW": "發電室將在8s開放。",
+      "US": "Generator room will open in 8s.",
+      "JP": "発電室は8Sで開きます。",
+      "KR": "제너터 룸은 8s에서 열립니다."
+    }
   },
   ".. Train station gate open in 5 seconds!!": {
     "Translation": ".. Train station gate open in 5 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车站门在5秒内开放!!!",
+      "TW": "火車站門在5秒內開放!!!",
+      "US": ".. Train station gate open in 5 seconds!!",
+      "JP": "",
+      "KR": "기차역 문은 5초 안에 열립니다!!"
+    }
   },
   " Trains are leaving!!! ": {
     "Translation": " Trains are leaving!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车出发!!!",
+      "TW": "火車出發!!!",
+      "US": "Trains are leaving!!!",
+      "JP": "列車は出る!!!",
+      "KR": "기차가 떠나고 있습니다!!"
+    }
   },
   " Nuke will be launched in 30s. ": {
     "Translation": " Nuke will be launched in 30s. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Nuke 将于 30 年代推出。",
+      "TW": "Nuke 將於 30 年代推出。",
+      "US": "Nuke will be launched in 30s.",
+      "JP": "Nukeは30年代に発売される。",
+      "KR": "Nuke는 30 년대에 출시 될 것입니다."
+    }
   }
 }

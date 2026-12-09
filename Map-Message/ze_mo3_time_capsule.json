@@ -1,179 +1,444 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "作战记录....正在加载": {
     "Translation": "Operation log... loading",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "作战记录....正在加载",
+      "TW": "作戰記錄....正在載入",
+      "US": "Operation log... loading",
+      "JP": "戦闘記録...充電中",
+      "KR": "전투 기록은 ... 충전되고 있습니다."
+    }
   },
   "我们已经到了指定位置": {
     "Translation": "We have arrived at the designated location.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们已经到了指定位置",
+      "TW": "我們已經到了指定位置",
+      "US": "We have arrived at the designated location.",
+      "JP": "指定された場所に到着しました。",
+      "KR": "우리는 이미 지정된 위치에 도착했습니다."
+    }
   },
   "我们任务目标一:拯救领袖": {
     "Translation": "Our mission objective one: Rescue the leader.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们任务目标一:拯救领袖",
+      "TW": "我們任務目標一:拯救領袖",
+      "US": "Our mission objective one: Rescue the leader.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "我们：这座实验设施的门加密比较严格,我需要一些时间。": {
     "Translation": "We: The doors of this facility are heavily secured; I need some time.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们：这座实验设施的门加密比较严格,我需要一些时间。",
+      "TW": "我們：這座實驗設施的門加密比較嚴格,我需要一些時間。",
+      "US": "We: The doors of this facility are heavily secured; I need some time.",
+      "JP": "私たち:この実験施設のドアの暗号化は比較的厳格で、私は時間が必要です。",
+      "KR": "우리:이 실험 시설의 문 암호화는 매우 엄격하고, 나는 시간이 걸렸다."
+    }
   },
   "我们:在给我一些时间....": {
     "Translation": "We: Give me some time....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们:在给我一些时间....",
+      "TW": "我們:在給我一些時間....",
+      "US": "We: Give me some time....",
+      "JP": "私たち:私たちに時間を与える...",
+      "KR": "우리는 : 시간을 주고 ..."
+    }
   },
   "我们:马上了..马上": {
     "Translation": "We: Almost there.. just a moment.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们:马上了..马上",
+      "TW": "我們:馬上了..馬上",
+      "US": "We: Almost there.. just a moment.",
+      "JP": "まもなく・・・即時。",
+      "KR": "즉시 - 즉시 - 즉시"
+    }
   },
   "疾风小队:正在尝试联系领袖...": {
     "Translation": "Team Gale: Attempting to contact the leader...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疾风小队:正在尝试联系领袖...",
+      "TW": "疾風小隊:正在嘗試聯絡領袖...",
+      "US": "Team Gale: Attempting to contact the leader...",
+      "JP": "",
+      "KR": "리더십 : 리더십을 통합하려고 노력하고 있습니다."
+    }
   },
   "云茹:你们现在正在这座设施的外围.": {
     "Translation": "Yunru: You are currently on the outskirts of this facility.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:你们现在正在这座设施的外围.",
+      "TW": "雲茹:你們現在正在這座設施的外圍.",
+      "US": "Yunru: You are currently on the outskirts of this facility.",
+      "JP": "あなたがたは今、この施設の外にいる。",
+      "KR": "⁇ 우: 여러분은 지금 이 시설 밖으로 나가고 있습니다."
+    }
   },
   "云茹:我会在内部帮助你们.": {
     "Translation": "Yunru: I will assist you from the inside.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:我会在内部帮助你们.",
+      "TW": "雲茹:我會在內部幫助你們.",
+      "US": "Yunru: I will assist you from the inside.",
+      "JP": "内側で助けてくれます。",
+      "KR": "⁇ : 내면에 도움을 드리겠습니다."
+    }
   },
   "旁边这个门好像有声音?": {
     "Translation": "Does that door nearby seem to be making a sound?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "旁边这个门好像有声音?",
+      "TW": "旁邊這個門好像有聲音?",
+      "US": "Does that door nearby seem to be making a sound?",
+      "JP": "ドアのそばに音が聞こえてくる。",
+      "KR": "이 문 옆에는 소리가 들린 것 같아요."
+    }
   },
   "云茹:还有5秒钟": {
     "Translation": "Yunru: Just 5 seconds left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:还有5秒钟",
+      "TW": "雲茹:還有5秒鐘",
+      "US": "Yunru: Just 5 seconds left.",
+      "JP": "タグ : 残り5秒",
+      "KR": "김정은 : 5초 남았습니다."
+    }
   },
   "疾风小队:领袖,您的位置坐标...我们搜寻不到": {
     "Translation": "Team Gale: Leader, we cannot locate your coordinates...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疾风小队:领袖,您的位置坐标...我们搜寻不到",
+      "TW": "疾風小隊:領袖,您的位置座標...我們搜尋不到",
+      "US": "Team Gale: Leader, we cannot locate your coordinates...",
+      "JP": "風力発電所:リーダー、あなたの位置の座標...我々は見つけることができない",
+      "KR": "바람의 작은 팀: 리더, 위치 조정...우리는 찾을 수 없습니다"
+    }
   },
   "云茹:周边环境来看,我应该是在地下.": {
     "Translation": "Yunru: Based on the surroundings, I should be underground.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:周边环境来看,我应该是在地下.",
+      "TW": "雲茹:周邊環境來看,我應該是在地下.",
+      "US": "Yunru: Based on the surroundings, I should be underground.",
+      "JP": "周囲の環境を見ると、私は地下にいるはずだ。",
+      "KR": "⁇ 우: 주변 환경을 보면, 나는 지하에 있어야한다."
+    }
   },
   "云茹:具体如何要找到我,要看你们了.": {
     "Translation": "Yunru: How you find me now depends on you.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:具体如何要找到我,要看你们了.",
+      "TW": "雲茹:具體如何要找到我,要看你們了.",
+      "US": "Yunru: How you find me now depends on you.",
+      "JP": "正確にどうやって私を見つけるか、それはあなたたちにかかっている。",
+      "KR": "⁇ 우: 정확히 어떻게 나를 찾을 수 있는지, 그것은 당신에게 달려 있습니다."
+    }
   },
   "云茹:我也会在内部帮助你们的.": {
     "Translation": "Yunru: I will also help you from the inside.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:我也会在内部帮助你们的.",
+      "TW": "雲茹:我也會在內部幫助你們的.",
+      "US": "Yunru: I will also help you from the inside.",
+      "JP": "私も内側で助けてくれます。",
+      "KR": "저도 내부에서 도와드릴게요."
+    }
   },
   "云茹:坚持一下,还有5秒钟": {
     "Translation": "Yunru: Hold on, just 5 more seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:坚持一下,还有5秒钟",
+      "TW": "雲茹:堅持一下,還有5秒鐘",
+      "US": "Yunru: Hold on, just 5 more seconds.",
+      "JP": "タグ : 続けて5秒。",
+      "KR": "⁇ 우 : 견디고, 5초 더 남아있다."
+    }
   },
   "云茹:你们只是看到了这座设施的表面,他真正的真相在地下.": {
     "Translation": "Yunru: You have only seen the surface of this facility; its true nature lies underground.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:你们只是看到了这座设施的表面,他真正的真相在地下.",
+      "TW": "雲茹:你們只是看到了這座設施的表面,他真正的真相在地下.",
+      "US": "Yunru: You have only seen the surface of this facility; its true nature lies underground.",
+      "JP": "ユンジュ:あなたはただこの施設の表面を見ただけで、彼の真の真実は地下にある。",
+      "KR": "유누: 당신은 단지이 시설의 표면을 보았고, 그의 진정한 진실은 지하에있었습니다."
+    }
   },
   "疾风小队:事到如今,我们需要加快速度了.": {
     "Translation": "Team Gale: At this point, we need to speed up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疾风小队:事到如今,我们需要加快速度了.",
+      "TW": "疾風小隊:事到如今,我們需要加快速度了.",
+      "US": "Team Gale: At this point, we need to speed up.",
+      "JP": "風力小隊:今、我々は加速する必要がある。",
+      "KR": "위원회 : 지금까지 우리는 더 빠르게 진행해야 한다."
+    }
   },
   "疾风小队:小心一些.这里没我们想想的那么简单.": {
     "Translation": "Team Gale: Be careful. It's not as simple here as we thought.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疾风小队:小心一些.这里没我们想想的那么简单.",
+      "TW": "疾風小隊:小心一些.這裡沒我們想想的那麼簡單.",
+      "US": "Team Gale: Be careful. It's not as simple here as we thought.",
+      "JP": "気をつけよう!思ったほどシンプルではない。",
+      "KR": "이곳은 우리가 생각하는 것만큼 간단하지 않다."
+    }
   },
   "我们感觉我们已经暴露了,领袖被转移了": {
     "Translation": "We feel we have been exposed; the leader has been relocated.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们感觉我们已经暴露了,领袖被转移了",
+      "TW": "我們感覺我們已經暴露了,領袖被轉移了",
+      "US": "We feel we have been exposed; the leader has been relocated.",
+      "JP": "私たちはすでに暴露され、リーダーが移転されたと感じています。",
+      "KR": "우리는 우리가 공개되었고, 리더가 옮겨졌다고 느꼈다."
+    }
   },
   "云茹:他们找到我了,正在将我带走.": {
     "Translation": "Yunru: They found me; they are taking me away.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云茹:他们找到我了,正在将我带走.",
+      "TW": "雲茹:他們找到我了,正在將我帶走.",
+      "US": "Yunru: They found me; they are taking me away.",
+      "JP": "彼らは私を見つけ、私を連れて行く。",
+      "KR": "그들은 나를 찾고 나를 데리고 가고 있다."
+    }
   },
   "疾风小队:那我们现在怎么办?": {
     "Translation": "Team Gale: What do we do now?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疾风小队:那我们现在怎么办?",
+      "TW": "疾風小隊:那我們現在怎麼辦?",
+      "US": "Team Gale: What do we do now?",
+      "JP": "風力発電所:今、どうするの?",
+      "KR": "빈티지 : 지금 우리는 무엇을 할 것인가?"
+    }
   },
   "我们领袖一定在地下,我们要找到地下的路.": {
     "Translation": "Our leader must be underground; we need to find the way down.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们领袖一定在地下,我们要找到地下的路.",
+      "TW": "我們領袖一定在地下,我們要找到地下的路.",
+      "US": "Our leader must be underground; we need to find the way down.",
+      "JP": "私たちのリーダーは必ず地下にあり、私たちは地下の道を見つける必要があります。",
+      "KR": "우리의 지도자는 지하에 있어야, 우리는 지하의 길을 찾을 수 있습니다."
+    }
   },
   "我们不用担心,他们不敢将领袖怎么样.": {
     "Translation": "We don't have to worry; they wouldn't dare to do anything to the leader.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们不用担心,他们不敢将领袖怎么样.",
+      "TW": "我們不用擔心,他們不敢將領袖怎麼樣.",
+      "US": "We don't have to worry; they wouldn't dare to do anything to the leader.",
+      "JP": "心配する必要はない、リーダーをどうするかは、彼らは勇気を持たない。",
+      "KR": "우리는 걱정할 필요가 없습니다, 그들은 리더를 어떻게 할 수 있는지 용감하지 않습니다."
+    }
   },
   "我们我需要5秒钟的时间打开这个门.": {
     "Translation": "I need 5 seconds to open this door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们我需要5秒钟的时间打开这个门.",
+      "TW": "我們我需要5秒鐘的時間開啟這個門.",
+      "US": "I need 5 seconds to open this door.",
+      "JP": "このドアを開けるのに5秒かかります。",
+      "KR": "우리는이 문을 열기 위해 5 초가 필요합니다."
+    }
   },
   "疾风小队:来到这里之后信号完全断了": {
     "Translation": "Team Gale: The signal has completely cut off since we arrived here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疾风小队:来到这里之后信号完全断了",
+      "TW": "疾風小隊:來到這裡之後訊號完全斷了",
+      "US": "Team Gale: The signal has completely cut off since we arrived here.",
+      "JP": "風力発電所:ここに到着した後、信号は完全に断ち切った。",
+      "KR": "이곳에 도착한 후 신호가 완전히 끊어졌습니다."
+    }
   },
   "疾风小队:我们只能靠我们自己了": {
     "Translation": "Team Gale: We can only rely on ourselves now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疾风小队:我们只能靠我们自己了",
+      "TW": "疾風小隊:我們只能靠我們自己了",
+      "US": "Team Gale: We can only rely on ourselves now.",
+      "JP": "タイトル:我々は自分だけに頼る",
+      "KR": "빈티지 : 우리는 우리 자신만을 믿는다."
+    }
   },
   "重装铁骑:我们要先找到领袖..": {
     "Translation": "Heavy Cavalry: We need to find the leader first..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "重装铁骑:我们要先找到领袖..",
+      "TW": "重灌鐵騎:我們要先找到領袖..",
+      "US": "Heavy Cavalry: We need to find the leader first..",
+      "JP": "鉄の騎乗:まずリーダーを見つけよう。",
+      "KR": "철사 재구성 : 우리는 먼저 리더를 찾아야합니다.."
+    }
   },
   "根除:我们断了联系,怎么办,上尉.": {
     "Translation": "Eradicate: We've lost contact, what do we do, Captain?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "根除:我们断了联系,怎么办,上尉.",
+      "TW": "根除:我們斷了聯絡,怎麼辦,上尉.",
+      "US": "Eradicate: We've lost contact, what do we do, Captain?",
+      "JP": "連絡が切れ、どうすればいいのか、大佐。",
+      "KR": "제거 : 우리는 연락을 중단, 어떻게해야, 대령."
+    }
   },
   "铁骑:首要任务是找到领袖,离开这个该死的地方.": {
     "Translation": "Cavalry: Our top priority is to find the leader and get out of this damn place.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁骑:首要任务是找到领袖,离开这个该死的地方.",
+      "TW": "鐵騎:首要任務是找到領袖,離開這個該死的地方.",
+      "US": "Cavalry: Our top priority is to find the leader and get out of this damn place.",
+      "JP": "鉄の騎乗: 主な任務は、リーダーを見つけること、この汚れた場所を離れることです。",
+      "KR": "철 타기 : 우선 임무는 리더를 찾고이 더러운 장소를 떠나는 것입니다."
+    }
   },
   "铁骑:你们掩护我一下,我要把这个门给弄开.": {
     "Translation": "Cavalry: Cover me; I need to get this door open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁骑:你们掩护我一下,我要把这个门给弄开.",
+      "TW": "鐵騎:你們掩護我一下,我要把這個門給弄開.",
+      "US": "Cavalry: Cover me; I need to get this door open.",
+      "JP": "あなたがたはわたしを隠し、わたしはこの扉を開けよう。",
+      "KR": "이 문을 열어주고, 이 문을 열어주고, 이 문을 열어주고,"
+    }
   },
   "铁骑:特么的,这不是一般的门,领袖和它是怎么打开这玩意的.": {
     "Translation": "Cavalry: Damn it, this isn't just any door; how did the leader open this thing?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁骑:特么的,这不是一般的门,领袖和它是怎么打开这玩意的.",
+      "TW": "鐵騎:特麼的,這不是一般的門,領袖和它是怎麼開啟這玩意的.",
+      "US": "Cavalry: Damn it, this isn't just any door; how did the leader open this thing?",
+      "JP": "鉄の騎手: まあ、これは普通のドアではない、リーダーとそれがどのように開くかというと、このゲームの意図。",
+      "KR": "철 자전거 : 특히, 이것은 일반적인 문이 아니며, 리더와 그것이 어떻게 그것을 열고 싶어."
+    }
   },
   "铁骑:在给我一些时间": {
     "Translation": "Cavalry: Give me some time.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁骑:在给我一些时间",
+      "TW": "鐵騎:在給我一些時間",
+      "US": "Cavalry: Give me some time.",
+      "JP": "鉄の騎乗: 少し時間を与える",
+      "KR": "기어 타기 : 시간을 주고"
+    }
   },
   "铁骑:5秒钟后搞定": {
     "Translation": "Cavalry: Done in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁骑:5秒钟后搞定",
+      "TW": "鐵騎:5秒鐘後搞定",
+      "US": "Cavalry: Done in 5 seconds.",
+      "JP": "鉄の乗り物は5秒で完成。",
+      "KR": "철사 : 5초 후에 완료"
+    }
   }
 }

@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 作者 Map by：港村村长 ": {
     "Translation": "Author Map by: 港村村长 VillageHead",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Map by：港村村长",
+      "TW": "地圖作者：Map by：港村村長",
+      "US": "Map by Map by：港村村长",
+      "JP": "マップ制作：Map by：港村村长",
+      "KR": "맵 제작: Map by：港村村长"
+    }
   },
   " 移植 Port by：凯尔希的老公 ": {
     "Translation": "Port by: Kelsey’s Husband, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植 Port by：凯尔希的老公",
+      "TW": "移植 Port by：凱爾希的老公",
+      "US": "Port by: Kelsey’s Husband, EN Translation: Allenw @ Ozlin server",
+      "JP": "移植 Port by: ケルシーの夫",
+      "KR": "이식 포트 by: 켈시의 남편"
+    }
   },
   " 10秒后开始传送 ": {
     "Translation": "Teleportation starts in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后开始传送",
+      "TW": "10秒後開始傳送",
+      "US": "Teleportation starts in 10 seconds.",
+      "JP": "10秒後に送信開始。",
+      "KR": "10초 후에 전송이 시작됩니다."
+    }
   },
   " 尸笼15秒后释放 ": {
     "Translation": "Zombies will be released in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尸笼15秒后释放",
+      "TW": "屍籠15秒後釋放",
+      "US": "Zombies will be released in 15 seconds.",
+      "JP": "遺体は15秒後に解放される。",
+      "KR": "15초 후에 석방되었습니다."
+    }
   },
   " 防守60秒后人类传送 ": {
     "Translation": "Human teleportation after 60 seconds of defense.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守60秒后人类传送",
+      "TW": "防守60秒後人類傳送",
+      "US": "Human teleportation after 60 seconds of defense.",
+      "JP": "防衛60秒後の人間の伝達",
+      "KR": "방어 60초 후에 인간이 전달"
+    }
   },
   " 30秒集体传送 ": {
     "Translation": "Group teleportation in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒集体传送",
+      "TW": "30秒集體傳送",
+      "US": "Group teleportation in 30 seconds.",
+      "JP": "30秒集団送信",
+      "KR": "30초 대량 전송"
+    }
   },
   " 40秒后集体传送 ": {
     "Translation": "Group teleportation in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒后集体传送",
+      "TW": "40秒後集體傳送",
+      "US": "Group teleportation in 40 seconds.",
+      "JP": "40秒で集団送信",
+      "KR": "40초 후에 대량 전송"
+    }
   },
   " 60秒后断桥 ": {
     "Translation": "Bridge will break in 60 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒后断桥",
+      "TW": "60秒後斷橋",
+      "US": "Bridge will break in 60 seconds.",
+      "JP": "60秒で橋を切る。",
+      "KR": "60초 후에 다리를 끊었다."
+    }
   },
   " 10秒后集体传送 ": {
     "Translation": "Group teleportation in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后集体传送",
+      "TW": "10秒後集體傳送",
+      "US": "Group teleportation in 10 seconds.",
+      "JP": "10秒以内に集団送信",
+      "KR": "10초 후에 대량 전송"
+    }
   },
   " 5秒后集体传送 ": {
     "Translation": "Group teleportation in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后集体传送",
+      "TW": "5秒後集體傳送",
+      "US": "Group teleportation in 5 seconds.",
+      "JP": "5秒で集団送信",
+      "KR": "5초 후에 대량 전송"
+    }
   },
   " 10秒后断桥 ": {
     "Translation": "Bridge will break in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后断桥",
+      "TW": "10秒後斷橋",
+      "US": "Bridge will break in 10 seconds.",
+      "JP": "10秒で橋を切る。",
+      "KR": "10초 후에 다리를 끊었다."
+    }
   }
 }

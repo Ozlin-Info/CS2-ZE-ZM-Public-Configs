@@ -1,229 +1,574 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "10 SECOND  EVERYTHING TELEPORT": {
     "Translation": "10 SECOND  EVERYTHING TELEPORT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10 SECOND  EVERYTHING TELEPORT",
+      "JP": "",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 1": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台1",
+      "TW": "第20章 生存舞臺1",
+      "US": "20 SECOND  SURVIVAL  ARENA 1",
+      "JP": "第20話 サルヴィヴァル・アリーナ1",
+      "KR": "20주년생 생존 아레나 1"
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 2": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台2",
+      "TW": "第20章 生存舞臺2",
+      "US": "20 SECOND  SURVIVAL  ARENA 2",
+      "JP": "第20話 サウルヴァル・アリーナ2",
+      "KR": "20주년생 생존 아레나 2"
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 3": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 超级舞台3",
+      "TW": "第20章 超級舞臺3",
+      "US": "20 SECOND  SURVIVAL  ARENA 3",
+      "JP": "第20話 サウルヴァル・アリーナ3",
+      "KR": "20초 생존 아레나 3"
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 4": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 超级舞台4",
+      "TW": "第20章 超級舞臺4",
+      "US": "20 SECOND  SURVIVAL  ARENA 4",
+      "JP": "第20話 サルヴィヴァル・アリーナ4",
+      "KR": "20주년 아레나 4"
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 5": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台5",
+      "TW": "第20章 生存舞臺5",
+      "US": "20 SECOND  SURVIVAL  ARENA 5",
+      "JP": "第20話 サルヴィヴァル・アリーナ5",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 6": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 6",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台6",
+      "TW": "第20章 生存舞臺6",
+      "US": "20 SECOND  SURVIVAL  ARENA 6",
+      "JP": "第20回 サルヴィヴァル・アリーナ6",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 7": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台7",
+      "TW": "第20章 生存舞臺7",
+      "US": "20 SECOND  SURVIVAL  ARENA 7",
+      "JP": "第20話 サウルヴァル・アリーナ7",
+      "KR": "20주년 아레나 7"
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 8": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 8",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台8",
+      "TW": "第20章 生存舞臺8",
+      "US": "20 SECOND  SURVIVAL  ARENA 8",
+      "JP": "第20回 サルヴィヴァル・アリーナ8",
+      "KR": "20주년 아레나 8"
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 9": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 9",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台9",
+      "TW": "第20章 生存舞臺9",
+      "US": "20 SECOND  SURVIVAL  ARENA 9",
+      "JP": "第20回 サルヴィヴァル・アリーナ9",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 10": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND  SURVIVAL  ARENA 10",
+      "JP": "",
+      "KR": "20주년 아레나 10"
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 11": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 11",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存舞台11",
+      "TW": "第20章 生存舞臺11",
+      "US": "20 SECOND  SURVIVAL  ARENA 11",
+      "JP": "第20回 サルヴィヴァル・アリーナ 11",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 12": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND  SURVIVAL  ARENA 12",
+      "JP": "",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 13": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 13",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20集 生存舞台 13",
+      "TW": "第20集 生存舞臺 13",
+      "US": "20 SECOND  SURVIVAL  ARENA 13",
+      "JP": "",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 14": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 14",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND  SURVIVAL  ARENA 14",
+      "JP": "",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 15": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 第二次生存舞台 15",
+      "TW": "20 第二次生存舞臺 15",
+      "US": "20 SECOND  SURVIVAL  ARENA 15",
+      "JP": "",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 16": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 16",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 第二次生存舞台 16",
+      "TW": "20 第二次生存舞臺 16",
+      "US": "20 SECOND  SURVIVAL  ARENA 16",
+      "JP": "第20回 サルヴィヴァル・アリーナ 16",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 17": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 17",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 第二次生存舞台 17",
+      "TW": "20 第二次生存舞臺 17",
+      "US": "20 SECOND  SURVIVAL  ARENA 17",
+      "JP": "",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 18": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 18",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 第二次生存舞台 18",
+      "TW": "20 第二次生存舞臺 18",
+      "US": "20 SECOND  SURVIVAL  ARENA 18",
+      "JP": "20 次元 サルヴィヴァル アリーナ 18",
+      "KR": ""
+    }
   },
   "20 SECOND  SURVIVAL  ARENA 19": {
     "Translation": "20 SECOND  SURVIVAL  ARENA 19",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 第二次生存舞台 19",
+      "TW": "20 第二次生存舞臺 19",
+      "US": "20 SECOND  SURVIVAL  ARENA 19",
+      "JP": "",
+      "KR": ""
+    }
   },
   "10 SECOND  STAY RED IN SURVIVAL  ARENA 20": {
     "Translation": "10 SECOND  STAY RED IN SURVIVAL  ARENA 20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10 SECOND  STAY RED IN SURVIVAL  ARENA 20",
+      "JP": "第10話 レッド・アリーナ20",
+      "KR": ""
+    }
   },
   "10 SECOND  HUMANS WIN": {
     "Translation": "10 SECOND  HUMANS WIN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第10章 赢了",
+      "TW": "第10章 贏了",
+      "US": "10 SECOND  HUMANS WIN",
+      "JP": "10位 ヒューマン優勝",
+      "KR": "10 두 번째 인간이 승리"
+    }
   },
   "EVERYONE RTV ": {
     "Translation": "EVERYONE RTV ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "EVERYONE RTV",
+      "JP": "",
+      "KR": "모든 RTV"
+    }
   },
   "10 SECOND | EVERYTHING TELEPORT": {
     "Translation": "10 SECOND | EVERYTHING TELEPORT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10 SECOND | EVERYTHING TELEPORT",
+      "JP": "",
+      "KR": ""
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 1": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存的舞台 1",
+      "TW": "第20章 生存的舞臺 1",
+      "US": "20 SECOND | SURVIVAL | ARENA 1",
+      "JP": "20 二番目 生き残る 生き残る 生き残る 生き残る 生き残る 1",
+      "KR": "20주년생 생존기구 1주년생 생존기구"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 2": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存的舞台2",
+      "TW": "第20章 生存的舞臺2",
+      "US": "20 SECOND | SURVIVAL | ARENA 2",
+      "JP": "20位 サウジアラビア サウジアラビア 2",
+      "KR": ""
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 3": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第20章 生存的舞台3",
+      "TW": "第20章 生存的舞臺3",
+      "US": "20 SECOND | SURVIVAL | ARENA 3",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 3",
+      "KR": "20주년생 생존기구 아레나 3"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 4": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 4",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 4",
+      "KR": "20주년생 생존기구 아레나 4"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 5": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 5",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 5",
+      "KR": "20주년생 생존기구 5주년생 생존기구"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 6": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 6",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 6",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 6",
+      "KR": "20 두 번째 아레나 아레나 6"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 7": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 7",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 7",
+      "KR": "20주년생 생존기구 7주년생 생존기구"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 8": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 8",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 8",
+      "JP": "20 二番目 生き残る 二番目 アリーナ 8",
+      "KR": "20 두 번째 아레나 아레나 8"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 9": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 9",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 9",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 9",
+      "KR": "20 두 번째 아레나 아레나 9"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 10": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 10",
+      "JP": "20位 サウルヴァル サウルヴァル サウルヴァル サウルヴァル 10位",
+      "KR": "20주년생 생존기구 10주년생 생존기구"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 11": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 11",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 11",
+      "JP": "",
+      "KR": "20 두 번째 아레나 아레나 11"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 12": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 12",
+      "JP": "20 二番目 サルヴィヴァル 二番目 アリーナ 12",
+      "KR": "20 두 번째 아레나 아레나 12"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 13": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 13",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 13",
+      "JP": "20 二番目 サルヴィヴァル 二番目 アリーナ 13",
+      "KR": "20 두 번째 아레나 아레나 13"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 14": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 14",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 14",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 14",
+      "KR": "20 두 번째 아레나 아레나 14"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 15": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 15",
+      "JP": "",
+      "KR": "20 두 번째 아레나 아레나 15"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 16": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 16",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 16",
+      "JP": "",
+      "KR": "20 두 번째 아레나 아레나 16"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 17": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 17",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 17",
+      "JP": "20 二番目 サルヴィヴァル 二番目 アリーナ 17",
+      "KR": "20 두 번째 아레나 아레나 아레나 17"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 18": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 18",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 18",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 18",
+      "KR": "20 두 번째 아레나 아레나 18"
+    }
   },
   "20 SECOND | SURVIVAL | ARENA 19": {
     "Translation": "20 SECOND | SURVIVAL | ARENA 19",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECOND | SURVIVAL | ARENA 19",
+      "JP": "20 二番目 サルヴィヴァル サルヴィヴァル アリーナ 19",
+      "KR": "20 두 번째 아레나 아레나 19"
+    }
   },
   "10 SECOND | STAY RED IN SURVIVAL | ARENA 20": {
     "Translation": "10 SECOND | STAY RED IN SURVIVAL | ARENA 20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10 SECOND | STAY RED IN SURVIVAL | ARENA 20",
+      "JP": "",
+      "KR": "10 두 번째 라인은 생존 라인 아레나에서 빨간색으로 남아있다 20"
+    }
   }
 }

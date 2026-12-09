@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Chapter I: Ascension ": {
     "Translation": " Chapter I: Ascension ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Chapter I: Ascension",
+      "JP": "",
+      "KR": ""
+    }
   },
   " We've reached the southwest dock... ": {
     "Translation": " We've reached the southwest dock... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们已经到达了西南道......",
+      "TW": "我們已經到達了西南道......",
+      "US": "We've reached the southwest dock...",
+      "JP": "南西ドックに到達しました。",
+      "KR": "우리는 남서부 도크에 도달했습니다 ..."
+    }
   },
   " We must find our way into the facility. ": {
     "Translation": " We must find our way into the facility. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须找到进入设施的途径。",
+      "TW": "我們必須找到進入設施的途徑。",
+      "US": "We must find our way into the facility.",
+      "JP": "施設への道を見つけなければならない。",
+      "KR": "우리는 시설에 들어가는 길을 찾아야 한다."
+    }
   },
   " This path should lead us to one of the several supply warehouses... ": {
     "Translation": " This path should lead us to one of the several supply warehouses... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这条路应该引导我们到几个供应仓库之一。",
+      "TW": "這條路應該引導我們到幾個供應倉庫之一。",
+      "US": "This path should lead us to one of the several supply warehouses...",
+      "JP": "",
+      "KR": "이 길은 우리를 여러 공급 창고 중 하나로 이끌어야합니다 ..."
+    }
   },
   " RESIST! We need to access the main complex by unlocking this door! ": {
     "Translation": " RESIST! We need to access the main complex by unlocking this door! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗!我们需要通过打开这扇门来访问主要综合体!",
+      "TW": "抵抗!我們需要透過開啟這扇門來訪問主要綜合體!",
+      "US": "RESIST! We need to access the main complex by unlocking this door!",
+      "JP": "抵抗!このドアを開くことによって、主な複合体にアクセスする必要があります!",
+      "KR": "저항!우리는이 문을 열어서 주요 복합체에 액세스해야합니다!"
+    }
   },
   " We're almost there! Don't let anything through! ": {
     "Translation": " We're almost there! Don't let anything through! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们几乎在那里!不要让任何东西过去!",
+      "TW": "我們幾乎在那裡!不要讓任何東西過去!",
+      "US": "We're almost there! Don't let anything through!",
+      "JP": "ほぼここにいる! 何事も許さないで!",
+      "KR": "우리는 거의 거기에있다!아무것도 통과하지 마십시오!"
+    }
   },
   " FALL BACK! It's about to open! ": {
     "Translation": " FALL BACK! It's about to open! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回复!即将开幕!",
+      "TW": "回覆!即將開幕!",
+      "US": "FALL BACK! It's about to open!",
+      "JP": "オープン! オープン! オープン!",
+      "KR": "다시 시작하라! - 다시 시작하라!"
+    }
   }
 }

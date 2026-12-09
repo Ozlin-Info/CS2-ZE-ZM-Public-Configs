@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "STAGE 1": {
     "Translation": "STAGE 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   "White is Door and Wall": {
     "Translation": "White is Door and Wall",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白色是门和墙",
+      "TW": "白色是門和牆",
+      "US": "White is Door and Wall",
+      "JP": "白は門と壁",
+      "KR": "흰색은 문과 벽입니다."
+    }
   },
   "Map made by Kizan Flandre": {
     "Translation": "Map made by Kizan Flandre",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Kizan Flandre",
+      "TW": "地圖作者：Kizan Flandre",
+      "US": "Map by Kizan Flandre",
+      "JP": "マップ制作：Kizan Flandre",
+      "KR": "맵 제작: Kizan Flandre"
+    }
   },
   "Port by Linyan, Sudi": {
     "Translation": "Port by Linyan, Sudi",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：Linyan, Sudi",
+      "TW": "移植者：Linyan, Sudi",
+      "US": "Port by Linyan, Sudi",
+      "JP": "移植：Linyan, Sudi",
+      "KR": "포팅: Linyan, Sudi"
+    }
   },
   "Thanks to Hestia, reflelia, DJ_tusla, Aoba, Dus?K, P0P": {
     "Translation": "Thanks to Hestia, reflelia, DJ_tusla, Aoba, Dus?K, P0P",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢Hestia,reflelia,DJ_tusla,Aoba,Dus?K,P0P",
+      "TW": "感謝Hestia,reflelia,DJ_tusla,Aoba,Dus?K,P0P",
+      "US": "Thanks to Hestia, reflelia, DJ_tusla, Aoba, Dus?K, P0P",
+      "JP": "ありがとう Hestia, reflelia, DJ_tusla, Aoba, Dus?K, P0P",
+      "KR": "덕분에 Hestia, reflelia, DJ_tusla, Aoba, Dus?K, P0P"
+    }
   },
   "And all RSS server user": {
     "Translation": "And all RSS server user",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有 RSS 服务器用户",
+      "TW": "所有 RSS 伺服器使用者",
+      "US": "And all RSS server user",
+      "JP": "すべてのRSSサーバーユーザー",
+      "KR": "모든 RSS 서버 사용자"
+    }
   },
   "Black is Door or teleport": {
     "Translation": "Black is Door or teleport",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Black is Door or teleport",
+      "JP": "ブラックはドアまたはテレポート",
+      "KR": "블랙은 문 또는 텔레포트"
+    }
   },
   "15 seconds": {
     "Translation": "15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
   },
   "5 seconds": {
     "Translation": "5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "20 seconds": {
     "Translation": "20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "And black is the elevator": {
     "Translation": "And black is the elevator",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑色是电梯",
+      "TW": "黑色是電梯",
+      "US": "And black is the elevator",
+      "JP": "黒はエレベーター",
+      "KR": "블랙은 엘리베이터"
+    }
   },
   "Marble is button": {
     "Translation": "Marble is button",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火柴是按钮",
+      "TW": "火柴是按鈕",
+      "US": "Marble is button",
+      "JP": "マルモンボタン",
+      "KR": "마르몬은 버튼"
+    }
   },
   "10 seconds": {
     "Translation": "10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   "pink is a ladder": {
     "Translation": "pink is a ladder",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色是楼梯",
+      "TW": "粉紅色是樓梯",
+      "US": "pink is a ladder",
+      "JP": "",
+      "KR": ""
+    }
   },
   "30 seconds": {
     "Translation": "30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "40 seconds": {
     "Translation": "40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   "Wood is a Trap": {
     "Translation": "Wood is a Trap",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木是陷阱",
+      "TW": "木是陷阱",
+      "US": "Wood is a Trap",
+      "JP": "木は足跡",
+      "KR": "나무는 함정이다."
+    }
   },
   "Defend this position": {
     "Translation": "Defend this position",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "支持这个立场",
+      "TW": "支援這個立場",
+      "US": "Defend this position",
+      "JP": "この立場を守る",
+      "KR": "이 입장을 지키라"
+    }
   },
   "STAGE 1 Complete": {
     "Translation": "STAGE 1 Complete",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1 已完成！",
+      "TW": "階段 1 已完成！",
+      "US": "Stage 1 complete!",
+      "JP": "ステージ 1 クリア！",
+      "KR": "스테이지 1 완료!"
+    }
   },
   "STAGE 2": {
     "Translation": "STAGE 2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 2",
+      "TW": "階段 2",
+      "US": "Stage 2",
+      "JP": "ステージ 2",
+      "KR": "스테이지 2"
+    }
   }
 }

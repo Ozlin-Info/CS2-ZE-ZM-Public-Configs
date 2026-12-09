@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Time flows back to ten years ago": {
     "Translation": "Time flows back to ten years ago",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Time flows back to ten years ago",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Survive to the end under the attack of restless souls": {
     "Translation": "Survive to the end under the attack of restless souls",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存到最后,在无休止的灵魂的攻击下",
+      "TW": "生存到最後,在無休止的靈魂的攻擊下",
+      "US": "Survive to the end under the attack of restless souls",
+      "JP": "終わりまで生き残る 安らかな魂の攻撃の下",
+      "KR": "끝까지 살아남기 위하여 불안한 영혼들의 공격으로"
+    }
   }
 }

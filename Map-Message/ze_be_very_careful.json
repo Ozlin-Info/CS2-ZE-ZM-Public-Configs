@@ -1,129 +1,314 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "坑爹博士欢迎你的到来": {
     "Translation": "Dr. Pitiful welcomes your arrival. EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坑爹博士欢迎你的到来",
+      "TW": "坑爹博士歡迎你的到來",
+      "US": "Dr. Pitiful welcomes your arrival. EN Translation: Allenw @ Ozlin server",
+      "JP": "おじいちゃん、おじいちゃん、お迎えです。",
+      "KR": "박사님이 오신 것을 환영합니다."
+    }
   },
   "虽然你还带了一群 emmm": {
     "Translation": "Although you brought a bunch of emmm.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "虽然你还带了一群 emmm",
+      "TW": "雖然你還帶了一群 emmm",
+      "US": "Although you brought a bunch of emmm.",
+      "JP": "たとえあなたがエムムを連れて行ったとしても",
+      "KR": "그럼에도 불구하고, 당신은 또한 EMM의 그룹을 가지고있다."
+    }
   },
   "不过没关系，我的机关能过滤弱智": {
     "Translation": "But that's okay, my traps can filter out the foolish.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不过没关系，我的机关能过滤弱智",
+      "TW": "不過沒關係，我的機關能過濾弱智",
+      "US": "But that's okay, my traps can filter out the foolish.",
+      "JP": "問題なく、私の機器は弱い知性をフィルタリングすることができます。",
+      "KR": "하지만 괜찮아, 내 기관은 약한 지능을 필터링 할 수 있습니다."
+    }
   },
   "到达终点就安全咯": {
     "Translation": "You'll be safe once you reach the end.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达终点就安全咯",
+      "TW": "到達終點就安全咯",
+      "US": "You'll be safe once you reach the end.",
+      "JP": "終点まで安全に到着。",
+      "KR": "끝까지 가면 안전합니다."
+    }
   },
   "好大的铁门，先找到开关吧": {
     "Translation": "What a huge iron door, let's find the switch first.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好大的铁门，先找到开关吧",
+      "TW": "好大的鐵門，先找到開關吧",
+      "US": "What a huge iron door, let's find the switch first.",
+      "JP": "大きな鉄のドア、まず、つながりを見つけてください。",
+      "KR": "큰 철 문, 먼저 연결을 찾으십시오."
+    }
   },
   "No Where To Run!": {
     "Translation": "No Where To Run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有地方跑!",
+      "TW": "沒有地方跑!",
+      "US": "No Where To Run!",
+      "JP": "走る場所がない!",
+      "KR": "달릴 곳이 없어!"
+    }
   },
   "我去，怎么门都是关的死死的": {
     "Translation": "Wow, why are all the doors shut tight?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我去，怎么门都是关的死死的",
+      "TW": "我去，怎麼門都是關的死死的",
+      "US": "Wow, why are all the doors shut tight?",
+      "JP": "どうしてドアが閉まって死に至るのか",
+      "KR": "내가 가고, 어떻게 문이 모두 닫혀 죽은"
+    }
   },
   "那边好像有机关，太明显了吧": {
     "Translation": "There seems to be a mechanism over there, it's too obvious.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那边好像有机关，太明显了吧",
+      "TW": "那邊好像有機關，太明顯了吧",
+      "US": "There seems to be a mechanism over there, it's too obvious.",
+      "JP": "そこには機械があるようで、それは明らかだ。",
+      "KR": "기관이 있는 것처럼 보이는데, 그게 너무 분명해요."
+    }
   },
   "40秒后，大门开启": {
     "Translation": "The gate will open in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒后，大门开启",
+      "TW": "40秒後，大門開啟",
+      "US": "The gate will open in 40 seconds.",
+      "JP": "40秒後、ドアが開きます。",
+      "KR": "40초 후에 문이 열립니다."
+    }
   },
   "喜欢当管道狗是吧，等死吧你": {
     "Translation": "You like being a pipe dog, huh? Just wait to die.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "喜欢当管道狗是吧，等死吧你",
+      "TW": "喜歡當管道狗是吧，等死吧你",
+      "US": "You like being a pipe dog, huh? Just wait to die.",
+      "JP": "パイプ犬が好きだよ、死ぬのを待って",
+      "KR": "개를 좋아해요, 죽어야 한다고 생각해요."
+    }
   },
   "我去，居然没路了，我可不想当管道狗": {
     "Translation": "Wow, there's no path! I don't want to be a pipe dog.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我去，居然没路了，我可不想当管道狗",
+      "TW": "我去，居然沒路了，我可不想當管道狗",
+      "US": "Wow, there's no path! I don't want to be a pipe dog.",
+      "JP": "行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って",
+      "KR": "나는 가고, 길이 없어, 나는 튜브 개가되고 싶지 않다."
+    }
   },
   "等等，这个裂缝?，给我40秒的时间，我凿个洞出来": {
     "Translation": "Wait, this crack? Give me 40 seconds, I'll carve out a hole.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等等，这个裂缝?，给我40秒的时间，我凿个洞出来",
+      "TW": "等等，這個裂縫?，給我40秒的時間，我鑿個洞出來",
+      "US": "Wait, this crack? Give me 40 seconds, I'll carve out a hole.",
+      "JP": "待って、この裂け目? わたしに40秒の時間を与え、わたしは穴を掘り出した。",
+      "KR": "이 싹을 기다리고, 40초 동안 시간을 주고, 나는 구멍을  ⁇ 다."
+    }
   },
   "成功了，先撤退吧": {
     "Translation": "Success! Let's retreat first.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "成功了，先撤退吧",
+      "TW": "成功了，先撤退吧",
+      "US": "Success! Let's retreat first.",
+      "JP": "うまくいったので、先に撤退。",
+      "KR": "성공하니 먼저 퇴원하라."
+    }
   },
   "2楼大门将会在50秒后打开": {
     "Translation": "The second floor door will open in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2楼大门将会在50秒后打开",
+      "TW": "2樓大門將會在50秒後開啟",
+      "US": "The second floor door will open in 50 seconds.",
+      "JP": "2階のドアは50秒後に開きます。",
+      "KR": "2층 문은 50초 후에 열립니다."
+    }
   },
   "可恶，这个玻璃管道好像要碎的样子，先撤退": {
     "Translation": "Damn, this glass pipe looks like it's about to break, let's retreat.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可恶，这个玻璃管道好像要碎的样子，先撤退",
+      "TW": "可惡，這個玻璃管道好像要碎的樣子，先撤退",
+      "US": "Damn, this glass pipe looks like it's about to break, let's retreat.",
+      "JP": "このガラスパイプは壊れてしまったようで、まず撤退する。",
+      "KR": "끔찍한, 이 유리 파이프는 찢어 보이고, 먼저 뒤로 물러가는 것처럼 보입니다."
+    }
   },
   "可恶，看样子我们必须穿过这里了": {
     "Translation": "Damn, it looks like we have to go through here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可恶，看样子我们必须穿过这里了",
+      "TW": "可惡，看樣子我們必須穿過這裡了",
+      "US": "Damn, it looks like we have to go through here.",
+      "JP": "残念なことですが、ここを通り抜けなければいけません。",
+      "KR": "끔찍한, 우리는 여기서 통과해야하는 것처럼 보입니다."
+    }
   },
   "机器人按摩师": {
     "Translation": "Robot masseur",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机器人按摩师",
+      "TW": "機器人按摩師",
+      "US": "Robot masseur",
+      "JP": "ロボットマッサージ",
+      "KR": "로봇 마사지"
+    }
   },
   "有风吹出来了": {
     "Translation": "A wind is blowing out.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有风吹出来了",
+      "TW": "有風吹出來了",
+      "US": "A wind is blowing out.",
+      "JP": "風が吹き出した。",
+      "KR": "바람이 쏟아져 나왔다."
+    }
   },
   "60秒后开启下一道门": {
     "Translation": "The next door will open in 60 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒后开启下一道门",
+      "TW": "60秒後開啟下一道門",
+      "US": "The next door will open in 60 seconds.",
+      "JP": "60秒後、次のドアが開きます。",
+      "KR": "60초 후에 다음 문을 열어보세요."
+    }
   },
   "按下按钮了": {
     "Translation": "Button pressed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下按钮了",
+      "TW": "按下按鈕了",
+      "US": "Button pressed.",
+      "JP": "ボタンを押す。",
+      "KR": "버튼을 눌러"
+    }
   },
   "我去，小心!": {
     "Translation": "Wow, be careful!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我去，小心!",
+      "TW": "我去，小心!",
+      "US": "Wow, be careful!",
+      "JP": "行こう、気をつけろ!",
+      "KR": "나는 가고, 조심하라"
+    }
   },
   "我觉得我们应该撤退了": {
     "Translation": "I think we should retreat now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我觉得我们应该撤退了",
+      "TW": "我覺得我們應該撤退了",
+      "US": "I think we should retreat now.",
+      "JP": "私たちは撤退するべきだと思う。",
+      "KR": "우리는 철수해야 한다고 생각합니다."
+    }
   },
   "等等，这扇门好像不对劲！": {
     "Translation": "Wait, this door seems off!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等等，这扇门好像不对劲！",
+      "TW": "等等，這扇門好像不對勁！",
+      "US": "Wait, this door seems off!",
+      "JP": "このドアは、うまくいかないように見える。",
+      "KR": "이 문이 잘못된 것 같아요!"
+    }
   },
   "获得的电风扇!": {
     "Translation": "获得的电风扇!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "获得的电风扇!",
+      "TW": "獲得的電風扇!",
+      "US": "Get the ventilator!",
+      "JP": "電気風扇を手に入れた!",
+      "KR": "전기 팬을 얻으십시오!"
+    }
   }
 }

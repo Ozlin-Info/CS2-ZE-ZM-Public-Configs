@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Frenchy": {
     "Translation": "Map by Frenchy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Frenchy",
+      "TW": "地圖作者：Frenchy",
+      "US": "Map by Frenchy",
+      "JP": "マップ制作：Frenchy",
+      "KR": "맵 제작: Frenchy"
+    }
   },
   "Special thanks for scripts Kotya": {
     "Translation": "Special thanks for scripts Kotya",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Kotya的脚本",
+      "TW": "特別感謝Kotya的指令碼",
+      "US": "Special thanks for scripts Kotya",
+      "JP": "コティア・スクリプトに感謝",
+      "KR": "코티아 작가에 대한 특별한 감사"
+    }
   },
   "Special thanks for particles liroy": {
     "Translation": "Special thanks for particles liroy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Liroy粒子",
+      "TW": "特別感謝Liroy粒子",
+      "US": "Special thanks for particles liroy",
+      "JP": "リロイの粒子に感謝",
+      "KR": "리로이 입자에 대한 특별한 감사"
+    }
   },
   "THE GATES WILL OPEN IN 20 SECONDS": {
     "Translation": "THE GATES WILL OPEN IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在20秒内打开",
+      "TW": "門將在20秒內開啟",
+      "US": "THE GATES WILL OPEN IN 20 SECONDS",
+      "JP": "ドアは20秒で開きます。",
+      "KR": "문은 20초 안에 열릴 것이다."
+    }
   },
   "Castle of dark": {
     "Translation": "Castle of dark",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑暗的城堡",
+      "TW": "黑暗的城堡",
+      "US": "Castle of dark",
+      "JP": "暗闇の城",
+      "KR": "어둠의 성"
+    }
   },
   "THE DOORS OF FIRST CASTLE WILL OPEN IN 30 SECONDS": {
     "Translation": "THE DOORS OF FIRST CASTLE WILL OPEN IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一城的门将在30秒内开放",
+      "TW": "第一城的門將在30秒內開放",
+      "US": "THE DOORS OF FIRST CASTLE WILL OPEN IN 30 SECONDS",
+      "JP": "最初の城の扉は30秒で開かれる。",
+      "KR": "첫 번째 성의 문은 30 초 안에 열릴 것입니다."
+    }
   },
   "AFK TELEPORT IN 10 SECONDS": {
     "Translation": "AFK TELEPORT IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 10 秒后启动！",
+      "TW": "AFK 傳送將在 10 秒後啟動！",
+      "US": "AFK teleport in 10 seconds!",
+      "JP": "10秒後に AFK 転送が作動する！",
+      "KR": "10초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "THE DOORS WILL OPEN IN 25 SECONDS": {
     "Translation": "THE DOORS WILL OPEN IN 25 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在25秒内打开",
+      "TW": "門將在25秒內開啟",
+      "US": "THE DOORS WILL OPEN IN 25 SECONDS",
+      "JP": "ドアは25秒で開きます。",
+      "KR": "문은 25초 안에 열립니다."
+    }
   },
   "THE PLATFORM WILL LEAVE IN 30 SECONDS": {
     "Translation": "THE PLATFORM WILL LEAVE IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该平台将在30秒内运行",
+      "TW": "該平臺將在30秒內執行",
+      "US": "THE PLATFORM WILL LEAVE IN 30 SECONDS",
+      "JP": "プラットフォームは30秒で動く。",
+      "KR": "플랫폼은 30초 안에 지속될 예정입니다."
+    }
   },
   "AFK TELEPORT IN 15 SECONDS": {
     "Translation": "AFK TELEPORT IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 15 秒后启动！",
+      "TW": "AFK 傳送將在 15 秒後啟動！",
+      "US": "AFK teleport in 15 seconds!",
+      "JP": "15秒後に AFK 転送が作動する！",
+      "KR": "15초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "Bridge between the worlds": {
     "Translation": "Bridge between the worlds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "世界之间的桥梁",
+      "TW": "世界之間的橋樑",
+      "US": "Bridge between the worlds",
+      "JP": "世界の間の橋",
+      "KR": "세계들 사이의 다리"
+    }
   }
 }

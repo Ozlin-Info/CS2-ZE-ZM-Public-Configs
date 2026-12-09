@@ -1,249 +1,626 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "################": {
     "Translation": "################",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "################",
+      "TW": "################",
+      "US": "################",
+      "JP": "################",
+      "KR": "################"
+    }
   },
   "WELCOME TO STARK ESCAPE": {
     "Translation": "WELCOME TO STARK ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到大逃亡",
+      "TW": "歡迎來到大逃亡",
+      "US": "WELCOME TO STARK ESCAPE",
+      "JP": "明るい脱出へようこそ。",
+      "KR": "큰 탈출을 환영합니다."
+    }
   },
   "Map Creator Platin": {
     "Translation": "Map Creator Platin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 创作者 柏拉图",
+      "TW": "地圖 創作者 柏拉圖",
+      "US": "Map Creator Platin",
+      "JP": "マップ クリエイター プラチナ",
+      "KR": "지도 창조자 플라틴"
+    }
   },
   "Test Server :  Mapeadores  GFL": {
     "Translation": "Test Server :  Mapeadores  GFL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器:Mapeadores GFL",
+      "TW": "測試伺服器:Mapeadores GFL",
+      "US": "Test Server :  Mapeadores  GFL",
+      "JP": "テストサーバー:Mapeadores GFL",
+      "KR": "테스트 서버 : Mapeadores GFL"
+    }
   },
   "Catch the elevator before it leaves. RUN": {
     "Translation": "Catch the elevator before it leaves. RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拿起电梯之前,它离开。",
+      "TW": "拿起電梯之前,它離開。",
+      "US": "Catch the elevator before it leaves. RUN",
+      "JP": "エレベーターを捕まえ、出る前にエレベーターを捕まえる。",
+      "KR": "엘리베이터를 잡고 떠나기 전에.RUN"
+    }
   },
   "The elevator door is opening. It will close in 15 seconds!!!": {
     "Translation": "The elevator door is opening. It will close in 15 seconds!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门开了,在15秒内关闭!!!",
+      "TW": "電梯門開了,在15秒內關閉!!!",
+      "US": "The elevator door is opening. It will close in 15 seconds!!!",
+      "JP": "エレベーターのドアがオープンし、15秒で閉まります!!!",
+      "KR": "엘리베이터 문이 열리고 15초 안에 닫습니다!!!"
+    }
   },
   "It will close in 5 seconds!!!": {
     "Translation": "It will close in 5 seconds!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "It will close in 5 seconds!!!",
+      "JP": "5秒で終わります!!!",
+      "KR": "5초 안에 닫을 것 같아요!!"
+    }
   },
   "The elevator door is closing.": {
     "Translation": "The elevator door is closing.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门关闭了。",
+      "TW": "電梯門關閉了。",
+      "US": "The elevator door is closing.",
+      "JP": "エレベーターのドアが閉まっている。",
+      "KR": "엘리베이터 문이 닫혀 있습니다."
+    }
   },
   "The elevator door is opening.": {
     "Translation": "The elevator door is opening.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门已经打开了。",
+      "TW": "電梯門已經開啟了。",
+      "US": "The elevator door is opening.",
+      "JP": "エレベーターのドアが開いています。",
+      "KR": "엘리베이터 문이 열려 있습니다."
+    }
   },
   "Zombie tp 5 sec !": {
     "Translation": "Zombie tp 5 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "Run Run": {
     "Translation": "Run Run",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑！快跑！",
+      "TW": "跑！快跑！",
+      "US": "Run! Run!",
+      "JP": "走れ、走れ！",
+      "KR": "뛰어, 뛰어!"
+    }
   },
   "The door will open in 20 seconds.": {
     "Translation": "The door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "The door will open in 20 seconds.",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "The door will open in 5 seconds.": {
     "Translation": "The door will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "The door will open in 5 seconds.",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "Door opened GO BACK": {
     "Translation": "Door opened GO BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门打开回来",
+      "TW": "門開啟回來",
+      "US": "Door opened GO BACK",
+      "JP": "ドアが開いて戻ってくる",
+      "KR": "문을 열고 다시 가라"
+    }
   },
   "Zombie tp 10 sec. RUN": {
     "Translation": "Zombie tp 10 sec. RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie tp 10 sec. RUN",
+      "JP": "ゾンビ tp 10 sec. RUN",
+      "KR": ""
+    }
   },
   "Through the door.": {
     "Translation": "Through the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通过门。",
+      "TW": "透過門。",
+      "US": "Through the door.",
+      "JP": "ドアを通して。",
+      "KR": "문을 통해서"
+    }
   },
   "defend the left and right door.": {
     "Translation": "defend the left and right door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守左门和右门。",
+      "TW": "防守左門和右門。",
+      "US": "defend the left and right door.",
+      "JP": "左と右のドアを守る。",
+      "KR": "왼쪽과 오른쪽 문을 방어합니다."
+    }
   },
   "Door opened. GO GO": {
     "Translation": "Door opened. GO GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,走吧。",
+      "TW": "開門,走吧。",
+      "US": "Door opened. GO GO",
+      "JP": "ドアが開いて行こう",
+      "KR": "문이 열려있어 가라"
+    }
   },
   "Get in the elevator, it'll close in 15 seconds.": {
     "Translation": "Get in the elevator, it'll close in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达电梯,它将在15秒内关闭。",
+      "TW": "到達電梯,它將在15秒內關閉。",
+      "US": "Get in the elevator, it'll close in 15 seconds.",
+      "JP": "エレベーターに入ると、15秒で閉まります。",
+      "KR": "엘리베이터에 들어가면 15초 안에 닫습니다."
+    }
   },
   "Run, run, run. 5 seconds left.": {
     "Translation": "Run, run, run. 5 seconds left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑步,跑步,跑步5秒。",
+      "TW": "跑步,跑步,跑步5秒。",
+      "US": "Run, run, run. 5 seconds left.",
+      "JP": "走り、走り、走り、残り5秒。",
+      "KR": "달리기, 달리기, 달리기 5초 남았습니다."
+    }
   },
   "to the next floor.": {
     "Translation": "to the next floor.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到下层。",
+      "TW": "到下層。",
+      "US": "to the next floor.",
+      "JP": "次の階まで。",
+      "KR": "다음 층에 가서."
+    }
   },
   "Complete the parkour": {
     "Translation": "Complete the parkour",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "完成Parkur",
+      "TW": "完成Parkur",
+      "US": "Complete the parkour",
+      "JP": "パークアウトを完了",
+      "KR": "Parkour 완성"
+    }
   },
   "After 10 seconds, the zombie gates will open.": {
     "Translation": "After 10 seconds, the zombie gates will open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后,僵尸门将开放。",
+      "TW": "10秒後,殭屍門將開放。",
+      "US": "After 10 seconds, the zombie gates will open.",
+      "JP": "10秒後、ゾンビの扉が開きます。",
+      "KR": "10초 후, 좀비 문이 열립니다."
+    }
   },
   "Zombie door is opening": {
     "Translation": "Zombie door is opening",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸之门开放",
+      "TW": "殭屍之門開放",
+      "US": "Zombie door is opening",
+      "JP": "ゾンビの扉が開かれている。",
+      "KR": ""
+    }
   },
   "Finish the parkour quickly.": {
     "Translation": "Finish the parkour quickly.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快速完成停车。",
+      "TW": "快速完成停車。",
+      "US": "Finish the parkour quickly.",
+      "JP": "パルコールをすぐに完成させます。",
+      "KR": "빠르게 파크를 마무리하십시오."
+    }
   },
   "The easy way has been opened.": {
     "Translation": "The easy way has been opened.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "很容易的道路已经开放了。",
+      "TW": "很容易的道路已經開放了。",
+      "US": "The easy way has been opened.",
+      "JP": "簡単な道が開かれました。",
+      "KR": "쉬운 길이 열렸다."
+    }
   },
   "don't defend run run": {
     "Translation": "don't defend run run",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要防守跑步",
+      "TW": "不要防守跑步",
+      "US": "don't defend run run",
+      "JP": "走るのを守らないで",
+      "KR": "달리기를 방어하지 마라"
+    }
   },
   "20 seconds left until the zombie teleports. RUN": {
     "Translation": "20 seconds left until the zombie teleports. RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 seconds left until the zombie teleports. RUN",
+      "JP": "ゾンビのテレポートまで残る20秒。",
+      "KR": "좀비 텔레포트까지 20초 남았습니다."
+    }
   },
   "Zombie tp 20 sec !": {
     "Translation": "Zombie tp 20 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 20 秒后传送！",
+      "TW": "殭屍將在 20 秒後傳送！",
+      "US": "Zombies teleport in 20 seconds!",
+      "JP": "20秒後にゾンビが転送される！",
+      "KR": "20초 후 좀비가 순간이동합니다!"
+    }
   },
   "Zombie teleported": {
     "Translation": "Zombie teleported",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie teleported",
+      "JP": "ゾンビ テレポート",
+      "KR": ""
+    }
   },
   "The door will open in 20 seconds. Finish the maze.": {
     "Translation": "The door will open in 20 seconds. Finish the maze.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在20秒内打开,点击点击。",
+      "TW": "門在20秒內開啟,點選點選。",
+      "US": "The door will open in 20 seconds. Finish the maze.",
+      "JP": "ドアは20秒で開きますので、閉じます。",
+      "KR": "문이 열리면 20초 안에 문을 열고 마무리합니다."
+    }
   },
   "Door open, RUN RUN": {
     "Translation": "Door open, RUN RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,走路",
+      "TW": "開門,走路",
+      "US": "Door open, RUN RUN",
+      "JP": "ドア開け、走る。",
+      "KR": "문이 열려 있고, 달리기"
+    }
   },
   "Zombie tp 10 sec ! RUN": {
     "Translation": "Zombie tp 10 sec ! RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie tp 10 sec ! RUN",
+      "JP": "ゾンビ トップ 10 秒! RUN",
+      "KR": "좀비 tp 10 초!"
+    }
   },
   "The barrier will break in 15 seconds.": {
     "Translation": "The barrier will break in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在15秒内打破。",
+      "TW": "障礙將在15秒內打破。",
+      "US": "The barrier will break in 15 seconds.",
+      "JP": "障壁は15秒で壊れる。",
+      "KR": "장벽은 15초 안에 깨질 것이다."
+    }
   },
   "Run": {
     "Translation": "Run",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "Run",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "DONT DEFEND, RUN RUN RUN": {
     "Translation": "DONT DEFEND, RUN RUN RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无防御,跑步",
+      "TW": "無防禦,跑步",
+      "US": "DONT DEFEND, RUN RUN RUN",
+      "JP": "無防備、走り回る",
+      "KR": "도전하지 말고, 도전하지 말고"
+    }
   },
   "zombie tp 10 sec, RUN RUN": {
     "Translation": "zombie tp 10 sec, RUN RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombie tp 10 sec, RUN RUN",
+      "JP": "ゾンビ tp 10 sec, RUN RUN",
+      "KR": "좀비 tp 10 sec, RUN RUN"
+    }
   },
   "DONT DEFEND! RUN RUN": {
     "Translation": "DONT DEFEND! RUN RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要走路!走路!",
+      "TW": "不要走路!走路!",
+      "US": "DONT DEFEND! RUN RUN",
+      "JP": "走らない! 走らない! 走らない!",
+      "KR": "도전하지 마세요! 링크"
+    }
   },
   "The zombie barrier will break after 5 seconds.": {
     "Translation": "The zombie barrier will break after 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸障碍将在5秒内破裂。",
+      "TW": "殭屍障礙將在5秒內破裂。",
+      "US": "The zombie barrier will break after 5 seconds.",
+      "JP": "ゾンビの障壁は5秒後に壊れる。",
+      "KR": "좀비 장벽은 5초 후에 깨질 것이다."
+    }
   },
   "ZOMBIE DOOR OPENED !": {
     "Translation": "ZOMBIE DOOR OPENED !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE DOOR OPENED !",
+      "JP": "ゾンビのドアがオープン!",
+      "KR": ""
+    }
   },
   "Go to the exit door, zombies will come soon.": {
     "Translation": "Go to the exit door, zombies will come soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到出口门,僵尸很快就会到来。",
+      "TW": "走到出口門,殭屍很快就會到來。",
+      "US": "Go to the exit door, zombies will come soon.",
+      "JP": "",
+      "KR": "출구 문으로 가면 좀비가 곧 오게 될 것입니다."
+    }
   },
   "Zombie tp 5 sec ! RUN": {
     "Translation": "Zombie tp 5 sec ! RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie tp 5 sec ! RUN",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Get in the elevator, it'll close in 10 seconds.": {
     "Translation": "Get in the elevator, it'll close in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达电梯,它将在10秒内关闭。",
+      "TW": "到達電梯,它將在10秒內關閉。",
+      "US": "Get in the elevator, it'll close in 10 seconds.",
+      "JP": "エレベーターに入ると、10秒で閉まります。",
+      "KR": "엘리베이터에 들어가면 10초 안에 닫습니다."
+    }
   },
   "Run Run, The elevator will close in 10 seconds.": {
     "Translation": "Run Run, The elevator will close in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑步,电梯将在10秒内关闭。",
+      "TW": "跑步,電梯將在10秒內關閉。",
+      "US": "Run Run, The elevator will close in 10 seconds.",
+      "JP": "エレベーターは10秒で閉まります。",
+      "KR": ""
+    }
   },
   "Zombie doors will open in 20 seconds.": {
     "Translation": "Zombie doors will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸之门将在20秒内打开。",
+      "TW": "殭屍之門將在20秒內開啟。",
+      "US": "Zombie doors will open in 20 seconds.",
+      "JP": "ゾンビのドアは20秒で開きます。",
+      "KR": "좀비 문은 20초 안에 열립니다."
+    }
   },
   "Zombie teleport !": {
     "Translation": "Zombie teleport !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie teleport !",
+      "JP": "ゾンビテレポート!",
+      "KR": "좀비 텔레포트"
+    }
   },
   "Zombie doors open": {
     "Translation": "Zombie doors open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie doors open",
+      "JP": "ゾンビのドアがオープン",
+      "KR": ""
+    }
   },
   "Test Server :  Mapeadores | GFL": {
     "Translation": "Test Server :  Mapeadores | GFL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器:Mapeadores 和 GFL",
+      "TW": "測試伺服器:Mapeadores 和 GFL",
+      "US": "Test Server :  Mapeadores | GFL",
+      "JP": "テストサーバー : Mapeadores ワイン GFL",
+      "KR": ""
+    }
   }
 }

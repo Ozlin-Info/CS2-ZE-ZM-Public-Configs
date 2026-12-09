@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Mapper Enidnu": {
     "Translation": "Mapper Enidnu",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 Enidnu",
+      "TW": "地圖 Enidnu",
+      "US": "Mapper Enidnu",
+      "JP": "マッピングエニドン",
+      "KR": "카테고리 Enidnu"
+    }
   },
   "Special Thanks:X1a0Fu/健忘症晚期/lopb/Koen/Tenshi/清醒梦": {
     "Translation": "Special Thanks:X1a0Fu/健忘症晚期/lopb/Koen/Tenshi/清醒梦",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Special Thanks:X1a0Fu/健忘症晚期/lopb/Koen/Tenshi/清醒梦",
+      "TW": "Special Thanks:X1a0Fu/健忘症晚期/lopb/Koen/Tenshi/清醒夢",
+      "US": "Special Thanks: X1a0Fu/Late Lump/lopb/Koen/Tenshi/Wake Up",
+      "JP": "Special Thanks: X1a0Fu/ 遅いうつ病/lopb/Koen/Tenshi/ 目覚めの夢",
+      "KR": "Special Thanks: X1a0Fu/ 늦은 잊혀지기/lopb/Koen/Tenshi/ 깨어있는 꿈"
+    }
   },
   "Port by 花澪墨音": {
     "Translation": "Port by 花澪墨音",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：花澪墨音",
+      "TW": "移植者：花澪墨音",
+      "US": "Port by 花澪墨音",
+      "JP": "移植：花澪墨音",
+      "KR": "포팅: 花澪墨音"
+    }
   },
   "Sponsor:千音星璃": {
     "Translation": "Sponsor:千音星璃",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Sponsor:千音星璃",
+      "TW": "Sponsor:千音星璃",
+      "US": "Sponsor: Thousand Star Glass",
+      "JP": "スポンサー:千音星ガラス",
+      "KR": "스폰서 : 천명 별자리"
+    }
   },
   "????:wake up....": {
     "Translation": "????:wake up....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "问:醒来......",
+      "TW": "問:醒來......",
+      "US": "????:wake up....",
+      "JP": "・・・目覚める・・・。",
+      "KR": "# : 일어나기 ..."
+    }
   },
   "????:Do you remember your name?": {
     "Translation": "????:Do you remember your name?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "问:你还记得你的名字吗?",
+      "TW": "問:你還記得你的名字嗎?",
+      "US": "????:Do you remember your name?",
+      "JP": "■「君の名前は覚えていますか?」",
+      "KR": "# : 당신은 당신의 이름을 기억합니까?"
+    }
   },
   "????:Don't remember? It's ok, my name is Kiki": {
     "Translation": "????:Don't remember? It's ok, my name is Kiki",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吗?好吗?我的名字叫Kiki。",
+      "TW": "好嗎?好嗎?我的名字叫Kiki。",
+      "US": "????:Don't remember? It's ok, my name is Kiki",
+      "JP": "「いやいやいやいやいやいやいやいやいやいやいやいやいやいやいやいやいやいやいやいやいやいや。",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   },
   "Kiki:I was sent here to be your guide.": {
     "Translation": "Kiki:I was sent here to be your guide.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kiki:我被派到这里成为你的指南。",
+      "TW": "Kiki:我被派到這裡成為你的指南。",
+      "US": "Kiki:I was sent here to be your guide.",
+      "JP": "Kiki:私はあなたのガイドになるためにここに送られました。",
+      "KR": "Kiki : 나는 당신의 가이드가 되기 위해 여기에 보내졌습니다."
+    }
   },
   "Kiki:It's a high-tech facility and we're right at the entrance": {
     "Translation": "Kiki:It's a high-tech facility and we're right at the entrance",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kiki:这是一个高科技设施,我们正好在入口",
+      "TW": "Kiki:這是一個高科技設施,我們正好在入口",
+      "US": "Kiki:It's a high-tech facility and we're right at the entrance",
+      "JP": "Kiki:これはハイテク施設であり、入り口に正しい。",
+      "KR": "Kiki:이것은 고급 기술 시설이며 우리는 입구에 바로 있습니다."
+    }
   },
   "Kiki:An unknown accident happened here": {
     "Translation": "Kiki:An unknown accident happened here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kiki:一个未知的意外发生在这里",
+      "TW": "Kiki:一個未知的意外發生在這裡",
+      "US": "Kiki:An unknown accident happened here",
+      "JP": "タグ : 未知の事故が発生",
+      "KR": "Kiki : 여기서 알려지지 않은 사고가 발생했습니다."
+    }
   },
   "Kiki:That's why no one came out to meet us": {
     "Translation": "Kiki:That's why no one came out to meet us",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kiki:这就是为什么没有人出去见我们",
+      "TW": "Kiki:這就是為什麼沒有人出去見我們",
+      "US": "Kiki:That's why no one came out to meet us",
+      "JP": "Kiki:だから誰も私たちに会うために外に出なかった。",
+      "KR": "Kiki : 그래서 아무도 우리를 만나러 나가지 않았습니다."
+    }
   },
   "Kiki:That's why you're here, your mission is to investigate what's going on here": {
     "Translation": "Kiki:That's why you're here, your mission is to investigate what's going on here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kiki:这就是为什么你在这里,你的任务是调查这里发生的事情。",
+      "TW": "Kiki:這就是為什麼你在這裡,你的任務是調查這裡發生的事情。",
+      "US": "Kiki:That's why you're here, your mission is to investigate what's going on here",
+      "JP": "キキ:あなたがここにいる理由、あなたの使命は、ここで何が起こっているかを調べることです。",
+      "KR": "Kiki:그래서 당신은 여기에있다, 당신의 임무는 여기에 무슨 일이 일어나고 있는지 조사하는 것입니다."
+    }
   },
   "Kiki:Have you heard? 108 years ago, a search party found the last plant on a polluted planet": {
     "Translation": "Kiki:Have you heard? 108 years ago, a search party found the last plant on a polluted planet",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基基:你听说过吗?108年前,一方搜索发现污染的地球上最后一个植物。",
+      "TW": "基基:你聽說過嗎?108年前,一方搜尋發現汙染的地球上最後一個植物。",
+      "US": "Kiki:Have you heard? 108 years ago, a search party found the last plant on a polluted planet",
+      "JP": "108年前、捜索団が汚染された惑星で最後の植物を見つけた。",
+      "KR": "Kiki : 당신은 들었습니까? 108 년 전, 검색 파티는 오염 된 행성에서 마지막 식물을 발견했습니다."
+    }
   },
   "15": {
     "Translation": "15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   "Kiki:And this facility was built to protect and study that plant": {
     "Translation": "Kiki:And this facility was built to protect and study that plant",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基基:而且这个设施是为了保护和研究这个工厂而建造的。",
+      "TW": "基基:而且這個設施是為了保護和研究這個工廠而建造的。",
+      "US": "Kiki:And this facility was built to protect and study that plant",
+      "JP": "Kiki:そしてこの施設は、その施設を保護し、研究するために建てられた。",
+      "KR": "Kiki : 그리고 이 시설은 그 식물을 보호하고 연구하기 위해 건설되었습니다."
+    }
   },
   "Kiki:Although the planet has stabilized now, it is still a very important building": {
     "Translation": "Kiki:Although the planet has stabilized now, it is still a very important building",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基基:虽然地球已经稳定了,但它仍然是一个非常重要的建筑。",
+      "TW": "基基:雖然地球已經穩定了,但它仍然是一個非常重要的建築。",
+      "US": "Kiki:Although the planet has stabilized now, it is still a very important building",
+      "JP": "キキ:惑星が安定しているにもかかわらず、それはまだ非常に重要な建物です。",
+      "KR": "Kiki : 지구가 지금 안정되었지만 여전히 매우 중요한 건물입니다."
+    }
   },
   "Kiki:Looks like we have to jump up and touch 8 energy balls to open the door": {
     "Translation": "Kiki:Looks like we have to jump up and touch 8 energy balls to open the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kiki:看起来像我们必须跳起来,触摸8个能量球来打开门",
+      "TW": "Kiki:看起來像我們必須跳起來,觸控8個能量球來開啟門",
+      "US": "Kiki:Looks like we have to jump up and touch 8 energy balls to open the door",
+      "JP": "キキ:ドアを開けるために、8つのエネルギーボールに飛び降りて触れる必要があるように見える。",
+      "KR": "Kiki : 문을 열기 위해 8 개의 에너지 공을 점프하고 만져야하는 것처럼 보입니다."
+    }
   },
   "Kiki:No, the facility's security system is activated, which means we are considered the enemy": {
     "Translation": "Kiki:No, the facility's security system is activated, which means we are considered the enemy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kiki:不,设施的安全系统已启动,这意味着我们被认为是敌人。",
+      "TW": "Kiki:不,設施的安全系統已啟動,這意味著我們被認為是敵人。",
+      "US": "Kiki:No, the facility's security system is activated, which means we are considered the enemy",
+      "JP": "Kiki:いや、施設のセキュリティシステムが有効になっている、つまり我々は敵とみなされている。",
+      "KR": "Kiki : 아니, 시설의 보안 시스템이 활성화되어 있으므로 우리는 적으로 간주됩니다."
+    }
   },
   "Kiki:There is no way, we have to break the security system": {
     "Translation": "Kiki:There is no way, we have to break the security system",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基基:没有办法,我们必须打破安全体系",
+      "TW": "基基:沒有辦法,我們必須打破安全體系",
+      "US": "Kiki:There is no way, we have to break the security system",
+      "JP": "キキ:解決策はない、我々はセキュリティシステムを破る必要がある",
+      "KR": "Kiki : 방법이 없습니다, 우리는 보안 시스템을 파괴해야합니다"
+    }
   }
 }

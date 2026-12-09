@@ -1,479 +1,1224 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "(电流声)": {
     "Translation": "(Static noise)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(电流声)",
+      "TW": "(電流聲)",
+      "US": "(Static noise)",
+      "JP": "(電流音)",
+      "KR": "(전기 흐름 소리)"
+    }
   },
   "(声音突然被打断，随后又继续)": {
     "Translation": "(Sound suddenly cuts off, then resumes)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(声音突然被打断，随后又继续)",
+      "TW": "(聲音突然被打斷，隨後又繼續)",
+      "US": "(Sound suddenly cuts off, then resumes)",
+      "JP": "(音が突然中断され、その後再び続く)",
+      "KR": "(음성은 갑자기 중단되었고, 그 다음에 계속되었습니다.)"
+    }
   },
   "(收音机声渐渐消失，留下一片死寂)": {
     "Translation": "(Radio static fades into dead silence)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(收音机声渐渐消失，留下一片死寂)",
+      "TW": "(收音機聲漸漸消失，留下一片死寂)",
+      "US": "(Radio static fades into dead silence)",
+      "JP": "(ラジオの音が消えて、一瞬の沈黙を残す)",
+      "KR": "라디오 소리가 끊임없이 사라지고, 침묵의 한 조각이 남아 있습니다."
+    }
   },
   "(收音机静静地嘶嘶作响，偶尔伴随着嘈杂的干扰声)": {
     "Translation": "(Radio hisses quietly with occasional interference)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(收音机静静地嘶嘶作响，偶尔伴随着嘈杂的干扰声)",
+      "TW": "(收音機靜靜地嘶嘶作響，偶爾伴隨著嘈雜的干擾聲)",
+      "US": "(Radio hisses quietly with occasional interference)",
+      "JP": "(ラジオは静かに鳴り響き、時々混乱の音が伴う)",
+      "KR": "(라디오는 조용히 울리고, 때때로 혼란스러운 소리와 함께)"
+    }
   },
   "...": {
     "Translation": "...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...",
+      "TW": "...",
+      "US": "...",
+      "JP": "...",
+      "KR": "..."
+    }
   },
   "……紧急新闻……断断续续的报告显示，多个区域爆发了不明病毒……人们变得极度暴力，感觉不到痛苦……请立即撤离，不要与任何人接触……记住，保持冷静，寻找安全的庇护所……": {
     "Translation": "...Emergency broadcast... Intermittent reports indicate unknown virus outbreaks in multiple zones... Victims exhibit extreme violence and pain insensitivity... Evacuate immediately, avoid all contact... Remain calm and seek secure shelter...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "……紧急新闻……断断续续的报告显示，多个区域爆发了不明病毒……人们变得极度暴力，感觉不到痛苦……请立即撤离，不要与任何人接触……记住，保持冷静，寻找安全的庇护所……",
+      "TW": "……緊急新聞……斷斷續續的報告顯示，多個區域爆發了不明病毒……人們變得極度暴力，感覺不到痛苦……請立即撤離，不要與任何人接觸……記住，保持冷靜，尋找安全的庇護所……",
+      "US": "...Emergency broadcast... Intermittent reports indicate unknown virus outbreaks in multiple zones... Victims exhibit extreme violence and pain insensitivity... Evacuate immediately, avoid all contact... Remain calm and seek secure shelter...",
+      "JP": "...緊急ニュース... 断絶の継続的な報告は、多くの地域で未知のウイルスが爆発したことを示しています... 人々は極めて暴力になり、痛みを感じない... すぐに逃げて、誰かと接触しないでください... 覚えておいて、静かにいて、安全な避難所を探して...",
+      "KR": "... 긴급 뉴스 ... 끊임없는 연속 보고서에 따르면 여러 지역에서 알려지지 않은 바이러스가 폭발했습니다 ... 사람들은 극도로 폭력적이었고 고통을 느끼지 못했습니다 ... 즉시 탈출하십시오, 아무에게도 접촉하지 마십시오 ... 기억하고, 침착하고, 안전한 피난처를 찾으십시오 ..."
+    }
   },
   "……这是一个前所未有的危机……政府已经启动紧急状态……所有居民请保持警惕，关闭窗户和门，尽量储存食物和水……我们会继续为您更新信息，切勿外出……": {
     "Translation": "...Unprecedented crisis... Government has declared emergency... All civilians remain vigilant, secure windows/doors, stockpile supplies... Updates will follow. Do NOT go outside...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "……这是一个前所未有的危机……政府已经启动紧急状态……所有居民请保持警惕，关闭窗户和门，尽量储存食物和水……我们会继续为您更新信息，切勿外出……",
+      "TW": "……這是一個前所未有的危機……政府已經啟動緊急狀態……所有居民請保持警惕，關閉窗戶和門，儘量儲存食物和水……我們會繼續為您更新資訊，切勿外出……",
+      "US": "...Unprecedented crisis... Government has declared emergency... All civilians remain vigilant, secure windows/doors, stockpile supplies... Updates will follow. Do NOT go outside...",
+      "JP": "「これは前例のない危機だ...政府は緊急事態を開始した...すべての住民は警戒し、窓やドアを閉め、食料や水をできるだけ保管しよう...私たちはあなたのために情報を更新し続け、外に出ないでください。",
+      "KR": "...이것은 전례없는 위기 ... 정부는 긴급 상태를 시작했습니다 ... 모든 주민들은 조심하고, 창문과 문을 닫고, 음식과 물을 최대한 저장하십시오 ... 우리는 계속해서 당신을 위해 정보를 업데이트하고, 밖으로 나가지 마십시오 ..."
+    }
   },
   "一定是通讯器经过辐射区的时候损坏了": {
     "Translation": "Comms must've fried when we passed the radiation zone",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一定是通讯器经过辐射区的时候损坏了",
+      "TW": "一定是通訊器經過輻射區的時候損壞了",
+      "US": "Comms must've fried when we passed the radiation zone",
+      "JP": "通信器が放射線圏を通過したときに損傷する。",
+      "KR": "통신기는 방사선 영역을 통과할 때 손상되었을 것입니다."
+    }
   },
   "不能让其他小队再次进入这个鬼地方": {
     "Translation": "No more teams should enter this hellhole",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不能让其他小队再次进入这个鬼地方",
+      "TW": "不能讓其他小隊再次進入這個鬼地方",
+      "US": "No more teams should enter this hellhole",
+      "JP": "他のチームが再びこの幽霊の場所に入ることはできません。",
+      "KR": "다른 팀들이 다시 이 괴물의 장소에 들어갈 수는 없습니다."
+    }
   },
   "他们快来了": {
     "Translation": "They're coming",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他们快来了",
+      "TW": "他們快來了",
+      "US": "They're coming",
+      "JP": "彼らはすぐに来る。",
+      "KR": "그들은 곧 올 것이다."
+    }
   },
   "但愿我们可以从那里找到一线生机": {
     "Translation": "Maybe we can find hope there",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但愿我们可以从那里找到一线生机",
+      "TW": "但願我們可以從那裡找到一線生機",
+      "US": "Maybe we can find hope there",
+      "JP": "そこから一線のチャンスを見つけることができる。",
+      "KR": "그곳에서 우리는 생명의 한 줄을 찾을 수 있기를 바랍니다."
+    }
   },
   "但我们现在身处与基地下方的下水道区域": {
     "Translation": "But we're now in the sewers beneath the base",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但我们现在身处与基地下方的下水道区域",
+      "TW": "但我們現在身處與基地下方的下水道區域",
+      "US": "But we're now in the sewers beneath the base",
+      "JP": "しかし、我々は現在、基地の下の水道地域にいる。",
+      "KR": "그러나 우리는 지금 기지 아래의 물 흐름 지역에 있습니다."
+    }
   },
   "但是...": {
     "Translation": "But...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但是...",
+      "TW": "但是...",
+      "US": "But...",
+      "JP": "しかし...",
+      "KR": "하지만..."
+    }
   },
   "先想办法出去再说": {
     "Translation": "Focus on getting out first",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "先想办法出去再说",
+      "TW": "先想辦法出去再說",
+      "US": "Focus on getting out first",
+      "JP": "まずは外に出て、次に言う。",
+      "KR": "먼저 밖으로 나가서 다시 말해 보자."
+    }
   },
   "准备上去吧...": {
     "Translation": "Let's head up...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备上去吧...",
+      "TW": "準備上去吧...",
+      "US": "Let's head up...",
+      "JP": "準備して上...",
+      "KR": "위로 올라갈 준비가 되어 있어..."
+    }
   },
   "前面的辐射物泄露了": {
     "Translation": "Radiation leak ahead",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前面的辐射物泄露了",
+      "TW": "前面的輻射物洩露了",
+      "US": "Radiation leak ahead",
+      "JP": "前の放射線が流れ出した。",
+      "KR": "전면의 방사선이 밝혀졌다."
+    }
   },
   "前面的门打不开": {
     "Translation": "Door ahead won't open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前面的门打不开",
+      "TW": "前面的門打不開",
+      "US": "Door ahead won't open",
+      "JP": "前のドアは開けません。",
+      "KR": "앞 문은 열리지 않는다."
+    }
   },
   "只能把地板干开了": {
     "Translation": "Have to break through the floor",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只能把地板干开了",
+      "TW": "只能把地板幹開了",
+      "US": "Have to break through the floor",
+      "JP": "地面だけを掃除する。",
+      "KR": "그냥 바닥을 꺼내야 한다."
+    }
   },
   "地图上显示这里就是要潜入的地方": {
     "Translation": "Map shows this is our infiltration point",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图上显示这里就是要潜入的地方",
+      "TW": "地圖上顯示這裡就是要潛入的地方",
+      "US": "Map shows this is our infiltration point",
+      "JP": "地図では、ここが潜り込む場所を示しています。",
+      "KR": "지도에서 볼 수 있는 곳이 바로 이곳이다."
+    }
   },
   "地图显示这边好像有一个通向中心区的破旧电梯": {
     "Translation": "Map shows a rundown elevator to central zone here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图显示这边好像有一个通向中心区的破旧电梯",
+      "TW": "地圖顯示這邊好像有一個通向中心區的破舊電梯",
+      "US": "Map shows a rundown elevator to central zone here",
+      "JP": "地図では、この側には、中心部に向かう破壊されたエレベーターがあるように見える。",
+      "KR": "지도에서는 이 쪽에 중앙 구역으로 가는 붕괴된 엘리베이터가 있는 것처럼 보입니다."
+    }
   },
   "地板有一块是松的": {
     "Translation": "There's a loose floor panel",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地板有一块是松的",
+      "TW": "地板有一塊是松的",
+      "US": "There's a loose floor panel",
+      "JP": "地面の一部は平ら。",
+      "KR": "바닥은 한 부분이 깔끔하다."
+    }
   },
   "外面雨太大了，能见度过低": {
     "Translation": "Rain's too heavy outside, visibility zero",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外面雨太大了，能见度过低",
+      "TW": "外面雨太大了，能見度過低",
+      "US": "Rain's too heavy outside, visibility zero",
+      "JP": "外は雨すぎて、見ることが低すぎる。",
+      "KR": "밖에서 비가 너무 많이 내리니 너무 낮게 볼 수 있어요."
+    }
   },
   "得想个办法快点打开这栅栏": {
     "Translation": "Need to open this gate fast",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "得想个办法快点打开这栅栏",
+      "TW": "得想個辦法快點開啟這柵欄",
+      "US": "Need to open this gate fast",
+      "JP": "早速この壁を開く方法を考える。",
+      "KR": "이 벽돌을 빨리 열 수 있는 방법을 찾아보세요."
+    }
   },
   "得想办法扑灭火焰": {
     "Translation": "Need to put out these flames",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "得想办法扑灭火焰",
+      "TW": "得想辦法撲滅火焰",
+      "US": "Need to put out these flames",
+      "JP": "火を消す方法を考える。",
+      "KR": "불을 끄는 방법을 찾아야 한다."
+    }
   },
   "快去把门关上": {
     "Translation": "Close that door now!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快去把门关上",
+      "TW": "快去把門關上",
+      "US": "Close that door now!",
+      "JP": "すぐにドアを閉じる。",
+      "KR": "빨리 문을 닫으라."
+    }
   },
   "快进到房间里来": {
     "Translation": "Get in the room now!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快进到房间里来",
+      "TW": "快進到房間裡來",
+      "US": "Get in the room now!",
+      "JP": "すぐに部屋に入る。",
+      "KR": "빨리 방에 들어가라."
+    }
   },
   "感受到了吗": {
     "Translation": "Feel that?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感受到了吗",
+      "TW": "感受到了嗎",
+      "US": "Feel that?",
+      "JP": "感じた?",
+      "KR": "느꼈던 건가요?"
+    }
   },
   "我们得再快一点了": {
     "Translation": "We need to move faster",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们得再快一点了",
+      "TW": "我們得再快一點了",
+      "US": "We need to move faster",
+      "JP": "もう少し速くならなければならない。",
+      "KR": "우리는 조금 더 빨리해야 한다."
+    }
   },
   "我们得去打开电源": {
     "Translation": "We need to restore power",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们得去打开电源",
+      "TW": "我們得去開啟電源",
+      "US": "We need to restore power",
+      "JP": "電源を開けなければならない。",
+      "KR": "우리는 전원을 열어야 한다."
+    }
   },
   "我们得快点赶过去": {
     "Translation": "We need to get there fast",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们得快点赶过去",
+      "TW": "我們得快點趕過去",
+      "US": "We need to get there fast",
+      "JP": "急いで進むべきだ。",
+      "KR": "우리는 빨리 지나가야 한다."
+    }
   },
   "我们没有退路了...": {
     "Translation": "No way back now...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们没有退路了...",
+      "TW": "我們沒有退路了...",
+      "US": "No way back now...",
+      "JP": "退路はなかった・・・",
+      "KR": "우리는 뒤로 나갈 길이 없었다..."
+    }
   },
   "我可不想游过去": {
     "Translation": "I'm not swimming through that",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我可不想游过去",
+      "TW": "我可不想游過去",
+      "US": "I'm not swimming through that",
+      "JP": "泳ぎたくない。",
+      "KR": "나는 흐르고 싶지 않다."
+    }
   },
   "找到灭火器了": {
     "Translation": "Found a fire extinguisher",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到灭火器了",
+      "TW": "找到滅火器了",
+      "US": "Found a fire extinguisher",
+      "JP": "消防機が見つかりました。",
+      "KR": "불타는 장치를 찾았습니다."
+    }
   },
   "无论如何，先到里面去吧": {
     "Translation": "Just get inside first",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无论如何，先到里面去吧",
+      "TW": "無論如何，先到裡面去吧",
+      "US": "Just get inside first",
+      "JP": "いずれにせよ、まず入りましょう。",
+      "KR": "어쨌든 먼저 들어가라."
+    }
   },
   "然后通过列车前往最近的巨型风扇口": {
     "Translation": "Then take the train to nearest vent shaft",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "然后通过列车前往最近的巨型风扇口",
+      "TW": "然後透過列車前往最近的巨型風扇口",
+      "US": "Then take the train to nearest vent shaft",
+      "JP": "列車で近くの巨大なファンゲートへ。",
+      "KR": "그리고 기차를 통해 가장 가까운 거대한 팬 문으로 이동합니다."
+    }
   },
   "看来上天还不想让我们死在这里": {
     "Translation": "Looks like fate's not done with us yet",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来上天还不想让我们死在这里",
+      "TW": "看來上天還不想讓我們死在這裡",
+      "US": "Looks like fate's not done with us yet",
+      "JP": "神様は、私たちがここで死ぬことを望んでいないように思います。",
+      "KR": "하늘은 우리를 죽이려고 하지 않는다."
+    }
   },
   "看来得绕路了": {
     "Translation": "Need to find detour",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来得绕路了",
+      "TW": "看來得繞路了",
+      "US": "Need to find detour",
+      "JP": "道を回っているように見える。",
+      "KR": "길을 둘러싸고 있는 것 같아요."
+    }
   },
   "看来此路不通": {
     "Translation": "Dead end here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来此路不通",
+      "TW": "看來此路不通",
+      "US": "Dead end here",
+      "JP": "この道は無理だと思う。",
+      "KR": "이 길은 잘 안 보인다."
+    }
   },
   "终于可以离开这里了": {
     "Translation": "Finally getting out of here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终于可以离开这里了",
+      "TW": "終於可以離開這裡了",
+      "US": "Finally getting out of here",
+      "JP": "ようやくここを離れることができる。",
+      "KR": "마침내 이곳을 떠날 수 있다."
+    }
   },
   "至少我们得活着把消息带出去": {
     "Translation": "At least we'll live to report this",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "至少我们得活着把消息带出去",
+      "TW": "至少我們得活著把訊息帶出去",
+      "US": "At least we'll live to report this",
+      "JP": "少なくとも私たちは、ニュースを生きて持ち出す必要があります。",
+      "KR": "적어도 우리는 살아서 소식을 전달해야합니다."
+    }
   },
   "这扇门锁得太死了，让我把它推开": {
     "Translation": "Door's jammed shut - let me force it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这扇门锁得太死了，让我把它推开",
+      "TW": "這扇門鎖得太死了，讓我把它推開",
+      "US": "Door's jammed shut - let me force it",
+      "JP": "ドアが閉まって、あのドアを押す。",
+      "KR": "문이 너무 닫혀서 열어주도록 하겠습니다."
+    }
   },
   "这是...?": {
     "Translation": "This is...?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是...?",
+      "TW": "這是...?",
+      "US": "This is...?",
+      "JP": "これは...?",
+      "KR": "이것은...?"
+    }
   },
   "这电梯门卡得太死了": {
     "Translation": "Elevator doors are stuck tight",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这电梯门卡得太死了",
+      "TW": "這電梯門卡得太死了",
+      "US": "Elevator doors are stuck tight",
+      "JP": "エレベーターは死んでしまいました。",
+      "KR": "이 엘리베이터는 너무 죽었다."
+    }
   },
   "这边已经被全面封锁了": {
     "Translation": "Area's completely locked down",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这边已经被全面封锁了",
+      "TW": "這邊已經被全面封鎖了",
+      "US": "Area's completely locked down",
+      "JP": "この側は完全に封鎖されている。",
+      "KR": "이 부분은 완전히 차단되었습니다."
+    }
   },
   "这里已经没有人了": {
     "Translation": "No one left here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里已经没有人了",
+      "TW": "這裡已經沒有人了",
+      "US": "No one left here",
+      "JP": "ここにはもう誰もいない。",
+      "KR": "여기서 더 이상 아무도 없다."
+    }
   },
   "长官我们已经到达了中心区外部": {
     "Translation": "Sir we've reached central zone perimeter",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官我们已经到达了中心区外部",
+      "TW": "長官我們已經到達了中心區外部",
+      "US": "Sir we've reached central zone perimeter",
+      "JP": "社長、我々は中心部の外に到着しました。",
+      "KR": "우리는 이미 중앙 지역 밖으로 도착했습니다."
+    }
   },
   "长官，情况已经确认，我们的目标是阿尔法地下基地的中心区。根据收音机的最新消息，那里是感染最严重的区域，传闻中已经有大量人员被围困": {
     "Translation": "Sir, confirmed - our target is Alpha Base central zone. Radio reports indicate worst infection rates there, rumors of mass containment",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官，情况已经确认，我们的目标是阿尔法地下基地的中心区。根据收音机的最新消息，那里是感染最严重的区域，传闻中已经有大量人员被围困",
+      "TW": "長官，情況已經確認，我們的目標是阿爾法地下基地的中心區。根據收音機的最新訊息，那裡是感染最嚴重的區域，傳聞中已經有大量人員被圍困",
+      "US": "Sir, confirmed - our target is Alpha Base central zone. Radio reports indicate worst infection rates there, rumors of mass containment",
+      "JP": "長官、状況は、私たちのターゲットはアルファ地下基地の中心部であることを確認しました. ラジオの最新ニュースによると、感染の最も深刻な地域は、噂ではすでに大量の人々が包囲されているという。",
+      "KR": "장관, 상황은 우리의 목표는 알파 지하 기지의 중앙 지역입니다 확인되었습니다. 라디오의 최신 소식에 따르면, 가장 심각한 감염 지역, 소문은 이미 많은 사람들이 포위 된 것으로 알려져있다"
+    }
   },
   "长官，我们暂时挡住了追击者": {
     "Translation": "Sir, hostiles temporarily held back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官，我们暂时挡住了追击者",
+      "TW": "長官，我們暫時擋住了追擊者",
+      "US": "Sir, hostiles temporarily held back",
+      "JP": "長官、私たちは一時的に追随者を止めました。",
+      "KR": "우리는 잠시 동안 추격자를 막았습니다."
+    }
   },
   "长官，我们马上到达辐射区，当前电梯速度异常缓慢，不知是否因为外部环境的影响。请问有最新指示吗?": {
     "Translation": "Sir approaching radiation zone, elevator abnormally slow - environmental interference? Any new orders?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官，我们马上到达辐射区，当前电梯速度异常缓慢，不知是否因为外部环境的影响。请问有最新指示吗?",
+      "TW": "長官，我們馬上到達輻射區，當前電梯速度異常緩慢，不知是否因為外部環境的影響。請問有最新指示嗎?",
+      "US": "Sir approaching radiation zone, elevator abnormally slow - environmental interference? Any new orders?",
+      "JP": "エレベーターの速度は非常に遅い、外部環境の影響が原因であるかどうかはわかりませんが、すぐに放射線に到着しました。",
+      "KR": "상사, 우리는 방사선 영역에 즉시 도착하고, 현재 엘리베이터 속도는 매우 느리며, 외부 환경의 영향으로 인해 알 수 없습니다."
+    }
   },
   "主电力系统已经重启": {
     "Translation": "Main power restored",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主电力系统已经重启",
+      "TW": "主電力系統已經重啟",
+      "US": "Main power restored",
+      "JP": "主電力システムが再起動",
+      "KR": "주요 전기 시스템이 다시 시작되었습니다."
+    }
   },
   "准备...": {
     "Translation": "Standby...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备...",
+      "TW": "準備...",
+      "US": "Standby...",
+      "JP": "準備...",
+      "KR": "준비하라..."
+    }
   },
   "备用电力系统已经打开了": {
     "Translation": "Backup power activated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "备用电力系统已经打开了",
+      "TW": "備用電力系統已經開啟了",
+      "US": "Backup power activated",
+      "JP": "電力システムがオープンしました。",
+      "KR": "전기 시스템이 열려 있습니다."
+    }
   },
   "大门还有10秒开启": {
     "Translation": "Gate opens in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门还有10秒开启",
+      "TW": "大門還有10秒開啟",
+      "US": "Gate opens in 10s",
+      "JP": "ドアは10秒もオープン。",
+      "KR": "문은 열려 10초 남았습니다."
+    }
   },
   "大门还有10秒打开": {
     "Translation": "Gate opens in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门还有10秒打开",
+      "TW": "大門還有10秒開啟",
+      "US": "Gate opens in 10s",
+      "JP": "ドアは10秒も開いています。",
+      "KR": "문은 열려 10초 남았습니다."
+    }
   },
   "大门还有20秒开启": {
     "Translation": "Gate opens in 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门还有20秒开启",
+      "TW": "大門還有20秒開啟",
+      "US": "Gate opens in 20s",
+      "JP": "ドアは20秒もオープン。",
+      "KR": "문은 20초 정도 열려 있다."
+    }
   },
   "大门还有20秒打开": {
     "Translation": "Gate opens in 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门还有20秒打开",
+      "TW": "大門還有20秒開啟",
+      "US": "Gate opens in 20s",
+      "JP": "ドアは20秒も開いています。",
+      "KR": "문은 20초 정도 열려있다."
+    }
   },
   "大门还有30秒开启": {
     "Translation": "Gate opens in 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门还有30秒开启",
+      "TW": "大門還有30秒開啟",
+      "US": "Gate opens in 30s",
+      "JP": "ドアは30秒もオープン。",
+      "KR": "문은 30초 정도 열려 있습니다."
+    }
   },
   "大门还有40秒开启": {
     "Translation": "Gate opens in 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门还有40秒开启",
+      "TW": "大門還有40秒開啟",
+      "US": "Gate opens in 40s",
+      "JP": "ドアは40秒も開きます。",
+      "KR": "문은 40초 정도 열려 있습니다."
+    }
   },
   "大门还有50秒开启": {
     "Translation": "Gate opens in 50s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门还有50秒开启",
+      "TW": "大門還有50秒開啟",
+      "US": "Gate opens in 50s",
+      "JP": "ドアは50秒もオープン。",
+      "KR": "문은 50초 정도 열려 있습니다."
+    }
   },
   "快走！！": {
     "Translation": "MOVE NOW!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快走！！",
+      "TW": "快走！！",
+      "US": "MOVE NOW!!",
+      "JP": "早く行け!!",
+      "KR": "빨리 가자!"
+    }
   },
   "总电源已经启动": {
     "Translation": "Main power online",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总电源已经启动",
+      "TW": "總電源已經啟動",
+      "US": "Main power online",
+      "JP": "総電源が始まりました。",
+      "KR": "전원 전체가 시작되었습니다."
+    }
   },
   "激光已关闭": {
     "Translation": "Lasers deactivated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光已关闭",
+      "TW": "鐳射已關閉",
+      "US": "Lasers deactivated",
+      "JP": "レーザーが閉じた。",
+      "KR": "레이저가 닫혀 있습니다."
+    }
   },
   "火焰熄灭了": {
     "Translation": "Fire extinguished",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火焰熄灭了",
+      "TW": "火焰熄滅了",
+      "US": "Fire extinguished",
+      "JP": "火は消えた。",
+      "KR": "불이 꺼졌다."
+    }
   },
   "电梯还有10秒开启": {
     "Translation": "Elevator in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯还有10秒开启",
+      "TW": "電梯還有10秒開啟",
+      "US": "Elevator in 10s",
+      "JP": "エレベーターは10秒も開いている。",
+      "KR": "엘리베이터는 10초만에 열려 있습니다."
+    }
   },
   "电梯还有40秒开启": {
     "Translation": "Elevator in 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯还有40秒开启",
+      "TW": "電梯還有40秒開啟",
+      "US": "Elevator in 40s",
+      "JP": "エレベーターは40秒で開けます。",
+      "KR": "엘리베이터는 40초만에 열려 있다."
+    }
   },
   "电源已开启": {
     "Translation": "Power activated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电源已开启",
+      "TW": "電源已開啟",
+      "US": "Power activated",
+      "JP": "電源が開いた。",
+      "KR": "전원이 열려있다."
+    }
   },
   "管道还有10秒破开": {
     "Translation": "Pipe breach in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管道还有10秒破开",
+      "TW": "管道還有10秒破開",
+      "US": "Pipe breach in 10s",
+      "JP": "パイプは10秒間切断。",
+      "KR": "파이프는 10초 정도 끊어졌다."
+    }
   },
   "管道还有20秒破开": {
     "Translation": "Pipe breach in 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管道还有20秒破开",
+      "TW": "管道還有20秒破開",
+      "US": "Pipe breach in 20s",
+      "JP": "パイプは20秒間切断。",
+      "KR": "파이프는 20초 정도 끊어졌다."
+    }
   },
   "蒸汽即将关闭": {
     "Translation": "Steam shutdown imminent",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "蒸汽即将关闭",
+      "TW": "蒸汽即將關閉",
+      "US": "Steam shutdown imminent",
+      "JP": "蒸気はすぐ閉まります。",
+      "KR": "증기는 곧 닫혀있다."
+    }
   },
   "还有10秒大门开启": {
     "Translation": "Gate opens in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有10秒大门开启",
+      "TW": "還有10秒大門開啟",
+      "US": "Gate opens in 10s",
+      "JP": "10秒でドアが開きます。",
+      "KR": "10초 더 문이 열렸다."
+    }
   },
   "还有10秒钟开门": {
     "Translation": "Opening in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有10秒钟开门",
+      "TW": "還有10秒鐘開門",
+      "US": "Opening in 10s",
+      "JP": "まだ10秒も開けます。",
+      "KR": "문을 열기 10초밖에 남지 않았다."
+    }
   },
   "还有20秒大门开启": {
     "Translation": "Gate opens in 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有20秒大门开启",
+      "TW": "還有20秒大門開啟",
+      "US": "Gate opens in 20s",
+      "JP": "ドアは20秒もオープン。",
+      "KR": "20초 더 문이 열려있다."
+    }
   },
   "还有30秒大门开启": {
     "Translation": "Gate opens in 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有30秒大门开启",
+      "TW": "還有30秒大門開啟",
+      "US": "Gate opens in 30s",
+      "JP": "30秒でドアが開きます。",
+      "KR": "30초 더 문이 열려있다."
+    }
   },
   "通风口功率已经提高到25%": {
     "Translation": "Vents at 25% capacity",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通风口功率已经提高到25%",
+      "TW": "通風口功率已經提高到25%",
+      "US": "Vents at 25% capacity",
+      "JP": "風力発電率が25%に上昇した。",
+      "KR": "환기 포트의 전력은 25 %로 증가했습니다."
+    }
   },
   "通风口功率已经提高到50%": {
     "Translation": "Vents at 50% capacity",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通风口功率已经提高到50%",
+      "TW": "通風口功率已經提高到50%",
+      "US": "Vents at 50% capacity",
+      "JP": "風力発電が50%に上昇した。",
+      "KR": "환기 전력은 50 %로 상승했습니다."
+    }
   },
   "通风口功率已经提高到75%": {
     "Translation": "Vents at 75% capacity",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通风口功率已经提高到75%",
+      "TW": "通風口功率已經提高到75%",
+      "US": "Vents at 75% capacity",
+      "JP": "風力発電率が75%に上昇した。",
+      "KR": "환기 포트의 전력은 75 %로 증가했습니다."
+    }
   },
   "通风口功率已经过载": {
     "Translation": "Ventilation overload",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通风口功率已经过载",
+      "TW": "通風口功率已經過載",
+      "US": "Ventilation overload",
+      "JP": "風力発電が過剰に",
+      "KR": "환기 전력은 이미 과장되었습니다."
+    }
   },
   "门还有10秒钟开启": {
     "Translation": "Door opens in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门还有10秒钟开启",
+      "TW": "門還有10秒鐘開啟",
+      "US": "Door opens in 10s",
+      "JP": "ドアは10秒で開きます。",
+      "KR": "문은 10초만에 열려있다."
+    }
   },
   "玖神: 我们会在外面接应你们": {
     "Translation": "Jiushen: We'll extract you outside",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神: 我们会在外面接应你们",
+      "TW": "玖神: 我們會在外面接應你們",
+      "US": "Jiushen: We'll extract you outside",
+      "JP": "神:外であなたを迎え入れる。",
+      "KR": "⁇ 하느님 : 우리는 밖에서 당신을 받아 들일 것입니다."
+    }
   },
   "玖神: 我们的另外一支小队已经在这片区域安装了炸弹": {
     "Translation": "Jiushen: Another team planted charges here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神: 我们的另外一支小队已经在这片区域安装了炸弹",
+      "TW": "玖神: 我們的另外一支小隊已經在這片區域安裝了炸彈",
+      "US": "Jiushen: Another team planted charges here",
+      "JP": "神:我々の他の小隊はすでにこの地域に爆弾を設置している。",
+      "KR": "⁇ 神: 우리의 또 다른 작은 팀은 이미이 지역에 폭탄을 설치했습니다."
+    }
   },
   "玖神: 终于联系上你们小队了": {
     "Translation": "Jiushen: Finally made contact",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神: 终于联系上你们小队了",
+      "TW": "玖神: 終於聯絡上你們小隊了",
+      "US": "Jiushen: Finally made contact",
+      "JP": "ようやくチームに接続しました。",
+      "KR": "마침내 당신의 작은 팀에 연락했다."
+    }
   },
   "玖神: 自从联系断了之后我就以为你们已经...": {
     "Translation": "Jiushen: After comms died I thought you were...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神: 自从联系断了之后我就以为你们已经...",
+      "TW": "玖神: 自從聯絡斷了之後我就以為你們已經...",
+      "US": "Jiushen: After comms died I thought you were...",
+      "JP": "結びつきが断ち切った後、あなたはすでに...",
+      "KR": "⁇ 신: 연결이 끊어졌을 때부터 나는 당신이 이미 ..."
+    }
   },
   "玖神: 那边有一条通道连接到外面的水道，我在地图上给你们标识出来了": {
     "Translation": "Jiushen: There's a sewer access point - marked on your map",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神: 那边有一条通道连接到外面的水道，我在地图上给你们标识出来了",
+      "TW": "玖神: 那邊有一條通道連線到外面的水道，我在地圖上給你們標識出來了",
+      "US": "Jiushen: There's a sewer access point - marked on your map",
+      "JP": "そこには、外の水道に接続する通路があり、私は地図上であなた方にそれを示した。",
+      "KR": "⁇ 神: 그 옆에는 밖의 물로 연결된 통로가 있었는데, 나는 지도에서 여러분을 표시했습니다."
+    }
   },
   "玖神:一切行动以自保为主。记住，这些人不再是普通人，随时可能变得极端暴力。命令是优先保护队员的生命安全，确保能够带回更多幸存者": {
     "Translation": "Jiushen:Priority is survival. Remember - they're not human anymore, extremely violent. Orders: protect the team, extract survivors",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神:一切行动以自保为主。记住，这些人不再是普通人，随时可能变得极端暴力。命令是优先保护队员的生命安全，确保能够带回更多幸存者",
+      "TW": "玖神:一切行動以自保為主。記住，這些人不再是普通人，隨時可能變得極端暴力。命令是優先保護隊員的生命安全，確保能夠帶回更多倖存者",
+      "US": "Jiushen:Priority is survival. Remember - they're not human anymore, extremely violent. Orders: protect the team, extract survivors",
+      "JP": "⁇ 神:すべての行動は自衛の主なものだ。これらの人々はもはや普通の人間でなく、いつでも極端な暴力になる可能性があることを覚えておいてください。命令は、乗組員の命の安全を守ることを優先し、より多くの生存者を取り戻すことができることを確実にします。",
+      "KR": "⁇ 神: 모든 행동은 자기 보안을 주도합니다.이 사람들은 더 이상 평범한 사람이 아니며 언제든지 극단적 인 폭력으로 변할 수 있음을 기억하십시오. 명령은 승무원의 생명의 안전을 보호하고 더 많은 생존자를 다시 가져올 수 있도록 우선 순위입니다."
+    }
   },
   "玖神:你们先沿着沿途标记的出口前进，确保对周围环境保持敏感。一旦确认出现敌人，合理分配任务，保护队员的安全，同时尽可能寻找幸存者。我们不能留下任何人": {
     "Translation": "Jiushen:Follow marked exit routes, stay alert. Engage hostiles strategically while searching for survivors. Leave no one behind",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神:你们先沿着沿途标记的出口前进，确保对周围环境保持敏感。一旦确认出现敌人，合理分配任务，保护队员的安全，同时尽可能寻找幸存者。我们不能留下任何人",
+      "TW": "玖神:你們先沿著沿途標記的出口前進，確保對周圍環境保持敏感。一旦確認出現敵人，合理分配任務，保護隊員的安全，同時儘可能尋找倖存者。我們不能留下任何人",
+      "US": "Jiushen:Follow marked exit routes, stay alert. Engage hostiles strategically while searching for survivors. Leave no one behind",
+      "JP": "⁇ 神: あなたがたは先に道沿いの標識の出口に沿って前進し、周囲の環境に対して敏感であることを確実にし、敵の存在を確認した後、合理的に任務を分配し、チームメンバーの安全を守り、できるだけ生き残った者を見つける。",
+      "KR": "⁇ 神: 우선 도로에 표시된 출구를 따라 앞으로 나아가서 주변 환경에 민감하게 유지하십시오. 적이 발생한 것을 확인한 후에, 합리적인 임무를 분배하고, 승무원의 안전을 보호하고, 가능한 한 생존자를 찾는 동안, 우리는 아무도 남기지 않습니다."
+    }
   },
   "玖神:对了，中心区可能电能已经耗尽，需要你们自己去启用备用电源": {
     "Translation": "Jiushen:Central zone power likely down - activate backup generators",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神:对了，中心区可能电能已经耗尽，需要你们自己去启用备用电源",
+      "TW": "玖神:對了，中心區可能電能已經耗盡，需要你們自己去啟用備用電源",
+      "US": "Jiushen:Central zone power likely down - activate backup generators",
+      "JP": "⁇ 神:はい、中心部の電力はすでに消耗しているかもしれないし、あなた自身が代替電源を有効にする必要があるかもしれない。",
+      "KR": "⁇ 神: 예, 중앙 지역의 전기는 이미 꺼져있을 수도 있고, 당신은 스스로 보충 전원을 활성화해야합니다."
+    }
   },
   "玖神:我们接到的命令是尽快营救幸存者，同时确保病毒不会扩散。你们是目前唯一能够执行这个任务的力量，务必要小心": {
     "Translation": "Jiushen:Orders: rescue survivors and contain outbreak. You're the only team that can do this - be careful",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神:我们接到的命令是尽快营救幸存者，同时确保病毒不会扩散。你们是目前唯一能够执行这个任务的力量，务必要小心",
+      "TW": "玖神:我們接到的命令是儘快營救倖存者，同時確保病毒不會擴散。你們是目前唯一能夠執行這個任務的力量，務必要小心",
+      "US": "Jiushen:Orders: rescue survivors and contain outbreak. You're the only team that can do this - be careful",
+      "JP": "神:私たちが受け取った命令は、生存者をできるだけ早く救うこと、ウイルスが広がらないことを確実にすることです。",
+      "KR": "⁇ 神: 우리가 받은 명령은 가능한 한 빨리 생존자를 구하고 동시에 바이러스가 퍼지지 않도록하는 것입니다."
+    }
   },
   "玖神:辐射水平会影响你们的生命安全。你们必须尽快穿过这片区域": {
     "Translation": "Jiushen:Radiation levels lethal - move through this area fast",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玖神:辐射水平会影响你们的生命安全。你们必须尽快穿过这片区域",
+      "TW": "玖神:輻射水平會影響你們的生命安全。你們必須儘快穿過這片區域",
+      "US": "Jiushen:Radiation levels lethal - move through this area fast",
+      "JP": "放射能のレベルはあなたの人生の安全に影響を与えるでしょう. あなたはできるだけ早くこの地域を通らなければなりません。",
+      "KR": "방사선 수준은 당신의 생명의 안전에 영향을 미칠 것입니다.당신은 가능한 한 빨리이 지역을 통과해야합니다."
+    }
   },
   "（电流声）": {
     "Translation": "(Static)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（电流声）",
+      "TW": "（電流聲）",
+      "US": "(Static)",
+      "JP": "(電流音)",
+      "KR": "(전기 흐름 소리)"
+    }
   },
   "我可不想进去游泳": {
     "Translation": "I'm not swimming in there",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我可不想进去游泳",
+      "TW": "我可不想進去游泳",
+      "US": "I'm not swimming in there",
+      "JP": "泳ぎに行きたくない",
+      "KR": "나는 수영에 들어가고 싶지 않다."
+    }
   },
   "门还有10秒钟关闭": {
     "Translation": "Door closes in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门还有10秒钟关闭",
+      "TW": "門還有10秒鐘關閉",
+      "US": "Door closes in 10s",
+      "JP": "ドアは10秒間閉まっている。",
+      "KR": "문은 10초 동안 닫혀있다."
+    }
   },
   "通风口已经过载": {
     "Translation": "Ventilation overloaded",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通风口已经过载",
+      "TW": "通風口已經過載",
+      "US": "Ventilation overloaded",
+      "JP": "通風はすでに充電している。",
+      "KR": "환기구는 이미 충전되었습니다."
+    }
   },
   "快进到房间里来!!!": {
     "Translation": "GET IN THE ROOM NOW!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快进到房间里来!!!",
+      "TW": "快進到房間裡來!!!",
+      "US": "GET IN THE ROOM NOW!!!",
+      "JP": "すぐ部屋に入ってください!!!",
+      "KR": "빨리 방에 들어가보세요!!"
+    }
   },
   "门还有20秒钟关闭": {
     "Translation": "Door closes in 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门还有20秒钟关闭",
+      "TW": "門還有20秒鐘關閉",
+      "US": "Door closes in 20s",
+      "JP": "ドアは20秒間閉まっている。",
+      "KR": "문은 20초 동안 닫혀있다."
+    }
   }
 }

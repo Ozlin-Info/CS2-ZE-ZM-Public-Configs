@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " STAGE I ": {
     "Translation": " STAGE I ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 I",
+      "TW": "階段 I",
+      "US": "STAGE I",
+      "JP": "ステージ I",
+      "KR": "단계 I"
+    }
   },
   " Portcullis opening in 30 seconds ": {
     "Translation": " Portcullis opening in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内开门",
+      "TW": "30秒內開門",
+      "US": "Portcullis opening in 30 seconds",
+      "JP": "30秒でオープンするポルトカリス",
+      "KR": "30초 만에 포트콜리스가 열립니다."
+    }
   },
   " Round failed! Zombies have reached the objective! ": {
     "Translation": " Round failed! Zombies have reached the objective! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回合失败！僵尸已抵达目标！",
+      "TW": "回合失敗！殭屍已抵達目標！",
+      "US": "Round failed! Zombies have reached the objective!",
+      "JP": "ラウンド失敗！ゾンビが目標地点に到達した！",
+      "KR": "라운드 실패! 좀비가 목표 지점에 도착했습니다!"
+    }
   },
   " 5 seconds left ": {
     "Translation": " 5 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " Spawn area teleport activating in 5 seconds ": {
     "Translation": " Spawn area teleport activating in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Spawn area teleport activating in 5 seconds",
+      "JP": "スパウトエリアのテレポートが5秒でアクティベート",
+      "KR": "5초 만에 텔레포트 활성화"
+    }
   }
 }

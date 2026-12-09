@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " STAGE 1 ": {
     "Translation": " STAGE 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " Map by Moray ": {
     "Translation": " Map by Moray ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Moray",
+      "TW": "地圖作者：Moray",
+      "US": "Map by Moray",
+      "JP": "マップ制作：Moray",
+      "KR": "맵 제작: Moray"
+    }
   },
   " Thanks to nano (Help & Ideas) ": {
     "Translation": " Thanks to nano (Help & Ideas) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢纳诺(帮助与想法)",
+      "TW": "感謝納諾(幫助與想法)",
+      "US": "Thanks to nano (Help & Ideas)",
+      "JP": "ナノ(Help & Ideas)",
+      "KR": "덕분에 나노 (Help & Ideas)"
+    }
   },
   " CS2 port special thanks: 超帅气の叫兽, Kxnrl ": {
     "Translation": " CS2 port special thanks: 超帅气の叫兽, Kxnrl ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 port special thanks: 超美丽的叫獣, Kxnrl",
+      "TW": "CS2 port special thanks: 超美麗的叫獣, Kxnrl",
+      "US": "CS2 port special thanks: Super Beautiful, Kxnrl",
+      "JP": "CS2 port special thanks: 超帅气の叫兽, Kxnrl",
+      "KR": "CS2 port special thanks: 슈퍼 아름다운 소녀, Kxnrl"
+    }
   },
   " CS2 port special thanks: 超帅气の叫兽, 范小胖, Kxnrl ": {
     "Translation": " CS2 port special thanks: 超帅气の叫兽, 范小胖, Kxnrl ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 port special thanks: 超可爱的叫兽, 范小胖, Kxnrl",
+      "TW": "CS2 port special thanks: 超可愛的叫獸, 範小胖, Kxnrl",
+      "US": "CS2 port special thanks: 超美气的叫兽, 范小胖, Kxnrl",
+      "JP": "CS2 port special thanks: 超帅气の叫兽, 范小胖, Kxnrl",
+      "KR": ""
+    }
   },
   " PLAYER HAS PICKED UP ZOMBIE HEAL ": {
     "Translation": " PLAYER HAS PICKED UP ZOMBIE HEAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有玩家捡起了僵尸治疗道具！",
+      "TW": "有玩家撿起了殭屍治療道具！",
+      "US": "A player picked up Zombie Heal!",
+      "JP": "プレイヤーがゾンビ回復アイテムを拾った！",
+      "KR": "플레이어가 좀비 회복 아이템을 주웠습니다!"
+    }
   },
   " ENTRANCE DOOR OPENING ": {
     "Translation": " ENTRANCE DOOR OPENING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "入口门开放",
+      "TW": "入口門開放",
+      "US": "ENTRANCE DOOR OPENING",
+      "JP": "入門ドアオープン",
+      "KR": "입구 문 열기"
+    }
   }
 }

@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY P'A'SS ": {
     "Translation": " MAP BY P'A'SS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：P'A'SS",
+      "TW": "地圖作者：P'A'SS",
+      "US": "Map by P'A'SS",
+      "JP": "マップ制作：P'A'SS",
+      "KR": "맵 제작: P'A'SS"
+    }
   },
   " Door opens in 30 seconds ": {
     "Translation": " Door opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " KEEP HOLDING": {
     "Translation": " KEEP HOLDING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关心保养",
+      "TW": "關心保養",
+      "US": "KEEP HOLDING",
+      "JP": "ハードハンドル",
+      "KR": "신중한 유지"
+    }
   },
   " DOOR IS OPENING": {
     "Translation": " DOOR IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的",
+      "TW": "門是開放的",
+      "US": "DOOR IS OPENING",
+      "JP": "ドアが開いている",
+      "KR": "문이 열려있다"
+    }
   }
 }

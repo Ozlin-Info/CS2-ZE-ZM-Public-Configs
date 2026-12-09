@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "我们在前实验室取得了部分真相...": {
     "Translation": "我们在前实验室取得了部分真相...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们在前实验室取得了部分真相...",
+      "TW": "我們在前實驗室取得了部分真相...",
+      "US": "We got some of the truth in the previous laboratory...",
+      "JP": "以前の実験室で真実を発見しました。",
+      "KR": "우리는 이전 실험실에서 일부 진실을 얻었습니다 ..."
+    }
   },
   "这个时代已经结束了...": {
     "Translation": "这个时代已经结束了...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个时代已经结束了...",
+      "TW": "這個時代已經結束了...",
+      "US": "This age has ended...",
+      "JP": "この時代は終わった...",
+      "KR": "이 시대는 이미 끝났다..."
+    }
   },
   "代号_虚掩之庭的计划取消 离开这里": {
     "Translation": "代号_虚掩之庭的计划取消 离开这里",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "代号_虚掩之庭的计划取消 离开这里",
+      "TW": "代號_虛掩之庭的計劃取消 離開這裡",
+      "US": "Code_Discovered Court's plan cancelled Leave here",
+      "JP": "コード名_ 隠れ庭の計画をキャンセル ここを離れる",
+      "KR": "코드_ 숨겨진 법원 계획 취소 여기에서 떠나기"
+    }
   },
   "30": {
     "Translation": "30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   "坚持5秒...": {
     "Translation": "坚持5秒...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持5秒...",
+      "TW": "堅持5秒...",
+      "US": "Keep 5 seconds...",
+      "JP": "続けて5秒...",
+      "KR": "5초 동안 견디기..."
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "0": {
     "Translation": "0",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "0",
+      "TW": "0",
+      "US": "0",
+      "JP": "0",
+      "KR": "0"
+    }
   }
 }

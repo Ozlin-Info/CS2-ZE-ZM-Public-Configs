@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " created by king buzzo ": {
     "Translation": " created by king buzzo ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由King Buzzo创建",
+      "TW": "由King Buzzo建立",
+      "US": "created by king buzzo",
+      "JP": "キング・ブッツォによって作られた",
+      "KR": "킹 부즈 (King Buzzo)에 의해 만들어진"
+    }
   },
   " find the button to open the gate ": {
     "Translation": " find the button to open the gate ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到打开门的按钮",
+      "TW": "找到開啟門的按鈕",
+      "US": "find the button to open the gate",
+      "JP": "ドアを開けるボタンを検索する",
+      "KR": "문을 열기 위한 버튼을 찾아보세요."
+    }
   }
 }

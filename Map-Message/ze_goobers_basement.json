@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " goober's basement extravaganza!!! ": {
     "Translation": " goober's basement extravaganza!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谷歌的地下室是超越的!!!",
+      "TW": "谷歌的地下室是超越的!!!",
+      "US": "goober's basement extravaganza!!!",
+      "JP": "ゴーバーの地下室のエクストラバガンザ!!!",
+      "KR": "Goober의 지하실 extravaganza!!!"
+    }
   },
   "GATE OPENING IN 40 SECONDS": {
     "Translation": "GATE OPENING IN 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 40 秒后打开！",
+      "TW": "大門將在 40 秒後開啟！",
+      "US": "Gate opens in 40 seconds!",
+      "JP": "40秒後にゲートが開く！",
+      "KR": "40초 후 정문이 열립니다!"
+    }
   },
   "GATE OPENING IN 10 SECONDS": {
     "Translation": "GATE OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   "GATE OPENING IN 50 SECONDS": {
     "Translation": "GATE OPENING IN 50 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 50 秒后打开！",
+      "TW": "大門將在 50 秒後開啟！",
+      "US": "Gate opens in 50 seconds!",
+      "JP": "50秒後にゲートが開く！",
+      "KR": "50초 후 정문이 열립니다!"
+    }
   },
   "FALL BACK": {
     "Translation": "FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "AFK TELEPORT IN 10 SECONDS": {
     "Translation": "AFK TELEPORT IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 10 秒后启动！",
+      "TW": "AFK 傳送將在 10 秒後啟動！",
+      "US": "AFK teleport in 10 seconds!",
+      "JP": "10秒後に AFK 転送が作動する！",
+      "KR": "10초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "GATE OPENS IN 45 SECONDS": {
     "Translation": "GATE OPENS IN 45 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 45 秒后打开！",
+      "TW": "大門將在 45 秒後開啟！",
+      "US": "Gate opens in 45 seconds!",
+      "JP": "45秒後にゲートが開く！",
+      "KR": "45초 후 정문이 열립니다!"
+    }
   },
   "AFK TP IN 10 SECONDS": {
     "Translation": "AFK TP IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 10 秒后启动！",
+      "TW": "AFK 傳送將在 10 秒後啟動！",
+      "US": "AFK teleport in 10 seconds!",
+      "JP": "10秒後に AFK 転送が作動する！",
+      "KR": "10초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "GATE OPENS IN 10 SECONDS": {
     "Translation": "GATE OPENS IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   "FINAL DOOR OPENING IN 30 SECONDS": {
     "Translation": "FINAL DOOR OPENING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门在30秒内开放",
+      "TW": "最後一扇門在30秒內開放",
+      "US": "FINAL DOOR OPENING IN 30 SECONDS",
+      "JP": "最終ドアは30秒でオープン",
+      "KR": "30초 만에 마지막 문이 열립니다."
+    }
   },
   "FINAL DOOR OPENING IN 10 SECONDS": {
     "Translation": "FINAL DOOR OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门在10秒内打开",
+      "TW": "最後一扇門在10秒內開啟",
+      "US": "FINAL DOOR OPENING IN 10 SECONDS",
+      "JP": "最終ドアは10秒で開きます。",
+      "KR": "10초 만에 마지막 문을 열다."
+    }
   },
   "FINAL DOOR CLOSING IN 30 SECONDS": {
     "Translation": "FINAL DOOR CLOSING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一门在30秒内关闭",
+      "TW": "最後一門在30秒內關閉",
+      "US": "FINAL DOOR CLOSING IN 30 SECONDS",
+      "JP": "最終ドアは30秒で閉鎖",
+      "KR": "30초 만에 마지막 문을 닫습니다."
+    }
   },
   "FINAL DOOR CLOSING IN 10 SECONDS": {
     "Translation": "FINAL DOOR CLOSING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一门在10秒内关闭",
+      "TW": "最後一門在10秒內關閉",
+      "US": "FINAL DOOR CLOSING IN 10 SECONDS",
+      "JP": "最終ドアは10秒で閉鎖",
+      "KR": "마지막 문은 10초 만에 닫습니다."
+    }
   }
 }

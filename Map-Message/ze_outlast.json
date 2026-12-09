@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "WARMUP ROUND 60 SEC": {
     "Translation": "WARMUP ROUND 60 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度 60 秒",
+      "TW": "溫度 60 秒",
+      "US": "WARMUP ROUND 60 SEC",
+      "JP": "温泉 60セック",
+      "KR": "뜨거운 라운드 60 SEC"
+    }
   },
   "WARMUP 5 SEC": {
     "Translation": "WARMUP 5 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度5SEC",
+      "TW": "溫度5SEC",
+      "US": "WARMUP 5 SEC",
+      "JP": "温泉5セクシー",
+      "KR": "뜨거운 5 SEC"
+    }
   }
 }

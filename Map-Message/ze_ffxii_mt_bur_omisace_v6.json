@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Status: No Stripper!": {
     "Translation": "Map Status: No Stripper!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图状态: 没有 Stripper!",
+      "TW": "地圖狀態: 沒有 Stripper!",
+      "US": "Map Status: No Stripper!",
+      "JP": "地図状態: ストリップなし!",
+      "KR": "카드 상태 : 스트리퍼 없음!"
+    }
   },
   "WARMUP": {
     "Translation": "WARMUP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖",
+      "TW": "溫暖",
+      "US": "WARMUP",
+      "JP": "温暖化",
+      "KR": "뜨거운"
+    }
   },
   "Map Update: 20/02/2025": {
     "Translation": "Map Update: 20/02/2025",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图更新: 20/02/2025",
+      "TW": "地圖更新: 20/02/2025",
+      "US": "Map Update: 20/02/2025",
+      "JP": "地図更新日: 20/02/2025",
+      "KR": "지도 업데이트: 20/02/2025"
+    }
   },
   "Map Ported by Waffel. Thanks to NiceShot with helping.": {
     "Translation": "Map Ported by Waffel. Thanks to NiceShot with helping.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 Waffel 提供. 感谢 NiceShot 提供帮助。",
+      "TW": "地圖 由 Waffel 提供. 感謝 NiceShot 提供幫助。",
+      "US": "Map Ported by Waffel. Thanks to NiceShot with helping.",
+      "JP": "マップ によって導入されました ワフェル. 助けを求めるNiceShotのおかげです。",
+      "KR": "지도에 의해 가져온 Waffel. 덕분에 NiceShot 도움."
+    }
   },
   "!! For better game experience, set your Graphical settings on High and Brightness 100% !!": {
     "Translation": "!! For better game experience, set your Graphical settings on High and Brightness 100% !!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为了获得更好的游戏体验,将您的图形设置设置为高和亮度100%!!!",
+      "TW": "為了獲得更好的遊戲體驗,將您的圖形設定設定為高和亮度100%!!!",
+      "US": "!! For better game experience, set your Graphical settings on High and Brightness 100% !!",
+      "JP": "より良いゲーム体験のために、あなたのグラフィック設定を100%のハイ&ライトネスに設定してください!!",
+      "KR": "더 나은 게임 경험을 위해, 당신의 그래픽 설정을 높은 및 밝기 100%에 설정하십시오 !!"
+    }
   },
   "[Setzer] We have finally arrived. Welcome to Mt Bur-Omisace": {
     "Translation": "[Setzer] We have finally arrived. Welcome to Mt Bur-Omisace",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Setzer] 我们终于到达了. 欢迎来到Mt Bur-Omisace",
+      "TW": "[Setzer] 我們終於到達了. 歡迎來到Mt Bur-Omisace",
+      "US": "[Setzer] We have finally arrived. Welcome to Mt Bur-Omisace",
+      "JP": "[Setzer] We have finally arrived. Mt Bur-Omisaceへようこそ。",
+      "KR": "[Setzer] 우리는 마침내 도착했습니다.Mt Bur-Omisace에 오신 것을 환영합니다."
+    }
   },
   "[Setzer] You have to go the rest of the way on your own. Flying closer is prohibited!": {
     "Translation": "[Setzer] You have to go the rest of the way on your own. Flying closer is prohibited!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你必须自行走路,飞得更接近是禁止的。",
+      "TW": "你必須自行走路,飛得更接近是禁止的。",
+      "US": "[Setzer] You have to go the rest of the way on your own. Flying closer is prohibited!",
+      "JP": "あなたがたはその道を自分で行かなければならない。",
+      "KR": "[Setzer] 당신은 나머지 길을 스스로 가야합니다.더 가까이 날아가는 것은 금지되어 있습니다!"
+    }
   },
   "[Setzer] We meet soon after Ashe talk to Al-Cid Margrace of Rozarria!": {
     "Translation": "[Setzer] We meet soon after Ashe talk to Al-Cid Margrace of Rozarria!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们会在阿什谈话后不久相遇,与阿西德(Al-Cid)对罗萨里亚的喜悦!",
+      "TW": "我們會在阿什談話後不久相遇,與阿西德(Al-Cid)對羅薩裡亞的喜悅!",
+      "US": "[Setzer] We meet soon after Ashe talk to Al-Cid Margrace of Rozarria!",
+      "JP": "わたしたちは、アシュがアル・シド・マルグレース・オブ・ロザリヤに話した後、すぐに会う。",
+      "KR": "[Setzer] 우리는 Ashe가 Al-Cid Margrace of Rozarria와 이야기 한 후 곧 만날 것입니다!"
+    }
   },
   "[Setzer] Good luck!": {
     "Translation": "[Setzer] Good luck!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天下之道,幸运。",
+      "TW": "天下之道,幸運。",
+      "US": "[Setzer] Good luck!",
+      "JP": "",
+      "KR": "[세트] 좋은 행운을 얻으십시오"
+    }
   },
   "Map Update: 01/05/2025": {
     "Translation": "Map Update: 01/05/2025",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图更新: 01/05/2025",
+      "TW": "地圖更新: 01/05/2025",
+      "US": "Map Update: 01/05/2025",
+      "JP": "地図更新日: 01/05/2025",
+      "KR": "지도 업데이트: 01/05/2025"
+    }
   },
   "Map Update: 13/06/2025": {
     "Translation": "Map Update: 13/06/2025",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图更新: 13/06/2025",
+      "TW": "地圖更新: 13/06/2025",
+      "US": "Map Update: 13/06/2025",
+      "JP": "地図更新日: 13/06/2025",
+      "KR": "지도 업데이트: 13/06/2025"
+    }
   }
 }

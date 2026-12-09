@@ -1,139 +1,340 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "地图原形:Crystar": {
     "Translation": "Map Prototype: Crystar, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图原形:Crystar",
+      "TW": "地圖原形:Crystar",
+      "US": "Map Prototype: Crystar, EN Translation: Allenw @ Ozlin server",
+      "JP": "地図:Crystar",
+      "KR": "지도 원본: 크리스터"
+    }
   },
   "僵尸5s后传送": {
     "Translation": "Zombies will teleport in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸5s后传送",
+      "TW": "殭屍5s後傳送",
+      "US": "Zombies will teleport in 5 seconds.",
+      "JP": "ゾンビ5S後送信",
+      "KR": "좀비 5S 후 전송"
+    }
   },
   "等待20s": {
     "Translation": "Wait for 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待20s",
+      "TW": "等待20s",
+      "US": "Wait for 20 seconds.",
+      "JP": "待つ20s",
+      "KR": "기다리는 20S"
+    }
   },
   "僵尸10s后传送": {
     "Translation": "Zombies will teleport in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸10s后传送",
+      "TW": "殭屍10s後傳送",
+      "US": "Zombies will teleport in 10 seconds.",
+      "JP": "ゾンビ10S後送信",
+      "KR": "좀비 10s 후 전송"
+    }
   },
   "防守15s": {
     "Translation": "Defend for 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守15s",
+      "TW": "防守15s",
+      "US": "Defend for 15 seconds.",
+      "JP": "防衛15S",
+      "KR": "방어 15S"
+    }
   },
   "防守25s": {
     "Translation": "Defend for 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守25s",
+      "TW": "防守25s",
+      "US": "Defend for 25 seconds.",
+      "JP": "防衛25S",
+      "KR": "방어 25S"
+    }
   },
   "推力已被拾起": {
     "Translation": "Thrust has been picked up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "推力已被拾起",
+      "TW": "推力已被拾起",
+      "US": "Thrust has been picked up.",
+      "JP": "圧力が取り上げられました。",
+      "KR": "압력은 꺼져있다."
+    }
   },
   "僵尸3s后传送": {
     "Translation": "Zombies will teleport in 3 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸3s后传送",
+      "TW": "殭屍3s後傳送",
+      "US": "Zombies will teleport in 3 seconds.",
+      "JP": "ゾンビ3S後送信",
+      "KR": "좀비 3s 후 전송"
+    }
   },
   "防守30s": {
     "Translation": "Defend for 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守30s",
+      "TW": "防守30s",
+      "US": "Defend for 30 seconds.",
+      "JP": "防御30s",
+      "KR": "방어 30s"
+    }
   },
   "剑核心就绪": {
     "Translation": "Sword core is ready.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剑核心就绪",
+      "TW": "劍核心就緒",
+      "US": "Sword core is ready.",
+      "JP": "剣の中心が準備。",
+      "KR": "검의 핵심이 준비되어 있습니다."
+    }
   },
   "僵尸15s后传送": {
     "Translation": "Zombies will teleport in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸15s后传送",
+      "TW": "殭屍15s後傳送",
+      "US": "Zombies will teleport in 15 seconds.",
+      "JP": "ゾンビ15S後送信",
+      "KR": "좀비 15s 후에 전달"
+    }
   },
   "防守5s，注意撤退": {
     "Translation": "Defend for 5 seconds, prepare to retreat.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守5s，注意撤退",
+      "TW": "防守5s，注意撤退",
+      "US": "Defend for 5 seconds, prepare to retreat.",
+      "JP": "防衛5S、撤退に注意",
+      "KR": "방어 5s, 퇴각에주의를 기울이십시오"
+    }
   },
   "Laser!!!": {
     "Translation": "Laser!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光!!!",
+      "TW": "鐳射!!!",
+      "US": "Laser!!!",
+      "JP": "レーザー!!!",
+      "KR": "레이저를 써보세요!!"
+    }
   },
   "恢复已被拾起": {
     "Translation": "Recovery has been picked up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恢复已被拾起",
+      "TW": "恢復已被拾起",
+      "US": "Recovery has been picked up.",
+      "JP": "復元が取り上げられました。",
+      "KR": "복구가 쌓여있었습니다."
+    }
   },
   "恢复1/3": {
     "Translation": "Recovery 1/3.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恢复1/3",
+      "TW": "恢復1/3",
+      "US": "Recovery 1/3.",
+      "JP": "回復 1/3",
+      "KR": "회복 1/3"
+    }
   },
   "恢复已就绪": {
     "Translation": "Recovery is ready.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恢复已就绪",
+      "TW": "恢復已就緒",
+      "US": "Recovery is ready.",
+      "JP": "復元は準備が整った。",
+      "KR": "회복이 준비되어 있습니다."
+    }
   },
   "撤退！！！": {
     "Translation": "Retreat!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！！！",
+      "TW": "撤退！！！",
+      "US": "Retreat!!!",
+      "JP": "撤退!!",
+      "KR": "퇴근을 하세요!!"
+    }
   },
   "击碎它": {
     "Translation": "Smash it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "击碎它",
+      "TW": "擊碎它",
+      "US": "Smash it.",
+      "JP": "壊して",
+      "KR": "그것을 파괴하라."
+    }
   },
   "防守10s": {
     "Translation": "Defend for 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守10s",
+      "TW": "防守10s",
+      "US": "Defend for 10 seconds.",
+      "JP": "防衛10S",
+      "KR": "방어 10S"
+    }
   },
   "等待30s": {
     "Translation": "Wait for 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待30s",
+      "TW": "等待30s",
+      "US": "Wait for 30 seconds.",
+      "JP": "待つ30s",
+      "KR": "기다리는 30s"
+    }
   },
   "恢复2/3": {
     "translation": " Recovery 2/3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恢复2/3",
+      "TW": "恢復2/3",
+      "US": "Recovery 2/3",
+      "JP": "回復2/3",
+      "KR": "회복 2/3"
+    }
   },
   "防守20s": {
     "translation": " Defend for 20s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守20s",
+      "TW": "防守20s",
+      "US": "Defend for 20s",
+      "JP": "防御20s",
+      "KR": "방어 20S"
+    }
   },
   "恢复3/3": {
     "translation": " Recovery 3/3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恢复3/3",
+      "TW": "恢復3/3",
+      "US": "Recovery 3/3",
+      "JP": "回復3/3",
+      "KR": "회복 3/3"
+    }
   },
   "守护者—赫拉克利特": {
     "translation": " Guardian - Heraclitus ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守护者—赫拉克利特",
+      "TW": "守護者—赫拉克利特",
+      "US": "Guardian - Heraclitus",
+      "JP": "守護者 - ヘラクリット",
+      "KR": "보호자 - 헤라클리트"
+    }
   },
   "飞剑已被拾起": {
     "translation": " Flying sword has been picked up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞剑已被拾起",
+      "TW": "飛劍已被拾起",
+      "US": "Flying sword has been picked up",
+      "JP": "剣が取り上げられました。",
+      "KR": "검이 꺼져 나갔다."
+    }
   },
   "喵哈哈~~~": {
     "translation": "Meow haha~~~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "喵哈哈~~~",
+      "TW": "喵哈哈~~~",
+      "US": "Meow haha~~~",
+      "JP": "ミッハ～～～",
+      "KR": ""
+    }
   }
 }

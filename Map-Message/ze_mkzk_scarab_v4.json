@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_MkZk_Scarab_v4": {
     "Translation": "ze_MkZk_Scarab_v4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_MkZk_Scarab_v4",
+      "TW": "ze_MkZk_Scarab_v4",
+      "US": "ze_MkZk_Scarab_v4",
+      "JP": "ze_MkZk_Scarab_v4",
+      "KR": "ze_MkZk_Scarab_v4"
+    }
   },
   "Enter the gates and follow the eye to find the ancient portal.": {
     "Translation": "Enter the gates and follow the eye to find the ancient portal.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走进门,跟着眼睛去寻找旧门户。",
+      "TW": "走進門,跟著眼睛去尋找舊門戶。",
+      "US": "Enter the gates and follow the eye to find the ancient portal.",
+      "JP": "ゲートに入って、古いポータルを見つけるために目に従ってください。",
+      "KR": "문에 들어가서 오래된 포털을 찾기 위해 눈을 따르십시오."
+    }
   },
   "But be vigilant...": {
     "Translation": "But be vigilant...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但是要小心......",
+      "TW": "但是要小心......",
+      "US": "But be vigilant...",
+      "JP": "気をつけて...",
+      "KR": "하지만 조심하라..."
+    }
   },
   "...death will come over those who dont see the scarab.": {
     "Translation": "...death will come over those who dont see the scarab.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "死将降临那些看不见恶人的人。",
+      "TW": "死將降臨那些看不見惡人的人。",
+      "US": "...death will come over those who dont see the scarab.",
+      "JP": "死は、恐ろしさを見ない者たちの上に来る。",
+      "KR": "죽음은 잔혹함을 보지 못하는 자들 위에 올 것이다."
+    }
   },
   "Sector 1 reached.": {
     "Translation": "Sector 1 reached.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 到了",
+      "TW": "第1章 到了",
+      "US": "Sector 1 reached.",
+      "JP": "セクター1が到達しました。",
+      "KR": "제1부가 도달했다."
+    }
   },
   "Sector 2 reached.": {
     "Translation": "Sector 2 reached.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第2章 到了",
+      "TW": "第2章 到了",
+      "US": "Sector 2 reached.",
+      "JP": "セクター2が到達。",
+      "KR": "제2부가 도달했다."
+    }
   }
 }

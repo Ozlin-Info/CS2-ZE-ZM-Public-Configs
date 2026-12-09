@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "2024.6.21Updated": {
     "Translation": "2024.6.21Updated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2024.6.21 更新",
+      "TW": "2024.6.21 更新",
+      "US": "2024.6.21Updated",
+      "JP": "",
+      "KR": "2024.6.21 업데이트"
+    }
   },
   "2024.6.21-Updated": {
     "Translation": "2024.6.21-Updated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2024.6.21 - 更新",
+      "TW": "2024.6.21 - 更新",
+      "US": "2024.6.21-Updated",
+      "JP": "2024.6.21 更新",
+      "KR": "2024.6.21 업데이트"
+    }
   },
   "| Door opens in 20 seconds |": {
     "Translation": "| Door opens in 20 seconds |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "| Door opens in 35 seconds |": {
     "Translation": "| Door opens in 35 seconds |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 35 秒后打开！",
+      "TW": "門將在 35 秒後開啟！",
+      "US": "Door opens in 35 seconds!",
+      "JP": "35秒後に扉が開く！",
+      "KR": "35초 후 문이 열립니다!"
+    }
   },
   "| 5 seconds left |": {
     "Translation": "| 5 seconds left |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "| Door opens in 15 seconds |": {
     "Translation": "| Door opens in 15 seconds |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "| Door opens in 25 seconds |": {
     "Translation": "| Door opens in 25 seconds |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "| Final door opens in 10 seconds |": {
     "Translation": "| Final door opens in 10 seconds |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门在10秒内打开",
+      "TW": "最後一扇門在10秒內開啟",
+      "US": "| Final door opens in 10 seconds |",
+      "JP": "最後のドアは10秒で開きます。",
+      "KR": "마지막 문은 10초 만에 열립니다."
+    }
   }
 }

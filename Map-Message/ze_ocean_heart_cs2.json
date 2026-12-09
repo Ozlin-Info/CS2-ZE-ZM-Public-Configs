@@ -1,129 +1,314 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 20 ": {
     "Translation": " 20 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " 30 ": {
     "Translation": " 30 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   "----- 20 -----": {
     "Translation": "----- 20 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "----- 20 -----",
+      "TW": "----- 20 -----",
+      "US": "----- 20 -----",
+      "JP": "----- 20 -----",
+      "KR": "----- 20 -----"
+    }
   },
   "----- 30 -----": {
     "Translation": "----- 30 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "----- 30 -----",
+      "TW": "----- 30 -----",
+      "US": "----- 30 -----",
+      "JP": "----- 30 -----",
+      "KR": "----- 30 -----"
+    }
   },
   "zm tp in 5 sec": {
     "Translation": "zm tp in 5 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "----- 10 -----": {
     "Translation": "----- 10 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "----- 10 -----",
+      "TW": "----- 10 -----",
+      "US": "----- 10 -----",
+      "JP": "----- 10 -----",
+      "KR": "----- 10 -----"
+    }
   },
   "zm tp in 10s": {
     "Translation": "zm tp in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "Trace ----- 10 -----": {
     "Translation": "Trace ----- 10 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路径 ----- 10 -----",
+      "TW": "路徑 ----- 10 -----",
+      "US": "Trace ----- 10 -----",
+      "JP": "トラック ----- 10 -----",
+      "KR": "트랙 ----- 10 -----"
+    }
   },
   "Main ----- 10 -----": {
     "Translation": "Main ----- 10 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主 ----- 10 -----",
+      "TW": "主 ----- 10 -----",
+      "US": "Main ----- 10 -----",
+      "JP": "トップ ----- 10 -----",
+      "KR": "주인공 ----- 10 -----"
+    }
   },
   "-ZM TP IN 10s-": {
     "Translation": "-ZM TP IN 10s-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-ZM TP IN 10s-",
+      "JP": "",
+      "KR": ""
+    }
   },
   "----- 40 -----": {
     "Translation": "----- 40 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "----- 40 -----",
+      "TW": "----- 40 -----",
+      "US": "----- 40 -----",
+      "JP": "----- 40 -----",
+      "KR": "----- 40 -----"
+    }
   },
   "----- 45 -----": {
     "Translation": "----- 45 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "----- 45 -----",
+      "TW": "----- 45 -----",
+      "US": "----- 45 -----",
+      "JP": "----- 45 -----",
+      "KR": "----- 45 -----"
+    }
   },
   "----- 5 -----": {
     "Translation": "----- 5 -----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "----- 5 -----",
+      "TW": "----- 5 -----",
+      "US": "----- 5 -----",
+      "JP": "----- 5 -----",
+      "KR": "----- 5 -----"
+    }
   },
   "zombies tp in 15 sec": {
     "Translation": "zombies tp in 15 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
+      "US": "Zombies teleport in 15 seconds!",
+      "JP": "15秒後にゾンビが転送される！",
+      "KR": "15초 후 좀비가 순간이동합니다!"
+    }
   },
   "----- 40-----": {
     "Translation": "----- 40-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "----- 40-----",
+      "TW": "----- 40-----",
+      "US": "----- 40-----",
+      "JP": "----- 40-----",
+      "KR": "----- 40-----"
+    }
   },
   "-----zm tp in 10s------": {
     "Translation": "-----zm tp in 10s------",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-----zm tp in 10s------",
+      "JP": "",
+      "KR": "-----zm tp 에 10s------"
+    }
   },
   "-----170-----": {
     "Translation": "-----170-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-----170-----",
+      "TW": "-----170-----",
+      "US": "-----170-----",
+      "JP": "-----170-----",
+      "KR": "-----170-----"
+    }
   },
   "-----5-----": {
     "Translation": "-----5-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-----5-----",
+      "TW": "-----5-----",
+      "US": "-----5-----",
+      "JP": "-----5-----",
+      "KR": "-----5-----"
+    }
   },
   "-----4-----": {
     "Translation": "-----4-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-----4-----",
+      "TW": "-----4-----",
+      "US": "-----4-----",
+      "JP": "-----4-----",
+      "KR": "-----4-----"
+    }
   },
   "-----3-----": {
     "Translation": "-----3-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-----3-----",
+      "TW": "-----3-----",
+      "US": "-----3-----",
+      "JP": "-----3-----",
+      "KR": "-----3-----"
+    }
   },
   "-----2-----": {
     "Translation": "-----2-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-----2-----",
+      "TW": "-----2-----",
+      "US": "-----2-----",
+      "JP": "-----2-----",
+      "KR": "-----2-----"
+    }
   },
   "-----1-----": {
     "Translation": "-----1-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-----1-----",
+      "TW": "-----1-----",
+      "US": "-----1-----",
+      "JP": "-----1-----",
+      "KR": "-----1-----"
+    }
   },
   "-----0-----": {
     "Translation": "-----0-----",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-----0-----",
+      "TW": "-----0-----",
+      "US": "-----0-----",
+      "JP": "-----0-----",
+      "KR": "-----0-----"
+    }
   },
   "nuke in 10": {
     "Translation": "nuke in 10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚在10",
+      "TW": "諾基亞在10",
+      "US": "nuke in 10",
+      "JP": "ノウハウ10",
+      "KR": "노키아 10"
+    }
   }
 }

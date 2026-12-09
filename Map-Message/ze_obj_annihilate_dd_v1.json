@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "全体湮灭小队成员注意！这次任务是潜入零号岛，找到大D博士的生化研究资料，粉碎大D博士企图毁灭世界的阴谋": {
     "Translation": "全体湮灭小队成员注意！这次任务是潜入零号岛，找到大D博士的生化研究资料，粉碎大D博士企图毁灭世界的阴谋",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "全体湮灭小队成员注意！这次任务是潜入零号岛，找到大D博士的生化研究资料，粉碎大D博士企图毁灭世界的阴谋",
+      "TW": "全體湮滅小隊成員注意！這次任務是潛入零號島，找到大D博士的生化研究資料，粉碎大D博士企圖毀滅世界的陰謀",
+      "US": "This mission is to sink into the island of zero, find the biochemical research data of the Grand D. and break the conspiracy of the Grand D. trying to destroy the world.",
+      "JP": "この任務はゼロ島に潜り、大D博士の生化学研究資料を見つけ、大D博士が世界を破壊しようとする陰謀を破壊することです。",
+      "KR": ""
+    }
   },
   "此次行动危险程度为SSS，请每位成员务必打起十二分精神！千万不能掉以轻心!": {
     "Translation": "此次行动危险程度为SSS，请每位成员务必打起十二分精神！千万不能掉以轻心!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此次行动危险程度为SSS，请每位成员务必打起十二分精神！千万不能掉以轻心!",
+      "TW": "此次行動危險程度為SSS，請每位成員務必打起十二分精神！千萬不能掉以輕心!",
+      "US": "This action is a danger degree for SSS, please every member must get a twelve-point spirit!",
+      "JP": "",
+      "KR": "이 행동의 위험도 SSS, 각 회원은 열두 점의 정신을 촉구하십시오!"
+    }
   },
   "据悉，大D博士背弃了军方，在零号岛进行惨无人道的生化实验，目前整座岛屿充满了各种危险，希望你们能完成任务，安全归来！": {
     "Translation": "据悉，大D博士背弃了军方，在零号岛进行惨无人道的生化实验，目前整座岛屿充满了各种危险，希望你们能完成任务，安全归来！",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "据悉，大D博士背弃了军方，在零号岛进行惨无人道的生化实验，目前整座岛屿充满了各种危险，希望你们能完成任务，安全归来！",
+      "TW": "據悉，大D博士背棄了軍方，在零號島進行慘無人道的生化實驗，目前整座島嶼充滿了各種危險，希望你們能完成任務，安全歸來！",
+      "US": "It is ⁇  that Dr. Grand D has abandoned the army, conducted a terrible and unhuman biochemical experiment on the island Zero, and the whole island is now filled with various dangers, hoping that you can complete your mission and return safely!",
+      "JP": "大D博士が軍隊を放棄し、ゼロ島で無人化学実験を行い、現在島全体が様々な危険に満ちているので、ミッションを完了し、安全に戻ってくることを願っています。",
+      "KR": ""
+    }
   }
 }

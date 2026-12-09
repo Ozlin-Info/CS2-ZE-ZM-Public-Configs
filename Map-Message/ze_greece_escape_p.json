@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Gate will open in 15s! Defend yourself against the zombies!": {
     "Translation": "Gate will open in 15s! Defend yourself against the zombies!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在15年代开放! 防御自己免受僵尸!",
+      "TW": "門將在15年代開放! 防禦自己免受殭屍!",
+      "US": "Gate will open in 15s! Defend yourself against the zombies!",
+      "JP": "15年後にはドアがオープン!ゾンビから身を守ってください!",
+      "KR": "15세기에 문이 열리게 될 것입니다! 좀비에 대항하여 자신을 방어하십시오!"
+    }
   },
   "Gate will close in 10s! Defend your position against the zombies!": {
     "Translation": "Gate will close in 10s! Defend your position against the zombies!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在10年代关闭! 防御你的位置与僵尸!",
+      "TW": "門將在10年代關閉! 防禦你的位置與殭屍!",
+      "US": "Gate will close in 10s! Defend your position against the zombies!",
+      "JP": "ゲートは10年で閉まります!ゾンビに対してあなたの立場を守ってください!",
+      "KR": "문은 10 년 안에 닫을 것입니다! 좀비에 대한 당신의 위치를 방어!"
+    }
   },
   "Gate will open in 30s! Defend yourself against the zombies!": {
     "Translation": "Gate will open in 30s! Defend yourself against the zombies!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30年代将开门! 防御自己免受僵尸!",
+      "TW": "30年代將開門! 防禦自己免受殭屍!",
+      "US": "Gate will open in 30s! Defend yourself against the zombies!",
+      "JP": "30年代にドアがオープン!ゾンビから身を守る!",
+      "KR": "30년대에 문이 열리면 좀비들로부터 자신을 방어하라!"
+    }
   },
   "Boat is leaving in 30s! Get on quick!!!": {
     "Translation": "Boat is leaving in 30s! Get on quick!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在30年代出发!快点!!!",
+      "TW": "船在30年代出發!快點!!!",
+      "US": "Boat is leaving in 30s! Get on quick!!!",
+      "JP": "30年ぶりに船を降りて行きます!!!",
+      "KR": "배가 30 년 안에 떠나고 있습니다! 빠르게 시작하십시오!!!"
+    }
   },
   "Defend the temple of Zeus for 45s!": {
     "Translation": "Defend the temple of Zeus for 45s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Defend the temple of Zeus for 45s!",
+      "JP": "ゼウスの神殿を45年まで守ってください!",
+      "KR": "제우스의 성전을 45 년 동안 방어하십시오!"
+    }
   },
   "Zeus's lightning will strike greece in 10s!": {
     "Translation": "Zeus's lightning will strike greece in 10s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "扎伊斯的灯光将在10年代打击希腊!",
+      "TW": "扎伊斯的燈光將在10年代打擊希臘!",
+      "US": "Zeus's lightning will strike greece in 10s!",
+      "JP": "ゼウスの輝きが10年以内にギリシャを襲う!",
+      "KR": "제우스의 빛은 10 년 안에 그리스를 공격 할 것입니다!"
+    }
   }
 }

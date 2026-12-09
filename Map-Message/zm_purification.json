@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 地图制作：气流 ": {
     "Translation": "Map Creation: Airflow",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图制作：气流",
+      "TW": "地圖製作：氣流",
+      "US": "Map Creation: Airflow",
+      "JP": "地図作成:空気流",
+      "KR": "지도 제작 : 공기 흐름"
+    }
   },
   " 这是同名ZE地图的改编版本 ": {
     "Translation": "This is a modified version of the ZE map of the same name.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是同名ZE地图的改编版本",
+      "TW": "這是同名ZE地圖的改編版本",
+      "US": "This is a modified version of the ZE map of the same name.",
+      "JP": "同じ名前のZE地図の改編版です。",
+      "KR": "이것은 동일한 이름의 ZE 지도의 수정 버전입니다."
+    }
   },
   " 欢迎体验ZE版本的游戏 ": {
     "Translation": "Welcome to experience the ZE version of the game.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎体验ZE版本的游戏",
+      "TW": "歡迎體驗ZE版本的遊戲",
+      "US": "Welcome to experience the ZE version of the game.",
+      "JP": "ゲームのZEバージョンの体験を歓迎します",
+      "KR": "ZE 버전의 게임 경험을 환영합니다."
+    }
   },
   " 喜欢本图还请前往创意工坊点赞 ": {
     "Translation": "If you like this map, please go to the Workshop and give it a thumbs up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "喜欢本图还请前往创意工坊点赞",
+      "TW": "喜歡本圖還請前往創意工坊點贊",
+      "US": "If you like this map, please go to the Workshop and give it a thumbs up.",
+      "JP": "この絵が好きで、クリエイティブ・ワークショップへお越しください。",
+      "KR": "이 그림을 좋아하시면 창조적 인 워크샵에 가서 칭찬하십시오."
+    }
   },
   " 警告：僵尸可以从背后进攻！！！ ": {
     "Translation": "Warning: Zombies can attack from behind!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告：僵尸可以从背后进攻！！！",
+      "TW": "警告：殭屍可以從背後進攻！！！",
+      "US": "Warning: Zombies can attack from behind!!!",
+      "JP": "警告:ゾンビは後ろから攻撃することができます!!!",
+      "KR": "경고 : 좀비는 뒤에서 공격 할 수 있습니다!!!"
+    }
   },
   " 测试社区：EXG ": {
     "Translation": " Test server：EXG ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试社区：EXG",
+      "TW": "測試社群：EXG",
+      "US": "Test server：EXG",
+      "JP": "テストコミュニティ:EXG",
+      "KR": "테스트 커뮤니티 : EXG"
+    }
   },
   " 难度系数2.0 ": {
     "Translation": " Difficulty 2.0 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难度系数2.0",
+      "TW": "難度係數2.0",
+      "US": "Difficulty 2.0",
+      "JP": "難易度 2.0",
+      "KR": "어려움의 숫자 2.0"
+    }
   }
 }

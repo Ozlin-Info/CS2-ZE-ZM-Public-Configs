@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Climb this radio building ": {
     "Translation": " Climb this radio building ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把这个广播电台",
+      "TW": "把這個廣播電臺",
+      "US": "Climb this radio building",
+      "JP": "このラジオの建物を掘り起こす",
+      "KR": "이 라디오 건물을 굴리다"
+    }
   },
   " Entrance will open in 15 seconds ": {
     "Translation": " Entrance will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "入口将在15秒内开放",
+      "TW": "入口將在15秒內開放",
+      "US": "Entrance will open in 15 seconds",
+      "JP": "入場は15秒で開きます。",
+      "KR": "입구는 15초 안에 열립니다."
+    }
   },
   " Map created by thas ": {
     "Translation": " Map created by thas ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：thas",
+      "TW": "地圖作者：thas",
+      "US": "Map by thas",
+      "JP": "マップ制作：thas",
+      "KR": "맵 제작: thas"
+    }
   },
   " Entrance is opening ": {
     "Translation": " Entrance is opening ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "入口开放",
+      "TW": "入口開放",
+      "US": "Entrance is opening",
+      "JP": "入り口がオープン",
+      "KR": "입구가 열립니다"
+    }
   },
   " Accessing,shutter will open in 20 seconds ": {
     "Translation": " Accessing,shutter will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接入,关闭器将在20秒内打开",
+      "TW": "接入,關閉器將在20秒內開啟",
+      "US": "Accessing,shutter will open in 20 seconds",
+      "JP": "アクセス、シャッターは20秒で開きます。",
+      "KR": "액세스, 닫기는 20 초 안에 열립니다."
+    }
   },
   " Shutter is opening ": {
     "Translation": " Shutter is opening ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Shutter 开幕式",
+      "TW": "Shutter 開幕式",
+      "US": "Shutter is opening",
+      "JP": "ショッターが開かれる",
+      "KR": "샤터가 열립니다."
+    }
   },
   " More hold to get weapons !! ": {
     "Translation": " More hold to get weapons !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "更多关于获取武器!!!",
+      "TW": "更多關於獲取武器!!!",
+      "US": "More hold to get weapons !!",
+      "JP": "もっと武器を手に入れる!!",
+      "KR": "더 많은 무기를 얻을 수 있습니다!!"
+    }
   },
   " Shutter will open in 30 seconds ": {
     "Translation": " Shutter will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关闭器将在30秒内打开",
+      "TW": "關閉器將在30秒內開啟",
+      "US": "Shutter will open in 30 seconds",
+      "JP": "ショッターは30秒で開きます。",
+      "KR": "샤터는 30초 안에 열립니다."
+    }
   },
   " Shutter will open in 5 seconds ": {
     "Translation": " Shutter will open in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关闭器将在5秒内打开",
+      "TW": "關閉器將在5秒內開啟",
+      "US": "Shutter will open in 5 seconds",
+      "JP": "ショッターは5秒で開きます。",
+      "KR": "샤터는 5초 안에 열립니다."
+    }
   },
   " Power is restoring,back to defence ": {
     "Translation": " Power is restoring,back to defence ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "权力正在恢复,回归防御",
+      "TW": "權力正在恢復,迴歸防禦",
+      "US": "Power is restoring,back to defence",
+      "JP": "権力は回復し、防衛に戻る。",
+      "KR": "권력은 회복되고, 방어로 돌아갑니다."
+    }
   },
   " Elevertor power is restored,now you can activate the elevator ": {
     "Translation": " Elevertor power is restored,now you can activate the elevator ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯电源恢复,现在可以启动电梯",
+      "TW": "電梯電源恢復,現在可以啟動電梯",
+      "US": "Elevertor power is restored,now you can activate the elevator",
+      "JP": "エレベーターの電力が回復され、エレベーターを起動できます。",
+      "KR": "엘리베이터 전원이 복원되었으므로 이제 엘리베이터를 활성화할 수 있습니다."
+    }
   },
   " Elevator will leave in 20 seconds ": {
     "Translation": " Elevator will leave in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 20 秒后离开！",
+      "TW": "電梯將在 20 秒後離開！",
+      "US": "Elevator will leave in 20 seconds",
+      "JP": "20秒後にエレベーターが出発する！",
+      "KR": "20초 후 엘리베이터가 출발합니다!"
+    }
   },
   " Elevator will leave in 5 seconds ": {
     "Translation": " Elevator will leave in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 5 秒后离开！",
+      "TW": "電梯將在 5 秒後離開！",
+      "US": "Elevator will leave in 5 seconds",
+      "JP": "5秒後にエレベーターが出発する！",
+      "KR": "5초 후 엘리베이터가 출발합니다!"
+    }
   },
   " Helicopter is here ": {
     "Translation": " Helicopter is here ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在这里",
+      "TW": "直升機在這裡",
+      "US": "Helicopter is here",
+      "JP": "ヘリコプターはこちら",
+      "KR": "헬리콥터는 여기"
+    }
   },
   " It will leave in 45 seconds ": {
     "Translation": " It will leave in 45 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它将在45秒内离开。",
+      "TW": "它將在45秒內離開。",
+      "US": "It will leave in 45 seconds",
+      "JP": "45秒で出る。",
+      "KR": "45초 안에 떠나게 됩니다."
+    }
   },
   " It will leave in 10 seconds ": {
     "Translation": " It will leave in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它将在10秒内离开",
+      "TW": "它將在10秒內離開",
+      "US": "It will leave in 10 seconds",
+      "JP": "10秒で離れる。",
+      "KR": "10초 안에 떠나게 될 것이다."
+    }
   },
   " It will leave in 5 seconds ": {
     "Translation": " It will leave in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它将在5秒内离开",
+      "TW": "它將在5秒內離開",
+      "US": "It will leave in 5 seconds",
+      "JP": "5秒で離れる。",
+      "KR": "5초 안에 떠날 것 같아요."
+    }
   },
   " Nuke is coming !! ": {
     "Translation": " Nuke is coming !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚即将到来!!!",
+      "TW": "諾基亞即將到來!!!",
+      "US": "Nuke is coming !!",
+      "JP": "ヌーキが来る!!",
+      "KR": "니키가 오고 있습니다!!"
+    }
   }
 }

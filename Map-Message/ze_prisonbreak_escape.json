@@ -1,189 +1,470 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "僵尸猖狂起来了！请坚持1分钟！！": {
     "Translation": "Zombies are going wild! Hold out for 60s!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸猖狂起来了！请坚持1分钟！！",
+      "TW": "殭屍猖狂起來了！請堅持1分鐘！！",
+      "US": "Zombies are going wild! Hold out for 60s!!",
+      "JP": "ゴミが狂った! 1分間続けてください!",
+      "KR": "좀비는 미쳤다! 1 분 동안 멈추십시오!"
+    }
   },
   "地下沙坑的入口被打开了！": {
     "Translation": "The entrance to the underground sand pit has opened!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地下沙坑的入口被打开了！",
+      "TW": "地下沙坑的入口被開啟了！",
+      "US": "The entrance to the underground sand pit has opened!",
+      "JP": "地下砂洞の入り口が開かれました!",
+      "KR": "지하 모래 구멍의 입구가 열려 있습니다!"
+    }
   },
   "关上门才能终止本回合。": {
     "Translation": "Close the door to end this round.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关上门才能终止本回合。",
+      "TW": "關上門才能終止本回合。",
+      "US": "Close the door to end this round.",
+      "JP": "ドアを閉め、このラウンドを終える。",
+      "KR": "문을 닫고 이 회전이 끝날 수 있습니다."
+    }
   },
   "打开门，开始下一回合！": {
     "Translation": "Open the door to start the next round!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打开门，开始下一回合！",
+      "TW": "開啟門，開始下一回合！",
+      "US": "Open the door to start the next round!",
+      "JP": "ドアを開け、次のラウンドを始める!",
+      "KR": "문을 열고 다음 라운드를 시작하십시오!"
+    }
   },
   "回合开始！！": {
     "Translation": "Round start!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回合开始！！",
+      "TW": "回合開始！！",
+      "US": "Round start!!",
+      "JP": "ラウンドが始まる!!",
+      "KR": "라운드 시작!"
+    }
   },
   "分别打开四个房间的门，并进入开启里面的控制器！": {
     "Translation": "Open all four room doors and activate their controllers!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "分别打开四个房间的门，并进入开启里面的控制器！",
+      "TW": "分別開啟四個房間的門，並進入開啟裡面的控制器！",
+      "US": "Open all four room doors and activate their controllers!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "请冲进房间并开启控制器！": {
     "Translation": "Rush into the room and activate the controller!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请冲进房间并开启控制器！",
+      "TW": "請衝進房間並開啟控制器！",
+      "US": "Rush into the room and activate the controller!",
+      "JP": "部屋に入ってコントローラを開けてください!",
+      "KR": "방에 들어가서 컨트롤러를 엽니 다!"
+    }
   },
   "控制器在30秒后启动！！": {
     "Translation": "Controller will activate in 30 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "控制器在30秒后启动！！",
+      "TW": "控制器在30秒後啟動！！",
+      "US": "Controller will activate in 30 seconds!!",
+      "JP": "コントローラは30秒後に起動します!!",
+      "KR": "컨트롤러는 30초 후에 시작됩니다!!"
+    }
   },
   "已启动2号控制器！！": {
     "Translation": "Controller #2 activated!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已启动2号控制器！！",
+      "TW": "已啟動2號控制器！！",
+      "US": "Controller #2 activated!!",
+      "JP": "コントローラ2が起動!!",
+      "KR": "제 2 컨트롤러가 시작되었습니다!"
+    }
   },
   "区域即将关闭，请逃脱。": {
     "Translation": "Area closing soon - escape now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "区域即将关闭，请逃脱。",
+      "TW": "區域即將關閉，請逃脫。",
+      "US": "Area closing soon - escape now.",
+      "JP": "閉鎖が近づいており、逃げてください。",
+      "KR": "이 지역은 닫히고, 도망 가십시오."
+    }
   },
   "已启动3号控制器！！": {
     "Translation": "Controller #3 activated!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已启动3号控制器！！",
+      "TW": "已啟動3號控制器！！",
+      "US": "Controller #3 activated!!",
+      "JP": "コントローラ3が起動!!",
+      "KR": "제3장 컨트롤러가 시작되었습니다!"
+    }
   },
   "已启动1号控制器！！": {
     "Translation": "Controller #1 activated!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已启动1号控制器！！",
+      "TW": "已啟動1號控制器！！",
+      "US": "Controller #1 activated!!",
+      "JP": "コントローラ1が起動!!",
+      "KR": "1번 컨트롤러가 시작되었습니다!"
+    }
   },
   "已启动4号控制器！！": {
     "Translation": "Controller #4 activated!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已启动4号控制器！！",
+      "TW": "已啟動4號控制器！！",
+      "US": "Controller #4 activated!!",
+      "JP": "コントローラ4号が起動!!",
+      "KR": "4번 컨트롤러가 시작되었습니다!"
+    }
   },
   "通往下一个场所的门被打开了！": {
     "Translation": "Door to next area has opened!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往下一个场所的门被打开了！",
+      "TW": "通往下一個場所的門被開啟了！",
+      "US": "Door to next area has opened!",
+      "JP": "次の場所へのドアがオープン!",
+      "KR": "다음 장소로 가는 문이 열려 있습니다!"
+    }
   },
   "迅速移动到直升机乘机场！！": {
     "Translation": "Move quickly to the helipad!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "迅速移动到直升机乘机场！！",
+      "TW": "迅速移動到直升機乘機場！！",
+      "US": "Move quickly to the helipad!!",
+      "JP": "飛行機で直升機に急速に移動!!",
+      "KR": "헬리콥터로 공항으로 빠르게 이동하세요!"
+    }
   },
   "在2分钟内清除障碍物，确保道路畅通！": {
     "Translation": "Clear obstacles within 2 minutes to open the path!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在2分钟内清除障碍物，确保道路畅通！",
+      "TW": "在2分鐘內清除障礙物，確保道路暢通！",
+      "US": "Clear obstacles within 2 minutes to open the path!",
+      "JP": "2分以内に障害物を取り除き、道の流れを確保!",
+      "KR": "2 분 이내에 장애물을 제거하고 도로가 깔끔하게 유지하십시오!"
+    }
   },
   "3分钟内制服全部武装守军！": {
     "Translation": "Neutralize all armed guards within 3 minutes!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3分钟内制服全部武装守军！",
+      "TW": "3分鐘內製服全部武裝守軍！",
+      "US": "Neutralize all armed guards within 3 minutes!",
+      "JP": "3分以内に全軍の武装警備隊を制服!",
+      "KR": "3 분 안에 모든 무장 경비원을 유니폼으로!"
+    }
   },
   "破坏控制器！": {
     "Translation": "Destroy the controller!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏控制器！",
+      "TW": "破壞控制器！",
+      "US": "Destroy the controller!",
+      "JP": "コントロールを破壊!",
+      "KR": "컨트롤러를 파괴하십시오!"
+    }
   },
   "第二控制器已安放炸弹，1分钟后引爆！": {
     "Translation": "Bomb planted at Controller #2 - detonation in 60s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二控制器已安放炸弹，1分钟后引爆！",
+      "TW": "第二控制器已安放炸彈，1分鐘後引爆！",
+      "US": "Bomb planted at Controller #2 - detonation in 60s!",
+      "JP": "",
+      "KR": "두 번째 컨트롤러가 폭탄을 던졌고 1 분 후에 폭발했습니다!"
+    }
   },
   "第四控制器已安放炸弹，1分钟后引爆！": {
     "Translation": "Bomb planted at Controller #4 - detonation in 60s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第四控制器已安放炸弹，1分钟后引爆！",
+      "TW": "第四控制器已安放炸彈，1分鐘後引爆！",
+      "US": "Bomb planted at Controller #4 - detonation in 60s!",
+      "JP": "",
+      "KR": "네 번째 컨트롤러가 폭탄을 던졌고, 1분 후에 폭발!"
+    }
   },
   "第三控制器已安放炸弹，1分钟后引爆！": {
     "Translation": "Bomb planted at Controller #3 - detonation in 60s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第三控制器已安放炸弹，1分钟后引爆！",
+      "TW": "第三控制器已安放炸彈，1分鐘後引爆！",
+      "US": "Bomb planted at Controller #3 - detonation in 60s!",
+      "JP": "",
+      "KR": "세 번째 컨트롤러가 폭탄을 던지고 1 분 후에 폭발!"
+    }
   },
   "30秒后引爆！！": {
     "Translation": "Detonation in 30 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后引爆！！",
+      "TW": "30秒後引爆！！",
+      "US": "Detonation in 30 seconds!!",
+      "JP": "30秒で爆発!!",
+      "KR": "30초 후에 폭발!"
+    }
   },
   "第一控制器已安放炸弹，1分钟后引爆！": {
     "Translation": "Bomb planted at Controller #1 - detonation in 60s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一控制器已安放炸弹，1分钟后引爆！",
+      "TW": "第一控制器已安放炸彈，1分鐘後引爆！",
+      "US": "Bomb planted at Controller #1 - detonation in 60s!",
+      "JP": "最初のコントローラが爆弾を設置し、1分後に爆発!",
+      "KR": "첫 번째 컨트롤러가 폭탄을 던졌고, 1 분 후에 폭발!"
+    }
   },
   "第二控制器被破坏了！": {
     "Translation": "Controller #2 destroyed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二控制器被破坏了！",
+      "TW": "第二控制器被破壞了！",
+      "US": "Controller #2 destroyed!",
+      "JP": "",
+      "KR": "두 번째 컨트롤러가 파괴되었습니다!"
+    }
   },
   "第四控制器被破坏了！": {
     "Translation": "Controller #4 destroyed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第四控制器被破坏了！",
+      "TW": "第四控制器被破壞了！",
+      "US": "Controller #4 destroyed!",
+      "JP": "",
+      "KR": "네 번째 컨트롤러가 파괴되었습니다!"
+    }
   },
   "第三控制器被破坏了！": {
     "Translation": "Controller #3 destroyed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第三控制器被破坏了！",
+      "TW": "第三控制器被破壞了！",
+      "US": "Controller #3 destroyed!",
+      "JP": "",
+      "KR": "세 번째 컨트롤러가 파괴되었습니다!"
+    }
   },
   "第一控制器被破坏了！": {
     "Translation": "Controller #1 destroyed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一控制器被破坏了！",
+      "TW": "第一控制器被破壞了！",
+      "US": "Controller #1 destroyed!",
+      "JP": "最初のコントローラが破壊されました!",
+      "KR": "첫 번째 컨트롤러가 파괴되었습니다!"
+    }
   },
   "基地即将自毁，请在30秒内撤离到乘机场等待撤离！": {
     "Translation": "Base self-destruct imminent - reach extraction point within 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基地即将自毁，请在30秒内撤离到乘机场等待撤离！",
+      "TW": "基地即將自毀，請在30秒內撤離到乘機場等待撤離！",
+      "US": "Base self-destruct imminent - reach extraction point within 30 seconds!",
+      "JP": "基地は自滅に近づいており、30秒以内に空港へ撤退し、撤退を待ってください!",
+      "KR": "기지가 자살에 가까워지고 있으니 30초 안에 공항으로 가서 탈출을 기다리십시오!"
+    }
   },
   "基地即将自毁，请在20秒内撤离到乘机场等待撤离！": {
     "Translation": "Base self-destruct imminent - reach extraction point within 20 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基地即将自毁，请在20秒内撤离到乘机场等待撤离！",
+      "TW": "基地即將自毀，請在20秒內撤離到乘機場等待撤離！",
+      "US": "Base self-destruct imminent - reach extraction point within 20 seconds!",
+      "JP": "基地は自滅に近づいており、20秒以内に空港へ撤退し、撤退を待ってください!",
+      "KR": "기지가 자살에 가까워지고 있으니 20초 안에 공항으로 가서 탈출을 기다리십시오!"
+    }
   },
   "基地即将自毁，请在10秒内撤离到乘机场等待撤离！": {
     "Translation": "Base self-destruct imminent - reach extraction point within 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基地即将自毁，请在10秒内撤离到乘机场等待撤离！",
+      "TW": "基地即將自毀，請在10秒內撤離到乘機場等待撤離！",
+      "US": "Base self-destruct imminent - reach extraction point within 10 seconds!",
+      "JP": "基地は自滅に近づいており、10秒以内に空港へ撤退し、撤退を待ってください!",
+      "KR": "기지가 자살에 가까워지고 있으니 10초 안에 공항으로 가서 탈출을 기다리십시오!"
+    }
   },
   "直升机撤离前5秒...": {
     "Translation": "Helicopter extraction in 5 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机撤离前5秒...",
+      "TW": "直升機撤離前5秒...",
+      "US": "Helicopter extraction in 5 seconds...",
+      "JP": "ヘリコプターが撤退する5秒前",
+      "KR": "헬리콥터가 탈출하기 5초 전..."
+    }
   },
   "直升机撤离前4秒...": {
     "Translation": "Helicopter extraction in 4 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机撤离前4秒...",
+      "TW": "直升機撤離前4秒...",
+      "US": "Helicopter extraction in 4 seconds...",
+      "JP": "ヘリコプターが撤退する4秒前",
+      "KR": "헬리콥터가 탈출하기 4초 전..."
+    }
   },
   "直升机撤离前3秒...": {
     "Translation": "Helicopter extraction in 3 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机撤离前3秒...",
+      "TW": "直升機撤離前3秒...",
+      "US": "Helicopter extraction in 3 seconds...",
+      "JP": "ヘリコプターが撤退する3秒前。",
+      "KR": "헬리콥터가 탈출하기 3초 전..."
+    }
   },
   "直升机撤离前2秒...": {
     "Translation": "Helicopter extraction in 2 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机撤离前2秒...",
+      "TW": "直升機撤離前2秒...",
+      "US": "Helicopter extraction in 2 seconds...",
+      "JP": "ヘリコプターが撤退する2秒前",
+      "KR": "헬리콥터가 탈출하기 2초 전..."
+    }
   },
   "直升机撤离前1秒...": {
     "Translation": "Helicopter extraction in 1 second...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机撤离前1秒...",
+      "TW": "直升機撤離前1秒...",
+      "US": "Helicopter extraction in 1 second...",
+      "JP": "ヘリコプターが撤退する1秒前。",
+      "KR": "헬리콥터가 탈출하기 1초 전..."
+    }
   },
   "逃脱成功！！": {
     "Translation": "Escape successful!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃脱成功！！",
+      "TW": "逃脫成功！！",
+      "US": "Escape successful!!",
+      "JP": "成功を逃げる!!",
+      "KR": "성공을 벗어나라!"
+    }
   }
 }

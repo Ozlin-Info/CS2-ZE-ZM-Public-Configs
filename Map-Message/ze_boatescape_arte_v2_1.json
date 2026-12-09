@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "this is my first cs2 ze map": {
     "Translation": "this is my first cs2 ze map",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一个 CS2 ze 地图",
+      "TW": "這是我的第一個 CS2 ze 地圖",
+      "US": "this is my first cs2 ze map",
+      "JP": "これが私の最初のCS2 ze マップです。",
+      "KR": "이것이 제 첫 번째 CS2 Ze 지도입니다."
+    }
   },
   "Map By Artesurf(STEAM_1:0:142903751)": {
     "Translation": "Map By Artesurf(STEAM_1:0:142903751)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Artesurf(STEAM_1:0:142903751)",
+      "TW": "地圖作者：Artesurf(STEAM_1:0:142903751)",
+      "US": "Map by Artesurf(STEAM_1:0:142903751)",
+      "JP": "マップ制作：Artesurf(STEAM_1:0:142903751)",
+      "KR": "맵 제작: Artesurf(STEAM_1:0:142903751)"
+    }
   },
   "ExplosionBoat Mode": {
     "Translation": "ExplosionBoat Mode",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸式航母模式",
+      "TW": "爆炸式航母模式",
+      "US": "ExplosionBoat Mode",
+      "JP": "爆発ボートモード",
+      "KR": "폭발 모드"
+    }
   },
   "Laser Mode": {
     "Translation": "Laser Mode",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光模式",
+      "TW": "鐳射模式",
+      "US": "Laser Mode",
+      "JP": "レーザーモード",
+      "KR": "레이저 모드"
+    }
   },
   "Watch Out!!": {
     "Translation": "Watch Out!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看看吧!!",
+      "TW": "看看吧!!",
+      "US": "Watch Out!!",
+      "JP": "外見!!",
+      "KR": "밖으로 나가보세요!!"
+    }
   },
   "Rock break in 25seconds": {
     "Translation": "Rock break in 25seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒内摇滚",
+      "TW": "25秒內搖滾",
+      "US": "Rock break in 25seconds",
+      "JP": "25秒でロック・ブレイク",
+      "KR": "25초 만에 록 붕괴"
+    }
   },
   "AirBoat Leaving in 30seconds": {
     "Translation": "AirBoat Leaving in 30seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空中航母在30秒内离开",
+      "TW": "空中航母在30秒內離開",
+      "US": "AirBoat Leaving in 30seconds",
+      "JP": "30秒で飛行機を離れる",
+      "KR": "30초 만에 항공기 출발"
+    }
   }
 }

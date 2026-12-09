@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " MAP BY STK ": {
     "Translation": " MAP BY STK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：STK",
+      "TW": "地圖作者：STK",
+      "US": "Map by STK",
+      "JP": "マップ制作：STK",
+      "KR": "맵 제작: STK"
+    }
   },
   " STAGE 1 ": {
     "Translation": " STAGE 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " A player has picked up Fire Staff ": {
     "Translation": " A player has picked up Fire Staff ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了消防队员",
+      "TW": "一名玩家收集了消防隊員",
+      "US": "A player has picked up Fire Staff",
+      "JP": "プレイヤーが消防士を募集",
+      "KR": "플레이어가 화재 직원들을 끌어들였다."
+    }
   },
   " Hold for 30 seconds ": {
     "Translation": " Hold for 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " A player has picked up Freeze Staff ": {
     "Translation": " A player has picked up Freeze Staff ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了Freeze Staff。",
+      "TW": "一名玩家收集了Freeze Staff。",
+      "US": "A player has picked up Freeze Staff",
+      "JP": "プレイヤーがフリーズ・スタッフを募集",
+      "KR": "플레이어가 Freeze Staff을 뽑았다."
+    }
   },
   " 5 seconds left ": {
     "Translation": " 5 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " FALL BACK ": {
     "Translation": " FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " Hold for 20 seconds ": {
     "Translation": " Hold for 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Hold for 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   " Teleport will open in 30 seconds ": {
     "Translation": " Teleport will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport will open in 30 seconds",
+      "JP": "",
+      "KR": "텔레포트는 30초 안에 열립니다."
+    }
   },
   " 5 seconds left": {
     "Translation": " 5 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " The doors will open in 25 seconds ": {
     "Translation": " The doors will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在25秒内打开",
+      "TW": "門將在25秒內開啟",
+      "US": "The doors will open in 25 seconds",
+      "JP": "ドアは25秒で開きます。",
+      "KR": "문은 25초 안에 열립니다."
+    }
   }
 }

@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By noob": {
     "Translation": "Map By noob",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：noob",
+      "TW": "地圖作者：noob",
+      "US": "Map by noob",
+      "JP": "マップ制作：noob",
+      "KR": "맵 제작: noob"
+    }
   },
   "Stage1Easy": {
     "Translation": "Stage1Easy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1集 轻松",
+      "TW": "第1集 輕鬆",
+      "US": "Stage1Easy",
+      "JP": "ステージ1 簡単",
+      "KR": "단계1단계"
+    }
   },
   "15": {
     "Translation": "15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   "Stage1-Easy": {
     "Translation": "Stage1-Easy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1集 轻松",
+      "TW": "第1集 輕鬆",
+      "US": "Stage1-Easy",
+      "JP": "ステージ1 簡単",
+      "KR": "단계1 단계"
+    }
   },
   "-15-": {
     "Translation": "-15-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-15-",
+      "TW": "-15-",
+      "US": "-15-",
+      "JP": "-15-",
+      "KR": "-15-"
+    }
   },
   "-20-": {
     "Translation": "-20-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-20-",
+      "TW": "-20-",
+      "US": "-20-",
+      "JP": "-20-",
+      "KR": "-20-"
+    }
   }
 }

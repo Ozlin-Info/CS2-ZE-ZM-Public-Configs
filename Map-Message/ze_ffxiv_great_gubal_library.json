@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Warmup": {
     "Translation": "Warmup",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖",
+      "TW": "溫暖",
+      "US": "Warmup",
+      "JP": "温暖化",
+      "KR": "뜨거운"
+    }
   },
   " Map by runa&MercuryQaQ ": {
     "Translation": " Map by runa&MercuryQaQ ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：runa&MercuryQaQ",
+      "TW": "地圖作者：runa&MercuryQaQ",
+      "US": "Map by runa&MercuryQaQ",
+      "JP": "マップ制作：runa&MercuryQaQ",
+      "KR": "맵 제작: runa&MercuryQaQ"
+    }
   },
   " ze_FFXIV_Great_Gubal_Library": {
     "Translation": " ze_FFXIV_Great_Gubal_Library",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_FFXIV_Great_Gubal_Library",
+      "TW": "ze_FFXIV_Great_Gubal_Library",
+      "US": "ze_FFXIV_Great_Gubal_Library",
+      "JP": "ze_FFXIV_Great_Gubal_Library",
+      "KR": "ze_FFXIV_Great_Gubal_Library"
+    }
   },
   " Special thanks to seth and 7ychu5 for their special effects support ": {
     "Translation": " Special thanks to seth and 7ychu5 for their special effects support ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Seth和7ychu5为其特殊效果支持",
+      "TW": "特別感謝Seth和7ychu5為其特殊效果支援",
+      "US": "Special thanks to seth and 7ychu5 for their special effects support",
+      "JP": "特別にSethと7ychu5に特別効果のサポートのおかげで",
+      "KR": "Seth 및 7ychu5에 대한 특별한 지원에 대한 특별한 감사"
+    }
   },
   " Special thanks to Tenshi and Shana for their technical help ": {
     "Translation": " Special thanks to Tenshi and Shana for their technical help ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Tenshi和Shana为他们的技术帮助",
+      "TW": "特別感謝Tenshi和Shana為他們的技術幫助",
+      "US": "Special thanks to Tenshi and Shana for their technical help",
+      "JP": "テニシーとシャナに技術的な助けをありがとう。",
+      "KR": "Tenshi와 Shana에게 기술적 도움을 주셔서 특별히 감사드립니다."
+    }
   },
   " Special thanks to 千音星璃 for sponsoring this map ": {
     "Translation": " Special thanks to 千音星璃 for sponsoring this map ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Special thanks to 千音星璃 for sponsoring this map",
+      "TW": "Special thanks to 千音星璃 for sponsoring this map",
+      "US": "Special thanks to Cayenne for sponsoring this map",
+      "JP": "Special thanks to エリザベス for sponsoring this map",
+      "KR": "Special thanks to 이 맵을 후원해 주셔서 감사합니다."
+    }
   },
   "Normal": {
     "Translation": "Normal",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正常",
+      "TW": "正常",
+      "US": "Normal",
+      "JP": "正常",
+      "KR": "정상적인"
+    }
   },
   " Defend until the gates open 30s ": {
     "Translation": " Defend until the gates open 30s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守,直到门开放30年代",
+      "TW": "防守,直到門開放30年代",
+      "US": "Defend until the gates open 30s",
+      "JP": "30年代にドアが開くまで守る。",
+      "KR": "문이 열릴 때까지 방어하십시오 30s"
+    }
   },
   " ....... ": {
     "Translation": " ....... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": ".......",
+      "TW": ".......",
+      "US": ".......",
+      "JP": ".......",
+      "KR": "......."
+    }
   }
 }

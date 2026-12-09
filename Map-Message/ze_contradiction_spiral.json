@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "World Level 01": {
     "Translation": "World Level 01",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "世界级别 01",
+      "TW": "世界級別 01",
+      "US": "World Level 01",
+      "JP": "世界レベル01",
+      "KR": "세계 수준 01"
+    }
   }
 }

@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " Map By P'a'ss and Kim ": {
     "Translation": " Map By P'a'ss and Kim ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：P'a'ss and Kim",
+      "TW": "地圖作者：P'a'ss and Kim",
+      "US": "Map by P'a'ss and Kim",
+      "JP": "マップ制作：P'a'ss and Kim",
+      "KR": "맵 제작: P'a'ss and Kim"
+    }
   },
   " After winning a round you will get 100 points which equals with 1 level  ": {
     "Translation": " After winning a round you will get 100 points which equals with 1 level  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "赢得一轮后,你将获得100分,相当于1级。",
+      "TW": "贏得一輪後,你將獲得100分,相當於1級。",
+      "US": "After winning a round you will get 100 points which equals with 1 level",
+      "JP": "ラウンドを勝ち取った後、1レベルに等しい100ポイントを獲得します。",
+      "KR": "한 라운드를 이기면 1 레벨과 동일한 100 점을 얻을 수 있습니다."
+    }
   },
   " Level 1 item requires 100 points Level 2 item requires 200 points and so on. ": {
     "Translation": " Level 1 item requires 100 points Level 2 item requires 200 points and so on. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Level 1 item requires 100 points Level 2 item requires 200 points and so on.",
+      "JP": "レベル1の項目は100ポイントを必要とします レベル2の項目は200ポイントを必要とします。",
+      "KR": "레벨 1 항목은 100 포인트를 필요로합니다 레벨 2 항목은 200 포인트를 필요로합니다."
+    }
   },
   " When round starts you have small amount of time to pick an item before the zombies spawn ": {
     "Translation": " When round starts you have small amount of time to pick an item before the zombies spawn ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当旋转开始时,你有很少的时间来选择一个项目,直到僵尸喷发。",
+      "TW": "當旋轉開始時,你有很少的時間來選擇一個專案,直到殭屍噴發。",
+      "US": "When round starts you have small amount of time to pick an item before the zombies spawn",
+      "JP": "ラウンドが始まると、ゾンビがスパイする前にアイテムを選択する時間が少なくなります。",
+      "KR": "라운드가 시작되면 좀비가 흔들리기 전에 항목을 선택할 시간이 거의 없습니다."
+    }
   },
   " AFTER PICKING UP AN ITEM YOU CAN USE THEIR ATTACKS WITH EITHER LEFT OR RIGHT MOUSE CLICK ": {
     "Translation": " AFTER PICKING UP AN ITEM YOU CAN USE THEIR ATTACKS WITH EITHER LEFT OR RIGHT MOUSE CLICK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "点击后,您可以用左或右鼠标点击攻击。",
+      "TW": "點選後,您可以用左或右滑鼠點選攻擊。",
+      "US": "AFTER PICKING UP AN ITEM YOU CAN USE THEIR ATTACKS WITH EITHER LEFT OR RIGHT MOUSE CLICK",
+      "JP": "アイテムをアップした後、左または右のマウスをクリックして攻撃を使用することができます。",
+      "KR": "항목을 선택한 후에 당신은 왼쪽 또는 오른쪽 마우스 클릭으로 그들의 공격을 사용할 수 있습니다."
+    }
   },
   " Shooting the Zombie items in the head will push them back! ": {
     "Translation": " Shooting the Zombie items in the head will push them back! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击头部的僵尸物品将推他们回来!",
+      "TW": "射擊頭部的殭屍物品將推他們回來!",
+      "US": "Shooting the Zombie items in the head will push them back!",
+      "JP": "頭の中のゾンビのアイテムを撃つと、彼らを押す!",
+      "KR": "머리에있는 좀비 항목을 촬영하면 그들을 뒤로 밀어 넣을 것입니다!"
+    }
   },
   " ONLY 1 OF EACH HUMAN ITEMS CAN BE TAKEN AT ONCE ": {
     "Translation": " ONLY 1 OF EACH HUMAN ITEMS CAN BE TAKEN AT ONCE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ONLY 1 OF EACH HUMAN ITEMS CAN BE TAKEN AT ONCE",
+      "JP": "人間の物件の1つだけが一度に取り上げられる。",
+      "KR": ""
+    }
   },
   " Stage 1 Helgen ": {
     "Translation": " Stage 1 Helgen ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Stage 1 Helgen",
+      "JP": "ステージ1 ヘルゲン",
+      "KR": "1단계 헬렌"
+    }
   },
   " City gate closes in 50 seconds ": {
     "Translation": " City gate closes in 50 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "城门在50秒内关闭",
+      "TW": "城門在50秒內關閉",
+      "US": "City gate closes in 50 seconds",
+      "JP": "50秒で城門閉鎖",
+      "KR": "도시 문은 50초 만에 닫습니다."
+    }
   },
   " Run for the helgen keep NOW! ": {
     "Translation": " Run for the helgen keep NOW! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "周末的跑步,继续!",
+      "TW": "週末的跑步,繼續!",
+      "US": "Run for the helgen keep NOW!",
+      "JP": "週末を走って、今すぐ!",
+      "KR": "주말을 위해 달리기 지금을 유지!"
+    }
   }
 }

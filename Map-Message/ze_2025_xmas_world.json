@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "+ 4 Years Later... +": {
     "Translation": "+ 4 Years Later... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+ 4 Years Later... +",
+      "JP": "4年後・・・+",
+      "KR": "+ 4 년 후 ... +"
+    }
   },
   "+ Warning! SnowBalls Coming For 5 Seconds... +": {
     "Translation": "+ Warning! SnowBalls Coming For 5 Seconds... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 警告!雪球在5秒内到达",
+      "TW": "+ 警告!雪球在5秒內到達",
+      "US": "+ Warning! SnowBalls Coming For 5 Seconds... +",
+      "JP": "スノーバルズが5秒で到着!",
+      "KR": "+ 경고! 스노우 볼이 5 초 만에 도착합니다."
+    }
   },
   "+ 20 Seconds Defend For Double Doors... +": {
     "Translation": "+ 20 Seconds Defend For Double Doors... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 20秒防御双门",
+      "TW": "+ 20秒防禦雙門",
+      "US": "+ 20 Seconds Defend For Double Doors... +",
+      "JP": "二重ドアのための20秒防衛",
+      "KR": "+ 20 초 방어 더블 문 ... +"
+    }
   },
   "+ Fall Back Guys, Zombies Teleporting For 5 Seconds... +": {
     "Translation": "+ Fall Back Guys, Zombies Teleporting For 5 Seconds... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+ Fall Back Guys, Zombies Teleporting For 5 Seconds... +",
+      "JP": "",
+      "KR": ""
+    }
   },
   "+ 20 Seconds Defend For Strong Defend... +": {
     "Translation": "+ 20 Seconds Defend For Strong Defend... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 20秒防守为强大的防守",
+      "TW": "+ 20秒防守為強大的防守",
+      "US": "+ 20 Seconds Defend For Strong Defend... +",
+      "JP": "+20秒防衛 強力な防衛のために",
+      "KR": "+ 20 초 방어 강한 방어를 위해 ... +"
+    }
   },
   "+ Run Boys, Zombies Teleporting For 5 Seconds... +": {
     "Translation": "+ Run Boys, Zombies Teleporting For 5 Seconds... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+ Run Boys, Zombies Teleporting For 5 Seconds... +",
+      "JP": "ラン・ボーイズ、ゾンビが5秒間テレポート",
+      "KR": ""
+    }
   },
   "+ 10 Seconds Defend For Russian's House... +": {
     "Translation": "+ 10 Seconds Defend For Russian's House... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "俄罗斯10秒防守 俄罗斯家",
+      "TW": "俄羅斯10秒防守 俄羅斯家",
+      "US": "+ 10 Seconds Defend For Russian's House... +",
+      "JP": "ロシアの家を守るための10秒の防衛",
+      "KR": "+ 10 초 방어 러시아의 집을 위해 ... +"
+    }
   },
   "+ Get in Bros, 40 Seconds Defend... +": {
     "Translation": "+ Get in Bros, 40 Seconds Defend... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ Get in Bros, 40 Seconds 防守",
+      "TW": "+ Get in Bros, 40 Seconds 防守",
+      "US": "+ Get in Bros, 40 Seconds Defend... +",
+      "JP": "",
+      "KR": "+ Get in Bros, 40 Seconds 방어 ... +"
+    }
   },
   "+ Get Out Dudes!, Zombies Teleported... +": {
     "Translation": "+ Get Out Dudes!, Zombies Teleported... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+ Get Out Dudes!, Zombies Teleported... +",
+      "JP": "",
+      "KR": "+ Get Out Dudes!, 좀비 텔레포트 ... +"
+    }
   },
   "+ 30 Seconds Defend For Military Vehicle... +": {
     "Translation": "+ 30 Seconds Defend For Military Vehicle... +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 30秒防御军用车辆",
+      "TW": "+ 30秒防禦軍用車輛",
+      "US": "+ 30 Seconds Defend For Military Vehicle... +",
+      "JP": "軍用車両の30秒防衛",
+      "KR": "+ 30 초 군용 차량 방어 ... +"
+    }
   },
   "+ Last 10 Seconds, Humans Teleporting...+": {
     "Translation": "+ Last 10 Seconds, Humans Teleporting...+",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+ Last 10 Seconds, Humans Teleporting...+",
+      "JP": "+ 過去 10 秒, 人々 テレポート ... +",
+      "KR": "+ 지난 10 초, 인간 텔레포트 ... +"
+    }
   },
   "+ Humans Teleported!+": {
     "Translation": "+ Humans Teleported!+",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已传送！",
+      "TW": "人類已傳送！",
+      "US": "+ Humans Teleported!+",
+      "JP": "人間が転送された！",
+      "KR": "인간이 순간이동했습니다!"
+    }
   },
   "+ 40 Seconds Survival For Top Floor, (20 sc zm tp) +": {
     "Translation": "+ 40 Seconds Survival For Top Floor, (20 sc zm tp) +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 40 秒 生存 顶层, (20 秒) +",
+      "TW": "+ 40 秒 生存 頂層, (20 秒) +",
+      "US": "+ 40 Seconds Survival For Top Floor, (20 sc zm tp) +",
+      "JP": "",
+      "KR": "+ 40 초 생존 상단 층, (20 sc zm tp) +"
+    }
   },
   "+ Zombies Teleported +": {
     "Translation": "+ Zombies Teleported +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸已传送！",
+      "TW": "殭屍已傳送！",
+      "US": "+ Zombies Teleported +",
+      "JP": "ゾンビが転送された！",
+      "KR": "좀비가 순간이동했습니다!"
+    }
   },
   "+ Last 10 Seconds Final! +": {
     "Translation": "+ Last 10 Seconds Final! +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 最后10秒的决赛! +",
+      "TW": "+ 最後10秒的決賽! +",
+      "US": "+ Last 10 Seconds Final! +",
+      "JP": "最後の10秒の決勝!",
+      "KR": "+ 마지막 10 초 최종! +"
+    }
   },
   "+ GG! Humans Win EZ!! +": {
     "Translation": "+ GG! Humans Win EZ!! +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ GG! 人类赢得EZ!! +",
+      "TW": "+ GG! 人類贏得EZ!! +",
+      "US": "+ GG! Humans Win EZ!! +",
+      "JP": "GG! ヒューマンが勝ちます!!",
+      "KR": "+ GG! 인간이 이길 수 있습니다!! +"
+    }
   },
   "+ Everyone RTV! for Frostdrake! +": {
     "Translation": "+ Everyone RTV! for Frostdrake! +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "+ Everyone RTV! for Frostdrake! +",
+      "JP": "",
+      "KR": "+ 모든 RTV! for Frostdrake! +"
+    }
   }
 }

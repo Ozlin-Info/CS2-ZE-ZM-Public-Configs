@@ -1,134 +1,327 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map made by Ice (STEAM_1:0:40636353) ": {
     "Translation": " Map made by Ice (STEAM_1:0:40636353) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Ice (STEAM_1:0:40636353)",
+      "TW": "地圖作者：Ice (STEAM_1:0:40636353)",
+      "US": "Map by Ice (STEAM_1:0:40636353)",
+      "JP": "マップ制作：Ice (STEAM_1:0:40636353)",
+      "KR": "맵 제작: Ice (STEAM_1:0:40636353)"
+    }
   },
   " Platforms leave in 10 seconds ": {
     "Translation": " Platforms leave in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台在10秒内离开",
+      "TW": "平臺在10秒內離開",
+      "US": "Platforms leave in 10 seconds",
+      "JP": "プラットフォームは10秒で離れる",
+      "KR": "플랫폼은 10초 만에 떠나게 됩니다."
+    }
   },
   " Teleports enabling in 25 seconds ": {
     "Translation": " Teleports enabling in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleports enabling in 25 seconds",
+      "JP": "",
+      "KR": "텔레포트는 25초 만에 가능하다."
+    }
   },
   " Teleports are open, split up! ": {
     "Translation": " Teleports are open, split up! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleports are open, split up!",
+      "JP": "",
+      "KR": "텔레포트는 열려 있고, 분열되어 있습니다!"
+    }
   },
   " First blockade will break in 30 seconds ": {
     "Translation": " First blockade will break in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一封锁将在30秒内破裂",
+      "TW": "第一封鎖將在30秒內破裂",
+      "US": "First blockade will break in 30 seconds",
+      "JP": "最初のブロックは30秒で破壊される。",
+      "KR": "첫 번째 차단은 30 초 안에 끊어질 것입니다."
+    }
   },
   " Second blockade will break in 10 seconds ": {
     "Translation": " Second blockade will break in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二次封锁将在10秒内破裂",
+      "TW": "第二次封鎖將在10秒內破裂",
+      "US": "Second blockade will break in 10 seconds",
+      "JP": "",
+      "KR": "두 번째 차단은 10 초 안에 끊어질 것입니다."
+    }
   },
   " Press all the buttons to open the door ": {
     "Translation": " Press all the buttons to open the door ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下所有按钮打开门",
+      "TW": "按下所有按鈕開啟門",
+      "US": "Press all the buttons to open the door",
+      "JP": "すべてのボタンを押してドアを開ける。",
+      "KR": "모든 버튼을 눌러 문을 열 수 있습니다."
+    }
   },
   " 1 button pressed ": {
     "Translation": " 1 button pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1 按下按钮",
+      "TW": "1 按下按鈕",
+      "US": "1 button pressed",
+      "JP": "1 ボタンを押す",
+      "KR": "1 버튼을 눌러"
+    }
   },
   " Both bottom buttons pressed ": {
     "Translation": " Both bottom buttons pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下下双按钮",
+      "TW": "按下下雙按鈕",
+      "US": "Both bottom buttons pressed",
+      "JP": "両方のボタンが押されます。",
+      "KR": "두 버튼 모두 눌러서"
+    }
   },
   " Top button will be available in 10 seconds ": {
     "Translation": " Top button will be available in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "顶部按钮将在10秒内可用",
+      "TW": "頂部按鈕將在10秒內可用",
+      "US": "Top button will be available in 10 seconds",
+      "JP": "トップボタンは10秒で利用できます。",
+      "KR": "상단 버튼은 10초 안에 사용할 수 있습니다."
+    }
   },
   " Door will open in 15 seconds ": {
     "Translation": " Door will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " Door will open in 10 seconds ": {
     "Translation": " Door will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   " Door will open in 20 seconds ": {
     "Translation": " Door will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " Press all buttons to trigger or defend until the doors to automatically break ": {
     "Translation": " Press all buttons to trigger or defend until the doors to automatically break ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下所有按钮启动或防御,直到门自动破裂",
+      "TW": "按下所有按鈕啟動或防禦,直到門自動破裂",
+      "US": "Press all buttons to trigger or defend until the doors to automatically break",
+      "JP": "すべてのボタンを押して、ドアが自動的に壊れるまで、起動または防御します。",
+      "KR": "모든 버튼을 눌러 문이 자동으로 깨질 때까지 시작하거나 방어합니다."
+    }
   },
   " This map requires ZombieReborn (github.com/Source2ZE/ZombieReborn) to be played. ": {
     "Translation": " This map requires ZombieReborn (github.com/Source2ZE/ZombieReborn) to be played. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此地图需要 ZombieReborn (github.com/Source2ZE/ZombieReborn) 播放。",
+      "TW": "此地圖需要 ZombieReborn (github.com/Source2ZE/ZombieReborn) 播放。",
+      "US": "This map requires ZombieReborn (github.com/Source2ZE/ZombieReborn) to be played.",
+      "JP": "この地図では ZombieReborn (github.com/Source2ZE/ZombieReborn) をプレイする必要があります。",
+      "KR": "이 지도에서 ZombieReborn (github.com/Source2ZE/ZombieReborn)을 재생할 필요가 있습니다."
+    }
   },
   " Please join a server running the plugin to play Zombie Escape (ze_) maps ": {
     "Translation": " Please join a server running the plugin to play Zombie Escape (ze_) maps ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Please join a server running the plugin to play Zombie Escape (ze_) maps",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Sewer path opens in 10 seconds! ": {
     "Translation": " Sewer path opens in 10 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Sewer path opens in 10 seconds!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Door will open in 25 seconds ": {
     "Translation": " Door will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " Both buttons pressed ": {
     "Translation": " Both buttons pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下两个按钮",
+      "TW": "按下兩個按鈕",
+      "US": "Both buttons pressed",
+      "JP": "両ボタンが押す",
+      "KR": "두 버튼이 눌러"
+    }
   },
   " Blockade breaks in 20 seconds ": {
     "Translation": " Blockade breaks in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封锁在20秒内破裂",
+      "TW": "封鎖在20秒內破裂",
+      "US": "Blockade breaks in 20 seconds",
+      "JP": "ブロックは20秒で解体",
+      "KR": "20초 만에 차단이 끊어지다."
+    }
   },
   " The blockades will break in 25 seconds ": {
     "Translation": " The blockades will break in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封锁将在25秒内崩溃",
+      "TW": "封鎖將在25秒內崩潰",
+      "US": "The blockades will break in 25 seconds",
+      "JP": "ブロックは25秒で崩壊する。",
+      "KR": "25초 안에 차단이 끊어질 것이다."
+    }
   },
   " Red liquid will rise in 10 seconds ": {
     "Translation": " Red liquid will rise in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "红液在10秒内会上升",
+      "TW": "紅液在10秒內會上升",
+      "US": "Red liquid will rise in 10 seconds",
+      "JP": "赤い液体が10秒で上昇する。",
+      "KR": "빨간색 액체가 10초 안에 상승할 것입니다."
+    }
   },
   " The blockade will break in 25 seconds ": {
     "Translation": " The blockade will break in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封锁将在25秒内崩溃",
+      "TW": "封鎖將在25秒內崩潰",
+      "US": "The blockade will break in 25 seconds",
+      "JP": "ブロックは25秒で崩壊する。",
+      "KR": "차단이 25초 안에 끊어질 것이다."
+    }
   },
   " Survive for 20 seconds! ": {
     "Translation": " Survive for 20 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存20秒!",
+      "TW": "生存20秒!",
+      "US": "Survive for 20 seconds!",
+      "JP": "20秒で生き残る!",
+      "KR": "20초 동안 살아남아라!"
+    }
   },
   " There's no where left to go! We need to kill the zombies! ": {
     "Translation": " There's no where left to go! We need to kill the zombies! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没什么地方去!我们需要杀死僵尸!",
+      "TW": "沒什麼地方去!我們需要殺死殭屍!",
+      "US": "There's no where left to go! We need to kill the zombies!",
+      "JP": "どこにも行かない!ゾンビを殺す必要がある!",
+      "KR": "이곳에 가야 할 곳은 없어!우리는 좀비를 죽여야합니다!"
+    }
   }
 }

@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY thegregster101": {
     "Translation": "MAP BY thegregster101",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：thegregster101",
+      "TW": "地圖作者：thegregster101",
+      "US": "Map by thegregster101",
+      "JP": "マップ制作：thegregster101",
+      "KR": "맵 제작: thegregster101"
+    }
   },
   "TRAM LEAVES 10 SECONDS": {
     "Translation": "TRAM LEAVES 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车长达10秒",
+      "TW": "電車長達10秒",
+      "US": "TRAM LEAVES 10 SECONDS",
+      "JP": "トラムは10秒。",
+      "KR": "트램은 10초가 걸린다."
+    }
   },
   "AFK TELEPORTING 20 SECONDS": {
     "Translation": "AFK TELEPORTING 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TELEPORTING 20 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   "AFK TELEPORTING 10 SECONDS": {
     "Translation": "AFK TELEPORTING 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TELEPORTING 10 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   " AFK & HUNTERS HAVE BEEN TELEPORTED": {
     "Translation": " AFK & HUNTERS HAVE BEEN TELEPORTED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK&HUNTERS 已被电话传输",
+      "TW": "AFK&HUNTERS 已被電話傳輸",
+      "US": "AFK & HUNTERS HAVE BEEN TELEPORTED",
+      "JP": "",
+      "KR": ""
+    }
   },
   "RESCUE BOAT & HELI INBOUND 60 SECONDS": {
     "Translation": "RESCUE BOAT & HELI INBOUND 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "《救船与海利》60秒",
+      "TW": "《救船與海利》60秒",
+      "US": "RESCUE BOAT & HELI INBOUND 60 SECONDS",
+      "JP": "ボート&ヘリの救出 60秒",
+      "KR": "구조 보트 & 헬리 60초"
+    }
   },
   "BOAT LEAVING 15 SECONDS": {
     "Translation": "BOAT LEAVING 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船长15秒",
+      "TW": "船長15秒",
+      "US": "BOAT LEAVING 15 SECONDS",
+      "JP": "ボートは15秒。",
+      "KR": "배는 15초를 걷다."
+    }
   },
   "HELI LEAVING 20 SECONDS": {
     "Translation": "HELI LEAVING 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈利长达20秒",
+      "TW": "哈利長達20秒",
+      "US": "HELI LEAVING 20 SECONDS",
+      "JP": "ハリウッド20秒",
+      "KR": "엘리야 20초"
+    }
   },
   "HELI LEAVING 10 SECONDS": {
     "Translation": "HELI LEAVING 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈利花了10秒",
+      "TW": "哈利花了10秒",
+      "US": "HELI LEAVING 10 SECONDS",
+      "JP": "ハリウッド 10秒",
+      "KR": "엘리야 10초"
+    }
   },
   "USE RADIO TO CALL FOR HELP!": {
     "Translation": "USE RADIO TO CALL FOR HELP!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用广播电台,请求帮助!",
+      "TW": "使用廣播電臺,請求幫助!",
+      "US": "USE RADIO TO CALL FOR HELP!",
+      "JP": "ラジオで助けを求める!",
+      "KR": "라디오를 사용하여 도움을 요청하십시오!"
+    }
   },
   "NUKE IN 10 SECONDS": {
     "Translation": "NUKE IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 10 秒后发生！",
+      "TW": "核爆將在 10 秒後發生！",
+      "US": "Nuke in 10 seconds!",
+      "JP": "10秒後に核爆発！",
+      "KR": "10초 후 핵폭발이 발생합니다!"
+    }
   },
   "NUKE IN 5 SECONDS": {
     "Translation": "NUKE IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 5 秒后发生！",
+      "TW": "核爆將在 5 秒後發生！",
+      "US": "Nuke in 5 seconds!",
+      "JP": "5秒後に核爆発！",
+      "KR": "5초 후 핵폭발이 발생합니다!"
+    }
   }
 }

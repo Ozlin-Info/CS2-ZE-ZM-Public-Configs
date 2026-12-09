@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 25sec ": {
     "Translation": " 25sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒",
+      "TW": "25秒",
+      "US": "25s",
+      "JP": "25秒",
+      "KR": "25초"
+    }
   },
   " 5sec ": {
     "Translation": " 5sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "Find the Trigger to break the door": {
     "Translation": "Find the Trigger to break the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寻找打破门的拖拉机",
+      "TW": "尋找打破門的拖拉機",
+      "US": "Find the Trigger to break the door",
+      "JP": "ドアを壊すためのトリガーを見つける",
+      "KR": "문을 깨는 트리거를 찾아라."
+    }
   },
   " 20 sec ": {
     "Translation": " 20 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   " 15sec ": {
     "Translation": " 15sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
   },
   " 45sec ": {
     "Translation": " 45sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45秒",
+      "TW": "45秒",
+      "US": "45s",
+      "JP": "45秒",
+      "KR": "45초"
+    }
   },
   "20sec ": {
     "Translation": "20sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "5sec ": {
     "Translation": "5sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   " 10sec ": {
     "Translation": " 10sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   " 30sec ": {
     "Translation": " 30sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   " 20sec ": {
     "Translation": " 20sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   " 35sec ": {
     "Translation": " 35sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒",
+      "TW": "35秒",
+      "US": "35s",
+      "JP": "35秒",
+      "KR": "35초"
+    }
   },
   "Shield has been picked up": {
     "Translation": "Shield has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "盾牌被抓获",
+      "TW": "盾牌被抓獲",
+      "US": "Shield has been picked up",
+      "JP": "シールドが取り上げられました。",
+      "KR": "쉴드가 뽑혀있다."
+    }
   }
 }

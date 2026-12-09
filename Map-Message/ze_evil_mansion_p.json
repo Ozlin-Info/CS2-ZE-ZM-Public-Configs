@@ -1,269 +1,678 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "=Map By Westsiderain=": {
     "Translation": "=Map By Westsiderain=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Westsiderain",
+      "TW": "地圖作者：Westsiderain",
+      "US": "Map by Westsiderain",
+      "JP": "マップ制作：Westsiderain",
+      "KR": "맵 제작: Westsiderain"
+    }
   },
   "=SPECIAL THANKS TO SCA SERVER FOR BETA TESTING!=": {
     "Translation": "=SPECIAL THANKS TO SCA SERVER FOR BETA TESTING!=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= 特别感谢 SCA 伺服器为 beta 测试!=",
+      "TW": "= 特別感謝 SCA 伺服器為 beta 測試!=",
+      "US": "=SPECIAL THANKS TO SCA SERVER FOR BETA TESTING!=",
+      "JP": "ベータテストのためのSCAサーバーへの特別な感謝!=",
+      "KR": "=BETA 테스트를 위한 SCA 서버에 대한 특별 감사!="
+    }
   },
   "= SCACLAN.COM  50.31.65.61:27015 =": {
     "Translation": "= SCACLAN.COM  50.31.65.61:27015 =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "= SCACLAN.COM  50.31.65.61:27015 =",
+      "JP": "",
+      "KR": ""
+    }
   },
   "GET TO THE MANSION!": {
     "Translation": "GET TO THE MANSION!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达曼西安!",
+      "TW": "到達曼西安!",
+      "US": "GET TO THE MANSION!",
+      "JP": "マンションへ行こう!",
+      "KR": "맨션으로 가자!"
+    }
   },
   "=Main door opens in 10 seconds!=": {
     "Translation": "=Main door opens in 10 seconds!=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主门在10秒内打开!",
+      "TW": "主門在10秒內開啟!",
+      "US": "=Main door opens in 10 seconds!=",
+      "JP": "メインドアは10秒で開きます!",
+      "KR": "주인공 문은 10초 안에 열립니다!"
+    }
   },
   "=Hold here for 40 seconds=": {
     "Translation": "=Hold here for 40 seconds=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "=Hold here for 40 seconds=",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   "Zombies ate the main gate!": {
     "Translation": "Zombies ate the main gate!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸吃了大门!",
+      "TW": "殭屍吃了大門!",
+      "US": "Zombies ate the main gate!",
+      "JP": "ゾンビが主なゲートを食べた!",
+      "KR": "좀비는 주요 문을 먹었다!"
+    }
   },
   "Lightning:  How bout some hardcore S&M boys?  Press the red button!!": {
     "Translation": "Lightning:  How bout some hardcore S&M boys?  Press the red button!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Lightning: 如何打破一些硬体 S&M 男孩? 按下红色按钮!!!",
+      "TW": "Lightning: 如何打破一些硬體 S&M 男孩? 按下紅色按鈕!!!",
+      "US": "Lightning:  How bout some hardcore S&M boys?  Press the red button!!",
+      "JP": "ライトニング: いくつかのハードコアのS&Mの男の子はどうする? 赤ボタンを押す!!",
+      "KR": "S&M 소년은 어떻게 하드 코어를 잡을 수 있습니까? 빨간색 버튼을 누르십시오!!"
+    }
   },
   "=Detonating=": {
     "Translation": "=Detonating=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= 爆炸=",
+      "TW": "= 爆炸=",
+      "US": "=Detonating=",
+      "JP": "デトナリング=",
+      "KR": "= 탐색 ="
+    }
   },
   "=Toilet Defense System Activated=": {
     "Translation": "=Toilet Defense System Activated=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洗手间防御系统已启动",
+      "TW": "洗手間防禦系統已啟動",
+      "US": "=Toilet Defense System Activated=",
+      "JP": "トイレ防衛システムがアクティベート=",
+      "KR": "= 화장실 방어 시스템 활성화="
+    }
   },
   "=Door opens in 10 seconds.=": {
     "Translation": "=Door opens in 10 seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "=Door opens in 10 seconds.=",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "=DOOR JAMMED! FIND ANOTHER WAY OUT!=": {
     "Translation": "=DOOR JAMMED! FIND ANOTHER WAY OUT!=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "=DOOR JAMMED! FIND ANOTHER WAY OUT!=",
+      "JP": "ドア・ジャムド! 外へ向かう方法を見つけてください!",
+      "KR": ""
+    }
   },
   "Zombies held back for 5 seconds.": {
     "Translation": "Zombies held back for 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies held back for 5 seconds.",
+      "JP": "ゾンビは5秒間振り返った。",
+      "KR": "좀비는 5초 동안 뒤를 잡았다."
+    }
   },
   "Those Planks Look Oftly Flimsy!": {
     "Translation": "Those Planks Look Oftly Flimsy!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这些花板看起来很常见!",
+      "TW": "這些花板看起來很常見!",
+      "US": "Those Planks Look Oftly Flimsy!",
+      "JP": "よく見えるフライトはフライト!",
+      "KR": "이  ⁇ 은 종종  ⁇ 처럼 보입니다!"
+    }
   },
   "=Hold here for 30 Seconds.=": {
     "Translation": "=Hold here for 30 Seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "=Hold here for 30 Seconds.=",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "Sailor Moon: Hey Boys!  I'm So Horny!  Come Touch Me!": {
     "Translation": "Sailor Moon: Hey Boys!  I'm So Horny!  Come Touch Me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西雅图月亮:哦,男孩们!我很可怕!来触摸我!",
+      "TW": "西雅圖月亮:哦,男孩們!我很可怕!來觸控我!",
+      "US": "Sailor Moon: Hey Boys!  I'm So Horny!  Come Touch Me!",
+      "JP": "こんにちは!こんにちは!こんにちは!こんにちは!こんにちは!こんにちは!こんにちは!",
+      "KR": "사일러 월: Hey Boys! I'm So Horny! Come Touch Me!"
+    }
   },
   "=Zombies advance in 15 seconds.=": {
     "Translation": "=Zombies advance in 15 seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在15秒内进展",
+      "TW": "殭屍在15秒內進展",
+      "US": "=Zombies advance in 15 seconds.=",
+      "JP": "ゾンビは15秒で前進する。",
+      "KR": "좀비는 15초 안에 진전한다."
+    }
   },
   "Sailor Moon: I'M CUMMIN FOR YOU!": {
     "Translation": "Sailor Moon: I'M CUMMIN FOR YOU!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西雅图月亮:我为你而复活!",
+      "TW": "西雅圖月亮:我為你而復活!",
+      "US": "Sailor Moon: I'M CUMMIN FOR YOU!",
+      "JP": "サウル・ムーン:私はあなたのために復活します!",
+      "KR": "사일러 달 : 나는 당신을 위해 잔치!"
+    }
   },
   "=A Player Has Been Raped By Sailormoon.=": {
     "Translation": "=A Player Has Been Raped By Sailormoon.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个玩家被Sayermoon强奸。",
+      "TW": "一個玩家被Sayermoon強姦。",
+      "US": "=A Player Has Been Raped By Sailormoon.=",
+      "JP": "プレイヤーがサイラームーンによってレイプされた。",
+      "KR": "* 플레이어가 Sailormoon에 의해 강간당했습니다."
+    }
   },
   "=5 seconds remaining.=": {
     "Translation": "=5 seconds remaining.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩下5秒。",
+      "TW": "剩下5秒。",
+      "US": "=5 seconds remaining.=",
+      "JP": "残り5秒=",
+      "KR": "= 5 초 남아있다. ="
+    }
   },
   "=DOOR OPENED! Zombies held back for 5 seconds.=": {
     "Translation": "=DOOR OPENED! Zombies held back for 5 seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "=DOOR OPENED! Zombies held back for 5 seconds.=",
+      "JP": "ドアオープン!ゾンビは5秒間振り返った。",
+      "KR": ""
+    }
   },
   "Does this copter have enough fuel?": {
     "Translation": "Does this copter have enough fuel?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那么,这块石头是否有足够的燃料呢?",
+      "TW": "那麼,這塊石頭是否有足夠的燃料呢?",
+      "US": "Does this copter have enough fuel?",
+      "JP": "このコプターには燃料が足りるのか?",
+      "KR": "이 코터는 충분한 연료를 가지고 있습니까?"
+    }
   },
   "=Helicopter Departing in 10 Seconds.=": {
     "Translation": "=Helicopter Departing in 10 Seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在10秒内起飞",
+      "TW": "直升機在10秒內起飛",
+      "US": "=Helicopter Departing in 10 Seconds.=",
+      "JP": "ヘリコプターは10秒で出発する。",
+      "KR": "헬리콥터가 10초 안에 출발한다."
+    }
   },
   "=MAYDAY! MAYDAY!!!=": {
     "Translation": "=MAYDAY! MAYDAY!!!=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的",
+      "TW": "是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的",
+      "US": "=MAYDAY! MAYDAY!!!=",
+      "JP": "月曜日! 月曜日!!!",
+      "KR": ""
+    }
   },
   "=Hold here for 20 seconds=": {
     "Translation": "=Hold here for 20 seconds=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "=Hold here for 20 seconds=",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "WE'RE GOING DOWN!!!": {
     "Translation": "WE'RE GOING DOWN!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们正在下载!!!",
+      "TW": "我們正在下載!!!",
+      "US": "WE'RE GOING DOWN!!!",
+      "JP": "降りて行こう!!!",
+      "KR": "우리는 아래로 가고 있습니다!!"
+    }
   },
   "=WE'RE GOING DOWN!=": {
     "Translation": "=WE'RE GOING DOWN!=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我们正在下载!”",
+      "TW": "“我們正在下載!”",
+      "US": "=WE'RE GOING DOWN!=",
+      "JP": "「俺は下がる!」",
+      "KR": "우리는 아래로 가고 있습니다! ="
+    }
   },
   "=Door opened!  Zombies held back 5 seconds.=": {
     "Translation": "=Door opened!  Zombies held back 5 seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "=Door opened!  Zombies held back 5 seconds.=",
+      "JP": "ドアが開いた!ゾンビが5秒間戻ってくる。",
+      "KR": "* 문이 열려있다! 5초 뒤로 잡힌 좀비"
+    }
   },
   "=Door opens in 20 seconds.=": {
     "Translation": "=Door opens in 20 seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "=Door opens in 20 seconds.=",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "=Door opens in 5 seconds.=": {
     "Translation": "=Door opens in 5 seconds.=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "=Door opens in 5 seconds.=",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " Zombies are trapped for 15 secs or til CTs find a solution.": {
     "Translation": " Zombies are trapped for 15 secs or til CTs find a solution.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies are trapped for 15 secs or til CTs find a solution.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "=Zombies released in 3 seconds=": {
     "Translation": "=Zombies released in 3 seconds=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "=Zombies released in 3 seconds=",
+      "JP": "ゾンビが3秒でリリース",
+      "KR": "3초 만에 풀려난 좀비"
+    }
   },
   "-=Map By Westsiderain=-": {
     "Translation": "-=Map By Westsiderain=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-=地图 由 Westsiderain=-",
+      "TW": "-=地圖 由 Westsiderain=-",
+      "US": "-=Map By Westsiderain=-",
+      "JP": "地図 西側=西側=",
+      "KR": "-=Map By 웨스트시데라인=-"
+    }
   },
   "-=SPECIAL THANKS TO SCA SERVER FOR BETA TESTING!=-": {
     "Translation": "-=SPECIAL THANKS TO SCA SERVER FOR BETA TESTING!=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=SPECIAL THANKS TO SCA SERVER FOR BETA TESTING!=-",
+      "JP": "ベータテストのためのSCAサーバーへの特別のおかげです!",
+      "KR": "-=BETA 테스트를 위한 SCA 서버에 대한 특별 감사!=-"
+    }
   },
   "-= SCACLAN.COM  50.31.65.61:27015 =-": {
     "Translation": "-= SCACLAN.COM  50.31.65.61:27015 =-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-= SCACLAN.COM  50.31.65.61:27015 =-",
+      "JP": "",
+      "KR": ""
+    }
   },
   "-=Detonating=-": {
     "Translation": "-=Detonating=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= 爆炸 = -",
+      "TW": "= 爆炸 = -",
+      "US": "-=Detonating=-",
+      "JP": "デトナリング=",
+      "KR": "- = 폭발 = -"
+    }
   },
   "-=Main door opens in 10 seconds!=-": {
     "Translation": "-=Main door opens in 10 seconds!=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主门在10秒内打开!",
+      "TW": "主門在10秒內開啟!",
+      "US": "-=Main door opens in 10 seconds!=-",
+      "JP": "主なドアが10秒で開きます!",
+      "KR": "-=마인드 문은 10초 안에 열립니다!=-"
+    }
   },
   "-=Hold here for 40 seconds=-": {
     "Translation": "-=Hold here for 40 seconds=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "-=Hold here for 40 seconds=-",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   "-=Toilet Defense System Activated=-": {
     "Translation": "-=Toilet Defense System Activated=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洗手间防御系统启动",
+      "TW": "洗手間防禦系統啟動",
+      "US": "-=Toilet Defense System Activated=-",
+      "JP": "トイレ防衛システムがアクティベート=-",
+      "KR": "화장실 방어 시스템 활성화"
+    }
   },
   "-=Defense System Activated.=-": {
     "Translation": "-=Defense System Activated.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御系统已启动。",
+      "TW": "防禦系統已啟動。",
+      "US": "-=Defense System Activated.=-",
+      "JP": "防御システムがアクティベート。",
+      "KR": "-= 방어 시스템 활성화"
+    }
   },
   "Lightning: Oooo Yeah!!! Did that hurt?": {
     "Translation": "Lightning: Oooo Yeah!!! Did that hurt?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "⁇ :是啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "TW": "⁇ :是啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "US": "Lightning: Oooo Yeah!!! Did that hurt?",
+      "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
+      "KR": ""
+    }
   },
   "-=Door opens in 10 seconds.=-": {
     "Translation": "-=Door opens in 10 seconds.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "-=Door opens in 10 seconds.=-",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "-=DOOR JAMMED! FIND ANOTHER WAY OUT!=-": {
     "Translation": "-=DOOR JAMMED! FIND ANOTHER WAY OUT!=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=DOOR JAMMED! FIND ANOTHER WAY OUT!=-",
+      "JP": "",
+      "KR": ""
+    }
   },
   "-=Zombies advance in 15 seconds.=-": {
     "Translation": "-=Zombies advance in 15 seconds.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在15秒内进展",
+      "TW": "殭屍在15秒內進展",
+      "US": "-=Zombies advance in 15 seconds.=-",
+      "JP": "ゾンビは15秒で前進する。",
+      "KR": "좀비는 15초 안에 진전한다."
+    }
   },
   "-=Hold here for 30 Seconds.=-": {
     "Translation": "-=Hold here for 30 Seconds.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "-=Hold here for 30 Seconds.=-",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "-=A Player Has Been Raped By Sailormoon.=-": {
     "Translation": "-=A Player Has Been Raped By Sailormoon.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个玩家被萨勒月强奸。",
+      "TW": "一個玩家被薩勒月強姦。",
+      "US": "-=A Player Has Been Raped By Sailormoon.=-",
+      "JP": "プレイヤーがレイプされたのはサイラームーン(Sailormoon)",
+      "KR": "-= 플레이어가 Sailormoon에 의해 강간되었습니다."
+    }
   },
   "-=5 seconds remaining.=-": {
     "Translation": "-=5 seconds remaining.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=5 seconds remaining.=-",
+      "JP": "残り5秒～～～～～",
+      "KR": "- 5 초 남아있다 =-"
+    }
   },
   "-=DOOR OPENED! Zombies held back for 5 seconds.=-": {
     "Translation": "-=DOOR OPENED! Zombies held back for 5 seconds.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=DOOR OPENED! Zombies held back for 5 seconds.=-",
+      "JP": "",
+      "KR": ""
+    }
   },
   "-=Helicopter Departing in 10 Seconds.=-": {
     "Translation": "-=Helicopter Departing in 10 Seconds.=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在10秒内起飞",
+      "TW": "直升機在10秒內起飛",
+      "US": "-=Helicopter Departing in 10 Seconds.=-",
+      "JP": "ヘリコプターは10秒で出発する。",
+      "KR": "헬리콥터가 10초 안에 출발한다."
+    }
   },
   "-=MAYDAY! MAYDAY!!!=-": {
     "Translation": "-=MAYDAY! MAYDAY!!!=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,是的,是的,是的,是的,是的!!!",
+      "TW": "是的,是的,是的,是的,是的,是的!!!",
+      "US": "-=MAYDAY! MAYDAY!!!=-",
+      "JP": "",
+      "KR": "월요일이야말로 월요일이야말로 월요일이야말로 월요일이야말로 월요일이야말로 월요일이다!!"
+    }
   },
   "-=Hold here for 20 seconds=-": {
     "Translation": "-=Hold here for 20 seconds=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "-=Hold here for 20 seconds=-",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "-=WE'RE GOING DOWN!=-": {
     "Translation": "-=WE'RE GOING DOWN!=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我们正在下载!”",
+      "TW": "“我們正在下載!”",
+      "US": "-=WE'RE GOING DOWN!=-",
+      "JP": "俺は下がる!!(笑)",
+      "KR": "우리는 아래로 내려가고 있습니다! =-"
+    }
   }
 }

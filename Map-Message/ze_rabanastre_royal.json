@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE_RABANASTRE_ROYAL ": {
     "Translation": " ZE_RABANASTRE_ROYAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_RABANASTRE_ROYAL",
+      "TW": "ZE_RABANASTRE_ROYAL",
+      "US": "ZE_RABANASTRE_ROYAL",
+      "JP": "ZE_RABANASTRE_ROYAL",
+      "KR": "ZE_RABANASTRE_ROYAL"
+    }
   },
   " Map by Tianli ": {
     "Translation": " Map by Tianli ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Tianli",
+      "TW": "地圖作者：Tianli",
+      "US": "Map by Tianli",
+      "JP": "マップ制作：Tianli",
+      "KR": "맵 제작: Tianli"
+    }
   },
   " CS2 Version ported by Shana ": {
     "Translation": " CS2 Version ported by Shana ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 版本 由 Shana 携带",
+      "TW": "CS2 版本 由 Shana 攜帶",
+      "US": "CS2 Version ported by Shana",
+      "JP": "CS2 バージョン シャナ によってポート",
+      "KR": "CS2 버전 Shana에 의해 포트"
+    }
   },
   " Special thanks to Lishang,Koyomaple ": {
     "Translation": " Special thanks to Lishang,Koyomaple ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Lishang,Koyomaple",
+      "TW": "特別感謝Lishang,Koyomaple",
+      "US": "Special thanks to Lishang,Koyomaple",
+      "JP": "特別のおかげでLishang,Koyomaple",
+      "KR": "특별 감사 Lishang,Koyomaple"
+    }
   },
   " Normal Mode ": {
     "Translation": " Normal Mode ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "普通模式",
+      "TW": "普通模式",
+      "US": "Normal mode",
+      "JP": "ノーマルモード",
+      "KR": "일반 모드"
+    }
   },
   " The path will clear in 20 seconds ": {
     "Translation": " The path will clear in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在20秒内清晰",
+      "TW": "路線將在20秒內清晰",
+      "US": "The path will clear in 20 seconds",
+      "JP": "20秒で道が明るくなる。",
+      "KR": "20초 안에 길이 밝아질 것이다."
+    }
   }
 }

@@ -1,149 +1,366 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Boat 1 leaving in 10secs.": {
     "Translation": "Boat 1 leaving in 10secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船1在10秒内出发。",
+      "TW": "船1在10秒內出發。",
+      "US": "Boat 1 leaving in 10secs.",
+      "JP": "ボート1は10秒で出る。",
+      "KR": "배 1은 10secs에서 출발합니다."
+    }
   },
   "Boat 2 leaving in 5secs.": {
     "Translation": "Boat 2 leaving in 5secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船2在5秒内离开。",
+      "TW": "船2在5秒內離開。",
+      "US": "Boat 2 leaving in 5secs.",
+      "JP": "ボート2は5秒で出る。",
+      "KR": "배 2는 5secs에서 출발합니다."
+    }
   },
   "Tram leaving in 10secs.": {
     "Translation": "Tram leaving in 10secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车在10秒内出发",
+      "TW": "電車在10秒內出發",
+      "US": "Tram leaving in 10secs.",
+      "JP": "電車は10秒で出る。",
+      "KR": "트램은 10초 안에 출발합니다."
+    }
   },
   "Bobsled leaving in 5secs.": {
     "Translation": "Bobsled leaving in 5secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "布布斯特在5秒内离开。",
+      "TW": "布布斯特在5秒內離開。",
+      "US": "Bobsled leaving in 5secs.",
+      "JP": "ボブセッドは5秒で出る。",
+      "KR": "5초 안에  ⁇ 을  ⁇ 다."
+    }
   },
   "Boat 4 leaving in 10secs.": {
     "Translation": "Boat 4 leaving in 10secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4号船在10秒内出发。",
+      "TW": "4號船在10秒內出發。",
+      "US": "Boat 4 leaving in 10secs.",
+      "JP": "ボート4は10秒で出る。",
+      "KR": "배 4은 10secs에서 출발합니다."
+    }
   },
   "Boat 3 leaving in 10secs.": {
     "Translation": "Boat 3 leaving in 10secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船3在10秒内出发。",
+      "TW": "船3在10秒內出發。",
+      "US": "Boat 3 leaving in 10secs.",
+      "JP": "ボート3は10秒で出る。",
+      "KR": "배 3 10초에 출발합니다."
+    }
   },
   "First shortcuts opening in 15secs.": {
     "Translation": "First shortcuts opening in 15secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开幕式在15秒内开幕。",
+      "TW": "開幕式在15秒內開幕。",
+      "US": "First shortcuts opening in 15secs.",
+      "JP": "最初の短縮は15秒で開きます。",
+      "KR": "첫 번째 짧은 열기 15secs."
+    }
   },
   "Ice Wall breaking in 10secs.": {
     "Translation": "Ice Wall breaking in 10secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冰墙在10秒内破裂",
+      "TW": "冰牆在10秒內破裂",
+      "US": "Ice Wall breaking in 10secs.",
+      "JP": "アイスウォールが10秒で壊れる。",
+      "KR": "얼음 벽이 10초 만에 붕괴됩니다."
+    }
   },
   "Armory open.": {
     "Translation": "Armory open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Armory 开放",
+      "TW": "Armory 開放",
+      "US": "Armory open.",
+      "JP": "オープンアーモニー",
+      "KR": "아르메니오가 열려있다."
+    }
   },
   "...WashTub leaving in 3secs...": {
     "Translation": "...WashTub leaving in 3secs...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...WashTub在3秒内离开",
+      "TW": "...WashTub在3秒內離開",
+      "US": "...WashTub leaving in 3secs...",
+      "JP": "ワシントンが3秒で出る...",
+      "KR": "WashTub은 3초 안에 출발합니다."
+    }
   },
   "Final Boat leaving in 75secs.": {
     "Translation": "Final Boat leaving in 75secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一艘船在75秒内出发。",
+      "TW": "最後一艘船在75秒內出發。",
+      "US": "Final Boat leaving in 75secs.",
+      "JP": "最終ボートは75秒で出発。",
+      "KR": "최종 배는 75초 내에 출발한다."
+    }
   },
   "WashTub leaving in 65secs.": {
     "Translation": "WashTub leaving in 65secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "WashTub 在 65secs 中出发。",
+      "TW": "WashTub 在 65secs 中出發。",
+      "US": "WashTub leaving in 65secs.",
+      "JP": "WashTubは65秒で出る。",
+      "KR": "워치튜브는 65초 안에 출발합니다."
+    }
   },
   "Second shortcuts opening in 15secs.": {
     "Translation": "Second shortcuts opening in 15secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个短片在15秒内打开。",
+      "TW": "第二個短片在15秒內開啟。",
+      "US": "Second shortcuts opening in 15secs.",
+      "JP": "",
+      "KR": "두 번째 짧은 열기 15secs."
+    }
   },
   "WashTub leaving in 30secs.": {
     "Translation": "WashTub leaving in 30secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "WashTub 在 30secs 中出发。",
+      "TW": "WashTub 在 30secs 中出發。",
+      "US": "WashTub leaving in 30secs.",
+      "JP": "ワシントブは30秒で出る。",
+      "KR": "30초 안에 워치 튜브를 꺼낸다."
+    }
   },
   "Final Boat leaving in 30secs.": {
     "Translation": "Final Boat leaving in 30secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一艘船在30秒内出发。",
+      "TW": "最後一艘船在30秒內出發。",
+      "US": "Final Boat leaving in 30secs.",
+      "JP": "最終ボートは30秒で出発。",
+      "KR": "최종 배는 30초 안에 출발한다."
+    }
   },
   "WashTub leaving in 5secs.": {
     "Translation": "WashTub leaving in 5secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "WashTub 在 5secs 中出售",
+      "TW": "WashTub 在 5secs 中出售",
+      "US": "WashTub leaving in 5secs.",
+      "JP": "WashTubは5秒で出る。",
+      "KR": "워치 튜브는 5초 안에 출발합니다."
+    }
   },
   "Final Boat leaving in 5secs.": {
     "Translation": "Final Boat leaving in 5secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一艘船在5秒内出发。",
+      "TW": "最後一艘船在5秒內出發。",
+      "US": "Final Boat leaving in 5secs.",
+      "JP": "最後のボートは5秒で出発。",
+      "KR": "최종 배는 5초 안에 출발한다."
+    }
   },
   "Nuke in 10secs.": {
     "Translation": "Nuke in 10secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内点。",
+      "TW": "10秒內點。",
+      "US": "Nuke in 10secs.",
+      "JP": "10セクシーでノック。",
+      "KR": "10초에 니크"
+    }
   },
   "5": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "Gate opening in 75secs.": {
     "Translation": "Gate opening in 75secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在75秒内打开。",
+      "TW": "門在75秒內開啟。",
+      "US": "Gate opening in 75secs.",
+      "JP": "ドアは75秒で開きます。",
+      "KR": "문은 75secs에서 열립니다."
+    }
   },
   "Gate opening in 30secs.": {
     "Translation": "Gate opening in 30secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内打开。",
+      "TW": "門在30秒內開啟。",
+      "US": "Gate opening in 30secs.",
+      "JP": "ドアのオープンは30秒。",
+      "KR": "문 열기 30초"
+    }
   },
   "Gate opening in 5secs.": {
     "Translation": "Gate opening in 5secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在5秒内打开。",
+      "TW": "門在5秒內開啟。",
+      "US": "Gate opening in 5secs.",
+      "JP": "ドアは5秒で開きます。",
+      "KR": "문은 5초에 열립니다."
+    }
   },
   "Start up the Helicopter.": {
     "Translation": "Start up the Helicopter.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开启直升机。",
+      "TW": "開啟直升機。",
+      "US": "Start up the Helicopter.",
+      "JP": "ヘリコプターを起動。",
+      "KR": "헬리콥터를 시작합니다."
+    }
   },
   "Helicopter leaving in 5secs.": {
     "Translation": "Helicopter leaving in 5secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在5秒内出发",
+      "TW": "直升機在5秒內出發",
+      "US": "Helicopter leaving in 5secs.",
+      "JP": "ヘリコプターは5秒で出発。",
+      "KR": "헬리콥터는 5초 안에 출발한다."
+    }
   }
 }

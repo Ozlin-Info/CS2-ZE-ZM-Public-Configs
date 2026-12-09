@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Door open in 45 seconds": {
     "Translation": "Door open in 45 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 45 秒后打开！",
+      "TW": "門將在 45 秒後開啟！",
+      "US": "Door opens in 45 seconds!",
+      "JP": "45秒後に扉が開く！",
+      "KR": "45초 후 문이 열립니다!"
+    }
   },
   "Teleport activates in 25 seconds": {
     "Translation": "Teleport activates in 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport activates in 25 seconds",
+      "JP": "",
+      "KR": "텔레포트는 25초 만에 활성화됩니다."
+    }
   },
   "Afk teleport in 10 seconds": {
     "Translation": "Afk teleport in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 10 秒后启动！",
+      "TW": "AFK 傳送將在 10 秒後啟動！",
+      "US": "AFK teleport in 10 seconds!",
+      "JP": "10秒後に AFK 転送が作動する！",
+      "KR": "10초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   " Door open in 40 seconds ": {
     "Translation": " Door open in 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 40 秒后打开！",
+      "TW": "門將在 40 秒後開啟！",
+      "US": "Door opens in 40 seconds!",
+      "JP": "40秒後に扉が開く！",
+      "KR": "40초 후 문이 열립니다!"
+    }
   },
   " Afk teleport in 20 seconds ": {
     "Translation": " Afk teleport in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 20 秒后启动！",
+      "TW": "AFK 傳送將在 20 秒後啟動！",
+      "US": "AFK teleport in 20 seconds!",
+      "JP": "20秒後に AFK 転送が作動する！",
+      "KR": "20초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   " Door open in 15 seconds ": {
     "Translation": " Door open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " Door open in 25 seconds ": {
     "Translation": " Door open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "Afk teleport in 15 seconds": {
     "Translation": "Afk teleport in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 15 秒后启动！",
+      "TW": "AFK 傳送將在 15 秒後啟動！",
+      "US": "AFK teleport in 15 seconds!",
+      "JP": "15秒後に AFK 転送が作動する！",
+      "KR": "15초 후 AFK 순간이동이 시작됩니다!"
+    }
   }
 }

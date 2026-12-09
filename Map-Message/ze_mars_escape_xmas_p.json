@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "After a long trip to mars you finally land but something strange has happened...": {
     "Translation": "After a long trip to mars you finally land but something strange has happened...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "经过漫长的火星之旅,你终于登陆了,但奇怪的事情发生了......",
+      "TW": "經過漫長的火星之旅,你終於登陸了,但奇怪的事情發生了......",
+      "US": "After a long trip to mars you finally land but something strange has happened...",
+      "JP": "火星への長い旅の後、あなたはようやく着陸しますが、何か不思議なことが起こりました。",
+      "KR": "긴 여행 후에 마침내 당신은 착륙하지만 이상한 일이 일어났다 ..."
+    }
   },
   "IT'S CHRISTMAS!!!!!!!!!!!": {
     "Translation": "IT'S CHRISTMAS!!!!!!!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是圣诞节!!!",
+      "TW": "這是聖誕節!!!",
+      "US": "IT'S CHRISTMAS!!!!!!!!!!!",
+      "JP": "クリスマスは・・・!!!",
+      "KR": "크리스마스가 될 것 같아요!!!"
+    }
   },
   "Map made by Xquality, remixed by Santa, models from Luffaren": {
     "Translation": "Map made by Xquality, remixed by Santa, models from Luffaren",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Xquality, remixed by Santa, models from Luffaren",
+      "TW": "地圖作者：Xquality, remixed by Santa, models from Luffaren",
+      "US": "Map by Xquality, remixed by Santa, models from Luffaren",
+      "JP": "マップ制作：Xquality, remixed by Santa, models from Luffaren",
+      "KR": "맵 제작: Xquality, remixed by Santa, models from Luffaren"
+    }
   },
   "You are starting to feel uneasy about Christmas this year...": {
     "Translation": "You are starting to feel uneasy about Christmas this year...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你今年开始对圣诞节感到不舒服......",
+      "TW": "你今年開始對聖誕節感到不舒服......",
+      "US": "You are starting to feel uneasy about Christmas this year...",
+      "JP": "今年のクリスマスに不快感を感じようとしている...",
+      "KR": "올해 크리스마스에 대해 불편함을 느끼기 시작합니다."
+    }
   },
   "Maybe you shouldn't open your presents...": {
     "Translation": "Maybe you shouldn't open your presents...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许你不应该打开你的礼物......",
+      "TW": "也許你不應該開啟你的禮物......",
+      "US": "Maybe you shouldn't open your presents...",
+      "JP": "おそらく、プレゼントを開く必要はないでしょう・・・。",
+      "KR": "당신은 당신의 선물을 열지 않아야 할지도 모른다."
+    }
   }
 }

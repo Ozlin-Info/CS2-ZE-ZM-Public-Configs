@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Original TF2 map by Litronom ": {
     "Translation": " Original TF2 map by Litronom ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原创 TF2 地图 by Litronom",
+      "TW": "原創 TF2 地圖 by Litronom",
+      "US": "Original TF2 map by Litronom",
+      "JP": "オリジナル TF2 マップ by Litronom",
+      "KR": "원래 TF2 지도 by Litronom"
+    }
   },
   " Edited for ZE by Soft Serve ": {
     "Translation": " Edited for ZE by Soft Serve ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "编辑为 ZE 由 Soft Serve",
+      "TW": "編輯為 ZE 由 Soft Serve",
+      "US": "Edited for ZE by Soft Serve",
+      "JP": "ZE によって Soft Serve によって編集",
+      "KR": "에 의해 편집 ZE by Soft Serve"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "OBJECTIVE - GREAT DEKU TREE'S MEADOW": {
     "Translation": "OBJECTIVE - GREAT DEKU TREE'S MEADOW",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉西洋文学 〉Great Decu Tree's Meadow",
+      "TW": "首頁 〉外文書 〉西洋文學 〉Great Decu Tree's Meadow",
+      "US": "OBJECTIVE - GREAT DEKU TREE'S MEADOW",
+      "JP": "目標 - グレート・デク・ツリーのメダウ",
+      "KR": "원제 : GREAT DEKU TREE'S MEADOW"
+    }
   },
   " 15 ": {
     "Translation": " 15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   " 30 ": {
     "Translation": " 30 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   }
 }

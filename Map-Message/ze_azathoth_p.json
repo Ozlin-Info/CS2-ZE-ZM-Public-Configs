@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By Ricca2554": {
     "Translation": "Map By Ricca2554",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Ricca2554",
+      "TW": "地圖作者：Ricca2554",
+      "US": "Map by Ricca2554",
+      "JP": "マップ制作：Ricca2554",
+      "KR": "맵 제작: Ricca2554"
+    }
   },
   "20": {
     "Translation": "20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   "Zombie Teleport Soon": {
     "Translation": "Zombie Teleport Soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Teleport Soon",
+      "JP": "",
+      "KR": "좀비 텔레포트 곧"
+    }
   },
   "30": {
     "Translation": "30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   "Door Will Open Soon": {
     "Translation": "Door Will Open Soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门即将开放",
+      "TW": "門即將開放",
+      "US": "Door Will Open Soon",
+      "JP": "ドアはすぐに開きます。",
+      "KR": "곧 문이 열리게 될 것이다."
+    }
   },
   "25": {
     "Translation": "25",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25",
+      "TW": "25",
+      "US": "25",
+      "JP": "25",
+      "KR": "25"
+    }
   },
   "Boss Starting Soon": {
     "Translation": "Boss Starting Soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss Starting Soon",
+      "JP": "ボスはもうすぐ始まる。",
+      "KR": "곧 시작하는 보스"
+    }
   },
   "Escape The Temple": {
     "Translation": "Escape The Temple",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃避寺庙",
+      "TW": "逃避寺廟",
+      "US": "Escape The Temple",
+      "JP": "神殿から逃げる",
+      "KR": "성전에서 탈출"
+    }
   },
   "NUKE 1m 30s": {
     "Translation": "NUKE 1m 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "NUKE 1m 30s",
+      "JP": "ノキ 1m 30s",
+      "KR": ""
+    }
   },
   "Keep Zombies In The Temple!!!": {
     "Translation": "Keep Zombies In The Temple!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把僵尸留在寺庙里!!!",
+      "TW": "把殭屍留在寺廟裡!!!",
+      "US": "Keep Zombies In The Temple!!!",
+      "JP": "神殿にゾンビを置いてください!!!",
+      "KR": "좀비를 성전에서 보관하십시오!!!"
+    }
   },
   "NUKE 1m": {
     "Translation": "NUKE 1m",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "NUKE 1m",
+      "JP": "1メートル",
+      "KR": ""
+    }
   }
 }

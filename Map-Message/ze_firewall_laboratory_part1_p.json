@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by FW =LightningZLaser=": {
     "Translation": "Map by FW =LightningZLaser=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：FW =LightningZLaser",
+      "TW": "地圖作者：FW =LightningZLaser",
+      "US": "Map by FW =LightningZLaser",
+      "JP": "マップ制作：FW =LightningZLaser",
+      "KR": "맵 제작: FW =LightningZLaser"
+    }
   },
   "www.FireWaLLCS.net/forums": {
     "Translation": "www.FireWaLLCS.net/forums",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "www.FireWaLLCS.net/论坛",
+      "TW": "www.FireWaLLCS.net/論壇",
+      "US": "www.FireWaLLCS.net/forums",
+      "JP": "www.FireWaLLCS.net/フォーラム",
+      "KR": "www.FireWaLLCS.net / 포럼"
+    }
   },
   "Door opening in 15 seconds...": {
     "Translation": "Door opening in 15 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在15秒内打开",
+      "TW": "門在15秒內開啟",
+      "US": "Door opening in 15 seconds...",
+      "JP": "15秒でドアが開きます。",
+      "KR": "15초 만에 문을 열어보세요~"
+    }
   },
   "Door opening in 5 seconds...": {
     "Translation": "Door opening in 5 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在5秒内打开",
+      "TW": "門在5秒內開啟",
+      "US": "Door opening in 5 seconds...",
+      "JP": "5秒でドアが開きます。",
+      "KR": "5초 안에 문을 열어보세요~"
+    }
   },
   "Map by FW -=LightningZLaser=-": {
     "Translation": "Map by FW -=LightningZLaser=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：FW -=LightningZLaser=-",
+      "TW": "地圖作者：FW -=LightningZLaser=-",
+      "US": "Map by FW -=LightningZLaser=-",
+      "JP": "マップ制作：FW -=LightningZLaser=-",
+      "KR": "맵 제작: FW -=LightningZLaser=-"
+    }
   }
 }

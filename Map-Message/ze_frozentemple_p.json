@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY GEORGE ": {
     "Translation": " MAP BY GEORGE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：GEORGE",
+      "TW": "地圖作者：GEORGE",
+      "US": "Map by GEORGE",
+      "JP": "マップ制作：GEORGE",
+      "KR": "맵 제작: GEORGE"
+    }
   },
   " THANKS TO STRUPPI. JENZ. SOFT SERVE. MOLTARD. AND LUFFAREN ": {
     "Translation": " THANKS TO STRUPPI. JENZ. SOFT SERVE. MOLTARD. AND LUFFAREN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你,谢谢你,谢谢你,谢谢你,谢谢你,谢谢你。",
+      "TW": "謝謝你,謝謝你,謝謝你,謝謝你,謝謝你,謝謝你。",
+      "US": "THANKS TO STRUPPI. JENZ. SOFT SERVE. MOLTARD. AND LUFFAREN",
+      "JP": "おかげさまで、おかげさまで、おかげさまで、おかげさまで、おかげさまで。",
+      "KR": ""
+    }
   },
   " TEMPLE OPENS IN 5 SECONDS ": {
     "Translation": " TEMPLE OPENS IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣殿在5秒内开放",
+      "TW": "聖殿在5秒內開放",
+      "US": "TEMPLE OPENS IN 5 SECONDS",
+      "JP": "神殿が5秒で開かれる。",
+      "KR": "5초 만에 성전이 열립니다."
+    }
   },
   " WELL DONE! DOOR OPENS IN 20 SECONDS ": {
     "Translation": " WELL DONE! DOOR OPENS IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门!",
+      "TW": "20秒內開啟門!",
+      "US": "WELL DONE! DOOR OPENS IN 20 SECONDS",
+      "JP": "ドアは20秒で開きます。",
+      "KR": "20초 안에 문을 열어주세요~"
+    }
   },
   " DOORS OPEN IN 20 SECONDS ": {
     "Translation": " DOORS OPEN IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门",
+      "TW": "20秒內開啟門",
+      "US": "DOORS OPEN IN 20 SECONDS",
+      "JP": "20秒でドアを開く",
+      "KR": "20초 안에 문이 열립니다."
+    }
   },
   " DOOR OPENS IN 40 SECONDS ": {
     "Translation": " DOOR OPENS IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 40 秒后打开！",
+      "TW": "門將在 40 秒後開啟！",
+      "US": "Door opens in 40 seconds!",
+      "JP": "40秒後に扉が開く！",
+      "KR": "40초 후 문이 열립니다!"
+    }
   },
   " DOOR OPENS IN 25 SECONDS ": {
     "Translation": " DOOR OPENS IN 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " IT LOOKS LIKE THE LEVER HAS FROZEN SOLID ": {
     "Translation": " IT LOOKS LIKE THE LEVER HAS FROZEN SOLID ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它看起来像冰冷的左",
+      "TW": "它看起來像冰冷的左",
+      "US": "IT LOOKS LIKE THE LEVER HAS FROZEN SOLID",
+      "JP": "左は冷凍したように見える。",
+      "KR": "얼어붙은 것처럼 보인다."
+    }
   },
   " WE CAN LIGHT THIS BRAZIER TO HELP THAW IT OUT ": {
     "Translation": " WE CAN LIGHT THIS BRAZIER TO HELP THAW IT OUT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以照亮这条线路来帮助它出来。",
+      "TW": "我們可以照亮這條線路來幫助它出來。",
+      "US": "WE CAN LIGHT THIS BRAZIER TO HELP THAW IT OUT",
+      "JP": "このブレーキを照らして外に出るのを助けることができます。",
+      "KR": "우리는 그것을 꺼내는 데 도움을 줄 수있는이 브레이저를 빛낼 수 있습니다."
+    }
   },
   " WE HAVE TO HOLD OUT 1 MINUTE UNTIL IT THAWS. ": {
     "Translation": " WE HAVE TO HOLD OUT 1 MINUTE UNTIL IT THAWS. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WE HAVE TO HOLD OUT 1 MINUTE UNTIL IT THAWS.",
+      "JP": "",
+      "KR": "우리는 1 분 이내에 그것을 지켜야합니다."
+    }
   },
   " IT SHOULD BE THAWED OUT BY NOW. LETS GO! ": {
     "Translation": " IT SHOULD BE THAWED OUT BY NOW. LETS GO! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它应该从现在开始,让我们走吧!",
+      "TW": "它應該從現在開始,讓我們走吧!",
+      "US": "IT SHOULD BE THAWED OUT BY NOW. LETS GO!",
+      "JP": "やっぱり、今はやっぱりやっぱりやっぱりやっぱり!",
+      "KR": "지금부터 벗어날 수 있어요, 이제 가자!"
+    }
   },
   " WHAT IS THIS PLACE? ": {
     "Translation": " WHAT IS THIS PLACE? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方是什么?",
+      "TW": "這個地方是什麼?",
+      "US": "WHAT IS THIS PLACE?",
+      "JP": "この場所は何ですか?",
+      "KR": "이 장소는 무엇인가?"
+    }
   },
   " IT SEEMS LIKE THERE IS NO WAY OUT ": {
     "Translation": " IT SEEMS LIKE THERE IS NO WAY OUT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来像没有外面",
+      "TW": "看起來像沒有外面",
+      "US": "IT SEEMS LIKE THERE IS NO WAY OUT",
+      "JP": "見た目は、外に出ない。",
+      "KR": "밖으로 나갈 길이 없어 보이는 것처럼 보인다."
+    }
   },
   " RESIST UNTIL SOMETHING HAPPENS ": {
     "Translation": " RESIST UNTIL SOMETHING HAPPENS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "反抗某个时刻的出现",
+      "TW": "反抗某個時刻的出現",
+      "US": "RESIST UNTIL SOMETHING HAPPENS",
+      "JP": "いつかはハッペンに抵抗する",
+      "KR": "한 번의  ⁇ 에 저항하기"
+    }
   },
   " CRYSTALLIZE ": {
     "Translation": " CRYSTALLIZE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水晶",
+      "TW": "水晶",
+      "US": "CRYSTALLIZE",
+      "JP": "クリスタル",
+      "KR": "크리스탈화"
+    }
   },
   " ICY WIND ": {
     "Translation": " ICY WIND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "伊西·威恩",
+      "TW": "伊西·威恩",
+      "US": "ICY WIND",
+      "JP": "アイシー・ウィンド",
+      "KR": "아이키 윈드"
+    }
   },
   " CRYSTAL RAIN ": {
     "Translation": " CRYSTAL RAIN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水晶雨",
+      "TW": "水晶雨",
+      "US": "CRYSTAL RAIN",
+      "JP": "クリスタル雨",
+      "KR": "크리스탈 비"
+    }
   },
   " FROSTY BEAM ": {
     "Translation": " FROSTY BEAM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热烈的海滩",
+      "TW": "熱烈的海灘",
+      "US": "FROSTY BEAM",
+      "JP": "フロスティ・ビーム",
+      "KR": "프로스티 베임"
+    }
   }
 }

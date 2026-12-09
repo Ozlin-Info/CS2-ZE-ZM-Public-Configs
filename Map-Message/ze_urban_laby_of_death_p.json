@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Flamethrower has been picked up. ": {
     "Translation": " Flamethrower has been picked up. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Flamethrower 已被收集。",
+      "TW": "Flamethrower 已被收集。",
+      "US": "Flamethrower has been picked up.",
+      "JP": "フラメトロワーが取り上げられました。",
+      "KR": "Flamethrower는 꺼져 나왔습니다."
+    }
   },
   " Flamethrower lasts about 16 secs and can be toggled. ": {
     "Translation": " Flamethrower lasts about 16 secs and can be toggled. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Flamethrower 持续大约 16 秒,可被 toggled。",
+      "TW": "Flamethrower 持續大約 16 秒,可被 toggled。",
+      "US": "Flamethrower lasts about 16 secs and can be toggled.",
+      "JP": "フラメトロワーは約16秒の長さで、取り上げることができます。",
+      "KR": "Flamethrower는 약 16 초 동안 지속되며 타고 볼 수 있습니다."
+    }
   },
   " Freeze Ring has been picked up. ": {
     "Translation": " Freeze Ring has been picked up. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冷冻戒指已被收集。",
+      "TW": "冷凍戒指已被收集。",
+      "US": "Freeze Ring has been picked up.",
+      "JP": "冷凍指輪が取り上げられました。",
+      "KR": "냉동 반지가 꺼져있다."
+    }
   },
   " Freeze Ring has a cooldown of 60 secs. ": {
     "Translation": " Freeze Ring has a cooldown of 60 secs. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冷冻戒指有60秒的冷冻山。",
+      "TW": "冷凍戒指有60秒的冷凍山。",
+      "US": "Freeze Ring has a cooldown of 60 secs.",
+      "JP": "冷凍リングには60秒の冷凍があります。",
+      "KR": "냉동 반지는 60초의 냉동산을 가지고 있습니다."
+    }
   }
 }

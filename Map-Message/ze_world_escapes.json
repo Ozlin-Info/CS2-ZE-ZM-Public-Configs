@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[MAP INFO]  This map has been created by FuTuRe ": {
     "Translation": "[MAP INFO]  This map has been created by FuTuRe ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[MAP INFO] 此地图由 FuTuRe 创建",
+      "TW": "[MAP INFO] 此地圖由 FuTuRe 建立",
+      "US": "[MAP INFO]  This map has been created by FuTuRe",
+      "JP": "[MAP INFO] この地図はFuTuReによって作成されました",
+      "KR": "[MAP INFO] 이 지도는 FuTuRe에 의해 만들어졌습니다"
+    }
   },
   "[MAP INFO]  Special thanks to Syoudous for helping me with a lot of things! ": {
     "Translation": "[MAP INFO]  Special thanks to Syoudous for helping me with a lot of things! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[地图信息] 特别感谢Syoudous帮助我很多事情!",
+      "TW": "[地圖資訊] 特別感謝Syoudous幫助我很多事情!",
+      "US": "[MAP INFO]  Special thanks to Syoudous for helping me with a lot of things!",
+      "JP": "[MAP INFO] たくさんの事柄で私を助けてくださったSyoudousに特別に感謝します!",
+      "KR": "[MAP INFO] 많은 것들로 나를 도와주신 Syoudous에게 특별히 감사드립니다!"
+    }
   },
   " WORLD NUKE INCOMING IN 15 SECONDS! ": {
     "Translation": " WORLD NUKE INCOMING IN 15 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "世界零收入15秒!",
+      "TW": "世界零收入15秒!",
+      "US": "WORLD NUKE INCOMING IN 15 SECONDS!",
+      "JP": "15秒で世界収入!",
+      "KR": "15초 만에 세계를 망치고 있다!"
+    }
   },
   " WORLD NUKE INCOMING IN 10 SECONDS! ": {
     "Translation": " WORLD NUKE INCOMING IN 10 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "世界零收入10秒!",
+      "TW": "世界零收入10秒!",
+      "US": "WORLD NUKE INCOMING IN 10 SECONDS!",
+      "JP": "10秒でワールド・ノークが収入!",
+      "KR": "10초 만에 세계를 망치고 있다!"
+    }
   },
   " WORLD NUKE INCOMING IN 5 SECONDS! ": {
     "Translation": " WORLD NUKE INCOMING IN 5 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内世界零收入!",
+      "TW": "5秒內世界零收入!",
+      "US": "WORLD NUKE INCOMING IN 5 SECONDS!",
+      "JP": "5秒で世界収入!",
+      "KR": "5초 만에 세계를 망치고 있다!"
+    }
   }
 }

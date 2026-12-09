@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by Misaka": {
     "Translation": "Map made by Misaka",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Misaka",
+      "TW": "地圖作者：Misaka",
+      "US": "Map by Misaka",
+      "JP": "マップ制作：Misaka",
+      "KR": "맵 제작: Misaka"
+    }
   },
   "Port by Hephasfos": {
     "Translation": "Port by Hephasfos",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：Hephasfos",
+      "TW": "移植者：Hephasfos",
+      "US": "Port by Hephasfos",
+      "JP": "移植：Hephasfos",
+      "KR": "포팅: Hephasfos"
+    }
   },
   " No Short Cut ": {
     "Translation": " No Short Cut ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有短暂的切割",
+      "TW": "沒有短暫的切割",
+      "US": "No Short Cut",
+      "JP": "短縮なし",
+      "KR": "짧은 절단 없음"
+    }
   },
   " OHHHHHH ITS E PICK LEGEND !!! ": {
     "Translation": " OHHHHHH ITS E PICK LEGEND !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "OHHHHHH ITS E PICK LEGEND !!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " defend for 10 seconds ": {
     "Translation": " defend for 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "defend for 10 seconds",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   " defend for 30 seconds ": {
     "Translation": " defend for 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "defend for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   }
 }

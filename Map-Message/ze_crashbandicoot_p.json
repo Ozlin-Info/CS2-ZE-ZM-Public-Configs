@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "LEVEL 1": {
     "Translation": "LEVEL 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   "HOLD FOR 20 seconds": {
     "Translation": "HOLD FOR 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "HOLD FOR 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "GO!GO!GO!": {
     "Translation": "GO!GO!GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去吧!去吧!去吧!去吧!",
+      "TW": "去吧!去吧!去吧!去吧!",
+      "US": "GO!GO!GO!",
+      "JP": "こんにちは! こんにちは!",
+      "KR": ""
+    }
   },
   " SHOOT THE WALL ": {
     "Translation": " SHOOT THE WALL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击墙",
+      "TW": "射擊牆",
+      "US": "SHOOT THE WALL",
+      "JP": "壁を撃つ",
+      "KR": "벽을 쏘다"
+    }
   },
   "HOLD FOR 30 seconds": {
     "Translation": "HOLD FOR 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "HOLD FOR 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "HOLD FOR 10 seconds": {
     "Translation": "HOLD FOR 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "HOLD FOR 10 seconds",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   "LEVEL COMPLETED!!": {
     "Translation": "LEVEL COMPLETED!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水平已完成!!!",
+      "TW": "水平已完成!!!",
+      "US": "LEVEL COMPLETED!!",
+      "JP": "レベルが完了!!",
+      "KR": "수준이 완성되었습니다!!"
+    }
   },
   "LEVEL 2": {
     "Translation": "LEVEL 2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 2 关",
+      "TW": "第 2 關",
+      "US": "Level 2",
+      "JP": "レベル 2",
+      "KR": "레벨 2"
+    }
   },
   "GO!": {
     "Translation": "GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走！",
+      "TW": "走！",
+      "US": "GO!",
+      "JP": "行け！",
+      "KR": "가자!"
+    }
   },
   "STAY ON GLOWING AREA OR...": {
     "Translation": "STAY ON GLOWING AREA OR...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在滑雪场或...",
+      "TW": "留在滑雪場或...",
+      "US": "STAY ON GLOWING AREA OR...",
+      "JP": "空き地に立つか・・・。",
+      "KR": "지구에 앉아 있거나 ..."
+    }
   },
   "--- YOU WILL DIE WHEN BALLOON STARTS MOVING": {
     "Translation": "--- YOU WILL DIE WHEN BALLOON STARTS MOVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你会死的,当气球开始移动时",
+      "TW": "你會死的,當氣球開始移動時",
+      "US": "--- YOU WILL DIE WHEN BALLOON STARTS MOVING",
+      "JP": "バルソンが動き始める時、あなたは死ぬ。",
+      "KR": "- 당신은 발론이 움직이기 시작할 때 죽을 것입니다."
+    }
   },
   "CORTEX DOESNT TAKE DAMAGE FROM BULLETS": {
     "Translation": "CORTEX DOESNT TAKE DAMAGE FROM BULLETS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "科特克斯从报纸上获取数据",
+      "TW": "科特克斯從報紙上獲取資料",
+      "US": "CORTEX DOESNT TAKE DAMAGE FROM BULLETS",
+      "JP": "CORTEX DOESNT ブリュッセルからダマゲを取る",
+      "KR": "CORTEX DOESNT는 뉴스 레터에서 가을을 가져옵니다."
+    }
   },
   "TRY TO KILL IT WITH SOMETHING ELSE": {
     "Translation": "TRY TO KILL IT WITH SOMETHING ELSE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "试着和他一起杀死他",
+      "TW": "試著和他一起殺死他",
+      "US": "TRY TO KILL IT WITH SOMETHING ELSE",
+      "JP": "いつかと一緒に殺そうと",
+      "KR": "한 번에 그를 죽이려고 노력하십시오."
+    }
   }
 }

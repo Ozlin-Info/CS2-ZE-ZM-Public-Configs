@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE_GRACE": {
     "Translation": " ZE_GRACE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_GRACE",
+      "TW": "ZE_GRACE",
+      "US": "ZE_GRACE",
+      "JP": "ZE_GRACE",
+      "KR": "ZE_GRACE"
+    }
   },
   " Map by Tianli": {
     "Translation": " Map by Tianli",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Tianli",
+      "TW": "地圖作者：Tianli",
+      "US": "Map by Tianli",
+      "JP": "マップ制作：Tianli",
+      "KR": "맵 제작: Tianli"
+    }
   },
   " Special thanks : Easter": {
     "Translation": " Special thanks : Easter",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感恩:春天",
+      "TW": "特別感恩:春天",
+      "US": "Special thanks : Easter",
+      "JP": "特別感謝: イースター",
+      "KR": "특별한 감사 : 봄"
+    }
   },
   " Gold": {
     "Translation": " Gold",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黄金",
+      "TW": "黃金",
+      "US": "Gold",
+      "JP": "ゴールド",
+      "KR": "금"
+    }
   },
   " 30": {
     "Translation": " 30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   " 40": {
     "Translation": " 40",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40",
+      "TW": "40",
+      "US": "40",
+      "JP": "40",
+      "KR": "40"
+    }
   },
   " 20": {
     "Translation": " 20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " Something sinister happened in heaven ...": {
     "Translation": " Something sinister happened in heaven ...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天堂里发生了一些可怕的事情......",
+      "TW": "天堂裡發生了一些可怕的事情......",
+      "US": "Something sinister happened in heaven ...",
+      "JP": "天国で何か悲惨なことが起こった。",
+      "KR": "하늘에서 무언가 끔찍한 일이 일어났다."
+    }
   }
 }

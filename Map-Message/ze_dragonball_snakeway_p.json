@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "El Son Goku: Barco 2 se va en 10 segs": {
     "Translation": "El Son Goku: Boat 2 leaves in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: El Son Goku: Barco 2 se va en 10 segs",
+      "TW": "此分類上一篇: El Son Goku: Barco 2 se va en 10 segs",
+      "US": "El Son Goku: Boat 2 leaves in 10 seconds.",
+      "JP": "エル・ソン・ゴーコ:バルコ2は10セクションで行われる",
+      "KR": "El Son Goku: 바코 2 10세기"
+    }
   },
   "El Son Goku: El camion sale en 5 segundos": {
     "Translation": "El Son Goku: The truck leaves in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉El Son Goku: El camion sale in 5 seconds",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉El Son Goku: El camion sale in 5 seconds",
+      "US": "El Son Goku: The truck leaves in 5 seconds.",
+      "JP": "エル・ソン・ゴーコ:トラックが5秒で販売される",
+      "KR": "엘 소노 고쿠: 트럭 5초 만에 판매"
+    }
   },
   "El Son Goku: La puerta se abrira en 45 segs": {
     "Translation": "El Son Goku: The door will open in 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉El Son Goku: La puerta se abrira en 45 segs",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉El Son Goku: La puerta se abrira en 45 segs",
+      "US": "El Son Goku: The door will open in 45 seconds.",
+      "JP": "エル・ソン・ゴク:45セクションで開幕する扉",
+      "KR": "El Son Goku: La puerta se abrira 45 세기"
+    }
   },
   "El Son Goku: La puerta se a abierto sal del infierno": {
     "Translation": "El Son Goku: The door has opened; get out of hell.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: El Son Goku: La puerta se un abierto sal del infierno",
+      "TW": "此分類上一篇: El Son Goku: La puerta se un abierto sal del infierno",
+      "US": "El Son Goku: The door has opened; get out of hell.",
+      "JP": "エル・ソン・ゴク(El Son Goku: La puerta se un abierto sal del infierno)",
+      "KR": "엘 소노 고쿠: 오픈소리로 문을 열어라"
+    }
   },
   "El Son Goku: La puerta se abrira en 30 segs": {
     "Translation": "El Son Goku: The door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉El Son Goku: La puerta se abrira en 30 segs",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉El Son Goku: La puerta se abrira en 30 segs",
+      "US": "El Son Goku: The door will open in 30 seconds.",
+      "JP": "エル・ソン・ゴク(El Son Goku: La puerta se abrira en 30 segs)",
+      "KR": "엘 소노 고쿠: 30세기에 문이 열리다"
+    }
   },
   "El Son Goku: La puerta se abrira en 45 segundos a cubrir": {
     "Translation": "El Son Goku: The door will open in 45 seconds; cover yourself.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉El Son Goku: La puerta se abrira en 45 seconds a cubrir",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉El Son Goku: La puerta se abrira en 45 seconds a cubrir",
+      "US": "El Son Goku: The door will open in 45 seconds; cover yourself.",
+      "JP": "エル・ソン・ゴク(El Son Goku: La puerta se abrira en 45 seconds a cubrir)",
+      "KR": "엘 소노 고쿠: 45초 안에 문이 열리다"
+    }
   },
   "El Son Goku: Quedan 20 segundos aguanta queda poco": {
     "Translation": "El Son Goku: 20 seconds left; hang on, it's almost done.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: El Son Goku: Quedan 20 seconds aguanta queda poco",
+      "TW": "此分類上一篇: El Son Goku: Quedan 20 seconds aguanta queda poco",
+      "US": "El Son Goku: 20 seconds left; hang on, it's almost done.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "El Son Goku: 5 segundos preparate a correr": {
     "Translation": "El Son Goku: 5 seconds; get ready to run.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "El Son Goku: 5 seconds; get ready to run.",
+      "JP": "エル・ソン・ゴク(エル・ソン・ゴク):5秒間の走行準備",
+      "KR": "El Son Goku : 5 초의 경주 준비"
+    }
   },
   "El Son Goku: La puerta se a abierto corre al siguinte nivel": {
     "Translation": "El Son Goku: The door has opened; run to the next level.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉El Son Goku: La puerta se un abierto corre al seguinte nivel",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉El Son Goku: La puerta se un abierto corre al seguinte nivel",
+      "US": "El Son Goku: The door has opened; run to the next level.",
+      "JP": "エル・ソン・ゴク: 次のレベルで開かれた扉が走る",
+      "KR": "엘 소노 고쿠 : 다음 수준에서 열린 문을 닫습니다."
+    }
   }
 }

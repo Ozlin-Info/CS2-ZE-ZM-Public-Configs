@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Trazix": {
     "Translation": "Map by Trazix",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Trazix",
+      "TW": "地圖作者：Trazix",
+      "US": "Map by Trazix",
+      "JP": "マップ制作：Trazix",
+      "KR": "맵 제작: Trazix"
+    }
   },
   "CS2 by Nino": {
     "Translation": "CS2 by Nino",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：Nino",
+      "TW": "CS2 移植：Nino",
+      "US": "CS2 port by Nino",
+      "JP": "CS2移植：Nino",
+      "KR": "CS2 포팅: Nino"
+    }
   },
   "v2 Update by @Seth": {
     "Translation": "v2 Update by @Seth",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "v2 由 @Seth 更新",
+      "TW": "v2 由 @Seth 更新",
+      "US": "v2 Update by @Seth",
+      "JP": "v2 更新 @Seth",
+      "KR": "v2 @Seth에 의해 업데이트"
+    }
   },
   "Welcome on Objective NPST": {
     "Translation": "Welcome on Objective NPST",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到 Objective NPST！",
+      "TW": "歡迎來到 Objective NPST！",
+      "US": "Welcome to Objective NPST!",
+      "JP": "Objective NPST へようこそ！",
+      "KR": "Objective NPST에 오신 것을 환영합니다!"
+    }
   },
   "Good Luck !": {
     "Translation": "Good Luck !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运！",
+      "TW": "祝你好運！",
+      "US": "Good luck!",
+      "JP": "幸運を祈る！",
+      "KR": "행운을 빕니다!"
+    }
   }
 }

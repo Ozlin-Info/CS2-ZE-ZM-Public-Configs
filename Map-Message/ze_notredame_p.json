@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "###Map Made By Mononoke###": {
     "Translation": "###Map Made By Mononoke###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Mononoke",
+      "TW": "地圖作者：Mononoke",
+      "US": "Map by Mononoke",
+      "JP": "マップ制作：Mononoke",
+      "KR": "맵 제작: Mononoke"
+    }
   },
   "###Press E to use items###": {
     "Translation": "###Press E to use items###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "### 打印 E 使用项目##",
+      "TW": "### 列印 E 使用專案##",
+      "US": "###Press E to use items###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "###All items have 1 Minute Cooldown###": {
     "Translation": "###All items have 1 Minute Cooldown###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "###所有项目都有1分钟冷却###",
+      "TW": "###所有專案都有1分鐘冷卻###",
+      "US": "###All items have 1 Minute Cooldown###",
+      "JP": "###すべてのアイテムは1分間の冷却を有する###",
+      "KR": "###모든 항목은 1 분의 냉각을 가지고 있습니다##"
+    }
   },
   "###Doors will Open in 20 Seconds...Survive###": {
     "Translation": "###Doors will Open in 20 Seconds...Survive###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##门将在20秒内打开......Survive##",
+      "TW": "##門將在20秒內開啟......Survive##",
+      "US": "###Doors will Open in 20 Seconds...Survive###",
+      "JP": "ドアは20秒以内に開きます・・・Survive##",
+      "KR": "### 문은 20초 안에 열릴 것입니다."
+    }
   },
   "###Gutter Gate Will Open in 30 Seconds...Survive###": {
     "Translation": "###Gutter Gate Will Open in 30 Seconds...Survive###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "###Gutter Gate Will Open in 30 Seconds...Survive###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "###Gutter Gate Open...Run!###": {
     "Translation": "###Gutter Gate Open...Run!###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "###Gutter Gate Open...Run!###",
+      "JP": "ガッター・ゲート・オープン(ガッター・ゲート・オープン)",
+      "KR": ""
+    }
   },
   "### Undead Priest Active: Flame Thrower###": {
     "Translation": "### Undead Priest Active: Flame Thrower###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Undead Priest Active: Flame Thrower",
+      "TW": "此分類上一篇: Undead Priest Active: Flame Thrower",
+      "US": "### Undead Priest Active: Flame Thrower###",
+      "JP": "オリジナルタイトル: Undead Priest Active: Flame Thrower",
+      "KR": ""
+    }
   },
   "### Flame On ###": {
     "Translation": "### Flame On ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### Flame On ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### Flame Charged ###": {
     "Translation": "### Flame Charged ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### Flame Charged ###",
+      "JP": "",
+      "KR": "## 불이 켜져있다 ##"
+    }
   }
 }

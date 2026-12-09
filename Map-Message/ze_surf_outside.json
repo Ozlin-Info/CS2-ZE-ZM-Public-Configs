@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "##Many ideas come from ze_rizomata##": {
     "Translation": "##Many ideas come from ze_rizomata##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##很多想法来自 ze_rizomata#",
+      "TW": "##很多想法來自 ze_rizomata#",
+      "US": "##Many ideas come from ze_rizomata##",
+      "JP": "",
+      "KR": ""
+    }
   },
   "##thanks for your playing##": {
     "Translation": "##thanks for your playing##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你玩的“",
+      "TW": "謝謝你玩的“",
+      "US": "##thanks for your playing##",
+      "JP": "",
+      "KR": "# # 당신의 놀이에 대해 감사합니다 #"
+    }
   }
 }

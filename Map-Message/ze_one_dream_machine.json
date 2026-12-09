@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[S2ZE] CURRENT: CHAPTER I": {
     "Translation": "[S2ZE] CURRENT: CHAPTER I",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[S2ZE] CURRENT: CHAPTER I",
+      "JP": "",
+      "KR": ""
+    }
   },
   "[S2ZE] CHAPTER I - DOES ANYONE HEAR MY VOICE?": {
     "Translation": "[S2ZE] CHAPTER I - DOES ANYONE HEAR MY VOICE?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第2章 有人听我的声音吗?",
+      "TW": "第2章 有人聽我的聲音嗎?",
+      "US": "[S2ZE] CHAPTER I - DOES ANYONE HEAR MY VOICE?",
+      "JP": "第2章 誰か私の声を聞く?",
+      "KR": ""
+    }
   },
   "[S2ZE] GAME SAVED!": {
     "Translation": "[S2ZE] GAME SAVED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[S2ZE] GAME SAVED!",
+      "JP": "",
+      "KR": "[S2ZE] 게임이 보존되었습니다"
+    }
   },
   "ONE DREAM MACHINE | NEW VERSION": {
     "Translation": "ONE DREAM MACHINE | NEW VERSION",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梦幻机器 全新版本",
+      "TW": "夢幻機器 全新版本",
+      "US": "ONE DREAM MACHINE | NEW VERSION",
+      "JP": "ドリーム・マシン 新版",
+      "KR": "꿈의 기계, 새로운 버전"
+    }
   },
   "Enemy Mapea Soldier: Pull The Trigger.": {
     "Translation": "Enemy Mapea Soldier: Pull The Trigger.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敌人Mapea Soldier: Pull the Trigger。",
+      "TW": "敵人Mapea Soldier: Pull the Trigger。",
+      "US": "Enemy Mapea Soldier: Pull The Trigger.",
+      "JP": "敵マペア・ソルディエ:プール・ザ・トリガー",
+      "KR": "원래 제목: Enemy Mapea Soldier: Pull the Trigger"
+    }
   },
   "Enemy Mapea Soldier: Come On Mr Fr.": {
     "Translation": "Enemy Mapea Soldier: Come On Mr Fr.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敌人Mapea士兵:来吧先生。",
+      "TW": "敵人Mapea士兵:來吧先生。",
+      "US": "Enemy Mapea Soldier: Come On Mr Fr.",
+      "JP": "敵マペア兵士:来て先生に。",
+      "KR": "원제 : Enemy Mapea Soldier : Come On Mr. Fr."
+    }
   },
   "Enemy Mapea Soldier: Pull The Trigger!": {
     "Translation": "Enemy Mapea Soldier: Pull The Trigger!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敌人Mapea Soldier: Pull The Trigger!",
+      "TW": "敵人Mapea Soldier: Pull The Trigger!",
+      "US": "Enemy Mapea Soldier: Pull The Trigger!",
+      "JP": "敵マペア・ソルディア: トリガーを吹き飛ばす!",
+      "KR": "원제 : Enemy Mapea Soldier : Pull the Trigger!"
+    }
   },
   "Enemy Mapea Soldier: Lets Go Shoot Me!": {
     "Translation": "Enemy Mapea Soldier: Lets Go Shoot Me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敌人马佩亚士兵:让我们开枪!",
+      "TW": "敵人馬佩亞士兵:讓我們開槍!",
+      "US": "Enemy Mapea Soldier: Lets Go Shoot Me!",
+      "JP": "敵マペア兵士:私を撃ち去ろう!",
+      "KR": "원래 제목: Enemy Mapea Soldier: Let's Go Shoot Me!"
+    }
   },
   "Enemy Mapea Soldier: Shoot Me!": {
     "Translation": "Enemy Mapea Soldier: Shoot Me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敌人Mapea Soldier:射我!",
+      "TW": "敵人Mapea Soldier:射我!",
+      "US": "Enemy Mapea Soldier: Shoot Me!",
+      "JP": "敵マペア兵士:私を撃つ!",
+      "KR": "원래 제목: Enemy Mapea Soldier: Shoot Me!"
+    }
   },
   "Zombies Coming...": {
     "Translation": "Zombies Coming...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸来了......",
+      "TW": "殭屍來了......",
+      "US": "Zombies Coming...",
+      "JP": "ゾンビが来る...",
+      "KR": "좀비가 와서..."
+    }
   }
 }

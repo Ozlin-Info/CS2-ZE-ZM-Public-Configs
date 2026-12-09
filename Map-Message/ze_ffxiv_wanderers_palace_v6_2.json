@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_FFXIV_Wanderers_Palace ": {
     "Translation": " ze_FFXIV_Wanderers_Palace ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_FFXIV_Wanderers_Palace",
+      "TW": "ze_FFXIV_Wanderers_Palace",
+      "US": "ze_FFXIV_Wanderers_Palace",
+      "JP": "ze_FFXIV_Wanderers_Palace",
+      "KR": "ze_FFXIV_Wanderers_Palace"
+    }
   },
   " Map by Dakotec & Lishang ": {
     "Translation": " Map by Dakotec & Lishang ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Dakotec & Lishang",
+      "TW": "地圖作者：Dakotec & Lishang",
+      "US": "Map by Dakotec & Lishang",
+      "JP": "マップ制作：Dakotec & Lishang",
+      "KR": "맵 제작: Dakotec & Lishang"
+    }
   },
   " Easy Mode ": {
     "Translation": " Easy Mode ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "轻松模式",
+      "TW": "輕鬆模式",
+      "US": "Easy Mode",
+      "JP": "シンプルモード",
+      "KR": "쉬운 모드"
+    }
   },
   " Special thanks - Tianli ": {
     "Translation": " Special thanks - Tianli ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 - 蒂安利",
+      "TW": "特別感謝 - 蒂安利",
+      "US": "Special thanks - Tianli",
+      "JP": "特別感謝 - ティアニー",
+      "KR": "특별한 감사 - 티안리"
+    }
   },
   " Map ported by Waffel. Thanks to NiceShot, koen and jaek for helping. ": {
     "Translation": " Map ported by Waffel. Thanks to NiceShot, koen and jaek for helping. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图由 Waffel 提供. 感谢 NiceShot, koen 和 jaek 为帮助。",
+      "TW": "地圖由 Waffel 提供. 感謝 NiceShot, koen 和 jaek 為幫助。",
+      "US": "Map ported by Waffel. Thanks to NiceShot, koen and jaek for helping.",
+      "JP": "マップはワフェルによって提供され、NiceShotのおかげで、コインとジャックは助けを求めてきました。",
+      "KR": "덕분에 NiceShot, koen 및 jaek 도움."
+    }
   },
   " Map Update: 24/04/25 ": {
     "Translation": " Map Update: 24/04/25 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图更新: 24/04/25",
+      "TW": "地圖更新: 24/04/25",
+      "US": "Map Update: 24/04/25",
+      "JP": "地図更新: 24/04/25",
+      "KR": "지도 업데이트: 24/04/25"
+    }
   },
   " Map Update: 01/05/25 ": {
     "Translation": " Map Update: 01/05/25 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图更新: 01/05/25",
+      "TW": "地圖更新: 01/05/25",
+      "US": "Map Update: 01/05/25",
+      "JP": "地図更新日: 01/05/25",
+      "KR": "지도 업데이트: 01/05/25"
+    }
   },
   "Oops ": {
     "Translation": "Oops ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奥普斯",
+      "TW": "奧普斯",
+      "US": "Oops",
+      "JP": "オープン",
+      "KR": "오프스"
+    }
   },
   "and i m tired too ": {
     "Translation": "and i m tired too ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我也累了",
+      "TW": "我也累了",
+      "US": "and i m tired too",
+      "JP": "俺も疲れた。",
+      "KR": "저도 피곤해요"
+    }
   },
   "I apologize for my lie": {
     "Translation": "I apologize for my lie",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我为我的谎言道歉",
+      "TW": "我為我的謊言道歉",
+      "US": "I apologize for my lie",
+      "JP": "わたしの嘘に謝る。",
+      "KR": "내 거짓말에 대해 사과한다."
+    }
   },
   "cuz this version is v6_2 instead of v7 xD": {
     "Translation": "cuz this version is v6_2 instead of v7 xD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此版本是 v6_2 而不是 v7 xD",
+      "TW": "此版本是 v6_2 而不是 v7 xD",
+      "US": "cuz this version is v6_2 instead of v7 xD",
+      "JP": "このバージョンは v6_2 ではなく v7 xD です。",
+      "KR": "이 버전은 v6_2 대신 v7 xD입니다."
+    }
   },
   "Good luck wanderers.": {
     "Translation": "Good luck wanderers.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运,行人。",
+      "TW": "祝你好運,行人。",
+      "US": "Good luck wanderers.",
+      "JP": "おめでとう、ウォーター。",
+      "KR": "행운의 걷기사들"
+    }
   },
   "!daniel": {
     "Translation": "!daniel",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "丹尼尔",
+      "TW": "丹尼爾",
+      "US": "!daniel",
+      "JP": "ダニエル",
+      "KR": "다니엘"
+    }
   },
   "Slay goober": {
     "Translation": "Slay goober",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "滑雪谷歌",
+      "TW": "滑雪谷歌",
+      "US": "Slay goober",
+      "JP": "スライ・ゴーバー",
+      "KR": "슬라이 고버"
+    }
   }
 }

@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " [STORY] STAGE 1  PRISON ": {
     "Translation": " [STORY] STAGE 1  PRISON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[STORY] STAGE 1  PRISON",
+      "JP": "ステージ1 刑務所",
+      "KR": "[기사] 1단계 감옥"
+    }
   },
   " [STORY] We have met a nice guy in prison called slenderman  he wants to help us escape the prison! ": {
     "Translation": " [STORY] We have met a nice guy in prison called slenderman  he wants to help us escape the prison! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[STORY] We have met a nice guy in prison called slenderman  he wants to help us escape the prison!",
+      "JP": "私たちは、刑務所にいるかわいい男と出会ったが、彼は私たちを刑務所から逃げるのを助けようとしているスレンダーマンと呼ばれる。",
+      "KR": "우리는 감옥에서 우리를 도와주고 싶어하는 슬렌더맨이라고 불리는 귀여운 남자를 만났습니다!"
+    }
   },
   " [STORY] The old prison lies under the big forest of slender world ": {
     "Translation": " [STORY] The old prison lies under the big forest of slender world ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "古老的监狱在大森林的下方",
+      "TW": "古老的監獄在大森林的下方",
+      "US": "[STORY] The old prison lies under the big forest of slender world",
+      "JP": "古い刑務所は、スレンダー世界の大きな森の下にあります。",
+      "KR": "[사고] 오래된 교도소는 슬렌더 세계의 큰 숲 아래에 있습니다."
+    }
   },
   " [STORY] We will have to follow yellow lights that slenderman made for us to escape the prison ": {
     "Translation": " [STORY] We will have to follow yellow lights that slenderman made for us to escape the prison ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将不得不跟随黄色的灯光,滑雪者为我们创造了逃离监狱的目的。",
+      "TW": "我們將不得不跟隨黃色的燈光,滑雪者為我們創造了逃離監獄的目的。",
+      "US": "[STORY] We will have to follow yellow lights that slenderman made for us to escape the prison",
+      "JP": "黄色い光を追いかける必要があるのは、スレンダーマンが刑務所から逃げるために私たちのために作ったことだ。",
+      "KR": "[역사] 우리는 슬렌더맨이 우리를 위해 만든 노란 빛을 따라야합니다 감옥에서 탈출하기 위해"
+    }
   },
   " [STORY] Good luck and make sure the infected prisoners (aka zombies) dont leave the prison! ": {
     "Translation": " [STORY] Good luck and make sure the infected prisoners (aka zombies) dont leave the prison! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运,并确保受感染的囚犯(如同僵尸)不会离开监狱!",
+      "TW": "祝你好運,並確保受感染的囚犯(如同殭屍)不會離開監獄!",
+      "US": "[STORY] Good luck and make sure the infected prisoners (aka zombies) dont leave the prison!",
+      "JP": "こんばんは、感染した囚人(ゾンビなど)が刑務所を離れないようにしましょう!",
+      "KR": "[역사] 행운과 감염된 죄수들 (또는 좀비들)이 감옥을 떠나지 않는다는 것을 확신하십시오!"
+    }
   },
   " Teleporting HUMANS in 5 secs ": {
     "Translation": " Teleporting HUMANS in 5 secs ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting HUMANS in 5 secs",
+      "JP": "5秒で人類をテレポートする",
+      "KR": "5초 만에 인간을 텔레포트"
+    }
   },
   " Teleporting ZOMBIES in 5 secs ": {
     "Translation": " Teleporting ZOMBIES in 5 secs ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " Cover 20 seconds ": {
     "Translation": " Cover 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖20秒",
+      "TW": "覆蓋20秒",
+      "US": "Cover 20 seconds",
+      "JP": "20秒のカバー",
+      "KR": "덮개 20초"
+    }
   },
   " Cover 5 seconds ": {
     "Translation": " Cover 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖 5 秒",
+      "TW": "覆蓋 5 秒",
+      "US": "Cover 5 seconds",
+      "JP": "5秒のカバー",
+      "KR": "덮개 5초"
+    }
   },
   " [STORY] STAGE 1 - PRISON ": {
     "Translation": " [STORY] STAGE 1 - PRISON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[STORY] STAGE 1 - PRISON",
+      "JP": "ステージ1 - 刑務所",
+      "KR": "[기사] 1단계 - 감옥"
+    }
   },
   " [STORY] We have met a nice guy in prison called slenderman - he wants to help us escape the prison! ": {
     "Translation": " [STORY] We have met a nice guy in prison called slenderman - he wants to help us escape the prison! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们遇到了一个名叫滑雪人的人,他想帮助我们逃离监狱!",
+      "TW": "我們遇到了一個名叫滑雪人的人,他想幫助我們逃離監獄!",
+      "US": "[STORY] We have met a nice guy in prison called slenderman - he wants to help us escape the prison!",
+      "JP": "私たちは、刑務所でスレンダーマンと呼ばれる素敵な男と出会いました - 彼は私たちが刑務所から逃げるのを助けたい!",
+      "KR": "우리는 감옥에서 슬렌더맨이라고 불리는 친절한 남자를 만났습니다 - 그는 감옥에서 탈출하는 데 도움이되기를 원합니다!"
+    }
   }
 }

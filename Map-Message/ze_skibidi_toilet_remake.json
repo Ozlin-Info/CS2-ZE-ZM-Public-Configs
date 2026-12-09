@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[SKIBIDI] CURRENT: LEVEL 1": {
     "Translation": "[SKIBIDI] CURRENT: LEVEL 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 1 级",
+      "TW": "此分類上一篇: 1 級",
+      "US": "[SKIBIDI] CURRENT: LEVEL 1",
+      "JP": "",
+      "KR": "[스키비디] 현재 : 레벨 1"
+    }
   },
   "[SKIBIDI] DANGER: SKIBIDI DRIVERS": {
     "Translation": "[SKIBIDI] DANGER: SKIBIDI DRIVERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: SKIBIDI Drivers",
+      "TW": "此分類上一篇: SKIBIDI Drivers",
+      "US": "[SKIBIDI] DANGER: SKIBIDI DRIVERS",
+      "JP": "【スキービディ】危険:スキービディドライバー",
+      "KR": "[스키비디] 위험 : 스키비디 드라이버"
+    }
   },
   "[SKIBIDI] Be careful when crossing the street. These drivers are very careless.": {
     "Translation": "[SKIBIDI] Be careful when crossing the street. These drivers are very careless.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[SKIBIDI] 穿越街道时要小心,这些司机非常无关心。",
+      "TW": "[SKIBIDI] 穿越街道時要小心,這些司機非常無關心。",
+      "US": "[SKIBIDI] Be careful when crossing the street. These drivers are very careless.",
+      "JP": "[SKIBIDI] 通りを渡るときに気をつけましょう. これらのドライバーは非常に無関心です。",
+      "KR": "[SKIBIDI] 거리를 건너면 조심하십시오.이 운전자는 매우 무관심합니다."
+    }
   },
   "[SKIBIDI] Go To Location: PARK": {
     "Translation": "[SKIBIDI] Go To Location: PARK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[SKIBIDI] 去位置: 公园",
+      "TW": "[SKIBIDI] 去位置: 公園",
+      "US": "[SKIBIDI] Go To Location: PARK",
+      "JP": "[SKIBIDI] 場所へ行く: 公園",
+      "KR": "[스키비디] 위치로 가기 : 공원"
+    }
   },
   "[SKIBIDI] GİRİLMEZ: No Entry": {
     "Translation": "[SKIBIDI] GİRİLMEZ: No Entry",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 无入口",
+      "TW": "此分類上一篇: 無入口",
+      "US": "[SKIBIDI] GİRİLMEZ: No Entry",
+      "JP": "タイトル(英名):No Entry",
+      "KR": "[스카이비디] GİRILMEZ : No Entry"
+    }
   }
 }

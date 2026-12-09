@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Lorem Ipsum or 'What the fuck am I doing?' ": {
     "Translation": " Lorem Ipsum or 'What the fuck am I doing?' ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Lorem Ipsum 或《我做什么》",
+      "TW": "Lorem Ipsum 或《我做什麼》",
+      "US": "Lorem Ipsum or 'What the fuck am I doing?'",
+      "JP": "ローレム・イプスム「何をやっているの?」",
+      "KR": "Lorem Ipsum 또는 '내가 하는 엉덩이는 무엇입니까?'"
+    }
   },
   " Map by sTc ": {
     "Translation": " Map by sTc ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：sTc",
+      "TW": "地圖作者：sTc",
+      "US": "Map by sTc",
+      "JP": "マップ制作：sTc",
+      "KR": "맵 제작: sTc"
+    }
   },
   " Room One: Wait, I have seen this before... ": {
     "Translation": " Room One: Wait, I have seen this before... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房间一:等,我以前看过这件事......",
+      "TW": "房間一:等,我以前看過這件事......",
+      "US": "Room One: Wait, I have seen this before...",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Path opens up in 25 seconds ": {
     "Translation": " Path opens up in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路径在25秒内开启",
+      "TW": "路徑在25秒內開啟",
+      "US": "Path opens up in 25 seconds",
+      "JP": "道は25秒で開きます。",
+      "KR": "길이 25초 안에 열립니다."
+    }
   },
   " Room Two: Ah yes, the classic... ": {
     "Translation": " Room Two: Ah yes, the classic... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房间二:哦,是的,经典的...",
+      "TW": "房間二:哦,是的,經典的...",
+      "US": "Room Two: Ah yes, the classic...",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Survive for 120 seconds ": {
     "Translation": " Survive for 120 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存120秒",
+      "TW": "生存120秒",
+      "US": "Survive for 120 seconds",
+      "JP": "120秒で生き残る",
+      "KR": "120초 동안 살아남기"
+    }
   },
   " Zombies arrive in 20 seconds ": {
     "Translation": " Zombies arrive in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在20秒内到达",
+      "TW": "殭屍在20秒內到達",
+      "US": "Zombies arrive in 20 seconds",
+      "JP": "ゾンビが20秒で到着",
+      "KR": "좀비가 20초 안에 도착한다."
+    }
   },
   " 10 seconds left ": {
     "Translation": " 10 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " 3 ": {
     "Translation": " 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   " 2 ": {
     "Translation": " 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   " Zombies are trapped! Run to the portal! ": {
     "Translation": " Zombies are trapped! Run to the portal! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被抓住了!跑到门户!",
+      "TW": "殭屍被抓住了!跑到門戶!",
+      "US": "Zombies are trapped! Run to the portal!",
+      "JP": "ゾンビは捕まえられている! ポータルに走る!",
+      "KR": "좀비가 잡혀있다!포털로 달려가세요!"
+    }
   },
   " Zombies have been released! ": {
     "Translation": " Zombies have been released! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被释放了!",
+      "TW": "殭屍被釋放了!",
+      "US": "Zombies have been released!",
+      "JP": "ゾンビが解放されました!",
+      "KR": "좀비가 풀려났다!"
+    }
   },
   " Room Three: Can't see shit in this mist ": {
     "Translation": " Room Three: Can't see shit in this mist ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Room Three: Can't see shit in this mist",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

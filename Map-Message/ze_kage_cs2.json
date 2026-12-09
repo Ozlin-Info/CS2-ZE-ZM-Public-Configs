@@ -1,174 +1,431 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " WarmTime 60s": {
     "Translation": " WarmTime 60s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖60年代",
+      "TW": "溫暖60年代",
+      "US": "WarmTime 60s",
+      "JP": "ホットタイム 60s",
+      "KR": "뜨거운 시간 60"
+    }
   },
   " Stage1  ": {
     "Translation": " Stage1  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   "--Defense 35s--": {
     "Translation": "--Defense 35s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第35章 防守",
+      "TW": "第35章 防守",
+      "US": "--Defense 35s--",
+      "JP": "防御35S",
+      "KR": "- 방어 35s -"
+    }
   },
   "--z_road open in 7s--": {
     "Translation": "--z_road open in 7s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--z_road 在 7s 中开放",
+      "TW": "--z_road 在 7s 中開放",
+      "US": "--z_road open in 7s--",
+      "JP": "--z_road オープン 7s--",
+      "KR": "--z_road 7s에서 열려있는 -"
+    }
   },
   "--z_road open--": {
     "Translation": "--z_road open--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--z_road 开放 -",
+      "TW": "--z_road 開放 -",
+      "US": "--z_road open--",
+      "JP": "オープン・ロード・オープン・ロード・オープン",
+      "KR": "--z_road 오픈 -"
+    }
   },
   "--Defense 5s--": {
     "Translation": "--Defense 5s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御5S -",
+      "TW": "防禦5S -",
+      "US": "--Defense 5s--",
+      "JP": "防衛5S -",
+      "KR": "- 방어 5S -"
+    }
   },
   "--Defense 4s--": {
     "Translation": "--Defense 4s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守4S -",
+      "TW": "防守4S -",
+      "US": "--Defense 4s--",
+      "JP": "防衛4S -",
+      "KR": "- 방어 4S -"
+    }
   },
   "--Defense 3s--": {
     "Translation": "--Defense 3s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御3S -",
+      "TW": "防禦3S -",
+      "US": "--Defense 3s--",
+      "JP": "防御3S・・・",
+      "KR": "- 방어 3S -"
+    }
   },
   "--Defense 2s--": {
     "Translation": "--Defense 2s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御2S -",
+      "TW": "防禦2S -",
+      "US": "--Defense 2s--",
+      "JP": "防御2S -",
+      "KR": "- 방어 2S -"
+    }
   },
   "--Defense 1s--": {
     "Translation": "--Defense 1s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守1S -",
+      "TW": "防守1S -",
+      "US": "--Defense 1s--",
+      "JP": "防御1S～",
+      "KR": "- 방어 1S -"
+    }
   },
   "--GO GO GO--": {
     "Translation": "--GO GO GO--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去去去......",
+      "TW": "去去去......",
+      "US": "--GO GO GO--",
+      "JP": "行って行って・・・",
+      "KR": "가 가 가 가 가 가 가 가"
+    }
   },
   "--zombie coming in 8s--": {
     "Translation": "--zombie coming in 8s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--zombie coming in 8s--",
+      "JP": "ゾンビが8年ぶり・・・",
+      "KR": ""
+    }
   },
   "--Defense 25s--": {
     "Translation": "--Defense 25s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御25S -",
+      "TW": "防禦25S -",
+      "US": "--Defense 25s--",
+      "JP": "防衛25S～",
+      "KR": "- 방어 25s -"
+    }
   },
   "--z_road opened--": {
     "Translation": "--z_road opened--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--z_road 开放 -",
+      "TW": "--z_road 開放 -",
+      "US": "--z_road opened--",
+      "JP": "",
+      "KR": "--z_road 열려있는 -"
+    }
   },
   "--zombie coming in 5s--": {
     "Translation": "--zombie coming in 5s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--zombie coming in 5s--",
+      "JP": "ゾンビが5Sでやってくる・・・",
+      "KR": ""
+    }
   },
   "--zombie coming in 4s--": {
     "Translation": "--zombie coming in 4s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--zombie coming in 4s--",
+      "JP": "ゾンビは4Sでやってくる。",
+      "KR": ""
+    }
   },
   "--zombie coming in 3s--": {
     "Translation": "--zombie coming in 3s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--zombie coming in 3s--",
+      "JP": "ゾンビが3Sでやってくる・・・",
+      "KR": ""
+    }
   },
   "--zombie coming in 2s--": {
     "Translation": "--zombie coming in 2s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--zombie coming in 2s--",
+      "JP": "",
+      "KR": ""
+    }
   },
   "--zombie coming in 1s--": {
     "Translation": "--zombie coming in 1s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--zombie coming in 1s--",
+      "JP": "",
+      "KR": ""
+    }
   },
   "--zombie coming--": {
     "Translation": "--zombie coming--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--zombie coming--",
+      "JP": "ゾンビが来る・・・",
+      "KR": "좀비가 와서 -"
+    }
   },
   "--zombie teleport in 7s--": {
     "Translation": "--zombie teleport in 7s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 7 秒后传送！",
+      "TW": "殭屍將在 7 秒後傳送！",
+      "US": "--zombie teleport in 7s--",
+      "JP": "7秒後にゾンビが転送される！",
+      "KR": "7초 후 좀비가 순간이동합니다!"
+    }
   },
   "--Defense--": {
     "Translation": "--Defense--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守 -",
+      "TW": "防守 -",
+      "US": "--Defense--",
+      "JP": "防御・・・",
+      "KR": "방어 -"
+    }
   },
   "-- Z teleport in 5s  --": {
     "Translation": "-- Z teleport in 5s  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-- Z teleport in 5s  --",
+      "JP": "テレポート 5S で",
+      "KR": "- Z 텔레포트 5s -"
+    }
   },
   "-- Z teleport in 4s  --": {
     "Translation": "-- Z teleport in 4s  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-- Z teleport in 4s  --",
+      "JP": "テレポート 4S で",
+      "KR": "- Z 텔레포트 4s -"
+    }
   },
   "-- Z teleport in 3s  --": {
     "Translation": "-- Z teleport in 3s  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-- Z teleport in 3s  --",
+      "JP": "",
+      "KR": "- Z 텔레포트 3s -"
+    }
   },
   "-- Z teleport in 2s  --": {
     "Translation": "-- Z teleport in 2s  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-- Z teleport in 2s  --",
+      "JP": "テレポート2Sで、",
+      "KR": "-- Z 텔레포트 2s -"
+    }
   },
   "-- Z teleport in 1s  --": {
     "Translation": "-- Z teleport in 1s  --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-- Z teleport in 1s  --",
+      "JP": "",
+      "KR": "-- Z 텔레포트 1s -"
+    }
   },
   "--train leave in 10s--": {
     "Translation": "--train leave in 10s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "列车10分之内 -",
+      "TW": "列車10分之內 -",
+      "US": "--train leave in 10s--",
+      "JP": "列車休暇10分～",
+      "KR": "- 열차 퇴근 10시 -"
+    }
   },
   "--train leave in 5s--": {
     "Translation": "--train leave in 5s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在5S的假期",
+      "TW": "火車在5S的假期",
+      "US": "--train leave in 5s--",
+      "JP": "列車の休暇は5Sで・・・。",
+      "KR": "- 5S에서 열차를 떠나는 -"
+    }
   },
   "--train leave in 4s--": {
     "Translation": "--train leave in 4s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "列车在4S的假期 -",
+      "TW": "列車在4S的假期 -",
+      "US": "--train leave in 4s--",
+      "JP": "列車は4Sで・・・。",
+      "KR": "- 4S에서 열차를 떠나는 -"
+    }
   },
   "--train leave in 3s--": {
     "Translation": "--train leave in 3s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "列车在3S的假期 -",
+      "TW": "列車在3S的假期 -",
+      "US": "--train leave in 3s--",
+      "JP": "列車休暇は3S・・・",
+      "KR": "- 3S에서 열차 휴가 -"
+    }
   },
   "--train leave in 2s--": {
     "Translation": "--train leave in 2s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--train leave in 2s--",
+      "JP": "列車休暇2S～",
+      "KR": "- 기차 출발 2S -"
+    }
   },
   "--train leave in 1s--": {
     "Translation": "--train leave in 1s--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "--train leave in 1s--",
+      "JP": "列車の休暇は1S・・・。",
+      "KR": "- 1S에서 열차를 떠나야 한다."
+    }
   }
 }

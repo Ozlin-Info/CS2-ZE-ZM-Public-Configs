@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "### MAP CREATED BY CISNEROS ###": {
     "Translation": "### MAP CREATED BY CISNEROS ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：CISNEROS",
+      "TW": "地圖作者：CISNEROS",
+      "US": "Map by CISNEROS",
+      "JP": "マップ制作：CISNEROS",
+      "KR": "맵 제작: CISNEROS"
+    }
   },
   "### WELCOME TO ARTIKA BASE ###": {
     "Translation": "### WELCOME TO ARTIKA BASE ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "### 欢迎来到文章基础 ##",
+      "TW": "### 歡迎來到文章基礎 ##",
+      "US": "### WELCOME TO ARTIKA BASE ###",
+      "JP": "こんにちは、アーティストベースへ。",
+      "KR": ""
+    }
   },
   "### Objetive: Run for your life ###": {
     "Translation": "### Objetive: Run for your life ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##客观:为你的生活奔跑 ##",
+      "TW": "##客觀:為你的生活奔跑 ##",
+      "US": "### Objetive: Run for your life ###",
+      "JP": "目標:人生のために走る ##",
+      "KR": "### 목표 : 당신의 삶을 위해 달리기 ##"
+    }
   }
 }

@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Made by xXhamadryadesXx": {
     "Translation": "Map Made by xXhamadryadesXx",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：xXhamadryadesXx",
+      "TW": "地圖作者：xXhamadryadesXx",
+      "US": "Map by xXhamadryadesXx",
+      "JP": "マップ制作：xXhamadryadesXx",
+      "KR": "맵 제작: xXhamadryadesXx"
+    }
   },
   " CS2 Port by @Seth ": {
     "Translation": " CS2 Port by @Seth ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：@Seth",
+      "TW": "CS2 移植：@Seth",
+      "US": "CS2 port by @Seth",
+      "JP": "CS2移植：@Seth",
+      "KR": "CS2 포팅: @Seth"
+    }
   },
   "Wall will break in 20 sec": {
     "Translation": "Wall will break in 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙在20秒内将崩溃",
+      "TW": "牆在20秒內將崩潰",
+      "US": "Wall will break in 20 sec",
+      "JP": "20秒で壁が壊れる。",
+      "KR": "벽은 20초 안에 붕괴될 것이다."
+    }
   },
   "Doors will opens in 20 sec": {
     "Translation": "Doors will opens in 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在20秒内打开",
+      "TW": "門在20秒內開啟",
+      "US": "Doors will opens in 20 sec",
+      "JP": "ドアは20秒で開きます。",
+      "KR": "문은 20초 안에 열립니다."
+    }
   },
   "Shit ! the door is blocked ! Hold this position": {
     "Translation": "Shit ! the door is blocked ! Hold this position",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Shit ! the door is blocked ! Hold this position",
+      "JP": "ドアが閉まっている!この位置を保持する!",
+      "KR": "문이 닫혀 있습니다!이 위치를 유지하세요!"
+    }
   },
   "Hold this position for 20 sec": {
     "Translation": "Hold this position for 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置20秒",
+      "TW": "保持這個位置20秒",
+      "US": "Hold this position for 20 sec",
+      "JP": "このポジションを20秒間保持する",
+      "KR": "이 위치를 20초 동안 유지하십시오."
+    }
   },
   "Defend this position for 20 sec": {
     "Translation": "Defend this position for 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置20秒",
+      "TW": "保持這個位置20秒",
+      "US": "Defend this position for 20 sec",
+      "JP": "このポジションを20秒間守る。",
+      "KR": "이 위치를 20초 동안 방어하십시오."
+    }
   },
   "Defend this position 20 sec": {
     "Translation": "Defend this position 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保守这个位置20秒",
+      "TW": "保守這個位置20秒",
+      "US": "Defend this position 20 sec",
+      "JP": "このポジションを守る20秒",
+      "KR": "이 위치를 지키십시오 20 sec"
+    }
   },
   "Defend this position for 15 sec": {
     "Translation": "Defend this position for 15 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保守此位置15秒",
+      "TW": "保守此位置15秒",
+      "US": "Defend this position for 15 sec",
+      "JP": "このポジションを15秒間守る。",
+      "KR": "이 위치를 15초 동안 방어하십시오."
+    }
   },
   "Team Fall Back to the reactor room": {
     "Translation": "Team Fall Back to the reactor room",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "团队落后回到反应堆室",
+      "TW": "團隊落後回到反應堆室",
+      "US": "Team Fall Back to the reactor room",
+      "JP": "チームが反応器室に戻る。",
+      "KR": "팀은 반응기 방으로 돌아갔다."
+    }
   },
   "Defend the reactor for 20 sec": {
     "Translation": "Defend the reactor for 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御反应堆20秒",
+      "TW": "防禦反應堆20秒",
+      "US": "Defend the reactor for 20 sec",
+      "JP": "反応器を20秒間防御する",
+      "KR": "20초 동안 반응기를 방어한다."
+    }
   },
   "Fuck! the reactor is uncontrollable, exit the K-19": {
     "Translation": "Fuck! the reactor is uncontrollable, exit the K-19",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原子炉不受控制,K-19出发",
+      "TW": "原子爐不受控制,K-19出發",
+      "US": "Fuck! the reactor is uncontrollable, exit the K-19",
+      "JP": "原子炉はコントロールできない、K-19が出る",
+      "KR": ""
+    }
   },
   "Crate will break in 25 sec": {
     "Translation": "Crate will break in 25 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "克拉特将在25秒内破裂",
+      "TW": "克拉特將在25秒內破裂",
+      "US": "Crate will break in 25 sec",
+      "JP": "クラテは25秒で崩壊する。",
+      "KR": "크레이트는 25초 안에 붕괴될 것이다."
+    }
   },
   "Defend the exit for 25 sec": {
     "Translation": "Defend the exit for 25 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守出路25秒",
+      "TW": "防守出路25秒",
+      "US": "Defend the exit for 25 sec",
+      "JP": "25秒間の出口を守る。",
+      "KR": "출구를 25초 동안 방어하십시오."
+    }
   }
 }

@@ -1,129 +1,314 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map:forhidden voidoriginal made by Blackrock": {
     "Translation": "map:forhidden voidoriginal made by Blackrock",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图:Blackrock制作的预防版",
+      "TW": "地圖:Blackrock製作的預防版",
+      "US": "map:forhidden voidoriginal made by Blackrock",
+      "JP": "地図:ブラックロックによって作成された予防されたヴォイドリギナル",
+      "KR": "지도:Blackrock에 의해 만들어진 금지된 voidoriginal"
+    }
   },
   "port by lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help": {
     "Translation": "port by lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
+      "TW": "移植者：lopb to cs2Thanks fong,Tenshi,x1aOFu and 氣流 for offering help",
+      "US": "Port by lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
+      "JP": "移植：lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
+      "KR": "포팅: lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help"
+    }
   },
   " Warm Up Time ": {
     "Translation": " Warm Up Time ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热时间",
+      "TW": "加熱時間",
+      "US": "Warm Up Time",
+      "JP": "暖かい時間",
+      "KR": "뜨거운 시간"
+    }
   },
   "We have to take back our devices,Search the missing devices around the crash site!!!": {
     "Translation": "We have to take back our devices,Search the missing devices around the crash site!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须恢复我们的设备,寻找失踪的设备周围的事故网站!!!",
+      "TW": "我們必須恢復我們的裝置,尋找失蹤的裝置周圍的事故網站!!!",
+      "US": "We have to take back our devices,Search the missing devices around the crash site!!!",
+      "JP": "私たちは、私たちのデバイスを取り戻す必要があります、事故サイトの周りに欠けているデバイスを検索!!!",
+      "KR": "우리는 우리의 장치를 복구해야합니다,사고 사이트 주위에 실종 된 장치를 검색!!!"
+    }
   },
   "Human_Ammo is picked!": {
     "Translation": "Human_Ammo is picked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿姆斯特丹人被选中了!",
+      "TW": "阿姆斯特丹人被選中了!",
+      "US": "Human_Ammo is picked!",
+      "JP": "ヒューマン・アムーが選ばれた!",
+      "KR": "인간_아모가 선택되었습니다!"
+    }
   },
   "1/7": {
     "Translation": "1/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1/7",
+      "TW": "1/7",
+      "US": "1/7",
+      "JP": "1/7",
+      "KR": "1/7"
+    }
   },
   "2/7": {
     "Translation": "2/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2/7",
+      "TW": "2/7",
+      "US": "2/7",
+      "JP": "2/7",
+      "KR": "2/7"
+    }
   },
   "3/7": {
     "Translation": "3/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3/7",
+      "TW": "3/7",
+      "US": "3/7",
+      "JP": "3/7",
+      "KR": "3/7"
+    }
   },
   "4/7": {
     "Translation": "4/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4/7",
+      "TW": "4/7",
+      "US": "4/7",
+      "JP": "4/7",
+      "KR": "4/7"
+    }
   },
   "5/7": {
     "Translation": "5/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5/7",
+      "TW": "5/7",
+      "US": "5/7",
+      "JP": "5/7",
+      "KR": "5/7"
+    }
   },
   "6/7": {
     "Translation": "6/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "6/7",
+      "TW": "6/7",
+      "US": "6/7",
+      "JP": "6/7",
+      "KR": "6/7"
+    }
   },
   "7/7": {
     "Translation": "7/7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "7/7",
+      "TW": "7/7",
+      "US": "7/7",
+      "JP": "7/7",
+      "KR": "7/7"
+    }
   },
   "Devices are all collected!!!": {
     "Translation": "Devices are all collected!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有的设备都收集了!!!",
+      "TW": "所有的裝置都收集了!!!",
+      "US": "Devices are all collected!!!",
+      "JP": "すべてのデバイスが収集されています!!!",
+      "KR": "모든 장치가 수집되었습니다!!!"
+    }
   },
   "Human_Medical is picked!": {
     "Translation": "Human_Medical is picked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人文 - 医学被选中!",
+      "TW": "人文 - 醫學被選中!",
+      "US": "Human_Medical is picked!",
+      "JP": "医師が選ばれました!",
+      "KR": "인간의 의학이 선택되었습니다!"
+    }
   },
   "C4 is going to explode [5 sec] !!!": {
     "Translation": "C4 is going to explode [5 sec] !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4将爆炸(5秒)!!!",
+      "TW": "C4將爆炸(5秒)!!!",
+      "US": "C4 is going to explode [5 sec] !!!",
+      "JP": "C4は爆発するつもりです(5秒)!!!",
+      "KR": "C4는 폭발 할 것입니다 [5 초] !!!"
+    }
   },
   "why there are so many dragons at this island?": {
     "Translation": "why there are so many dragons at this island?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为什么这个岛上有这么多龙?",
+      "TW": "為什麼這個島上有這麼多龍?",
+      "US": "why there are so many dragons at this island?",
+      "JP": "なぜこの島にはドラゴンがたくさんいるのか?",
+      "KR": "왜 이 섬에 너무 많은 드래곤이 있습니까?"
+    }
   },
   "According to radar before our helicopter crashed,There seems to be a huge building nearby,We need to take a look": {
     "Translation": "According to radar before our helicopter crashed,There seems to be a huge building nearby,We need to take a look",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "根据雷达之前我们的直升机坠毁,似乎有一个巨大的建筑附近,我们需要看看",
+      "TW": "根據雷達之前我們的直升機墜毀,似乎有一個巨大的建築附近,我們需要看看",
+      "US": "According to radar before our helicopter crashed,There seems to be a huge building nearby,We need to take a look",
+      "JP": "私たちのヘリコプターが墜落する前にレーダーによると、近くに巨大な建物があるように見える、私たちは見る必要があります。",
+      "KR": "우리의 헬리콥터가 추락하기 전에 레이더에 따르면, 근처에 거대한 건물이있는 것처럼 보인다,우리는 한 번 보아야합니다"
+    }
   },
   "The gate is opening [6 sec] ": {
     "Translation": "The gate is opening [6 sec] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的(6秒)",
+      "TW": "門是開放的(6秒)",
+      "US": "The gate is opening [6 sec]",
+      "JP": "ドアが開いている(6秒)",
+      "KR": "문이 열려있다 [6 sec]"
+    }
   },
   "fence is ready to open": {
     "Translation": "fence is ready to open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "城堡准备开门",
+      "TW": "城堡準備開門",
+      "US": "fence is ready to open",
+      "JP": "オープンする準備が整った",
+      "KR": "옥수수는 열릴 준비가 되어있다."
+    }
   },
   "It looks like a church, we need to get in": {
     "Translation": "It looks like a church, we need to get in",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它看起来像一个教堂,我们需要进入",
+      "TW": "它看起來像一個教堂,我們需要進入",
+      "US": "It looks like a church, we need to get in",
+      "JP": "まるで教会のようで、入る必要がある。",
+      "KR": "그것은 교회처럼 보이고, 우리는 들어가야합니다."
+    }
   },
   "Wait for the church gate to open [50 sec] ": {
     "Translation": "Wait for the church gate to open [50 sec] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待教堂门开放(50秒)",
+      "TW": "等待教堂門開放(50秒)",
+      "US": "Wait for the church gate to open [50 sec]",
+      "JP": "教会の門が開くのを待つ(50秒)",
+      "KR": "교회 문이 열리기를 기다리십시오 [50 sec]"
+    }
   },
   "Human_Heal is picked!": {
     "Translation": "Human_Heal is picked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类的健康被取消了!",
+      "TW": "人類的健康被取消了!",
+      "US": "Human_Heal is picked!",
+      "JP": "ヒューマン・ヘルが選ばれました!",
+      "KR": "인간의 치유는 선택되었습니다!"
+    }
   },
   "map:forhidden void||original made by Blackrock": {
     "Translation": "map:forhidden void||original made by Blackrock",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图:预防的空白 由 Blackrock 创建的原创",
+      "TW": "地圖:預防的空白 由 Blackrock 建立的原創",
+      "US": "map:forhidden void||original made by Blackrock",
+      "JP": "地図:ブラックロックによって作られたオリジナル:Forgotten Voyage オリジナル",
+      "KR": "지도:예방된 헛된 헛된 헛된 헛된 헛된 헛된 헛된 헛된 헛된"
+    }
   },
   "port by lopb to cs2||Thanks fong,Tenshi,x1aOFu and 气流 for offering help": {
     "Translation": "port by lopb to cs2||Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "port by lopb to cs2||Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
+      "TW": "port by lopb to cs2||Thanks fong,Tenshi,x1aOFu and 氣流 for offering help",
+      "US": "port by lopb to cs2♰Thanks fong, Tenshi, x1aOFu and airflow for offering help",
+      "JP": "port by lopb to cs2♰Thanks fong, Tenshi, x1aOFu and エアストリーム for offering help",
+      "KR": "port by lopb to cs2♰Thanks fong,Tenshi,x1aOFu and 에어 스트림 for offering help"
+    }
   }
 }

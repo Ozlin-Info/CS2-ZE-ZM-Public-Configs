@@ -1,169 +1,418 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome to SKILL ESCAPE by acme": {
     "Translation": " Welcome to SKILL ESCAPE by acme",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎您通过ACME学习逃避",
+      "TW": "歡迎您透過ACME學習逃避",
+      "US": "Welcome to SKILL ESCAPE by acme",
+      "JP": "ACMEによるスキル脱出へようこそ。",
+      "KR": "ACME에 의해 탈출을 배우는 것을 환영합니다."
+    }
   },
   " Ported by proper": {
     "Translation": " Ported by proper",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：proper",
+      "TW": "移植者：proper",
+      "US": "Port by proper",
+      "JP": "移植：proper",
+      "KR": "포팅: proper"
+    }
   },
   " STAGE 1: JUST A TRIM": {
     "Translation": " STAGE 1: JUST A TRIM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1: JUST A TRIM",
+      "JP": "ステージ1 : トリム",
+      "KR": "단계 1 : 단 한 번만"
+    }
   },
   " DEFEND YOUR TEAMMATES ": {
     "Translation": " DEFEND YOUR TEAMMATES ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守你的团队",
+      "TW": "防守你的團隊",
+      "US": "DEFEND YOUR TEAMMATES",
+      "JP": "チームを守る",
+      "KR": "당신의 팀을 방어하십시오"
+    }
   },
   " DEFEND, DONT EDGE   ": {
     "Translation": " DEFEND, DONT EDGE   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守,唐特·埃德格",
+      "TW": "防守,唐特·埃德格",
+      "US": "DEFEND, DONT EDGE",
+      "JP": "ドン・エッジ / Don't Edge",
+      "KR": "도트 에드지 Don Edge"
+    }
   },
   " 5 SECONDS   ": {
     "Translation": " 5 SECONDS   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   " BOOST ENABLED   ": {
     "Translation": " BOOST ENABLED   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安布莱德",
+      "TW": "安布萊德",
+      "US": "BOOST ENABLED",
+      "JP": "ブース エナブレッド",
+      "KR": "부스트 에나블레드"
+    }
   },
   " DEFEND FOR 30 SEC ": {
     "Translation": " DEFEND FOR 30 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "DEFEND FOR 30 SEC",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " STAY ON THE TOP BOX AND DEFEND  ": {
     "Translation": " STAY ON THE TOP BOX AND DEFEND  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "站在顶部盒子上,守卫",
+      "TW": "站在頂部盒子上,守衛",
+      "US": "STAY ON THE TOP BOX AND DEFEND",
+      "JP": "トップボックスに立ち、防御する。",
+      "KR": "상단 상자에 서서 방어하십시오."
+    }
   },
   " DEFEND FOR 15 SEC ": {
     "Translation": " DEFEND FOR 15 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "DEFEND FOR 15 SEC",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " 5 SECONDS  ": {
     "Translation": " 5 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   " DOOR OPENING, JUMP ": {
     "Translation": " DOOR OPENING, JUMP ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,JUMP",
+      "TW": "開門,JUMP",
+      "US": "DOOR OPENING, JUMP",
+      "JP": "ドア・オープン、ジャンプ",
+      "KR": "문을 열고, JUMP"
+    }
   },
   " ZOMBIE TP IN 5 SECONDS ": {
     "Translation": " ZOMBIE TP IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " CLOSING DOOR IN 25 SEC ": {
     "Translation": " CLOSING DOOR IN 25 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关门25秒",
+      "TW": "關門25秒",
+      "US": "CLOSING DOOR IN 25 SEC",
+      "JP": "25セックでドアを閉じる",
+      "KR": "25 세크에서 문을 닫습니다."
+    }
   },
   " TOUCH RING LIFE IF YOU  100HP ": {
     "Translation": " TOUCH RING LIFE IF YOU  100HP ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "触摸戒指,如果你是100HP",
+      "TW": "觸控戒指,如果你是100HP",
+      "US": "TOUCH RING LIFE IF YOU  100HP",
+      "JP": "タッチ・リング・ライフ 100HP",
+      "KR": "만약 당신이 100HP를 가지고 있다면 링 라이프를 만드십시오."
+    }
   },
   " 10 SECONDS ": {
     "Translation": " 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   " 5 SECONDS ": {
     "Translation": " 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   " STAGE 1: COMPLETED ": {
     "Translation": " STAGE 1: COMPLETED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1: COMPLETED",
+      "JP": "ステージ1 : 完了",
+      "KR": "단계 1 : 완성"
+    }
   },
   " STAGE 2: EASY  ": {
     "Translation": " STAGE 2: EASY  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "步骤2:方便",
+      "TW": "步驟2:方便",
+      "US": "STAGE 2: EASY",
+      "JP": "ステージ2:簡単",
+      "KR": "단계 2 : 쉬운"
+    }
   },
   " STAGE 2: EASY ": {
     "Translation": " STAGE 2: EASY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "步骤2:方便",
+      "TW": "步驟2:方便",
+      "US": "STAGE 2: EASY",
+      "JP": "ステージ2:簡単",
+      "KR": "단계 2 : 쉬운"
+    }
   },
   " DEFEND YOUR TEAMMATES FOR 40 SEC ": {
     "Translation": " DEFEND YOUR TEAMMATES FOR 40 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守你的队伍40秒",
+      "TW": "防守你的隊伍40秒",
+      "US": "DEFEND YOUR TEAMMATES FOR 40 SEC",
+      "JP": "チームを40セックで守る",
+      "KR": "40 세크를 위해 팀을 방어하십시오."
+    }
   },
   " BREAKING EMERGENCY GLASS IN 15 SEC ": {
     "Translation": " BREAKING EMERGENCY GLASS IN 15 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内打破紧急玻璃",
+      "TW": "15秒內打破緊急玻璃",
+      "US": "BREAKING EMERGENCY GLASS IN 15 SEC",
+      "JP": "15セクションで緊急ガラスを破る",
+      "KR": "15세기 안에 끊어지는 응급 유리"
+    }
   },
   " PLATFORM LEAVING IN 25 SEC, DEFEND ": {
     "Translation": " PLATFORM LEAVING IN 25 SEC, DEFEND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台在25秒内运行,防御",
+      "TW": "平臺在25秒內執行,防禦",
+      "US": "PLATFORM LEAVING IN 25 SEC, DEFEND",
+      "JP": "プラットフォームは25セクシーで運転し、防衛",
+      "KR": "플랫폼 25 세기, 방어"
+    }
   },
   " ZOMBIE SHORTCUT OPENED ": {
     "Translation": " ZOMBIE SHORTCUT OPENED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE SHORTCUT OPENED",
+      "JP": "オープンショートゾンビ",
+      "KR": ""
+    }
   },
   " ZOMBIES TAKE THE LADDER ": {
     "Translation": " ZOMBIES TAKE THE LADDER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸从梯子上来！",
+      "TW": "殭屍從梯子上來！",
+      "US": "Zombies are taking the ladder!",
+      "JP": "ゾンビがはしごを登ってくる！",
+      "KR": "좀비가 사다리로 올라옵니다!"
+    }
   },
   " PLATFORM LEAVING IN 10 SEC ": {
     "Translation": " PLATFORM LEAVING IN 10 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内运行的平台",
+      "TW": "10秒內執行的平臺",
+      "US": "PLATFORM LEAVING IN 10 SEC",
+      "JP": "プラットフォーム 10 SEC",
+      "KR": "플랫폼 10 SEC"
+    }
   },
   " PLATFORM LEAVING IN 5 SEC ": {
     "Translation": " PLATFORM LEAVING IN 5 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台在5秒内运行",
+      "TW": "平臺在5秒內執行",
+      "US": "PLATFORM LEAVING IN 5 SEC",
+      "JP": "プラットフォーム 5 SEC",
+      "KR": "플랫폼 5 SEC"
+    }
   },
   " STAGE 2 COMPLETED ": {
     "Translation": " STAGE 2 COMPLETED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 2 已完成！",
+      "TW": "階段 2 已完成！",
+      "US": "Stage 2 complete!",
+      "JP": "ステージ 2 クリア！",
+      "KR": "스테이지 2 완료!"
+    }
   },
   " STAGE 3: MEDIUM ": {
     "Translation": " STAGE 3: MEDIUM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 3: MEDIUM",
+      "JP": "ステージ3:中間",
+      "KR": "단계 3 : 중간"
+    }
   },
   " JUMP IN THE WATER ": {
     "Translation": " JUMP IN THE WATER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳入水中",
+      "TW": "跳入水中",
+      "US": "JUMP IN THE WATER",
+      "JP": "水にジャンプ",
+      "KR": "물 속에 던져"
+    }
   },
   " ZOMBIE TP in 5 SEC!  ": {
     "Translation": " ZOMBIE TP in 5 SEC!  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " ROTOR STOPPING IN 5 SEC ": {
     "Translation": " ROTOR STOPPING IN 5 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路由器停止5秒",
+      "TW": "路由器停止5秒",
+      "US": "ROTOR STOPPING IN 5 SEC",
+      "JP": "5セックでロッター停止",
+      "KR": "로터 스토핑 5 SEC"
+    }
   }
 }

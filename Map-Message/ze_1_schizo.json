@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "WeLcOmE ShIzO": {
     "Translation": "WeLcOmE ShIzO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WeLcOmE ShIzO",
+      "JP": "",
+      "KR": "샤오미 샤오미"
+    }
   },
   "After 10 seconds, the teleport will open.": {
     "Translation": "After 10 seconds, the teleport will open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "After 10 seconds, the teleport will open.",
+      "JP": "10秒後、テレポートが開きます。",
+      "KR": "10초 후에는 텔레포트가 열립니다."
+    }
   },
   "### LEVEL : SCHIZO ###": {
     "Translation": "### LEVEL : SCHIZO ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "# # # 级别 : SCHIZO # #",
+      "TW": "# # # 級別 : SCHIZO # #",
+      "US": "### LEVEL : SCHIZO ###",
+      "JP": "レベル : スチゾー ##",
+      "KR": "## 레벨 : 스키소 ##"
+    }
   },
   "Humans Teleported": {
     "Translation": "Humans Teleported",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已传送！",
+      "TW": "人類已傳送！",
+      "US": "Humans Teleported",
+      "JP": "人間が転送された！",
+      "KR": "인간이 순간이동했습니다!"
+    }
   },
   "OH !! NOO MAP BROKEN": {
     "Translation": "OH !! NOO MAP BROKEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: NO MAP BROKEN",
+      "TW": "此分類上一篇: NO MAP BROKEN",
+      "US": "OH !! NOO MAP BROKEN",
+      "JP": "マップ・ブロッケン No Map Broken",
+      "KR": "오!! 니오 맵 브로켄"
+    }
   },
   "SHIT MAP": {
     "Translation": "SHIT MAP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "SHIT 地图",
+      "TW": "SHIT 地圖",
+      "US": "SHIT MAP",
+      "JP": "シートマップ",
+      "KR": "SHIT 지도"
+    }
   },
   "THE TELEPORT SYSTEM IS BEING REINTRODUCED.": {
     "Translation": "THE TELEPORT SYSTEM IS BEING REINTRODUCED.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE TELEPORT SYSTEM IS BEING REINTRODUCED.",
+      "JP": "",
+      "KR": "텔레포트 시스템이 다시 입력되고 있습니다."
+    }
   },
   "YEAH WORKS !": {
     "Translation": "YEAH WORKS !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,工作!",
+      "TW": "是的,工作!",
+      "US": "YEAH WORKS !",
+      "JP": "やっぱり仕事!",
+      "KR": "일자리 일자리!"
+    }
   },
   "ZOMBIE TP 7 SEC !": {
     "Translation": "ZOMBIE TP 7 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 7 秒后传送！",
+      "TW": "殭屍將在 7 秒後傳送！",
+      "US": "Zombies teleport in 7 seconds!",
+      "JP": "7秒後にゾンビが転送される！",
+      "KR": "7초 후 좀비가 순간이동합니다!"
+    }
   },
   "WeLcOmE SchIzO": {
     "Translation": "WeLcOmE SchIzO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WeLcOmE SchIzO",
+      "JP": "シェイソン シェイソン",
+      "KR": "스키스 스키스 스키스"
+    }
   },
   "In 20 seconds, the doors will open.": {
     "Translation": "In 20 seconds, the doors will open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后,门就打开了。",
+      "TW": "20秒後,門就開啟了。",
+      "US": "In 20 seconds, the doors will open.",
+      "JP": "20秒でドアが開きます。",
+      "KR": "20초 안에 문이 열리게 됩니다."
+    }
   },
   "DOOR OPEN": {
     "Translation": "DOOR OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "DOOR OPEN",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   "In 15 seconds, the doors will open.": {
     "Translation": "In 15 seconds, the doors will open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒后,门就打开了。",
+      "TW": "15秒後,門就開啟了。",
+      "US": "In 15 seconds, the doors will open.",
+      "JP": "15秒でドアが開きます。",
+      "KR": "15초 후에 문이 열리게 됩니다."
+    }
   },
   "ZOMBIE TP 7 SEC": {
     "Translation": "ZOMBIE TP 7 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 7 秒后传送！",
+      "TW": "殭屍將在 7 秒後傳送！",
+      "US": "Zombies teleport in 7 seconds!",
+      "JP": "7秒後にゾンビが転送される！",
+      "KR": "7초 후 좀비가 순간이동합니다!"
+    }
   },
   "DONT DEFEND! GO GO": {
     "Translation": "DONT DEFEND! GO GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要防守!去吧!",
+      "TW": "不要防守!去吧!",
+      "US": "DONT DEFEND! GO GO",
+      "JP": "防御しないで!行って",
+      "KR": "방어하지 마세요 - 가라"
+    }
   },
   "ZOMBIE TP 10 SEC !": {
     "Translation": "ZOMBIE TP 10 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "ZOMBIE TP 5 SEC !": {
     "Translation": "ZOMBIE TP 5 SEC !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "BREAK THE WALLS AND MOVE ON": {
     "Translation": "BREAK THE WALLS AND MOVE ON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破墙壁,移动",
+      "TW": "打破牆壁,移動",
+      "US": "BREAK THE WALLS AND MOVE ON",
+      "JP": "壁を壊して動く",
+      "KR": "벽을 뚫고 움직이십시오"
+    }
   },
   "ZOMBIE TP 7 SEC !!!": {
     "Translation": "ZOMBIE TP 7 SEC !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 7 秒后传送！",
+      "TW": "殭屍將在 7 秒後傳送！",
+      "US": "Zombies teleport in 7 seconds!",
+      "JP": "7秒後にゾンビが転送される！",
+      "KR": "7초 후 좀비가 순간이동합니다!"
+    }
   },
   "DOOR OPEN! RUN": {
     "Translation": "DOOR OPEN! RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!跑步",
+      "TW": "開門!跑步",
+      "US": "DOOR OPEN! RUN",
+      "JP": "ドアオープン!走る!",
+      "KR": "문을 열어 주세요!"
+    }
   }
 }

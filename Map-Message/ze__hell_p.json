@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By Rod": {
     "Translation": "Map By Rod",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Rod",
+      "TW": "地圖作者：Rod",
+      "US": "Map by Rod",
+      "JP": "マップ制作：Rod",
+      "KR": "맵 제작: Rod"
+    }
   }
 }

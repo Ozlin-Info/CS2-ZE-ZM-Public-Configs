@@ -1,304 +1,769 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " NOW PLAYING: Nujabes  Shiki no Uta ": {
     "Translation": " NOW PLAYING: Nujabes  Shiki no Uta ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Nujabes  Shiki no Uta",
+      "TW": "正在播放：Nujabes  Shiki no Uta",
+      "US": "Now playing: Nujabes  Shiki no Uta",
+      "JP": "再生中：Nujabes  Shiki no Uta",
+      "KR": "재생 중: Nujabes  Shiki no Uta"
+    }
   },
   " NOW PLAYING: aha  Take On Me ": {
     "Translation": " NOW PLAYING: aha  Take On Me ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：aha  Take On Me",
+      "TW": "正在播放：aha  Take On Me",
+      "US": "Now playing: aha  Take On Me",
+      "JP": "再生中：aha  Take On Me",
+      "KR": "재생 중: aha  Take On Me"
+    }
   },
   " NOW PLAYING: Tears for Fears  Everybody Wants To Rule The World ": {
     "Translation": " NOW PLAYING: Tears for Fears  Everybody Wants To Rule The World ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Tears for Fears  Everybody Wants To Rule The World",
+      "TW": "正在播放：Tears for Fears  Everybody Wants To Rule The World",
+      "US": "Now playing: Tears for Fears  Everybody Wants To Rule The World",
+      "JP": "再生中：Tears for Fears  Everybody Wants To Rule The World",
+      "KR": "재생 중: Tears for Fears  Everybody Wants To Rule The World"
+    }
   },
   " NOW PLAYING: Eyeliner  Payphone ": {
     "Translation": " NOW PLAYING: Eyeliner  Payphone ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Eyeliner  Payphone",
+      "TW": "正在播放：Eyeliner  Payphone",
+      "US": "Now playing: Eyeliner  Payphone",
+      "JP": "再生中：Eyeliner  Payphone",
+      "KR": "재생 중: Eyeliner  Payphone"
+    }
   },
   " NOW PLAYING: Eiffel 65  Blue ": {
     "Translation": " NOW PLAYING: Eiffel 65  Blue ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Eiffel 65  Blue",
+      "TW": "正在播放：Eiffel 65  Blue",
+      "US": "Now playing: Eiffel 65  Blue",
+      "JP": "再生中：Eiffel 65  Blue",
+      "KR": "재생 중: Eiffel 65  Blue"
+    }
   },
   " NOW PLAYING: Iron Maiden  The Trooper ": {
     "Translation": " NOW PLAYING: Iron Maiden  The Trooper ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Iron Maiden  The Trooper",
+      "TW": "正在播放：Iron Maiden  The Trooper",
+      "US": "Now playing: Iron Maiden  The Trooper",
+      "JP": "再生中：Iron Maiden  The Trooper",
+      "KR": "재생 중: Iron Maiden  The Trooper"
+    }
   },
   " NOW PLAYING: Space Dandy OST  Fatty But Oh So Goody ": {
     "Translation": " NOW PLAYING: Space Dandy OST  Fatty But Oh So Goody ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Space Dandy OST  Fatty But Oh So Goody",
+      "TW": "正在播放：Space Dandy OST  Fatty But Oh So Goody",
+      "US": "Now playing: Space Dandy OST  Fatty But Oh So Goody",
+      "JP": "再生中：Space Dandy OST  Fatty But Oh So Goody",
+      "KR": "재생 중: Space Dandy OST  Fatty But Oh So Goody"
+    }
   },
   " NOW PLAYING: Sonic The Hedgehog OVA  South Island ": {
     "Translation": " NOW PLAYING: Sonic The Hedgehog OVA  South Island ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Sonic The Hedgehog OVA  South Island",
+      "TW": "正在播放：Sonic The Hedgehog OVA  South Island",
+      "US": "Now playing: Sonic The Hedgehog OVA  South Island",
+      "JP": "再生中：Sonic The Hedgehog OVA  South Island",
+      "KR": "재생 중: Sonic The Hedgehog OVA  South Island"
+    }
   },
   " NOW PLAYING: Duster  Me And The Birds ": {
     "Translation": " NOW PLAYING: Duster  Me And The Birds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Duster  Me And The Birds",
+      "TW": "正在播放：Duster  Me And The Birds",
+      "US": "Now playing: Duster  Me And The Birds",
+      "JP": "再生中：Duster  Me And The Birds",
+      "KR": "재생 중: Duster  Me And The Birds"
+    }
   },
   " NOW PLAYING: Loverboy  Workin' For The Weekend ": {
     "Translation": " NOW PLAYING: Loverboy  Workin' For The Weekend ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Loverboy  Workin' For The Weekend",
+      "TW": "正在播放：Loverboy  Workin' For The Weekend",
+      "US": "Now playing: Loverboy  Workin' For The Weekend",
+      "JP": "再生中：Loverboy  Workin' For The Weekend",
+      "KR": "재생 중: Loverboy  Workin' For The Weekend"
+    }
   },
   " NOW PLAYING: Beck  Loser ": {
     "Translation": " NOW PLAYING: Beck  Loser ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Beck  Loser",
+      "TW": "正在播放：Beck  Loser",
+      "US": "Now playing: Beck  Loser",
+      "JP": "再生中：Beck  Loser",
+      "KR": "재생 중: Beck  Loser"
+    }
   },
   " NOW PLAYING: American Football  Never Meant ": {
     "Translation": " NOW PLAYING: American Football  Never Meant ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：American Football  Never Meant",
+      "TW": "正在播放：American Football  Never Meant",
+      "US": "Now playing: American Football  Never Meant",
+      "JP": "再生中：American Football  Never Meant",
+      "KR": "재생 중: American Football  Never Meant"
+    }
   },
   " NOW PLAYING: Gorillaz  Melancholy Hill ": {
     "Translation": " NOW PLAYING: Gorillaz  Melancholy Hill ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Gorillaz  Melancholy Hill",
+      "TW": "正在播放：Gorillaz  Melancholy Hill",
+      "US": "Now playing: Gorillaz  Melancholy Hill",
+      "JP": "再生中：Gorillaz  Melancholy Hill",
+      "KR": "재생 중: Gorillaz  Melancholy Hill"
+    }
   },
   " NOW PLAYING: Sonic The Hedgehog OVA  LookaLike ": {
     "Translation": " NOW PLAYING: Sonic The Hedgehog OVA  LookaLike ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Sonic The Hedgehog OVA  LookaLike",
+      "TW": "正在播放：Sonic The Hedgehog OVA  LookaLike",
+      "US": "Now playing: Sonic The Hedgehog OVA  LookaLike",
+      "JP": "再生中：Sonic The Hedgehog OVA  LookaLike",
+      "KR": "재생 중: Sonic The Hedgehog OVA  LookaLike"
+    }
   },
   " NOW PLAYING: Radiohead  Knives Out ": {
     "Translation": " NOW PLAYING: Radiohead  Knives Out ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Radiohead  Knives Out",
+      "TW": "正在播放：Radiohead  Knives Out",
+      "US": "Now playing: Radiohead  Knives Out",
+      "JP": "再生中：Radiohead  Knives Out",
+      "KR": "재생 중: Radiohead  Knives Out"
+    }
   },
   " NOW PLAYING: Modest Mouse  Sunspots In The House Of The Late Scapegoat ": {
     "Translation": " NOW PLAYING: Modest Mouse  Sunspots In The House Of The Late Scapegoat ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Modest Mouse  Sunspots In The House Of The Late Scapegoat",
+      "TW": "正在播放：Modest Mouse  Sunspots In The House Of The Late Scapegoat",
+      "US": "Now playing: Modest Mouse  Sunspots In The House Of The Late Scapegoat",
+      "JP": "再生中：Modest Mouse  Sunspots In The House Of The Late Scapegoat",
+      "KR": "재생 중: Modest Mouse  Sunspots In The House Of The Late Scapegoat"
+    }
   },
   " NOW PLAYING: Sonic The Hedgehog OVA  Land of Darkness ": {
     "Translation": " NOW PLAYING: Sonic The Hedgehog OVA  Land of Darkness ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Sonic The Hedgehog OVA  Land of Darkness",
+      "TW": "正在播放：Sonic The Hedgehog OVA  Land of Darkness",
+      "US": "Now playing: Sonic The Hedgehog OVA  Land of Darkness",
+      "JP": "再生中：Sonic The Hedgehog OVA  Land of Darkness",
+      "KR": "재생 중: Sonic The Hedgehog OVA  Land of Darkness"
+    }
   },
   " NOW PLAYING: Melty Blood OST  Neco Arc ": {
     "Translation": " NOW PLAYING: Melty Blood OST  Neco Arc ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Melty Blood OST  Neco Arc",
+      "TW": "正在播放：Melty Blood OST  Neco Arc",
+      "US": "Now playing: Melty Blood OST  Neco Arc",
+      "JP": "再生中：Melty Blood OST  Neco Arc",
+      "KR": "재생 중: Melty Blood OST  Neco Arc"
+    }
   },
   " NOW PLAYING: Cortex  Devil's Dance ": {
     "Translation": " NOW PLAYING: Cortex  Devil's Dance ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Cortex  Devil's Dance",
+      "TW": "正在播放：Cortex  Devil's Dance",
+      "US": "Now playing: Cortex  Devil's Dance",
+      "JP": "再生中：Cortex  Devil's Dance",
+      "KR": "재생 중: Cortex  Devil's Dance"
+    }
   },
   " NOW PLAYING: Outkast  Hey Ya! ": {
     "Translation": " NOW PLAYING: Outkast  Hey Ya! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Outkast  Hey Ya",
+      "TW": "正在播放：Outkast  Hey Ya",
+      "US": "Now playing: Outkast  Hey Ya",
+      "JP": "再生中：Outkast  Hey Ya",
+      "KR": "재생 중: Outkast  Hey Ya"
+    }
   },
   " NOW PLAYING: The Pixies  Where Is My Mind? ": {
     "Translation": " NOW PLAYING: The Pixies  Where Is My Mind? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：The Pixies  Where Is My Mind",
+      "TW": "正在播放：The Pixies  Where Is My Mind",
+      "US": "Now playing: The Pixies  Where Is My Mind",
+      "JP": "再生中：The Pixies  Where Is My Mind",
+      "KR": "재생 중: The Pixies  Where Is My Mind"
+    }
   },
   " NOW PLAYING: Hideki Taniuchi  Death Note ": {
     "Translation": " NOW PLAYING: Hideki Taniuchi  Death Note ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Hideki Taniuchi  Death Note",
+      "TW": "正在播放：Hideki Taniuchi  Death Note",
+      "US": "Now playing: Hideki Taniuchi  Death Note",
+      "JP": "再生中：Hideki Taniuchi  Death Note",
+      "KR": "재생 중: Hideki Taniuchi  Death Note"
+    }
   },
   " NOW PLAYING: The Drums  Money ": {
     "Translation": " NOW PLAYING: The Drums  Money ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：The Drums  Money",
+      "TW": "正在播放：The Drums  Money",
+      "US": "Now playing: The Drums  Money",
+      "JP": "再生中：The Drums  Money",
+      "KR": "재생 중: The Drums  Money"
+    }
   },
   " NOW PLAYING: Billy Idol  Rebel Yell ": {
     "Translation": " NOW PLAYING: Billy Idol  Rebel Yell ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Billy Idol  Rebel Yell",
+      "TW": "正在播放：Billy Idol  Rebel Yell",
+      "US": "Now playing: Billy Idol  Rebel Yell",
+      "JP": "再生中：Billy Idol  Rebel Yell",
+      "KR": "재생 중: Billy Idol  Rebel Yell"
+    }
   },
   " NOW PLAYING: Men at Work  Down Under ": {
     "Translation": " NOW PLAYING: Men at Work  Down Under ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Men at Work  Down Under",
+      "TW": "正在播放：Men at Work  Down Under",
+      "US": "Now playing: Men at Work  Down Under",
+      "JP": "再生中：Men at Work  Down Under",
+      "KR": "재생 중: Men at Work  Down Under"
+    }
   },
   " NOW PLAYING: Penpals  Tell Me Why ": {
     "Translation": " NOW PLAYING: Penpals  Tell Me Why ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Penpals  Tell Me Why",
+      "TW": "正在播放：Penpals  Tell Me Why",
+      "US": "Now playing: Penpals  Tell Me Why",
+      "JP": "再生中：Penpals  Tell Me Why",
+      "KR": "재생 중: Penpals  Tell Me Why"
+    }
   },
   " NOW PLAYING: Susumu Hirasawa  Gats ": {
     "Translation": " NOW PLAYING: Susumu Hirasawa  Gats ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Susumu Hirasawa  Gats",
+      "TW": "正在播放：Susumu Hirasawa  Gats",
+      "US": "Now playing: Susumu Hirasawa  Gats",
+      "JP": "再生中：Susumu Hirasawa  Gats",
+      "KR": "재생 중: Susumu Hirasawa  Gats"
+    }
   },
   " NOW PLAYING: Silver Fins  Waiting So Long ": {
     "Translation": " NOW PLAYING: Silver Fins  Waiting So Long ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Silver Fins  Waiting So Long",
+      "TW": "正在播放：Silver Fins  Waiting So Long",
+      "US": "Now playing: Silver Fins  Waiting So Long",
+      "JP": "再生中：Silver Fins  Waiting So Long",
+      "KR": "재생 중: Silver Fins  Waiting So Long"
+    }
   },
   " NOW PLAYING: Ghost in the Shell SAC  Somewhere in the Silence ": {
     "Translation": " NOW PLAYING: Ghost in the Shell SAC  Somewhere in the Silence ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Ghost in the Shell SAC  Somewhere in the Silence",
+      "TW": "正在播放：Ghost in the Shell SAC  Somewhere in the Silence",
+      "US": "Now playing: Ghost in the Shell SAC  Somewhere in the Silence",
+      "JP": "再生中：Ghost in the Shell SAC  Somewhere in the Silence",
+      "KR": "재생 중: Ghost in the Shell SAC  Somewhere in the Silence"
+    }
   },
   " NOW PLAYING: Nujabes  Battlecry ": {
     "Translation": " NOW PLAYING: Nujabes  Battlecry ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Nujabes  Battlecry",
+      "TW": "正在播放：Nujabes  Battlecry",
+      "US": "Now playing: Nujabes  Battlecry",
+      "JP": "再生中：Nujabes  Battlecry",
+      "KR": "재생 중: Nujabes  Battlecry"
+    }
   },
   " YOU ARE LISTENING TO  GFL ON 66.6 FM  SPONSORED BY GHOSTFAP.COM ": {
     "Translation": " YOU ARE LISTENING TO  GFL ON 66.6 FM  SPONSORED BY GHOSTFAP.COM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您正在阅读 GFL 在 66.6 FM 由 GHOSTFAP.COM 赞助",
+      "TW": "您正在閱讀 GFL 在 66.6 FM 由 GHOSTFAP.COM 贊助",
+      "US": "YOU ARE LISTENING TO  GFL ON 66.6 FM  SPONSORED BY GHOSTFAP.COM",
+      "JP": "あなたはGFLを66.6 FMで読んでいます GHOSTFAP.COMによってスポンサー",
+      "KR": "당신은 66.6 FM에서 GFL을 읽고 있습니다 GHOSTFAP.COM에 의해 후원"
+    }
   },
   " NOW PLAYING: Boa  Duvet ": {
     "Translation": " NOW PLAYING: Boa  Duvet ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Boa  Duvet",
+      "TW": "正在播放：Boa  Duvet",
+      "US": "Now playing: Boa  Duvet",
+      "JP": "再生中：Boa  Duvet",
+      "KR": "재생 중: Boa  Duvet"
+    }
   },
   " NOW PLAYING: Ghost in the Shell SAC - Somewhere in the Silence ": {
     "Translation": " NOW PLAYING: Ghost in the Shell SAC - Somewhere in the Silence ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Ghost in the Shell SAC - Somewhere in the Silence",
+      "TW": "正在播放：Ghost in the Shell SAC - Somewhere in the Silence",
+      "US": "Now playing: Ghost in the Shell SAC - Somewhere in the Silence",
+      "JP": "再生中：Ghost in the Shell SAC - Somewhere in the Silence",
+      "KR": "재생 중: Ghost in the Shell SAC - Somewhere in the Silence"
+    }
   },
   " NOW PLAYING: Modest Mouse - Sunspots In The House Of The Late Scapegoat ": {
     "Translation": " NOW PLAYING: Modest Mouse - Sunspots In The House Of The Late Scapegoat ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Modest Mouse - Sunspots In The House Of The Late Scapegoat",
+      "TW": "正在播放：Modest Mouse - Sunspots In The House Of The Late Scapegoat",
+      "US": "Now playing: Modest Mouse - Sunspots In The House Of The Late Scapegoat",
+      "JP": "再生中：Modest Mouse - Sunspots In The House Of The Late Scapegoat",
+      "KR": "재생 중: Modest Mouse - Sunspots In The House Of The Late Scapegoat"
+    }
   },
   " NOW PLAYING: Eiffel 65 - Blue ": {
     "Translation": " NOW PLAYING: Eiffel 65 - Blue ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Eiffel 65 - Blue",
+      "TW": "正在播放：Eiffel 65 - Blue",
+      "US": "Now playing: Eiffel 65 - Blue",
+      "JP": "再生中：Eiffel 65 - Blue",
+      "KR": "재생 중: Eiffel 65 - Blue"
+    }
   },
   " NOW PLAYING: Nujabes - Shiki no Uta ": {
     "Translation": " NOW PLAYING: Nujabes - Shiki no Uta ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Nujabes - Shiki no Uta",
+      "TW": "正在播放：Nujabes - Shiki no Uta",
+      "US": "Now playing: Nujabes - Shiki no Uta",
+      "JP": "再生中：Nujabes - Shiki no Uta",
+      "KR": "재생 중: Nujabes - Shiki no Uta"
+    }
   },
   " NOW PLAYING: Radiohead - Knives Out ": {
     "Translation": " NOW PLAYING: Radiohead - Knives Out ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Radiohead - Knives Out",
+      "TW": "正在播放：Radiohead - Knives Out",
+      "US": "Now playing: Radiohead - Knives Out",
+      "JP": "再生中：Radiohead - Knives Out",
+      "KR": "재생 중: Radiohead - Knives Out"
+    }
   },
   " NOW PLAYING: Sonic The Hedgehog OVA - South Island ": {
     "Translation": " NOW PLAYING: Sonic The Hedgehog OVA - South Island ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Sonic The Hedgehog OVA - South Island",
+      "TW": "正在播放：Sonic The Hedgehog OVA - South Island",
+      "US": "Now playing: Sonic The Hedgehog OVA - South Island",
+      "JP": "再生中：Sonic The Hedgehog OVA - South Island",
+      "KR": "재생 중: Sonic The Hedgehog OVA - South Island"
+    }
   },
   " NOW PLAYING: Beck - Loser ": {
     "Translation": " NOW PLAYING: Beck - Loser ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Beck - Loser",
+      "TW": "正在播放：Beck - Loser",
+      "US": "Now playing: Beck - Loser",
+      "JP": "再生中：Beck - Loser",
+      "KR": "재생 중: Beck - Loser"
+    }
   },
   " NOW PLAYING: Cortex - Devil's Dance ": {
     "Translation": " NOW PLAYING: Cortex - Devil's Dance ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Cortex - Devil's Dance",
+      "TW": "正在播放：Cortex - Devil's Dance",
+      "US": "Now playing: Cortex - Devil's Dance",
+      "JP": "再生中：Cortex - Devil's Dance",
+      "KR": "재생 중: Cortex - Devil's Dance"
+    }
   },
   " NOW PLAYING: Boa - Duvet ": {
     "Translation": " NOW PLAYING: Boa - Duvet ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Boa - Duvet",
+      "TW": "正在播放：Boa - Duvet",
+      "US": "Now playing: Boa - Duvet",
+      "JP": "再生中：Boa - Duvet",
+      "KR": "재생 중: Boa - Duvet"
+    }
   },
   " NOW PLAYING: Billy Idol - Rebel Yell ": {
     "Translation": " NOW PLAYING: Billy Idol - Rebel Yell ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Billy Idol - Rebel Yell",
+      "TW": "正在播放：Billy Idol - Rebel Yell",
+      "US": "Now playing: Billy Idol - Rebel Yell",
+      "JP": "再生中：Billy Idol - Rebel Yell",
+      "KR": "재생 중: Billy Idol - Rebel Yell"
+    }
   },
   " YOU ARE LISTENING TO || GFL ON 66.6 FM || SPONSORED BY GHOSTFAP.COM ": {
     "Translation": " YOU ARE LISTENING TO || GFL ON 66.6 FM || SPONSORED BY GHOSTFAP.COM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您正在阅读 GFL ON 66.6 FM GFL 由 GHOSTFAP.COM 支持",
+      "TW": "您正在閱讀 GFL ON 66.6 FM GFL 由 GHOSTFAP.COM 支援",
+      "US": "YOU ARE LISTENING TO || GFL ON 66.6 FM || SPONSORED BY GHOSTFAP.COM",
+      "JP": "あなたは、GHOSTFAP.COM によってスポンサーされている 66.6 FM の GHOSTFAP GFL に読んでいます",
+      "KR": ""
+    }
   },
   " NOW PLAYING: Silver Fins - Waiting So Long ": {
     "Translation": " NOW PLAYING: Silver Fins - Waiting So Long ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Silver Fins - Waiting So Long",
+      "TW": "正在播放：Silver Fins - Waiting So Long",
+      "US": "Now playing: Silver Fins - Waiting So Long",
+      "JP": "再生中：Silver Fins - Waiting So Long",
+      "KR": "재생 중: Silver Fins - Waiting So Long"
+    }
   },
   " NOW PLAYING: Men at Work - Down Under ": {
     "Translation": " NOW PLAYING: Men at Work - Down Under ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Men at Work - Down Under",
+      "TW": "正在播放：Men at Work - Down Under",
+      "US": "Now playing: Men at Work - Down Under",
+      "JP": "再生中：Men at Work - Down Under",
+      "KR": "재생 중: Men at Work - Down Under"
+    }
   },
   " NOW PLAYING: Melty Blood OST - Neco Arc ": {
     "Translation": " NOW PLAYING: Melty Blood OST - Neco Arc ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Melty Blood OST - Neco Arc",
+      "TW": "正在播放：Melty Blood OST - Neco Arc",
+      "US": "Now playing: Melty Blood OST - Neco Arc",
+      "JP": "再生中：Melty Blood OST - Neco Arc",
+      "KR": "재생 중: Melty Blood OST - Neco Arc"
+    }
   },
   " NOW PLAYING: Eyeliner - Payphone ": {
     "Translation": " NOW PLAYING: Eyeliner - Payphone ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Eyeliner - Payphone",
+      "TW": "正在播放：Eyeliner - Payphone",
+      "US": "Now playing: Eyeliner - Payphone",
+      "JP": "再生中：Eyeliner - Payphone",
+      "KR": "재생 중: Eyeliner - Payphone"
+    }
   },
   " NOW PLAYING: Penpals - Tell Me Why ": {
     "Translation": " NOW PLAYING: Penpals - Tell Me Why ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Penpals - Tell Me Why",
+      "TW": "正在播放：Penpals - Tell Me Why",
+      "US": "Now playing: Penpals - Tell Me Why",
+      "JP": "再生中：Penpals - Tell Me Why",
+      "KR": "재생 중: Penpals - Tell Me Why"
+    }
   },
   " NOW PLAYING: Tears for Fears - Everybody Wants To Rule The World ": {
     "Translation": " NOW PLAYING: Tears for Fears - Everybody Wants To Rule The World ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Tears for Fears - Everybody Wants To Rule The World",
+      "TW": "正在播放：Tears for Fears - Everybody Wants To Rule The World",
+      "US": "Now playing: Tears for Fears - Everybody Wants To Rule The World",
+      "JP": "再生中：Tears for Fears - Everybody Wants To Rule The World",
+      "KR": "재생 중: Tears for Fears - Everybody Wants To Rule The World"
+    }
   },
   " NOW PLAYING: American Football - Never Meant ": {
     "Translation": " NOW PLAYING: American Football - Never Meant ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：American Football - Never Meant",
+      "TW": "正在播放：American Football - Never Meant",
+      "US": "Now playing: American Football - Never Meant",
+      "JP": "再生中：American Football - Never Meant",
+      "KR": "재생 중: American Football - Never Meant"
+    }
   },
   " NOW PLAYING: Loverboy - Workin' For The Weekend ": {
     "Translation": " NOW PLAYING: Loverboy - Workin' For The Weekend ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Loverboy - Workin' For The Weekend",
+      "TW": "正在播放：Loverboy - Workin' For The Weekend",
+      "US": "Now playing: Loverboy - Workin' For The Weekend",
+      "JP": "再生中：Loverboy - Workin' For The Weekend",
+      "KR": "재생 중: Loverboy - Workin' For The Weekend"
+    }
   },
   " NOW PLAYING: The Drums - Money ": {
     "Translation": " NOW PLAYING: The Drums - Money ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：The Drums - Money",
+      "TW": "正在播放：The Drums - Money",
+      "US": "Now playing: The Drums - Money",
+      "JP": "再生中：The Drums - Money",
+      "KR": "재생 중: The Drums - Money"
+    }
   },
   " NOW PLAYING: Gorillaz - Melancholy Hill ": {
     "Translation": " NOW PLAYING: Gorillaz - Melancholy Hill ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Gorillaz - Melancholy Hill",
+      "TW": "正在播放：Gorillaz - Melancholy Hill",
+      "US": "Now playing: Gorillaz - Melancholy Hill",
+      "JP": "再生中：Gorillaz - Melancholy Hill",
+      "KR": "재생 중: Gorillaz - Melancholy Hill"
+    }
   },
   " NOW PLAYING: Sonic The Hedgehog OVA - Land of Darkness ": {
     "Translation": " NOW PLAYING: Sonic The Hedgehog OVA - Land of Darkness ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Sonic The Hedgehog OVA - Land of Darkness",
+      "TW": "正在播放：Sonic The Hedgehog OVA - Land of Darkness",
+      "US": "Now playing: Sonic The Hedgehog OVA - Land of Darkness",
+      "JP": "再生中：Sonic The Hedgehog OVA - Land of Darkness",
+      "KR": "재생 중: Sonic The Hedgehog OVA - Land of Darkness"
+    }
   },
   " NOW PLAYING: Susumu Hirasawa - Gats ": {
     "Translation": " NOW PLAYING: Susumu Hirasawa - Gats ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Susumu Hirasawa - Gats",
+      "TW": "正在播放：Susumu Hirasawa - Gats",
+      "US": "Now playing: Susumu Hirasawa - Gats",
+      "JP": "再生中：Susumu Hirasawa - Gats",
+      "KR": "재생 중: Susumu Hirasawa - Gats"
+    }
   },
   " NOW PLAYING: The Pixies - Where Is My Mind? ": {
     "Translation": " NOW PLAYING: The Pixies - Where Is My Mind? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：The Pixies - Where Is My Mind",
+      "TW": "正在播放：The Pixies - Where Is My Mind",
+      "US": "Now playing: The Pixies - Where Is My Mind",
+      "JP": "再生中：The Pixies - Where Is My Mind",
+      "KR": "재생 중: The Pixies - Where Is My Mind"
+    }
   },
   " NOW PLAYING: Duster - Me And The Birds ": {
     "Translation": " NOW PLAYING: Duster - Me And The Birds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Duster - Me And The Birds",
+      "TW": "正在播放：Duster - Me And The Birds",
+      "US": "Now playing: Duster - Me And The Birds",
+      "JP": "再生中：Duster - Me And The Birds",
+      "KR": "재생 중: Duster - Me And The Birds"
+    }
   },
   " NOW PLAYING: Iron Maiden - The Trooper ": {
     "Translation": " NOW PLAYING: Iron Maiden - The Trooper ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Iron Maiden - The Trooper",
+      "TW": "正在播放：Iron Maiden - The Trooper",
+      "US": "Now playing: Iron Maiden - The Trooper",
+      "JP": "再生中：Iron Maiden - The Trooper",
+      "KR": "재생 중: Iron Maiden - The Trooper"
+    }
   },
   " NOW PLAYING: Hideki Taniuchi - Death Note ": {
     "Translation": " NOW PLAYING: Hideki Taniuchi - Death Note ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Hideki Taniuchi - Death Note",
+      "TW": "正在播放：Hideki Taniuchi - Death Note",
+      "US": "Now playing: Hideki Taniuchi - Death Note",
+      "JP": "再生中：Hideki Taniuchi - Death Note",
+      "KR": "재생 중: Hideki Taniuchi - Death Note"
+    }
   }
 }

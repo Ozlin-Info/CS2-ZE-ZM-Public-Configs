@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Welcome To Take Our Test": {
     "Translation": "Welcome To Take Our Test",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到我们的测试",
+      "TW": "歡迎來到我們的測試",
+      "US": "Welcome To Take Our Test",
+      "JP": "テストを受け入れることを歓迎します。",
+      "KR": "우리의 테스트를 받으시는 것을 환영합니다."
+    }
   },
   "Map By Linyan": {
     "Translation": "Map By Linyan",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Linyan",
+      "TW": "地圖作者：Linyan",
+      "US": "Map by Linyan",
+      "JP": "マップ制作：Linyan",
+      "KR": "맵 제작: Linyan"
+    }
   },
   "Thank: 7ychu5, Hez, Nisa": {
     "Translation": "Thank: 7ychu5, Hez, Nisa",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢: 7ychu5, Hez, 尼萨",
+      "TW": "謝謝: 7ychu5, Hez, 尼薩",
+      "US": "Thank: 7ychu5, Hez, Nisa",
+      "JP": "おかげさまで: 7ychu5, Hez, Nisa",
+      "KR": "덕분에: 7ychu5, Hez, 니사"
+    }
   },
   "Have A Good Time": {
     "Translation": "Have A Good Time",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有好时间",
+      "TW": "有好時間",
+      "US": "Have A Good Time",
+      "JP": "良い時間を持つこと",
+      "KR": "좋은 시간을 가질 수 있어"
+    }
   },
   "Casual Level": {
     "Translation": "Casual Level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "随机级别",
+      "TW": "隨機級別",
+      "US": "Casual Level",
+      "JP": "偶然レベル",
+      "KR": "우연한 수준"
+    }
   },
   "Defend 30 Seconds": {
     "Translation": "Defend 30 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Defend 30 Seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "Serious Level": {
     "Translation": "Serious Level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "严重水平",
+      "TW": "嚴重水平",
+      "US": "Serious Level",
+      "JP": "真面目レベル",
+      "KR": "심각한 수준"
+    }
   },
   "Zombie Teleport": {
     "Translation": "Zombie Teleport",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie Teleport",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Defend 50 Seconds": {
     "Translation": "Defend 50 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 50 秒！",
+      "TW": "守住 50 秒！",
+      "US": "Defend 50 Seconds",
+      "JP": "50秒間持ちこたえろ！",
+      "KR": "50초 동안 버텨!"
+    }
   },
   "Decisive Level": {
     "Translation": "Decisive Level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "决定性水平",
+      "TW": "決定性水平",
+      "US": "Decisive Level",
+      "JP": "決定的なレベル",
+      "KR": "결정적인 수준"
+    }
   },
   "Defend 60 Seconds": {
     "Translation": "Defend 60 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 60 秒！",
+      "TW": "守住 60 秒！",
+      "US": "Defend 60 Seconds",
+      "JP": "60秒間持ちこたえろ！",
+      "KR": "60초 동안 버텨!"
+    }
   },
   "Lethality Level": {
     "Translation": "Lethality Level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "致命水平",
+      "TW": "致命水平",
+      "US": "Lethality Level",
+      "JP": "死亡レベル",
+      "KR": "죽음의 수준"
+    }
   },
   "Defend Until We Finish The Test": {
     "Translation": "Defend Until We Finish The Test",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守,直到测试结束",
+      "TW": "防守,直到測試結束",
+      "US": "Defend Until We Finish The Test",
+      "JP": "試験が終わるまで防衛する。",
+      "KR": "테스트가 끝날 때까지 방어하십시오."
+    }
   }
 }

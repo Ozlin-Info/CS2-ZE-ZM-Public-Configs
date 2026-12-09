@@ -1,239 +1,600 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "STAGE 1  Infiltration": {
     "Translation": "STAGE 1  Infiltration",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1  Infiltration",
+      "JP": "ステージ1 インフィルタリング",
+      "KR": "단계 1 인플레이션"
+    }
   },
   "[Comms]: Seems like the power is out, try looking for a switch.": {
     "Translation": "[Comms]: Seems like the power is out, try looking for a switch.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]: 看起来电力已经消失,试着寻找一个交换器。",
+      "TW": "[Comms]: 看起來電力已經消失,試著尋找一個交換器。",
+      "US": "[Comms]: Seems like the power is out, try looking for a switch.",
+      "JP": "[Comms]: 電力が消えたように見えるので、スイッチを探してみてください。",
+      "KR": "[Comms] : 전원이 나오는 것처럼 보이면 스위치를 찾으십시오."
+    }
   },
   "[Comms]: Ok, the power should be on, the gate button should be active.": {
     "Translation": "[Comms]: Ok, the power should be on, the gate button should be active.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]: 好吧,电源应该在运行,门按钮应该是活跃的。",
+      "TW": "[Comms]: 好吧,電源應該在執行,門按鈕應該是活躍的。",
+      "US": "[Comms]: Ok, the power should be on, the gate button should be active.",
+      "JP": "[Comms]: いいえ、電源は起動し、ゲートボタンはアクティブでなければなりません。",
+      "KR": "[Comms] : 괜찮아, 전원이 켜져 있어야합니다, 문 버튼이 활성화되어야합니다."
+    }
   },
   "[Comms]: Gate will open in 15 seconds.": {
     "Translation": "[Comms]: Gate will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在15秒内打开。",
+      "TW": "[Comms]:門將在15秒內開啟。",
+      "US": "[Comms]: Gate will open in 15 seconds.",
+      "JP": "ドアは15秒で開きます。",
+      "KR": "[Comms] : 문은 15 초 안에 열립니다."
+    }
   },
   "[Comms]: Gate will open in 10 seconds.": {
     "Translation": "[Comms]: Gate will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在10秒内打开。",
+      "TW": "[Comms]:門將在10秒內開啟。",
+      "US": "[Comms]: Gate will open in 10 seconds.",
+      "JP": "ドアは10秒で開きます。",
+      "KR": "[Comms] : 문은 10 초 안에 열립니다."
+    }
   },
   "[Comms]: Gate will open in 5 seconds.": {
     "Translation": "[Comms]: Gate will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在5秒内打开。",
+      "TW": "[Comms]:門將在5秒內開啟。",
+      "US": "[Comms]: Gate will open in 5 seconds.",
+      "JP": "ドアは5秒で開きます。",
+      "KR": "[Comms] : 문은 5 초 안에 열립니다."
+    }
   },
   "[Comms]: Gate is opening.": {
     "Translation": "[Comms]: Gate is opening.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "答:门是开放的。",
+      "TW": "答:門是開放的。",
+      "US": "[Comms]: Gate is opening.",
+      "JP": "ドアが開いています。",
+      "KR": "[중고] 문이 열려 있음"
+    }
   },
   "[Item]: Human picked up Bear Trap. (30s CD)": {
     "Translation": "[Item]: Human picked up Bear Trap. (30s CD)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 人类拿起熊陷阱(30s CD)",
+      "TW": "此分類上一篇: 人類拿起熊陷阱(30s CD)",
+      "US": "[Item]: Human picked up Bear Trap. (30s CD)",
+      "JP": "",
+      "KR": "[이토마] 인간이 곰 트랩을 잡았습니다 (30s CD)"
+    }
   },
   "[Comms]: C4 has been armed.": {
     "Translation": "[Comms]: C4 has been armed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4 已被武装。",
+      "TW": "C4 已被武裝。",
+      "US": "[Comms]: C4 has been armed.",
+      "JP": "C4は武装している。",
+      "KR": "C4는 무장되어 있다."
+    }
   },
   "[Comms]: C4 will explode in 25 seconds.": {
     "Translation": "[Comms]: C4 will explode in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4在25秒内爆炸。",
+      "TW": "C4在25秒內爆炸。",
+      "US": "[Comms]: C4 will explode in 25 seconds.",
+      "JP": "C4は25秒で爆発する。",
+      "KR": "C4는 25초 안에 폭발할 것이다."
+    }
   },
   "[Comms]: C4 will explode in 15 seconds.": {
     "Translation": "[Comms]: C4 will explode in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4将在15秒内爆炸。",
+      "TW": "C4將在15秒內爆炸。",
+      "US": "[Comms]: C4 will explode in 15 seconds.",
+      "JP": "C4は15秒で爆発する。",
+      "KR": "C4는 15초 안에 폭발할 것이다."
+    }
   },
   "[Comms]: C4 will explode in 5 seconds.": {
     "Translation": "[Comms]: C4 will explode in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4在5秒内爆炸。",
+      "TW": "C4在5秒內爆炸。",
+      "US": "[Comms]: C4 will explode in 5 seconds.",
+      "JP": "C4は5秒で爆発する。",
+      "KR": "C4는 5초 안에 폭발할 것이다."
+    }
   },
   "[Comms]: C4 is about to explode.": {
     "Translation": "[Comms]: C4 is about to explode.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4即将爆炸。",
+      "TW": "C4即將爆炸。",
+      "US": "[Comms]: C4 is about to explode.",
+      "JP": "C4が爆発する。",
+      "KR": "C4는 폭발할 예정이다."
+    }
   },
   "[Comms]: Gate will open in 35 seconds.": {
     "Translation": "[Comms]: Gate will open in 35 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在35秒内打开。",
+      "TW": "[Comms]:門將在35秒內開啟。",
+      "US": "[Comms]: Gate will open in 35 seconds.",
+      "JP": "ドアは35秒で開きます。",
+      "KR": "[Comms] : 문은 35 초 안에 열립니다."
+    }
   },
   "[Comms]: Gate will open in 25 seconds.": {
     "Translation": "[Comms]: Gate will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在25秒内打开。",
+      "TW": "[Comms]:門將在25秒內開啟。",
+      "US": "[Comms]: Gate will open in 25 seconds.",
+      "JP": "ドアは25秒で開きます。",
+      "KR": "[Comms] : 문은 25 초 안에 열립니다."
+    }
   },
   "[Comms]: Breach Charge has been armed.": {
     "Translation": "[Comms]: Breach Charge has been armed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Breach Charge 已被武装",
+      "TW": "此分類上一篇: Breach Charge 已被武裝",
+      "US": "[Comms]: Breach Charge has been armed.",
+      "JP": "タグ : 武装 武装 武装",
+      "KR": "[Comms] : 위반 짐은 무장되었습니다."
+    }
   },
   "[Comms]: Breach Charge will explode in 40 seconds.": {
     "Translation": "[Comms]: Breach Charge will explode in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Breach Charge 将在 40 秒内爆炸",
+      "TW": "此分類上一篇: Breach Charge 將在 40 秒內爆炸",
+      "US": "[Comms]: Breach Charge will explode in 40 seconds.",
+      "JP": "ブレイク・チャージは40秒で爆発する。",
+      "KR": "[Comms] 브레이크 충전은 40 초 안에 폭발할 것입니다."
+    }
   },
   "[Comms]: Breach Charge will explode in 30 seconds.": {
     "Translation": "[Comms]: Breach Charge will explode in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Breach Charge 将在 30 秒内爆炸",
+      "TW": "此分類上一篇: Breach Charge 將在 30 秒內爆炸",
+      "US": "[Comms]: Breach Charge will explode in 30 seconds.",
+      "JP": "ブレイク・チャージは30秒で爆発する。",
+      "KR": "[Comms] 브레이크 충전은 30 초 안에 폭발 할 것입니다."
+    }
   },
   "[Comms]: Breach Charge will explode in 20 seconds.": {
     "Translation": "[Comms]: Breach Charge will explode in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Breach Charge 将在 20 秒内爆炸",
+      "TW": "此分類上一篇: Breach Charge 將在 20 秒內爆炸",
+      "US": "[Comms]: Breach Charge will explode in 20 seconds.",
+      "JP": "ブレイク・チャージは20秒で爆発する。",
+      "KR": "[Comms] 브레이크 충전은 20 초 안에 폭발 할 것입니다."
+    }
   },
   "[Comms]: Breach Charge will explode in 10 seconds.": {
     "Translation": "[Comms]: Breach Charge will explode in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Breach Charge 将在 10 秒内爆炸",
+      "TW": "此分類上一篇: Breach Charge 將在 10 秒內爆炸",
+      "US": "[Comms]: Breach Charge will explode in 10 seconds.",
+      "JP": "ブレイク充電は10秒で爆発する。",
+      "KR": "[Comms] 브레이크 충전은 10 초 안에 폭발합니다."
+    }
   },
   "[Comms]: Breach Charge will explode in 5 seconds.": {
     "Translation": "[Comms]: Breach Charge will explode in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Breach Charge 将在 5 秒内爆炸",
+      "TW": "此分類上一篇: Breach Charge 將在 5 秒內爆炸",
+      "US": "[Comms]: Breach Charge will explode in 5 seconds.",
+      "JP": "ブレイク充電は5秒で爆発する。",
+      "KR": "[Comms] 브레이크 충전은 5 초 안에 폭발합니다."
+    }
   },
   "[Comms]: Breach Charge is about to explode.": {
     "Translation": "[Comms]: Breach Charge is about to explode.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Breach Charge 即将爆炸",
+      "TW": "此分類上一篇: Breach Charge 即將爆炸",
+      "US": "[Comms]: Breach Charge is about to explode.",
+      "JP": "ブレイク・ロードが爆発する。",
+      "KR": "[Comms] 브레이크 충전은 폭발할 준비가 되어 있습니다."
+    }
   },
   "[Comms]: Find the keycard to get access to the elevator.": {
     "Translation": "[Comms]: Find the keycard to get access to the elevator.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]: 查找电梯的密钥卡。",
+      "TW": "[Comms]: 查詢電梯的金鑰卡。",
+      "US": "[Comms]: Find the keycard to get access to the elevator.",
+      "JP": "[Comms]: エレベーターにアクセスするためにキーカードを見つける。",
+      "KR": "[Comms] : 엘리베이터에 접근하기 위해 키 카드를 찾으십시오."
+    }
   },
   "[Comms]: I've located the keycard, retrieve it.": {
     "Translation": "[Comms]: I've located the keycard, retrieve it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:我已经放置了密钥卡,收回它。",
+      "TW": "[Comms]:我已經放置了金鑰卡,收回它。",
+      "US": "[Comms]: I've located the keycard, retrieve it.",
+      "JP": "タイトル(英名):I have placed the keycard, retrieve it.",
+      "KR": "[Comms] : 나는 키 카드를 배치하고, 그것을 복구합니다."
+    }
   },
   "[Comms]: You've got the keycard, now call the elevator asap.": {
     "Translation": "[Comms]: You've got the keycard, now call the elevator asap.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:你已经拿到了密钥卡,现在叫电梯烟雾。",
+      "TW": "[Comms]:你已經拿到了金鑰卡,現在叫電梯煙霧。",
+      "US": "[Comms]: You've got the keycard, now call the elevator asap.",
+      "JP": "[コムズ]: キーカードを手に入れたので、今、エレベーターの煙を呼びます。",
+      "KR": "[Comms] : 키 카드를 받았습니다, 이제 엘리베이터 흡연을 호출합니다."
+    }
   },
   "[Comms]: Elevator should arrive soon.": {
     "Translation": "[Comms]: Elevator should arrive soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯即将到来。",
+      "TW": "電梯即將到來。",
+      "US": "[Comms]: Elevator should arrive soon.",
+      "JP": "エレベーターはすぐに到着する。",
+      "KR": "엘리베이터는 곧 도착해야 합니다."
+    }
   },
   "[Comms]: Elevator is leaving in 20 seconds.": {
     "Translation": "[Comms]: Elevator is leaving in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在20秒内离开。",
+      "TW": "電梯在20秒內離開。",
+      "US": "[Comms]: Elevator is leaving in 20 seconds.",
+      "JP": "エレベーターは20秒で離れる。",
+      "KR": "엘리베이터는 20초 만에 떠나고 있다."
+    }
   },
   "[Comms]: Elevator is leaving in 10 seconds.": {
     "Translation": "[Comms]: Elevator is leaving in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在10秒内离开。",
+      "TW": "電梯在10秒內離開。",
+      "US": "[Comms]: Elevator is leaving in 10 seconds.",
+      "JP": "エレベーターは10秒で離れる。",
+      "KR": "엘리베이터는 10초 안에 떠나고 있다."
+    }
   },
   "[Comms]: Elevator is leaving in 5 seconds.": {
     "Translation": "[Comms]: Elevator is leaving in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在5秒内离开。",
+      "TW": "電梯在5秒內離開。",
+      "US": "[Comms]: Elevator is leaving in 5 seconds.",
+      "JP": "エレベーターは5秒で離れる。",
+      "KR": "엘리베이터는 5초 안에 떠나고 있다."
+    }
   },
   "[Comms]: Find a control panel to move the platform.": {
     "Translation": "[Comms]: Find a control panel to move the platform.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]: 查找一个控制面板移动平台。",
+      "TW": "[Comms]: 查詢一個控制面板移動平臺。",
+      "US": "[Comms]: Find a control panel to move the platform.",
+      "JP": "[Comms]: プラットフォームを移動するためのコントロールパネルを見つける。",
+      "KR": "[Comms] : 플랫폼을 이동하기 위해 컨트롤 패널을 찾으십시오."
+    }
   },
   "[Comms]: Platform will start moving in 30 seconds.": {
     "Translation": "[Comms]: Platform will start moving in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:平台将在30秒内开始移动。",
+      "TW": "[Comms]:平臺將在30秒內開始移動。",
+      "US": "[Comms]: Platform will start moving in 30 seconds.",
+      "JP": "[Comms]:プラットフォームは30秒以内に動き始めます。",
+      "KR": "[Comms] 플랫폼은 30초 안에 움직이기 시작합니다."
+    }
   },
   "[Comms]: Platform will start moving in 20 seconds.": {
     "Translation": "[Comms]: Platform will start moving in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:平台将在20秒内开始移动。",
+      "TW": "[Comms]:平臺將在20秒內開始移動。",
+      "US": "[Comms]: Platform will start moving in 20 seconds.",
+      "JP": "[Comms]:プラットフォームは20秒以内に動き始めます。",
+      "KR": "[Comms] 플랫폼은 20초 안에 움직이기 시작합니다."
+    }
   },
   "[Comms]: Platform will start moving in 10 seconds.": {
     "Translation": "[Comms]: Platform will start moving in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:平台将在10秒内开始移动。",
+      "TW": "[Comms]:平臺將在10秒內開始移動。",
+      "US": "[Comms]: Platform will start moving in 10 seconds.",
+      "JP": "[Comms]:プラットフォームは10秒で動き始めます。",
+      "KR": "[Comms] 플랫폼은 10초 안에 움직이기 시작합니다."
+    }
   },
   "[Comms]: Platform will start moving in 5 seconds.": {
     "Translation": "[Comms]: Platform will start moving in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:平台将在5秒内开始移动。",
+      "TW": "[Comms]:平臺將在5秒內開始移動。",
+      "US": "[Comms]: Platform will start moving in 5 seconds.",
+      "JP": "[Comms]:プラットフォームは5秒で動き始めます。",
+      "KR": "[Comms] 플랫폼은 5초 안에 움직이기 시작합니다."
+    }
   },
   "[Comms]: Platform is on its way.": {
     "Translation": "[Comms]: Platform is on its way.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:平台正走在自己的道路上。",
+      "TW": "[Comms]:平臺正走在自己的道路上。",
+      "US": "[Comms]: Platform is on its way.",
+      "JP": "プラットフォームが進んでいます。",
+      "KR": "[Comms] 플랫폼은 그 길을 가고 있습니다."
+    }
   },
   "[Comms]: Platform has arrived.": {
     "Translation": "[Comms]: Platform has arrived.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:平台已经到达了。",
+      "TW": "[Comms]:平臺已經到達了。",
+      "US": "[Comms]: Platform has arrived.",
+      "JP": "プラットフォームが到着しました。",
+      "KR": "[Comms] 플랫폼이 도착했습니다."
+    }
   },
   "[Comms]: Gate will open in 40 seconds.": {
     "Translation": "[Comms]: Gate will open in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在40秒内打开。",
+      "TW": "[Comms]:門將在40秒內開啟。",
+      "US": "[Comms]: Gate will open in 40 seconds.",
+      "JP": "ドアは40秒で開きます。",
+      "KR": "[Comms] 문은 40초 안에 열립니다."
+    }
   },
   "[Item]: Human picked up Medic Bag. (150s cd)": {
     "Translation": "[Item]: Human picked up Medic Bag. (150s cd)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 医疗包(150s cd)",
+      "TW": "此分類上一篇: 醫療包(150s cd)",
+      "US": "[Item]: Human picked up Medic Bag. (150s cd)",
+      "JP": "",
+      "KR": "[이제] 인간이 의학 가방을 빼앗아갔다 (150년대 CD)"
+    }
   },
   "[Comms]: Gate will open in 30 seconds.": {
     "Translation": "[Comms]: Gate will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在30秒内打开。",
+      "TW": "[Comms]:門將在30秒內開啟。",
+      "US": "[Comms]: Gate will open in 30 seconds.",
+      "JP": "ドアは30秒で開きます。",
+      "KR": "[Comms] : 문은 30 초 안에 열립니다."
+    }
   },
   "[Comms]: Gate will open in 20 seconds.": {
     "Translation": "[Comms]: Gate will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:门将在20秒内打开。",
+      "TW": "[Comms]:門將在20秒內開啟。",
+      "US": "[Comms]: Gate will open in 20 seconds.",
+      "JP": "ドアは20秒で開きます。",
+      "KR": "[Comms] : 문은 20 초 안에 열립니다."
+    }
   },
   "[Comms]: Elevator is leaving in 45 seconds.": {
     "Translation": "[Comms]: Elevator is leaving in 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[Comms]: Elevator is leaving in 45 seconds.",
+      "JP": "エレベーターは45秒で離れる。",
+      "KR": "엘리베이터는 45초 만에 떠나고 있다."
+    }
   },
   "[Comms]: Elevator is leaving in 35 seconds.": {
     "Translation": "[Comms]: Elevator is leaving in 35 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[Comms]: Elevator is leaving in 35 seconds.",
+      "JP": "エレベーターは35秒で離れる。",
+      "KR": "엘리베이터는 35초 만에 떠난다."
+    }
   },
   "[Comms]: Elevator is leaving in 25 seconds.": {
     "Translation": "[Comms]: Elevator is leaving in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在25秒内离开。",
+      "TW": "電梯在25秒內離開。",
+      "US": "[Comms]: Elevator is leaving in 25 seconds.",
+      "JP": "エレベーターは25秒で離れる。",
+      "KR": "엘리베이터는 25초 안에 떠나고 있다."
+    }
   },
   "[Comms]: Elevator is leaving in 15 seconds.": {
     "Translation": "[Comms]: Elevator is leaving in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在15秒内离开。",
+      "TW": "電梯在15秒內離開。",
+      "US": "[Comms]: Elevator is leaving in 15 seconds.",
+      "JP": "エレベーターは15秒で離れる。",
+      "KR": "엘리베이터는 15초 만에 떠나고 있다."
+    }
   },
   "[Comms]: Infiltration squad has successfully escaped.": {
     "Translation": "[Comms]: Infiltration squad has successfully escaped.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Comms]:通道队成功逃脱。",
+      "TW": "[Comms]:通道隊成功逃脫。",
+      "US": "[Comms]: Infiltration squad has successfully escaped.",
+      "JP": "[コムズ]:インフィルタリングチームは成功して逃げた。",
+      "KR": "[Comms] : 침입 팀은 성공적으로 탈출했습니다."
+    }
   },
   "STAGE 1 - Infiltration": {
     "Translation": "STAGE 1 - Infiltration",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1 - Infiltration",
+      "JP": "ステージ1 - インフィルタリング",
+      "KR": "단계 1 - 인플레이션"
+    }
   }
 }

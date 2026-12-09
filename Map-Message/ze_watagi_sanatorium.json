@@ -1,149 +1,366 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "「いつからここにいるのか分からない...」": {
     "Translation": "I don't know how long I've been here...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我不知道我一直在这里多久......",
+      "TW": "我不知道我一直在這裡多久......",
+      "US": "I don't know how long I've been here...",
+      "JP": "「いつからここにいるのか分からない...」",
+      "KR": "내가 얼마나 오랫동안 이곳에 있었는지 모르겠어.."
+    }
   },
   "「ここからトンネルへ行けるかもしれない...」": {
     "Translation": "Maybe we can reach the tunnel from here...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许我们可以从这里到达隧道。",
+      "TW": "也許我們可以從這裡到達隧道。",
+      "US": "Maybe we can reach the tunnel from here...",
+      "JP": "「ここからトンネルへ行けるかもしれない...」",
+      "KR": "여기서 터널에 도달할 수 있을지도 모른다."
+    }
   },
   "「ここは何かの儀式場...？」": {
     "Translation": "Is this some kind of ritual site...?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难道这是一种仪式的场地吗?",
+      "TW": "難道這是一種儀式的場地嗎?",
+      "US": "Is this some kind of ritual site...?",
+      "JP": "「ここは何かの儀式場...？」",
+      "KR": "이것은 어떤 종류의 리투아니아 사이트인가요...?"
+    }
   },
   "「この場所は療養所...」": {
     "Translation": "This place is a sanatorium...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方是一个卫生间......",
+      "TW": "這個地方是一個衛生間......",
+      "US": "This place is a sanatorium...",
+      "JP": "「この場所は療養所...」",
+      "KR": "이 곳은 진정한 병원..."
+    }
   },
   "「そこに私を知るための何かがあるかもしれないから...」": {
     "Translation": "Because there might be something there that knows me...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "因为可能有一件事知道我......",
+      "TW": "因為可能有一件事知道我......",
+      "US": "Because there might be something there that knows me...",
+      "JP": "「そこに私を知るための何かがあるかもしれないから...」",
+      "KR": "왜냐하면 그곳에 나를 아는 것이 있을지도 모른다."
+    }
   },
   "「なぜだかここにいると落ち着くような...」": {
     "Translation": "For some reason I feel calm here...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "因为某种原因,我觉得这里很平静......",
+      "TW": "因為某種原因,我覺得這裡很平靜......",
+      "US": "For some reason I feel calm here...",
+      "JP": "「なぜだかここにいると落ち着くような...」",
+      "KR": "그래서 여기서 평화롭게 느껴지는 이유가 있다..."
+    }
   },
   "「一つ分かることと言えば...」": {
     "Translation": "If there's one thing I know...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果有一件事我知道......",
+      "TW": "如果有一件事我知道......",
+      "US": "If there's one thing I know...",
+      "JP": "「一つ分かることと言えば...」",
+      "KR": "만약 내가 알고 있는 한 가지가 있다면..."
+    }
   },
   "「古い防空壕...」": {
     "Translation": "An old air raid shelter...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个古老的空袭避难所。",
+      "TW": "一個古老的空襲避難所。",
+      "US": "An old air raid shelter...",
+      "JP": "「古い防空壕...」",
+      "KR": "오래된 공기 공격 피난처 ..."
+    }
   },
   "「渡木トンネルへ行かなければならないということ...」": {
     "Translation": "I must go to Wataki Tunnel...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我要去瓦塔基隧道。",
+      "TW": "我要去瓦塔基隧道。",
+      "US": "I must go to Wataki Tunnel...",
+      "JP": "「渡木トンネルへ行かなければならないということ...」",
+      "KR": "나는 워타키 터널에 가야한다."
+    }
   },
   "「私がなぜ死んでいるのかも分からない...」": {
     "Translation": "I don't even know why I'm dead...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我甚至不知道为什么我死了......",
+      "TW": "我甚至不知道為什麼我死了......",
+      "US": "I don't even know why I'm dead...",
+      "JP": "「私がなぜ死んでいるのかも分からない...」",
+      "KR": "내가 왜 죽었는지 모르겠어..."
+    }
   },
   "「私には辺りが燃えているように感じる...」": {
     "Translation": "To me, it feels like everything is burning...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我觉得一切都燃烧了......",
+      "TW": "我覺得一切都燃燒了......",
+      "US": "To me, it feels like everything is burning...",
+      "JP": "「私には辺りが燃えているように感じる...」",
+      "KR": "마치 모든 것이 불타고 있는 것처럼 느껴진다."
+    }
   },
   "幽霊少女 :": {
     "Translation": "Ghost Girl:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "幽霊少女 :",
+      "TW": "幽霊少女 :",
+      "US": "Ghost Girl:",
+      "JP": "幽霊少女:",
+      "KR": "유령 소녀 :"
+    }
   },
   "! Music : Aquarius !": {
     "Translation": "! Music: Aquarius !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:水族馆!",
+      "TW": "音樂:水族館!",
+      "US": "! Music: Aquarius !",
+      "JP": "音楽:アクアリウス",
+      "KR": "음악 : 아쿠아리우스"
+    }
   },
   "! Music : Awake !": {
     "Translation": "! Music: Awake !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:醒来吧!",
+      "TW": "音樂:醒來吧!",
+      "US": "! Music: Awake !",
+      "JP": "音楽:目覚め!",
+      "KR": "음악 : 깨어있다"
+    }
   },
   "! ゾンビが入ってきた！ -- Zombies or entered the elevator! !": {
     "Translation": "! Zombies have entered the elevator! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸已经进入了电梯!!!",
+      "TW": "殭屍已經進入了電梯!!!",
+      "US": "! Zombies have entered the elevator! !",
+      "JP": "! ゾンビが入ってきた！ -- Zombies or entered the elevator! !",
+      "KR": "좀비가 엘리베이터에 들어갔다!!"
+    }
   },
   "! ドアを開く -- Open the door 10 sec !": {
     "Translation": "! Opening door in 10 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内开门!",
+      "TW": "10秒內開門!",
+      "US": "! Opening door in 10 sec !",
+      "JP": "! ドアを開く -- Open the door 10 sec !",
+      "KR": "10초 안에 문을 열어보세요!"
+    }
   },
   "! ドアを開く -- Open the door 30 sec !": {
     "Translation": "! Opening door in 30 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内开门!",
+      "TW": "30秒內開門!",
+      "US": "! Opening door in 30 sec !",
+      "JP": "! ドアを開く -- Open the door 30 sec !",
+      "KR": "30초 안에 문을 열어보세요!"
+    }
   },
   "! バリケードを破壊 -- Destroying the barricade 10 sec !": {
     "Translation": "! Destroying barricade: 10 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏障碍: 10 秒!",
+      "TW": "破壞障礙: 10 秒!",
+      "US": "! Destroying barricade: 10 sec !",
+      "JP": "! バリケードを破壊 -- Destroying the barricade 10 sec !",
+      "KR": "파괴 바리케이드 : 10 초!"
+    }
   },
   "! バリケードを破壊 -- Destroying the barricade 15 sec !": {
     "Translation": "! Destroying barricade: 15 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏障碍:15秒!",
+      "TW": "破壞障礙:15秒!",
+      "US": "! Destroying barricade: 15 sec !",
+      "JP": "! バリケードを破壊 -- Destroying the barricade 15 sec !",
+      "KR": "파괴 바리케이드 : 15 초!"
+    }
   },
   "! バリケードを破壊 -- Destroying the barricade 30 sec !": {
     "Translation": "! Destroying barricade: 30 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏障碍: 30 秒!",
+      "TW": "破壞障礙: 30 秒!",
+      "US": "! Destroying barricade: 30 sec !",
+      "JP": "! バリケードを破壊 -- Destroying the barricade 30 sec !",
+      "KR": "파괴 바리케이드 : 30 초!"
+    }
   },
   "! バリケードを破壊 -- Destroying the barricade 40 sec !": {
     "Translation": "! Destroying barricade: 40 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏障碍: 40 秒!",
+      "TW": "破壞障礙: 40 秒!",
+      "US": "! Destroying barricade: 40 sec !",
+      "JP": "! バリケードを破壊 -- Destroying the barricade 40 sec !",
+      "KR": "파괴적인 바리케이드 : 40 초!"
+    }
   },
   "! 人間たちは脱出した -- The humans escaped !": {
     "Translation": "! Humans have escaped !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已经逃跑了!",
+      "TW": "人類已經逃跑了!",
+      "US": "! Humans have escaped !",
+      "JP": "! 人間たちは脱出した -- The humans escaped !",
+      "KR": "인간은 도망갔다!"
+    }
   },
   "! 古びたレコードを再生した !": {
     "Translation": "! Played an old record !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩了旧纪录!",
+      "TW": "玩了舊紀錄!",
+      "US": "! Played an old record !",
+      "JP": "! 古びたレコードを再生した !",
+      "KR": "오래된 기록을 쌓아 놓았습니다!"
+    }
   },
   "! 最後の防衛だ -- This is the last defense 10 sec !": {
     "Translation": "! Final defense: 10 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的防守:10秒!",
+      "TW": "最後的防守:10秒!",
+      "US": "! Final defense: 10 sec !",
+      "JP": "! 最後の防衛だ -- This is the last defense 10 sec !",
+      "KR": "최종 방어 : 10 초!"
+    }
   },
   "! 最後の防衛だ -- This is the last defense 40 sec !": {
     "Translation": "! Final defense: 40 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的防守:40秒!",
+      "TW": "最後的防守:40秒!",
+      "US": "! Final defense: 40 sec !",
+      "JP": "! 最後の防衛だ -- This is the last defense 40 sec !",
+      "KR": "최종 방어 : 40 초!"
+    }
   },
   "! バリケードを破壊 -- Destroying the barricade 20 sec !": {
     "Translation": "! Destroying barricade: 20 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏障碍:20秒!",
+      "TW": "破壞障礙:20秒!",
+      "US": "! Destroying barricade: 20 sec !",
+      "JP": "! バリケードを破壊 -- Destroying the barricade 20 sec !",
+      "KR": "파괴 바리케이드 : 20 초!"
+    }
   },
   "! 激痛を習得した！ -- ZM skill : sharp pain !": {
     "Translation": "! Acquired skill: Sharp Pain (ZM) !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "获取技能:Sharp Pain(ZM) !",
+      "TW": "獲取技能:Sharp Pain(ZM) !",
+      "US": "! Acquired skill: Sharp Pain (ZM) !",
+      "JP": "! 激痛を習得した！ -- ZM skill : sharp pain !",
+      "KR": "습득 된 기술 : Sharp Pain (ZM) !"
+    }
   },
   "! Music : Lost_Painting !": {
     "Translation": "! Music: Lost_Painting !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "歌曲:Lost_Painting",
+      "TW": "歌曲:Lost_Painting",
+      "US": "! Music: Lost_Painting !",
+      "JP": "ミュージカル:Lost_Painting!",
+      "KR": "음악 : 잃어버린 그림!"
+    }
   }
 }

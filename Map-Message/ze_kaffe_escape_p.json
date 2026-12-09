@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by Ripsaw": {
     "Translation": "Map made by Ripsaw",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Ripsaw",
+      "TW": "地圖作者：Ripsaw",
+      "US": "Map by Ripsaw",
+      "JP": "マップ制作：Ripsaw",
+      "KR": "맵 제작: Ripsaw"
+    }
   },
   "Thanks to Amigo Enviolinador": {
     "Translation": "Thanks to Amigo Enviolinador",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你 爱情 爱情",
+      "TW": "謝謝你 愛情 愛情",
+      "US": "Thanks to Amigo Enviolinador",
+      "JP": "アミゴ・エンヴィオリンダーさんのおかげ",
+      "KR": "친애하는 친구에게 감사드립니다."
+    }
   },
   " Door will open in 30 seconds ": {
     "Translation": " Door will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " Door is now open ": {
     "Translation": " Door is now open ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门现在开放了",
+      "TW": "門現在開放了",
+      "US": "Door is now open",
+      "JP": "ドアは今開いている。",
+      "KR": "이제 문이 열려 있습니다."
+    }
   },
   " Door will open in 25 seconds ": {
     "Translation": " Door will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " Zombies teleport in 10 seconds ": {
     "Translation": " Zombies teleport in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " Truck will leave in 30 seconds ": {
     "Translation": " Truck will leave in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "卡车将在30秒内离开",
+      "TW": "卡車將在30秒內離開",
+      "US": "Truck will leave in 30 seconds",
+      "JP": "トラックは30秒で出発する。",
+      "KR": "트럭은 30초 안에 떠날 예정입니다."
+    }
   }
 }

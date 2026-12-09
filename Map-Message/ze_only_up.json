@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Level 1": {
     "Translation": "Level 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   "Map By R1cko27 & Stepanof": {
     "Translation": "Map By R1cko27 & Stepanof",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：R1cko27 & Stepanof",
+      "TW": "地圖作者：R1cko27 & Stepanof",
+      "US": "Map by R1cko27 & Stepanof",
+      "JP": "マップ制作：R1cko27 & Stepanof",
+      "KR": "맵 제작: R1cko27 & Stepanof"
+    }
   },
   "Hold 15 seconds": {
     "Translation": "Hold 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Hold 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   }
 }

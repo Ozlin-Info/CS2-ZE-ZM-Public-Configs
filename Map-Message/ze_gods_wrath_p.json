@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Doors will break in 20 secounds": {
     "Translation": "Doors will break in 20 secounds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在20秒内打破",
+      "TW": "門在20秒內打破",
+      "US": "Doors will break in 20 secounds",
+      "JP": "ドアは20秒で壊れる。",
+      "KR": "문이 20초 안에 깨질 것이다."
+    }
   },
   "We must get into the Other its is where the god heart lies": {
     "Translation": "We must get into the Other its is where the god heart lies",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须进入另一个它是上帝的心脏在哪里",
+      "TW": "我們必須進入另一個它是上帝的心臟在哪裡",
+      "US": "We must get into the Other its is where the god heart lies",
+      "JP": "私たちは、神の心が横たわっている場所に進む必要があります。",
+      "KR": "우리는 다른 곳에 들어가야 한다 그것은 하느님의 마음이 앉아 있는 곳이다."
+    }
   },
   "We can get into the Other by takeing the portal outside these doors": {
     "Translation": "We can get into the Other by takeing the portal outside these doors",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以通过在这些门外的门口进入另一个门口。",
+      "TW": "我們可以透過在這些門外的門口進入另一個門口。",
+      "US": "We can get into the Other by takeing the portal outside these doors",
+      "JP": "私たちは、これらのドアの外のポータルを取ることによって、他者に入ることができます。",
+      "KR": "우리는 이러한 문 밖에서 포털을 가져 가서 다른 문에 도달 할 수 있습니다."
+    }
   },
   "Map created by GrandOp": {
     "Translation": "Map created by GrandOp",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：GrandOp",
+      "TW": "地圖作者：GrandOp",
+      "US": "Map by GrandOp",
+      "JP": "マップ制作：GrandOp",
+      "KR": "맵 제작: GrandOp"
+    }
   },
   "Zombie burner gun/Human healer gun": {
     "Translation": "Zombie burner gun/Human healer gun",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie burner gun/Human healer gun",
+      "JP": "ゾンビ燃焼兵器 / ヒューマンヘラー兵器",
+      "KR": ""
+    }
   },
   "Find the next portal and jump into it": {
     "Translation": "Find the next portal and jump into it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到下一个门户,跳进它",
+      "TW": "找到下一個門戶,跳進它",
+      "US": "Find the next portal and jump into it",
+      "JP": "次のポータルを見つけて、そこに飛び込む。",
+      "KR": "다음 포털을 찾고 그 안으로 뛰어다니세요."
+    }
   }
 }

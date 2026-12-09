@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE_ YURILNIER": {
     "Translation": " ZE_ YURILNIER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZE_ YURILNIER",
+      "JP": "ユリルニア",
+      "KR": "유리니어 / 유리니어"
+    }
   },
   " MAP MADE BY SATOKA ": {
     "Translation": " MAP MADE BY SATOKA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SATOKA",
+      "TW": "地圖作者：SATOKA",
+      "US": "Map by SATOKA",
+      "JP": "マップ制作：SATOKA",
+      "KR": "맵 제작: SATOKA"
+    }
   },
   " PHASE : FRIGUS ": {
     "Translation": " PHASE : FRIGUS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: 冷却",
+      "TW": "標籤: 冷卻",
+      "US": "PHASE : FRIGUS",
+      "JP": "ステージ:フリグス",
+      "KR": "단계 : 냉장고"
+    }
   },
   " TIP : ESCAPE PATH WILL OPEN BY +USE HANGING LANTERN ON THE WALL ": {
     "Translation": " TIP : ESCAPE PATH WILL OPEN BY +USE HANGING LANTERN ON THE WALL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示: 逃避路径将通过 + 使用在墙上登陆",
+      "TW": "提示: 逃避路徑將透過 + 使用在牆上登陸",
+      "US": "TIP : ESCAPE PATH WILL OPEN BY +USE HANGING LANTERN ON THE WALL",
+      "JP": "ヒント : 逃げる道は、壁にランターンを使用して開きます。",
+      "KR": "팁 : 탈출 경로가 + 벽에 착륙하는 사용으로 열립니다"
+    }
   },
   " TIP : THERE ARE NO FORCE TELEPORTS ": {
     "Translation": " TIP : THERE ARE NO FORCE TELEPORTS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TIP : THERE ARE NO FORCE TELEPORTS",
+      "JP": "",
+      "KR": ""
+    }
   },
   " TIP : IF YOU LATE FOR THE PARTY. FIND AND DIVE LANTERN ON THE GROUND ": {
     "Translation": " TIP : IF YOU LATE FOR THE PARTY. FIND AND DIVE LANTERN ON THE GROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:如果你迟到了派对,找到了,并在地面上挖掘。",
+      "TW": "提示:如果你遲到了派對,找到了,並在地面上挖掘。",
+      "US": "TIP : IF YOU LATE FOR THE PARTY. FIND AND DIVE LANTERN ON THE GROUND",
+      "JP": "パーティーに遅れたら、地面にランターンを見つけ、ダイビングする。",
+      "KR": "팁 : 만약 당신이 파티에 늦게 있다면, 땅에 랜터를 찾고 두십시오."
+    }
   }
 }

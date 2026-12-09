@@ -1,329 +1,834 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Level 1 ：净化 ": {
     "Translation": "Level 1: Purification, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Level 1 ：净化",
+      "TW": "Level 1 ：淨化",
+      "US": "Level 1: Purification, EN Translation: Allenw @ Ozlin server",
+      "JP": "レベル 1：浄化",
+      "KR": "레벨 1: 정화"
+    }
   },
   " 到处都是不死者，这里看起来还完好无损，一定有什么原因 ": {
     "Translation": "There are undead everywhere; this place seems intact. There must be a reason.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到处都是不死者，这里看起来还完好无损，一定有什么原因",
+      "TW": "到處都是不死者，這裡看起來還完好無損，一定有什麼原因",
+      "US": "There are undead everywhere; this place seems intact. There must be a reason.",
+      "JP": "辺りはアンデッドだらけなのに、ここは無傷のようだ。何か理由があるはずだ。",
+      "KR": "사방이 언데드인데 여기는 멀쩡해 보입니다. 뭔가 이유가 있을 겁니다."
+    }
   },
   " 兄弟们，去看看这是为什么 ": {
     "Translation": "Brothers, go see why this is.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "兄弟们，去看看这是为什么",
+      "TW": "兄弟們，去看看這是為什麼",
+      "US": "Brothers, go see why this is.",
+      "JP": "みんな、何が起きているか調べに行こう。",
+      "KR": "다들 왜 그런지 가서 알아봅시다."
+    }
   },
   " Defend for 30 seconds ": {
     "Translation": "Defend for 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Defend for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " Fall back ": {
     "Translation": "Fall back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "Fall back",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " 这是什么？ ": {
     "Translation": "What is this?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是什么？",
+      "TW": "這是什麼？",
+      "US": "What is this?",
+      "JP": "これは何だ？",
+      "KR": "이게 뭐지?"
+    }
   },
   " 20seconds to open the door ": {
     "Translation": "20 seconds to open the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开。",
+      "TW": "門將在 20 秒後開啟。",
+      "US": "20 seconds to open the door",
+      "JP": "20秒後に扉が開く。",
+      "KR": "20초 후 문이 열립니다."
+    }
   },
   " 少女：你们终于来了 ": {
     "Translation": "Girl: You finally arrived.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "少女：你们终于来了",
+      "TW": "少女：你們終於來了",
+      "US": "Girl: You finally arrived.",
+      "JP": "少女：ようやく来たのね。",
+      "KR": "소녀: 드디어 왔군요."
+    }
   },
   " 少女：吾名巴托莉 ": {
     "Translation": "Girl: My name is Bartoli.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "少女：吾名巴托莉",
+      "TW": "少女：吾名巴托莉",
+      "US": "Girl: My name is Bartoli.",
+      "JP": "少女：私の名はバルトリ。",
+      "KR": "소녀: 내 이름은 바르톨리예요."
+    }
   },
   " 巴托莉：这里的三座教堂可以创造奇迹 ": {
     "Translation": "Bartoli: The three churches here can create miracles.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：这里的三座教堂可以创造奇迹",
+      "TW": "巴托莉：這裡的三座教堂可以創造奇蹟",
+      "US": "Bartoli: The three churches here can create miracles.",
+      "JP": "バルトリ：ここの三つの教会は奇跡を起こせるわ。",
+      "KR": "바르톨리: 이곳의 세 교회는 기적을 일으킬 수 있어요."
+    }
   },
   " 巴托莉：去获得它们的力量，我在最后会帮助你 ": {
     "Translation": "Bartoli: Go gain their power; I will help you in the end.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：去获得它们的力量，我在最后会帮助你",
+      "TW": "巴托莉：去獲得它們的力量，我在最後會幫助你",
+      "US": "Bartoli: Go gain their power; I will help you in the end.",
+      "JP": "バルトリ：教会の力を手に入れて。最後は私が力を貸すわ。",
+      "KR": "바르톨리: 교회의 힘을 얻으세요. 마지막에는 제가 도와드릴게요."
+    }
   },
   " 巴托莉：我希望现在还不太迟 ": {
     "Translation": "Bartoli: I hope it's not too late now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：我希望现在还不太迟",
+      "TW": "巴托莉：我希望現在還不太遲",
+      "US": "Bartoli: I hope it's not too late now.",
+      "JP": "バルトリ：まだ手遅れでなければいいけど。",
+      "KR": "바르톨리: 아직 너무 늦지 않았기를 바라요."
+    }
   },
   " 在讲经台祷告 ": {
     "Translation": "Pray at the pulpit.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在讲经台祷告",
+      "TW": "在講經臺禱告",
+      "US": "Pray at the pulpit.",
+      "JP": "説教台で祈れ。",
+      "KR": "설교단에서 기도하세요."
+    }
   },
   " It looks like it's already ready ": {
     "Translation": "It looks like it's already ready",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来已经准备好了。",
+      "TW": "看來已經準備好了。",
+      "US": "It looks like it's already ready",
+      "JP": "もう準備ができたようだ。",
+      "KR": "이미 준비된 것 같습니다."
+    }
   },
   " Get ready to leave now ": {
     "Translation": "Get ready to leave now",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在准备离开。",
+      "TW": "現在準備離開。",
+      "US": "Get ready to leave now",
+      "JP": "今すぐ出発の準備をしろ。",
+      "KR": "이제 떠날 준비를 하세요."
+    }
   },
   " Tp afk ": {
     "Translation": "Tp afk",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 玩家将被传送。",
+      "TW": "AFK 玩家將被傳送。",
+      "US": "Tp afk",
+      "JP": "AFK プレイヤーを転送する。",
+      "KR": "AFK 플레이어를 순간이동시킵니다."
+    }
   },
   " 这是第二个教堂 ": {
     "Translation": "This is the second church.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是第二个教堂",
+      "TW": "這是第二個教堂",
+      "US": "This is the second church.",
+      "JP": "ここが二つ目の教会だ。",
+      "KR": "여기가 두 번째 교회입니다."
+    }
   },
   " 现在我们需要一点时间祷告，坚守阵地 ": {
     "Translation": "We need some time to pray now; hold the position.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在我们需要一点时间祷告，坚守阵地",
+      "TW": "現在我們需要一點時間禱告，堅守陣地",
+      "US": "We need some time to pray now; hold the position.",
+      "JP": "祈る時間が必要だ。ここを守れ。",
+      "KR": "기도할 시간이 필요합니다. 이곳을 지키세요."
+    }
   },
   " 10 seconds ": {
     "Translation": "10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   " Defend for 40 seconds ": {
     "Translation": "Defend for 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "Defend for 40 seconds",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   " 10 seconds left ": {
     "Translation": "10 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " Defend for another 30 seconds ": {
     "Translation": "Defend for another 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再防守 30 秒！",
+      "TW": "再防守 30 秒！",
+      "US": "Defend for another 30 seconds",
+      "JP": "あと30秒守れ！",
+      "KR": "30초 더 방어하세요!"
+    }
   },
   " 继续，前往最后的教堂 ": {
     "Translation": "Continue, head to the last church.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "继续，前往最后的教堂",
+      "TW": "繼續，前往最後的教堂",
+      "US": "Continue, head to the last church.",
+      "JP": "先へ進め。最後の教会へ向かおう。",
+      "KR": "계속 전진해 마지막 교회로 가세요."
+    }
   },
   " 守住！我们快成功了 ": {
     "Translation": "Hold on! We're almost there.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住！我们快成功了",
+      "TW": "守住！我們快成功了",
+      "US": "Hold on! We're almost there.",
+      "JP": "持ちこたえろ！あと少しだ。",
+      "KR": "버티세요! 거의 다 됐습니다."
+    }
   },
   " 从洞口撤退！ ": {
     "Translation": "Retreat from the opening!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从洞口撤退！",
+      "TW": "從洞口撤退！",
+      "US": "Retreat from the opening!",
+      "JP": "穴の入口から撤退しろ！",
+      "KR": "동굴 입구에서 퇴각하세요!"
+    }
   },
   " 巴托莉：我就知道你们不会让我失望 ": {
     "Translation": "Bartoli: I knew you wouldn't let me down.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：我就知道你们不会让我失望",
+      "TW": "巴托莉：我就知道你們不會讓我失望",
+      "US": "Bartoli: I knew you wouldn't let me down.",
+      "JP": "バルトリ：あなたたちなら期待を裏切らないと思っていたわ。",
+      "KR": "바르톨리: 당신들이 나를 실망시키지 않을 줄 알았어요."
+    }
   },
   " 巴托莉：我感受到了力量 ": {
     "Translation": "Bartoli: I can feel the power.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：我感受到了力量",
+      "TW": "巴托莉：我感受到了力量",
+      "US": "Bartoli: I can feel the power.",
+      "JP": "バルトリ：力を感じるわ。",
+      "KR": "바르톨리: 힘이 느껴져요."
+    }
   },
   " 巴托莉：现在，净化！ ": {
     "Translation": "Bartoli: Now, Purify!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：现在，净化！",
+      "TW": "巴托莉：現在，淨化！",
+      "US": "Bartoli: Now, Purify!",
+      "JP": "バルトリ：さあ、浄化よ！",
+      "KR": "바르톨리: 이제, 정화할 시간이에요!"
+    }
   },
   " Level 2 : 星渊 ": {
     "Translation": "Level 2: Star Abyss, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Level 2 : 星渊",
+      "TW": "Level 2 : 星淵",
+      "US": "Level 2: Star Abyss, EN Translation: Allenw @ Ozlin server",
+      "JP": "レベル 2：星の深淵",
+      "KR": "레벨 2: 별의 심연"
+    }
   },
   " 发生什么了？ ": {
     "Translation": "What happened?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发生什么了？",
+      "TW": "發生什麼了？",
+      "US": "What happened?",
+      "JP": "何が起きた？",
+      "KR": "무슨 일이야?"
+    }
   },
   " 这里是哪里？ ": {
     "Translation": "Where is this?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里是哪里？",
+      "TW": "這裡是哪裡？",
+      "US": "Where is this?",
+      "JP": "ここはどこだ？",
+      "KR": "여긴 어디지?"
+    }
   },
   " 巴托莉：呵呵 ": {
     "Translation": "Bartoli: Hehe.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：呵呵",
+      "TW": "巴托莉：呵呵",
+      "US": "Bartoli: Hehe.",
+      "JP": "バルトリ：ふふ。",
+      "KR": "바르톨리: 후후."
+    }
   },
   " 风神器拾取 CD:60s 持续：3s ": {
     "Translation": "Wind item: CD: 60s, Duration: 3s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "风神器已拾取。CD：60 秒，持续：3 秒。",
+      "TW": "風神器已拾取。CD：60 秒，持續：3 秒。",
+      "US": "Wind item: CD: 60s, Duration: 3s",
+      "JP": "風の神器を取得。CD：60秒、持続：3秒。",
+      "KR": "바람 유물을 획득했습니다. CD: 60초, 지속: 3초."
+    }
   },
   " 巴托莉：这里是永寂星渊，我的领域 ": {
     "Translation": "Bartoli: This is the Eternal Silence Abyss, my domain.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：这里是永寂星渊，我的领域",
+      "TW": "巴托莉：這裡是永寂星淵，我的領域",
+      "US": "Bartoli: This is the Eternal Silence Abyss, my domain.",
+      "JP": "バルトリ：ここは永寂の星の深淵。私の領域よ。",
+      "KR": "바르톨리: 이곳은 영원히 고요한 별의 심연, 내 영역이에요."
+    }
   },
   " 巴托莉：既然问题已经解决了 ": {
     "Translation": "Bartoli: Since the problem has been resolved.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：既然问题已经解决了",
+      "TW": "巴托莉：既然問題已經解決了",
+      "US": "Bartoli: Since the problem has been resolved.",
+      "JP": "バルトリ：問題は片付いたことだし……。",
+      "KR": "바르톨리: 문제가 해결됐으니…."
+    }
   },
   " 巴托莉：接下来就该解决你们了 ": {
     "Translation": "Bartoli: Next, it’s time to deal with you.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：接下来就该解决你们了",
+      "TW": "巴托莉：接下來就該解決你們了",
+      "US": "Bartoli: Next, it’s time to deal with you.",
+      "JP": "バルトリ：次はあなたたちを始末する番ね。",
+      "KR": "바르톨리: 이제 당신들을 처리할 차례예요."
+    }
   },
   " 巴托莉：在这里好好的呆着，在绝望中腐朽吧 ": {
     "Translation": "Bartoli: Just stay here and rot in despair.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：在这里好好的呆着，在绝望中腐朽吧",
+      "TW": "巴托莉：在這裡好好的待著，在絕望中腐朽吧",
+      "US": "Bartoli: Just stay here and rot in despair.",
+      "JP": "バルトリ：ここにとどまり、絶望の中で朽ちていきなさい。",
+      "KR": "바르톨리: 여기서 얌전히 절망 속에 썩어 가세요."
+    }
   },
   " 注意：时刻躲避涌动的星能 ": {
     "Translation": "Warning: Always avoid the surging star energy.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意：时刻躲避涌动的星能",
+      "TW": "注意：時刻躲避湧動的星能",
+      "US": "Warning: Always avoid the surging star energy.",
+      "JP": "注意：押し寄せる星の力を避け続けろ。",
+      "KR": "주의: 밀려오는 별의 에너지를 계속 피하세요."
+    }
   },
   " 这里汇聚的能量可以创造出去的路 ": {
     "Translation": "The energy gathered here can create a way out.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里汇聚的能量可以创造出去的路",
+      "TW": "這裡匯聚的能量可以創造出去的路",
+      "US": "The energy gathered here can create a way out.",
+      "JP": "ここに集まるエネルギーで出口を作れる。",
+      "KR": "이곳에 모인 에너지로 탈출로를 만들 수 있습니다."
+    }
   },
   " 10 seconds tp ": {
     "Translation": "10 seconds tp",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10 秒后传送。",
+      "TW": "10 秒後傳送。",
+      "US": "10 seconds tp",
+      "JP": "10秒後に転送される。",
+      "KR": "10초 후 순간이동합니다."
+    }
   },
   " 前方的道路被火焰阻挡了，让我想点办法 ": {
     "Translation": "The road ahead is blocked by flames; let me think of a way.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方的道路被火焰阻挡了，让我想点办法",
+      "TW": "前方的道路被火焰阻擋了，讓我想點辦法",
+      "US": "The road ahead is blocked by flames; let me think of a way.",
+      "JP": "前の道は炎でふさがっている。何か手を考えよう。",
+      "KR": "앞길이 불길에 막혔습니다. 방법을 생각해 볼게요."
+    }
   },
   " 土神器拾取 CD:60s 持续：5s ": {
     "Translation": "Earth item: CD: 60s, Duration: 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土神器已拾取。CD：60 秒，持续：5 秒。",
+      "TW": "土神器已拾取。CD：60 秒，持續：5 秒。",
+      "US": "Earth item: CD: 60s, Duration: 5s",
+      "JP": "土の神器を取得。CD：60秒、持続：5秒。",
+      "KR": "대지 유물을 획득했습니다. CD: 60초, 지속: 5초."
+    }
   },
   " 火焰消失了，继续前进 ": {
     "Translation": "The flames have disappeared; continue forward.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火焰消失了，继续前进",
+      "TW": "火焰消失了，繼續前進",
+      "US": "The flames have disappeared; continue forward.",
+      "JP": "炎が消えた。先へ進め。",
+      "KR": "불길이 사라졌습니다. 계속 전진하세요."
+    }
   },
   " 马上就可以离开了 ": {
     "Translation": "We can leave soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "马上就可以离开了",
+      "TW": "馬上就可以離開了",
+      "US": "We can leave soon.",
+      "JP": "もうすぐ出られる。",
+      "KR": "곧 나갈 수 있습니다."
+    }
   },
   " 该去面对她了 ": {
     "Translation": "It's time to face her.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该去面对她了",
+      "TW": "該去面對她了",
+      "US": "It's time to face her.",
+      "JP": "彼女と対決する時だ。",
+      "KR": "이제 그녀와 맞설 때입니다."
+    }
   },
   " 巴托莉：??? ": {
     "Translation": "Bartoli: ???",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：???",
+      "TW": "巴托莉：???",
+      "US": "Bartoli: ???",
+      "JP": "バルトリ：???",
+      "KR": "바르톨리: ???"
+    }
   },
   " 巴托莉：你居然能到这里 ": {
     "Translation": "Bartoli: You actually made it here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：你居然能到这里",
+      "TW": "巴托莉：你居然能到這裡",
+      "US": "Bartoli: You actually made it here.",
+      "JP": "バルトリ：まさかここまで来るとはね。",
+      "KR": "바르톨리: 설마 여기까지 올 줄이야."
+    }
   },
   " 巴托莉：哼，自讨苦吃 ": {
     "Translation": "Bartoli: Hmph, asking for trouble.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：哼，自讨苦吃",
+      "TW": "巴托莉：哼，自討苦吃",
+      "US": "Bartoli: Hmph, asking for trouble.",
+      "JP": "バルトリ：ふん、わざわざ痛い目に遭いに来たのね。",
+      "KR": "바르톨리: 흥, 사서 고생하는군요."
+    }
   },
   " 巴托莉：就让我亲手了结你们 ": {
     "Translation": "Bartoli: Let me finish you off myself.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：就让我亲手了结你们",
+      "TW": "巴托莉：就讓我親手了結你們",
+      "US": "Bartoli: Let me finish you off myself.",
+      "JP": "バルトリ：この手でとどめを刺してあげるわ。",
+      "KR": "바르톨리: 내 손으로 끝내 주겠어요."
+    }
   },
   " 130s to defeat her ": {
     "Translation": "130 seconds to defeat her",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在 130 秒内击败她。",
+      "TW": "在 130 秒內擊敗她。",
+      "US": "130 seconds to defeat her",
+      "JP": "130秒以内に彼女を倒せ。",
+      "KR": "130초 안에 그녀를 쓰러뜨리세요."
+    }
   },
   " 目标：击败巴托莉 ": {
     "Translation": "Objective: Defeat Bartoli",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目标：击败巴托莉",
+      "TW": "目標：擊敗巴托莉",
+      "US": "Objective: Defeat Bartoli",
+      "JP": "目標：バルトリを倒せ。",
+      "KR": "목표: 바르톨리를 쓰러뜨리세요."
+    }
   },
   "☆☆☆ 翻弄「北风和太阳」☆☆☆": {
     "Translation": "☆☆☆ Manipulate 'The North Wind and the Sun' ☆☆☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "☆☆☆ 翻弄「北风和太阳」☆☆☆",
+      "TW": "☆☆☆ 翻弄「北風和太陽」☆☆☆",
+      "US": "☆☆☆ Manipulate 'The North Wind and the Sun' ☆☆☆",
+      "JP": "☆☆☆ 翻弄「北風と太陽」☆☆☆",
+      "KR": "☆☆☆ 농락 「북풍과 태양」 ☆☆☆"
+    }
   },
   "☆☆☆ 梦符「蓬色的虚梦」☆☆☆": {
     "Translation": "☆☆☆ Dream Symbol 'Fluffy Dream' ☆☆☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "☆☆☆ 梦符「蓬色的虚梦」☆☆☆",
+      "TW": "☆☆☆ 夢符「蓬色的虛夢」☆☆☆",
+      "US": "☆☆☆ Dream Symbol 'Fluffy Dream' ☆☆☆",
+      "JP": "☆☆☆ 夢符「蓬色の虚夢」☆☆☆",
+      "KR": "☆☆☆ 몽부 「쑥빛의 헛꿈」 ☆☆☆"
+    }
   },
   "☆☆☆ 古童「豪族皿屋敷」☆☆☆": {
     "Translation": "☆☆☆ Ancient Child 'Noble Mansion' ☆☆☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "☆☆☆ 古童「豪族皿屋敷」☆☆☆",
+      "TW": "☆☆☆ 古童「豪族皿屋敷」☆☆☆",
+      "US": "☆☆☆ Ancient Child 'Noble Mansion' ☆☆☆",
+      "JP": "☆☆☆ 古童「豪族皿屋敷」☆☆☆",
+      "KR": "☆☆☆ 고동 「호족 접시 저택」 ☆☆☆"
+    }
   },
   " 只剩40s了 ": {
     "Translation": "Only 40 seconds left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩 40 秒了！",
+      "TW": "只剩 40 秒了！",
+      "US": "Only 40 seconds left.",
+      "JP": "残り40秒！",
+      "KR": "40초밖에 남지 않았습니다!"
+    }
   },
   "☆☆☆ 咒符「月蚀的闪光」☆☆☆": {
     "Translation": "☆☆☆ Spell 'Eclipse Flash' ☆☆☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "☆☆☆ 咒符「月蚀的闪光」☆☆☆",
+      "TW": "☆☆☆ 咒符「月蝕的閃光」☆☆☆",
+      "US": "☆☆☆ Spell 'Eclipse Flash' ☆☆☆",
+      "JP": "☆☆☆ 呪符「月食の閃光」☆☆☆",
+      "KR": "☆☆☆ 주부 「월식의 섬광」 ☆☆☆"
+    }
   },
   " 最后20s了，再快点 ": {
     "Translation": "Only 20 seconds left, hurry up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后 20 秒，再快点！",
+      "TW": "最後 20 秒，再快點！",
+      "US": "Only 20 seconds left, hurry up.",
+      "JP": "残り20秒だ。急げ！",
+      "KR": "마지막 20초입니다. 서두르세요!"
+    }
   },
   " 结束了...... ": {
     "Translation": "It's over......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "结束了......",
+      "TW": "結束了......",
+      "US": "It's over......",
+      "JP": "終わった……。",
+      "KR": "끝났습니다…."
+    }
   },
   " 巴托莉：怎么可能！ ": {
     "Translation": "Bartoli: How is this possible!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：怎么可能！",
+      "TW": "巴托莉：怎麼可能！",
+      "US": "Bartoli: How is this possible!",
+      "JP": "バルトリ：そんな、ありえない！",
+      "KR": "바르톨리: 이럴 수가!"
+    }
   },
   " 她去哪里了？ ": {
     "Translation": "Where did she go?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "她去哪里了？",
+      "TW": "她去哪裡了？",
+      "US": "Where did she go?",
+      "JP": "彼女はどこに行った？",
+      "KR": "그녀는 어디로 갔지?"
+    }
   },
   " 不管怎么样，先离开这里 ": {
     "Translation": "No matter what, let's leave here first.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不管怎么样，先离开这里",
+      "TW": "不管怎麼樣，先離開這裡",
+      "US": "No matter what, let's leave here first.",
+      "JP": "とにかく、まずここを出よう。",
+      "KR": "어쨌든 먼저 여기를 벗어납시다."
+    }
   },
   " 巴托莉：你以为结束了吗？ ": {
     "Translation": "Bartoli: Did you think it was over?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴托莉：你以为结束了吗？",
+      "TW": "巴托莉：你以為結束了嗎？",
+      "US": "Bartoli: Did you think it was over?",
+      "JP": "バルトリ：これで終わったと思った？",
+      "KR": "바르톨리: 끝났다고 생각했어요?"
+    }
   },
   " 恭喜通关！ ": {
     "Translation": "Congratulations, you've cleared the stage!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恭喜通关！",
+      "TW": "恭喜通關！",
+      "US": "Congratulations, you've cleared the stage!",
+      "JP": "クリアおめでとう！",
+      "KR": "클리어를 축하합니다!"
+    }
   },
   " 感谢您的游玩！ ": {
     "Translation": "Thank you for playing! EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢您的游玩！",
+      "TW": "感謝您的遊玩！",
+      "US": "Thank you for playing! EN Translation: Allenw @ Ozlin server",
+      "JP": "プレイしてくれてありがとう！",
+      "KR": "플레이해 주셔서 감사합니다!"
+    }
   }
 }

@@ -1,159 +1,392 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by Luffaren/Per30010": {
     "Translation": "Map made by Luffaren/Per30010",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Luffaren/Per30010",
+      "TW": "地圖作者：Luffaren/Per30010",
+      "US": "Map by Luffaren/Per30010",
+      "JP": "マップ制作：Luffaren/Per30010",
+      "KR": "맵 제작: Luffaren/Per30010"
+    }
   },
   " Door opens in 18 seconds ": {
     "Translation": " Door opens in 18 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 18 秒后打开！",
+      "TW": "門將在 18 秒後開啟！",
+      "US": "Door opens in 18 seconds!",
+      "JP": "18秒後に扉が開く！",
+      "KR": "18초 후 문이 열립니다!"
+    }
   },
   " Door opens in 15 seconds ": {
     "Translation": " Door opens in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " RESIST 15 SECONDS ": {
     "Translation": " RESIST 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗15秒",
+      "TW": "抵抗15秒",
+      "US": "RESIST 15 SECONDS",
+      "JP": "耐え15秒",
+      "KR": "저항 15초"
+    }
   },
   " BLASTDOOR OPENING IN 30 SECONDS ": {
     "Translation": " BLASTDOOR OPENING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "布拉斯特门在30秒内开放",
+      "TW": "布拉斯特門在30秒內開放",
+      "US": "BLASTDOOR OPENING IN 30 SECONDS",
+      "JP": "30秒でオープンするブラストドア",
+      "KR": "30초 만에 블라스트도어가 열립니다."
+    }
   },
   " TRAM LEAVES IN 10 SECONDS ": {
     "Translation": " TRAM LEAVES IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车在10秒内下载",
+      "TW": "電車在10秒內下載",
+      "US": "TRAM LEAVES IN 10 SECONDS",
+      "JP": "トラムは10秒で走る。",
+      "KR": "트램이 10초 안에 떨어진다"
+    }
   },
   " ELEVATOR 1 LEAVING IN 10 SECONDS ": {
     "Translation": " ELEVATOR 1 LEAVING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯1号在10秒内降落",
+      "TW": "電梯1號在10秒內降落",
+      "US": "ELEVATOR 1 LEAVING IN 10 SECONDS",
+      "JP": "エレベーター1が10秒で上昇",
+      "KR": ""
+    }
   },
   " Resist 20 seconds in the poolroom ": {
     "Translation": " Resist 20 seconds in the poolroom ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游泳池中抵抗20秒",
+      "TW": "游泳池中抵抗20秒",
+      "US": "Resist 20 seconds in the poolroom",
+      "JP": "プールルームで20秒の抵抗",
+      "KR": "수영장에서 20초의 저항"
+    }
   },
   " Run to the controlroom and press the button ": {
     "Translation": " Run to the controlroom and press the button ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到控制室,按下按钮",
+      "TW": "走到控制室,按下按鈕",
+      "US": "Run to the controlroom and press the button",
+      "JP": "コントロールルームに移動し、ボタンを押します。",
+      "KR": "컨트롤 룸으로 이동하고 버튼을 누르십시오."
+    }
   },
   " Find a spot and resist for 50 seconds ": {
     "Translation": " Find a spot and resist for 50 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到一个位置,抵抗50秒",
+      "TW": "找到一個位置,抵抗50秒",
+      "US": "Find a spot and resist for 50 seconds",
+      "JP": "場所を見つけ、50秒間抵抗する。",
+      "KR": "장소를 찾고 50 초 동안 저항하십시오."
+    }
   },
   " 5 seconds untill radio scrambler collapses ": {
     "Translation": " 5 seconds untill radio scrambler collapses ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒钟后,无线电扫描仪崩溃",
+      "TW": "5秒鐘後,無線電掃描器崩潰",
+      "US": "5 seconds untill radio scrambler collapses",
+      "JP": "ラジオスクランバーが崩壊するまで5秒",
+      "KR": "라디오 스크랩러가 무너질 때까지 5초"
+    }
   },
   " The zombies are trapped for 15 seconds ": {
     "Translation": " The zombies are trapped for 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被抓住15秒",
+      "TW": "殭屍被抓住15秒",
+      "US": "The zombies are trapped for 15 seconds",
+      "JP": "ゾンビは15秒間閉じ込められている。",
+      "KR": "좀비는 15초 동안 갇혀있다."
+    }
   },
   " MOVE IT! ": {
     "Translation": " MOVE IT! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快走！",
+      "TW": "快走！",
+      "US": "MOVE IT!",
+      "JP": "急げ！",
+      "KR": "서둘러!"
+    }
   },
   " Resist 20 seconds ": {
     "Translation": " Resist 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗20秒",
+      "TW": "抵抗20秒",
+      "US": "Resist 20 seconds",
+      "JP": "耐久20秒",
+      "KR": "저항 20초"
+    }
   },
   " Resist 15 seconds ": {
     "Translation": " Resist 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗15秒",
+      "TW": "抵抗15秒",
+      "US": "Resist 15 seconds",
+      "JP": "耐久15秒",
+      "KR": "저항 15초"
+    }
   },
   " Opening cargo elevator door ": {
     "Translation": " Opening cargo elevator door ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门开门",
+      "TW": "電梯門開門",
+      "US": "Opening cargo elevator door",
+      "JP": "エレベーターのドアを開く",
+      "KR": "엘리베이터 문 열기"
+    }
   },
   " Humans are recommended to stay in the elevator": {
     "Translation": " Humans are recommended to stay in the elevator",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人们建议留在电梯里。",
+      "TW": "人們建議留在電梯裡。",
+      "US": "Humans are recommended to stay in the elevator",
+      "JP": "エレベーターに住む人々がおすすめ。",
+      "KR": "사람들은 엘리베이터에 머물러 있어야 한다."
+    }
   },
   " Contacting HQ ": {
     "Translation": " Contacting HQ ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "联系HQ",
+      "TW": "聯絡HQ",
+      "US": "Contacting HQ",
+      "JP": "HQ 連絡先",
+      "KR": "HQ 연락처"
+    }
   },
   " A helicopter is waiting at the helipad ": {
     "Translation": " A helicopter is waiting at the helipad ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在直升机上等待",
+      "TW": "直升機在直升機上等待",
+      "US": "A helicopter is waiting at the helipad",
+      "JP": "ヘリコプターがヘリコプターを待っている。",
+      "KR": "헬리콥터가 헬리콥터를 기다리고 있다."
+    }
   },
   " GET TO THE CHOPPER! ": {
     "Translation": " GET TO THE CHOPPER! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到老板!",
+      "TW": "走到老闆!",
+      "US": "GET TO THE CHOPPER!",
+      "JP": "チャッパーへ行こう!",
+      "KR": "⁇ 에 가서  ⁇ 에 가서!"
+    }
   },
   " HQ will send a nuke at your position ": {
     "Translation": " HQ will send a nuke at your position ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "HQ 会在您的位置发送一个 nuke",
+      "TW": "HQ 會在您的位置傳送一個 nuke",
+      "US": "HQ will send a nuke at your position",
+      "JP": "HQはあなたの位置にノックを送ります。",
+      "KR": "HQ는 귀하의 위치에 노크를 보낼 것입니다."
+    }
   },
   " Get away from there A.S.A.P ": {
     "Translation": " Get away from there A.S.A.P ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "远离这里的A.S.A.P",
+      "TW": "遠離這裡的A.S.A.P",
+      "US": "Get away from there A.S.A.P",
+      "JP": "そこから離れて行きなさい A.S.A.P",
+      "KR": "거기에서 멀리 떨어져 A.S.A.P"
+    }
   },
   " HELICOPTER IS LEAVING IN 70 SECONDS ": {
     "Translation": " HELICOPTER IS LEAVING IN 70 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在70秒内飞行",
+      "TW": "直升機在70秒內飛行",
+      "US": "HELICOPTER IS LEAVING IN 70 SECONDS",
+      "JP": "ヘリコプターは70秒で飛び降りる。",
+      "KR": "헬리콥터가 70초 만에 타고 나온다."
+    }
   },
   " THIS IS OUR FINAL STAND ": {
     "Translation": " THIS IS OUR FINAL STAND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我们的最终站点",
+      "TW": "這是我們的最終站點",
+      "US": "THIS IS OUR FINAL STAND",
+      "JP": "これが我々の最終立場",
+      "KR": "이것이 우리의 최종 상태입니다."
+    }
   },
   " RESIST OR DIE ": {
     "Translation": " RESIST OR DIE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗或死亡",
+      "TW": "抵抗或死亡",
+      "US": "RESIST OR DIE",
+      "JP": "抵抗または死ぬ",
+      "KR": "견디거나 죽어"
+    }
   },
   " HELICOPTER IS LEAVING IN 10 SECONDS ": {
     "Translation": " HELICOPTER IS LEAVING IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在10秒内飞行",
+      "TW": "直升機在10秒內飛行",
+      "US": "HELICOPTER IS LEAVING IN 10 SECONDS",
+      "JP": "ヘリコプターが10秒で飛び降りる",
+      "KR": "헬리콥터가 10초 안에 탑승한다."
+    }
   },
   " Nuke inbound ": {
     "Translation": " Nuke inbound ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚入口",
+      "TW": "諾基亞入口",
+      "US": "Nuke inbound",
+      "JP": "ノキ 入り口",
+      "KR": "니키 잉글랜드"
+    }
   },
   " 10 seconds untill explosion ": {
     "Translation": " 10 seconds untill explosion ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸前10秒",
+      "TW": "爆炸前10秒",
+      "US": "10 seconds untill explosion",
+      "JP": "爆発前10秒",
+      "KR": "폭발 후 10초"
+    }
   },
   "--- RESIST 15 SECONDS ---": {
     "Translation": "--- RESIST 15 SECONDS ---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "● 抵抗 15 秒 ---",
+      "TW": "● 抵抗 15 秒 ---",
+      "US": "--- RESIST 15 SECONDS ---",
+      "JP": "●15秒の抵抗・・・",
+      "KR": "● 15초간의 저항~"
+    }
   },
   "--- ELEVATOR 1 LEAVING IN 10 SECONDS ---": {
     "Translation": "--- ELEVATOR 1 LEAVING IN 10 SECONDS ---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "● 升降器 1 在 10 秒内起飞 ---",
+      "TW": "● 升降器 1 在 10 秒內起飛 ---",
+      "US": "--- ELEVATOR 1 LEAVING IN 10 SECONDS ---",
+      "JP": "エレベーター1が10秒で上昇",
+      "KR": ""
+    }
   }
 }

@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Mountain Escape Ultimate ": {
     "Translation": " Mountain Escape Ultimate ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "山逃避最终",
+      "TW": "山逃避最終",
+      "US": "Mountain Escape Ultimate",
+      "JP": "マウンテン エクササイズ 最終回",
+      "KR": "마운틴 탈출 최종"
+    }
   },
   "Map by @Seth.": {
     "Translation": "Map by @Seth.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：@Seth.",
+      "TW": "地圖作者：@Seth.",
+      "US": "Map by @Seth.",
+      "JP": "マップ制作：@Seth.",
+      "KR": "맵 제작: @Seth."
+    }
   },
   " 当前模式: 外星入侵 ": {
     "Translation": " 当前模式: 外星入侵 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前模式: 外星入侵",
+      "TW": "當前模式: 外星入侵",
+      "US": "Current mode: Alien invasion",
+      "JP": "現在のモード: エイリアン侵入",
+      "KR": "현재 모드 : 외계 침입"
+    }
   },
   " 道具刷新中.. ": {
     "Translation": " 道具刷新中.. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "道具刷新中..",
+      "TW": "道具重新整理中..",
+      "US": "The equipment is upgraded.",
+      "JP": "道具更新中・・・",
+      "KR": "도구를 새롭게 만들고 있습니다.."
+    }
   },
   "正在播放.. specialist - アトラスサウンドチーム": {
     "Translation": "正在播放.. specialist - アトラスサウンドチーム",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. specialist - 阿特拉斯音频团队",
+      "TW": "正在播放.. specialist - 阿特拉斯音訊團隊",
+      "US": "Specialist - Atlas Sound Team",
+      "JP": "正在播放.. specialist - アトラスサウンドチーム",
+      "KR": "연주 중.. specialist - 아트라스 사운드 팀"
+    }
   },
   " 当前模式: 神图模式:米纳斯 ": {
     "Translation": " 当前模式: 神图模式:米纳斯 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前模式: 神图模式:米纳斯",
+      "TW": "當前模式: 神圖模式:米納斯",
+      "US": "Current mode: The Map mode: Minas",
+      "JP": "現在のモード: 神図モード: ミナス",
+      "KR": "현재 모드: 신화 모드: 미나스"
+    }
   },
   " 当前模式: 神图模式:米纳斯·纯净版 ": {
     "Translation": " 当前模式: 神图模式:米纳斯·纯净版 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前模式: 神图模式:米纳斯·纯净版",
+      "TW": "當前模式: 神圖模式:米納斯·純淨版",
+      "US": "Current mode: The Map mode: Minas pure version",
+      "JP": "現在のモード: 神図モード: ミナス・純粋版",
+      "KR": "현재 모드: 신화 모드: 미나스 순수 버전"
+    }
   },
   " 当前模式: 正常模式 ": {
     "Translation": " 当前模式: 正常模式 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前模式: 正常模式",
+      "TW": "當前模式: 正常模式",
+      "US": "Current mode: Normal mode",
+      "JP": "現在のモード:正常モード",
+      "KR": "현재 모드 : 정상 모드"
+    }
   },
   "正在播放.. манго нектар - IRXD7": {
     "Translation": "正在播放.. манго нектар - IRXD7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. 芒果尼克特 - IRXD7",
+      "TW": "正在播放.. 芒果尼克特 - IRXD7",
+      "US": "Mango Nectar - IRXD7",
+      "JP": "プレーしている.. マンゴー ネクタール - IRXD7",
+      "KR": "는 재생.. 몽고 넥타르 - IRXD7"
+    }
   },
   "正在播放.. Young - The Chainsmokers": {
     "Translation": "正在播放.. Young - The Chainsmokers",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. Young - The Chainsmokers",
+      "TW": "正在播放.. Young - The Chainsmokers",
+      "US": "Young - The Chainsmokers",
+      "JP": "チャインズモーカー Young - The Chainsmokers",
+      "KR": "젊은 - The Chainsmokers"
+    }
   },
   "正在播放.. 夜に駆ける - YOASOBI": {
     "Translation": "正在播放.. 夜に駆ける - YOASOBI",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. 夜晚跑 - YOASOBI",
+      "TW": "正在播放.. 夜晚跑 - YOASOBI",
+      "US": "Running at Night - Yoasobi",
+      "JP": "正在播放.. 夜に駆ける - YOASOBI",
+      "KR": "밤에 달리기 - 요소비"
+    }
   },
   "正在播放.. 罗生门 - 麦浚龙.谢安琪": {
     "Translation": "正在播放.. 罗生门 - 麦浚龙.谢安琪",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. 罗生门 - 麦浚龙.谢安琪",
+      "TW": "正在播放.. 羅生門 - 麥浚龍.謝安琪",
+      "US": "Playing... Rosemary Gate – McLaren.",
+      "JP": "演奏中... ロッソン・ドア - マクロン・シーアンキー",
+      "KR": "재생 중에.. 로젠 게이트 - 맥 ⁇ 론. 샤안치"
+    }
   },
   "正在播放.. Killer Queen - Queen": {
     "Translation": "正在播放.. Killer Queen - Queen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. Killer Queen - Queen",
+      "TW": "正在播放.. Killer Queen - Queen",
+      "US": "Killer Queen - Queen",
+      "JP": "キラー・クイーン / Killer Queen",
+      "KR": "원제 : Killer Queen - Queen"
+    }
   },
   "正在播放.. Azalea - 米津玄師": {
     "Translation": "正在播放.. Azalea - 米津玄師",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. Azalea - 米津玄师",
+      "TW": "正在播放.. Azalea - 米津玄師",
+      "US": "Played by Azalea - Mizhou",
+      "JP": "プレーしている... Azalea - ミジン玄師",
+      "KR": "재생 중입니다.. Azalea - 미진 玄師"
+    }
   },
   "正在播放.. The Less I Know The Better X Sexy Back - Leron Hinds.Timbaland": {
     "Translation": "正在播放.. The Less I Know The Better X Sexy Back - Leron Hinds.Timbaland",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. The Less I Know The Better X Sexy Back - Leron Hinds.Timbaland",
+      "TW": "正在播放.. The Less I Know The Better X Sexy Back - Leron Hinds.Timbaland",
+      "US": "The Less I Know The Better X Sexy Back - Leron Hinds.Timbaland",
+      "JP": "『The Less I Know The Better X Sexy Back』 レロン・ヒンドス・ティンバランド",
+      "KR": "덜 나는 더 나은 X 섹시한 뒤를 알고있다 - Leron Hinds.Timbaland"
+    }
   },
   "正在播放.. たぶん - YOASOBI": {
     "Translation": "正在播放.. たぶん - YOASOBI",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放......可能 - YOASOBI",
+      "TW": "正在播放......可能 - YOASOBI",
+      "US": "It’s going to play... Maybe – YOASOBI",
+      "JP": "正在播放.. たぶん - YOASOBI",
+      "KR": "재생할 수 있습니다.. - YOASOBI"
+    }
   },
   "正在播放.. Never Let it Go - 祖堅正慶": {
     "Translation": "正在播放.. Never Let it Go - 祖堅正慶",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. Never Let it Go - 祖坚正庆",
+      "TW": "正在播放.. Never Let it Go - 祖堅正慶",
+      "US": "Never Let It Go - Zoo",
+      "JP": "Never Let It Go / ジョー・ジョー・ジョー・ジョー",
+      "KR": "곡  영어 Never Let It Go"
+    }
   },
   "正在播放.. BOW AND ARROW - 米津玄師": {
     "Translation": "正在播放.. BOW AND ARROW - 米津玄師",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. BOW AND ARROW - 米津玄师",
+      "TW": "正在播放.. BOW AND ARROW - 米津玄師",
+      "US": "BOW AND ARROW - MIZZIN",
+      "JP": "「BOW AND ARROW」 ミツィン・アウト",
+      "KR": "출연 : BOW AND ARROW - 미진 玄師"
+    }
   },
   "正在播放.. Nightcall - Kavinsky": {
     "Translation": "正在播放.. Nightcall - Kavinsky",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. Nightcall - Kavinsky",
+      "TW": "正在播放.. Nightcall - Kavinsky",
+      "US": "Nightcall - Kavinsky",
+      "JP": "ナイトコール - カヴィンスキー",
+      "KR": "녹음하기 Nightcall - Kavinsky"
+    }
   },
   "正在播放.. Children In The Dark - AViVA": {
     "Translation": "正在播放.. Children In The Dark - AViVA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放.. Children In The Dark - AViVA",
+      "TW": "正在播放.. Children In The Dark - AViVA",
+      "US": "Children in the Dark - AViVA",
+      "JP": "映画「子供たち 闇の中」 - AViVA",
+      "KR": "어둠 속의 아이들 (Children in the Dark) - AViVA"
+    }
   }
 }

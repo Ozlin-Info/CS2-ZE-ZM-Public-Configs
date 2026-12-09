@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Special Thanks to Heyfumi and Killik ": {
     "Translation": " Special Thanks to Heyfumi and Killik ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Heyfumi和Killik",
+      "TW": "特別感謝Heyfumi和Killik",
+      "US": "Special Thanks to Heyfumi and Killik",
+      "JP": "HeyfumiとKillikのおかげで",
+      "KR": "Heyfumi와 Killik에 대한 특별한 감사"
+    }
   },
   " Defend 40s before entering the door ": {
     "Translation": " Defend 40s before entering the door ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守40前进门",
+      "TW": "防守40前進門",
+      "US": "Defend 40s before entering the door",
+      "JP": "ドアに入る前に40を守る",
+      "KR": "문에 들어가기 전에 40 세를 방어하십시오."
+    }
   },
   " FALLBACK ": {
     "Translation": " FALLBACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "落后",
+      "TW": "落後",
+      "US": "FALLBACK",
+      "JP": "",
+      "KR": "실패"
+    }
   },
   " RESIST 60 SECONDS ": {
     "Translation": " RESIST 60 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗60秒",
+      "TW": "抵抗60秒",
+      "US": "RESIST 60 SECONDS",
+      "JP": "60秒の抵抗",
+      "KR": "60초 반대"
+    }
   },
   " DEFEND 60 SECONDS ": {
     "Translation": " DEFEND 60 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 60 秒！",
+      "TW": "守住 60 秒！",
+      "US": "DEFEND 60 SECONDS",
+      "JP": "60秒間持ちこたえろ！",
+      "KR": "60초 동안 버텨!"
+    }
   },
   " DEFEND 15 SECONDS ": {
     "Translation": " DEFEND 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "DEFEND 15 SECONDS",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " 10 SECONDS REMAINING ": {
     "Translation": " 10 SECONDS REMAINING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " REVERSE ": {
     "Translation": " REVERSE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回归",
+      "TW": "迴歸",
+      "US": "REVERSE",
+      "JP": "復活",
+      "KR": "반복"
+    }
   },
   " YOU WON THE MAP! CONGRATULATIONS! ": {
     "Translation": " YOU WON THE MAP! CONGRATULATIONS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图是你! 恭喜!",
+      "TW": "地圖是你! 恭喜!",
+      "US": "YOU WON THE MAP! CONGRATULATIONS!",
+      "JP": "地図を手に入れました!おめでとうございます!",
+      "KR": "지도를 획득해 주셨습니다!더 보기"
+    }
   }
 }

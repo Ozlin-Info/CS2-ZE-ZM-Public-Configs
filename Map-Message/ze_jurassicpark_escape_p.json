@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP By thegregster101": {
     "Translation": "MAP By thegregster101",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：thegregster101",
+      "TW": "地圖作者：thegregster101",
+      "US": "Map by thegregster101",
+      "JP": "マップ制作：thegregster101",
+      "KR": "맵 제작: thegregster101"
+    }
   },
   "MAKE YOUR WAY TO THE EXTRACTION POINT": {
     "Translation": "MAKE YOUR WAY TO THE EXTRACTION POINT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把你的路走到抽象点",
+      "TW": "把你的路走到抽象點",
+      "US": "MAKE YOUR WAY TO THE EXTRACTION POINT",
+      "JP": "エクストラクションポイントへ向かう方法",
+      "KR": "추출 지점으로 가는 길을 만들어라."
+    }
   },
   "TRUCK LEAVING 8 SECONDS": {
     "Translation": "TRUCK LEAVING 8 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拖延8秒",
+      "TW": "拖延8秒",
+      "US": "TRUCK LEAVING 8 SECONDS",
+      "JP": "トラックは8秒。",
+      "KR": "트랙은 8초 정도 떨어진다"
+    }
   },
   "C4 EXPLOING IN 10 SECONDS": {
     "Translation": "C4 EXPLOING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4在10秒内爆发",
+      "TW": "C4在10秒內爆發",
+      "US": "C4 EXPLOING IN 10 SECONDS",
+      "JP": "C4 10秒で爆発",
+      "KR": "C4 10초 만에 발생"
+    }
   },
   "C4 EXPLODING IN 5 SECONDS": {
     "Translation": "C4 EXPLODING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4在5秒内爆发",
+      "TW": "C4在5秒內爆發",
+      "US": "C4 EXPLODING IN 5 SECONDS",
+      "JP": "C4 5秒で爆発",
+      "KR": "C4 5초 만에 발사"
+    }
   },
   "LOADING BAY GATE CLOSING IN 20 SECONDS": {
     "Translation": "LOADING BAY GATE CLOSING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "充电门在20秒内关闭",
+      "TW": "充電門在20秒內關閉",
+      "US": "LOADING BAY GATE CLOSING IN 20 SECONDS",
+      "JP": "ダウンロードゲートは20秒で閉鎖",
+      "KR": "로딩 베이 게이트는 20초 만에 닫습니다."
+    }
   },
   "DEFEND THE LOADING BAY 40 SECONDS": {
     "Translation": "DEFEND THE LOADING BAY 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御充电40秒",
+      "TW": "防禦充電40秒",
+      "US": "DEFEND THE LOADING BAY 40 SECONDS",
+      "JP": "負荷を防衛する40秒",
+      "KR": "40초간의 충전을 방어한다."
+    }
   },
   "YOU MUST NOW DEFEND THE BOXES": {
     "Translation": "YOU MUST NOW DEFEND THE BOXES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在你必须守护盒子。",
+      "TW": "現在你必須守護盒子。",
+      "US": "YOU MUST NOW DEFEND THE BOXES",
+      "JP": "ボックスを守らなければならない。",
+      "KR": "지금은 상자를 지켜야 한다."
+    }
   },
   "GO GO! GATE IS NOW OPEN!!": {
     "Translation": "GO GO! GATE IS NOW OPEN!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!门已经开放了!!!",
+      "TW": "走吧!門已經開放了!!!",
+      "US": "GO GO! GATE IS NOW OPEN!!",
+      "JP": "",
+      "KR": "이제 문이 열려있어!!"
+    }
   },
   "DINO TRANSPORTER LEAVING IN 10 SECONDS": {
     "Translation": "DINO TRANSPORTER LEAVING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "迪诺运输器在10秒内开车",
+      "TW": "迪諾運輸器在10秒內開車",
+      "US": "DINO TRANSPORTER LEAVING IN 10 SECONDS",
+      "JP": "ディノ・トランスポーターが10秒で運行",
+      "KR": "디노 트랜스포터 10초 만에 운전"
+    }
   },
   "CALL THE MAIN LAND...... TELL THEM TO SEND THE DAMN HELICOPTERS": {
     "Translation": "CALL THE MAIN LAND...... TELL THEM TO SEND THE DAMN HELICOPTERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "呼叫大地......告诉他发送大地直升机",
+      "TW": "呼叫大地......告訴他傳送大地直升機",
+      "US": "CALL THE MAIN LAND...... TELL THEM TO SEND THE DAMN HELICOPTERS",
+      "JP": "主国を呼び出し、ヘリコプターを送るように言ってください。",
+      "KR": "헬리콥터를 보내라고 말해 주세요."
+    }
   },
   "DEFEND THE HELI PAD": {
     "Translation": "DEFEND THE HELI PAD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守英雄之地",
+      "TW": "防守英雄之地",
+      "US": "DEFEND THE HELI PAD",
+      "JP": "ヘリパッドを守る",
+      "KR": "헬리 패드를 방어하라"
+    }
   },
   "HELI INBOUND 60 SECONDS": {
     "Translation": "HELI INBOUND 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈利 60 秒",
+      "TW": "哈利 60 秒",
+      "US": "HELI INBOUND 60 SECONDS",
+      "JP": "ヘリ・インボンド 60秒",
+      "KR": "헬리 삽입 60초"
+    }
   },
   "HELI INBOUND 30 SECONDS": {
     "Translation": "HELI INBOUND 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈利 30 秒",
+      "TW": "哈利 30 秒",
+      "US": "HELI INBOUND 30 SECONDS",
+      "JP": "ヘリ・インボンド 30秒",
+      "KR": "헬리 잉보드 30초"
+    }
   },
   "HELI INBOUND 15 SECONDS": {
     "Translation": "HELI INBOUND 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈利·内博德15秒",
+      "TW": "哈利·內博德15秒",
+      "US": "HELI INBOUND 15 SECONDS",
+      "JP": "ハリウッド 15秒",
+      "KR": "헬리 잉보드 15초"
+    }
   },
   "HELI INBOUND": {
     "Translation": "HELI INBOUND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "英雄入口",
+      "TW": "英雄入口",
+      "US": "HELI INBOUND",
+      "JP": "ヘリ・インボンド",
+      "KR": "헬리 삽입"
+    }
   },
   "WIPE OUT GAS INBOUND!": {
     "Translation": "WIPE OUT GAS INBOUND!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "放出气体!",
+      "TW": "放出氣體!",
+      "US": "WIPE OUT GAS INBOUND!",
+      "JP": "ガス入り口を放出!",
+      "KR": "가스 밖으로 가스 밖으로 가스!"
+    }
   }
 }

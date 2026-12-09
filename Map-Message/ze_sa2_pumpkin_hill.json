@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Knuckles: We gotta find the chaos emerald shards!": {
     "Translation": "Knuckles: We gotta find the chaos emerald shards!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Knuckles:我们会发现混乱的混乱!",
+      "TW": "Knuckles:我們會發現混亂的混亂!",
+      "US": "Knuckles: We gotta find the chaos emerald shards!",
+      "JP": "Knuckles: 混沌のエマラルシートを見つけるべきです!",
+      "KR": "Knuckles : 우리는 혼란의 엠마랄 셔츠를 찾을 수 있습니다!"
+    }
   },
   "Knuckles: We only have 30 seconds until the zombie's nukes blow, hurry!": {
     "Translation": "Knuckles: We only have 30 seconds until the zombie's nukes blow, hurry!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Knuckles:我们只有30秒,直到僵尸的核爆炸,快点!",
+      "TW": "Knuckles:我們只有30秒,直到殭屍的核爆炸,快點!",
+      "US": "Knuckles: We only have 30 seconds until the zombie's nukes blow, hurry!",
+      "JP": "Knuckles: ゾンビの核が爆発するまで30秒しかない、急いで!",
+      "KR": "Knuckles: 우리는 좀비의 핵이 폭발 할 때까지 30 초밖에 없습니다, 서둘러!"
+    }
   },
   "Knuckles: Knife Fight!!!": {
     "Translation": "Knuckles: Knife Fight!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Knuckles:刀斗争!!!",
+      "TW": "Knuckles:刀鬥爭!!!",
+      "US": "Knuckles: Knife Fight!!!",
+      "JP": "ナイフ戦!!!",
+      "KR": "Knuckles : 칼 싸움!!!"
+    }
   },
   "Knuckles: We have to survive for 3 minutes until Sonic gets here!": {
     "Translation": "Knuckles: We have to survive for 3 minutes until Sonic gets here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Knuckles:我们必须活3分钟,直到Sonic到达这里!",
+      "TW": "Knuckles:我們必須活3分鐘,直到Sonic到達這裡!",
+      "US": "Knuckles: We have to survive for 3 minutes until Sonic gets here!",
+      "JP": "Knuckles: Sonicがここに到着するまで、私たちは3分間生き残る必要があります!",
+      "KR": "Knuckles : Sonic이 여기에 도달 할 때까지 3 분 동안 살아야합니다!"
+    }
   }
 }

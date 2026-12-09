@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "天气:暴雨": {
     "Translation": "Weather: Heavy Rain",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气:暴雨",
+      "TW": "天氣:暴雨",
+      "US": "Weather: Heavy Rain",
+      "JP": "天気:暴雨",
+      "KR": "날씨 : 폭풍"
+    }
   },
   "天气:风和日丽": {
     "Translation": "Weather: Sunny and Pleasant",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气:风和日丽",
+      "TW": "天氣:風和日麗",
+      "US": "Weather: Sunny and Pleasant",
+      "JP": "天気:風と日利",
+      "KR": "날씨 : 바람과 날씨"
+    }
   },
   "天气:黑夜": {
     "Translation": "Weather: Night",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气:黑夜",
+      "TW": "天氣:黑夜",
+      "US": "Weather: Night",
+      "JP": "天気:夜",
+      "KR": "날씨 : 어두운 밤"
+    }
   },
   "天气:小雨": {
     "Translation": "Weather: Light Rain",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气:小雨",
+      "TW": "天氣:小雨",
+      "US": "Weather: Light Rain",
+      "JP": "天気:小雨",
+      "KR": "날씨 : 작은 비"
+    }
   },
   "天气:迷雾": {
     "Translation": "Weather: Fog",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气:迷雾",
+      "TW": "天氣:迷霧",
+      "US": "Weather: Fog",
+      "JP": "天気:霧",
+      "KR": "날씨 : 구름"
+    }
   },
   "天气:雾世界": {
     "Translation": "Weather: Fog World",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气:雾世界",
+      "TW": "天氣:霧世界",
+      "US": "Weather: Fog World",
+      "JP": "天気:霧の世界",
+      "KR": "날씨 : 구름 세계"
+    }
   }
 }

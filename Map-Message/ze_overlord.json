@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "10": {
     "Translation": "10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   "20": {
     "Translation": "20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "25": {
     "Translation": "25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒",
+      "TW": "25秒",
+      "US": "25s",
+      "JP": "25秒",
+      "KR": "25초"
+    }
   },
   "30": {
     "Translation": "30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "40": {
     "Translation": "40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   "60": {
     "Translation": "60s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒",
+      "TW": "60秒",
+      "US": "60s",
+      "JP": "60秒",
+      "KR": "60초"
+    }
   },
   "ZE_OVERLORD": {
     "Translation": "ZE_OVERLORD The Undead King",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_OVERLORD",
+      "TW": "ZE_OVERLORD",
+      "US": "ZE_OVERLORD",
+      "JP": "ZE_OVERLORD",
+      "KR": "ZE_OVERLORD"
+    }
   },
   "ZE_OVERLORD Chapter I": {
     "Translation": "ZE_OVERLORD The Undead King Chapter I",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZE_OVERLORD The Undead King Chapter I",
+      "JP": "",
+      "KR": ""
+    }
   },
   "ZE_OVERLORD Chapter II": {
     "Translation": "ZE_OVERLORD The Undead King Chapter II",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZE_OVERLORD The Undead King Chapter II",
+      "JP": "",
+      "KR": ""
+    }
   },
   "ZE_OVERLORD Chapter III": {
     "Translation": "ZE_OVERLORD The Undead King Chapter III",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZE_OVERLORD The Undead King Chapter III",
+      "JP": "",
+      "KR": ""
+    }
   },
   "ZE_OVERLORD Chapter IV MAP BY <佐贺> <Riggin>": {
     "Translation": "ZE_OVERLORD The Undead King Chapter IV MAP BY <Saga> <Riggin>",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_OVERLORD Chapter IV MAP BY <佐贺> <Riggin",
+      "TW": "ZE_OVERLORD Chapter IV MAP BY <佐賀> <Riggin",
+      "US": "ZE_OVERLORD The Undead King Chapter IV MAP BY <Saga> <Riggin>",
+      "JP": "",
+      "KR": ""
+    }
   },
   "不死者之王:终焉之时到了!亵渎者,停止胡闹吧!": {
     "Translation": "Undead King: The end has come! Cease your blasphemy!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不死者之王:终焉之时到了!亵渎者,停止胡闹吧!",
+      "TW": "不死者之王:終焉之時到了!褻瀆者,停止胡鬧吧!",
+      "US": "Undead King: The end has come! Cease your blasphemy!",
+      "JP": "死ぬ者たちの王:終わりの時が来た! 偽り者よ、愚痴を止めなさい!",
+      "KR": "죽지 않는 자들의 왕: 끝이 온 때가 왔으니, 망하는 자들아, 헛소리를 멈추라."
+    }
   },
   "塔其米:亵渎者,你会后悔的": {
     "Translation": "Touch Me: You'll regret this blasphemy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "塔其米:亵渎者,你会后悔的",
+      "TW": "塔其米:褻瀆者,你會後悔的",
+      "US": "Touch Me: You'll regret this blasphemy",
+      "JP": "タシミ:  ⁇ 子、後悔するだろう。",
+      "KR": "타히미 :  ⁇ , 당신은 후회할 것입니다"
+    }
   },
   "塔其米:你执意要踏足此地么?": {
     "Translation": "Touch Me: Do you insist on trespassing here?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "塔其米:你执意要踏足此地么?",
+      "TW": "塔其米:你執意要踏足此地麼?",
+      "US": "Touch Me: Do you insist on trespassing here?",
+      "JP": "タシミ:あなたは、ここに踏み入れるつもりですか?",
+      "KR": "타히미 : 당신은 이 곳에 걸어 갈 준비가 되었습니까?"
+    }
   },
   "封印纳萨利里克的亡灵于坟墓之内": {
     "Translation": "Seal the undead of Nazarick within their tomb",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "封印纳萨利里克的亡灵于坟墓之内",
+      "TW": "封印納薩利裡克的亡靈於墳墓之內",
+      "US": "Seal the undead of Nazarick within their tomb",
+      "JP": "インドネサリリクの死者が墓の中に",
+      "KR": "나사릴리크의 죽음은 무덤 안에 있었다."
+    }
   },
   "测试版本": {
     "Translation": "Beta Version",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试版本",
+      "TW": "測試版本",
+      "US": "Beta Version",
+      "JP": "テスト版",
+      "KR": "테스트 버전"
+    }
   },
   "第六位阶:火焰之翼": {
     "Translation": "6th Tier: Wings of Flame",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第六位阶:火焰之翼",
+      "TW": "第六位階:火焰之翼",
+      "US": "6th Tier: Wings of Flame",
+      "JP": "",
+      "KR": "여섯 번째 단계 : 불의 날개"
+    }
   },
   "纳萨力克的亡灵......我无意亵渎此地......愿你安息": {
     "Translation": "Undead of Nazarick... I meant no desecration... may you rest",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "纳萨力克的亡灵......我无意亵渎此地......愿你安息",
+      "TW": "納薩力克的亡靈......我無意褻瀆此地......願你安息",
+      "US": "Undead of Nazarick... I meant no desecration... may you rest",
+      "JP": "ナサリクの死んだ魂...私はここに戻るつもりはない...あなたは安らぎを願う。",
+      "KR": "나사리크의 죽음의 영혼... 나는 이 곳을 떠나고 싶지 않다... 너는 쉬기를 바란다."
+    }
   },
   "雅儿贝德:亵渎者,在地狱之火中安息吧!": {
     "Translation": "Albedo: Blasphemer, burn in hellfire!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "雅儿贝德:亵渎者,在地狱之火中安息吧!",
+      "TW": "雅兒貝德:褻瀆者,在地獄之火中安息吧!",
+      "US": "Albedo: Blasphemer, burn in hellfire!",
+      "JP": "地獄の火の中で安らぎなさい。",
+      "KR": "“너희는 지옥의 불 속에서 휴식을 취하라."
+    }
   },
   "世界级道具:倾国倾城": {
     "Translation": "World Item: Downfall of Castle and Country",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "世界级道具:倾国倾城",
+      "TW": "世界級道具:傾國傾城",
+      "US": "World Item: Downfall of Castle and Country",
+      "JP": "世界レベルの道具: ドイツ・ドン・シティ",
+      "KR": "세계적 수준의 도구 : 도로를 타고"
+    }
   },
   "25S": {
     "Translation": "25S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒",
+      "TW": "25秒",
+      "US": "25s",
+      "JP": "25秒",
+      "KR": "25초"
+    }
   },
   "10S": {
     "Translation": "10S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   }
 }

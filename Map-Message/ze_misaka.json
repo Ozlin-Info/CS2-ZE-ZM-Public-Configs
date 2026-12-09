@@ -1,224 +1,561 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Stage 1 ": {
     "Translation": " Stage 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " map by Misaka ": {
     "Translation": " map by Misaka ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Misaka",
+      "TW": "地圖作者：Misaka",
+      "US": "Map by Misaka",
+      "JP": "マップ制作：Misaka",
+      "KR": "맵 제작: Misaka"
+    }
   },
   " special thanks to koyomaple, Excarliber and gneL ": {
     "Translation": " special thanks to koyomaple, Excarliber and gneL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 koyomaple、Excarliber 和 gneL",
+      "TW": "特別感謝 koyomaple、Excarliber 和 gneL",
+      "US": "special thanks to koyomaple, Excarliber and gneL",
+      "JP": "特別のおかげで koyomaple、Excarliber、gneL",
+      "KR": "특별한 덕분에 koyomaple, Excarliber 및 gneL"
+    }
   },
   " teleport will be enabled in 20 seconds ": {
     "Translation": " teleport will be enabled in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "teleport will be enabled in 20 seconds",
+      "JP": "テレポートは20秒で起動します。",
+      "KR": "텔레포트는 20초 안에 활성화될 예정입니다."
+    }
   },
   " teleport will be enabled in 10 seconds ": {
     "Translation": " teleport will be enabled in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "teleport will be enabled in 10 seconds",
+      "JP": "テレポートは10秒で起動します。",
+      "KR": "텔레포트는 10초 안에 활성화될 예정입니다."
+    }
   },
   " human teleported ": {
     "Translation": " human teleported ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "human teleported",
+      "JP": "人間テレポート",
+      "KR": "인간 텔레포트"
+    }
   },
   " zombie will be teleported soon ": {
     "Translation": " zombie will be teleported soon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombie will be teleported soon",
+      "JP": "ゾンビはすぐにテレポートされる。",
+      "KR": "좀비는 곧 텔레포트 될 것입니다."
+    }
   },
   " zombie teleported ": {
     "Translation": " zombie teleported ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombie teleported",
+      "JP": "ゾンビ テレポート",
+      "KR": ""
+    }
   },
   " A zombie has picked up speed ": {
     "Translation": " A zombie has picked up speed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸抓住了速度",
+      "TW": "一個殭屍抓住了速度",
+      "US": "A zombie has picked up speed",
+      "JP": "ゾンビがスピードを上げた。",
+      "KR": "좀비가 속도를 높이기 시작했다."
+    }
   },
   " the way will be able to pass in 25 seconds ": {
     "Translation": " the way will be able to pass in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路径将在25秒内完成",
+      "TW": "路徑將在25秒內完成",
+      "US": "the way will be able to pass in 25 seconds",
+      "JP": "25秒で通行できるようになる。",
+      "KR": "길이 25초 안에 지나갈 수 있다."
+    }
   },
   " 5 more seconds ": {
     "Translation": " 5 more seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 5 秒！",
+      "TW": "再等 5 秒！",
+      "US": "5 more seconds!",
+      "JP": "あと5秒！",
+      "KR": "5초만 더!"
+    }
   },
   " we need to wait the platform for 25 seconds ": {
     "Translation": " we need to wait the platform for 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要等待平台25秒。",
+      "TW": "我們需要等待平臺25秒。",
+      "US": "we need to wait the platform for 25 seconds",
+      "JP": "プラットフォームを25秒待つ必要がある。",
+      "KR": "우리는 플랫폼을 25 초 동안 기다려야합니다."
+    }
   },
   " the platform will rise in 15 seconds ": {
     "Translation": " the platform will rise in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台将在15秒内升级",
+      "TW": "平臺將在15秒內升級",
+      "US": "the platform will rise in 15 seconds",
+      "JP": "プラットフォームは15秒で上昇する。",
+      "KR": "플랫폼이 15초 안에 상승한다."
+    }
   },
   " the wall will disappear in 30 seconds ": {
     "Translation": " the wall will disappear in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙壁在30秒内消失",
+      "TW": "牆壁在30秒內消失",
+      "US": "the wall will disappear in 30 seconds",
+      "JP": "壁は30秒で消える。",
+      "KR": "벽은 30초 안에 사라질 것이다."
+    }
   },
   " we need to find a way to go on ": {
     "Translation": " we need to find a way to go on ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要找到一种方式来继续",
+      "TW": "我們需要找到一種方式來繼續",
+      "US": "we need to find a way to go on",
+      "JP": "進む方法を見つける必要がある。",
+      "KR": "우리는 앞으로 나아갈 수 있는 방법을 찾아야 한다."
+    }
   },
   " the front wall will disappear in 15 seconds ": {
     "Translation": " the front wall will disappear in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前墙在15秒内消失",
+      "TW": "前牆在15秒內消失",
+      "US": "the front wall will disappear in 15 seconds",
+      "JP": "前壁は15秒で消える。",
+      "KR": "전면 벽은 15초 안에 사라질 것이다."
+    }
   },
   " we can go inside the room in 20 seconds ": {
     "Translation": " we can go inside the room in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以在20秒内进入房间。",
+      "TW": "我們可以在20秒內進入房間。",
+      "US": "we can go inside the room in 20 seconds",
+      "JP": "20秒で部屋に入ることができます。",
+      "KR": "우리는 20 초 안에 방에 들어갈 수 있습니다."
+    }
   },
   " defend for 10 seconds ": {
     "Translation": " defend for 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "defend for 10 seconds",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   " defend for 15 seconds ": {
     "Translation": " defend for 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "defend for 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " the platform will move in 15 seconds ": {
     "Translation": " the platform will move in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台将在15秒内移动",
+      "TW": "平臺將在15秒內移動",
+      "US": "the platform will move in 15 seconds",
+      "JP": "プラットフォームは15秒で動く。",
+      "KR": "플랫폼은 15초 안에 움직일 것이다."
+    }
   },
   " 5 seconds to move ": {
     "Translation": " 5 seconds to move ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 seconds to move",
+      "JP": "移動する5秒",
+      "KR": "이동하기 위한 5초"
+    }
   },
   " the platform will move again in 10 seconds ": {
     "Translation": " the platform will move again in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台将在10秒内重新移动",
+      "TW": "平臺將在10秒內重新移動",
+      "US": "the platform will move again in 10 seconds",
+      "JP": "プラットフォームは10秒で再び動く。",
+      "KR": "플랫폼은 10초 안에 다시 움직일 것입니다."
+    }
   },
   " boss fight will begin in 10 seconds ": {
     "Translation": " boss fight will begin in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "boss fight will begin in 10 seconds",
+      "JP": "ボス戦は10秒で始まる。",
+      "KR": ""
+    }
   },
   " defeat the boss ": {
     "Translation": " defeat the boss ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "defeat the boss",
+      "JP": "ボスに敗北",
+      "KR": "보스를 이기고"
+    }
   },
   " Be Careful! You only have 120 seconds to defeat the boss ": {
     "Translation": " Be Careful! You only have 120 seconds to defeat the boss ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Be Careful! You only have 120 seconds to defeat the boss",
+      "JP": "ボスに打ち負かすのに120秒しかない。",
+      "KR": "당신은 보스를 이길 수있는 단지 120 초가 있습니다."
+    }
   },
   " Giga Drain ": {
     "Translation": " Giga Drain ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "吉格·德林",
+      "TW": "吉格·德林",
+      "US": "Giga Drain",
+      "JP": "ギガ・ドリーン",
+      "KR": "지그라 드레인"
+    }
   },
   " Fallen Sky ": {
     "Translation": " Fallen Sky ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "落天",
+      "TW": "落天",
+      "US": "Fallen Sky",
+      "JP": "落下天空",
+      "KR": "떨어진 하늘"
+    }
   },
   " Trials of Sword ": {
     "Translation": " Trials of Sword ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "刀剑的审判",
+      "TW": "刀劍的審判",
+      "US": "Trials of Sword",
+      "JP": "剣の試練",
+      "KR": "검의 시험"
+    }
   },
   " boss is defeated ": {
     "Translation": " boss is defeated ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "boss is defeated",
+      "JP": "ボスが敗北",
+      "KR": "보스가 패배했다."
+    }
   },
   " a bridge appears ": {
     "Translation": " a bridge appears ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "出现的桥梁",
+      "TW": "出現的橋樑",
+      "US": "a bridge appears",
+      "JP": "橋が現れる",
+      "KR": "다리가 나타나고"
+    }
   },
   " zombie will release soon ": {
     "Translation": " zombie will release soon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸即将释放",
+      "TW": "殭屍即將釋放",
+      "US": "zombie will release soon",
+      "JP": "ゾンビはすぐにリリースされる。",
+      "KR": "좀비가 곧 풀려나오고 있다."
+    }
   },
   " the glass wall will break in 15 seconds ": {
     "Translation": " the glass wall will break in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玻璃墙将在15秒内破裂",
+      "TW": "玻璃牆將在15秒內破裂",
+      "US": "the glass wall will break in 15 seconds",
+      "JP": "ガラスの壁は15秒で壊れる。",
+      "KR": "유리 벽이 15초 안에 붕괴됩니다."
+    }
   },
   " we can reach the top in 50 seconds ": {
     "Translation": " we can reach the top in 50 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以在50秒内达到顶峰。",
+      "TW": "我們可以在50秒內達到頂峰。",
+      "US": "we can reach the top in 50 seconds",
+      "JP": "50秒で頂点に到達できる。",
+      "KR": "우리는 50 초 안에 꼭대기에 도달 할 수 있습니다."
+    }
   },
   " the final platform will move in 3 seconds ": {
     "Translation": " the final platform will move in 3 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最终平台将在3秒内移动",
+      "TW": "最終平臺將在3秒內移動",
+      "US": "the final platform will move in 3 seconds",
+      "JP": "最終プラットフォームは3秒で動く。",
+      "KR": "최종 플랫폼은 3초 안에 움직일 것이다."
+    }
   },
   " wait ...... something may happen ...... ": {
     "Translation": " wait ...... something may happen ...... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等......可能发生了什么事......",
+      "TW": "等......可能發生了什麼事......",
+      "US": "wait ...... something may happen ......",
+      "JP": "待って・・・何かが起こるかも・・・。",
+      "KR": "기다려야 할 일이 있겠지만..."
+    }
   },
   " It's Misaka !!! ": {
     "Translation": " It's Misaka !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是错误的!!!",
+      "TW": "這是錯誤的!!!",
+      "US": "It's Misaka !!!",
+      "JP": "ミサカです!!!",
+      "KR": "그것은 미사카입니다!!"
+    }
   },
   " dodge the laser !!! ": {
     "Translation": " dodge the laser !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "用激光打扫!!!",
+      "TW": "用鐳射打掃!!!",
+      "US": "dodge the laser !!!",
+      "JP": "レーザーを押し付ける!!!",
+      "KR": "레이저를 꺼내보세요!!"
+    }
   },
   " more laser is coming !!! ": {
     "Translation": " more laser is coming !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有更多的激光来了!!!",
+      "TW": "還有更多的鐳射來了!!!",
+      "US": "more laser is coming !!!",
+      "JP": "レーザーが来る!!!",
+      "KR": "더 많은 레이저가 올 것입니다 !!!"
+    }
   },
   " up and down !!! ": {
     "Translation": " up and down !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向上和向下!!!",
+      "TW": "向上和向下!!!",
+      "US": "up and down !!!",
+      "JP": "アップとダウン!!!",
+      "KR": "위와 아래로 올라가세요!!"
+    }
   },
   " Stage 1 Complete ": {
     "Translation": " Stage 1 Complete ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1 已完成！",
+      "TW": "階段 1 已完成！",
+      "US": "Stage 1 complete!",
+      "JP": "ステージ 1 クリア！",
+      "KR": "스테이지 1 완료!"
+    }
   },
   " Stage 2 ": {
     "Translation": " Stage 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 2",
+      "TW": "階段 2",
+      "US": "Stage 2",
+      "JP": "ステージ 2",
+      "KR": "스테이지 2"
+    }
   },
   " A player has picked up heal ": {
     "Translation": " A player has picked up heal ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名球员得到了治愈",
+      "TW": "一名球員得到了治癒",
+      "US": "A player has picked up heal",
+      "JP": "プレイヤーが癒しを得た",
+      "KR": "한 선수가 치유를 받았다."
+    }
   },
   " a player has picked up wind ": {
     "Translation": " a player has picked up wind ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个球员拿起风",
+      "TW": "一個球員拿起風",
+      "US": "a player has picked up wind",
+      "JP": "プレイヤーが風を上げた。",
+      "KR": "플레이어가 바람을 잡았다."
+    }
   }
 }

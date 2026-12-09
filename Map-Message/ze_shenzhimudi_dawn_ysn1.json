@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "感谢游玩该地图,该张地图拥有超过20个神器": {
     "Translation": "Thanks for playing this map, this map has more than 20 items",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢游玩该地图,该张地图拥有超过20个神器",
+      "TW": "感謝遊玩該地圖,該張地圖擁有超過20個神器",
+      "US": "Thanks for playing this map, this map has more than 20 items",
+      "JP": "この地図をプレイすることに感謝し、この地図には20以上の神器があります。",
+      "KR": "이 지도를 재생해 주셔서 감사합니다, 이 지도에는 20 개 이상의 신 장치가 있습니다."
+    }
   },
   "每个神器都有不同的效果": {
     "Translation": "每个神器都有不同的效果",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "每个神器都有不同的效果",
+      "TW": "每個神器都有不同的效果",
+      "US": "Each system has different effects.",
+      "JP": "それぞれの神器には異なる効果があります。",
+      "KR": "각 신기에는 다른 효과가 있습니다."
+    }
   },
   "但目前还只是测试版本": {
     "Translation": "但目前还只是测试版本",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但目前还只是测试版本",
+      "TW": "但目前還只是測試版本",
+      "US": "But it’s just a test version.",
+      "JP": "現在はテスト版のみです。",
+      "KR": "하지만 지금은 단지 테스트 버전입니다."
+    }
   },
   "如果你发现了BUG,可联系我修复!": {
     "Translation": "如果你发现了BUG,可联系我修复!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你发现了BUG,可联系我修复!",
+      "TW": "如果你發現了BUG,可聯絡我修復!",
+      "US": "If you found a bug, please contact me to fix!",
+      "JP": "バグが発見されたら、修理に連絡してください!",
+      "KR": "버그가 발견되면 저에게 연락하여 수리하십시오!"
+    }
   }
 }

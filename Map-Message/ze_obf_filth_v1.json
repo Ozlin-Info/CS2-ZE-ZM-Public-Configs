@@ -1,584 +1,1497 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Ver 1.3 Minigun重置,管道触发修改等.": {
     "Translation": "Ver 1.3 Minigun reset, pipe trigger modifications, etc. EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Ver 1.3 Minigun重置,管道触发修改等.",
+      "TW": "Ver 1.3 Minigun重置,管道觸發修改等.",
+      "US": "Ver 1.3 Minigun reset, pipe trigger modifications, etc. EN Translation: Allenw @ Ozlin server",
+      "JP": "Ver 1.3 Minigun リセット、パイプが変更を引き起こすなど。",
+      "KR": "Ver 1.3 Minigun 재설정, 파이프 변화를 유발 등."
+    }
   },
   "无线电: 干得漂亮,士兵们,看来你们顺利上列车了.": {
     "Translation": "Radio: Well done, soldiers. It seems you have successfully boarded the train.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 干得漂亮,士兵们,看来你们顺利上列车了.",
+      "TW": "無線電: 幹得漂亮,士兵們,看來你們順利上列車了.",
+      "US": "Radio: Well done, soldiers. It seems you have successfully boarded the train.",
+      "JP": "ラジオ: うまくいった兵士たち、あなたがたは電車にうまくいったように見える。",
+      "KR": "라디오 : 훌륭한 작업, 군인들, 당신은 기차에 잘 갔다 보인다."
+    }
   },
   "无线电: 现在我将调整你们的行动代号为Filth.": {
     "Translation": "Radio: I will now change your codename to Filth.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 现在我将调整你们的行动代号为Filth.",
+      "TW": "無線電: 現在我將調整你們的行動代號為Filth.",
+      "US": "Radio: I will now change your codename to Filth.",
+      "JP": "ラジオ:今、私はあなたのアクションコードをFilthに調整します。",
+      "KR": "라디오: 이제 나는 당신의 행동 코드를 필트로 조정할 것입니다."
+    }
   },
   "收到,长官.": {
     "Translation": "Received, Commander.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "收到,长官.",
+      "TW": "收到,長官.",
+      "US": "Received, Commander.",
+      "JP": "受け取った先生。",
+      "KR": "받았습니다 님 님 님"
+    }
   },
   "呼叫指挥部,这里是代号Filth,火车已经到隧道半程了.": {
     "Translation": "Calling Command, this is Filth. The train has reached halfway through the tunnel.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "呼叫指挥部,这里是代号Filth,火车已经到隧道半程了.",
+      "TW": "呼叫指揮部,這裡是代號Filth,火車已經到隧道半程了.",
+      "US": "Calling Command, this is Filth. The train has reached halfway through the tunnel.",
+      "JP": "コマンド部門を呼び出し、ここはコード名Filth、列車はすでにトンネルに半分離れた。",
+      "KR": "전화 명령부, 여기에 코드 이름 필트, 기차는 이미 터널의 절반에 도달했다."
+    }
   },
   "那头机械巨兽几乎抹去了我们一半的战士,我们需要增援.": {
     "Translation": "That mechanical beast has wiped out almost half of our soldiers; we need reinforcements.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那头机械巨兽几乎抹去了我们一半的战士,我们需要增援.",
+      "TW": "那頭機械巨獸幾乎抹去了我們一半的戰士,我們需要增援.",
+      "US": "That mechanical beast has wiped out almost half of our soldiers; we need reinforcements.",
+      "JP": "その機械の巨人は私たちの戦士のほぼ半分を消し去り、私たちは助けを必要とします。",
+      "KR": "그 기계 괴물은 거의 우리의 전사의 절반을 제거하고 우리는 더 많은 도움이 필요합니다."
+    }
   },
   "无线电: 明白了,我会派遣一支精锐部队前往你们的坐标附近.": {
     "Translation": "Radio: Understood, I will send an elite unit to your coordinates.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 明白了,我会派遣一支精锐部队前往你们的坐标附近.",
+      "TW": "無線電: 明白了,我會派遣一支精銳部隊前往你們的座標附近.",
+      "US": "Radio: Understood, I will send an elite unit to your coordinates.",
+      "JP": "ラジオ:理解して、私はあなたの座標の近くに精密な部隊を派遣します。",
+      "KR": "라디오 : 이해하십시오, 나는 당신의 조정 근처에 똑똑한 군대를 보낼 것입니다."
+    }
   },
   "无线电: 代号Filth,关于NPST行动的协议...": {
     "Translation": "Radio: Codename Filth, regarding the NPST operation agreement...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 代号Filth,关于NPST行动的协议...",
+      "TW": "無線電: 代號Filth,關於NPST行動的協議...",
+      "US": "Radio: Codename Filth, regarding the NPST operation agreement...",
+      "JP": "ラジオ: コード名Filth、NPST行動に関するプロトコル...",
+      "KR": "라디오 : 코드 이름 필트, NPST 작업에 대한 프로토콜..."
+    }
   },
   "等下,那是什么动静?": {
     "Translation": "Wait, what is that noise?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等下,那是什么动静?",
+      "TW": "等下,那是什麼動靜?",
+      "US": "Wait, what is that noise?",
+      "JP": "では、その動きは何ですか?",
+      "KR": "그렇다면 그 움직임은 무엇일까?"
+    }
   },
   "他妈的,终究还是发生了吗..": {
     "Translation": "Damn it, has it finally happened..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他妈的,终究还是发生了吗..",
+      "TW": "他媽的,終究還是發生了嗎..",
+      "US": "Damn it, has it finally happened..",
+      "JP": "クソ、やっと起こったのかな?",
+      "KR": "엉덩이, 결국 일어난 일인가?"
+    }
   },
   "无线电: 代号Filth,发生什么了,赶紧回复.": {
     "Translation": "Radio: Codename Filth, what happened? Respond quickly.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 代号Filth,发生什么了,赶紧回复.",
+      "TW": "無線電: 代號Filth,發生什麼了,趕緊回覆.",
+      "US": "Radio: Codename Filth, what happened? Respond quickly.",
+      "JP": "ラジオ:コード番号フィルト、何が起こったか、すぐに返信します。",
+      "KR": "라디오 : 코드 번호 필트, 무슨 일이 일어 났는지, 즉시 응답."
+    }
   },
   "后车厢的队友被病毒异化了,他们在攻击列车!": {
     "Translation": "The teammates in the rear carriage have been mutated by the virus; they are attacking the train!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "后车厢的队友被病毒异化了,他们在攻击列车!",
+      "TW": "後車廂的隊友被病毒異化了,他們在攻擊列車!",
+      "US": "The teammates in the rear carriage have been mutated by the virus; they are attacking the train!",
+      "JP": "後車のチームメンバーがウイルスに感染し、彼らは列車を攻撃している!",
+      "KR": "뒷 차량의 팀원들은 바이러스에 의해 격리되었고, 그들은 기차를 공격하고있다!"
+    }
   },
   "长官,你收到了吗....长官,指挥部!": {
     "Translation": "Commander, do you copy.... Commander, Command!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官,你收到了吗....长官,指挥部!",
+      "TW": "長官,你收到了嗎....長官,指揮部!",
+      "US": "Commander, do you copy.... Commander, Command!",
+      "JP": "あなたはそれを受け取ったのだろうか? 司令官、司令部!",
+      "KR": "당신은 그것을 받았습니까? - 장관, 지휘관!"
+    }
   },
   "去你妈的,信号被切断了!": {
     "Translation": "Damn it, the signal has been cut off!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去你妈的,信号被切断了!",
+      "TW": "去你媽的,訊號被切斷了!",
+      "US": "Damn it, the signal has been cut off!",
+      "JP": "信号が切れ、信号が切れました!",
+      "KR": "그대의 어머니, 신호가 끊어졌습니다!"
+    }
   },
   "所有人抓稳!我们必须让列车脱轨了!": {
     "Translation": "Everyone hold on! We have to derail the train!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有人抓稳!我们必须让列车脱轨了!",
+      "TW": "所有人抓穩!我們必須讓列車脫軌了!",
+      "US": "Everyone hold on! We have to derail the train!",
+      "JP": "誰もが、列車を止めよう! 列車を止める!",
+      "KR": "모두가 멈추어야 합니다!우리는 기차를 꺼내야 합니다!"
+    }
   },
   "我靠..我们还活着..看来还没到该死去的时候.": {
     "Translation": "Wow.. we are still alive.. Looks like it's not time to die yet.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我靠..我们还活着..看来还没到该死去的时候.",
+      "TW": "我靠..我們還活著..看來還沒到該死去的時候.",
+      "US": "Wow.. we are still alive.. Looks like it's not time to die yet.",
+      "JP": "俺はまだ生きている...俺はまだ死んでいないように見える。",
+      "KR": "나는 ... 우리는 아직 살아있다..아직 미친 죽을 때까지 보이지 않는다."
+    }
   },
   "隧道前面已经被严重污染了.": {
     "Translation": "The tunnel ahead has been severely contaminated.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "隧道前面已经被严重污染了.",
+      "TW": "隧道前面已經被嚴重汙染了.",
+      "US": "The tunnel ahead has been severely contaminated.",
+      "JP": "トンネルの前面はすでに深刻に汚染されている。",
+      "KR": "터널 앞에는 이미 심각한 오염이 발생했습니다."
+    }
   },
   "我们得想办法绕出去,也许还能找到新的列车.": {
     "Translation": "We need to find a way to go around; maybe we can find a new train.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们得想办法绕出去,也许还能找到新的列车.",
+      "TW": "我們得想辦法繞出去,也許還能找到新的列車.",
+      "US": "We need to find a way to go around; maybe we can find a new train.",
+      "JP": "新しい列車を見つけ、また新しい列車を見つけることができるようになる。",
+      "KR": "우리는 밖으로 나가서 새로운 열차를 찾을 수 있습니다."
+    }
   },
   "但愿我们能挺过去.": {
     "Translation": "Hopefully we can get through this.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但愿我们能挺过去.",
+      "TW": "但願我們能挺過去.",
+      "US": "Hopefully we can get through this.",
+      "JP": "でも、私達は通り過ぎるといい。",
+      "KR": "그러나 우리는 잘 지나갈 수 있기를 바랍니다."
+    }
   },
   "出发吧,士兵们,武运隆昌.": {
     "Translation": "Let's go, soldiers, may fortune be with us.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "出发吧,士兵们,武运隆昌.",
+      "TW": "出發吧,士兵們,武運隆昌.",
+      "US": "Let's go, soldiers, may fortune be with us.",
+      "JP": "出発しなさい、兵士たち、武装勢力ロンチャン。",
+      "KR": "퇴원하라 군인들아, 군대 롱昌"
+    }
   },
   "这板车挡路了,得赶紧推开.": {
     "Translation": "This cart is blocking the way; we need to push it aside quickly.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这板车挡路了,得赶紧推开.",
+      "TW": "這板車擋路了,得趕緊推開.",
+      "US": "This cart is blocking the way; we need to push it aside quickly.",
+      "JP": "車が止まったので、急いで動き出さなければならない。",
+      "KR": "이 차량은 멈추고, 빨리 움직여야 한다."
+    }
   },
   "呼...这玩意还挺重的..": {
     "Translation": "Phew... this thing is pretty heavy...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "呼...这玩意还挺重的..",
+      "TW": "呼...這玩意還挺重的..",
+      "US": "Phew... this thing is pretty heavy...",
+      "JP": "こんにちは、これが重い・・・。",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   },
   "那些是..同盟的直升机?": {
     "Translation": "Those are... the allies' helicopters?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那些是..同盟的直升机?",
+      "TW": "那些是..同盟的直升機?",
+      "US": "Those are... the allies' helicopters?",
+      "JP": "これらは連合のヘリコプター?",
+      "KR": "그들은 동맹의 헬리콥터인가?"
+    }
   },
   "不行,得加快脚步了..": {
     "Translation": "No, we need to pick up the pace...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不行,得加快脚步了..",
+      "TW": "不行,得加快腳步了..",
+      "US": "No, we need to pick up the pace...",
+      "JP": "いやいや、速やかな歩みが・・・。",
+      "KR": "그렇지 않다면, 걸음을 가속화해야 한다."
+    }
   },
   " 30 ": {
     "Translation": "30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   " 20 ": {
     "Translation": "20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " 10 ": {
     "Translation": "10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10",
+      "TW": "10",
+      "US": "10",
+      "JP": "10",
+      "KR": "10"
+    }
   },
   " 05 ": {
     "Translation": "05",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "05",
+      "TW": "05",
+      "US": "05",
+      "JP": "05",
+      "KR": "05"
+    }
   },
   "???: 我们正在离开收容区.": {
     "Translation": "???: We are leaving the containment area.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "???: 我们正在离开收容区.",
+      "TW": "???: 我們正在離開收容區.",
+      "US": "???: We are leaving the containment area.",
+      "JP": "「我々は、収容区を離れています。",
+      "KR": "우리는 수용소를 떠나고 있습니다."
+    }
   },
   "???: 收容计划已失效,重复,收容计划已失效.": {
     "Translation": "???: The containment protocol has failed, repeat, the containment protocol has failed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "???: 收容计划已失效,重复,收容计划已失效.",
+      "TW": "???: 收容計劃已失效,重複,收容計劃已失效.",
+      "US": "???: The containment protocol has failed, repeat, the containment protocol has failed.",
+      "JP": "受容計画が無効、再度受容計画が無効。",
+      "KR": "* : 수용 계획이 실패하고, 반복, 수용 계획이 실패했습니다."
+    }
   },
   "???: ..化合物已经彻底破坏,结束通话.": {
     "Translation": "???: The compound has been completely destroyed, ending the call.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "???: ..化合物已经彻底破坏,结束通话.",
+      "TW": "???: ..化合物已經徹底破壞,結束通話.",
+      "US": "???: The compound has been completely destroyed, ending the call.",
+      "JP": "化合物は完全に破壊され、通話が終わりました。",
+      "KR": ".. 화합물은 완전히 파괴되었고 통화가 끝났습니다."
+    }
   },
   "原来是他们干的..可恶..他们到底是什么人.": {
     "Translation": "So it was them... Damn it... who are they?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原来是他们干的..可恶..他们到底是什么人.",
+      "TW": "原來是他們乾的..可惡..他們到底是什麼人.",
+      "US": "So it was them... Damn it... who are they?",
+      "JP": "彼らがやったのは...悪い...彼らは誰だ。",
+      "KR": "그들은 그들이 하는 것, 그들이 하는 것, 그들이 하는 것, 그들이 하는 것, 그들이 하는 것."
+    }
   },
   "有一批武装人员从直升机下来了!": {
     "Translation": "A group of armed personnel has descended from the helicopter!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一批武装人员从直升机下来了!",
+      "TW": "有一批武裝人員從直升機下來了!",
+      "US": "A group of armed personnel has descended from the helicopter!",
+      "JP": "ヘリコプターから一連の兵士が降りてきた。",
+      "KR": "헬리콥터에서 무장한 군인들이 내려갔다."
+    }
   },
   "应该就是总部口中的精锐部队了.": {
     "Translation": "They should be the elite unit mentioned by headquarters.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "应该就是总部口中的精锐部队了.",
+      "TW": "應該就是總部口中的精銳部隊了.",
+      "US": "They should be the elite unit mentioned by headquarters.",
+      "JP": "元の本部の強力な部隊だったはず。",
+      "KR": "본부에 있는 훌륭한 군대가 되어야 합니다."
+    }
   },
   "..你们刚从一座大楼逃出来了?那一定是场恶战吧.": {
     "Translation": "..Did you just escape from a building? That must have been a fierce battle.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "..你们刚从一座大楼逃出来了?那一定是场恶战吧.",
+      "TW": "..你們剛從一座大樓逃出來了?那一定是場惡戰吧.",
+      "US": "..Did you just escape from a building? That must have been a fierce battle.",
+      "JP": "建物から逃げ出したのだろうか?それは悪の戦いだったのだろうか?",
+      "KR": "당신은 단지 건물에서 도망 갔다?그것은 확실히 악의 전투입니다."
+    }
   },
   "你们应该也有行动代号..代号Vertigo?我没猜错吧.": {
     "Translation": "You should also have a codename... Codename Vertigo? Am I right?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你们应该也有行动代号..代号Vertigo?我没猜错吧.",
+      "TW": "你們應該也有行動代號..代號Vertigo?我沒猜錯吧.",
+      "US": "You should also have a codename... Codename Vertigo? Am I right?",
+      "JP": "コードコードは「Vertigo」でありますか? 間違ってますか?",
+      "KR": "당신은 또한 액션 코드가 있어야합니다..코드 이름 Vertigo?"
+    }
   },
   "看来不爱说话啊,罢了,任务重要.": {
     "Translation": "Looks like you're not much of a talker, but never mind, the mission is more important.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来不爱说话啊,罢了,任务重要.",
+      "TW": "看來不愛說話啊,罷了,任務重要.",
+      "US": "Looks like you're not much of a talker, but never mind, the mission is more important.",
+      "JP": "話すのが好きで、仕事が大事。",
+      "KR": "말하는 것을 좋아하지 않는다, 그게 중요한 일이다."
+    }
   },
   "小心点,那桶化合物泄露了,从管道绕过去.": {
     "Translation": "Be careful, that barrel of compound is leaking; go around through the pipes.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心点,那桶化合物泄露了,从管道绕过去.",
+      "TW": "小心點,那桶化合物洩露了,從管道繞過去.",
+      "US": "Be careful, that barrel of compound is leaking; go around through the pipes.",
+      "JP": "気をつけて、そのボトル化合物が漏れ、管道から回り回る。",
+      "KR": "조심하십시오, 그 냄비 화합물이 흐르고, 튜브에서 통과합니다."
+    }
   },
   "无线电: 这个是..代号Filth?": {
     "Translation": "Radio: Is this... Codename Filth?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 这个是..代号Filth?",
+      "TW": "無線電: 這個是..代號Filth?",
+      "US": "Radio: Is this... Codename Filth?",
+      "JP": "ラジオ:これは...コード名Filth?",
+      "KR": "라디오 : 이것은.. 코드 이름 필트?"
+    }
   },
   "无线电: 不敢相信你们都还活着.": {
     "Translation": "Radio: I can't believe you are all still alive.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 不敢相信你们都还活着.",
+      "TW": "無線電: 不敢相信你們都還活著.",
+      "US": "Radio: I can't believe you are all still alive.",
+      "JP": "ラジオ:あなたがたはまだ生きているとは信じられない。",
+      "KR": "라디오 : 당신은 여전히 살아 있다고 믿을 수 없습니다."
+    }
   },
   "我们跟增援汇合了,我们要怎么离开这里,长官.": {
     "Translation": "We have joined up with the reinforcements. How do we get out of here, Commander?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们跟增援汇合了,我们要怎么离开这里,长官.",
+      "TW": "我們跟增援匯合了,我們要怎麼離開這裡,長官.",
+      "US": "We have joined up with the reinforcements. How do we get out of here, Commander?",
+      "JP": "どうやってここを離れるのか、どうやってここを離れるのか、大統領。",
+      "KR": "우리는 이곳을 떠나고, 우리는 이곳을 떠나고, 우리는 이곳을 떠나야 한다."
+    }
   },
   "无线电: 我们在尝试重新定位你们的坐标,坚持下去!": {
     "Translation": "Radio: We are trying to relocate your coordinates, hang in there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 我们在尝试重新定位你们的坐标,坚持下去!",
+      "TW": "無線電: 我們在嘗試重新定位你們的座標,堅持下去!",
+      "US": "Radio: We are trying to relocate your coordinates, hang in there!",
+      "JP": "ラジオ:私たちはあなたのコーディネートを再定位しようとしているので、続けてください!",
+      "KR": "라디오 : 우리는 당신의 조정을 다시 배치하려고 노력하고 있습니다, 계속!"
+    }
   },
   "无线电: 去更开阔的地方联系我们,祝你们好运.": {
     "Translation": "Radio: Go to a more open area to contact us, good luck.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 去更开阔的地方联系我们,祝你们好运.",
+      "TW": "無線電: 去更開闊的地方聯絡我們,祝你們好運.",
+      "US": "Radio: Go to a more open area to contact us, good luck.",
+      "JP": "ラジオ: よりオープンな場所に行って私たちに連絡し、おめでとうございます。",
+      "KR": "라디오 : 더 개방적인 장소로 가서 저희에게 연락, 당신에게 행운을 바랍니다."
+    }
   },
   "大门即将解锁.": {
     "Translation": "The main gate is about to unlock.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门即将解锁.",
+      "TW": "大門即將解鎖.",
+      "US": "The main gate is about to unlock.",
+      "JP": "ドアはすぐに開く。",
+      "KR": "문은 곧 열려있다."
+    }
   },
   "正在解锁大门.": {
     "Translation": "Unlocking the main gate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在解锁大门.",
+      "TW": "正在解鎖大門.",
+      "US": "Unlocking the main gate.",
+      "JP": "ドアを開けている。",
+      "KR": "문을 열고 있다."
+    }
   },
   "啊哈!打中了.": {
     "Translation": "Aha! Hit it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "啊哈!打中了.",
+      "TW": "啊哈!打中了.",
+      "US": "Aha! Hit it.",
+      "JP": "あああああああああああ",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   },
   "准备行动": {
     "Translation": "Prepare for action.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备行动",
+      "TW": "準備行動",
+      "US": "Prepare for action.",
+      "JP": "行動の準備",
+      "KR": "행동 준비"
+    }
   },
   "门正在开启": {
     "Translation": "The door is opening.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门正在开启",
+      "TW": "門正在開啟",
+      "US": "The door is opening.",
+      "JP": "ドアが開いている。",
+      "KR": "문이 열리고 있다."
+    }
   },
   "我们是没法进那个电力室了.": {
     "Translation": "We can't get into that power room.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们是没法进那个电力室了.",
+      "TW": "我們是沒法進那個電力室了.",
+      "US": "We can't get into that power room.",
+      "JP": "電力室に入ることはできませんでした。",
+      "KR": "우리는 그 전기실에 들어갈 수 없었다."
+    }
   },
   "用枪打碎那个玻璃吧,给里面控制台来上一梭子.": {
     "Translation": "Shoot that glass, give the console inside a burst.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "用枪打碎那个玻璃吧,给里面控制台来上一梭子.",
+      "TW": "用槍打碎那個玻璃吧,給裡面控制檯來上一梭子.",
+      "US": "Shoot that glass, give the console inside a burst.",
+      "JP": "銃でガラスを壊して、内側のコントロールに一つのスイッチを入れる。",
+      "KR": "총으로 그 유리를 찢고 내부 컨트롤러에  ⁇ 을 넣으십시오."
+    }
   },
   "正在重启电梯..": {
     "Translation": "Restarting the elevator...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在重启电梯..",
+      "TW": "正在重啟電梯..",
+      "US": "Restarting the elevator...",
+      "JP": "エレベーターを再起動する。",
+      "KR": "엘리베이터를 다시 시작하고 있습니다."
+    }
   },
   "坏了,这电梯不运作啊!": {
     "Translation": "Damn it, this elevator isn't working!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坏了,这电梯不运作啊!",
+      "TW": "壞了,這電梯不運作啊!",
+      "US": "Damn it, this elevator isn't working!",
+      "JP": "エレベーターは動かない!",
+      "KR": "이 엘리베이터는 작동하지 않습니다!"
+    }
   },
   "那些僵尸正在扒开电梯门!": {
     "Translation": "Those zombies are prying open the elevator door!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那些僵尸正在扒开电梯门!",
+      "TW": "那些殭屍正在扒開電梯門!",
+      "US": "Those zombies are prying open the elevator door!",
+      "JP": "ゾンビがエレベーターのドアを開く!",
+      "KR": "이 짐승들이 엘리베이터 문을 열고 있다."
+    }
   },
   "我把电梯底板踹烂了,快跳下去!": {
     "Translation": "I kicked the elevator floor apart, jump down quickly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我把电梯底板踹烂了,快跳下去!",
+      "TW": "我把電梯底板踹爛了,快跳下去!",
+      "US": "I kicked the elevator floor apart, jump down quickly!",
+      "JP": "エレベーターの下板を壊して、飛び降り!",
+      "KR": "나는 엘리베이터의 바닥을 찢어 버렸고, 곧 뛰어 내려갔다!"
+    }
   },
   "按下那个按钮关上门!应该能拖住他们一会.": {
     "Translation": "Press that button to close the door! It should hold them off for a while.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下那个按钮关上门!应该能拖住他们一会.",
+      "TW": "按下那個按鈕關上門!應該能拖住他們一會.",
+      "US": "Press that button to close the door! It should hold them off for a while.",
+      "JP": "ボタンを押してドアを閉じる! しばらく引っ張ることができるはずです。",
+      "KR": "그 버튼을 눌러 문을 닫습니다!그것은 그들을 잠시 끌 수 있어야합니다."
+    }
   },
   "正在关闭电梯门.": {
     "Translation": "Closing the elevator door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在关闭电梯门.",
+      "TW": "正在關閉電梯門.",
+      "US": "Closing the elevator door.",
+      "JP": "エレベーターのドアが閉まっている。",
+      "KR": "엘리베이터 문이 닫혀있다."
+    }
   },
   "这破铁疙瘩撑不了多久的.": {
     "Translation": "This broken metal piece won't hold for long.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这破铁疙瘩撑不了多久的.",
+      "TW": "這破鐵疙瘩撐不了多久的.",
+      "US": "This broken metal piece won't hold for long.",
+      "JP": "鉄の破壊は、どのくらい続くのか。",
+      "KR": "이 철분은 얼마나 오래 지속될 수 있을까."
+    }
   },
   "我们从厕所绕过去.": {
     "Translation": "Let's go around through the restroom.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们从厕所绕过去.",
+      "TW": "我們從廁所繞過去.",
+      "US": "Let's go around through the restroom.",
+      "JP": "トイレの周りを歩いていました。",
+      "KR": "우리는 화장실에서 돌아갔다."
+    }
   },
   "正在强行打开这扇门.": {
     "Translation": "Forcing this door open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在强行打开这扇门.",
+      "TW": "正在強行開啟這扇門.",
+      "US": "Forcing this door open.",
+      "JP": "強制的にこのドアを開ける。",
+      "KR": "이 문을 열어야 한다."
+    }
   },
   "给我点时间...": {
     "Translation": "Give me some time...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我点时间...",
+      "TW": "給我點時間...",
+      "US": "Give me some time...",
+      "JP": "少し時間を...",
+      "KR": "좀 시간을 주세요..."
+    }
   },
   "看来只能从下水口穿过去了.": {
     "Translation": "Looks like we can only get through the drain.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来只能从下水口穿过去了.",
+      "TW": "看來只能從下水口穿過去了.",
+      "US": "Looks like we can only get through the drain.",
+      "JP": "水道の下からしか通り過ぎないようです。",
+      "KR": "아래쪽 물을 통해서만 통과할 수 있는 것 같다."
+    }
   },
   "应该差不多了,做好准备!": {
     "Translation": "It should be almost ready, get ready!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "应该差不多了,做好准备!",
+      "TW": "應該差不多了,做好準備!",
+      "US": "It should be almost ready, get ready!",
+      "JP": "ほぼ同じで、準備が整った!",
+      "KR": "대략 준비가 되어 있어야 합니다!"
+    }
   },
   "正在试着打开这扇门..": {
     "Translation": "Trying to open this door...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在试着打开这扇门..",
+      "TW": "正在試著開啟這扇門..",
+      "US": "Trying to open this door...",
+      "JP": "このドアを開けようとしている。",
+      "KR": "이 문을 열려고 노력하고 있습니다."
+    }
   },
   "快进来,门在关闭!": {
     "Translation": "Hurry in, the door is closing!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快进来,门在关闭!",
+      "TW": "快進來,門在關閉!",
+      "US": "Hurry in, the door is closing!",
+      "JP": "入って、ドアが閉まっている!",
+      "KR": "빨리 들어가서 문이 닫혀 있습니다!"
+    }
   },
   "尝试重启这门的动力..": {
     "Translation": "Trying to restart the power for this door...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "尝试重启这门的动力..",
+      "TW": "嘗試重啟這門的動力..",
+      "US": "Trying to restart the power for this door...",
+      "JP": "このドアの動きを再開しよう。",
+      "KR": "이 문을 다시 시작하려고 노력하십시오."
+    }
   },
   "这会花不少时间..给我坚持住!": {
     "Translation": "This will take some time... hold on for me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这会花不少时间..给我坚持住!",
+      "TW": "這會花不少時間..給我堅持住!",
+      "US": "This will take some time... hold on for me!",
+      "JP": "時間がかかりますので、頑張ってください!",
+      "KR": "시간이 많이 걸릴 것 같아요 ᅲᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ ᅲ"
+    }
   },
   "快进来!我要关上这个门了!": {
     "Translation": "Hurry in! I'm going to close this door!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快进来!我要关上这个门了!",
+      "TW": "快進來!我要關上這個門了!",
+      "US": "Hurry in! I'm going to close this door!",
+      "JP": "入ってきて、このドアを閉めよう!",
+      "KR": "이 문을 닫으려고 하는데, 이 문을 닫으려고 하는데!"
+    }
   },
   "无线电: 代号Filth,我定位到你们的位置了.": {
     "Translation": "Radio: Codename Filth, I have located your position.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 代号Filth,我定位到你们的位置了.",
+      "TW": "無線電: 代號Filth,我定位到你們的位置了.",
+      "US": "Radio: Codename Filth, I have located your position.",
+      "JP": "ラジオ:コード番号フィルト、私はあなたの位置に設定しました。",
+      "KR": "라디오 : 코드 이름 필트, 나는 당신의 위치에 있습니다."
+    }
   },
   "无线电: 你们所在区域有中转站,刚好有一辆未启动的列车.": {
     "Translation": "Radio: There is a transfer station in your area, and there is an unstarted train.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 你们所在区域有中转站,刚好有一辆未启动的列车.",
+      "TW": "無線電: 你們所在區域有中轉站,剛好有一輛未啟動的列車.",
+      "US": "Radio: There is a transfer station in your area, and there is an unstarted train.",
+      "JP": "ラジオ:あなた方の地域には中間転送駅があり、まだ始まっていない列車があります。",
+      "KR": "라디오: 여러분의 지역에는 중간 교통역이 있고, 열차가 시작되지 않은 기차가 있습니다."
+    }
   },
   "无线电: 去搭乘列车继续你们的任务,位置发到面板上了.": {
     "Translation": "Radio: Go board the train to continue your mission, the location has been sent to the panel.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 去搭乘列车继续你们的任务,位置发到面板上了.",
+      "TW": "無線電: 去搭乘列車繼續你們的任務,位置發到面板上了.",
+      "US": "Radio: Go board the train to continue your mission, the location has been sent to the panel.",
+      "JP": "ラジオ: 列車に乗ってあなたの任務を継続し、ポジションがパネルに送られています。",
+      "KR": "라디오 : 기차를 타고 당신의 작업을 계속, 위치는 패널에 전송."
+    }
   },
   "无线电: 但是,切记,你不能让那些病毒一起出去.": {
     "Translation": "Radio: But remember, you must not let those viruses escape.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 但是,切记,你不能让那些病毒一起出去.",
+      "TW": "無線電: 但是,切記,你不能讓那些病毒一起出去.",
+      "US": "Radio: But remember, you must not let those viruses escape.",
+      "JP": "ラジオ:しかし、覚えておいてください、あなたはそれらのウイルスが一緒に外に出ることはできません。",
+      "KR": "라디오 : 그러나, 기억하십시오, 당신은 그 바이러스가 함께 나올 수 없습니다."
+    }
   },
   "无线电: 虽然很艰巨,但是你必须就地摧毁他们,结束通话.": {
     "Translation": "Radio: Although it is difficult, you must destroy them on site, ending the call.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 虽然很艰巨,但是你必须就地摧毁他们,结束通话.",
+      "TW": "無線電: 雖然很艱鉅,但是你必須就地摧毀他們,結束通話.",
+      "US": "Radio: Although it is difficult, you must destroy them on site, ending the call.",
+      "JP": "ラジオ: 難しいですが、あなたは彼らを破壊し、通話を終わらせる必要があります。",
+      "KR": "라디오 : 그것은 어렵지만, 당신은 그들을 파괴하고 통화를 끝내야합니다."
+    }
   },
   "他们准备攻破这里了,准备撤离!": {
     "Translation": "They are preparing to breach here, get ready to evacuate!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他们准备攻破这里了,准备撤离!",
+      "TW": "他們準備攻破這裡了,準備撤離!",
+      "US": "They are preparing to breach here, get ready to evacuate!",
+      "JP": "彼らはここを打ち破り、逃げる準備ができている!",
+      "KR": "그들은 이곳을 파괴 할 준비가되어 있으며, 탈출 할 준비가되어 있습니다!"
+    }
   },
   "正在关闭01号大门.": {
     "Translation": "Closing Gate 01.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在关闭01号大门.",
+      "TW": "正在關閉01號大門.",
+      "US": "Closing Gate 01.",
+      "JP": "",
+      "KR": "01 문이 닫혀있다."
+    }
   },
   "正在打开02号大门...": {
     "Translation": "Opening Gate 02...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在打开02号大门...",
+      "TW": "正在開啟02號大門...",
+      "US": "Opening Gate 02...",
+      "JP": "02号のドアがオープンしています。",
+      "KR": "02 문을 열고 있습니다."
+    }
   },
   "等下,电源被他们切断了!": {
     "Translation": "Wait, they cut the power!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等下,电源被他们切断了!",
+      "TW": "等下,電源被他們切斷了!",
+      "US": "Wait, they cut the power!",
+      "JP": "すると、電源が切断されました!",
+      "KR": "그 후에, 그들의 전원이 끊어졌다!"
+    }
   },
   "应该会有备用电源,给我拖住他们!": {
     "Translation": "There should be a backup power source, hold them off for me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "应该会有备用电源,给我拖住他们!",
+      "TW": "應該會有備用電源,給我拖住他們!",
+      "US": "There should be a backup power source, hold them off for me!",
+      "JP": "エネルギーの供給があれば、引きずりましょう!",
+      "KR": "전원이 있어야 하며, 그들을 끌어내야 한다!"
+    }
   },
   "02号大门启动了!": {
     "Translation": "Gate 02 has been activated!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "02号大门启动了!",
+      "TW": "02號大門啟動了!",
+      "US": "Gate 02 has been activated!",
+      "JP": "02号のドアがオープン!",
+      "KR": "02 문이 열렸다."
+    }
   },
   "..前面到处都是化合物.": {
     "Translation": "..There are compounds everywhere ahead.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "..前面到处都是化合物.",
+      "TW": "..前面到處都是化合物.",
+      "US": "..There are compounds everywhere ahead.",
+      "JP": "前面はどこにでも化合物。",
+      "KR": "앞에는 모든 곳에 화합물이 있습니다."
+    }
   },
   "看来得搭个快车了,赶紧启动这玩意.": {
     "Translation": "Looks like we need to catch a fast train, hurry up and start this thing.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来得搭个快车了,赶紧启动这玩意.",
+      "TW": "看來得搭個快車了,趕緊啟動這玩意.",
+      "US": "Looks like we need to catch a fast train, hurry up and start this thing.",
+      "JP": "急いで車に乗って、急いで始める。",
+      "KR": "빠른 차를 타고 가야 하는데, 이걸 빨리 시작하려고 합니다."
+    }
   },
   "就差一点了..": {
     "Translation": "Just a little more...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "就差一点了..",
+      "TW": "就差一點了..",
+      "US": "Just a little more...",
+      "JP": "ほぼ・・・。",
+      "KR": "조금 가까이 다가왔다.."
+    }
   },
   "快跑!他们要爬上来了！": {
     "Translation": "Run! They are climbing up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑!他们要爬上来了！",
+      "TW": "快跑!他們要爬上來了！",
+      "US": "Run! They are climbing up!",
+      "JP": "走って!上に登る!",
+      "KR": "그들은 올라가야 한다! - 그들은 올라가야 한다!"
+    }
   },
   "你先别急,这要花点时间...": {
     "Translation": "Don't rush, this will take some time...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你先别急,这要花点时间...",
+      "TW": "你先別急,這要花點時間...",
+      "US": "Don't rush, this will take some time...",
+      "JP": "急いでいないで、ちょっと時間がかかる・・・。",
+      "KR": "먼저 서두르지 말고, 시간이 걸릴 것이다."
+    }
   },
   "无线电: 代号Filth,你们已经接近中转站了.": {
     "Translation": "Radio: Codename Filth, you are approaching the transfer station.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 代号Filth,你们已经接近中转站了.",
+      "TW": "無線電: 代號Filth,你們已經接近中轉站了.",
+      "US": "Radio: Codename Filth, you are approaching the transfer station.",
+      "JP": "ラジオ:コード番号Filth、あなたはすでに中間転換所に近づいています。",
+      "KR": "라디오 : 코드 이름 필트, 당신은 중간 전환 스테이션에 가까워졌다."
+    }
   },
   "无线电: 就在后院工厂外面.": {
     "Translation": "Radio: It's just outside the factory in the backyard.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 就在后院工厂外面.",
+      "TW": "無線電: 就在後院工廠外面.",
+      "US": "Radio: It's just outside the factory in the backyard.",
+      "JP": "ラジオ:工場の裏庭の外に。",
+      "KR": "라디오 : 바로 뒤쪽 공장 밖에서."
+    }
   },
   "无线电: 记住,绝对不能让病毒一起逃跑.": {
     "Translation": "Radio: Remember, you must not let the viruses escape.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 记住,绝对不能让病毒一起逃跑.",
+      "TW": "無線電: 記住,絕對不能讓病毒一起逃跑.",
+      "US": "Radio: Remember, you must not let the viruses escape.",
+      "JP": "ラジオ:忘れて、ウイルスが一緒に逃げることは絶対にできない。",
+      "KR": "라디오: 기억하십시오, 바이러스가 함께 탈출 할 수 없습니다."
+    }
   },
   "无线电: 不惜一切代价,结束通话.": {
     "Translation": "Radio: At all costs, end the call.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 不惜一切代价,结束通话.",
+      "TW": "無線電: 不惜一切代價,結束通話.",
+      "US": "Radio: At all costs, end the call.",
+      "JP": "ラジオ:いずれにせよ、通話を終わらせる。",
+      "KR": "라디오 : 모든 비용으로 전화를 종료."
+    }
   },
   "检测到低于38个人存活": {
     "Translation": "Detected fewer than 38 people alive.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到低于38个人存活",
+      "TW": "檢測到低於38個人存活",
+      "US": "Detected fewer than 38 people alive.",
+      "JP": "生存者数は38人未満。",
+      "KR": "38명 미만의 생존자가 발견됐다."
+    }
   },
   "长官..我们人员损失惨重...": {
     "Translation": "Commander... we have suffered heavy losses...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官..我们人员损失惨重...",
+      "TW": "長官..我們人員損失慘重...",
+      "US": "Commander... we have suffered heavy losses...",
+      "JP": "社長、私達の負けは重い...",
+      "KR": "우리 직원들은 엄청난 손실을 겪고 있습니다."
+    }
   },
   "结局: 尘归尘,土归土.": {
     "Translation": "Ending: Dust to dust, earth to earth.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "结局: 尘归尘,土归土.",
+      "TW": "結局: 塵歸塵,土歸土.",
+      "US": "Ending: Dust to dust, earth to earth.",
+      "JP": "最後に、土に、土に、土に。",
+      "KR": "땅은 흙으로, 땅은 흙으로, 땅은 흙으로"
+    }
   },
   "...但是,我们会竭尽全力完成使命.": {
     "Translation": "...But we will do our utmost to complete the mission.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...但是,我们会竭尽全力完成使命.",
+      "TW": "...但是,我們會竭盡全力完成使命.",
+      "US": "...But we will do our utmost to complete the mission.",
+      "JP": "しかし、私たちは使命を果たすために全力を尽くします。",
+      "KR": "그러나 우리는 임무를 완료하기 위해 최선을 다할 것입니다."
+    }
   },
   "代号Filth,通话结束...(挂断)": {
     "Translation": "Codename Filth, call ended...(hangs up)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "代号Filth,通话结束...(挂断)",
+      "TW": "代號Filth,通話結束...(結束通話)",
+      "US": "Codename Filth, call ended...(hangs up)",
+      "JP": "コード番号Filth、通話が終わる...(吊り)",
+      "KR": "코드 번호 필트, 전화를 끝내기 ... (중지)"
+    }
   },
   "该死啊,我们失去太多战友了...": {
     "Translation": "Damn it, we have lost too many comrades...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死啊,我们失去太多战友了...",
+      "TW": "該死啊,我們失去太多戰友了...",
+      "US": "Damn it, we have lost too many comrades...",
+      "JP": "やっぱり、戦士が多すぎて・・・。",
+      "KR": "너무 많은 전사들을 잃어버린 것 같아요.."
+    }
   },
   "恐怕..是没法拖到炸弹爆炸了.": {
     "Translation": "I'm afraid... we won't make it to the bomb's detonation.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恐怕..是没法拖到炸弹爆炸了.",
+      "TW": "恐怕..是沒法拖到炸彈爆炸了.",
+      "US": "I'm afraid... we won't make it to the bomb's detonation.",
+      "JP": "恐らく、爆弾が爆発するまで押し付けることはできませんでした。",
+      "KR": "하지만 폭탄이 폭발할 때까지 끌려갈 수는 없었다."
+    }
   },
   "只有一个办法去完成任务了.": {
     "Translation": "There's only one way to complete the mission.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只有一个办法去完成任务了.",
+      "TW": "只有一個辦法去完成任務了.",
+      "US": "There's only one way to complete the mission.",
+      "JP": "任務を完了する方法は一つしかない。",
+      "KR": "임무를 완료할 수 있는 방법은 하나밖에 없다."
+    }
   },
   "不惜一切代价!": {
     "Translation": "At all costs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不惜一切代价!",
+      "TW": "不惜一切代價!",
+      "US": "At all costs!",
+      "JP": "あらゆる代償で!",
+      "KR": "어떠한 비용으로든!"
+    }
   },
   "工厂电源在重启了!": {
     "Translation": "The factory power is restarting!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "工厂电源在重启了!",
+      "TW": "工廠電源在重啟了!",
+      "US": "The factory power is restarting!",
+      "JP": "工場の電源が再開!",
+      "KR": "공장 전원 공급이 다시 시작되었습니다!"
+    }
   },
   "大概要60秒恢复电力.": {
     "Translation": "It will take about 60 seconds to restore power.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大概要60秒恢复电力.",
+      "TW": "大概要60秒恢復電力.",
+      "US": "It will take about 60 seconds to restore power.",
+      "JP": "電力回復には約60秒かかります。",
+      "KR": "약 60 초가 전기를 회복하는 데 걸립니다."
+    }
   },
   "士兵们,死守阵线!.": {
     "Translation": "Soldiers, hold the line!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "士兵们,死守阵线!.",
+      "TW": "士兵們,死守陣線!.",
+      "US": "Soldiers, hold the line!",
+      "JP": "兵士たち、戦線を守りましょう!",
+      "KR": "군인 여러분, 전선을 지키십시오!"
+    }
   },
   "电力接通了!": {
     "Translation": "Power is on!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电力接通了!",
+      "TW": "電力接通了!",
+      "US": "Power is on!",
+      "JP": "電力接続!",
+      "KR": "전기가 연결되어 있습니다!"
+    }
   },
   "无线电: 你们需要去重启工厂电源.": {
     "Translation": "Radio: You need to restart the factory power.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 你们需要去重启工厂电源.",
+      "TW": "無線電: 你們需要去重啟工廠電源.",
+      "US": "Radio: You need to restart the factory power.",
+      "JP": "ラジオ:工場の電源を再起動する必要があります。",
+      "KR": "라디오 : 당신은 공장 전원을 다시 시작해야합니다."
+    }
   },
   "无线电: 电源接通了我才能远程预热炸弹.": {
     "Translation": "Radio: I can only remotely preheat the bomb once power is restored.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 电源接通了我才能远程预热炸弹.",
+      "TW": "無線電: 電源接通了我才能遠端預熱炸彈.",
+      "US": "Radio: I can only remotely preheat the bomb once power is restored.",
+      "JP": "ラジオ:電源が接続され、私は遠隔予熱爆弾に接続することができます。",
+      "KR": "라디오 : 전원 전원이 나를 연결하여 원격 사전 뜨거운 폭탄을 할 수 있습니다."
+    }
   },
   "无线电: 把大门防守住,直到你们上火车能刚好引爆.": {
     "Translation": "Radio: Defend the gate until you can board the train to detonate it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电: 把大门防守住,直到你们上火车能刚好引爆.",
+      "TW": "無線電: 把大門防守住,直到你們上火車能剛好引爆.",
+      "US": "Radio: Defend the gate until you can board the train to detonate it.",
+      "JP": "ラジオ:電車に到着するまで、ドアを守って、爆発する。",
+      "KR": "라디오 : 열차가 폭발할 때까지 문을 지키십시오."
+    }
   },
   "已经无路可退了...": {
     "Translation": "There is no way back now...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已经无路可退了...",
+      "TW": "已經無路可退了...",
+      "US": "There is no way back now...",
+      "JP": "もはや戻る道はない・・・。",
+      "KR": "다시 돌아갈 길은 없어..."
+    }
   },
   "..这是我们最后一战.": {
     "Translation": "This will be our last battle.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "..这是我们最后一战.",
+      "TW": "..這是我們最後一戰.",
+      "US": "This will be our last battle.",
+      "JP": "これが私たちの最後の戦いです。",
+      "KR": "이것이 우리의 마지막 전투입니다."
+    }
   },
   "别让这些锌渣逃出去...一起他妈下地狱吧!": {
     "Translation": "Don't let these bastards escape... let's send them to hell!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "别让这些锌渣逃出去...一起他妈下地狱吧!",
+      "TW": "別讓這些鋅渣逃出去...一起他媽下地獄吧!",
+      "US": "Don't let these bastards escape... let's send them to hell!",
+      "JP": "これらの亜鉛のゴミを逃げてはいけません...一緒に地獄へとクソ!",
+      "KR": "이 잔디 잔디가 도망치지 말고, 함께 지옥으로 가라!"
+    }
   },
   "最后50秒...": {
     "Translation": "Last 50 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后50秒...",
+      "TW": "最後50秒...",
+      "US": "Last 50 seconds...",
+      "JP": "最後の50秒...",
+      "KR": "마지막 50초..."
+    }
   },
   "能跟你们战斗是我毕生的荣幸.": {
     "Translation": "It is my lifelong honor to fight alongside you.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "能跟你们战斗是我毕生的荣幸.",
+      "TW": "能跟你們戰鬥是我畢生的榮幸.",
+      "US": "It is my lifelong honor to fight alongside you.",
+      "JP": "あなたと戦うことは、私の人生の栄光です。",
+      "KR": "너희와 싸우는 것은 내 인생의 영광이다."
+    }
   },
   "愿我们...在另一个世界相见吧.": {
     "Translation": "May we... meet again in another world.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "愿我们...在另一个世界相见吧.",
+      "TW": "願我們...在另一個世界相見吧.",
+      "US": "May we... meet again in another world.",
+      "JP": "別の世界で会いましょう。",
+      "KR": "우리는 다른 세상에서 만나게 될 것입니다."
+    }
   },
   "这门卡住了,去找个东西给他撬开.": {
     "Translation": "This door is stuck, find something to pry it open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这门卡住了,去找个东西给他撬开.",
+      "TW": "這門卡住了,去找個東西給他撬開.",
+      "US": "This door is stuck, find something to pry it open.",
+      "JP": "このカードが止まって、何かを彼に開けるために探しに行った。",
+      "KR": "이 카드가 멈추고, 그에게 뭔가를 찾으러 갔다."
+    }
   },
   "嗯...但愿这玩意起点作用.": {
     "Translation": "Hmm... I hope this thing works.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "嗯...但愿这玩意起点作用.",
+      "TW": "嗯...但願這玩意起點作用.",
+      "US": "Hmm... I hope this thing works.",
+      "JP": "いいね・・・しかし、これが起動点になることを願っています。",
+      "KR": "그럼에도 불구하고, 이것이 시작된 역할을 한다고 생각합니다."
+    }
   },
   "给我点时间干开它.": {
     "Translation": "Give me some time to force it open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我点时间干开它.",
+      "TW": "給我點時間幹開它.",
+      "US": "Give me some time to force it open.",
+      "JP": "しばらく時間を取ってください。",
+      "KR": "그것을 수행 할 시간을 주십시오."
+    }
   },
   "牛魔的酬宾,没电了!": {
     "Translation": "Damn madafaka, it's out of power!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "牛魔的酬宾,没电了!",
+      "TW": "牛魔的酬賓,沒電了!",
+      "US": "Damn madafaka, it's out of power!",
+      "JP": "悪魔の報酬、電気無し!",
+      "KR": "악마의 잔치, 전기가 없어!"
+    }
   },
   "靠边站,我要动点蛮力了.": {
     "Translation": "Step aside, I'm going to use some brute force.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "靠边站,我要动点蛮力了.",
+      "TW": "靠邊站,我要動點蠻力了.",
+      "US": "Step aside, I'm going to use some brute force.",
+      "JP": "横に立って、少しバラバラを動かす。",
+      "KR": "옆에 서서, 나는 좀 더 힘을 움직일 것이다."
+    }
   },
   "正在开启大门.": {
     "Translation": "Opening the main gate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在开启大门.",
+      "TW": "正在開啟大門.",
+      "US": "Opening the main gate.",
+      "JP": "ドアが開いている。",
+      "KR": "문이 열리고 있다."
+    }
   }
 }

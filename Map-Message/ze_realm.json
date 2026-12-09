@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map by maqu": {
     "Translation": "map by maqu",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：maqu",
+      "TW": "地圖作者：maqu",
+      "US": "Map by maqu",
+      "JP": "マップ制作：maqu",
+      "KR": "맵 제작: maqu"
+    }
   },
   "cs2 port by Flamew": {
     "Translation": "cs2 port by Flamew",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：Flamew",
+      "TW": "CS2 移植：Flamew",
+      "US": "CS2 port by Flamew",
+      "JP": "CS2移植：Flamew",
+      "KR": "CS2 포팅: Flamew"
+    }
   },
   "Special thanks: molong2007 SIRloin @Seth.": {
     "Translation": "Special thanks: molong2007 SIRloin @Seth.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Special thanks: molong2007 SIRloin @Seth.",
+      "JP": "特別感謝: molong2007 SIRloin @Seth.",
+      "KR": "특별 감사: molong2007 SIRloin @Seth."
+    }
   },
   "15": {
     "Translation": "15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   "20": {
     "Translation": "20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   "25": {
     "Translation": "25",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25",
+      "TW": "25",
+      "US": "25",
+      "JP": "25",
+      "KR": "25"
+    }
   },
   "35": {
     "Translation": "35",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35",
+      "TW": "35",
+      "US": "35",
+      "JP": "35",
+      "KR": "35"
+    }
   },
   "30": {
     "Translation": "30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   "10": {
     "Translation": "10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10",
+      "TW": "10",
+      "US": "10",
+      "JP": "10",
+      "KR": "10"
+    }
   }
 }

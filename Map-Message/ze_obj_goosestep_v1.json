@@ -1,264 +1,665 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "...我们怎么昏迷了这么久...NPST事件才过去几小时": {
     "Translation": "...How did we stay unconscious for so long... The NPST event only happened a few hours ago",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...我们怎么昏迷了这么久...NPST事件才过去几小时",
+      "TW": "...我們怎麼昏迷了這麼久...NPST事件才過去幾小時",
+      "US": "...How did we stay unconscious for so long... The NPST event only happened a few hours ago",
+      "JP": "どうしてこんなに長い間、NPST事件が何時間も経ったのか。",
+      "KR": "우리는 왜 이렇게 오랫동안 혼수 상태에 있었는지 ... NPST 사건은 몇 시간 만에 지나갔다."
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "30": {
     "Translation": "30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "35": {
     "Translation": "35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒",
+      "TW": "35秒",
+      "US": "35s",
+      "JP": "35秒",
+      "KR": "35초"
+    }
   },
   "40": {
     "Translation": "40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   "50": {
     "Translation": "50 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒",
+      "TW": "50秒",
+      "US": "50s",
+      "JP": "50秒",
+      "KR": "50초"
+    }
   },
   "60": {
     "Translation": "60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒",
+      "TW": "60秒",
+      "US": "60s",
+      "JP": "60秒",
+      "KR": "60초"
+    }
   },
   "Federation...（沉默）我们没有发现GooseStep小队的幸存者，只找到了几具队员遗体...以及他们誓死保卫下来的情报": {
     "Translation": "Federation:... (Silence) We found no survivors from the GooseStep squad, only a few corpses... and the intelligence they died protecting",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Federation...（沉默）我们没有发现GooseStep小队的幸存者，只找到了几具队员遗体...以及他们誓死保卫下来的情报",
+      "TW": "Federation...（沉默）我們沒有發現GooseStep小隊的倖存者，只找到了幾具隊員遺體...以及他們誓死保衛下來的情報",
+      "US": "Federation:... (Silence) We found no survivors from the GooseStep squad, only a few corpses... and the intelligence they died protecting",
+      "JP": "連邦(沈黙)GooseStepチームの生存者を見つけることはできず、数人のチームメンバーの遺体しか見つかりません...そして彼らが死に誓った情報が守られました。",
+      "KR": "연방 (침묵) 우리는 GooseStep 팀의 생존자를 발견하지 못했고, 단지 몇 명의 팀원들의 시신을 발견했습니다 ... 그리고 그들이 죽을 것을 약속한 정보는 보호되었습니다."
+    }
   },
   "Federation报告总部，我队路上遭遇敌袭，短暂失联...但是我们已经抵达任务目的地了": {
     "Translation": "Federation: Reporting to headquarters, our team was ambushed en route and briefly lost contact... but we have reached the mission destination",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Federation报告总部，我队路上遭遇敌袭，短暂失联...但是我们已经抵达任务目的地了",
+      "TW": "Federation報告總部，我隊路上遭遇敵襲，短暫失聯...但是我們已經抵達任務目的地了",
+      "US": "Federation: Reporting to headquarters, our team was ambushed en route and briefly lost contact... but we have reached the mission destination",
+      "JP": "連邦本部の報告、我々のチームは道で敵の攻撃に遭遇し、しばらく連携を失った...しかし、我々はミッションの目的地に到着した。",
+      "KR": "연방 본부 보고서, 우리 팀은 도로에서 적의 공격을 받았고, 짧은 시간에 연결이 없어졌습니다 ... 그러나 우리는 임무 목적지에 도착했습니다."
+    }
   },
   "总部...但这并非本次任务目标，不必勉强自己，祝你们好运": {
     "Translation": "Headquarters: ...But this is not the objective of this mission, don't push yourselves, good luck",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部...但这并非本次任务目标，不必勉强自己，祝你们好运",
+      "TW": "總部...但這並非本次任務目標，不必勉強自己，祝你們好運",
+      "US": "Headquarters: ...But this is not the objective of this mission, don't push yourselves, good luck",
+      "JP": "本部...しかし、これはこの任務の目標ではない、自分を強制する必要はない、おめでとうございます。",
+      "KR": "본부...그러나 이것은 이번 임무의 목표가 아니며, 자신을 강요할 필요가 없으며, 여러분에게 행운을 바랍니다."
+    }
   },
   "总部...请求回复": {
     "Translation": "Headquarters: ...Requesting a response",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部...请求回复",
+      "TW": "總部...請求回覆",
+      "US": "Headquarters: ...Requesting a response",
+      "JP": "本部... 返信を求める",
+      "KR": "본부 ... 응답 요청"
+    }
   },
   "总部...鉴于目前情况，我部现将你们的行动代号更改为“GooseStep”，你们的任务不变...": {
     "Translation": "Headquarters: ...Given the current situation, your operation codename is now 'GooseStep,' your mission remains unchanged...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部...鉴于目前情况，我部现将你们的行动代号更改为“GooseStep”，你们的任务不变...",
+      "TW": "總部...鑑於目前情況，我部現將你們的行動代號更改為“GooseStep”，你們的任務不變...",
+      "US": "Headquarters: ...Given the current situation, your operation codename is now 'GooseStep,' your mission remains unchanged...",
+      "JP": "本部...現在の状況を考慮して、我が部門は現在、あなたの行動コードを「GooseStep」に変更し、あなたの任務は変わらない。",
+      "KR": "본부 ... 현재 상황을 감안할 때, 저희 사무실은 현재 여러분의 행동 코드를 “GooseStep”로 바꾸고 있으며, 여러분의 임무는 변하지 않습니다."
+    }
   },
   "总部GooseStep小队，我很遗憾通知你们，我部暂时与你们的增援Federation小队失联...": {
     "Translation": "Headquarters: GooseStep squad, I regret to inform you that we have temporarily lost contact with your reinforcements, the Federation squad...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部GooseStep小队，我很遗憾通知你们，我部暂时与你们的增援Federation小队失联...",
+      "TW": "總部GooseStep小隊，我很遺憾通知你們，我部暫時與你們的增援Federation小隊失聯...",
+      "US": "Headquarters: GooseStep squad, I regret to inform you that we have temporarily lost contact with your reinforcements, the Federation squad...",
+      "JP": "GooseStepの本部の小隊に、私たちの部門が一時的にあなたの連邦補助小隊との関係を失ったことをご報告申し訳ありません。",
+      "KR": "GooseStep 본부 팀, 저는 부서가 일시적으로 여러분의 연방 지원 팀과 연결되지 않았다는 것을 여러분에게 알리는 것을 후회합니다."
+    }
   },
   "总部你们需要获取一层实验室的实验样本，另据可靠消息，二层的办公区有着一块存储机密信息的U盘...": {
     "Translation": "Headquarters: You need to retrieve experimental samples from the first-floor laboratory. Additionally, reliable sources indicate a USB drive containing classified information is in the second-floor office area...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部你们需要获取一层实验室的实验样本，另据可靠消息，二层的办公区有着一块存储机密信息的U盘...",
+      "TW": "總部你們需要獲取一層實驗室的實驗樣本，另據可靠訊息，二層的辦公區有著一塊儲存機密資訊的隨身碟...",
+      "US": "Headquarters: You need to retrieve experimental samples from the first-floor laboratory. Additionally, reliable sources indicate a USB drive containing classified information is in the second-floor office area...",
+      "JP": "本部では、一層の実験室の実験サンプルを取得する必要がありますが、信頼性の高い情報によると、二層のオフィスエリアには、機密情報を保存するUディスクがあります。",
+      "KR": "본부에서 당신은 실험실의 한 층의 실험 샘플을 얻을 필요가, 다른 신뢰할 수있는 소식에 따르면, 두 층의 사무실 영역은 비밀 정보를 저장하는 U 디스크가 있습니다."
+    }
   },
   "总部发生了什么？": {
     "Translation": "Headquarters: What happened?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部发生了什么？",
+      "TW": "總部發生了什麼？",
+      "US": "Headquarters: What happened?",
+      "JP": "本部で何が起きているのか。",
+      "KR": "본부에서 무슨 일이 일어났습니까?"
+    }
   },
   "总部各单位注意，哈夫克武装直升机正在往你们的方位靠拢，立刻做好战斗准备": {
     "Translation": "Headquarters: Attention all units, the Havoc armed helicopter is approaching your location, prepare for combat immediately",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部各单位注意，哈夫克武装直升机正在往你们的方位靠拢，立刻做好战斗准备",
+      "TW": "總部各單位注意，哈夫克武裝直升機正在往你們的方位靠攏，立刻做好戰鬥準備",
+      "US": "Headquarters: Attention all units, the Havoc armed helicopter is approaching your location, prepare for combat immediately",
+      "JP": "本部各部隊は、ハフクの武装ヘリコプターがあなた方の方向に近づいており、直ちに戦闘の準備ができていることに注意を払う。",
+      "KR": "본부의 모든 단위는 하프크 무장 헬리콥터가 여러분의 방향에 가까이 다가오고 있으며, 즉시 전투 준비를 하고 있습니다."
+    }
   },
   "总部士兵们，干得好，我以为要再也见不到你们了呢，接下来我复述本次行动目标...": {
     "Translation": "Headquarters: Soldiers, well done, I thought I would never see you again. Now, let me reiterate the objectives of this operation...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部士兵们，干得好，我以为要再也见不到你们了呢，接下来我复述本次行动目标...",
+      "TW": "總部士兵們，幹得好，我以為要再也見不到你們了呢，接下來我複述本次行動目標...",
+      "US": "Headquarters: Soldiers, well done, I thought I would never see you again. Now, let me reiterate the objectives of this operation...",
+      "JP": "ベースの兵士たちよ、うまく行って、私はもう二度とあなたがたを見るつもりはないと思うが、次に私はこの作戦の目標を再検討するつもりだ。",
+      "KR": "본부 군인 여러분, 잘해요, 나는 여러분을 다시는 볼 수 없을 것이라고 생각했고, 다음에 이 작전의 목표를 다시 이야기 할 것입니다."
+    }
   },
   "总部如果你们没有其他方法撤离，就按原定计划去指定地点等待Federation小队接应": {
     "Translation": "Headquarters: If you have no other means of evacuation, proceed to the designated location as planned and wait for the Federation squad to pick you up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部如果你们没有其他方法撤离，就按原定计划去指定地点等待Federation小队接应",
+      "TW": "總部如果你們沒有其他方法撤離，就按原定計劃去指定地點等待Federation小隊接應",
+      "US": "Headquarters: If you have no other means of evacuation, proceed to the designated location as planned and wait for the Federation squad to pick you up",
+      "JP": "もしあなたが他の方法がないなら、元の計画に従って指定された場所に連邦小隊の受付を待つ。",
+      "KR": "본부에서 탈퇴할 수 있는 다른 방법이 없다면, 원래 계획대로 지정된 위치로 가서 연방의 훈련을 기다리십시오."
+    }
   },
   "总部干的很好...GooseStep小队呢？": {
     "Translation": "Headquarters: Well done... What about the GooseStep squad?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部干的很好...GooseStep小队呢？",
+      "TW": "總部乾的很好...GooseStep小隊呢？",
+      "US": "Headquarters: Well done... What about the GooseStep squad?",
+      "JP": "本部はうまくやっている...GooseStepチームはどうですか?",
+      "KR": "본부는 잘 작동합니다...GooseStep 팀은 어떻습니까?"
+    }
   },
   "总部我部批准你们使用其他计划撤离，如果我部与Federation小队取得联系，将会第一时间通知他们有关事宜": {
     "Translation": "Headquarters: You are authorized to use alternative evacuation plans. If we re-establish contact with the Federation squad, they will be informed immediately",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部我部批准你们使用其他计划撤离，如果我部与Federation小队取得联系，将会第一时间通知他们有关事宜",
+      "TW": "總部我部批准你們使用其他計劃撤離，如果我部與Federation小隊取得聯絡，將會第一時間通知他們有關事宜",
+      "US": "Headquarters: You are authorized to use alternative evacuation plans. If we re-establish contact with the Federation squad, they will be informed immediately",
+      "JP": "私の本部は、あなたが他の撤退計画を使用することを承認し、私の部門は、連邦部隊に連絡する場合、最初に彼らにその事項を通知します。",
+      "KR": "본부는 다른 탈퇴 계획을 사용하여 귀하를 승인하고, 본부가 연방군에 연락하면, 당사는 이 문제에 대해 최초로 통보할 것입니다."
+    }
   },
   "总部据情报，地下设施中拥有一份弥足珍贵的文件，找到它": {
     "Translation": "Headquarters: Intelligence indicates that the underground facility contains a highly valuable document. Find it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部据情报，地下设施中拥有一份弥足珍贵的文件，找到它",
+      "TW": "總部據情報，地下設施中擁有一份彌足珍貴的檔案，找到它",
+      "US": "Headquarters: Intelligence indicates that the underground facility contains a highly valuable document. Find it",
+      "JP": "情報筋によると、地下施設には貴重な文書が埋め込まれ、見つかりました。",
+      "KR": "본부 정보에 따르면 지하 시설에 가치있는 문서를 보유하고 있으며, 그것을 찾을 수 있습니다."
+    }
   },
   "总部收集一切在哈夫克设施内有关NPST协议的情报，然后活着带回总部...去其他有收音电台的地方再联系我": {
     "Translation": "Headquarters: Collect all intelligence related to the NPST protocol within the Havoc facility and bring it back alive to headquarters... Contact me from another location with a radio receiver",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部收集一切在哈夫克设施内有关NPST协议的情报，然后活着带回总部...去其他有收音电台的地方再联系我",
+      "TW": "總部收集一切在哈夫克設施內有關NPST協議的情報，然後活著帶回總部...去其他有收音電臺的地方再聯絡我",
+      "US": "Headquarters: Collect all intelligence related to the NPST protocol within the Havoc facility and bring it back alive to headquarters... Contact me from another location with a radio receiver",
+      "JP": "本部はハフクの施設内でNPSTプロトコルに関するすべての情報を収集し、その後、本部に連れて行き、その他のラジオステーションの場所に連れて行き、私に連絡する。",
+      "KR": "본부는 하프크 시설 내에서 NPST 프로토콜에 관한 모든 정보를 수집 한 다음 살아있는 본부로 가서 ... 라디오 방송국이있는 다른 장소로 나에게 연락하십시오."
+    }
   },
   "总部救援你们的Federation小队已经在路上了...按计划去指定位置和他们碰头": {
     "Translation": "Headquarters: The Federation squad sent to rescue you is already on its way... Proceed to the designated location as planned to rendezvous with them",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部救援你们的Federation小队已经在路上了...按计划去指定位置和他们碰头",
+      "TW": "總部救援你們的Federation小隊已經在路上了...按計劃去指定位置和他們碰頭",
+      "US": "Headquarters: The Federation squad sent to rescue you is already on its way... Proceed to the designated location as planned to rendezvous with them",
+      "JP": "あなたの連邦救助部隊はすでに途中で...計画通り、彼らと対戦する場所を指定する。",
+      "KR": "본부는 여러분의 연방 구조 팀이 도로에 있습니다 ... 계획대로 위치를 지정하고 그들과 만날 수 있습니다."
+    }
   },
   "总部祝武运昌隆": {
     "Translation": "Headquarters: Wishing you great success in battle",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部祝武运昌隆",
+      "TW": "總部祝武運昌隆",
+      "US": "Headquarters: Wishing you great success in battle",
+      "JP": "首都 祝福 武運チャロン",
+      "KR": "본부는 샤오미 샤오미 샤오미를 축하합니다."
+    }
   },
   "他们要从后面涌出来了！": {
     "Translation": "They're going to swarm us from the rear!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他们要从后面涌出来了！",
+      "TW": "他們要從後面湧出來了！",
+      "US": "They're going to swarm us from the rear!",
+      "JP": "後ろから出てくる!",
+      "KR": "그들은 뒤에서 나올 것입니다!"
+    }
   },
   "他妈的，这架直升机好像出现了什么损坏": {
     "Translation": "Damn it, this helicopter seems to have some damage",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他妈的，这架直升机好像出现了什么损坏",
+      "TW": "他媽的，這架直升機好像出現了什麼損壞",
+      "US": "Damn it, this helicopter seems to have some damage",
+      "JP": "ヘリコプターが壊れてしまったようだ。",
+      "KR": "이 헬리콥터가 무슨 상처를 입은 것처럼 보인다."
+    }
   },
   "前面的门被堵住了...仔细听，我们脚下有水流声": {
     "Translation": "The door ahead is blocked... Listen carefully, there's the sound of water flowing under us",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前面的门被堵住了...仔细听，我们脚下有水流声",
+      "TW": "前面的門被堵住了...仔細聽，我們腳下有水流聲",
+      "US": "The door ahead is blocked... Listen carefully, there's the sound of water flowing under us",
+      "JP": "前方のドアが閉まっている...注意深く聞いて、私たちの足の下に水の流れがある。",
+      "KR": "앞 문이 닫혀 있었고, 우리 발 아래에 물이 흐르는 소리가 들렸다."
+    }
   },
   "后面是一片火场，我们已经无路可退了...": {
     "Translation": "The rear is a fiery hellscape, there's nowhere left for us to retreat...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "后面是一片火场，我们已经无路可退了...",
+      "TW": "後面是一片火場，我們已經無路可退了...",
+      "US": "The rear is a fiery hellscape, there's nowhere left for us to retreat...",
+      "JP": "後ろには火場があり、もう戻る道がない・・・。",
+      "KR": "그 뒤에는 불밭이 있었고, 우리는 더 이상 뒤로 돌아갈 길이 없었습니다."
+    }
   },
   "守住这个控制室，直到我们修改前台权限": {
     "Translation": "Hold this control room until we can modify the front desk permissions",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这个控制室，直到我们修改前台权限",
+      "TW": "守住這個控制室，直到我們修改前臺許可權",
+      "US": "Hold this control room until we can modify the front desk permissions",
+      "JP": "このコントロールルームを保存して、前面の権限を変更するまで。",
+      "KR": "이 컨트롤 룸을 유지하십시오 우리가 전선 권한을 변경할 때까지"
+    }
   },
   "当前结局：未断脊梁": {
     "Translation": "Current ending: Unbroken Backbone",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前结局：未断脊梁",
+      "TW": "當前結局：未斷脊樑",
+      "US": "Current ending: Unbroken Backbone",
+      "JP": "現在の結末:無断の脊柱",
+      "KR": "현재 종료 : 끊지 않은 척추"
+    }
   },
   "当前结局：长夜未尽，勿颂黎明": {
     "Translation": "Current ending: The Long Night is Not Over, Do Not Praise the Dawn",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前结局：长夜未尽，勿颂黎明",
+      "TW": "當前結局：長夜未盡，勿頌黎明",
+      "US": "Current ending: The Long Night is Not Over, Do Not Praise the Dawn",
+      "JP": "夜は終わらない、夜は終わらない、夜は終わらない。",
+      "KR": "오늘의 끝 : 긴 밤은 끝나지 않고, 새벽을 축하하지 마십시오."
+    }
   },
   "当心！直升机要往上面的平台攻击了": {
     "Translation": "Watch out! The helicopter is attacking the upper platform",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当心！直升机要往上面的平台攻击了",
+      "TW": "當心！直升機要往上面的平臺攻擊了",
+      "US": "Watch out! The helicopter is attacking the upper platform",
+      "JP": "ヘリコプターは上のプラットフォームに攻撃する。",
+      "KR": "헬리콥터는 위의 플랫폼으로 공격해야합니다."
+    }
   },
   "当心！直升机要往下面攻击了": {
     "Translation": "Watch out! The helicopter is attacking the lower area",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当心！直升机要往下面攻击了",
+      "TW": "當心！直升機要往下面攻擊了",
+      "US": "Watch out! The helicopter is attacking the lower area",
+      "JP": "ヘリコプターは下に攻撃する。",
+      "KR": "헬리콥터는 아래로 공격해야합니다."
+    }
   },
   "我出现幻觉了吗...身后的火焰竟然正在消散？": {
     "Translation": "Am I hallucinating? The flames behind us seem to be dissipating",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我出现幻觉了吗...身后的火焰竟然正在消散？",
+      "TW": "我出現幻覺了嗎...身後的火焰竟然正在消散？",
+      "US": "Am I hallucinating? The flames behind us seem to be dissipating",
+      "JP": "幻想が浮かび上がった...その後ろの火が消えていくのか?",
+      "KR": "내 뒤에 불이 쏟아지고 있는 것에 대한 환상이 나타났습니까?"
+    }
   },
   "我有一个点子...": {
     "Translation": "I've got an idea...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我有一个点子...",
+      "TW": "我有一個點子...",
+      "US": "I've got an idea...",
+      "JP": "点がある・・・",
+      "KR": "나는 한 점을 가지고있다 ..."
+    }
   },
   "报告，有不知名生物在攻击我们...": {
     "Translation": "Report, unknown creatures are attacking us...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "报告，有不知名生物在攻击我们...",
+      "TW": "報告，有不知名生物在攻擊我們...",
+      "US": "Report, unknown creatures are attacking us...",
+      "JP": "未知の生物が私たちを攻撃していると報告されています。",
+      "KR": "알려지지 않은 생물들이 우리를 공격하고 있다는 보고서가 있습니다."
+    }
   },
   "是Federation小队...我们得救了吗？": {
     "Translation": "It's the Federation squad... Are we saved?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是Federation小队...我们得救了吗？",
+      "TW": "是Federation小隊...我們得救了嗎？",
+      "US": "It's the Federation squad... Are we saved?",
+      "JP": "連邦小隊...救われたのか?",
+      "KR": "연방의 작은 팀...우리는 구원받았습니까?"
+    }
   },
   "等会？...他妈的，左边办公室里好像有什么动静...": {
     "Translation": "Wait... Damn it, there seems to be some commotion in the left office...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等会？...他妈的，左边办公室里好像有什么动静...",
+      "TW": "等會？...他媽的，左邊辦公室裡好像有什麼動靜...",
+      "US": "Wait... Damn it, there seems to be some commotion in the left office...",
+      "JP": "左側のオフィスに何か動きがあるかのように...",
+      "KR": "왼쪽 사무실에서 뭔가 움직이는 것처럼 보인다..."
+    }
   },
   "给我们的工兵一点时间修好这个大家伙...": {
     "Translation": "Give our engineer some time to fix this big guy...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我们的工兵一点时间修好这个大家伙...",
+      "TW": "給我們的工兵一點時間修好這個大傢伙...",
+      "US": "Give our engineer some time to fix this big guy...",
+      "JP": "労働者たちに、この人たちを修理する時間を与えてください。",
+      "KR": "우리 노동자들에게 이 사람을 정리할 시간을 주어라."
+    }
   },
   "给炸药一点时间预热": {
     "Translation": "Give the explosives some time to warm up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给炸药一点时间预热",
+      "TW": "給炸藥一點時間預熱",
+      "US": "Give the explosives some time to warm up",
+      "JP": "爆発剤を少し温める。",
+      "KR": "폭발물에 약간의 시간을 뜨겁게 하십시오."
+    }
   },
   "让终章奏响...": {
     "Translation": "Let the finale begin...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让终章奏响...",
+      "TW": "讓終章奏響...",
+      "US": "Let the finale begin...",
+      "JP": "最後の章を鳴らす...",
+      "KR": "마지막 곡을 연주하라..."
+    }
   },
   "这个平台上有一把固定机枪，他看上去似乎还能运转": {
     "Translation": "There's a mounted machine gun on this platform, it seems like it can still operate",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个平台上有一把固定机枪，他看上去似乎还能运转",
+      "TW": "這個平臺上有一把固定機槍，他看上去似乎還能運轉",
+      "US": "There's a mounted machine gun on this platform, it seems like it can still operate",
+      "JP": "このプラットフォームには固定機銃があり、彼はまだ機能しているように見える。",
+      "KR": "이 플랫폼에 고정 기관총이 있었는데, 아직도 작동할 수 있는 것처럼 보인다."
+    }
   },
   "这个电梯似乎坏了...不过我们可以撬开这个下水道口，这能让我们上到办公区": {
     "Translation": "This elevator seems broken... But we can pry open this sewer cover to get to the office area",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个电梯似乎坏了...不过我们可以撬开这个下水道口，这能让我们上到办公区",
+      "TW": "這個電梯似乎壞了...不過我們可以撬開這個下水道口，這能讓我們上到辦公區",
+      "US": "This elevator seems broken... But we can pry open this sewer cover to get to the office area",
+      "JP": "このエレベーターは壊れてしまったようだが、この下水道の門を開けることができるので、オフィスエリアに到着させることができる。",
+      "KR": "이 엘리베이터는 망가진 것처럼 보이지만, 우리는 이 물 밑의 문을 열 수 있고, 이 문은 우리를 사무실에 올릴 수 있습니다."
+    }
   },
   "这是什么...一张钥匙卡？先留着吧，它可能会有用": {
     "Translation": "What's this... A key card? Let's keep it, it might come in handy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是什么...一张钥匙卡？先留着吧，它可能会有用",
+      "TW": "這是什麼...一張鑰匙卡？先留著吧，它可能會有用",
+      "US": "What's this... A key card? Let's keep it, it might come in handy",
+      "JP": "それは何ですか...キーカード? まず残して、それは役に立つかもしれません。",
+      "KR": "이것은 무엇입니까... 키 카드? 먼저 남겨두고, 그것은 도움이 될 수 있습니다."
+    }
   },
   "遵命...": {
     "Translation": "Understood...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "遵命...",
+      "TW": "遵命...",
+      "US": "Understood...",
+      "JP": "命令...",
+      "KR": "명령을 준수..."
+    }
   },
   "遵命，长官！": {
     "Translation": "Yes, Sir!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "遵命，长官！",
+      "TW": "遵命，長官！",
+      "US": "Yes, Sir!",
+      "JP": "命令に従い、上司!",
+      "KR": "명령을 따르라, 장관"
+    }
   },
   "长官，我们在": {
     "Translation": "Commander, we're here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官，我们在",
+      "TW": "長官，我們在",
+      "US": "Commander, we're here",
+      "JP": "社長、我々は",
+      "KR": "장관님, 저희는"
+    }
   },
   "长官，我们得到了设施停机坪的权限卡，据监控显示，那里有一架直升机": {
     "Translation": "Commander, we've obtained the access card for the facility's helipad. According to surveillance, there's a helicopter there",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "长官，我们得到了设施停机坪的权限卡，据监控显示，那里有一架直升机",
+      "TW": "長官，我們得到了設施停機坪的許可權卡，據監控顯示，那裡有一架直升機",
+      "US": "Commander, we've obtained the access card for the facility's helipad. According to surveillance, there's a helicopter there",
+      "JP": "長官、我々は施設停機場の許可カードを取得し、監視によると、そこにヘリコプターがあったことが示された。",
+      "KR": "장관, 우리는 시설 멈추는 공항에 대한 권한 카드를 받았고, 모니터링에 따르면 헬리콥터가 있었다는 것을 보여줍니다."
+    }
   },
   "麻利点，小伙子们，直升机马上起飞了!": {
     "Translation": "Hurry up, boys, the helicopter is about to take off!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "麻利点，小伙子们，直升机马上起飞了!",
+      "TW": "麻利點，小夥子們，直升機馬上起飛了!",
+      "US": "Hurry up, boys, the helicopter is about to take off!",
+      "JP": "ヘリコプターは、直ちに飛び出した!",
+      "KR": "헬리콥터, 헬리콥터는 곧 출발!"
+    }
   },
   "找到灭火器了": {
     "Translation": "Found the fire extinguisher",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到灭火器了",
+      "TW": "找到滅火器了",
+      "US": "Found the fire extinguisher",
+      "JP": "消防機が見つかりました。",
+      "KR": "불타는 장치를 찾았습니다."
+    }
   },
   "应急保险柜里有我们需要的工具，能帮我们从下水道上去": {
     "Translation": "The emergency safe contains the tools we need to help us climb up from the sewer",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "应急保险柜里有我们需要的工具，能帮我们从下水道上去",
+      "TW": "應急保險櫃裡有我們需要的工具，能幫我們從下水道上去",
+      "US": "The emergency safe contains the tools we need to help us climb up from the sewer",
+      "JP": "緊急保険庫には、私たちが水道から下水道へと向かうために必要な道具があります。",
+      "KR": "응급실에는 우리가 필요로하는 도구가 있으며, 아래로 물로 올라갈 수 있습니다."
+    }
   }
 }

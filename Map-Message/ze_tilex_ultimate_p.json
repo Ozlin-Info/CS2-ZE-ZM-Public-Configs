@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "powered by sakura , possession": {
     "Translation": "powered by sakura , possession",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由萨库拉,拥有",
+      "TW": "由薩庫拉,擁有",
+      "US": "powered by sakura , possession",
+      "JP": "サクルアによって支配され、所有権",
+      "KR": "사쿠라에 의해 지배, 소유"
+    }
   },
   "Basedmap by Xquality": {
     "Translation": "Basedmap by Xquality",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基准图 根据 Xquality",
+      "TW": "基準圖 根據 Xquality",
+      "US": "Basedmap by Xquality",
+      "JP": "ベースマップ Xquality",
+      "KR": "Xquality에 의한 기본지도"
+    }
   },
   "Map Supported by SHUFEN": {
     "Translation": "Map Supported by SHUFEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 SHUFEN 支持的地图",
+      "TW": "由 SHUFEN 支援的地圖",
+      "US": "Map Supported by SHUFEN",
+      "JP": "SHUFENによるサポートの地図",
+      "KR": "SHUFEN에 의해 지원되는 지도"
+    }
   },
   "Map Arranged by Airvulpes": {
     "Translation": "Map Arranged by Airvulpes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 Airvulpes 编辑",
+      "TW": "地圖 由 Airvulpes 編輯",
+      "US": "Map Arranged by Airvulpes",
+      "JP": "Airvulpes によって編集された地図",
+      "KR": "Airvulpes에 의해 구성된 지도"
+    }
   },
   " Difficulty : Easy ": {
     "Translation": " Difficulty : Easy ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难度:轻松",
+      "TW": "難度:輕鬆",
+      "US": "Difficulty : Easy",
+      "JP": "難易度:簡単",
+      "KR": "단점 : 쉬운"
+    }
   },
   "Elevator leaving in 3 seconds!": {
     "Translation": "Elevator leaving in 3 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Elevator leaving in 3 seconds!",
+      "JP": "エレベーターは3秒で出る!",
+      "KR": "엘리베이터는 3초 만에 떠난다!"
+    }
   },
   "Mini train leaving in 5 seconds!": {
     "Translation": "Mini train leaving in 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小列车在5秒内出发!",
+      "TW": "小列車在5秒內出發!",
+      "US": "Mini train leaving in 5 seconds!",
+      "JP": "ミニ列車が5秒で出発!",
+      "KR": "5초만에 미니 열차를 떠나다!"
+    }
   },
   "Tracks crashed ahead.": {
     "Translation": "Tracks crashed ahead.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线在前面崩溃。",
+      "TW": "路線在前面崩潰。",
+      "US": "Tracks crashed ahead.",
+      "JP": "トラックが前進。",
+      "KR": "트랙이 앞으로 붕괴됐다."
+    }
   },
   "remaining 5 seconds!": {
     "Translation": "remaining 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩下5秒!",
+      "TW": "剩下5秒!",
+      "US": "remaining 5 seconds!",
+      "JP": "残り5秒!",
+      "KR": "남은 5초!"
+    }
   },
   "Door opening in 5 seconds!": {
     "Translation": "Door opening in 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "Tram leaving in 10 seconds!": {
     "Translation": "Tram leaving in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在10秒内出发!",
+      "TW": "火車在10秒內出發!",
+      "US": "Tram leaving in 10 seconds!",
+      "JP": "電車は10秒で出る!",
+      "KR": "10초 안에 트램을 떠나보세요!"
+    }
   },
   "Train leaving in 30 seconds!": {
     "Translation": "Train leaving in 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在30秒内出发!",
+      "TW": "火車在30秒內出發!",
+      "US": "Train leaving in 30 seconds!",
+      "JP": "30秒で列車を離れる!",
+      "KR": "30초 안에 열차를 떠나보세요!"
+    }
   },
   "Security doors closing in 10!": {
     "Translation": "Security doors closing in 10!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全门在10点关闭!",
+      "TW": "安全門在10點關閉!",
+      "US": "Security doors closing in 10!",
+      "JP": "セキュリティドアは10で閉鎖!",
+      "KR": "안전 문은 10에서 닫습니다!"
+    }
   },
   "Train leaving in 20 seconds!": {
     "Translation": "Train leaving in 20 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在20秒内出发!",
+      "TW": "火車在20秒內出發!",
+      "US": "Train leaving in 20 seconds!",
+      "JP": "20秒で列車を離れる!",
+      "KR": "20초 안에 열차를 떠나보세요!"
+    }
   },
   "Train leaving in 10 seconds!": {
     "Translation": "Train leaving in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在10秒内出发!",
+      "TW": "火車在10秒內出發!",
+      "US": "Train leaving in 10 seconds!",
+      "JP": "10秒で列車を離れる!",
+      "KR": "열차는 10초 안에 떠나고 있다!"
+    }
   },
   "Train is leaving!": {
     "Translation": "Train is leaving!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车离开了!",
+      "TW": "火車離開了!",
+      "US": "Train is leaving!",
+      "JP": "電車は出る!",
+      "KR": "기차가 떠나고 있습니다!"
+    }
   },
   "Incoming nuke!!!": {
     "Translation": "Incoming nuke!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将到来的诺基亚!!!",
+      "TW": "即將到來的諾基亞!!!",
+      "US": "Incoming nuke!!!",
+      "JP": "来るノキ!!!",
+      "KR": "니키가 오고 싶어요!!"
+    }
   },
   "Based-map by Xquality": {
     "Translation": "Based-map by Xquality",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基于Xquality的地图",
+      "TW": "基於Xquality的地圖",
+      "US": "Based-map by Xquality",
+      "JP": "XQualityによる基盤マップ",
+      "KR": "Xquality에 의한 기본 지도"
+    }
   }
 }

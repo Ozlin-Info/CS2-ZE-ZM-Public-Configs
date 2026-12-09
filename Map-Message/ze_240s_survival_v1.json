@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "This has been overrun by zombies! Nuclear strike is in 4 minutes!": {
     "Translation": "This has been overrun by zombies! Nuclear strike is in 4 minutes!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是被僵尸击败的!核罢工在4分钟内!",
+      "TW": "這是被殭屍擊敗的!核罷工在4分鐘內!",
+      "US": "This has been overrun by zombies! Nuclear strike is in 4 minutes!",
+      "JP": "",
+      "KR": "이건 좀비들에 의해 극복되었습니다!핵 공격은 4 분 안에있다!"
+    }
   },
   "Head over to one of the safe spots to escape from the nuclear blast!": {
     "Translation": "Head over to one of the safe spots to escape from the nuclear blast!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走向一个安全的地方逃离核爆炸!",
+      "TW": "走向一個安全的地方逃離核爆炸!",
+      "US": "Head over to one of the safe spots to escape from the nuclear blast!",
+      "JP": "",
+      "KR": "핵 폭발에서 탈출하기위한 안전한 장소 중 하나로 이동하십시오!"
+    }
   },
   "Do whatever it takes to survive at all cost": {
     "Translation": "Do whatever it takes to survive at all cost",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "做任何需要的,以便以任何代价生存",
+      "TW": "做任何需要的,以便以任何代價生存",
+      "US": "Do whatever it takes to survive at all cost",
+      "JP": "あらゆる代償で生き残るために必要なことをする。",
+      "KR": "모든 비용으로 살아남기 위해 필요한 일을 하라."
+    }
   },
   "WARNING! PINK BOXES ARE LANDMINES! YOU HAVE BEEN WARNED!": {
     "Translation": "WARNING! PINK BOXES ARE LANDMINES! YOU HAVE BEEN WARNED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!粉红盒子是农民!你已经警告了!",
+      "TW": "警告!粉紅盒子是農民!你已經警告了!",
+      "US": "WARNING! PINK BOXES ARE LANDMINES! YOU HAVE BEEN WARNED!",
+      "JP": "ピンクボックスは野生の! あなたは警告されました!",
+      "KR": "핑크 박스는 땅에 있는 사람들입니다!당신은 경고를 받았습니다!"
+    }
   },
   "30 seconds left!": {
     "Translation": "30 seconds left!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   "10 seconds left!": {
     "Translation": "10 seconds left!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "3...": {
     "Translation": "3...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3...",
+      "TW": "3...",
+      "US": "3...",
+      "JP": "3...",
+      "KR": "3..."
+    }
   },
   "2...": {
     "Translation": "2...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2...",
+      "TW": "2...",
+      "US": "2...",
+      "JP": "2...",
+      "KR": "2..."
+    }
   },
   "1...": {
     "Translation": "1...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1...",
+      "TW": "1...",
+      "US": "1...",
+      "JP": "1...",
+      "KR": "1..."
+    }
   }
 }

@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Stage 1 ": {
     "Translation": " Stage 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " ze_Tyranny2 ": {
     "Translation": " ze_Tyranny2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_Tyranny2",
+      "TW": "ze_Tyranny2",
+      "US": "ze_Tyranny2",
+      "JP": "ze_Tyranny2",
+      "KR": "ze_Tyranny2"
+    }
   },
   " Map by Moray and nano ": {
     "Translation": " Map by Moray and nano ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Moray and nano",
+      "TW": "地圖作者：Moray and nano",
+      "US": "Map by Moray and nano",
+      "JP": "マップ制作：Moray and nano",
+      "KR": "맵 제작: Moray and nano"
+    }
   },
   " Updates by HOBGOBLIN and djinnz ": {
     "Translation": " Updates by HOBGOBLIN and djinnz ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由HOBGOBLIN和DJINZ更新",
+      "TW": "由HOBGOBLIN和DJINZ更新",
+      "US": "Updates by HOBGOBLIN and djinnz",
+      "JP": "HOBGOBLIN と Djinnz の更新",
+      "KR": "HOBGOBLIN 및 djinnz의 업데이트"
+    }
   },
   " Ported from CSS v2 version by Tenshi. ": {
     "Translation": " Ported from CSS v2 version by Tenshi. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 Tenshi 引入的 CSS v2 版本。",
+      "TW": "由 Tenshi 引入的 CSS v2 版本。",
+      "US": "Ported from CSS v2 version by Tenshi.",
+      "JP": "CSS v2 バージョンから Tenshi によって輸入されました。",
+      "KR": "Tenshi의 CSS v2 버전에서 가져온."
+    }
   },
   " CS2 Ported Thanks: 礼绮罗Reikira, Enc0d2r, 肖肖肖娜薇恩, 秋言不会跳刀 ": {
     "Translation": " CS2 Ported Thanks: 礼绮罗Reikira, Enc0d2r, 肖肖肖娜薇恩, 秋言不会跳刀 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 Ported Thanks: 礼绮罗Reikira, Enc0d2r, 肖肖肖娜薇恩, 秋言不会跳刀",
+      "TW": "CS2 Ported Thanks: 禮綺羅Reikira, Enc0d2r, 肖肖肖娜薇恩, 秋言不會跳刀",
+      "US": "CS2 Ported Thanks: Reikira, Enc0d2r, Shao Shao Shao Wein, Auction will not jump",
+      "JP": "CS2 Ported Thanks: シュトロ レイキラ, Enc0d2r, ショーショーナ・ヴィーン, 秋言 は 刀を跳ねない",
+      "KR": ""
+    }
   }
 }

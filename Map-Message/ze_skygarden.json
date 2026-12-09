@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " The plague from ancient times broke out ": {
     "Translation": " The plague from ancient times broke out ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "古代的疫情爆发",
+      "TW": "古代的疫情爆發",
+      "US": "The plague from ancient times broke out",
+      "JP": "古代の疫病が崩壊した。",
+      "KR": "고대의 전염병이 끊어졌다."
+    }
   },
   " Infected undead can only be purified by sky tree ": {
     "Translation": " Infected undead can only be purified by sky tree ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "受感染的无水只能用天树清洁。",
+      "TW": "受感染的無水只能用天樹清潔。",
+      "US": "Infected undead can only be purified by sky tree",
+      "JP": "汚染されたウナダは、天の木によってのみ浄化することができます。",
+      "KR": "감염된 불멸은 하늘 나무에 의해만 정화될 수 있다."
+    }
   },
   " However, the sacred tree needs energy to release purification magic ": {
     "Translation": " However, the sacred tree needs energy to release purification magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "然而,圣树需要能量来释放清洁的魔法。",
+      "TW": "然而,聖樹需要能量來釋放清潔的魔法。",
+      "US": "However, the sacred tree needs energy to release purification magic",
+      "JP": "しかし、神聖な木は、浄化の魔法を解放するためにエネルギーを必要とします。",
+      "KR": "그러나 성스러운 나무는 정화 마법을 풀기 위해 에너지를 필요로합니다."
+    }
   },
   " We need to go to the temple to get the core of energy ": {
     "Translation": " We need to go to the temple to get the core of energy ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须去寺庙,以获得能量的核心。",
+      "TW": "我們必須去寺廟,以獲得能量的核心。",
+      "US": "We need to go to the temple to get the core of energy",
+      "JP": "神殿に行って、エネルギーの核心を手に入れる必要がある。",
+      "KR": "우리는 에너지의 핵심을 얻기 위해 성전으로 가야합니다."
+    }
   },
   " Hold 30 second to clear the rock": {
     "Translation": " Hold 30 second to clear the rock",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持30秒,清理岩石",
+      "TW": "保持30秒,清理岩石",
+      "US": "Hold 30 second to clear the rock",
+      "JP": "岩を清めるために30秒間続ける。",
+      "KR": "바위를 닦기 위해 30초를 두십시오."
+    }
   },
   " Hold 30 second to destroy the fence": {
     "Translation": " Hold 30 second to destroy the fence",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持30秒,破坏洞穴",
+      "TW": "保持30秒,破壞洞穴",
+      "US": "Hold 30 second to destroy the fence",
+      "JP": "30秒間、穴を破壊する。",
+      "KR": "30 초 동안 벽돌을 파괴하십시오."
+    }
   },
   " A player has picked up fire magic ": {
     "Translation": " A player has picked up fire magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起火魔法",
+      "TW": "玩家拿起火魔法",
+      "US": "A player has picked up fire magic",
+      "JP": "プレイヤーが火の魔法を手に入れた。",
+      "KR": "플레이어가 화재 마법을 잡았습니다."
+    }
   },
   " An undead learned wind magic ": {
     "Translation": " An undead learned wind magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "未知的风魔法",
+      "TW": "未知的風魔法",
+      "US": "An undead learned wind magic",
+      "JP": "風の魔法を学んだ不思議な",
+      "KR": "바람의 마법을 배운 무지한"
+    }
   },
   " The wind is rising ": {
     "Translation": " The wind is rising ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "风正在上升",
+      "TW": "風正在上升",
+      "US": "The wind is rising",
+      "JP": "風が上がる",
+      "KR": "바람이 올라가고 있다"
+    }
   },
   " A player has picked up earth magic ": {
     "Translation": " A player has picked up earth magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起地球魔法",
+      "TW": "玩家拿起地球魔法",
+      "US": "A player has picked up earth magic",
+      "JP": "プレイヤーが地球の魔法を取り上げた。",
+      "KR": "플레이어가 지구 마법을 잡았습니다."
+    }
   }
 }

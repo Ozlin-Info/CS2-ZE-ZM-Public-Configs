@@ -1,114 +1,275 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "door 1 open 20s": {
     "Translation": "door 1 open 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "door 1 open 20s",
+      "JP": "ドア 1 オープン 20",
+      "KR": "문 1 오픈 20s"
+    }
   },
   "door 1 open 10s": {
     "Translation": "door 1 open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 1 开放 10s",
+      "TW": "門 1 開放 10s",
+      "US": "door 1 open 10s",
+      "JP": "ドア 1 オープン 10",
+      "KR": "문 1 개방 10s"
+    }
   },
   "door 2 open 15s": {
     "Translation": "door 2 open 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2 开放 15s",
+      "TW": "門2 開放 15s",
+      "US": "door 2 open 15s",
+      "JP": "ドア2 オープン 15s",
+      "KR": "문 2 개방 15s"
+    }
   },
   "zteleport 10s": {
     "Translation": "zteleport 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Zteleport 10s 播放",
+      "TW": "Zteleport 10s 播放",
+      "US": "zteleport 10s",
+      "JP": "",
+      "KR": "텔레포트 10S"
+    }
   },
   "door 2 open 10s": {
     "Translation": "door 2 open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 2 开放 10s",
+      "TW": "門 2 開放 10s",
+      "US": "door 2 open 10s",
+      "JP": "ドア2 オープン10",
+      "KR": "문 2 개방 10s"
+    }
   },
   "door 3 open 20s": {
     "Translation": "door 3 open 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 3 开放 20s",
+      "TW": "門 3 開放 20s",
+      "US": "door 3 open 20s",
+      "JP": "",
+      "KR": "문 3 개 열기 20s"
+    }
   },
   "door 3 open 10s": {
     "Translation": "door 3 open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 3 开放 10s",
+      "TW": "門 3 開放 10s",
+      "US": "door 3 open 10s",
+      "JP": "ドア 3 オープン 10",
+      "KR": "문 3 개방 10s"
+    }
   },
   "door 4 open 20s": {
     "Translation": "door 4 open 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 4 开放 20s",
+      "TW": "門 4 開放 20s",
+      "US": "door 4 open 20s",
+      "JP": "",
+      "KR": "문 4 개방 20s"
+    }
   },
   "door 4 open 10s": {
     "Translation": "door 4 open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 4 开放 10s",
+      "TW": "門 4 開放 10s",
+      "US": "door 4 open 10s",
+      "JP": "ドア 4 オープン 10s",
+      "KR": "문 4 개방 10s"
+    }
   },
   "door 5 open 20s": {
     "Translation": "door 5 open 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 5 开放 20s",
+      "TW": "門 5 開放 20s",
+      "US": "door 5 open 20s",
+      "JP": "",
+      "KR": "문 5 오픈 20s"
+    }
   },
   "door 5 open 10s": {
     "Translation": "door 5 open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 5 开放 10s",
+      "TW": "門 5 開放 10s",
+      "US": "door 5 open 10s",
+      "JP": "ドア 5 オープン 10s",
+      "KR": "문 5 오픈 10s"
+    }
   },
   "zteleport 20": {
     "Translation": "zteleport 20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电报20",
+      "TW": "電報20",
+      "US": "zteleport 20",
+      "JP": "テレポート20",
+      "KR": "텔레포트 20"
+    }
   },
   "door 6 open 30s": {
     "Translation": "door 6 open 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 6 开放 30s",
+      "TW": "門 6 開放 30s",
+      "US": "door 6 open 30s",
+      "JP": "ドア 6 オープン 30s",
+      "KR": "문 6 개방 30s"
+    }
   },
   "door 6 open 10s": {
     "Translation": "door 6 open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 6 开放 10s",
+      "TW": "門 6 開放 10s",
+      "US": "door 6 open 10s",
+      "JP": "ドア 6 オープン 10",
+      "KR": "문 6 개방 10s"
+    }
   },
   "door 7 open 60s": {
     "Translation": "door 7 open 60s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "door 7 open 60s",
+      "JP": "オープン ドア 7 60s",
+      "KR": "문 7 개방 60s"
+    }
   },
   "door 7 open 30s": {
     "Translation": "door 7 open 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "7 门 开放 30s",
+      "TW": "7 門 開放 30s",
+      "US": "door 7 open 30s",
+      "JP": "",
+      "KR": "문 7 개방 30s"
+    }
   },
   "door 7 open 10s": {
     "Translation": "door 7 open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门 7 开放 10s",
+      "TW": "門 7 開放 10s",
+      "US": "door 7 open 10s",
+      "JP": "ドア 7 オープン 10",
+      "KR": "문 7 개방 10s"
+    }
   },
   "last door open 30s": {
     "Translation": "last door open 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门 30s",
+      "TW": "最後一扇門 30s",
+      "US": "last door open 30s",
+      "JP": "オープンドア 30",
+      "KR": "마지막 문 열기 30"
+    }
   },
   "last door open 10s": {
     "Translation": "last door open 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门开放10",
+      "TW": "最後一扇門開放10",
+      "US": "last door open 10s",
+      "JP": "最後のドアオープン10",
+      "KR": "마지막 문 열기 10"
+    }
   },
   "last defense 20s": {
     "Translation": "last defense 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20年代防守",
+      "TW": "20年代防守",
+      "US": "last defense 20s",
+      "JP": "最後の防衛20",
+      "KR": "마지막 방어 20"
+    }
   },
   "last defense 10s": {
     "Translation": "last defense 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的防守10",
+      "TW": "最後的防守10",
+      "US": "last defense 10s",
+      "JP": "最後の防衛10",
+      "KR": "마지막 방어 10S"
+    }
   }
 }

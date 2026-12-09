@@ -1,179 +1,444 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_bioshock": {
     "Translation": "ze_bioshock",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_bioshock",
+      "TW": "ze_bioshock",
+      "US": "ze_bioshock",
+      "JP": "ze_bioshock",
+      "KR": "ze_bioshock"
+    }
   },
   "Map by DormantLemon": {
     "Translation": "Map by DormantLemon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：DormantLemon",
+      "TW": "地圖作者：DormantLemon",
+      "US": "Map by DormantLemon",
+      "JP": "マップ制作：DormantLemon",
+      "KR": "맵 제작: DormantLemon"
+    }
   },
   "Introduction": {
     "Translation": "Introduction",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "引入",
+      "TW": "引入",
+      "US": "Introduction",
+      "JP": "導入",
+      "KR": "소개"
+    }
   },
   "Warmup ends in 60 seconds": {
     "Translation": "Warmup ends in 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度在60秒内结束",
+      "TW": "溫度在60秒內結束",
+      "US": "Warmup ends in 60 seconds",
+      "JP": "温暖化は60秒で終わる。",
+      "KR": "뜨거움은 60초 만에 끝납니다."
+    }
   },
   "Current Difficulty: Hard": {
     "Translation": "Current Difficulty: Hard",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前的困难:硬",
+      "TW": "目前的困難:硬",
+      "US": "Current Difficulty: Hard",
+      "JP": "現在の難易度:ハード",
+      "KR": "현재 문제점 : 하드"
+    }
   },
   "TIP #1: Big Daddy is immensely strong. Don't let him get close": {
     "Translation": "TIP #1: Big Daddy is immensely strong. Don't let him get close",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示1:大爸爸是非常强大的,不要让他接近",
+      "TW": "提示1:大爸爸是非常強大的,不要讓他接近",
+      "US": "TIP #1: Big Daddy is immensely strong. Don't let him get close",
+      "JP": "ヒント1:ビッグパパは非常に強く、近づかないでください。",
+      "KR": "팁 #1: 큰 아빠는 엄청나게 강합니다.그를 가까이 두지 마십시오."
+    }
   },
   "TIP #2: Repeated losses will make the map easier. Don't give up!": {
     "Translation": "TIP #2: Repeated losses will make the map easier. Don't give up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示2:重复的损失将使地图更容易,不要放弃!",
+      "TW": "提示2:重複的損失將使地圖更容易,不要放棄!",
+      "US": "TIP #2: Repeated losses will make the map easier. Don't give up!",
+      "JP": "ヒント2:繰り返しの損失は地図を容易にします!諦めないでください!",
+      "KR": "팁 #2: 반복적인 손실은 지도를 더 쉽게 만들 것입니다."
+    }
   },
   "TIP #3: Plasmids are limited use. Keep count!": {
     "Translation": "TIP #3: Plasmids are limited use. Keep count!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示 #3: 塑料是有限的使用! 保持计算!",
+      "TW": "提示 #3: 塑膠是有限的使用! 保持計算!",
+      "US": "TIP #3: Plasmids are limited use. Keep count!",
+      "JP": "ヒント #3:プラズミドは使用制限です! 数え続けてください!",
+      "KR": "팁 #3: 플라즈미드는 사용이 제한되어 있습니다. 계산하십시오!"
+    }
   },
   "TIP #4: Upgrade your Plasmids at Power to the People stations. Upgrades are PERMANENT. Choose carefully!": {
     "Translation": "TIP #4: Upgrade your Plasmids at Power to the People stations. Upgrades are PERMANENT. Choose carefully!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示 #4: 升级您的Plasmids在电力到人民站. 升级是永久性的. 仔细选择!",
+      "TW": "提示 #4: 升級您的Plasmids在電力到人民站. 升級是永久性的. 仔細選擇!",
+      "US": "TIP #4: Upgrade your Plasmids at Power to the People stations. Upgrades are PERMANENT. Choose carefully!",
+      "JP": "ヒント #4: パワーであなたのプラズミドを人々の駅にアップグレードします. アップグレードは永続的です. 慎重に選択してください!",
+      "KR": "팁 #4 : 사람들의 역에 전력에서 플라즈미드를 업그레이드합니다. 업그레이드는 영구적입니다."
+    }
   },
   "TIP #5: Little Sister can harvest corpses to buff her teammates. Search them out!": {
     "Translation": "TIP #5: Little Sister can harvest corpses to buff her teammates. Search them out!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示 #5:小姐姐可以收获尸体,让她的团队同事。",
+      "TW": "提示 #5:小姐姐可以收穫屍體,讓她的團隊同事。",
+      "US": "TIP #5: Little Sister can harvest corpses to buff her teammates. Search them out!",
+      "JP": "ヒント #5: 小さな姉妹は、彼女のチームメイトをバッグするために遺体を収穫することができます! 彼らを探す!",
+      "KR": "팁 #5 : 작은 자매는 그녀의 팀 동료를 괴롭히기 위해 시체를 수확 할 수 있습니다."
+    }
   },
   "TIP #6: Gene Tonics take effect on death. Don't die in vain!": {
     "Translation": "TIP #6: Gene Tonics take effect on death. Don't die in vain!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示6:基因 tonics对死亡产生影响!不要浪费死亡!",
+      "TW": "提示6:基因 tonics對死亡產生影響!不要浪費死亡!",
+      "US": "TIP #6: Gene Tonics take effect on death. Don't die in vain!",
+      "JP": "ヒント6:遺伝子トニックは死に影響を与えます! 無駄に死なないでください!",
+      "KR": "팁 #6 : 유전자 톤은 죽음에 영향을 미치지 마십시오!"
+    }
   },
   "TIP #7: Lost health? Visit a health station to recover it!": {
     "Translation": "TIP #7: Lost health? Visit a health station to recover it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示 #7:失去健康? 访问医疗站恢复它!",
+      "TW": "提示 #7:失去健康? 訪問醫療站恢復它!",
+      "US": "TIP #7: Lost health? Visit a health station to recover it!",
+      "JP": "ヒント #7: 健康を失った? 回復するために医療施設を訪問する!",
+      "KR": "팁 #7 : 잃어버린 건강? 건강 역을 방문하여 회복하십시오!"
+    }
   },
   "Introduction Complete": {
     "Translation": "Introduction Complete",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "介绍完整",
+      "TW": "介紹完整",
+      "US": "Introduction Complete",
+      "JP": "導入 完全",
+      "KR": "소개 완전"
+    }
   },
   "Chapter 1  Welcome to Rapture": {
     "Translation": "Chapter 1  Welcome to Rapture",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 欢迎被绑架",
+      "TW": "第1章 歡迎被綁架",
+      "US": "Chapter 1  Welcome to Rapture",
+      "JP": "第1章 誘拐へようこそ",
+      "KR": "제1장 납치에 오신 것을 환영합니다."
+    }
   },
   "Current Difficulty: Easy": {
     "Translation": "Current Difficulty: Easy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前的困难:易于",
+      "TW": "目前的困難:易於",
+      "US": "Current Difficulty: Easy",
+      "JP": "現在の問題:簡単",
+      "KR": "현재 문제점 : 쉬운"
+    }
   },
   "Wait for Bathysphere arrival  25s": {
     "Translation": "Wait for Bathysphere arrival  25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待Bathysphere到达25s",
+      "TW": "等待Bathysphere到達25s",
+      "US": "Wait for Bathysphere arrival  25s",
+      "JP": "Bathysphereの到着を待つ25s",
+      "KR": "Bathysphere 도착을 기다리십시오 25s"
+    }
   },
   "Bathysphere is docking...": {
     "Translation": "Bathysphere is docking...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Bathysphere 正在探...",
+      "TW": "Bathysphere 正在探...",
+      "US": "Bathysphere is docking...",
+      "JP": "Bathysphere は、",
+      "KR": "Bathysphere는 다가오고 있습니다."
+    }
   },
   "Get in the Bathysphere  12s": {
     "Translation": "Get in the Bathysphere  12s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入Bathysphere 12s",
+      "TW": "進入Bathysphere 12s",
+      "US": "Get in the Bathysphere  12s",
+      "JP": "バティスファーラ12Sへ",
+      "KR": "Bathysphere 12s에 도착하십시오"
+    }
   },
   "Chapter 1 - Welcome to Rapture": {
     "Translation": "Chapter 1 - Welcome to Rapture",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 欢迎被绑架",
+      "TW": "第1章 歡迎被綁架",
+      "US": "Chapter 1 - Welcome to Rapture",
+      "JP": "第1章 誘拐へようこそ",
+      "KR": "제 1 장 - 납치 환영"
+    }
   },
   "Wait for Bathysphere arrival - 25s": {
     "Translation": "Wait for Bathysphere arrival - 25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待到达Bathysphere - 25s",
+      "TW": "等待到達Bathysphere - 25s",
+      "US": "Wait for Bathysphere arrival - 25s",
+      "JP": "Bathysphereの到着を待つ - 25s",
+      "KR": "Bathysphere 도착을 기다리십시오 - 25s"
+    }
   },
   "Get in the Bathysphere - 12s": {
     "Translation": "Get in the Bathysphere - 12s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达Bathysphere - 12s",
+      "TW": "到達Bathysphere - 12s",
+      "US": "Get in the Bathysphere - 12s",
+      "JP": "バティスファーに到着 - 12s",
+      "KR": "Bathysphere에 들어가십시오 - 12s"
+    }
   },
   "Hold the Atrium - 22s": {
     "Translation": "Hold the Atrium - 22s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持阿特里奥 - 22s",
+      "TW": "保持阿特里奧 - 22s",
+      "US": "Hold the Atrium - 22s",
+      "JP": "アトリウムを守る - 22s",
+      "KR": "아트리오를 지키십시오 - 22s"
+    }
   },
   "Plasmid obtained: Sonic Boom": {
     "Translation": "Plasmid obtained: Sonic Boom",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "收藏此帖子: Sonic Boom",
+      "TW": "收藏此帖子: Sonic Boom",
+      "US": "Plasmid obtained: Sonic Boom",
+      "JP": "プラズミド 取得: Sonic Boom",
+      "KR": "플라스미드 획득 : Sonic Boom"
+    }
   },
   "Door is open": {
     "Translation": "Door is open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "Door is open",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   "Hold until secuity door releases - 15s": {
     "Translation": "Hold until secuity door releases - 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持到封闭门释放 - 15s",
+      "TW": "保持到封閉門釋放 - 15s",
+      "US": "Hold until secuity door releases - 15s",
+      "JP": "ドアリリースまで保管する - 15s",
+      "KR": "문을 닫을 때까지 유지 - 15s"
+    }
   },
   "Plasmid upgraded: Sonic Boom 2": {
     "Translation": "Plasmid upgraded: Sonic Boom 2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Sonic Boom 2",
+      "TW": "此分類上一篇: Sonic Boom 2",
+      "US": "Plasmid upgraded: Sonic Boom 2",
+      "JP": "プラズミドアップグレード:Sonic Boom 2",
+      "KR": "플라즈미드 업그레이드: Sonic Boom 2"
+    }
   },
   "Plasmid obtained: Insect Swarm": {
     "Translation": "Plasmid obtained: Insect Swarm",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "获取的塑料:昆虫Swarm",
+      "TW": "獲取的塑膠:昆蟲Swarm",
+      "US": "Plasmid obtained: Insect Swarm",
+      "JP": "Plasmid 取得: 昆虫 スワーム",
+      "KR": "플라즈미드 획득 : 곤충 Swarm"
+    }
   },
   "Wait for the elevators arrival": {
     "Translation": "Wait for the elevators arrival",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待电梯到来",
+      "TW": "等待電梯到來",
+      "US": "Wait for the elevators arrival",
+      "JP": "エレベーターの到着を待つ。",
+      "KR": "엘리베이터가 도착하기까지 기다리세요."
+    }
   },
   "AFK teleport in 5s": {
     "Translation": "AFK teleport in 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 5 秒后启动！",
+      "TW": "AFK 傳送將在 5 秒後啟動！",
+      "US": "AFK teleport in 5 seconds!",
+      "JP": "5秒後に AFK 転送が作動する！",
+      "KR": "5초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "Elevator 2 leaving - 5s": {
     "Translation": "Elevator 2 leaving - 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯 2 离开 - 5s",
+      "TW": "電梯 2 離開 - 5s",
+      "US": "Elevator 2 leaving - 5s",
+      "JP": "エレベーター 2 離脱 - 5s",
+      "KR": "엘리베이터 2 출발 - 5s"
+    }
   },
   "Plasmid upgraded: Insect Swarm 2": {
     "Translation": "Plasmid upgraded: Insect Swarm 2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Insect Swarm 2",
+      "TW": "此分類上一篇: Insect Swarm 2",
+      "US": "Plasmid upgraded: Insect Swarm 2",
+      "JP": "プラズミドアップグレード:インセクトスワーム2",
+      "KR": "플라즈미드 업그레이드 : 곤충 Swarm 2"
+    }
   },
   "Hold until the security door releases": {
     "Translation": "Hold until the security door releases",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持,直到安全门释放",
+      "TW": "保持,直到安全門釋放",
+      "US": "Hold until the security door releases",
+      "JP": "セキュリティドアがリリースされるまで保管",
+      "KR": "보안 문이 풀릴 때까지 유지합니다."
+    }
   },
   "Plasmid obtained: Winter Blast": {
     "Translation": "Plasmid obtained: Winter Blast",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Plasmid 获取:冬季爆炸",
+      "TW": "Plasmid 獲取:冬季爆炸",
+      "US": "Plasmid obtained: Winter Blast",
+      "JP": "Plasmid 取得: 冬の爆発",
+      "KR": "플라즈미드 획득 : 겨울 폭발"
+    }
   },
   "That's a Little Sister. Looks like she's alone...": {
     "Translation": "That's a Little Sister. Looks like she's alone...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "她是个小妹妹,看起来她独自一人。",
+      "TW": "她是個小妹妹,看起來她獨自一人。",
+      "US": "That's a Little Sister. Looks like she's alone...",
+      "JP": "小さな女の子が、ひとりぼっちのようだ・・・。",
+      "KR": "그녀는 작은 자매입니다.그녀는 혼자있는 것처럼 보입니다."
+    }
   }
 }

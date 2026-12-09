@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome to DnB Realms ": {
     "Translation": " Welcome to DnB Realms ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到DnB Realms",
+      "TW": "歡迎來到DnB Realms",
+      "US": "Welcome to DnB Realms",
+      "JP": "DnB Realmsへようこそ。",
+      "KR": "DnB Realms에 오신 것을 환영합니다."
+    }
   },
   " More stages will come ": {
     "Translation": " More stages will come ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "更多阶段将到来",
+      "TW": "更多階段將到來",
+      "US": "More stages will come",
+      "JP": "さらにステージが来る。",
+      "KR": "더 많은 단계가 올 것입니다."
+    }
   },
   "[STAGE 1] Laboratory": {
     "Translation": "[STAGE 1] Laboratory",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[STAGE 1] Laboratory",
+      "JP": "[ステージ 1 ] 研究室",
+      "KR": "[ 1단계] 실험실"
+    }
   },
   " Map by Raphi ": {
     "Translation": " Map by Raphi ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Raphi",
+      "TW": "地圖作者：Raphi",
+      "US": "Map by Raphi",
+      "JP": "マップ制作：Raphi",
+      "KR": "맵 제작: Raphi"
+    }
   },
   " C4 exploding in 30 sec": {
     "Translation": " C4 exploding in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4在30秒内爆炸",
+      "TW": "C4在30秒內爆炸",
+      "US": "C4 exploding in 30 sec",
+      "JP": "C4 30秒で爆発",
+      "KR": "C4 30초 만에 폭발"
+    }
   },
   " C4 exploding in 10 sec ": {
     "Translation": " C4 exploding in 10 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4在10秒内爆炸",
+      "TW": "C4在10秒內爆炸",
+      "US": "C4 exploding in 10 sec",
+      "JP": "C4 10秒で爆発",
+      "KR": "C4 폭발 10초 만에"
+    }
   },
   " A portal will be created soon or late ": {
     "Translation": " A portal will be created soon or late ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个门户将很快或晚些时候创建",
+      "TW": "一個門戶將很快或晚些時候建立",
+      "US": "A portal will be created soon or late",
+      "JP": "遅かれ早かれポータルが作成される。",
+      "KR": "포털은 곧 또는 늦게 만들어질 것입니다."
+    }
   },
   " Door opening in 30 sec": {
     "Translation": " Door opening in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " Door opening in 10 sec ": {
     "Translation": " Door opening in 10 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   " Gaz turning off in 30 sec ": {
     "Translation": " Gaz turning off in 30 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "气体在30秒内消失",
+      "TW": "氣體在30秒內消失",
+      "US": "Gaz turning off in 30 sec",
+      "JP": "ガスは30秒で回転する。",
+      "KR": "30초 안에 가스가 꺼진다."
+    }
   },
   " Final door opening in 30 sec ": {
     "Translation": " Final door opening in 30 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门在30秒内打开",
+      "TW": "最後一扇門在30秒內開啟",
+      "US": "Final door opening in 30 sec",
+      "JP": "最終ドア 30秒で開く",
+      "KR": "30초 만에 마지막 문 열기"
+    }
   },
   " Gaz turning off in 10 sec ": {
     "Translation": " Gaz turning off in 10 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "气体在10秒内消失",
+      "TW": "氣體在10秒內消失",
+      "US": "Gaz turning off in 10 sec",
+      "JP": "ガスが10秒で回転",
+      "KR": "가스가 10초 만에 꺼진다."
+    }
   },
   " Final door opening in 10 sec ": {
     "Translation": " Final door opening in 10 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门在10秒内开放",
+      "TW": "最後一扇門在10秒內開放",
+      "US": "Final door opening in 10 sec",
+      "JP": "最終ドアオープン10秒",
+      "KR": "마지막 문 열기 10초"
+    }
   },
   "[STAGE 2] Industrial Sewer": {
     "Translation": "[STAGE 2] Industrial Sewer",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[STAGE 2] Industrial Sewer",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

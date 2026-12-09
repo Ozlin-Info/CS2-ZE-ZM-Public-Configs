@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Warm Round": {
     "Translation": "Warm Round",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖环",
+      "TW": "溫暖環",
+      "US": "Warm Round",
+      "JP": "温かい回転",
+      "KR": "따뜻한 라운드"
+    }
   },
   " Map By Runa ": {
     "Translation": " Map By Runa ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Runa",
+      "TW": "地圖作者：Runa",
+      "US": "Map by Runa",
+      "JP": "マップ制作：Runa",
+      "KR": "맵 제작: Runa"
+    }
   },
   " CS2 Port By @Seth ": {
     "Translation": " CS2 Port By @Seth ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：@Seth",
+      "TW": "CS2 移植：@Seth",
+      "US": "CS2 port by @Seth",
+      "JP": "CS2移植：@Seth",
+      "KR": "CS2 포팅: @Seth"
+    }
   },
   "60 seconds remaining": {
     "Translation": "60 seconds remaining",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 60 秒！",
+      "TW": "還剩 60 秒！",
+      "US": "60 seconds left!",
+      "JP": "残り60秒！",
+      "KR": "60초 남았습니다!"
+    }
   },
   "30 seconds remaining": {
     "Translation": "30 seconds remaining",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   "20 seconds remaining": {
     "Translation": "20 seconds remaining",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "Warm End...": {
     "Translation": "Warm End...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖结束......",
+      "TW": "溫暖結束......",
+      "US": "Warm End...",
+      "JP": "温かい終わり...",
+      "KR": "따뜻한 끝..."
+    }
   },
   "10 seconds remaining": {
     "Translation": "10 seconds remaining",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " After Judge Bergan invaded Mt.BurOmisace, we decided to go Draklor Laboratory and destory the Nethicite. ": {
     "Translation": " After Judge Bergan invaded Mt.BurOmisace, we decided to go Draklor Laboratory and destory the Nethicite. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "法官伯根入侵BurOmisace后,我们决定去德拉克洛实验室,摧毁内蒂西特。",
+      "TW": "法官伯根入侵BurOmisace後,我們決定去德拉克洛實驗室,摧毀內蒂西特。",
+      "US": "After Judge Bergan invaded Mt.BurOmisace, we decided to go Draklor Laboratory and destory the Nethicite.",
+      "JP": "裁判官ベルガンがBurOmisaceを侵入した後、我々はドラクロール研究所に行き、ネチシットを破壊することを決めた。",
+      "KR": "판사 베르건이 Mt.BurOmisace를 침공 한 후, 우리는 드라클로르 실험실에 가서 네티시트를 파괴하기로 결정했습니다."
+    }
   },
   " After Judge Bergan invaded Mt.Bur-Omisace, we decided to go Draklor Laboratory and destory the Nethicite. ": {
     "Translation": " After Judge Bergan invaded Mt.Bur-Omisace, we decided to go Draklor Laboratory and destory the Nethicite. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "法官伯根入侵布尔奥米萨斯山后,我们决定去德拉克罗实验室,摧毁内提西特人。",
+      "TW": "法官伯根入侵布林奧米薩斯山後,我們決定去德拉克羅實驗室,摧毀內提西特人。",
+      "US": "After Judge Bergan invaded Mt.Bur-Omisace, we decided to go Draklor Laboratory and destory the Nethicite.",
+      "JP": "裁判官ベルガンがモンタ・ブル・オミサシュに侵入した後、我々はドラクロール研究所に行き、ネチシットを破壊することを決めた。",
+      "KR": "판사 베르건이 오미사스 산에 침입한 후, 우리는 드라클로르 실험실에 가서 네티시트를 파괴하기로 결정했습니다."
+    }
   },
   " Gate open in 15 sec. ": {
     "Translation": " Gate open in 15 sec. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在15秒内开放。",
+      "TW": "門在15秒內開放。",
+      "US": "Gate open in 15 sec.",
+      "JP": "ドアは15秒で開きます。",
+      "KR": "문은 15초 안에 열립니다."
+    }
   },
   " Airship is ready,wait for takeoff. ": {
     "Translation": " Airship is ready,wait for takeoff. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "航班准备好了,等待开车。",
+      "TW": "航班準備好了,等待開車。",
+      "US": "Airship is ready,wait for takeoff.",
+      "JP": "船は準備ができて、引き出しを待つ。",
+      "KR": "배는 준비가 되었고, 납품을 기다리고 있습니다."
+    }
   },
   "Defend 15s": {
     "Translation": "Defend 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Defend 15s",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   }
 }

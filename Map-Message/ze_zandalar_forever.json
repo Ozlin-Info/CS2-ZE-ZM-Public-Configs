@@ -1,194 +1,483 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "赞达拉万古长存！": {
     "Translation": "Zandalar forever!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "赞达拉万古长存！",
+      "TW": "贊達拉萬古長存！",
+      "US": "Zandalar forever!",
+      "JP": "ザンダラ・ヴァンゴー 長生き!",
+      "KR": "잔다라와 오래된 생존!"
+    }
   },
   "mapper: ze探险家": {
     "Translation": "mapper: ze探险家, EN translation: AllenW @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "mapper: ze探险家",
+      "TW": "mapper: ze探險家",
+      "US": "mapper: ze探险家, EN translation: AllenW @ Ozlin server",
+      "JP": "カテゴリー: 探検家",
+      "KR": "원제 : Ze 탐험가"
+    }
   },
   "我们需要找到并击碎12个面具，才能通向祖达萨": {
     "Translation": "We need to find and destroy 12 masks to access Zuldazar.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要找到并击碎12个面具，才能通向祖达萨",
+      "TW": "我們需要找到並擊碎12個面具，才能通向祖達薩",
+      "US": "We need to find and destroy 12 masks to access Zuldazar.",
+      "JP": "12つのマスクを発見し、破壊して、ジュダサに向かう必要があります。",
+      "KR": "우리는 12 개의 마스크를 찾고 파괴해야합니다.이 마스크는 조다사로 가기 위해서입니다."
+    }
   },
   "20 seconds left": {
     "Translation": "20 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "1/12": {
     "Translation": "1/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1/12",
+      "TW": "1/12",
+      "US": "1/12",
+      "JP": "1/12",
+      "KR": "1/12"
+    }
   },
   "2/12": {
     "Translation": "2/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2/12",
+      "TW": "2/12",
+      "US": "2/12",
+      "JP": "2/12",
+      "KR": "2/12"
+    }
   },
   "3/12": {
     "Translation": "3/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3/12",
+      "TW": "3/12",
+      "US": "3/12",
+      "JP": "3/12",
+      "KR": "3/12"
+    }
   },
   "4/12": {
     "Translation": "4/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4/12",
+      "TW": "4/12",
+      "US": "4/12",
+      "JP": "4/12",
+      "KR": "4/12"
+    }
   },
   "5/12": {
     "Translation": "5/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5/12",
+      "TW": "5/12",
+      "US": "5/12",
+      "JP": "5/12",
+      "KR": "5/12"
+    }
   },
   "6/12": {
     "Translation": "6/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "6/12",
+      "TW": "6/12",
+      "US": "6/12",
+      "JP": "6/12",
+      "KR": "6/12"
+    }
   },
   "7/12": {
     "Translation": "7/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "7/12",
+      "TW": "7/12",
+      "US": "7/12",
+      "JP": "7/12",
+      "KR": "7/12"
+    }
   },
   "8/12": {
     "Translation": "8/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "8/12",
+      "TW": "8/12",
+      "US": "8/12",
+      "JP": "8/12",
+      "KR": "8/12"
+    }
   },
   "9/12": {
     "Translation": "9/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "9/12",
+      "TW": "9/12",
+      "US": "9/12",
+      "JP": "9/12",
+      "KR": "9/12"
+    }
   },
   "10/12": {
     "Translation": "10/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10/12",
+      "TW": "10/12",
+      "US": "10/12",
+      "JP": "10/12",
+      "KR": "10/12"
+    }
   },
   "11/12": {
     "Translation": "11/12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "11/12",
+      "TW": "11/12",
+      "US": "11/12",
+      "JP": "11/12",
+      "KR": "11/12"
+    }
   },
   "12/12, 10 seconds 魔像即将倒下": {
     "Translation": "12/12, 10 seconds, the golem is about to fall.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "12/12, 10 seconds 魔像即将倒下",
+      "TW": "12/12, 10 seconds 魔像即將倒下",
+      "US": "12/12, 10 seconds, the golem is about to fall.",
+      "JP": "12/12, 10 seconds 悪魔が倒れる",
+      "KR": "12/12, 10 seconds 괴물이 떨어질 것입니다."
+    }
   },
   "有一个面具藏在广场最高的柱子上": {
     "Translation": "There is a mask hidden on the highest pillar of the square.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一个面具藏在广场最高的柱子上",
+      "TW": "有一個面具藏在廣場最高的柱子上",
+      "US": "There is a mask hidden on the highest pillar of the square.",
+      "JP": "広場の最高の柱に隠されたマスクがある。",
+      "KR": "마스크가 광장의 가장 높은 기둥에 숨겨져있다."
+    }
   },
   "我们需要找到左右两边的3个按钮才能继续前进": {
     "Translation": "We need to find 3 buttons on both the left and right sides to proceed.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要找到左右两边的3个按钮才能继续前进",
+      "TW": "我們需要找到左右兩邊的3個按鈕才能繼續前進",
+      "US": "We need to find 3 buttons on both the left and right sides to proceed.",
+      "JP": "右側のボタンを3つ見つける必要があるので、前進を続ける。",
+      "KR": "우리는 앞으로 나아가기 위해 오른쪽 두쪽에있는 3 개의 버튼을 찾아야합니다."
+    }
   },
   "1/3": {
     "Translation": "1/3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1/3",
+      "TW": "1/3",
+      "US": "1/3",
+      "JP": "1/3",
+      "KR": "1/3"
+    }
   },
   "有一个开关藏在希尔瓦娜斯雕像的后边": {
     "Translation": "There is a button hidden behind the Sylvanas statue.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一个开关藏在希尔瓦娜斯雕像的后边",
+      "TW": "有一個開關藏在希爾瓦娜斯雕像的後邊",
+      "US": "There is a button hidden behind the Sylvanas statue.",
+      "JP": "ヒルヴァナスの彫刻の裏側に隠れたスイッチがあります。",
+      "KR": "힐바나스 조각 뒤에 숨겨진 스위치가 있습니다."
+    }
   },
   "2/3": {
     "Translation": "2/3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2/3",
+      "TW": "2/3",
+      "US": "2/3",
+      "JP": "2/3",
+      "KR": "2/3"
+    }
   },
   "3/3, 20seconds left": {
     "Translation": "3/3, 20 seconds left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3/3, 20秒留下",
+      "TW": "3/3, 20秒留下",
+      "US": "3/3, 20 seconds left.",
+      "JP": "3/3, 20秒 残り",
+      "KR": "3/3, 20초 남아있다"
+    }
   },
   "30 seconds": {
     "Translation": "30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "击碎面具我们才能通行": {
     "Translation": "We can only pass by smashing the masks.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "击碎面具我们才能通行",
+      "TW": "擊碎面具我們才能通行",
+      "US": "We can only pass by smashing the masks.",
+      "JP": "マスクを壊して、通う。",
+      "KR": "마스크를 찢어 버리면 통과할 수 있습니다."
+    }
   },
   "10 seconds left": {
     "Translation": "10 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "70 seconds left": {
     "Translation": "70 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 70 秒！",
+      "TW": "還剩 70 秒！",
+      "US": "70 seconds left!",
+      "JP": "残り70秒！",
+      "KR": "70초 남았습니다!"
+    }
   },
   "门后边的按钮能帮我们提前打开": {
     "Translation": "The button behind the door can help us open it sooner.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门后边的按钮能帮我们提前打开",
+      "TW": "門後邊的按鈕能幫我們提前開啟",
+      "US": "The button behind the door can help us open it sooner.",
+      "JP": "ドアの後ろのボタンが、事前に開くのを手伝ってくれます。",
+      "KR": "문 뒤쪽의 버튼이 우리를 일찍 열 수 있습니다."
+    }
   },
   "需要找到3个按钮才能打开巨擘封印的大门": {
     "Translation": "We need to find 3 buttons to open the gate of the Great Seal.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "需要找到3个按钮才能打开巨擘封印的大门",
+      "TW": "需要找到3個按鈕才能開啟巨擘封印的大門",
+      "US": "We need to find 3 buttons to open the gate of the Great Seal.",
+      "JP": "3つのボタンを検索するには、大 ⁇ 封印のドアを開く必要があります。",
+      "KR": "3개의 버튼을 찾아서 큰  ⁇  봉쇄 문을 열어야 합니다."
+    }
   },
   "墙已拾取,我们要利用这个爬上巨擘封印": {
     "Translation": "The wall has been picked up; we will use this to climb up the Great Seal.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙已拾取,我们要利用这个爬上巨擘封印",
+      "TW": "牆已拾取,我們要利用這個爬上巨擘封印",
+      "US": "The wall has been picked up; we will use this to climb up the Great Seal.",
+      "JP": "壁は取り上げられており、我々はこれを利用して、巨大な ⁇ の封印を登る。",
+      "KR": "벽이 쌓여있다, 우리는 이 거대한  ⁇  봉쇄를 사용해야합니다."
+    }
   },
   "20 seconds": {
     "Translation": "20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "吉安娜正在使用大海的力量淹没整个祖达萨！": {
     "Translation": "Be ware the daughter of the sea! Jaina is using the power of the sea to flood all of Zuldazar!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "吉安娜正在使用大海的力量淹没整个祖达萨！",
+      "TW": "吉安娜正在使用大海的力量淹沒整個祖達薩！",
+      "US": "Be ware the daughter of the sea! Jaina is using the power of the sea to flood all of Zuldazar!",
+      "JP": "ジアナは海の力を使って、ジュダサ全体を沈没させている!",
+      "KR": "지아나는 바다의 힘을 사용하여 전체 조다사를 침몰시킵니다!"
+    }
   },
   "我们必须赶在巨擘封印被淹没之前逃出去": {
     "Translation": "We must escape before the Great Seal is submerged.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须赶在巨擘封印被淹没之前逃出去",
+      "TW": "我們必須趕在巨擘封印被淹沒之前逃出去",
+      "US": "We must escape before the Great Seal is submerged.",
+      "JP": "巨 ⁇ 封印が沈没する前に逃げなければならない。",
+      "KR": "우리는 거대한  ⁇  봉쇄가 침몰하기 전에 도망 가야합니다."
+    }
   },
   "打败封印的三角龙，我们要用墙搭上去": {
     "Translation": "Defeat the Trihorn that guards the seal; we will use the wall to get up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打败封印的三角龙，我们要用墙搭上去",
+      "TW": "打敗封印的三角龍，我們要用牆搭上去",
+      "US": "Defeat the Trihorn that guards the seal; we will use the wall to get up.",
+      "JP": "封印の三角龍を打ち負かし、私たちは壁で上を上げる。",
+      "KR": "닫힌 삼각형 드래곤을 물리치면 우리는 벽으로 올라가야 한다."
+    }
   },
   "小心！": {
     "Translation": "Be careful!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心！",
+      "TW": "小心！",
+      "US": "Be careful!",
+      "JP": "気をつけろ!",
+      "KR": "조심하세요 !"
+    }
   },
   "打死王座的三角龙，部落的飞艇会来接我们": {
     "Translation": "Kill the Trihorn at the throne; the Horde's airship will come to pick us up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打死王座的三角龙，部落的飞艇会来接我们",
+      "TW": "打死王座的三角龍，部落的飛艇會來接我們",
+      "US": "Kill the Trihorn at the throne; the Horde's airship will come to pick us up.",
+      "JP": "王位を殺す三角龍、部族の船が私たちを迎える。",
+      "KR": "왕좌의 삼각형 드래곤을 죽이고, 부족의 배가 우리를 데리고 올 것이다."
+    }
   },
   "飞艇来了！": {
     "Translation": "The airship is coming!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞艇来了！",
+      "TW": "飛艇來了！",
+      "US": "The airship is coming!",
+      "JP": "船が来た!",
+      "KR": "배가 왔다!"
+    }
   },
   "海水已经快涨上来了": {
     "Translation": "The seawater is about to rise.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海水已经快涨上来了",
+      "TW": "海水已經快漲上來了",
+      "US": "The seawater is about to rise.",
+      "JP": "海水は急速に上昇している。",
+      "KR": "바다 물이 급속히 올라가고 있다."
+    }
   }
 }

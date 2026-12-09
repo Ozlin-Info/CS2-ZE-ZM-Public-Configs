@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Tenshi.": {
     "Translation": "Map by Tenshi.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Tenshi.",
+      "TW": "地圖作者：Tenshi.",
+      "US": "Map by Tenshi.",
+      "JP": "マップ制作：Tenshi.",
+      "KR": "맵 제작: Tenshi."
+    }
   },
   "Ver:1.0.8": {
     "Translation": "Ver:1.0.8",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "参见: 1.0.8",
+      "TW": "參見: 1.0.8",
+      "US": "Ver:1.0.8",
+      "JP": "参照: 1.0.8",
+      "KR": "참조 : 1.0.8"
+    }
   },
   " 30 ": {
     "Translation": " 30 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   }
 }

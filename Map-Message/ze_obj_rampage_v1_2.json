@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Welcome on Objective Rampage": {
     "Translation": "Welcome on Objective Rampage",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到客观拉姆帕格",
+      "TW": "歡迎來到客觀拉姆帕格",
+      "US": "Welcome on Objective Rampage",
+      "JP": "客観的なランパージョンへようこそ",
+      "KR": "Objective Rampage에 오신 것을 환영합니다."
+    }
   },
   "Good Luck !": {
     "Translation": "Good Luck !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运！",
+      "TW": "祝你好運！",
+      "US": "Good luck!",
+      "JP": "幸運を祈る！",
+      "KR": "행운을 빕니다!"
+    }
   },
   "Special thanks to Zombieden for testing and people who guiding me on anything": {
     "Translation": "Special thanks to Zombieden for testing and people who guiding me on anything",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Zombieden的测试和指导我任何事情的人",
+      "TW": "特別感謝Zombieden的測試和指導我任何事情的人",
+      "US": "Special thanks to Zombieden for testing and people who guiding me on anything",
+      "JP": "テストや私を何でも指導する人々のためにZombiedenに特別に感謝します",
+      "KR": "테스트에 대한 Zombieden에 대한 특별한 감사와 모든 것에 나를 안내하는 사람들"
+    }
   },
   "Some of the zombie cage has placed portals to teleport between each zombie cage": {
     "Translation": "Some of the zombie cage has placed portals to teleport between each zombie cage",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Some of the zombie cage has placed portals to teleport between each zombie cage",
+      "JP": "ゾンビの檻の一部は、各ゾンビの檻の間でテレポートするためのポータルを置いています。",
+      "KR": ""
+    }
   },
   "zombies, take advantage of it!": {
     "Translation": "zombies, take advantage of it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸,利用它!",
+      "TW": "殭屍,利用它!",
+      "US": "zombies, take advantage of it!",
+      "JP": "ゾンビは、利用してください!",
+      "KR": "좀비, 그것을 활용하십시오!"
+    }
   },
   "The door opening in 15s": {
     "Translation": "The door opening in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   }
 }

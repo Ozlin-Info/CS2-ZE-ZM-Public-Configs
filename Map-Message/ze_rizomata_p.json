@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Airvulpes ": {
     "Translation": " Map by Airvulpes ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Airvulpes",
+      "TW": "地圖作者：Airvulpes",
+      "US": "Map by Airvulpes",
+      "JP": "マップ制作：Airvulpes",
+      "KR": "맵 제작: Airvulpes"
+    }
   },
   " Hold 30 seconds ": {
     "Translation": " Hold 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " 10 seconds left ": {
     "Translation": " 10 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " Hold 20 seconds ": {
     "Translation": " Hold 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Hold 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   " 5 seconds left ": {
     "Translation": " 5 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " Hold 25 seconds ": {
     "Translation": " Hold 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "Hold 25 seconds",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   " QUAKE ": {
     "Translation": " QUAKE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查克",
+      "TW": "查克",
+      "US": "QUAKE",
+      "JP": "クエイク",
+      "KR": "퀴즈"
+    }
   },
   " EARTH SHOCK ": {
     "Translation": " EARTH SHOCK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地球震惊",
+      "TW": "地球震驚",
+      "US": "EARTH SHOCK",
+      "JP": "地球ショック",
+      "KR": "지구 충격"
+    }
   },
   " EARTH STOMP ": {
     "Translation": " EARTH STOMP ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地球的 ⁇",
+      "TW": "地球的 ⁇",
+      "US": "EARTH STOMP",
+      "JP": "地球ストンプ",
+      "KR": "지구 스톰"
+    }
   }
 }

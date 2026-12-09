@@ -1,214 +1,535 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map transplanted on the L4D2 ": {
     "Translation": " Map transplanted on the L4D2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图转移到L4D2",
+      "TW": "地圖轉移到L4D2",
+      "US": "Map transplanted on the L4D2",
+      "JP": "L4D2に移植された地図",
+      "KR": "L4D2에 이식된 지도"
+    }
   },
   " Made a lot of modifications and deletions on the original map ": {
     "Translation": " Made a lot of modifications and deletions on the original map ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在原始地图上做了很多修改和删除",
+      "TW": "在原始地圖上做了很多修改和刪除",
+      "US": "Made a lot of modifications and deletions on the original map",
+      "JP": "オリジナルの地図で多くの変更や削除を行いました。",
+      "KR": "원본 지도에서 많은 수정 및 삭제를 수행했습니다."
+    }
   },
   " Hold 25 seconds ": {
     "Translation": " Hold 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "Hold 25 seconds",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   " Zombies will teleport in 10 seconds ": {
     "Translation": " Zombies will teleport in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " The road is clear after 35 seconds ": {
     "Translation": " The road is clear after 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线在35秒后清晰",
+      "TW": "路線在35秒後清晰",
+      "US": "The road is clear after 35 seconds",
+      "JP": "道は35秒で明るくなります。",
+      "KR": "35초 후에 길이 밝아진다."
+    }
   },
   " for back ": {
     "Translation": " for back ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为回归",
+      "TW": "為回歸",
+      "US": "for back",
+      "JP": "後ろへ",
+      "KR": "뒤로 돌아가기"
+    }
   },
   " survive 50 seconds ": {
     "Translation": " survive 50 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存50秒",
+      "TW": "生存50秒",
+      "US": "survive 50 seconds",
+      "JP": "生き残る50秒",
+      "KR": "살아남기 50초"
+    }
   },
   " zombie tele in 10 seconds ": {
     "Translation": " zombie tele in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombie tele in 10 seconds",
+      "JP": "10秒でゾンビテレビ",
+      "KR": "10초 만에 좀비 텔레비전"
+    }
   },
   " wo must find a way out of here ": {
     "Translation": " wo must find a way out of here ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "WO必须从这里找到出路。",
+      "TW": "WO必須從這裡找到出路。",
+      "US": "wo must find a way out of here",
+      "JP": "ウォーはここから抜け出す方法を見つけなければならない。",
+      "KR": "우아는 여기서 밖으로 나갈 길을 찾아야 한다."
+    }
   },
   " maby we can climb up the stars ": {
     "Translation": " maby we can climb up the stars ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天下,我们可以爬上星星。",
+      "TW": "天下,我們可以爬上星星。",
+      "US": "maby we can climb up the stars",
+      "JP": "星を登ることができるバビー",
+      "KR": "바비 우리는 별을 올라갈 수 있습니다."
+    }
   },
   " zombie teleport run now": {
     "Translation": " zombie teleport run now",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombie teleport run now",
+      "JP": "ゾンビ テレポート 実行",
+      "KR": "좀비 텔레포트 지금 실행"
+    }
   },
   " Zombie teleport in 10 seconds left ": {
     "Translation": " Zombie teleport in 10 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie teleport in 10 seconds left",
+      "JP": "ゾンビ テレポート 10秒で残る",
+      "KR": ""
+    }
   },
   " The wall break 25 seconds left ": {
     "Translation": " The wall break 25 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙壁打破25秒",
+      "TW": "牆壁打破25秒",
+      "US": "The wall break 25 seconds left",
+      "JP": "壁が壊れて25秒。",
+      "KR": "벽이 끊어지면 25초가 남아있다."
+    }
   },
   " Zombies will teleport in 8 seconds ": {
     "Translation": " Zombies will teleport in 8 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 8 秒后传送！",
+      "TW": "殭屍將在 8 秒後傳送！",
+      "US": "Zombies teleport in 8 seconds!",
+      "JP": "8秒後にゾンビが転送される！",
+      "KR": "8초 후 좀비가 순간이동합니다!"
+    }
   },
   " The wall break in 35 seconds left ": {
     "Translation": " The wall break in 35 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙壁在35秒内破裂",
+      "TW": "牆壁在35秒內破裂",
+      "US": "The wall break in 35 seconds left",
+      "JP": "35秒で壁が壊れた。",
+      "KR": "벽이 35초 만에 붕괴되었습니다."
+    }
   },
   " Hold this position for 35 seconds ": {
     "Translation": " Hold this position for 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持此位置35秒",
+      "TW": "保持此位置35秒",
+      "US": "Hold this position for 35 seconds",
+      "JP": "このポジションを35秒間保つ。",
+      "KR": "이 위치를 35 초 동안 유지하십시오."
+    }
   },
   " Hold for 35 seconds ": {
     "Translation": " Hold for 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 35 秒！",
+      "TW": "守住 35 秒！",
+      "US": "Hold for 35 seconds",
+      "JP": "35秒間持ちこたえろ！",
+      "KR": "35초 동안 버텨!"
+    }
   },
   " The helicopter will evacuate after 45 seconds ": {
     "Translation": " The helicopter will evacuate after 45 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机将在45秒后撤离",
+      "TW": "直升機將在45秒後撤離",
+      "US": "The helicopter will evacuate after 45 seconds",
+      "JP": "ヘリコプターは45秒後に撤退する。",
+      "KR": "헬리콥터는 45초 후에 탈출할 예정이다."
+    }
   },
   " Zombie teleport in 10 seconds ": {
     "Translation": " Zombie teleport in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " stage complete ": {
     "Translation": " stage complete ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段完整",
+      "TW": "階段完整",
+      "US": "stage complete",
+      "JP": "段階完了",
+      "KR": "단계 완성"
+    }
   },
   " The gate will shatter after 25 seconds ": {
     "Translation": " The gate will shatter after 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在25秒后会崩溃",
+      "TW": "門在25秒後會崩潰",
+      "US": "The gate will shatter after 25 seconds",
+      "JP": "門は25秒後に壊れる。",
+      "KR": "문이 25초 후에 붕괴됩니다."
+    }
   },
   " The obstacle will explode after 28 seconds ": {
     "Translation": " The obstacle will explode after 28 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在28秒后爆炸",
+      "TW": "障礙將在28秒後爆炸",
+      "US": "The obstacle will explode after 28 seconds",
+      "JP": "28秒で爆発する。",
+      "KR": "장애물은 28초 후에 폭발할 것이다."
+    }
   },
   " Zombies will teleport in 15 seconds ": {
     "Translation": " Zombies will teleport in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
+      "US": "Zombies teleport in 15 seconds!",
+      "JP": "15秒後にゾンビが転送される！",
+      "KR": "15초 후 좀비가 순간이동합니다!"
+    }
   },
   " The obstacle will explode after 25 seconds ": {
     "Translation": " The obstacle will explode after 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在25秒后爆炸",
+      "TW": "障礙將在25秒後爆炸",
+      "US": "The obstacle will explode after 25 seconds",
+      "JP": "25秒後に爆発する。",
+      "KR": "장애물은 25초 후에 폭발할 것이다."
+    }
   },
   " wait 35 seconds ": {
     "Translation": " wait 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 35 秒！",
+      "TW": "等 35 秒！",
+      "US": "wait 35 seconds",
+      "JP": "35秒待て！",
+      "KR": "35초 기다려!"
+    }
   },
   " Side road activating ": {
     "Translation": " Side road activating ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线激活",
+      "TW": "路線啟用",
+      "US": "Side road activating",
+      "JP": "サイド・ロード・アクティベーション",
+      "KR": "옆 도로 활성화"
+    }
   },
   " Side road is activating  ": {
     "Translation": " Side road is activating  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线正在激活",
+      "TW": "路線正在啟用",
+      "US": "Side road is activating",
+      "JP": "サイドロードが動作",
+      "KR": "옆 도로가 활성화되고 있다."
+    }
   },
   " Run ": {
     "Translation": " Run ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "Run",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   " Defend the house in 15 seconds ": {
     "Translation": " Defend the house in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守房子15秒",
+      "TW": "防守房子15秒",
+      "US": "Defend the house in 15 seconds",
+      "JP": "15秒で家を守る",
+      "KR": "15초 안에 집을 지키라."
+    }
   },
   " Run Run ": {
     "Translation": " Run Run ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑！快跑！",
+      "TW": "跑！快跑！",
+      "US": "Run! Run!",
+      "JP": "走れ、走れ！",
+      "KR": "뛰어, 뛰어!"
+    }
   },
   " Press the button of the ship to call the large rescue cruise ship ": {
     "Translation": " Press the button of the ship to call the large rescue cruise ship ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按一下船的按钮,呼叫大救援巡航船",
+      "TW": "按一下船的按鈕,呼叫大救援巡航船",
+      "US": "Press the button of the ship to call the large rescue cruise ship",
+      "JP": "船のボタンを押して、大きな救助クルーズ船を呼び出す。",
+      "KR": "배의 버튼을 눌러 큰 구조 크루즈 선박을 호출합니다."
+    }
   },
   " Waiting for rescue ": {
     "Translation": " Waiting for rescue ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待救援",
+      "TW": "等待救援",
+      "US": "Waiting for rescue",
+      "JP": "救済を待つ",
+      "KR": "구원을 기다리는"
+    }
   },
   " Zombie side raod activating ": {
     "Translation": " Zombie side raod activating ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie side raod activating",
+      "JP": "ゾンビ サイド ラッド アクティベーション",
+      "KR": ""
+    }
   },
   " zmtp 5 seconds ": {
     "Translation": " zmtp 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "MTP 5 秒",
+      "TW": "MTP 5 秒",
+      "US": "zmtp 5 seconds",
+      "JP": "MTTP 5秒",
+      "KR": "MTP 5초"
+    }
   },
   " Hold 35 seconds ": {
     "Translation": " Hold 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 35 秒！",
+      "TW": "守住 35 秒！",
+      "US": "Hold 35 seconds",
+      "JP": "35秒間持ちこたえろ！",
+      "KR": "35초 동안 버텨!"
+    }
   },
   " Defense for 25 seconds ": {
     "Translation": " Defense for 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守25秒",
+      "TW": "防守25秒",
+      "US": "Defense for 25 seconds",
+      "JP": "25秒間の防御",
+      "KR": "방어 25초"
+    }
   },
   " Zombies will teleport in 5 seconds ": {
     "Translation": " Zombies will teleport in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " zombie has been teleported back,Run ": {
     "Translation": " zombie has been teleported back,Run ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombie has been teleported back,Run",
+      "JP": "ゾンビは再びテレポートされ、Run",
+      "KR": "좀비가 다시 텔레포트되었습니다,Run"
+    }
   },
   " Tips:Push the red book on the ground away ": {
     "Translation": " Tips:Push the red book on the ground away ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:把红书放在地面上",
+      "TW": "提示:把紅書放在地面上",
+      "US": "Tips:Push the red book on the ground away",
+      "JP": "ヒント:地面に赤い本を押す",
+      "KR": "팁: 땅에 붉은 책을 떨어 뜨리십시오."
+    }
   },
   " Climb the ladder and run ": {
     "Translation": " Climb the ladder and run ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爬楼梯,跑步。",
+      "TW": "爬樓梯,跑步。",
+      "US": "Climb the ladder and run",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Waiting for rescue,Hold 35 seconds ": {
     "Translation": " Waiting for rescue,Hold 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待救援,保留35秒",
+      "TW": "等待救援,保留35秒",
+      "US": "Waiting for rescue,Hold 35 seconds",
+      "JP": "救済を待つ、35秒",
+      "KR": "구조를 기다리고, 35 초를 유지"
+    }
   }
 }

@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY thegregster101": {
     "Translation": "MAP BY thegregster101",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：thegregster101",
+      "TW": "地圖作者：thegregster101",
+      "US": "Map by thegregster101",
+      "JP": "マップ制作：thegregster101",
+      "KR": "맵 제작: thegregster101"
+    }
   },
   "STONE DOOR OPENING": {
     "Translation": "STONE DOOR OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "石门开放",
+      "TW": "石門開放",
+      "US": "STONE DOOR OPENING",
+      "JP": "ストーンドアオープン",
+      "KR": "돌 문 열기"
+    }
   },
   "BOAT LEAVES IN 20 SECONDS": {
     "Translation": "BOAT LEAVES IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在20秒内降落",
+      "TW": "船在20秒內降落",
+      "US": "BOAT LEAVES IN 20 SECONDS",
+      "JP": "船は20秒で降りる",
+      "KR": "20초 안에 배가 떨어진다"
+    }
   },
   "BOAT LEAVES IN 10 SECONDS": {
     "Translation": "BOAT LEAVES IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在10秒内降落",
+      "TW": "船在10秒內降落",
+      "US": "BOAT LEAVES IN 10 SECONDS",
+      "JP": "船は10秒で降りる",
+      "KR": "배가 10초 안에 떨어진다"
+    }
   },
   "PATH BLOCKERS BREAK IN 5 SECONDS": {
     "Translation": "PATH BLOCKERS BREAK IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线阻断器在5秒内爆炸",
+      "TW": "路線阻斷器在5秒內爆炸",
+      "US": "PATH BLOCKERS BREAK IN 5 SECONDS",
+      "JP": "パスブロッカーが5秒で崩壊",
+      "KR": "5초 만에 파트 블록이 붕괴"
+    }
   },
   "TNT EXPLODING IN 30 SECONDS": {
     "Translation": "TNT EXPLODING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT在30秒内爆发",
+      "TW": "TNT在30秒內爆發",
+      "US": "TNT EXPLODING IN 30 SECONDS",
+      "JP": "TNTが30秒で爆発",
+      "KR": "TNT 30초 만에 폭발"
+    }
   },
   "HOLD THE CAVE!!!!": {
     "Translation": "HOLD THE CAVE!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持杯子!!!",
+      "TW": "保持杯子!!!",
+      "US": "HOLD THE CAVE!!!!",
+      "JP": "コーヒーを守ってください!!!",
+      "KR": "그 잔을 지켜보세요!!"
+    }
   },
   "TNT EXPLODING IN 20 SECONDS": {
     "Translation": "TNT EXPLODING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT在20秒内爆发",
+      "TW": "TNT在20秒內爆發",
+      "US": "TNT EXPLODING IN 20 SECONDS",
+      "JP": "TNTが20秒で爆発",
+      "KR": "TNT 20초 만에 폭발"
+    }
   },
   "TNT EXPLODING IN 10 SECONDS": {
     "Translation": "TNT EXPLODING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT在10秒内爆发",
+      "TW": "TNT在10秒內爆發",
+      "US": "TNT EXPLODING IN 10 SECONDS",
+      "JP": "TNTが10秒で爆発",
+      "KR": "TNT 10초 만에 폭발"
+    }
   },
   "TNT EXPLODING IN 5 SECONDS": {
     "Translation": "TNT EXPLODING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT在5秒内爆发",
+      "TW": "TNT在5秒內爆發",
+      "US": "TNT EXPLODING IN 5 SECONDS",
+      "JP": "TNTが5秒で爆発",
+      "KR": "TNT 5초 만에 폭발"
+    }
   },
   "GOGO.. GET TO THE SLIP GATE": {
     "Translation": "GOGO.. GET TO THE SLIP GATE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "GOGO:走到滑门",
+      "TW": "GOGO:走到滑門",
+      "US": "GOGO.. GET TO THE SLIP GATE",
+      "JP": "ゴゴーゴー、スリップゲートへ",
+      "KR": "고고 - 슬리프 게이트로 가기"
+    }
   },
   "AFK TELE TO CAGE IN 15 SECONDS": {
     "Translation": "AFK TELE TO CAGE IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TELE TO CAGE IN 15 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   "AFK TELE 2 TELEPORTING IN 20 SECONDS": {
     "Translation": "AFK TELE 2 TELEPORTING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TELE 2 TELEPORTING IN 20 SECONDS",
+      "JP": "",
+      "KR": "20초 만에 텔레포트를 통한 AFK TV 2"
+    }
   }
 }

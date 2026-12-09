@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "AoraitsuR 0.99.3f 24/10/05 20:56": {
     "Translation": "AoraitsuR 0.99.3f 24/10/05 20:56, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AoraitsuR 0.99.3f 24/10/05 20:56, EN Translation: Allenw @ Ozlin server",
+      "JP": "",
+      "KR": ""
+    }
   },
   "| 作用:将神器的附近僵尸传送到你另一个传送神器身边 |": {
     "Translation": "Effect: Teleport nearby zombies to your other teleport artifact.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 作用:将神器的附近僵尸传送到你另一个传送神器身边 |",
+      "TW": "| 作用:將神器的附近殭屍傳送到你另一個傳送神器身邊 |",
+      "US": "Effect: Teleport nearby zombies to your other teleport artifact.",
+      "JP": "神器の近くのゾンビをあなたの他の神器の近くのゾンビに送る",
+      "KR": "⁇  기능 :  ⁇  근처의 좀비를 다른  ⁇  근처의  ⁇ 으로 전송합니다."
+    }
   },
   "| 绝地潜兵空降仓[僵尸] 冷却:120秒(共用) |": {
     "Translation": "Drop Pod for Special Forces [Humans] Cooldown: 120 seconds (shared)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 绝地潜兵空降仓[僵尸] 冷却:120秒(共用) |",
+      "TW": "| 絕地潛兵空降倉[殭屍] 冷卻:120秒(共用) |",
+      "US": "Drop Pod for Special Forces [Humans] Cooldown: 120 seconds (shared)",
+      "JP": "",
+      "KR": ""
+    }
   },
   "| 门将在15秒后打开 |": {
     "Translation": "The door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 门将在15秒后打开 |",
+      "TW": "| 門將在15秒後開啟 |",
+      "US": "The door will open in 15 seconds.",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "다이어트 문은 15 초 후에 다이어트 문을 열 것입니다."
+    }
   },
   "| 门已开启 |": {
     "Translation": "The door is open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 门已开启 |",
+      "TW": "| 門已開啟 |",
+      "US": "The door is open.",
+      "JP": "ドアがオープンしました。",
+      "KR": "문이 열려있다."
+    }
   },
   "| 门将在20秒后打开 |": {
     "Translation": "The door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 门将在20秒后打开 |",
+      "TW": "| 門將在20秒後開啟 |",
+      "US": "The door will open in 20 seconds.",
+      "JP": "ドアは20秒後に開きます。",
+      "KR": "20초 후에 문이 열리게 됩니다."
+    }
   },
   "| Door Opend |": {
     "Translation": "Door Opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Door Opened",
+      "JP": "オープンドア オープンドア",
+      "KR": "문을 열고 문을 열고"
+    }
   },
   "| 方块墙 冷却:60秒 持续:7秒 |": {
     "Translation": "Block Wall: Cooldown: 60 seconds, Duration: 7 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 方块墙 冷却:60秒 持续:7秒 |",
+      "TW": "| 方塊牆 冷卻:60秒 持續:7秒 |",
+      "US": "Block Wall: Cooldown: 60 seconds, Duration: 7 seconds",
+      "JP": "クロアチア 壁 冷却: 60 秒 持続: 7 秒 クロアチア",
+      "KR": "⁇  벽 냉각 : 60 초 지속 : 7 초  ⁇"
+    }
   },
   "| 作用:在前方生成阻挡僵尸的方块墙 |": {
     "Translation": "Effect: Generate a block wall ahead to block zombies.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 作用:在前方生成阻挡僵尸的方块墙 |",
+      "TW": "| 作用:在前方生成阻擋殭屍的方塊牆 |",
+      "US": "Effect: Generate a block wall ahead to block zombies.",
+      "JP": "ラジオの役割:前面にブロックするゾンビの四角壁のラジオを生成",
+      "KR": "⁇ 의 역할 : 앞에서  ⁇ 을 막는  ⁇ 의  ⁇   ⁇ 의  ⁇ 을 생성합니다."
+    }
   },
   "| Door will open in 20 Second |": {
     "Translation": "The door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "The door will open in 20 seconds.",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "| 电梯将在15秒后离开 |": {
     "Translation": "The elevator will leave in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 电梯将在15秒后离开 |",
+      "TW": "| 電梯將在15秒後離開 |",
+      "US": "The elevator will leave in 15 seconds.",
+      "JP": "エレベーターは15秒後にエレベーターを離れる。",
+      "KR": "엘리베이터는 15초 후에 엘리베이터를 떠날 것입니다."
+    }
   },
   "| 推力 冷却:60秒 持续:6.5秒 |": {
     "Translation": "Thrust Cooldown: 60 seconds, Duration: 6.5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 推力 冷却:60秒 持续:6.5秒 |",
+      "TW": "| 推力 冷卻:60秒 持續:6.5秒 |",
+      "US": "Thrust Cooldown: 60 seconds, Duration: 6.5 seconds",
+      "JP": "",
+      "KR": "⁇  압력 냉각 : 60 초 지속 : 6.5 초  ⁇"
+    }
   },
   "| 作用:生成跟随推力风，吹散前方僵尸 |": {
     "Translation": "Effect: Generate a thrust wind that blows away zombies ahead.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 作用:生成跟随推力风，吹散前方僵尸 |",
+      "TW": "| 作用:生成跟隨推力風，吹散前方殭屍 |",
+      "US": "Effect: Generate a thrust wind that blows away zombies ahead.",
+      "JP": "ラジオの役割: 追跡の圧力風を生成し、前面のゾンビのラジオを吹き飛ばす",
+      "KR": "⁇  역할 :  ⁇ 을 추적하는  ⁇ 을 생성하고, 앞에  ⁇ 을  ⁇ 을  ⁇ 다."
+    }
   },
   "| 定身球 冷却:35秒 持续:5秒 |": {
     "Translation": "Stasis Ball Cooldown: 35 seconds, Duration: 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 定身球 冷却:35秒 持续:5秒 |",
+      "TW": "| 定身球 冷卻:35秒 持續:5秒 |",
+      "US": "Stasis Ball Cooldown: 35 seconds, Duration: 5 seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   "| 作用:在前方生成球，触碰到的僵尸将无法移动 |": {
     "Translation": "Effect: Generate a ball ahead; zombies that touch it will be unable to move.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 作用:在前方生成球，触碰到的僵尸将无法移动 |",
+      "TW": "| 作用:在前方生成球，觸碰到的殭屍將無法移動 |",
+      "US": "Effect: Generate a ball ahead; zombies that touch it will be unable to move.",
+      "JP": "ラジオの役割:前面にボールを生成し、触れたゾンビはラジオを動かすことができません。",
+      "KR": "⁇ 의 역할 : 앞에서 공을 생성, 만지는 좀비는  ⁇ 을 움직일 수 없습니다."
+    }
   },
   "| 门将在15秒后开启 |": {
     "Translation": "The door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 门将在15秒后开启 |",
+      "TW": "| 門將在15秒後開啟 |",
+      "US": "The door will open in 15 seconds.",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "다이어트 문은 15초 후에 다이어트 문이 열립니다."
+    }
   },
   "| 门将在20秒后开启 |": {
     "Translation": "The door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 门将在20秒后开启 |",
+      "TW": "| 門將在20秒後開啟 |",
+      "US": "The door will open in 20 seconds.",
+      "JP": "ドアは20秒後に開きます。",
+      "KR": "20초 후에 문이 열리게 됩니다."
+    }
   },
   "| 25 |": {
     "Translation": "25",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 25 |",
+      "TW": "| 25 |",
+      "US": "| 25 |",
+      "JP": "| 25 |",
+      "KR": "| 25 |"
+    }
   },
   "| 最后的房间已打开.. |": {
     "Translation": "The final room has been opened..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 最后的房间已打开.. |",
+      "TW": "| 最後的房間已開啟.. |",
+      "US": "The final room has been opened..",
+      "JP": "最後の部屋がオープンしました♪",
+      "KR": "마지막 방은 열려있다.  ⁇"
+    }
   },
   "Aoraitsu:Reload | Ver.Swan": {
     "Translation": "Aoraitsu:Reload | Ver.Swan",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Aoraitsu:Reload | Ver.Swan",
+      "JP": "Aoraitsu:Reload バージョン Ver.Swan",
+      "KR": "Aoraitsu:Reload  ⁇  Ver.Swan의 발음을 Ver.Swan [en]"
+    }
   }
 }

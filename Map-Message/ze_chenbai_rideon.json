@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "10秒后将会传送": {
     "Translation": "Teleport in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后将会传送",
+      "TW": "10秒後將會傳送",
+      "US": "Teleport in 10 seconds",
+      "JP": "10秒後には送信します。",
+      "KR": "10초 후에 전송됩니다."
+    }
   }
 }

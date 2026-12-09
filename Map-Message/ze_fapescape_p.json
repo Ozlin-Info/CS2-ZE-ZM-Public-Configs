@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Level 1 ": {
     "Translation": " Level 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " Turning music on ": {
     "Translation": " Turning music on ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐已开启",
+      "TW": "音樂已開啟",
+      "US": "Music enabled",
+      "JP": "音楽オン",
+      "KR": "음악 켜짐"
+    }
   },
   " Player has picked up Flamethrower ": {
     "Translation": " Player has picked up Flamethrower ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起Flamethrower",
+      "TW": "玩家拿起Flamethrower",
+      "US": "Player has picked up Flamethrower",
+      "JP": "プレイヤーがFlamethrowerを買った。",
+      "KR": "플레이어가 Flamethrower를 획득했습니다."
+    }
   },
   " Player has picked up PushGun ": {
     "Translation": " Player has picked up PushGun ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收集了PushGun",
+      "TW": "玩家收集了PushGun",
+      "US": "Player has picked up PushGun",
+      "JP": "プレイヤーがPushGunを獲得",
+      "KR": "플레이어는 PushGun을 획득했습니다."
+    }
   },
   " Player has picked up Explosive Mines ": {
     "Translation": " Player has picked up Explosive Mines ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收集了爆炸矿",
+      "TW": "玩家收集了爆炸礦",
+      "US": "Player has picked up Explosive Mines",
+      "JP": "プレーヤーが爆発鉱山を採掘",
+      "KR": "플레이어가 폭발 광산을 획득했다."
+    }
   },
   " Player has picked up HandCannon ": {
     "Translation": " Player has picked up HandCannon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收拾了HandCannon",
+      "TW": "玩家收拾了HandCannon",
+      "US": "Player has picked up HandCannon",
+      "JP": "プレイヤーがハンドキャノンを取り上げた。",
+      "KR": "플레이어는 HandCannon을 꺼냈습니다."
+    }
   },
   " Player has picked up Ammo Box ": {
     "Translation": " Player has picked up Ammo Box ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收拾了 Ammo Box",
+      "TW": "玩家收拾了 Ammo Box",
+      "US": "Player has picked up Ammo Box",
+      "JP": "プレイヤーがアムボックスを取り上げた。",
+      "KR": "플레이어는 Ammo Box을 꺼냈습니다."
+    }
   },
   " Player has picked up Grenade Maker ": {
     "Translation": " Player has picked up Grenade Maker ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收集了Grenade Maker",
+      "TW": "玩家收集了Grenade Maker",
+      "US": "Player has picked up Grenade Maker",
+      "JP": "プレイヤーがグレナードメーカーを獲得",
+      "KR": "플레이어가 그레나드 메이커를 획득했습니다."
+    }
   },
   " Door opens in 35 seconds ": {
     "Translation": " Door opens in 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 35 秒后打开！",
+      "TW": "門將在 35 秒後開啟！",
+      "US": "Door opens in 35 seconds!",
+      "JP": "35秒後に扉が開く！",
+      "KR": "35초 후 문이 열립니다!"
+    }
   },
   " Door opens in 25 seconds ": {
     "Translation": " Door opens in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " 10 seconds left ": {
     "Translation": " 10 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " Door is Opening ": {
     "Translation": " Door is Opening ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门正在打开",
+      "TW": "門正在開啟",
+      "US": "Door is Opening",
+      "JP": "ドアが開く",
+      "KR": "문이 열려있다"
+    }
   },
   " Player has picked up Heal ": {
     "Translation": " Player has picked up Heal ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收拾了治愈",
+      "TW": "玩家收拾了治癒",
+      "US": "Player has picked up Heal",
+      "JP": "プレイヤーは癒しを",
+      "KR": "플레이어는 치유를 받았다."
+    }
   },
   " Gate opening ": {
     "Translation": " Gate opening ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放",
+      "TW": "門開放",
+      "US": "Gate opening",
+      "JP": "ドアオープン",
+      "KR": "문 열기"
+    }
   },
   " Door Opening in 25 seconds! ": {
     "Translation": " Door Opening in 25 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " FALL BACK ": {
     "Translation": " FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " Hold for 15 seconds! ": {
     "Translation": " Hold for 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Hold for 15 seconds!",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " Hold for a bit more! ": {
     "Translation": " Hold for a bit more! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持一点点更多!",
+      "TW": "保持一點點更多!",
+      "US": "Hold for a bit more!",
+      "JP": "もう少し続けて!",
+      "KR": "조금 더 붙잡아 주세요!"
+    }
   },
   " Teleporter Activates in 20 Seconds ": {
     "Translation": " Teleporter Activates in 20 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电视台在20秒内启动",
+      "TW": "電視臺在20秒內啟動",
+      "US": "Teleporter Activates in 20 Seconds",
+      "JP": "テレビは20秒で起動します。",
+      "KR": "텔레포터는 20초 만에 활성화됩니다."
+    }
   },
   " Player has picked up Lego Maker ": {
     "Translation": " Player has picked up Lego Maker ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收集了LEGO Maker",
+      "TW": "玩家收集了LEGO Maker",
+      "US": "Player has picked up Lego Maker",
+      "JP": "プレイヤーがLEGO Makerを買収",
+      "KR": "플레이어가 레고 메이커를 획득했습니다."
+    }
   },
   " Door Opens in 30 seconds ": {
     "Translation": " Door Opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " OH NOOES ": {
     "Translation": " OH NOOES ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺伊斯",
+      "TW": "諾伊斯",
+      "US": "OH NOOES",
+      "JP": "ノイズ",
+      "KR": "오 노아스"
+    }
   },
   " KILL RICK ASTLEY BEFORE HE RICKROLLS US! ": {
     "Translation": " KILL RICK ASTLEY BEFORE HE RICKROLLS US! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杀了里克·阿斯特利,在他打败我们之前!",
+      "TW": "殺了裡克·阿斯特利,在他打敗我們之前!",
+      "US": "KILL RICK ASTLEY BEFORE HE RICKROLLS US!",
+      "JP": "リック・アストリーを殺す前に、彼は私たちを追いかける!",
+      "KR": "그가 우리를 망치기 전에 Rick Astley를 죽이십시오!"
+    }
   }
 }

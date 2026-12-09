@@ -1,499 +1,1276 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by SonicTheHitManHog/RelaxingWalls": {
     "Translation": "Map by SonicTheHitManHog/RelaxingWalls",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SonicTheHitManHog/RelaxingWalls",
+      "TW": "地圖作者：SonicTheHitManHog/RelaxingWalls",
+      "US": "Map by SonicTheHitManHog/RelaxingWalls",
+      "JP": "マップ制作：SonicTheHitManHog/RelaxingWalls",
+      "KR": "맵 제작: SonicTheHitManHog/RelaxingWalls"
+    }
   },
   "LEVEL  BOX WITH A LIGHT IN IT": {
     "Translation": "LEVEL  BOX WITH A LIGHT IN IT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "带有光的盒子",
+      "TW": "帶有光的盒子",
+      "US": "LEVEL  BOX WITH A LIGHT IN IT",
+      "JP": "レベルボックスとその光",
+      "KR": "레벨 박스, 그 안에 빛이"
+    }
   },
   "Hold off as the zombies spawn until you're teleport to 1 of the 9 maps!": {
     "Translation": "Hold off as the zombies spawn until you're teleport to 1 of the 9 maps!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Hold off as the zombies spawn until you're teleport to 1 of the 9 maps!",
+      "JP": "ゾンビがスパイするように、9つの地図の1つにテレポートされるまで止めましょう!",
+      "KR": ""
+    }
   },
   "Teleporting in 20secs!": {
     "Translation": "Teleporting in 20secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20 秒后传送！",
+      "TW": "20 秒後傳送！",
+      "US": "Teleport in 20 seconds!",
+      "JP": "20秒後に転送される！",
+      "KR": "20초 후 순간이동합니다!"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "Good Luck!!": {
     "Translation": "Good Luck!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运！",
+      "TW": "祝你好運！",
+      "US": "Good luck!",
+      "JP": "幸運を祈る！",
+      "KR": "행운을 빕니다!"
+    }
   },
   "LEVEL  ICE CAP ESCAPE": {
     "Translation": "LEVEL  ICE CAP ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冰川高潮逃脱",
+      "TW": "冰川高潮逃脫",
+      "US": "LEVEL  ICE CAP ESCAPE",
+      "JP": "アイス・カップ 脱出",
+      "KR": "빙하 캡 탈출"
+    }
   },
   "LEVEL  ZOMBIE DEATHRUN": {
     "Translation": "LEVEL  ZOMBIE DEATHRUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVEL  ZOMBIE DEATHRUN",
+      "JP": "レベル ゾンビ デアトルーン",
+      "KR": "레벨 좀비 죽음"
+    }
   },
   "Shoot wisely!": {
     "Translation": "Shoot wisely!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "明智射击!",
+      "TW": "明智射擊!",
+      "US": "Shoot wisely!",
+      "JP": "賢く撃つ!",
+      "KR": "똑똑하게 촬영하라!"
+    }
   },
   "Zombies try to trap the CTs!": {
     "Translation": "Zombies try to trap the CTs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies try to trap the CTs!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "CTs have 120secs to escape as the temple's curse spreads! ": {
     "Translation": "CTs have 120secs to escape as the temple's curse spreads! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CTs have 120secs to escape as the temple's curse spreads!",
+      "JP": "CTsは、寺院の呪いが広がるにつれて逃げるために120秒を持っています!",
+      "KR": ""
+    }
   },
   "The curse has reached spawn! ": {
     "Translation": "The curse has reached spawn! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The curse has reached spawn!",
+      "JP": "呪いがスパイに到達した!",
+      "KR": "저주가  ⁇ 에 이르렀다!"
+    }
   },
   "LEVEL  FAIL NADES": {
     "Translation": "LEVEL  FAIL NADES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "低低低低",
+      "TW": "低低低低",
+      "US": "LEVEL  FAIL NADES",
+      "JP": "レベル フィールドナッツ",
+      "KR": "레벨 파일 나데스"
+    }
   },
   "Zombie will arrive in 10secs!": {
     "Translation": "Zombie will arrive in 10secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在10秒内到达!",
+      "TW": "殭屍將在10秒內到達!",
+      "US": "Zombie will arrive in 10secs!",
+      "JP": "ゾンビは10秒で到着!",
+      "KR": ""
+    }
   },
   "Split up on each side or group up on one! Just keep the zombies back until the valves on both sides are unlocked! ": {
     "Translation": "Split up on each side or group up on one! Just keep the zombies back until the valves on both sides are unlocked! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "分裂在每侧或组成在一个! 只要保持僵尸回来,直到两侧的阀门被打开!",
+      "TW": "分裂在每側或組成在一個! 只要保持殭屍回來,直到兩側的閥門被開啟!",
+      "US": "Split up on each side or group up on one! Just keep the zombies back until the valves on both sides are unlocked!",
+      "JP": "各側に分割するか、それぞれの側に分割するか! 両側のバルブが解除されるまでゾンビを振り返るだけです!",
+      "KR": "각 측면에 분할하거나 하나에 그룹을!두 측면의 밸브가 열릴 때까지 좀비를 다시 유지하십시오!"
+    }
   },
   "Valves unlocked in 35secs!": {
     "Translation": "Valves unlocked in 35secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阀门在35秒内开锁!",
+      "TW": "閥門在35秒內開鎖!",
+      "US": "Valves unlocked in 35secs!",
+      "JP": "バルブは35秒で開封!",
+      "KR": "밸브는 35초 안에 열려 있습니다!"
+    }
   },
   "Valves are stuck! BREAK THEM! Only 20secs to destroy both!": {
     "Translation": "Valves are stuck! BREAK THEM! Only 20secs to destroy both!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阀门被抓住了!打破它!只有20秒才能摧毁两者!",
+      "TW": "閥門被抓住了!打破它!只有20秒才能摧毀兩者!",
+      "US": "Valves are stuck! BREAK THEM! Only 20secs to destroy both!",
+      "JP": "タンパク質は閉じ込められています!それらを破壊! 両方を破壊するための20秒だけ!",
+      "KR": "밸브가 막혀있다!그것을 파괴하십시오! 20초만 두 가지를 파괴하십시오!"
+    }
   },
   "If one side overrun start chucking nades over to break the valve!": {
     "Translation": "If one side overrun start chucking nades over to break the valve!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "If one side overrun start chucking nades over to break the valve!",
+      "JP": "片側が乗り越えれば、バルバルを壊すためにナードを切るようになります!",
+      "KR": "만약 한쪽이 지나가면 밸브를 깨뜨리기 위해 꼬리를 흔들기 시작한다!"
+    }
   },
   "LEVEL  CARPET ESCAPE": {
     "Translation": "LEVEL  CARPET ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "卡普特逃脱",
+      "TW": "卡普特逃脫",
+      "US": "LEVEL  CARPET ESCAPE",
+      "JP": "レベルのカルペット 脱出",
+      "KR": "고급 카페 탈출"
+    }
   },
   "Take the Carpet and make your way to the escape door! ": {
     "Translation": "Take the Carpet and make your way to the escape door! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拿起地毯,走到逃避之门!",
+      "TW": "拿起地毯,走到逃避之門!",
+      "US": "Take the Carpet and make your way to the escape door!",
+      "JP": "カーペットを取って、逃げるドアに向かって道を歩く!",
+      "KR": "카펫을 가져와 도망 문의 길을 만들어보세요!"
+    }
   },
   "LEVEL  OPEN FIELD": {
     "Translation": "LEVEL  OPEN FIELD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地板开放",
+      "TW": "地板開放",
+      "US": "LEVEL  OPEN FIELD",
+      "JP": "レベルオープンフィールド",
+      "KR": "레벨 오픈 필드"
+    }
   },
   "Survive for 90secs": {
     "Translation": "Survive for 90secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存90秒",
+      "TW": "生存90秒",
+      "US": "Survive for 90secs",
+      "JP": "90秒で生き残る",
+      "KR": "90초 동안 살아남기"
+    }
   },
   "Beware K.'s SlenderMan! ": {
     "Translation": "Beware K.'s SlenderMan! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意K的SlenderMan!",
+      "TW": "注意K的SlenderMan!",
+      "US": "Beware K.'s SlenderMan!",
+      "JP": "気をつけて、Kのスレンダーマン!",
+      "KR": "K's SlenderMan에 대해 조심하세요!"
+    }
   },
   "LEVEL  COUCH ESCAPE": {
     "Translation": "LEVEL  COUCH ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "高级别逃跑",
+      "TW": "高階別逃跑",
+      "US": "LEVEL  COUCH ESCAPE",
+      "JP": "レベル 試練 脱出",
+      "KR": "도우치 탈출"
+    }
   },
   "Shoot the couch into the marked boxes to break the barriers and make your way to the escape tunnel in 180secs!": {
     "Translation": "Shoot the couch into the marked boxes to break the barriers and make your way to the escape tunnel in 180secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击沙发到标记的盒子打破障碍,并在180秒内走向逃避隧道!",
+      "TW": "射擊沙發到標記的盒子打破障礙,並在180秒內走向逃避隧道!",
+      "US": "Shoot the couch into the marked boxes to break the barriers and make your way to the escape tunnel in 180secs!",
+      "JP": "障壁を打ち破り、180秒で脱出トンネルへ向かうために、カフェをマークボックスに投げ込んでください!",
+      "KR": "장벽을 깨고 180초 안에 탈출 터널으로 가는 길을 쏘십시오!"
+    }
   },
   "If the world is going to end at least you'll have a warm seat!": {
     "Translation": "If the world is going to end at least you'll have a warm seat!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果世界即将结束,至少你会有一个温暖的座位!",
+      "TW": "如果世界即將結束,至少你會有一個溫暖的座位!",
+      "US": "If the world is going to end at least you'll have a warm seat!",
+      "JP": "もし世界が終わるなら、少なくともあなたは暖かい座席を持つでしょう!",
+      "KR": "세상이 끝나면 적어도 당신은 따뜻한 자리를 갖게 될 것입니다!"
+    }
   },
   "Zombie barrier breaking in 20secs get moving!": {
     "Translation": "Zombie barrier breaking in 20secs get moving!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打破的僵尸障碍正在移动!",
+      "TW": "20秒內打破的殭屍障礙正在移動!",
+      "US": "Zombie barrier breaking in 20secs get moving!",
+      "JP": "20秒で壊れたゾンビの障壁が動く!",
+      "KR": "20초 만에 붕괴되는 좀비 장벽이 움직인다!"
+    }
   },
   "LEVEL  INTERSTELLAR ESCAPE 9": {
     "Translation": "LEVEL  INTERSTELLAR ESCAPE 9",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "星际逃避9级",
+      "TW": "星際逃避9級",
+      "US": "LEVEL  INTERSTELLAR ESCAPE 9",
+      "JP": "レベル インターステラル 脱出 9",
+      "KR": "⁇ 스텔러 탈출 9"
+    }
   },
   "Make your way from train to train until you reach the Black Express!": {
     "Translation": "Make your way from train to train until you reach the Black Express!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从火车到火车,直到你到达黑色快递!",
+      "TW": "從火車到火車,直到你到達黑色快遞!",
+      "US": "Make your way from train to train until you reach the Black Express!",
+      "JP": "ブラックエクスプレスに到着するまで、電車から電車へ行ってください!",
+      "KR": "블랙 익스프레스에 도달 할 때까지 기차에서 기차로 이동하십시오!"
+    }
   },
   "LEVEL  CLASSIC": {
     "Translation": "LEVEL  CLASSIC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "级别经典",
+      "TW": "級別經典",
+      "US": "LEVEL  CLASSIC",
+      "JP": "クラシックレベル",
+      "KR": "클래식 수준"
+    }
   },
   "Zombie will arrive in 20secs!": {
     "Translation": "Zombie will arrive in 20secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在20秒内到达!",
+      "TW": "殭屍將在20秒內到達!",
+      "US": "Zombie will arrive in 20secs!",
+      "JP": "ゾンビは20秒で到着!",
+      "KR": "좀비는 20초 안에 도착할 것입니다!"
+    }
   },
   "Survive for 75secs!": {
     "Translation": "Survive for 75secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "75秒的生存!",
+      "TW": "75秒的生存!",
+      "US": "Survive for 75secs!",
+      "JP": "75秒で生き残る!",
+      "KR": "75초까지 살아남아라!"
+    }
   },
   "Survive for 15secs!": {
     "Translation": "Survive for 15secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存15秒!",
+      "TW": "生存15秒!",
+      "US": "Survive for 15secs!",
+      "JP": "15秒で生き残る!",
+      "KR": "15초 동안 살아남으세요!"
+    }
   },
   "Don't Delay!": {
     "Translation": "Don't Delay!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要延迟!",
+      "TW": "不要延遲!",
+      "US": "Don't Delay!",
+      "JP": "遅刻しないで!",
+      "KR": "지연하지 마세요!"
+    }
   },
   "LEVEL CITY NIGHT ESCAPE": {
     "Translation": "LEVEL CITY NIGHT ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "夜间城市逃避",
+      "TW": "夜間城市逃避",
+      "US": "LEVEL CITY NIGHT ESCAPE",
+      "JP": "街の夜の流れ",
+      "KR": "밤에 도망가는 도시"
+    }
   },
   "Cargo door opening in 15secs!": {
     "Translation": "Cargo door opening in 15secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "充电门在15秒内开放!",
+      "TW": "充電門在15秒內開放!",
+      "US": "Cargo door opening in 15secs!",
+      "JP": "15秒でドアを開く!",
+      "KR": "15초 안에 문을 열어보세요!"
+    }
   },
   "Emergency doors closing in 10secs!": {
     "Translation": "Emergency doors closing in 10secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "紧急门在10秒内关闭",
+      "TW": "緊急門在10秒內關閉",
+      "US": "Emergency doors closing in 10secs!",
+      "JP": "緊急ドアは10秒で閉鎖!",
+      "KR": "긴급 문은 10초 안에 닫습니다!"
+    }
   },
   "Boxcar door opening in 10secs!": {
     "Translation": "Boxcar door opening in 10secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "盒子门在10秒内打开!",
+      "TW": "盒子門在10秒內開啟!",
+      "US": "Boxcar door opening in 10secs!",
+      "JP": "ボクシングドアは10秒でオープン!",
+      "KR": "10초 안에 문을 열어보세요!"
+    }
   },
   "Final express door opening in 25secs!": {
     "Translation": "Final express door opening in 25secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的快速门在25秒内开放!",
+      "TW": "最後的快速門在25秒內開放!",
+      "US": "Final express door opening in 25secs!",
+      "JP": "25秒で最終ドアオープン!",
+      "KR": "최종 엑스프레스 문 열기 25secs!"
+    }
   },
   "Final express door open!": {
     "Translation": "Final express door open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一口口门开放!",
+      "TW": "最後一口口門開放!",
+      "US": "Final express door open!",
+      "JP": "最後のドアはオープン!",
+      "KR": "마지막 문이 열려 있습니다!"
+    }
   },
   "Teleporting to next map!": {
     "Translation": "Teleporting to next map!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting to next map!",
+      "JP": "",
+      "KR": "다음 지도로 전송!"
+    }
   },
   "Elevator 1 coming in 10secs!": {
     "Translation": "Elevator 1 coming in 10secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯1在10秒内到达!",
+      "TW": "電梯1在10秒內到達!",
+      "US": "Elevator 1 coming in 10secs!",
+      "JP": "エレベーター1が10秒で登場!",
+      "KR": "엘리베이터 1은 10초 안에 도착합니다!"
+    }
   },
   "Elevator 1 leaving in 5secs!": {
     "Translation": "Elevator 1 leaving in 5secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯1在5秒内离开!",
+      "TW": "電梯1在5秒內離開!",
+      "US": "Elevator 1 leaving in 5secs!",
+      "JP": "エレベーター1は5秒で出る!",
+      "KR": "엘리베이터 1은 5초 안에 출발합니다!"
+    }
   },
   "Power lost. Shoot the doors!": {
     "Translation": "Power lost. Shoot the doors!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Power lost. Shoot the doors!",
+      "JP": "パワーを失い、ドアを撃つ!",
+      "KR": "힘을 잃어버린다 - 문을 쏘라!"
+    }
   },
   "Hold until the escape helicopter comes in pick you up!": {
     "Translation": "Hold until the escape helicopter comes in pick you up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持,直到逃避直升机来接你!",
+      "TW": "保持,直到逃避直升機來接你!",
+      "US": "Hold until the escape helicopter comes in pick you up!",
+      "JP": "ヘリコプターがあなたを引き上げるまで続けてください!",
+      "KR": "탈출 헬리콥터가 당신을 잡을 때까지 유지!"
+    }
   },
   "Fall Back Balcony open!": {
     "Translation": "Fall Back Balcony open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回归阳台开放!",
+      "TW": "迴歸陽臺開放!",
+      "US": "Fall Back Balcony open!",
+      "JP": "バルコニーがオープン!",
+      "KR": "다시 발코니가 열려 있습니다!"
+    }
   },
   "Helicopter coming in 5secs!": {
     "Translation": "Helicopter coming in 5secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在5秒内到达!",
+      "TW": "直升機在5秒內到達!",
+      "US": "Helicopter coming in 5secs!",
+      "JP": "ヘリコプターが5秒で登場!",
+      "KR": "헬리콥터가 5초 안에 도착합니다!"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "OH SH!!": {
     "Translation": "OH SH!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "啊啊啊啊啊啊!",
+      "TW": "啊啊啊啊啊啊!",
+      "US": "OH SH!!",
+      "JP": "",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   },
   "Hold W to go faster and S to slow down!": {
     "Translation": "Hold W to go faster and S to slow down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持 W 走得更快, S 放慢!",
+      "TW": "保持 W 走得更快, S 放慢!",
+      "US": "Hold W to go faster and S to slow down!",
+      "JP": "速くなるためにWを保持し、Sを遅らせるために!",
+      "KR": "W를 더 빨리 움직이고 S를 느리게 움직이십시오!"
+    }
   },
   "Jump and be careful not to hit to many stoppers!": {
     "Translation": "Jump and be careful not to hit to many stoppers!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳跃,小心不要碰到很多阻塞者!",
+      "TW": "跳躍,小心不要碰到很多阻塞者!",
+      "US": "Jump and be careful not to hit to many stoppers!",
+      "JP": "ジャンプして、多くのブレーカーに触れないように気をつけましょう!",
+      "KR": "점프하고 많은 멈추지 않도록 조심하십시오!"
+    }
   },
   "Carpet leaving in 3secs!": {
     "Translation": "Carpet leaving in 3secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地毯在3秒内放下!",
+      "TW": "地毯在3秒內放下!",
+      "US": "Carpet leaving in 3secs!",
+      "JP": "3セクションで出るカバー!",
+      "KR": "3secs에서 카펫을 벗어!"
+    }
   },
   "Door breaking in 10secs!": {
     "Translation": "Door breaking in 10secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内打破门!",
+      "TW": "10秒內打破門!",
+      "US": "Door breaking in 10secs!",
+      "JP": "10秒でドアを壊す!",
+      "KR": "10초 안에 문을 찢어 버린다!"
+    }
   },
   "Hurry through the warehouse while the carpet passes under!": {
     "Translation": "Hurry through the warehouse while the carpet passes under!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快点穿过仓库,地毯就落下了!",
+      "TW": "快點穿過倉庫,地毯就落下了!",
+      "US": "Hurry through the warehouse while the carpet passes under!",
+      "JP": "地毯が下がる間、倉庫を通って急いでください!",
+      "KR": "지붕이 지나가는 동안 창고를 통해 서둘러!"
+    }
   },
   "Shoot the Block!": {
     "Translation": "Shoot the Block!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击区块!",
+      "TW": "射擊區塊!",
+      "US": "Shoot the Block!",
+      "JP": "ブロックを撃つ!",
+      "KR": "블록을 쏘라!"
+    }
   },
   "Defend for 35secs as the Carpet...refuels...?": {
     "Translation": "Defend for 35secs as the Carpet...refuels...?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守35秒,像地毯......燃料......",
+      "TW": "防守35秒,像地毯......燃料......",
+      "US": "Defend for 35secs as the Carpet...refuels...?",
+      "JP": "35秒間防衛する...カーペットが燃料...",
+      "KR": "35초 동안 방어하십시오 카펫이 ... 연료를 ..."
+    }
   },
   "Carpet leaves in 5secs!": {
     "Translation": "Carpet leaves in 5secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地毯在5秒内放下!",
+      "TW": "地毯在5秒內放下!",
+      "US": "Carpet leaves in 5secs!",
+      "JP": "5セクションでカバーをリリース!",
+      "KR": "5초 안에 잎을  ⁇ 다!"
+    }
   },
   "Teleporting to FINAL MAP!": {
     "Translation": "Teleporting to FINAL MAP!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting to FINAL MAP!",
+      "JP": "",
+      "KR": "최종 지도로 전송!"
+    }
   },
   "FINAL LEVEL  ZOMBIE MURDER": {
     "Translation": "FINAL LEVEL  ZOMBIE MURDER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一级僵尸杀手",
+      "TW": "最後一級殭屍殺手",
+      "US": "FINAL LEVEL  ZOMBIE MURDER",
+      "JP": "最終レベルのゾンビ殺人犯",
+      "KR": "최종 레벨 좀비 살인자"
+    }
   },
   "Zombies will arrive soon!": {
     "Translation": "Zombies will arrive soon!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸即将到来!",
+      "TW": "殭屍即將到來!",
+      "US": "Zombies will arrive soon!",
+      "JP": "ゾンビが近いうちにやってくる!",
+      "KR": "좀비가 곧 도착합니다!"
+    }
   },
   "Hold the sign for 20secs!": {
     "Translation": "Hold the sign for 20secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持信号20秒!",
+      "TW": "保持訊號20秒!",
+      "US": "Hold the sign for 20secs!",
+      "JP": "20セクシーでシグナルを保つ!",
+      "KR": "20초 동안 신호를 유지하십시오!"
+    }
   },
   "FINAL BOSS INCOMING!": {
     "Translation": "FINAL BOSS INCOMING!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "FINAL BOSS INCOMING!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "ZOMBIE is about to collapse! GET OFF!": {
     "Translation": "ZOMBIE is about to collapse! GET OFF!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE is about to collapse! GET OFF!",
+      "JP": "ゾンビが崩壊する! 消え去る!",
+      "KR": "좀비가 붕괴될 예정입니다! 멈추세요!"
+    }
   },
   "JUMP OFF!": {
     "Translation": "JUMP OFF!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳出吧!",
+      "TW": "跳出吧!",
+      "US": "JUMP OFF!",
+      "JP": "ジャンプ!",
+      "KR": "점프를 꺼내!"
+    }
   },
   "Shoot it before your knocked off!!": {
     "Translation": "Shoot it before your knocked off!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击它之前你的打击!!!",
+      "TW": "射擊它之前你的打擊!!!",
+      "US": "Shoot it before your knocked off!!",
+      "JP": "撃つ前に撃つ!!",
+      "KR": "당신이 꺼지기 전에 그것을 촬영하십시오!!"
+    }
   },
   "Final attack will be charged in 60secs!!": {
     "Translation": "Final attack will be charged in 60secs!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的攻击将在60秒内被收取!!!",
+      "TW": "最後的攻擊將在60秒內被收取!!!",
+      "US": "Final attack will be charged in 60secs!!",
+      "JP": "最終回は60秒以内に発行されます!!!",
+      "KR": "최종 공격은 60초 안에 충전될 예정입니다!!"
+    }
   },
   "Watch out for...barrel...attacks...?": {
     "Translation": "Watch out for...barrel...attacks...?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看吧......巴雷尔......攻击....................................................................................................................................................................................................................................................................................",
+      "TW": "看吧......巴雷爾......攻擊....................................................................................................................................................................................................................................................................................",
+      "US": "Watch out for...barrel...attacks...?",
+      "JP": "バレエ...攻撃...攻撃...",
+      "KR": "바르셀로나를 쳐다보며... 공격..."
+    }
   },
   "The Boss has been weakened But it will recover in 60secs and use its final attack!": {
     "Translation": "The Boss has been weakened But it will recover in 60secs and use its final attack!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The Boss has been weakened But it will recover in 60secs and use its final attack!",
+      "JP": "ボスは弱体化したが、60秒で回復し、最終攻撃を利用する!",
+      "KR": "보스는 약해졌지만 60초 안에 회복하고 최종 공격을 이용할 것입니다!"
+    }
   },
   "CT's will have to jump off and activate the switches!": {
     "Translation": "CT's will have to jump off and activate the switches!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CT's will have to jump off and activate the switches!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Turn on all 4 to FINISH IT OFF and activate the Orb Teleport!": {
     "Translation": "Turn on all 4 to FINISH IT OFF and activate the Orb Teleport!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Turn on all 4 to FINISH IT OFF and activate the Orb Teleport!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Switch 1 Unlocked!": {
     "Translation": "Switch 1 Unlocked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "交换机1 开锁!",
+      "TW": "交換機1 開鎖!",
+      "US": "Switch 1 Unlocked!",
+      "JP": "スイッチ1 オフ!",
+      "KR": "스위치 1 개가 열려 있습니다!"
+    }
   },
   "Switch Activated!": {
     "Translation": "Switch Activated!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Switch 已启动!",
+      "TW": "Switch 已啟動!",
+      "US": "Switch Activated!",
+      "JP": "スイッチが起動!",
+      "KR": "스위치가 활성화되었습니다!"
+    }
   },
   "HURRY UP!!!": {
     "Translation": "HURRY UP!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "HURRY UP!!!",
+      "JP": "ハンターアップ!!!",
+      "KR": "고급스러워 하세요!!"
+    }
   },
   "All Switches ON!!": {
     "Translation": "All Switches ON!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有交换机!!",
+      "TW": "所有交換機!!",
+      "US": "All Switches ON!!",
+      "JP": "すべてのスイッチは!!",
+      "KR": "모든 스위치가 있습니다!!"
+    }
   },
   "PORTAL COLLAPSING IN 10secs!! ": {
     "Translation": "PORTAL COLLAPSING IN 10secs!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内打破门户!!",
+      "TW": "10秒內打破門戶!!",
+      "US": "PORTAL COLLAPSING IN 10secs!!",
+      "JP": "ポータルは10秒で完成!!",
+      "KR": "10초 안에 포털 캡처!!"
+    }
   },
   "JUMP INTO THE ORB!!": {
     "Translation": "JUMP INTO THE ORB!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳进了乐队!!!",
+      "TW": "跳進了樂隊!!!",
+      "US": "JUMP INTO THE ORB!!",
+      "JP": "オーブンに飛び込む!!",
+      "KR": "오르바이트에 들어가기 위해서!!"
+    }
   },
   "Hold these crates while someone breaks the barrier and gets the couch going!": {
     "Translation": "Hold these crates while someone breaks the barrier and gets the couch going!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这些切割,而有人打破障碍,并得到沙发走!",
+      "TW": "保持這些切割,而有人打破障礙,並得到沙發走!",
+      "US": "Hold these crates while someone breaks the barrier and gets the couch going!",
+      "JP": "誰かが障壁を打ち破り、ソファーを手に入れる間、これらのクラットを保持します!",
+      "KR": "누군가가 장벽을 깨고 소파가 떠날 때까지 이 크레이트를 유지하십시오!"
+    }
   },
   "Barrier breaking in 5secs!": {
     "Translation": "Barrier breaking in 5secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内打破障碍!",
+      "TW": "5秒內打破障礙!",
+      "US": "Barrier breaking in 5secs!",
+      "JP": "5秒で障壁を破る!",
+      "KR": "5초 안에 장벽을 깨는 것!"
+    }
   },
   "Hurry under! Zombie block planks breaking in 15secs!": {
     "Translation": "Hurry under! Zombie block planks breaking in 15secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快点下!僵尸在15秒内破裂!",
+      "TW": "快點下!殭屍在15秒內破裂!",
+      "US": "Hurry under! Zombie block planks breaking in 15secs!",
+      "JP": "",
+      "KR": "좀비 블록 플래크가 15초 안에 붕괴!"
+    }
   },
   "Couch Only! Take the alleyway!": {
     "Translation": "Couch Only! Take the alleyway!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只好! 就好! 就好! 就好!",
+      "TW": "只好! 就好! 就好! 就好!",
+      "US": "Couch Only! Take the alleyway!",
+      "JP": "",
+      "KR": "오직 침대만 챙겨주세요!"
+    }
   },
   "Only 60secs left!": {
     "Translation": "Only 60secs left!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下60秒!",
+      "TW": "只剩下60秒!",
+      "US": "Only 60secs left!",
+      "JP": "残り60秒!",
+      "KR": "60초만 남았습니다!"
+    }
   },
   "HOLD the first tunnel crates while the others gets the couch out of the maintenance path and break the barriers!": {
     "Translation": "HOLD the first tunnel crates while the others gets the couch out of the maintenance path and break the barriers!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持第一条隧道切割,而其他人则将沙发从维护路线中脱颖而出,打破障碍!",
+      "TW": "保持第一條隧道切割,而其他人則將沙發從維護路線中脫穎而出,打破障礙!",
+      "US": "HOLD the first tunnel crates while the others gets the couch out of the maintenance path and break the barriers!",
+      "JP": "最初のトンネルを切り落とし、他のトンネルは保守ルートからソファーを出し、障壁を打ち破る!",
+      "KR": "첫 번째 터널을 찢어 버리고 다른 사람들은 유지 보수 경로에서 소파를 얻고 장벽을 깨뜨립니다!"
+    }
   },
   "LEVEL -- BOX WITH A LIGHT IN IT": {
     "Translation": "LEVEL -- BOX WITH A LIGHT IN IT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:盒子里有光",
+      "TW": "上一篇:盒子裡有光",
+      "US": "LEVEL -- BOX WITH A LIGHT IN IT",
+      "JP": "レベル - Box With A Light In It",
+      "KR": "레벨 - 그것에 빛을 가진 상자"
+    }
   },
   "LEVEL-- CITY NIGHT ESCAPE": {
     "Translation": "LEVEL-- CITY NIGHT ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 城市夜间逃避",
+      "TW": "上一篇: 城市夜間逃避",
+      "US": "LEVEL-- CITY NIGHT ESCAPE",
+      "JP": "レベル - 街の夜の脱出",
+      "KR": "도시 - 도시 밤 탈출"
+    }
   },
   "LEVEL -- ICE CAP ESCAPE": {
     "Translation": "LEVEL -- ICE CAP ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 冰川逃脱",
+      "TW": "上一篇: 冰川逃脫",
+      "US": "LEVEL -- ICE CAP ESCAPE",
+      "JP": "レベル - Ice Cap Escape",
+      "KR": "레벨 - 얼음 캡 탈출"
+    }
   },
   "Everyone HOLD the boxes while someone starts up the teleporter!": {
     "Translation": "Everyone HOLD the boxes while someone starts up the teleporter!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "每个人都保持盒子,而有人开始电视台!",
+      "TW": "每個人都保持盒子,而有人開始電視臺!",
+      "US": "Everyone HOLD the boxes while someone starts up the teleporter!",
+      "JP": "誰もがテレポーターを起動する間に箱を保つ!",
+      "KR": "누구나 누군가가 텔레포터를 시작하는 동안 상자를 유지합니다!"
+    }
   },
   "Teleporter will be fully charged in 20secs!": {
     "Translation": "Teleporter will be fully charged in 20secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电视机将在20秒内充电!",
+      "TW": "電視機將在20秒內充電!",
+      "US": "Teleporter will be fully charged in 20secs!",
+      "JP": "テレビは20秒で完全に充電されます!",
+      "KR": "텔레포터는 20초 안에 완전히 충전됩니다!"
+    }
   },
   "Teleporter ERROR!": {
     "Translation": "Teleporter ERROR!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电视错误!",
+      "TW": "電視錯誤!",
+      "US": "Teleporter ERROR!",
+      "JP": "テレビのエラー",
+      "KR": "텔레비전 오류!"
+    }
   },
   "LEVEL -- OPEN FIELD": {
     "Translation": "LEVEL -- OPEN FIELD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地板 - Open Field",
+      "TW": "地板 - Open Field",
+      "US": "LEVEL -- OPEN FIELD",
+      "JP": "レベル - オープンフィールド",
+      "KR": "레벨 - 오픈 필드"
+    }
   },
   "Survive for 15secs": {
     "Translation": "Survive for 15secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存15秒",
+      "TW": "生存15秒",
+      "US": "Survive for 15secs",
+      "JP": "生き残る15秒",
+      "KR": "생존 15secs"
+    }
   },
   "LEVEL -- CLASSIC": {
     "Translation": "LEVEL -- CLASSIC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "级别 - 经典",
+      "TW": "級別 - 經典",
+      "US": "LEVEL -- CLASSIC",
+      "JP": "レベル - クラシック",
+      "KR": "레벨 - 클래식"
+    }
   },
   "LEVEL -- CARPET ESCAPE": {
     "Translation": "LEVEL -- CARPET ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 卡普特逃脱",
+      "TW": "上一篇: 卡普特逃脫",
+      "US": "LEVEL -- CARPET ESCAPE",
+      "JP": "レベル - カルペット 脱出",
+      "KR": "카페트 탈출 - Carpet Escape"
+    }
   },
   "LEVEL -- COUCH ESCAPE": {
     "Translation": "LEVEL -- COUCH ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 试图逃脱",
+      "TW": "上一篇: 試圖逃脫",
+      "US": "LEVEL -- COUCH ESCAPE",
+      "JP": "レベル - 試み逃げる",
+      "KR": "레벨 - 훈련 탈출"
+    }
   },
   "LEVEL -- ZOMBIE DEATHRUN": {
     "Translation": "LEVEL -- ZOMBIE DEATHRUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVEL -- ZOMBIE DEATHRUN",
+      "JP": "レベル - ゾンビ・デアトルーン",
+      "KR": ""
+    }
   },
   "LEVEL -- INTERSTELLAR ESCAPE 9": {
     "Translation": "LEVEL -- INTERSTELLAR ESCAPE 9",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "星际逃避9号",
+      "TW": "星際逃避9號",
+      "US": "LEVEL -- INTERSTELLAR ESCAPE 9",
+      "JP": "レベル - インターステラー 脱出 9",
+      "KR": "레벨 - 인터스텔러 탈출 9"
+    }
   },
   "LEVEL -- FAIL NADES": {
     "Translation": "LEVEL -- FAIL NADES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: Fail Nades",
+      "TW": "上一篇: Fail Nades",
+      "US": "LEVEL -- FAIL NADES",
+      "JP": "レベル - FAIL NADES",
+      "KR": "레벨 - FAIL NADES"
+    }
   }
 }

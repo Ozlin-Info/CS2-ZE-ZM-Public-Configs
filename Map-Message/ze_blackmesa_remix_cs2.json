@@ -1,219 +1,548 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ORIGINAL ZE BLACKMESA BY BILL SMAUTZ ": {
     "Translation": "ORIGINAL ZE BLACKMESA BY BILL SMAUTZ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "比尔·斯马乌茨(Bill SMAUTZ)",
+      "TW": "比爾·斯馬烏茨(Bill SMAUTZ)",
+      "US": "ORIGINAL ZE BLACKMESA BY BILL SMAUTZ",
+      "JP": "オリジナルタイトル: ZE BLACKMESA BY BILL SMAUTZ",
+      "KR": "윌 스마우츠의 블랙메사"
+    }
   },
   " REDESIGN BY CISNEROS ": {
     "Translation": "REDESIGN BY CISNEROS, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 CISNEROS 重新设计",
+      "TW": "由 CISNEROS 重新設計",
+      "US": "REDESIGN BY CISNEROS, EN Translation: Allenw @ Ozlin server",
+      "JP": "シンガポールによる再設計",
+      "KR": "CISNEROS에 의해 재 설계"
+    }
   },
   " 变动:无，无聊的正常模式! ": {
     "Translation": "Change: None, boring normal mode!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:无，无聊的正常模式!",
+      "TW": "變動:無，無聊的正常模式!",
+      "US": "Change: None, boring normal mode!",
+      "JP": "変化: 無、退屈な正常なモード!",
+      "KR": "변화 : 아무것도, 지루한 정상적인 모드!"
+    }
   },
   " 堡垒回合:存活5分钟! ": {
     "Translation": "Fortress Round: Survive for 5 minutes!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "堡垒回合:存活5分钟!",
+      "TW": "堡壘回合:存活5分鐘!",
+      "US": "Fortress Round: Survive for 5 minutes!",
+      "JP": "要塞回り:生き残る5分!",
+      "KR": "요새 회전 : 5 분 동안 생존!"
+    }
   },
   " 变动:窥探秘密是不礼貌的——被锁住的秘密通道？ ": {
     "Translation": "Change: Peeking at secrets is rude—locked secret passage?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:窥探秘密是不礼貌的——被锁住的秘密通道？",
+      "TW": "變動:窺探秘密是不禮貌的——被鎖住的秘密通道？",
+      "US": "Change: Peeking at secrets is rude—locked secret passage?",
+      "JP": "変化:秘密をスパイすることは不礼儀正しい - 閉鎖された秘密通路?",
+      "KR": "변화 : 비밀을 추적하는 것은 무례하다 - 잠겨있는 비밀 통로?"
+    }
   },
   " 歼灭模式启用:怪物实验室, 开放(32个人类及以上，额外激活12个怪物) ": {
     "Translation": "Elimination mode enabled: Monster Lab, open (32 humans or more, additional 12 monsters activated)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "歼灭模式启用:怪物实验室, 开放(32个人类及以上，额外激活12个怪物)",
+      "TW": "殲滅模式啟用:怪物實驗室, 開放(32個人類及以上，額外啟用12個怪物)",
+      "US": "Elimination mode enabled: Monster Lab, open (32 humans or more, additional 12 monsters activated)",
+      "JP": "破壊モードが有効:モンスター実験室、オープン(32人以上、追加で12モンスターが有効)",
+      "KR": "파괴 모드 활성화 : 괴물 실험실, 열려있다 (32 명 이상, 추가로 활성화 12 괴물)"
+    }
   },
   " Tram Starts in 7 Seconds ": {
     "Translation": "Tram Starts in 7 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车在7秒内启动",
+      "TW": "電車在7秒內啟動",
+      "US": "Tram Starts in 7 Seconds",
+      "JP": "電車は7秒でスタート。",
+      "KR": "트램은 7초 만에 시작됩니다."
+    }
   },
   " Bridge Activated ": {
     "Translation": "Bridge Activated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁启动",
+      "TW": "橋樑啟動",
+      "US": "Bridge Activated",
+      "JP": "ブリッジアクティベート",
+      "KR": "다리 활성화"
+    }
   },
   " It seems as if there was going to occur a big earthquake... ": {
     "Translation": "It seems as if there was going to occur a big earthquake...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "似乎会发生大地震......",
+      "TW": "似乎會發生大地震......",
+      "US": "It seems as if there was going to occur a big earthquake...",
+      "JP": "まるで大地震が起こるかのように・・・。",
+      "KR": "마치 큰 지진이 일어날 것처럼 보인다."
+    }
   },
   " 变动:登上电车吧——没有前路/秘密通道 ": {
     "Translation": "Change: Get on the tram—no way forward/secret passage",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:登上电车吧——没有前路/秘密通道",
+      "TW": "變動:登上電車吧——沒有前路/秘密通道",
+      "US": "Change: Get on the tram—no way forward/secret passage",
+      "JP": "変更:電車に乗る - 前線 / 秘密通路なし",
+      "KR": "변화 : 기차에 올라 - 전선 / 비밀 통로 없음"
+    }
   },
   " 变动:登上电车吧——没有桥/秘密通道 ": {
     "Translation": "Change: Get on the tram—no bridge/secret passage",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:登上电车吧——没有桥/秘密通道",
+      "TW": "變動:登上電車吧——沒有橋/秘密通道",
+      "US": "Change: Get on the tram—no bridge/secret passage",
+      "JP": "変更:電車に乗る - 橋/秘密通路なし",
+      "KR": "변화 : 기차에 올라 - 다리 / 비밀 통로 없음"
+    }
   },
   " It seems as if there was going to ocurr a big earthquake...  ": {
     "Translation": " It seems as if there was going to ocurr a big earthquake...  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "似乎会发生大地震......",
+      "TW": "似乎會發生大地震......",
+      "US": "It seems as if there was going to ocurr a big earthquake...",
+      "JP": "まるで大地震が起こるかのように・・・。",
+      "KR": "마치 큰 지진이 일어날 것처럼 보인다."
+    }
   },
   " 变动:登上电车吧——没有前路/秘密通道  ": {
     "Translation": "Change: Get on the tram—no way forward/secret passage",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:登上电车吧——没有前路/秘密通道",
+      "TW": "變動:登上電車吧——沒有前路/秘密通道",
+      "US": "Change: Get on the tram—no way forward/secret passage",
+      "JP": "変更:電車に乗る - 前線 / 秘密通路なし",
+      "KR": "변화 : 기차에 올라 - 전선 / 비밀 통로 없음"
+    }
   },
   " Airlock Opens in 12 Seconds ": {
     "Translation": " Airlock Opens in 12 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空气锁在12秒内打开",
+      "TW": "空氣鎖在12秒內開啟",
+      "US": "Airlock Opens in 12 Seconds",
+      "JP": "エアロック 12秒で開きます。",
+      "KR": "Airlock 12초 만에 열립니다."
+    }
   },
   " Sector L door opens in 30 seconds ": {
     "Translation": " Sector L door opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "区 L 门在 30 秒内打开",
+      "TW": "區 L 門在 30 秒內開啟",
+      "US": "Sector L door opens in 30 seconds",
+      "JP": "セクターLのドアは30秒で開きます。",
+      "KR": "30초 만에 문을 열어야 합니다."
+    }
   },
   " Sector L door opens in 10 seconds ": {
     "Translation": " Sector L door opens in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "区 L 门在 10 秒内打开",
+      "TW": "區 L 門在 10 秒內開啟",
+      "US": "Sector L door opens in 10 seconds",
+      "JP": "セクターLドアは10秒で開きます。",
+      "KR": "10초 만에 문을 열어야 한다."
+    }
   },
   " Sector P door opens in 20 seconds ": {
     "Translation": " Sector P door opens in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "区 P 门在 20 秒内打开",
+      "TW": "區 P 門在 20 秒內開啟",
+      "US": "Sector P door opens in 20 seconds",
+      "JP": "セクターPドアは20秒で開きます。",
+      "KR": "P 부문 문은 20초 만에 열립니다."
+    }
   },
   " Sector P door opens in 5 seconds ": {
     "Translation": " Sector P door opens in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "区 P 门在 5 秒内打开",
+      "TW": "區 P 門在 5 秒內開啟",
+      "US": "Sector P door opens in 5 seconds",
+      "JP": "セクターPドアが5秒で開きます。",
+      "KR": "P 부문은 5초 만에 열립니다."
+    }
   },
   " Sewage system door opens in 35 seconds. ": {
     "Translation": " Sewage system door opens in 35 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洗衣系统门在35秒内打开。",
+      "TW": "洗衣系統門在35秒內開啟。",
+      "US": "Sewage system door opens in 35 seconds.",
+      "JP": "スイッチシステムのドアは35秒で開きます。",
+      "KR": "세탁기 시스템 문은 35초 만에 열립니다."
+    }
   },
   " Sewage system door opens in 15 seconds. ": {
     "Translation": " Sewage system door opens in 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洗衣系统门在15秒内打开。",
+      "TW": "洗衣系統門在15秒內開啟。",
+      "US": "Sewage system door opens in 15 seconds.",
+      "JP": "スイッチシステムのドアは15秒で開きます。",
+      "KR": "벽난로 시스템 문은 15 초 안에 열립니다."
+    }
   },
   " Sewage system door opens in 5 seconds. ": {
     "Translation": " Sewage system door opens in 5 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洗衣系统门在5秒内打开。",
+      "TW": "洗衣系統門在5秒內開啟。",
+      "US": "Sewage system door opens in 5 seconds.",
+      "JP": "スイッチシステムのドアは5秒で開きます。",
+      "KR": "세탁 시스템 문은 5 초 안에 열립니다."
+    }
   },
   " Maintenance area door opens in 25 seconds. ": {
     "Translation": " Maintenance area door opens in 25 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保养区门在25秒内打开。",
+      "TW": "保養區門在25秒內開啟。",
+      "US": "Maintenance area door opens in 25 seconds.",
+      "JP": "保守エリアのドアは25秒で開きます。",
+      "KR": "유지 보수 영역 문은 25 초 안에 열립니다."
+    }
   },
   " Maintenance area door opens in 10 seconds. ": {
     "Translation": " Maintenance area door opens in 10 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保养区门在10秒内打开。",
+      "TW": "保養區門在10秒內開啟。",
+      "US": "Maintenance area door opens in 10 seconds.",
+      "JP": "保守エリアのドアは10秒で開きます。",
+      "KR": "유지 보수 영역 문은 10 초 안에 열립니다."
+    }
   },
   " Ventilation lockers open in 25 seconds. ": {
     "Translation": " Ventilation lockers open in 25 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通风锁在25秒内打开。",
+      "TW": "通風鎖在25秒內開啟。",
+      "US": "Ventilation lockers open in 25 seconds.",
+      "JP": "通風ロックは25秒で開きます。",
+      "KR": "환기 잠금은 25초 만에 열립니다."
+    }
   },
   " Ventilation lockers open in 10 seconds. ": {
     "Translation": " Ventilation lockers open in 10 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通风锁在10秒内打开",
+      "TW": "通風鎖在10秒內開啟",
+      "US": "Ventilation lockers open in 10 seconds.",
+      "JP": "通風ロックは10秒で開きます。",
+      "KR": "환기 잠금은 10 초 안에 열립니다."
+    }
   },
   " GO! We have to get to the Escape elevator!!! ": {
     "Translation": " GO! We have to get to the Escape elevator!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!我们必须走到逃避电梯!!!",
+      "TW": "走吧!我們必須走到逃避電梯!!!",
+      "US": "GO! We have to get to the Escape elevator!!!",
+      "JP": "エレベーターに到着!!",
+      "KR": "우리는 탈출 엘리베이터에 도달해야합니다!!!"
+    }
   },
   " Elevator leaves in 20 seconds!!! ": {
     "Translation": " Elevator leaves in 20 seconds!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 20 秒后离开！",
+      "TW": "電梯將在 20 秒後離開！",
+      "US": "Elevator leaves in 20 seconds!!!",
+      "JP": "20秒後にエレベーターが出発する！",
+      "KR": "20초 후 엘리베이터가 출발합니다!"
+    }
   },
   " Elevator leaves in 10 seconds!!! ": {
     "Translation": " Elevator leaves in 10 seconds!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 10 秒后离开！",
+      "TW": "電梯將在 10 秒後離開！",
+      "US": "Elevator leaves in 10 seconds!!!",
+      "JP": "10秒後にエレベーターが出発する！",
+      "KR": "10초 후 엘리베이터가 출발합니다!"
+    }
   },
   " 变动:奇怪的空间情况——走另一边/没有秘密通道/低重力 ": {
     "Translation": "Change: Strange spatial conditions — go to the other side / no secret passages / low gravity.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:奇怪的空间情况——走另一边/没有秘密通道/低重力",
+      "TW": "變動:奇怪的空間情況——走另一邊/沒有秘密通道/低重力",
+      "US": "Change: Strange spatial conditions — go to the other side / no secret passages / low gravity.",
+      "JP": "変動:奇妙な空間状況 - 向こうへ行く / 秘密通路なし / 低重力",
+      "KR": "변화 : 이상한 공간 상황 - 다른 쪽으로 가기 / 비밀 통로 없음 / 낮은 중력"
+    }
   },
   " 变动:突破到另一边——没有电车和前路锁定 ": {
     "Translation": "Change: Breakthrough to the other side — no trams and the way ahead is locked.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:突破到另一边——没有电车和前路锁定",
+      "TW": "變動:突破到另一邊——沒有電車和前路鎖定",
+      "US": "Change: Breakthrough to the other side — no trams and the way ahead is locked.",
+      "JP": "変動: 反対側に突破 - 電車や前路が閉鎖されていない",
+      "KR": "변화 : 반대편으로 붕괴 - 열차와 전선이 닫혀 있지 않습니다."
+    }
   },
   " 歼灭模式启用:怪物实验室, 开放(32个人类及以上，额外激活1-2个怪物) ": {
     "Translation": " Elimination mode activated: Monster Lab, open (32 or more humans, additionally activate 1-2 monsters). ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "歼灭模式启用:怪物实验室, 开放(32个人类及以上，额外激活1-2个怪物)",
+      "TW": "殲滅模式啟用:怪物實驗室, 開放(32個人類及以上，額外啟用1-2個怪物)",
+      "US": "Elimination mode activated: Monster Lab, open (32 or more humans, additionally activate 1-2 monsters).",
+      "JP": "破壊モードが有効: モンスター実験室、オープン(32人以上、追加で1〜2モンスターが有効)",
+      "KR": "파괴 모드 활성화 : 괴물 실험실, 열려있다 (32 인간 이상, 추가로 활성화 1-2 괴물)"
+    }
   },
   " 变动:散漫的吉米——低重力激活 ": {
     "Translation": " Change: Laid-back Jimmy — Low gravity activated. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "变动:散漫的吉米——低重力激活",
+      "TW": "變動:散漫的吉米——低重力啟用",
+      "US": "Change: Laid-back Jimmy — Low gravity activated.",
+      "JP": "変動:広々としたジミー - 低重力アクティベーション",
+      "KR": "변화 : 넓은 지미 - 낮은 중력 활성화"
+    }
   },
   " First sector G door opens in 30 seconds ": {
     "Translation": " First sector G door opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一部G门在30秒内打开",
+      "TW": "第一部G門在30秒內開啟",
+      "US": "First sector G door opens in 30 seconds",
+      "JP": "セクターGのドアが30秒で開きます。",
+      "KR": "첫 번째 G 문은 30초 만에 열립니다."
+    }
   },
   " First sector G door opens in 10 seconds ": {
     "Translation": " First sector G door opens in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一部分G门在10秒内打开",
+      "TW": "第一部分G門在10秒內開啟",
+      "US": "First sector G door opens in 10 seconds",
+      "JP": "",
+      "KR": "첫 번째 섹션 G 문은 10 초 만에 열립니다."
+    }
   },
   " Second sector G door opens in 25 seconds ": {
     "Translation": " Second sector G door opens in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二部分G门在25秒内打开",
+      "TW": "第二部分G門在25秒內開啟",
+      "US": "Second sector G door opens in 25 seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Second sector G door opens in 10 seconds ": {
     "Translation": " Second sector G door opens in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二部分G门在10秒内打开",
+      "TW": "第二部分G門在10秒內開啟",
+      "US": "Second sector G door opens in 10 seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 电梯20秒后离开 ": {
     "Translation": " Elevator leaves in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯20秒后离开",
+      "TW": "電梯20秒後離開",
+      "US": "Elevator leaves in 20 seconds",
+      "JP": "エレベーターは20秒後に離れる。",
+      "KR": "엘리베이터는 20초 후에 떠난다."
+    }
   },
   " Two minutes left! Stay alive!!! ": {
     "Translation": " Two minutes left! Stay alive!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩下两分钟!活着!!!",
+      "TW": "剩下兩分鐘!活著!!!",
+      "US": "Two minutes left! Stay alive!!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Just one minute! RESIST!!! ": {
     "Translation": " Just one minute! RESIST!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只有一分钟!抵抗!!!",
+      "TW": "只有一分鐘!抵抗!!!",
+      "US": "Just one minute! RESIST!!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 30 seconds to go! C'mon! ": {
     "Translation": " 30 seconds to go! C'mon! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒就走吧!C'mon!",
+      "TW": "30秒就走吧!C'mon!",
+      "US": "30 seconds to go! C'mon!",
+      "JP": "30分も行ってます! こんにちは!",
+      "KR": ""
+    }
   },
   " 毁灭僵尸的细菌将在15秒内释放! ": {
     "Translation": " The bacteria to destroy zombies will be released in 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毁灭僵尸的细菌将在15秒内释放!",
+      "TW": "毀滅殭屍的細菌將在15秒內釋放!",
+      "US": "The bacteria to destroy zombies will be released in 15 seconds!",
+      "JP": "ゾンビを破壊する細菌は15秒で解放される!",
+      "KR": "좀비를 파괴하는 박테리아는 15 초 안에 풀려날 것입니다!"
+    }
   },
   " YEAH!!! WE DID IT!!! ": {
     "Translation": " YEAH!!! WE DID IT!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是啊!!!我说了!!!",
+      "TW": "是啊!!!我說了!!!",
+      "US": "YEAH!!! WE DID IT!!!",
+      "JP": "こんにちは!!! こんにちは!!!",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   }
 }

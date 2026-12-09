@@ -1,374 +1,951 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "由理子:紧急情况，死后世界爆发了僵尸病毒": {
     "Translation": "Yuriko: Emergency! A zombie virus has broken out in the afterlife world.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:紧急情况，死后世界爆发了僵尸病毒",
+      "TW": "由理子:緊急情況，死後世界爆發了殭屍病毒",
+      "US": "Yuriko: Emergency! A zombie virus has broken out in the afterlife world.",
+      "JP": "リチョン:緊急事態、死後世界でゾンビウイルスが爆発",
+      "KR": "에서 리조 : 긴급 상황, 죽음 후 세계에서 좀비 바이러스 폭발"
+    }
   },
   "由理子:我们需要前往Guild获取武器以消灭僵尸": {
     "Translation": "Yuriko: We need to go to the Guild to get weapons to eliminate the zombies.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:我们需要前往Guild获取武器以消灭僵尸",
+      "TW": "由理子:我們需要前往Guild獲取武器以消滅殭屍",
+      "US": "Yuriko: We need to go to the Guild to get weapons to eliminate the zombies.",
+      "JP": "リチョン:ゾンビを破壊するために武器を手に入れるためにギルドに行かなければならない",
+      "KR": "리치: 우리는 좀비를 파괴하기 위해 무기를 얻기 위해 Guild에 가야합니다."
+    }
   },
   "由理子:马上行动，游佐，你来带路": {
     "Translation": "Yuriko: Act quickly, Yusa, you lead the way.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:马上行动，游佐，你来带路",
+      "TW": "由理子:馬上行動，遊佐，你來帶路",
+      "US": "Yuriko: Act quickly, Yusa, you lead the way.",
+      "JP": "リソン:すぐに行動する、巡佐、あなたは道を導く",
+      "KR": "리조: 즉시 행동, 탐사, 당신은 길을 가져오고"
+    }
   },
   "游佐:收到，请各位现在前往体育馆": {
     "Translation": "Yusa: Roger, everyone please head to the gym now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:收到，请各位现在前往体育馆",
+      "TW": "遊佐:收到，請各位現在前往體育館",
+      "US": "Yusa: Roger, everyone please head to the gym now.",
+      "JP": "こんにちは!今度は体育館へ行ってください。",
+      "KR": "주인공 : 받았습니다, 지금은 스포츠에 가시기 바랍니다."
+    }
   },
   "游佐:基地Guild在体育馆正下方": {
     "Translation": "Yusa: The Guild base is directly below the gym.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:基地Guild在体育馆正下方",
+      "TW": "遊佐:基地Guild在體育館正下方",
+      "US": "Yusa: The Guild base is directly below the gym.",
+      "JP": "ガイド基地は体育館の下にあります。",
+      "KR": "기지: 기지 Guild는 스튜디오 밑에 있습니다."
+    }
   },
   "游佐:不过体育馆正门被锁住了,请走侧门": {
     "Translation": "Yusa: However, the main door of the gym is locked, please use the side door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:不过体育馆正门被锁住了,请走侧门",
+      "TW": "遊佐:不過體育館正門被鎖住了,請走側門",
+      "US": "Yusa: However, the main door of the gym is locked, please use the side door.",
+      "JP": "体育館の正門が閉まっているので、向こうのドアへ行ってください。",
+      "KR": "좌석 문이 닫혀 있음, 좌석 문이 닫혀 있음"
+    }
   },
   "游佐:小心,前方发现天使": {
     "Translation": "Yusa: Be careful, an angel has been spotted ahead.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:小心,前方发现天使",
+      "TW": "遊佐:小心,前方發現天使",
+      "US": "Yusa: Be careful, an angel has been spotted ahead.",
+      "JP": "天使を見つける前に気をつけなさい。",
+      "KR": "경고하라, 천사가 앞에 있는 것을 발견하라"
+    }
   },
   "游佐:她好像有点不太对劲（注意小奏的音速手刃）": {
     "Translation": "Yusa: She seems a bit off (watch out for Kanade's Hand Sonic).",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:她好像有点不太对劲（注意小奏的音速手刃）",
+      "TW": "遊佐:她好像有點不太對勁（注意小奏的音速手刃）",
+      "US": "Yusa: She seems a bit off (watch out for Kanade's Hand Sonic).",
+      "JP": "彼女はちょっとうまくいかないように見える(音速の手足の注意)",
+      "KR": "그녀는 약간 잘못된 것처럼 보인다 (소음 속도 손바닥에주의를 기울이십시오)"
+    }
   },
   "立华奏:Hand sonic（音速手刃）": {
     "Translation": "Kanade: Hand Sonic.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "立华奏:Hand sonic（音速手刃）",
+      "TW": "立華奏:Hand sonic（音速手刃）",
+      "US": "Kanade: Hand Sonic.",
+      "JP": "ハンドソニック(ハンドソニック)",
+      "KR": "핸드 소닉 (Hand Sonic)"
+    }
   },
   "由依:小奏为什么要袭击我们？": {
     "Translation": "Yui: Why is Kanade attacking us?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由依:小奏为什么要袭击我们？",
+      "TW": "由依:小奏為什麼要襲擊我們？",
+      "US": "Yui: Why is Kanade attacking us?",
+      "JP": "タグ : なぜ、我々を攻撃するのか?",
+      "KR": "Q: 왜 우리를 공격해야 하는가?"
+    }
   },
   "由依:我们不是同伴吗？": {
     "Translation": "Yui: Aren't we companions?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由依:我们不是同伴吗？",
+      "TW": "由依:我們不是同伴嗎？",
+      "US": "Yui: Aren't we companions?",
+      "JP": "「私たちは仲間じゃないの?」",
+      "KR": "Q: 우리는 동료가 아닌가요?"
+    }
   },
   "由理子:糟了,还记得之前的影子怪物吗？": {
     "Translation": "Yuriko: Oh no, do you remember the shadow monsters from before?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:糟了,还记得之前的影子怪物吗？",
+      "TW": "由理子:糟了,還記得之前的影子怪物嗎？",
+      "US": "Yuriko: Oh no, do you remember the shadow monsters from before?",
+      "JP": "レイソン:悪く、以前の影の怪物を覚えていますか?",
+      "KR": "리치: 나쁘다, 당신은 이전의 그림자 괴물을 기억합니까?"
+    }
   },
   "由理子:看来这病毒和影子怪物一样可以控制人类": {
     "Translation": "Yuriko: It seems this virus can control humans just like the shadow monsters.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:看来这病毒和影子怪物一样可以控制人类",
+      "TW": "由理子:看來這病毒和影子怪物一樣可以控制人類",
+      "US": "Yuriko: It seems this virus can control humans just like the shadow monsters.",
+      "JP": "このウイルスと影の怪物と同じように人間をコントロールできるようだ。",
+      "KR": "이 바이러스와 그림자 괴물이 인간을 통제할 수 있는 것처럼 보인다."
+    }
   },
   "由理子:小奏被控制了！": {
     "Translation": "Yuriko: Kanade has been controlled!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:小奏被控制了！",
+      "TW": "由理子:小奏被控制了！",
+      "US": "Yuriko: Kanade has been controlled!",
+      "JP": "レイアウト:コントロールされている!",
+      "KR": "리조트 : 곡이 통제되었습니다!"
+    }
   },
   "由依:那怎么办？？？": {
     "Translation": "Yui: What do we do???",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由依:那怎么办？？？",
+      "TW": "由依:那怎麼辦？？？",
+      "US": "Yui: What do we do???",
+      "JP": "",
+      "KR": "⁇  : 그게 뭐냐고?"
+    }
   },
   "由理子:可恶，虽然很想救她，但是我们现在自保都困难": {
     "Translation": "Yuriko: Damn it, I really want to save her, but it's hard to protect ourselves right now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:可恶，虽然很想救她，但是我们现在自保都困难",
+      "TW": "由理子:可惡，雖然很想救她，但是我們現在自保都困難",
+      "US": "Yuriko: Damn it, I really want to save her, but it's hard to protect ourselves right now.",
+      "JP": "リチョン:悪く、彼女を救いたいが、今は自分を守るのが難しい。",
+      "KR": "리치: 나쁜, 그녀를 구하기를 원하지만, 우리는 지금 자신을 보호하기가 어렵습니다."
+    }
   },
   "由理子:好在她看来没有生命危险": {
     "Translation": "Yuriko: Fortunately, she doesn't seem to be in life-threatening danger.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:好在她看来没有生命危险",
+      "TW": "由理子:好在她看來沒有生命危險",
+      "US": "Yuriko: Fortunately, she doesn't seem to be in life-threatening danger.",
+      "JP": "リリース: 彼女は命が危険にさらされていないように見える。",
+      "KR": "리조트 : 그녀의 생명은 위험하지 않은 것처럼 보입니다."
+    }
   },
   "由理子:我们先去Guild，再想办法": {
     "Translation": "Yuriko: Let's go to the Guild first and then think of a way.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:我们先去Guild，再想办法",
+      "TW": "由理子:我們先去Guild，再想辦法",
+      "US": "Yuriko: Let's go to the Guild first and then think of a way.",
+      "JP": "リチョン:まずギルドに行って、その方法を考える",
+      "KR": "릴리코: 먼저 Guild에 가서 다음 방법을 찾아보자."
+    }
   },
   "游佐:Guild的入口在舞台下方": {
     "Translation": "Yusa: The entrance to the Guild is below the stage.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:Guild的入口在舞台下方",
+      "TW": "遊佐:Guild的入口在舞臺下方",
+      "US": "Yusa: The entrance to the Guild is below the stage.",
+      "JP": "ギルドの入り口は舞台の下にある。",
+      "KR": "시청자 : Guild의 입구는 무대 아래에 있습니다."
+    }
   },
   "10S?????????????????????": {
     "Translation": "10S?????????????????????",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10S?????????????????????",
+      "JP": "",
+      "KR": ""
+    }
   },
   "游佐:开关在第一台电脑处": {
     "Translation": "Yusa: The switch is at the first computer.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:开关在第一台电脑处",
+      "TW": "遊佐:開關在第一臺電腦處",
+      "US": "Yusa: The switch is at the first computer.",
+      "JP": "タグ : コンピュータの最初の場所",
+      "KR": "탐사기 : 첫 번째 컴퓨터에서 끄기"
+    }
   },
   "游佐:守住这里，我来开门": {
     "Translation": "Yusa: Hold this position, I'll open the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:守住这里，我来开门",
+      "TW": "遊佐:守住這裡，我來開門",
+      "US": "Yusa: Hold this position, I'll open the door.",
+      "JP": "こっちを守って、ドアを開けよう。",
+      "KR": "여기서 지켜라, 나는 문을 열고"
+    }
   },
   "游佐:舞台下方的暗门将在30秒后打开,守住这里": {
     "Translation": "Yusa: The secret door below the stage will open in 30 seconds, hold this position.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:舞台下方的暗门将在30秒后打开,守住这里",
+      "TW": "遊佐:舞臺下方的暗門將在30秒後開啟,守住這裡",
+      "US": "Yusa: The secret door below the stage will open in 30 seconds, hold this position.",
+      "JP": "舞台の下の暗いドアは30秒後に開く。",
+      "KR": "장면 아래의 어두운 문은 30초 후에 열릴 것이고, 여기서 지켜라."
+    }
   },
   "游佐:门开了,快走": {
     "Translation": "Yusa: The door is open, hurry up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:门开了,快走",
+      "TW": "遊佐:門開了,快走",
+      "US": "Yusa: The door is open, hurry up!",
+      "JP": "ドアが開いて、すぐに出る。",
+      "KR": "문이 열려있어 가자."
+    }
   },
   "由依:等等,这里的陷阱为什么还是开着的": {
     "Translation": "Yui: Wait, why are the traps still active here?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由依:等等,这里的陷阱为什么还是开着的",
+      "TW": "由依:等等,這裡的陷阱為什麼還是開著的",
+      "US": "Yui: Wait, why are the traps still active here?",
+      "JP": "なんでここにいるの? なんでここにいるの? なんでここにいるの?",
+      "KR": "⁇ : 왜 여기서 여전히 함정이 열려 있는가?"
+    }
   },
   "由依:难道他们想杀了我们吗？": {
     "Translation": "Yui: Do they want to kill us?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由依:难道他们想杀了我们吗？",
+      "TW": "由依:難道他們想殺了我們嗎？",
+      "US": "Yui: Do they want to kill us?",
+      "JP": "彼らは私たちを殺そうとしているのだろうか。",
+      "KR": "그들은 우리를 죽이려고 했습니까?"
+    }
   },
   "由理子:不对，应该是僵尸正在入侵这里": {
     "Translation": "Yuriko: No, it should be the zombies invading here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:不对，应该是僵尸正在入侵这里",
+      "TW": "由理子:不對，應該是殭屍正在入侵這裡",
+      "US": "Yuriko: No, it should be the zombies invading here.",
+      "JP": "やっぱり、ゾンビがここに侵入しているのかもしれない。",
+      "KR": ""
+    }
   },
   "由理子:他们开启了陷阱防御,全体注意小心陷阱！": {
     "Translation": "Yuriko: They have activated the trap defenses, everyone be careful of the traps!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:他们开启了陷阱防御,全体注意小心陷阱！",
+      "TW": "由理子:他們開啟了陷阱防禦,全體注意小心陷阱！",
+      "US": "Yuriko: They have activated the trap defenses, everyone be careful of the traps!",
+      "JP": "",
+      "KR": "리치 : 그들은 함정 방어를 열고, 모두가 함정에주의를 기울이십시오!"
+    }
   },
   "游佐:岩石将在15秒后破碎": {
     "Translation": "Yusa: The rocks will break in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:岩石将在15秒后破碎",
+      "TW": "遊佐:岩石將在15秒後破碎",
+      "US": "Yusa: The rocks will break in 15 seconds.",
+      "JP": "岩は15秒で壊れる。",
+      "KR": "바위는 15초 후에 붕괴될 것이다."
+    }
   },
   "游佐:注意,岩石后面道路的尽头有一个可怕的陷阱": {
     "Translation": "Yusa: Be careful, there's a terrible trap at the end of the path behind the rocks.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:注意,岩石后面道路的尽头有一个可怕的陷阱",
+      "TW": "遊佐:注意,岩石後面道路的盡頭有一個可怕的陷阱",
+      "US": "Yusa: Be careful, there's a terrible trap at the end of the path behind the rocks.",
+      "JP": "",
+      "KR": "지휘관 : 돌 뒤에 도로의 끝에는 끔찍한 함정이 있음을 알아보십시오."
+    }
   },
   "由理子:都给我守住这里！不许后退！": {
     "Translation": "Yuriko: Everyone hold this position! No retreat!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:都给我守住这里！不许后退！",
+      "TW": "由理子:都給我守住這裡！不許後退！",
+      "US": "Yuriko: Everyone hold this position! No retreat!",
+      "JP": "リチョン:ここを守ってください!後退しないでください!",
+      "KR": "이곳을 지켜 주시길 원하시는 분들, 뒤로 물러서지 마세요!"
+    }
   },
   ".............": {
     "Translation": ".............",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": ".............",
+      "TW": ".............",
+      "US": ".............",
+      "JP": ".............",
+      "KR": "............."
+    }
   },
   "游佐:C4将在15秒后爆炸": {
     "Translation": "Yusa: The C4 will explode in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:C4将在15秒后爆炸",
+      "TW": "遊佐:C4將在15秒後爆炸",
+      "US": "Yusa: The C4 will explode in 15 seconds.",
+      "JP": "C4は15秒で爆発する。",
+      "KR": "C4는 15초 후에 폭발할 것이다."
+    }
   },
   "??????????????????": {
     "Translation": "??????????????????",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "??????????????????",
+      "TW": "??????????????????",
+      "US": "??????????????????",
+      "JP": "??????????????????",
+      "KR": "??????????????????"
+    }
   },
   "游佐:注意！这里是滚石陷阱！": {
     "Translation": "Yusa: Watch out! This is a rolling stone trap!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:注意！这里是滚石陷阱！",
+      "TW": "遊佐:注意！這裡是滾石陷阱！",
+      "US": "Yusa: Watch out! This is a rolling stone trap!",
+      "JP": "こっちはロール・ストーン・パッド!",
+      "KR": "이게 롤 스톤의 함정!"
+    }
   },
   "游佐:快跑！": {
     "Translation": "Yusa: Run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:快跑！",
+      "TW": "遊佐:快跑！",
+      "US": "Yusa: Run!",
+      "JP": "タグ : 走れろ!",
+      "KR": "주인공 : 빨리 달려가세요!"
+    }
   },
   "游佐:玻璃门将在5秒后关闭": {
     "Translation": "Yusa: The glass door will close in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:玻璃门将在5秒后关闭",
+      "TW": "遊佐:玻璃門將在5秒後關閉",
+      "US": "Yusa: The glass door will close in 5 seconds.",
+      "JP": "ガラスのドアは5秒後に閉鎖される。",
+      "KR": "유리 문은 5초 후에 닫혀있다."
+    }
   },
   "游佐:小心了！前方是送终鸡的刀光剑影！": {
     "Translation": "Yusa: Be careful! Ahead are the laser blades from the chicken!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:小心了！前方是送终鸡的刀光剑影！",
+      "TW": "遊佐:小心了！前方是送終雞的刀光劍影！",
+      "US": "Yusa: Be careful! Ahead are the laser blades from the chicken!",
+      "JP": "気をつけろ!前面はチキンの剣の影!",
+      "KR": "주인공 : 조심하십시오! 앞에는 마지막 닭의 칼 빛의 검이 있습니다!"
+    }
   },
   "游佐:躲不开的话会被它用最好的手法切成两半！": {
     "Translation": "Yusa: If you can't dodge, you'll be sliced in half by its best techniques!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:躲不开的话会被它用最好的手法切成两半！",
+      "TW": "遊佐:躲不開的話會被它用最好的手法切成兩半！",
+      "US": "Yusa: If you can't dodge, you'll be sliced in half by its best techniques!",
+      "JP": "隠れていないなら、最善の方法でそれを半分に切り落とす!",
+      "KR": "⁇ 조: 숨어 있지 않으면 최선의 방법으로 절반으로 절단됩니다!"
+    }
   },
   "???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????!": {
     "Translation": "???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????!",
+      "TW": "???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????!",
+      "US": "???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????!",
+      "JP": "???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????!",
+      "KR": "???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????!"
+    }
   },
   "游佐:岩石将在25秒后破碎": {
     "Translation": "Yusa: The rocks will break in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:岩石将在25秒后破碎",
+      "TW": "遊佐:岩石將在25秒後破碎",
+      "US": "Yusa: The rocks will break in 25 seconds.",
+      "JP": "岩は25秒で壊れる。",
+      "KR": "바위는 25초 후에 붕괴될 것이다."
+    }
   },
   "游佐:注意！岩石后面是天花板坠落陷阱！": {
     "Translation": "Yusa: Watch out! There's a ceiling drop trap behind the rocks!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:注意！岩石后面是天花板坠落陷阱！",
+      "TW": "遊佐:注意！岩石後面是天花板墜落陷阱！",
+      "US": "Yusa: Watch out! There's a ceiling drop trap behind the rocks!",
+      "JP": "岩の後ろには屋根が落ちて落ちてしまいます!",
+      "KR": "지붕 뒤에는 지붕이 떨어지는 함정이 있습니다!"
+    }
   },
   "游佐:门开之后一定要跑起来！": {
     "Translation": "Yusa: You must run as soon as the door opens!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:门开之后一定要跑起来！",
+      "TW": "遊佐:門開之後一定要跑起來！",
+      "US": "Yusa: You must run as soon as the door opens!",
+      "JP": "ドアが開いた後、走り出さなければならない。",
+      "KR": "문을 열고 나서 달려가야 한다!"
+    }
   },
   "????????????????????????????????????????????????": {
     "Translation": "????????????????????????????????????????????????",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "????????????????????????????????????????????????",
+      "TW": "????????????????????????????????????????????????",
+      "US": "????????????????????????????????????????????????",
+      "JP": "????????????????????????????????????????????????",
+      "KR": "????????????????????????????????????????????????"
+    }
   },
   "游佐:注意脚下的红色地板": {
     "Translation": "Yusa: Watch out for the red floor beneath you.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:注意脚下的红色地板",
+      "TW": "遊佐:注意腳下的紅色地板",
+      "US": "Yusa: Watch out for the red floor beneath you.",
+      "JP": "足の下の赤い床に注意。",
+      "KR": "발 아래의 빨간 바닥을 조심하십시오."
+    }
   },
   "游佐:如果我没记错的话,这里的地板会碎！": {
     "Translation": "Yusa: If I remember correctly, the floor here will break!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:如果我没记错的话,这里的地板会碎！",
+      "TW": "遊佐:如果我沒記錯的話,這裡的地板會碎！",
+      "US": "Yusa: If I remember correctly, the floor here will break!",
+      "JP": "もし間違っていなかったら、地面が壊れてしまいます。",
+      "KR": "만약 내가 잘못 기억하지 못한다면, 이 바닥이 찢어질 것이다!"
+    }
   },
   "游佐:请靠着白色柱子前进！": {
     "Translation": "Yusa: Please move along the white pillars!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:请靠着白色柱子前进！",
+      "TW": "遊佐:請靠著白色柱子前進！",
+      "US": "Yusa: Please move along the white pillars!",
+      "JP": "白い柱で進んでください!",
+      "KR": "흰색 기둥을 통해 앞으로 나아가십시오!"
+    }
   },
   "游佐:下面是水淹...": {
     "Translation": "Yusa: Below is flooded with water...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:下面是水淹...",
+      "TW": "遊佐:下面是水淹...",
+      "US": "Yusa: Below is flooded with water...",
+      "JP": "下は水が沈む・・・。",
+      "KR": "아래는 물이 흐르고..."
+    }
   },
   "游佐:很抱歉..我不会游...": {
     "Translation": "Yusa: I'm sorry... I can't swim...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:很抱歉..我不会游...",
+      "TW": "遊佐:很抱歉..我不會遊...",
+      "US": "Yusa: I'm sorry... I can't swim...",
+      "JP": "すみません、泳ぎません・・・。",
+      "KR": "죄송합니다..저는 수영을 하지 않아도 됩니다."
+    }
   },
   "游佐:~~咕噜咕噜咕噜咕噜~~": {
     "Translation": "Yusa: ~~Glub glub glub glub~~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游佐:~~咕噜咕噜咕噜咕噜~~",
+      "TW": "遊佐:~~咕嚕咕嚕咕嚕咕嚕~~",
+      "US": "Yusa: ~~Glub glub glub glub~~",
+      "JP": "",
+      "KR": ""
+    }
   },
   "由依:啊！游佐！！！": {
     "Translation": "Yui: Ah! Yusa!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由依:啊！游佐！！！",
+      "TW": "由依:啊！遊佐！！！",
+      "US": "Yui: Ah! Yusa!!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "（游佐顺着水流被冲走了...）（我们失去了游佐的踪迹...）": {
     "Translation": "(Yusa was swept away by the current...)(We lost track of Yusa...)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（游佐顺着水流被冲走了...）（我们失去了游佐的踪迹...）",
+      "TW": "（遊佐順著水流被沖走了...）（我們失去了遊佐的蹤跡...）",
+      "US": "(Yusa was swept away by the current...)(We lost track of Yusa...)",
+      "JP": "(水流に沿って巡航隊が流れ出した・・・)(我々は巡航隊の足跡を失った・・・)",
+      "KR": "(우리는 흔적을 잃어버렸습니다) (우리는 흔적을 잃어버렸습니다.)"
+    }
   },
   "由理子:小心！注意旁边的风扇！！！": {
     "Translation": "Yuriko: Be careful! Watch out for the fan nearby!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:小心！注意旁边的风扇！！！",
+      "TW": "由理子:小心！注意旁邊的風扇！！！",
+      "US": "Yuriko: Be careful! Watch out for the fan nearby!!!",
+      "JP": "リッチ:気をつけ!隣のファンに注意!!!",
+      "KR": "옆에 있는 팬들을 조심하라!!"
+    }
   },
   "由理子:加油！我们很快到终点了！！！": {
     "Translation": "Yuriko: Keep it up! We'll reach the finish line soon!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:加油！我们很快到终点了！！！",
+      "TW": "由理子:加油！我們很快到終點了！！！",
+      "US": "Yuriko: Keep it up! We'll reach the finish line soon!!!",
+      "JP": "ラジオ:燃え尽くす! もうすぐ終わりまで!!!",
+      "KR": "릴리코 : 불!우리는 곧 끝에 도달 할 것입니다!!"
+    }
   },
   "查理:果然不愧是由理子，居然能通过这么多陷阱来到Guild最深处": {
     "Translation": "Charlie: As expected of Yuriko, she managed to get through so many traps to reach the deepest part of the Guild.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:果然不愧是由理子，居然能通过这么多陷阱来到Guild最深处",
+      "TW": "查理:果然不愧是由理子，居然能透過這麼多陷阱來到Guild最深處",
+      "US": "Charlie: As expected of Yuriko, she managed to get through so many traps to reach the deepest part of the Guild.",
+      "JP": "チャーリー:確かに、リコによって、それほど多くの陷阱を通してギルドの最も深いところに到達することができる。",
+      "KR": "찰리: 물론 리코가 그토록 많은 함정을 통해 힐드의 가장 깊은 곳에 도달 할 수있었습니다."
+    }
   },
   "查理:我是查理,Guild的负责人,守住最后的30S": {
     "Translation": "Charlie: I'm Charlie, the head of the Guild, hold the position for the last 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:我是查理,Guild的负责人,守住最后的30S",
+      "TW": "查理:我是查理,Guild的負責人,守住最後的30S",
+      "US": "Charlie: I'm Charlie, the head of the Guild, hold the position for the last 30 seconds.",
+      "JP": "チャーリー:私はチャーリー、ギルドのリーダーで、最後の30Sを維持します。",
+      "KR": "찰리: 나는 찰리, Guild의 리더, 마지막 30S를 유지"
+    }
   },
   "查理:剩下的就交给我了！让这帮僵尸尝尝我的大杀器！": {
     "Translation": "Charlie: I'll take care of the rest! Let these zombies taste my big weapon!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:剩下的就交给我了！让这帮僵尸尝尝我的大杀器！",
+      "TW": "查理:剩下的就交給我了！讓這幫殭屍嚐嚐我的大殺器！",
+      "US": "Charlie: I'll take care of the rest! Let these zombies taste my big weapon!",
+      "JP": "残りは私に渡す!このゾンビが私の大殺人機を味わうように!",
+      "KR": "나머지는 나에게 주어야 한다!이 좀비들이 나의 큰 살인기를 맛보도록 하라!"
+    }
   },
   "由理子:大杀器？你们又做出了什么东西？": {
     "Translation": "Yuriko: Big weapon? What have you all made?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:大杀器？你们又做出了什么东西？",
+      "TW": "由理子:大殺器？你們又做出了什麼東西？",
+      "US": "Yuriko: Big weapon? What have you all made?",
+      "JP": "レイチン:大殺人機? あなたは何をしたのですか?",
+      "KR": "리조트 : 큰 살인자?당신은 또 무엇을 했습니까?"
+    }
   },
   "查理:我们把坦克造出来了，厉害吧？！": {
     "Translation": "Charlie: We built a tank, isn't it impressive?!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:我们把坦克造出来了，厉害吧？！",
+      "TW": "查理:我們把坦克造出來了，厲害吧？！",
+      "US": "Charlie: We built a tank, isn't it impressive?!",
+      "JP": "タンクを作ったんじゃね?",
+      "KR": "우리는 탱크를 만들었습니다, 그렇지?"
+    }
   },
   "由理子:坦克？！你们居然能造出这种级别的武器？！真厉害！！": {
     "Translation": "Yuriko: A tank?! You actually managed to create a weapon of this level?! That's amazing!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:坦克？！你们居然能造出这种级别的武器？！真厉害！！",
+      "TW": "由理子:坦克？！你們居然能造出這種級別的武器？！真厲害！！",
+      "US": "Yuriko: A tank?! You actually managed to create a weapon of this level?! That's amazing!!",
+      "JP": "タンク! あなたはこのレベルの武器を作ることができますか? 素晴らしい!",
+      "KR": "탱크 : 당신은 이런 수준의 무기를 만들 수 있습니까?"
+    }
   },
   "查理:那当然！也不看看我们是谁": {
     "Translation": "Charlie: Of course! Just look at who we are!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:那当然！也不看看我们是谁",
+      "TW": "查理:那當然！也不看看我們是誰",
+      "US": "Charlie: Of course! Just look at who we are!",
+      "JP": "もちろん、私たちは誰であるかは見ていません。",
+      "KR": "찰리 : 물론!우리가 누구인지 보지 마십시오."
+    }
   },
   "查理:准备看好戏吧！": {
     "Translation": "Charlie: Get ready to watch the show!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:准备看好戏吧！",
+      "TW": "查理:準備看好戲吧！",
+      "US": "Charlie: Get ready to watch the show!",
+      "JP": "チャーリー:良い演技の準備をしよう!",
+      "KR": "찰리 : 좋은 공연을 준비하십시오!"
+    }
   },
   "查理:全体进入掩体，准备炮击！": {
     "Translation": "Charlie: Everyone get into cover, prepare for bombardment!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:全体进入掩体，准备炮击！",
+      "TW": "查理:全體進入掩體，準備炮擊！",
+      "US": "Charlie: Everyone get into cover, prepare for bombardment!",
+      "JP": "全員入り、銃撃の準備!",
+      "KR": "찰리 : 모두가 덮개에 들어가서 총격 준비!"
+    }
   },
   "查理:3,2,1！什么？居然炸膛了？果然不了解结构的话造不出来啊": {
     "Translation": "Charlie: 3, 2, 1! What? It actually backfired? If you don't understand the structure, you can't build it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查理:3,2,1！什么？居然炸膛了？果然不了解结构的话造不出来啊",
+      "TW": "查理:3,2,1！什麼？居然炸膛了？果然不瞭解結構的話造不出來啊",
+      "US": "Charlie: 3, 2, 1! What? It actually backfired? If you don't understand the structure, you can't build it!",
+      "JP": "チャーリー:3,2,1!何? 爆発? 確かに構造を理解していない言葉が作れない。",
+      "KR": "찰리: 3, 2, 1? 무슨 일이 일어났는가?그것은 폭발한 것일까?그것은 구조를 이해하지 못하는 것일까?"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "BOOM": {
     "Translation": "BOOM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸",
+      "TW": "爆炸",
+      "US": "BOOM",
+      "JP": "ブーム",
+      "KR": "부오미"
+    }
   },
   "由理子:笨蛋！不会造的东西不要乱造啊！会死人的！": {
     "Translation": "Yuriko: Idiot! Don't create things you can't build! It can be deadly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:笨蛋！不会造的东西不要乱造啊！会死人的！",
+      "TW": "由理子:笨蛋！不會造的東西不要亂造啊！會死人的！",
+      "US": "Yuriko: Idiot! Don't create things you can't build! It can be deadly!",
+      "JP": "「愚か者よ、作らないものは作らない! 作らないものは作らない! 作らないものは作らない! 作らないものは作らない!」",
+      "KR": "멍청한 자, 창조하지 못하는 것을 망치지 말라, 죽을 것이다!"
+    }
   },
   "由理子:全体进入电梯，准备引爆Guild基地": {
     "Translation": "Yuriko: Everyone get into the elevator, prepare to blow up the Guild base.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:全体进入电梯，准备引爆Guild基地",
+      "TW": "由理子:全體進入電梯，準備引爆Guild基地",
+      "US": "Yuriko: Everyone get into the elevator, prepare to blow up the Guild base.",
+      "JP": "エレベーターに全員入り、ギルド基地を爆発させる準備が整った。",
+      "KR": "리조: 모두가 엘리베이터에 들어가서 Guild 기지를 폭발 할 준비가되어 있습니다."
+    }
   },
   "由理子:让这些僵尸沉睡于此吧！": {
     "Translation": "Yuriko: Let these zombies sleep here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由理子:让这些僵尸沉睡于此吧！",
+      "TW": "由理子:讓這些殭屍沉睡於此吧！",
+      "US": "Yuriko: Let these zombies sleep here!",
+      "JP": "このゾンビをここで眠らせてください!",
+      "KR": "이 짐승들이 잠들게 하라!"
+    }
   },
   "BOOM!": {
     "Translation": "BOOM! EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "博姆!",
+      "TW": "博姆!",
+      "US": "BOOM! EN Translation: Allenw @ Ozlin server",
+      "JP": "ブーム!",
+      "KR": ""
+    }
   },
   "????????????????????????": {
     "Translation": "????????????????????????",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "????????????????????????",
+      "TW": "????????????????????????",
+      "US": "????????????????????????",
+      "JP": "????????????????????????",
+      "KR": "????????????????????????"
+    }
   }
 }

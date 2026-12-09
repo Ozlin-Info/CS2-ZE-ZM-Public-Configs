@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD": {
     "Translation": "MAP BY BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "TW": "地圖作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "US": "Map by BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "JP": "マップ制作：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "KR": "맵 제작: BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD"
+    }
   },
   " Ok, where are we now ? ": {
     "Translation": " Ok, where are we now ? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧,我们现在在哪里?",
+      "TW": "好吧,我們現在在哪裡?",
+      "US": "Ok, where are we now ?",
+      "JP": "いいね、今どこにいるの?",
+      "KR": "괜찮아, 우리는 지금 어디에 있습니까?"
+    }
   },
   " It's so hot in here. We must get out of this place. ": {
     "Translation": " It's so hot in here. We must get out of this place. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里很热,我们必须离开这里。",
+      "TW": "這裡很熱,我們必須離開這裡。",
+      "US": "It's so hot in here. We must get out of this place.",
+      "JP": "暑いので、ここから出て行かなければならない。",
+      "KR": "이곳은 너무 뜨겁고, 우리는 이곳에서 벗어나야 한다."
+    }
   },
   " Door opens in 10 seconds ": {
     "Translation": " Door opens in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   " Zombies shortcut will open in 20 seconds ": {
     "Translation": " Zombies shortcut will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸短片将在20秒内打开",
+      "TW": "殭屍短片將在20秒內開啟",
+      "US": "Zombies shortcut will open in 20 seconds",
+      "JP": "ゾンビショートカットは20秒で開きます。",
+      "KR": "좀비 짧은 짧은 20 초 안에 열릴 것입니다"
+    }
   },
   " Please wait 15 seconds ": {
     "Translation": " Please wait 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请等待15秒",
+      "TW": "請等待15秒",
+      "US": "Please wait 15 seconds",
+      "JP": "15秒待ってください。",
+      "KR": "15초 기다려주세요."
+    }
   },
   " The elevator will leave in 25 seconds ": {
     "Translation": " The elevator will leave in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 25 秒后离开！",
+      "TW": "電梯將在 25 秒後離開！",
+      "US": "The elevator will leave in 25 seconds",
+      "JP": "25秒後にエレベーターが出発する！",
+      "KR": "25초 후 엘리베이터가 출발합니다!"
+    }
   },
   " 10 seconds left ": {
     "Translation": " 10 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " This door will open in 20 seconds ": {
     "Translation": " This door will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这扇门将在20秒内打开。",
+      "TW": "這扇門將在20秒內開啟。",
+      "US": "This door will open in 20 seconds",
+      "JP": "このドアは20秒で開きます。",
+      "KR": "이 문은 20초 안에 열립니다."
+    }
   },
   " Zombies TP in 10 seconds ": {
     "Translation": " Zombies TP in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " It's open ! ": {
     "Translation": " It's open ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它是开放的!",
+      "TW": "它是開放的!",
+      "US": "It's open !",
+      "JP": "オープンです!",
+      "KR": "그것은 열려있다!"
+    }
   },
   " The fan will shut off in 20 seconds ! ": {
     "Translation": " The fan will shut off in 20 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "球迷将在20秒内关闭!",
+      "TW": "球迷將在20秒內關閉!",
+      "US": "The fan will shut off in 20 seconds !",
+      "JP": "ファンは20秒でオフになる!",
+      "KR": "팬은 20초 안에 닫을 것이다!"
+    }
   },
   " Only 5 seconds left ! ": {
     "Translation": " Only 5 seconds left ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下5秒!",
+      "TW": "只剩下5秒!",
+      "US": "Only 5 seconds left !",
+      "JP": "残り5秒!",
+      "KR": "5초만 남았습니다!"
+    }
   },
   " Zombies TP in 5 seconds ! ": {
     "Translation": " Zombies TP in 5 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " Let's regroup in the middle room ! ": {
     "Translation": " Let's regroup in the middle room ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们再聚集在中间房间里!",
+      "TW": "讓我們再聚集在中間房間裡!",
+      "US": "Let's regroup in the middle room !",
+      "JP": "真ん中の部屋に集まります!",
+      "KR": "우리는 중간 방에 집합하자!"
+    }
   },
   " Seems like we're trapped here...": {
     "Translation": " Seems like we're trapped here...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来像我们被抓住了......",
+      "TW": "看起來像我們被抓住了......",
+      "US": "Seems like we're trapped here...",
+      "JP": "まるでここに閉じ込められているようだ・・・。",
+      "KR": "마치 우리가 여기서 갇혀 있는 것처럼 보인다."
+    }
   },
   " Wait... What is this song ? ": {
     "Translation": " Wait... What is this song ? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等......这首歌是什么?",
+      "TW": "等......這首歌是什麼?",
+      "US": "Wait... What is this song ?",
+      "JP": "待つ...この曲は何ですか?",
+      "KR": "이 노래는 무엇인가요... 이 노래는 무엇인가요?"
+    }
   },
   " Oh no it's them !! FIRE AT SIGHT !! ": {
     "Translation": " Oh no it's them !! FIRE AT SIGHT !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,是的,是的,是的,是的,是的,是的,是的,是的!",
+      "TW": "是的,是的,是的,是的,是的,是的,是的,是的,是的!",
+      "US": "Oh no it's them !! FIRE AT SIGHT !!",
+      "JP": "やっぱり、やっぱり、目に火をつけろ!!",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   },
   " We made it ! ": {
     "Translation": " We made it ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们做了!",
+      "TW": "我們做了!",
+      "US": "We made it !",
+      "JP": "私たちはやった!",
+      "KR": "우리는 그것을 만들었습니다!"
+    }
   },
   " But we are surounded by zombies, how could we leave ? ": {
     "Translation": " But we are surounded by zombies, how could we leave ? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但我们被僵尸淹没了,我们怎么能离开呢?",
+      "TW": "但我們被殭屍淹沒了,我們怎麼能離開呢?",
+      "US": "But we are surounded by zombies, how could we leave ?",
+      "JP": "ゾンビに巻き込まれてしまいますが、どうやって離れるのでしょうか?",
+      "KR": "그러나 우리는 좀비에 의해 덮여있다, 우리는 어떻게 떠날 수 있습니까?"
+    }
   },
   " This magma rock is blocking the path ! ": {
     "Translation": " This magma rock is blocking the path ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个马格玛岩正在阻止道路!",
+      "TW": "這個馬格瑪巖正在阻止道路!",
+      "US": "This magma rock is blocking the path !",
+      "JP": "このマグマ岩は道をブロックしている!",
+      "KR": "이 마그마 바위가 경로를 차단하고 있습니다!"
+    }
   },
   " It should be crushed in 20 seconds ": {
     "Translation": " It should be crushed in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它应该在20秒内被打破。",
+      "TW": "它應該在20秒內被打破。",
+      "US": "It should be crushed in 20 seconds",
+      "JP": "20秒で壊れてしまう。",
+      "KR": "20초 안에 찢어져야 한다."
+    }
   },
   " Ok GO GO GO ": {
     "Translation": " Ok GO GO GO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧,去吧",
+      "TW": "好吧,去吧",
+      "US": "Ok GO GO GO",
+      "JP": "いいね、いいね、いいね。",
+      "KR": "괜찮아 가라 가라 가라"
+    }
   }
 }

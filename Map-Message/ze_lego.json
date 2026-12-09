@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "| SPECIAL THANKS TO ANTOSHA & TONY |": {
     "Translation": "| SPECIAL THANKS TO ANTOSHA & TONY |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "对安东莎和托尼的特别感谢",
+      "TW": "對安東莎和託尼的特別感謝",
+      "US": "| SPECIAL THANKS TO ANTOSHA & TONY |",
+      "JP": "アンソシャ&トニーに特別感謝",
+      "KR": "안토샤와 토니에게 특별한 감사"
+    }
   },
   "| 20 |": {
     "Translation": "| 20 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 20 |",
+      "TW": "| 20 |",
+      "US": "| 20 |",
+      "JP": "| 20 |",
+      "KR": "| 20 |"
+    }
   },
   "| 15 |": {
     "Translation": "| 15 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 15 |",
+      "TW": "| 15 |",
+      "US": "| 15 |",
+      "JP": "| 15 |",
+      "KR": "| 15 |"
+    }
   },
   "| 10 |": {
     "Translation": "| 10 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 10 |",
+      "TW": "| 10 |",
+      "US": "| 10 |",
+      "JP": "| 10 |",
+      "KR": "| 10 |"
+    }
   },
   "| 5 |": {
     "Translation": "| 5 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 5 |",
+      "TW": "| 5 |",
+      "US": "| 5 |",
+      "JP": "| 5 |",
+      "KR": "| 5 |"
+    }
   }
 }

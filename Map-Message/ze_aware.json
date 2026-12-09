@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_Aware ": {
     "Translation": " ze_Aware ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_Aware",
+      "TW": "ze_Aware",
+      "US": "ze_Aware",
+      "JP": "ze_Aware",
+      "KR": "ze_Aware"
+    }
   },
   " Map by Maqu ": {
     "Translation": " Map by Maqu ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Maqu",
+      "TW": "地圖作者：Maqu",
+      "US": "Map by Maqu",
+      "JP": "マップ制作：Maqu",
+      "KR": "맵 제작: Maqu"
+    }
   },
   " CS2 Port by @Seth ": {
     "Translation": " CS2 Port by @Seth ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：@Seth",
+      "TW": "CS2 移植：@Seth",
+      "US": "CS2 port by @Seth",
+      "JP": "CS2移植：@Seth",
+      "KR": "CS2 포팅: @Seth"
+    }
   },
   "30 s left.": {
     "Translation": "30 s left.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左30分。",
+      "TW": "左30分。",
+      "US": "30 s left.",
+      "JP": "30 左",
+      "KR": "30 왼쪽 왼쪽"
+    }
   }
 }

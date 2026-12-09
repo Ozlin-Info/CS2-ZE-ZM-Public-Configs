@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Reflelia": {
     "Translation": "Map by Reflelia",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Reflelia",
+      "TW": "地圖作者：Reflelia",
+      "US": "Map by Reflelia",
+      "JP": "マップ制作：Reflelia",
+      "KR": "맵 제작: Reflelia"
+    }
   },
   "Particle Effect by Airvulpes": {
     "Translation": "Particle Effect by Airvulpes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粒子效应 由 Airvulpes",
+      "TW": "粒子效應 由 Airvulpes",
+      "US": "Particle Effect by Airvulpes",
+      "JP": "粒子効果 エアウルペス",
+      "KR": "Airvulpes에 의한 부품 효과"
+    }
   },
   "Thanks to Shizuru[idea] / uuz[model]": {
     "Translation": "Thanks to Shizuru[idea] / uuz[model]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢谢谢谢谢谢谢谢谢谢谢谢谢",
+      "TW": "謝謝謝謝謝謝謝謝謝謝謝謝謝謝",
+      "US": "Thanks to Shizuru[idea] / uuz[model]",
+      "JP": "おかげさまで(アイデア) / uuz(モデル)",
+      "KR": "덕분에 Shizuru[idea] / uuz[model]"
+    }
   },
   "CURRENT LEVEL  1 ": {
     "Translation": "CURRENT LEVEL  1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前级别1",
+      "TW": "目前級別1",
+      "US": "CURRENT LEVEL  1",
+      "JP": "現状レベル1",
+      "KR": "현재 레벨 1"
+    }
   },
   "CURRENT LEVEL - 1 -": {
     "Translation": "CURRENT LEVEL - 1 -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前水平 - 1 -",
+      "TW": "目前水平 - 1 -",
+      "US": "CURRENT LEVEL - 1 -",
+      "JP": "レベル - 1 -",
+      "KR": "현재 수준 - 1 -"
+    }
   },
   "Zombie picked up Gravity": {
     "Translation": "Zombie picked up Gravity",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸抓住重力",
+      "TW": "殭屍抓住重力",
+      "US": "Zombie picked up Gravity",
+      "JP": "ゾンビが重力を取り上げた。",
+      "KR": "좀비가 중력을 끌어 올렸다."
+    }
   },
   "Zombie picked up Nuke": {
     "Translation": "Zombie picked up Nuke",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸抓住Nuke",
+      "TW": "殭屍抓住Nuke",
+      "US": "Zombie picked up Nuke",
+      "JP": "ゾンビがヌーキーを捕まえた。",
+      "KR": "좀비가 노키를 잡았다."
+    }
   },
   "20 seconds": {
     "Translation": "20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   }
 }

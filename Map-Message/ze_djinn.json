@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ENTRANCE OPENS IN 25 SECONDS ": {
     "Translation": " ENTRANCE OPENS IN 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒内开门",
+      "TW": "25秒內開門",
+      "US": "ENTRANCE OPENS IN 25 SECONDS",
+      "JP": "25秒で入り口を開く",
+      "KR": "25초 안에 열리기"
+    }
   },
   " PLAYER HAS PICKED UP HEAL ": {
     "Translation": " PLAYER HAS PICKED UP HEAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家已恢复健康",
+      "TW": "玩家已恢復健康",
+      "US": "PLAYER HAS PICKED UP HEAL",
+      "JP": "プレーヤーが元気になった。",
+      "KR": "플레이어가 건강을 얻었다."
+    }
   },
   " 5 SECONDS LEFT ": {
     "Translation": " 5 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " GRATE OPENS IN 15 SECONDS ": {
     "Translation": " GRATE OPENS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内开放",
+      "TW": "15秒內開放",
+      "US": "GRATE OPENS IN 15 SECONDS",
+      "JP": "15秒で開く。",
+      "KR": "15초 만에 열리게 됩니다."
+    }
   },
   " LIFT MOVING IN 20 SECONDS ": {
     "Translation": " LIFT MOVING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降台将在 20 秒后移动！",
+      "TW": "升降臺將在 20 秒後移動！",
+      "US": "Lift moves in 20 seconds!",
+      "JP": "20秒後にリフトが動く！",
+      "KR": "20초 후 승강기가 움직입니다!"
+    }
   },
   " 15 SECONDS LEFT ": {
     "Translation": " 15 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 15 秒！",
+      "TW": "還剩 15 秒！",
+      "US": "15 seconds left!",
+      "JP": "残り15秒！",
+      "KR": "15초 남았습니다!"
+    }
   },
   " 20 SECONDS LEFT ": {
     "Translation": " 20 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " GRATE OPENS IN 30 SECONDS ": {
     "Translation": " GRATE OPENS IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内开放",
+      "TW": "30秒內開放",
+      "US": "GRATE OPENS IN 30 SECONDS",
+      "JP": "30秒でオープン",
+      "KR": "30초 만에 열리기"
+    }
   },
   " PLAYER HAS PICKED UP PYRAMID ": {
     "Translation": " PLAYER HAS PICKED UP PYRAMID ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了Pyramid",
+      "TW": "玩家打了Pyramid",
+      "US": "PLAYER HAS PICKED UP PYRAMID",
+      "JP": "プレーヤーがピラミッドを打ち上げた",
+      "KR": "플레이어가 피라미드를 획득했다."
+    }
   },
   " 10 SECONDS LEFT ": {
     "Translation": " 10 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " OBELISK ENTRANCE OPENS IN 25 SECONDS  ": {
     "Translation": " OBELISK ENTRANCE OPENS IN 25 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奥贝利斯克入口将在25秒内开放",
+      "TW": "奧貝利斯克入口將在25秒內開放",
+      "US": "OBELISK ENTRANCE OPENS IN 25 SECONDS",
+      "JP": "オベリスク・エントリーが25秒でオープン",
+      "KR": "오벨리스크 엔터테인먼트는 25초 만에 열립니다."
+    }
   },
   " NOT BAD ": {
     "Translation": " NOT BAD ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不坏",
+      "TW": "不壞",
+      "US": "NOT BAD",
+      "JP": "悪くない",
+      "KR": "나쁘지 않아"
+    }
   },
   " DEFEND UNTIL SOMETHING HAPPEN ": {
     "Translation": " DEFEND UNTIL SOMETHING HAPPEN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守一瞬间",
+      "TW": "防守一瞬間",
+      "US": "DEFEND UNTIL SOMETHING HAPPEN",
+      "JP": "いつかは、いつかは、いつかは、",
+      "KR": "한 번에 도망치면 도망치면"
+    }
   },
   " JUMP NOW ": {
     "Translation": " JUMP NOW ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Jump 现在",
+      "TW": "Jump 現在",
+      "US": "JUMP NOW",
+      "JP": "ジャンプ今",
+      "KR": "지금  ⁇"
+    }
   },
   " SURVIVE FOR 60 SECONDS ": {
     "Translation": " SURVIVE FOR 60 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存60秒",
+      "TW": "生存60秒",
+      "US": "SURVIVE FOR 60 SECONDS",
+      "JP": "60秒で生き残る",
+      "KR": "60초 동안 살아남기"
+    }
   },
   " 30 SECONDS LEFT ": {
     "Translation": " 30 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   " HEAL MODIFIED ": {
     "Translation": " HEAL MODIFIED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "健康改造",
+      "TW": "健康改造",
+      "US": "HEAL MODIFIED",
+      "JP": "健康改良",
+      "KR": "건강 변경"
+    }
   },
   " STACK ": {
     "Translation": " STACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "叠人梯！",
+      "TW": "疊人梯！",
+      "US": "STACK",
+      "JP": "肩に乗って足場を作れ！",
+      "KR": "인간 탑을 쌓아!"
+    }
   },
   " JUMP DOWN NOW AND ESCAPE THE OBELISK ": {
     "Translation": " JUMP DOWN NOW AND ESCAPE THE OBELISK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳下,逃避奥贝利斯克",
+      "TW": "跳下,逃避奧貝利斯克",
+      "US": "JUMP DOWN NOW AND ESCAPE THE OBELISK",
+      "JP": "ジャンプダウンしてオベリスクを逃げる",
+      "KR": "지금 내려가서 오벨리스크를 피하십시오."
+    }
   },
   " KILL HIM NOW ": {
     "Translation": " KILL HIM NOW ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杀了他现在",
+      "TW": "殺了他現在",
+      "US": "KILL HIM NOW",
+      "JP": "殺す今",
+      "KR": "지금 그를 죽여라"
+    }
   },
   " YOU GOT HIM ": {
     "Translation": " YOU GOT HIM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你得了",
+      "TW": "你得了",
+      "US": "YOU GOT HIM",
+      "JP": "あなたは彼に",
+      "KR": "당신은 그에게"
+    }
   },
   " PLAYER HAS PICKED UP AMMO ": {
     "Translation": " PLAYER HAS PICKED UP AMMO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了 Ammo",
+      "TW": "玩家打了 Ammo",
+      "US": "PLAYER HAS PICKED UP AMMO",
+      "JP": "プレーヤーがアムモを打ち上げた。",
+      "KR": "플레이어가 AMMO를 뽑았습니다."
+    }
   }
 }

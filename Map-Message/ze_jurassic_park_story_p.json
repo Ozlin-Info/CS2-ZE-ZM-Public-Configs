@@ -1,279 +1,704 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "DAY": {
     "Translation": "DAY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "日子",
+      "TW": "日子",
+      "US": "DAY",
+      "JP": "デイ",
+      "KR": "하루"
+    }
   },
   "WELCOME TO JURASSIC PARK": {
     "Translation": "WELCOME TO JURASSIC PARK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到Jurassic Park",
+      "TW": "歡迎來到Jurassic Park",
+      "US": "WELCOME TO JURASSIC PARK",
+      "JP": "ジュラシック・パークへようこそ",
+      "KR": "유라스틱 파크에 오신 것을 환영합니다."
+    }
   },
   "GO INTO THE OFFICE AND PRESS THE BUTTON": {
     "Translation": "GO INTO THE OFFICE AND PRESS THE BUTTON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入办公室,按下按钮。",
+      "TW": "進入辦公室,按下按鈕。",
+      "US": "GO INTO THE OFFICE AND PRESS THE BUTTON",
+      "JP": "オフィスに入ってボタンを押す",
+      "KR": "사무실에 들어가서 버튼을 누르십시오."
+    }
   },
   "MAP BY LeGrem": {
     "Translation": "MAP BY LeGrem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：LeGrem",
+      "TW": "地圖作者：LeGrem",
+      "US": "Map by LeGrem",
+      "JP": "マップ制作：LeGrem",
+      "KR": "맵 제작: LeGrem"
+    }
   },
   "HELIPAD ESCAPE": {
     "Translation": "HELIPAD ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "救援救援",
+      "TW": "救援救援",
+      "US": "HELIPAD ESCAPE",
+      "JP": "ヘリコプター逃亡",
+      "KR": "헬리콥터 탈출"
+    }
   },
   "ZM USE THE MANUAL BUTTON TO OPEN THE DOOR": {
     "Translation": "ZM USE THE MANUAL BUTTON TO OPEN THE DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM 使用手动按钮打开门",
+      "TW": "ZM 使用手動按鈕開啟門",
+      "US": "ZM USE THE MANUAL BUTTON TO OPEN THE DOOR",
+      "JP": "ZMはドアを開くためのマニュアルボタンを使用します。",
+      "KR": "ZM은 문을 열기 위해 수동 버튼을 사용합니다."
+    }
   },
   "BUNKER ESCAPE": {
     "Translation": "BUNKER ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "孟加拉逃脱",
+      "TW": "孟加拉逃脫",
+      "US": "BUNKER ESCAPE",
+      "JP": "バンカー逃げる",
+      "KR": "뱅커 탈출"
+    }
   },
   "DOCK ESCAPE": {
     "Translation": "DOCK ESCAPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杜克逃脱",
+      "TW": "杜克逃脫",
+      "US": "DOCK ESCAPE",
+      "JP": "ドック 脱出",
+      "KR": "도크 탈출"
+    }
   },
   "NIGHT": {
     "Translation": "NIGHT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "夜晚",
+      "TW": "夜晚",
+      "US": "NIGHT",
+      "JP": "夜間",
+      "KR": "밤에"
+    }
   },
   "SYSTEM CHECKING PROCESS": {
     "Translation": "SYSTEM CHECKING PROCESS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "系统检查过程",
+      "TW": "系統檢查過程",
+      "US": "SYSTEM CHECKING PROCESS",
+      "JP": "システムチェックプロセス",
+      "KR": "체계 체크 프로세스"
+    }
   },
   "DOOR SECURITY SYSTEM : DISABLE": {
     "Translation": "DOOR SECURITY SYSTEM : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR SECURITY SYSTEM : DISABLE",
+      "JP": "",
+      "KR": ""
+    }
   },
   "LIGHT POWER GRID : DISABLE": {
     "Translation": "LIGHT POWER GRID : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电源电源:不足",
+      "TW": "電源電源:不足",
+      "US": "LIGHT POWER GRID : DISABLE",
+      "JP": "ライトパワー グリッド:不適切",
+      "KR": "빛 전원 그리드 : 불안정"
+    }
   },
   "PHONE COMMUNICATION : DISABLE": {
     "Translation": "PHONE COMMUNICATION : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电话通讯:不足",
+      "TW": "電話通訊:不足",
+      "US": "PHONE COMMUNICATION : DISABLE",
+      "JP": "電話:不適切",
+      "KR": "전화 통신 : 불가능"
+    }
   },
   "VIDEO SYSTEM : DISABLE": {
     "Translation": "VIDEO SYSTEM : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "视频系统:弱点",
+      "TW": "影片系統:弱點",
+      "US": "VIDEO SYSTEM : DISABLE",
+      "JP": "ビデオシステム:不適切",
+      "KR": "비디오 시스템 : 장애"
+    }
   },
   "BACKUP SYSTEM : DISABLE": {
     "Translation": "BACKUP SYSTEM : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "存储系统:不适用",
+      "TW": "儲存系統:不適用",
+      "US": "BACKUP SYSTEM : DISABLE",
+      "JP": "バックアップシステム:不適切",
+      "KR": "배송 시스템 : 불안정"
+    }
   },
   "CHECKING PADDOCKS": {
     "Translation": "CHECKING PADDOCKS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检查PADDOCKS",
+      "TW": "檢查PADDOCKS",
+      "US": "CHECKING PADDOCKS",
+      "JP": "パドックチェック",
+      "KR": "PADDOCKS 검사"
+    }
   },
   "TRICERATOPS PADDOCKS : DISABLE": {
     "Translation": "TRICERATOPS PADDOCKS : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三角形病毒:弱点",
+      "TW": "三角形病毒:弱點",
+      "US": "TRICERATOPS PADDOCKS : DISABLE",
+      "JP": "トリセラトップパドックス:不適切",
+      "KR": "트리케라토프스 파도크 : 불안정한"
+    }
   },
   "RESERVE PADDOCKS 1 : DISABLE": {
     "Translation": "RESERVE PADDOCKS 1 : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保留PADDOCKS 1:不合格",
+      "TW": "保留PADDOCKS 1:不合格",
+      "US": "RESERVE PADDOCKS 1 : DISABLE",
+      "JP": "パドックス1:不適切",
+      "KR": "원래 제목: PADDOCKS 1 : DISABLE"
+    }
   },
   "RESERVE PADDOCKS 2 : DISABLE": {
     "Translation": "RESERVE PADDOCKS 2 : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保留PADDOCKS 2:不合格",
+      "TW": "保留PADDOCKS 2:不合格",
+      "US": "RESERVE PADDOCKS 2 : DISABLE",
+      "JP": "パドックス2:不適切",
+      "KR": "원제 : RESERVE PADDOCKS 2 : DISABLE"
+    }
   },
   "DILOPHAUSAURUS PADDOCKS : DISABLE": {
     "Translation": "DILOPHAUSAURUS PADDOCKS : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "DILOPHAUSAURUS PADDOCKS: 缺陷",
+      "TW": "DILOPHAUSAURUS PADDOCKS: 缺陷",
+      "US": "DILOPHAUSAURUS PADDOCKS : DISABLE",
+      "JP": "DILOPHAUSAURUS PADDOCKS : 障害者",
+      "KR": "딜로파수루스 패드록스 : 불안정한"
+    }
   },
   "BRACHIOSAURUS PADDOCKS : DISABLE": {
     "Translation": "BRACHIOSAURUS PADDOCKS : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "布拉希奥萨鲁斯·帕多克斯:不合格",
+      "TW": "布拉希奧薩魯斯·帕多克斯:不合格",
+      "US": "BRACHIOSAURUS PADDOCKS : DISABLE",
+      "JP": "ブラキオサウルスパドックス:不適切",
+      "KR": "브라치오사우루스 파도크스 : 불안정한"
+    }
   },
   "GALLIMIMUS PADDOCKS : DISABLE": {
     "Translation": "GALLIMIMUS PADDOCKS : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "GALLIMUS PADDOCKS: 可怕",
+      "TW": "GALLIMUS PADDOCKS: 可怕",
+      "US": "GALLIMIMUS PADDOCKS : DISABLE",
+      "JP": "ガリミウス・パドックス:不快",
+      "KR": "갤리무스 파도크스 : 불안정"
+    }
   },
   "VISITOR RIDE SYSTEM : DISABLE": {
     "Translation": "VISITOR RIDE SYSTEM : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客人驾驶系统:不适用",
+      "TW": "客人駕駛系統:不適用",
+      "US": "VISITOR RIDE SYSTEM : DISABLE",
+      "JP": "訪問者運転システム:不適切",
+      "KR": "방문자 운전 시스템 : 불안정"
+    }
   },
   "T-REX PADDOCKS : DISABLE": {
     "Translation": "T-REX PADDOCKS : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "T-REX PADDOCKS:不合格",
+      "TW": "T-REX PADDOCKS:不合格",
+      "US": "T-REX PADDOCKS : DISABLE",
+      "JP": "T-REX パドックス:不適切",
+      "KR": "T-REX 패드록 : 불안정"
+    }
   },
   "GLOBAL FENCE PERIMETER : DISABLE": {
     "Translation": "GLOBAL FENCE PERIMETER : DISABLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "全球密封路径:不稳定",
+      "TW": "全球密封路徑:不穩定",
+      "US": "GLOBAL FENCE PERIMETER : DISABLE",
+      "JP": "グローバル・フェンシー・ペリメーター:不適切",
+      "KR": "전세계 망원경 : 불안정"
+    }
   },
   "GLOBAL FAILURE OF ALL SYSTEMS": {
     "Translation": "GLOBAL FAILURE OF ALL SYSTEMS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "全球所有系统的破坏",
+      "TW": "全球所有系統的破壞",
+      "US": "GLOBAL FAILURE OF ALL SYSTEMS",
+      "JP": "すべてのシステムのグローバル破壊",
+      "KR": "모든 시스템의 글로벌 파산"
+    }
   },
   "CT : COVER UNTIL T-REX BREAK THE FENCE": {
     "Translation": "CT : COVER UNTIL T-REX BREAK THE FENCE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CT : COVER UNTIL T-REX BREAK THE FENCE",
+      "JP": "",
+      "KR": "CT : COVER UNTIL T-REX 벽난로를 뚫고"
+    }
   },
   "TRIGGER THE C4 TO BLOW UP THE TREE": {
     "Translation": "TRIGGER THE C4 TO BLOW UP THE TREE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4 推翻树上",
+      "TW": "C4 推翻樹上",
+      "US": "TRIGGER THE C4 TO BLOW UP THE TREE",
+      "JP": "C4が木を下げる。",
+      "KR": "C4가 나무 위로 올라가도록 유도한다."
+    }
   },
   "EXPLOSION IN 25s !": {
     "Translation": "EXPLOSION IN 25s !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25年代爆炸!",
+      "TW": "25年代爆炸!",
+      "US": "EXPLOSION IN 25s !",
+      "JP": "25年代に爆発!",
+      "KR": "25년대에 폭발!"
+    }
   },
   "RUN !": {
     "Translation": "RUN !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN !",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "CLIMB TO THE TREE ! TAKE CARE !": {
     "Translation": "CLIMB TO THE TREE ! TAKE CARE !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气到树上!小心!",
+      "TW": "天氣到樹上!小心!",
+      "US": "CLIMB TO THE TREE ! TAKE CARE !",
+      "JP": "木に気をつけろ! 気をつけろ!",
+      "KR": "나무를 덮어 놓으세요! 걱정하세요!"
+    }
   },
   "ZOMBIES CLIMB THE HILL": {
     "Translation": "ZOMBIES CLIMB THE HILL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES CLIMB THE HILL",
+      "JP": "ゾンビの気候 The Hill",
+      "KR": "좀비 클림브 힐"
+    }
   },
   "GO TO THE BUNKER AND RESTORE THE POWER": {
     "Translation": "GO TO THE BUNKER AND RESTORE THE POWER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去银行家,恢复力量",
+      "TW": "去銀行家,恢復力量",
+      "US": "GO TO THE BUNKER AND RESTORE THE POWER",
+      "JP": "バンカーへ行ってパワーを回復する",
+      "KR": "은행에 가서 힘을 회복하십시오."
+    }
   },
   "RESTART THE POWER IN Jurassic Park": {
     "Translation": "RESTART THE POWER IN Jurassic Park",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "重新启动《朱拉西克公园》",
+      "TW": "重新啟動《朱拉西克公園》",
+      "US": "RESTART THE POWER IN Jurassic Park",
+      "JP": "ジュラシック・パークでパワーを再開",
+      "KR": "유라시크 파크에서 힘을 회복"
+    }
   },
   "FOLLOW THE RED PIPE": {
     "Translation": "FOLLOW THE RED PIPE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随红皮",
+      "TW": "跟隨紅皮",
+      "US": "FOLLOW THE RED PIPE",
+      "JP": "レッドピープに従う",
+      "KR": "빨간색 피프를 따르십시오"
+    }
   },
   "RESTORE THE POWER TO OPEN THE DOOR": {
     "Translation": "RESTORE THE POWER TO OPEN THE DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恢复开门的力量",
+      "TW": "恢復開門的力量",
+      "US": "RESTORE THE POWER TO OPEN THE DOOR",
+      "JP": "ドアを開ける力を取り戻す",
+      "KR": "문을 열 수 있는 힘을 회복하라."
+    }
   },
   "GO TO THE CONTROL ROOM RESTART THE SYSTEM": {
     "Translation": "GO TO THE CONTROL ROOM RESTART THE SYSTEM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入控制室 重新启动系统",
+      "TW": "進入控制室 重新啟動系統",
+      "US": "GO TO THE CONTROL ROOM RESTART THE SYSTEM",
+      "JP": "コントロールルームに戻ってシステムを再起動する",
+      "KR": "컨트롤 룸으로 가서 시스템을 다시 시작합니다."
+    }
   },
   "FOLLOW THE SIGN ON THE WALL": {
     "Translation": "FOLLOW THE SIGN ON THE WALL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随墙上的信号",
+      "TW": "跟隨牆上的訊號",
+      "US": "FOLLOW THE SIGN ON THE WALL",
+      "JP": "壁の兆候に従う",
+      "KR": "벽에 있는 표지판을 따르십시오."
+    }
   },
   "Flamethrower has been picked": {
     "Translation": "Flamethrower has been picked",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Flamethrower 已被选中",
+      "TW": "Flamethrower 已被選中",
+      "US": "Flamethrower has been picked",
+      "JP": "フラメトロワーが選ばれました。",
+      "KR": "Flamethrower 는 선택되었습니다."
+    }
   },
   "SYSTEM ENABLE IN 40s": {
     "Translation": "SYSTEM ENABLE IN 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40年代系统可用",
+      "TW": "40年代系統可用",
+      "US": "SYSTEM ENABLE IN 40s",
+      "JP": "40年代に安定したシステム",
+      "KR": "40년대에 안정적인 시스템"
+    }
   },
   "COVER THE DOOR": {
     "Translation": "COVER THE DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖门",
+      "TW": "覆蓋門",
+      "US": "COVER THE DOOR",
+      "JP": "ドアを覆う",
+      "KR": "문을 덮고"
+    }
   },
   "THAT WINDOW DON'T LOOK VERY STRONG": {
     "Translation": "THAT WINDOW DON'T LOOK VERY STRONG",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个窗口看起来不太强大",
+      "TW": "這個視窗看起來不太強大",
+      "US": "THAT WINDOW DON'T LOOK VERY STRONG",
+      "JP": "見た目が強くない風景",
+      "KR": "윈도우가 너무 강해 보이지 않는 것"
+    }
   },
   "TAKE CARE !": {
     "Translation": "TAKE CARE !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要小心!",
+      "TW": "要小心!",
+      "US": "TAKE CARE !",
+      "JP": "気をつけて!",
+      "KR": "조심해 보세요!"
+    }
   },
   "SYSTEM ENABLE IN 20s": {
     "Translation": "SYSTEM ENABLE IN 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20年代系统可用",
+      "TW": "20年代系統可用",
+      "US": "SYSTEM ENABLE IN 20s",
+      "JP": "20年代の安定性",
+      "KR": "20세기 안정적인 시스템"
+    }
   },
   "SYSTEM ENABLE IN 5s": {
     "Translation": "SYSTEM ENABLE IN 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5S 系统可用",
+      "TW": "5S 系統可用",
+      "US": "SYSTEM ENABLE IN 5s",
+      "JP": "5Sで安定したシステム",
+      "KR": "5S 안정적인 시스템"
+    }
   },
   "TAKE THE LADDER ! BREAKING IN 10s": {
     "Translation": "TAKE THE LADDER ! BREAKING IN 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TAKE THE LADDER ! BREAKING IN 10s",
+      "JP": "",
+      "KR": ""
+    }
   },
   "TAKE THE LADDER ! BREAKING IN 5s": {
     "Translation": "TAKE THE LADDER ! BREAKING IN 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TAKE THE LADDER ! BREAKING IN 5s",
+      "JP": "",
+      "KR": ""
+    }
   },
   "LADDER BROKEN ! YOU ARE DEAD IF YOU STILL THERE": {
     "Translation": "LADDER BROKEN ! YOU ARE DEAD IF YOU STILL THERE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LADDER BROKEN ! YOU ARE DEAD IF YOU STILL THERE",
+      "JP": "",
+      "KR": ""
+    }
   },
   "GO TO THE MAIN DOOR": {
     "Translation": "GO TO THE MAIN DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到我的门",
+      "TW": "走到我的門",
+      "US": "GO TO THE MAIN DOOR",
+      "JP": "マインドアへ行く",
+      "KR": "내 문으로 가라"
+    }
   },
   "WAIT T-REX HELP": {
     "Translation": "WAIT T-REX HELP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待 T-Rex 帮助",
+      "TW": "等待 T-Rex 幫助",
+      "US": "WAIT T-REX HELP",
+      "JP": "T-REX ヘルプ",
+      "KR": "T-Rex 도움말"
+    }
   },
   "PREPARE TO COVER": {
     "Translation": "PREPARE TO COVER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备覆盖",
+      "TW": "準備覆蓋",
+      "US": "PREPARE TO COVER",
+      "JP": "カバーする準備",
+      "KR": "덮을 준비"
+    }
   },
   "COVER 6s": {
     "Translation": "COVER 6s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖 6s",
+      "TW": "覆蓋 6s",
+      "US": "COVER 6s",
+      "JP": "カバー6S",
+      "KR": "덮개 6S"
+    }
   },
   "RUN. REX BLOCK THE ZOMBIES": {
     "Translation": "RUN. REX BLOCK THE ZOMBIES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:雷克斯阻止僵尸",
+      "TW": "上一篇:雷克斯阻止殭屍",
+      "US": "RUN. REX BLOCK THE ZOMBIES",
+      "JP": "レックス・ブロック・ザ・ゾンビ",
+      "KR": ""
+    }
   },
   "JEEPS LEAVING IN 5s AND 8s": {
     "Translation": "JEEPS LEAVING IN 5s AND 8s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "吉普赛在5S和8S上涨",
+      "TW": "吉普賽在5S和8S上漲",
+      "US": "JEEPS LEAVING IN 5s AND 8s",
+      "JP": "ジェイプスは5Sと8Sで走る",
+      "KR": "제이프스 5s와 8s에서 운전"
+    }
   }
 }

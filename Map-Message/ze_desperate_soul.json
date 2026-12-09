@@ -1,199 +1,496 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Chapter  0  Alienation of the World": {
     "Translation": "Chapter  0  Alienation of the World",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第0章 世界的孤立",
+      "TW": "第0章 世界的孤立",
+      "US": "Chapter  0  Alienation of the World",
+      "JP": "第0章 世界の孤立",
+      "KR": "제 0 장 : 세계의 외국화"
+    }
   },
   "The adventures of different worlds are really thrilling, we have found completely different civilizations with us": {
     "Translation": "The adventures of different worlds are really thrilling, we have found completely different civilizations with us",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不同世界的冒险真的令人兴奋,我们发现了完全不同的文明与我们",
+      "TW": "不同世界的冒險真的令人興奮,我們發現了完全不同的文明與我們",
+      "US": "The adventures of different worlds are really thrilling, we have found completely different civilizations with us",
+      "JP": "異なる世界の冒険は本当にエキサイティングで、私たちは完全に異なる文明を見つけました。",
+      "KR": "다른 세계의 모험은 정말로 흥미롭고, 우리는 우리와 함께 완전히 다른 문명을 발견했습니다."
+    }
   },
   "We can immediately go home": {
     "Translation": "We can immediately go home",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以立即回家。",
+      "TW": "我們可以立即回家。",
+      "US": "We can immediately go home",
+      "JP": "すぐに帰ることができる。",
+      "KR": "우리는 즉시 집으로 갈 수 있습니다."
+    }
   },
   "Survive and resist the zombies": {
     "Translation": "Survive and resist the zombies",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存和抵抗僵尸",
+      "TW": "生存和抵抗殭屍",
+      "US": "Survive and resist the zombies",
+      "JP": "生き残り、ゾンビに抵抗する",
+      "KR": "살아남고 좀비에 저항하라"
+    }
   },
   "Wait! What is that! Shit! How is there a black dragon here!!!": {
     "Translation": "Wait! What is that! Shit! How is there a black dragon here!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等!那是什么! 雪! 为什么这里有一个黑龙!!!",
+      "TW": "等!那是什麼! 雪! 為什麼這裡有一個黑龍!!!",
+      "US": "Wait! What is that! Shit! How is there a black dragon here!!!",
+      "JP": "こっちに黒いドラゴンがいるの!!!",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   },
   "Shoot it immediately!!!": {
     "Translation": "Shoot it immediately!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "立即射击!!!",
+      "TW": "立即射擊!!!",
+      "US": "Shoot it immediately!!!",
+      "JP": "すぐに撃つ!!!",
+      "KR": "즉시 촬영해 보세요!!"
+    }
   },
   "You are too late!!!": {
     "Translation": "You are too late!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你太晚了!!!",
+      "TW": "你太晚了!!!",
+      "US": "You are too late!!!",
+      "JP": "遅すぎる!!!",
+      "KR": "너무 늦게 왔어요!!"
+    }
   },
   "Wait! Wait! She wants to attack us!": {
     "Translation": "Wait! Wait! She wants to attack us!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等!等!她想攻击我们!",
+      "TW": "等!等!她想攻擊我們!",
+      "US": "Wait! Wait! She wants to attack us!",
+      "JP": "待つ!待つ!彼女は私たちを攻撃しようとしている!",
+      "KR": "기다리세요! 기다리세요! 그녀는 우리를 공격하고 싶어합니다!"
+    }
   },
   "Prepare for emergency landing!!!": {
     "Translation": "Prepare for emergency landing!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备紧急降落!!!",
+      "TW": "準備緊急降落!!!",
+      "US": "Prepare for emergency landing!!!",
+      "JP": "緊急着陸の準備!!!",
+      "KR": "긴급 착륙을 위한 준비!!"
+    }
   },
   "Damn it! Where is this? There is a cave here to avoid it!": {
     "Translation": "Damn it! Where is this? There is a cave here to avoid it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是什么?这里有一个洞穴去避免它!",
+      "TW": "這是什麼?這裡有一個洞穴去避免它!",
+      "US": "Damn it! Where is this? There is a cave here to avoid it!",
+      "JP": "こっちはどこ? こっちはどこ? こっちはどこ? こっちはどこ? こっちはどこ?",
+      "KR": "이곳은 어디에 있습니까?이곳은 그들을 피할 수있는 동굴이 있습니다!"
+    }
   },
   "Found the lever and activate it!": {
     "Translation": "Found the lever and activate it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了它,并激活它!",
+      "TW": "找到了它,並啟用它!",
+      "US": "Found the lever and activate it!",
+      "JP": "リバーを見つけ、アクティベート!",
+      "KR": "엘리베이터를 찾고 그것을 활성화하십시오!"
+    }
   },
   "[Secret Quest] You found the energy crystal , item Wisp has unlocked!": {
     "Translation": "[Secret Quest] You found the energy crystal , item Wisp has unlocked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[秘密查询] 你发现了能量晶体 , Wisp 项目已被打开!",
+      "TW": "[秘密查詢] 你發現了能量晶體 , Wisp 專案已被開啟!",
+      "US": "[Secret Quest] You found the energy crystal , item Wisp has unlocked!",
+      "JP": "[秘密探求] エネルギークリスタルを見つけた、アイテム Wisp がオフになりました!",
+      "KR": "[비밀 퀘스트] 에너지 크리스탈을 찾았습니다 , 항목 Wisp 열려 있습니다!"
+    }
   },
   "Fall Back!!!": {
     "Translation": "Fall Back!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "Fall Back!!!",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "Here is like a super ancient monuments? We try to get ready to go, prepare for the adventure": {
     "Translation": "Here is like a super ancient monuments? We try to get ready to go, prepare for the adventure",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里就像一个超级古老的纪念碑吗?我们试图准备好去,准备好冒险。",
+      "TW": "這裡就像一個超級古老的紀念碑嗎?我們試圖準備好去,準備好冒險。",
+      "US": "Here is like a super ancient monuments? We try to get ready to go, prepare for the adventure",
+      "JP": "ここは超古代の記念碑のようなものですか? 行く準備をしようとしているので、冒険の準備をしようとしています。",
+      "KR": "이곳은 슈퍼 고대 기념물과 같습니다.우리는 가기 위해 준비하고 모험을 준비하려고합니다."
+    }
   },
   "Our world seems there have been some changes! Things that should not belong to our world appear in our world!": {
     "Translation": "Our world seems there have been some changes! Things that should not belong to our world appear in our world!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的世界似乎有一些变化!不应该属于我们的世界的事情在我们的世界中出现!",
+      "TW": "我們的世界似乎有一些變化!不應該屬於我們的世界的事情在我們的世界中出現!",
+      "US": "Our world seems there have been some changes! Things that should not belong to our world appear in our world!",
+      "JP": "私たちの世界は、いくつかの変化がありましたように見えます!私たちの世界に属さないものは、私たちの世界に現れます!",
+      "KR": "우리의 세계는 어떤 변화가 있었던 것처럼 보인다!우리의 세계에 속하지 않아야 할 것들이 우리의 세계에 나타납니다!"
+    }
   },
   "This is...altar transfer? Wait! The altar convergence of energy": {
     "Translation": "This is...altar transfer? Wait! The altar convergence of energy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是......阿塔尔转移吗?等待!阿塔尔能源的转变",
+      "TW": "這是......阿塔爾轉移嗎?等待!阿塔爾能源的轉變",
+      "US": "This is...altar transfer? Wait! The altar convergence of energy",
+      "JP": "これは...アルタール転送ですか? 待ってください! アルタールのエネルギーの変換",
+      "KR": "이것은...알타르 전송입니까? 기다리십시오!알타르 에너지의 통합"
+    }
   },
   "Full ready for battle! It seems that we have to go through another adventure": {
     "Translation": "Full ready for battle! It seems that we have to go through another adventure",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "完美准备战斗!似乎我们必须通过另一个冒险",
+      "TW": "完美準備戰鬥!似乎我們必須透過另一個冒險",
+      "US": "Full ready for battle! It seems that we have to go through another adventure",
+      "JP": "戦いの準備が整った! もう一つの冒険を乗り越えなければならないようです。",
+      "KR": "전투에 완전히 준비되어있다!우리는 또 다른 모험을 통과해야하는 것처럼 보입니다."
+    }
   },
   "Hold here!": {
     "Translation": "Hold here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里!",
+      "TW": "留在這裡!",
+      "US": "Hold here!",
+      "JP": "こっちに留まる!",
+      "KR": "여기에 머물러 있어!"
+    }
   },
   "Chapter  1  The Dread Biter": {
     "Translation": "Chapter  1  The Dread Biter",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 梦见比特",
+      "TW": "第1章 夢見位元",
+      "US": "Chapter  1  The Dread Biter",
+      "JP": "第1章 夢見るビーター",
+      "KR": "제1장 꿈꾸는 더더"
+    }
   },
   "Looks like here is the world he mentioned, and it must be the sourse of Nidhogg The Dragon.": {
     "Translation": "Looks like here is the world he mentioned, and it must be the sourse of Nidhogg The Dragon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来像这里是他提到的世界,它必须是尼多格龙的源头。",
+      "TW": "看起來像這裡是他提到的世界,它必須是尼多格龍的源頭。",
+      "US": "Looks like here is the world he mentioned, and it must be the sourse of Nidhogg The Dragon.",
+      "JP": "見た目は、ここで彼が言及した世界であり、それはドラゴン・ニドゴグの源であるべきです。",
+      "KR": "여기서 보이는 것은 그가 언급 한 세계이며, 그것은 Nidhogg The Dragon의 출처가 되어야합니다."
+    }
   },
   "Be ware, take everything might be useful to our plan.": {
     "Translation": "Be ware, take everything might be useful to our plan.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持保守,采取一切可能对我们的计划有用。",
+      "TW": "保持保守,採取一切可能對我們的計劃有用。",
+      "US": "Be ware, take everything might be useful to our plan.",
+      "JP": "何でも考えて、計画に役立つことになる。",
+      "KR": "주의하십시오, 우리의 계획에 도움이 될 수있는 모든 것을 가져 가십시오."
+    }
   },
   "This is the only way to guard our world that we have to make it become real.": {
     "Translation": "This is the only way to guard our world that we have to make it become real.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我们唯一的保护世界的方式,我们必须使它成为现实。",
+      "TW": "這是我們唯一的保護世界的方式,我們必須使它成為現實。",
+      "US": "This is the only way to guard our world that we have to make it become real.",
+      "JP": "これが私たちの世界を守る唯一の方法で、私たちはそれを現実にする必要があります。",
+      "KR": "이것이 우리의 세계를 지키는 유일한 방법이며, 우리는 그것을 현실화해야합니다."
+    }
   },
   "Altar transfer will activate after 30 seconds": {
     "Translation": "Altar transfer will activate after 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祭坛转移将在30秒后启动",
+      "TW": "祭壇轉移將在30秒後啟動",
+      "US": "Altar transfer will activate after 30 seconds",
+      "JP": "アルタール転送は30秒後に起動します。",
+      "KR": "30초 후에 알타르 전송이 활성화됩니다."
+    }
   },
   "Rocks will break in 15 seconds": {
     "Translation": "Rocks will break in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "岩石将在15秒内破裂",
+      "TW": "岩石將在15秒內破裂",
+      "US": "Rocks will break in 15 seconds",
+      "JP": "岩は15秒で壊れる。",
+      "KR": "로크스가 15초 안에 깨질 것이다."
+    }
   },
   "Remember to get the itemUrd, its under the waterfall.": {
     "Translation": "Remember to get the itemUrd, its under the waterfall.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请记住,要把物品Urd,其在水井下。",
+      "TW": "請記住,要把物品Urd,其在水井下。",
+      "US": "Remember to get the itemUrd, its under the waterfall.",
+      "JP": "アイテムを取得することを覚えておいて、水槽の下にそのアイテムを入れる。",
+      "KR": "기억하십시오 항목을 얻으십시오, 그것의 물 밑에."
+    }
   },
   "Rocks will break in 40 seconds": {
     "Translation": "Rocks will break in 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "岩石将在40秒内破裂",
+      "TW": "岩石將在40秒內破裂",
+      "US": "Rocks will break in 40 seconds",
+      "JP": "岩は40秒で壊れる。",
+      "KR": "40초 안에 굴이 깨질 것이다."
+    }
   },
   "Here should be the way to the next stop so defend right here.": {
     "Translation": "Here should be the way to the next stop so defend right here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里应该是下一个停车场的路,所以在这里防守。",
+      "TW": "這裡應該是下一個停車場的路,所以在這裡防守。",
+      "US": "Here should be the way to the next stop so defend right here.",
+      "JP": "次回の駅へ向かう道は、ここで守るべきです。",
+      "KR": "여기서 다음 정류장으로 가는 길이 있어야 하므로 바로 여기서 방어해야 합니다."
+    }
   },
   "We can't let those creatures approach to us.": {
     "Translation": "We can't let those creatures approach to us.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们不能让这些生物接近我们。",
+      "TW": "我們不能讓這些生物接近我們。",
+      "US": "We can't let those creatures approach to us.",
+      "JP": "こうした生き物が私たちに近づくことはできません。",
+      "KR": "우리는 그 생물들이 우리에게 가까이 다가오도록 허락할 수 없습니다."
+    }
   },
   "Let me check how to activate it...": {
     "Translation": "Let me check how to activate it...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们看看如何启动它......",
+      "TW": "讓我們看看如何啟動它......",
+      "US": "Let me check how to activate it...",
+      "JP": "どうやって活性化するか見てみよう・・・",
+      "KR": "그것을 활성화하는 방법을 확인하십시오 ..."
+    }
   },
   "Ok, it has been activated.Lets go!!!": {
     "Translation": "Ok, it has been activated.Lets go!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧,它已经启动了,让我们去!!!",
+      "TW": "好吧,它已經啟動了,讓我們去!!!",
+      "US": "Ok, it has been activated.Lets go!!!",
+      "JP": "アクティベートされており、行こう!!!",
+      "KR": "괜찮아, 그것은 활성화되었습니다.Lets go!!!"
+    }
   },
   "The Firn...Honestly I have a bad feeling about the ice gorge in the front.": {
     "Translation": "The Firn...Honestly I have a bad feeling about the ice gorge in the front.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "真诚地说,我对前面冰喉有很糟糕的感觉。",
+      "TW": "真誠地說,我對前面冰喉有很糟糕的感覺。",
+      "US": "The Firn...Honestly I have a bad feeling about the ice gorge in the front.",
+      "JP": "正直に言うと、前面の氷の首について、私は悪い感覚を持っています。",
+      "KR": "아이스크림...정직하게도 앞쪽에 얼음 엉덩이에 대해 나쁜 느낌이 들었다."
+    }
   },
   "All units reload your weapons and prepared for any emergencies.": {
     "Translation": "All units reload your weapons and prepared for any emergencies.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有的单位重新充电你的武器,并准备任何紧急情况。",
+      "TW": "所有的單位重新充電你的武器,並準備任何緊急情況。",
+      "US": "All units reload your weapons and prepared for any emergencies.",
+      "JP": "すべてのユニットは、あなたの武器を再充電し、あらゆる緊急事態に備えています。",
+      "KR": "모든 부대는 무기를 다시 충전하고 모든 긴급 상황에 대비 할 준비가되어 있습니다."
+    }
   },
   "It shouldn't be so quiet like what it covers, something must be hiding below.": {
     "Translation": "It shouldn't be so quiet like what it covers, something must be hiding below.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它不应该像它所覆盖的那样安静,它必须隐藏在下面。",
+      "TW": "它不應該像它所覆蓋的那樣安靜,它必須隱藏在下面。",
+      "US": "It shouldn't be so quiet like what it covers, something must be hiding below.",
+      "JP": "それは、それが覆っているものと同じように静かでなければならない、何かが下に隠れているはずです。",
+      "KR": "그것은 그것이 덮는 것처럼 조용하지 않아야합니다, 아래에 숨어있는 무언가가 있어야합니다."
+    }
   },
   "Strange, where can we find that coagent...?": {
     "Translation": "Strange, where can we find that coagent...?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪的是,我们在哪里能找到这个合作伙伴......?",
+      "TW": "奇怪的是,我們在哪裡能找到這個合作伙伴......?",
+      "US": "Strange, where can we find that coagent...?",
+      "JP": "奇妙なところで、どこでこのコアエージェントを見つけることができるのか・・・。",
+      "KR": "이상하게도, 이 동료를 어디에서 찾을 수 있습니까?"
+    }
   },
   "This rock will break after 15 seconds": {
     "Translation": "This rock will break after 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这块岩石在15秒后会崩溃。",
+      "TW": "這塊岩石在15秒後會崩潰。",
+      "US": "This rock will break after 15 seconds",
+      "JP": "この岩は15秒後に壊れる。",
+      "KR": "이 바위는 15초 후에 붕괴될 것이다."
+    }
   },
   "A player has picked up Mimir": {
     "Translation": "A player has picked up Mimir",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名球员抓住了米米尔",
+      "TW": "一名球員抓住了米米爾",
+      "US": "A player has picked up Mimir",
+      "JP": "プレイヤーがミミールを捕まえた。",
+      "KR": "한 선수가 미미르를 뽑았다."
+    }
   },
   "A player has picked up Verdandi": {
     "Translation": "A player has picked up Verdandi",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名球员抓住了Verdandi。",
+      "TW": "一名球員抓住了Verdandi。",
+      "US": "A player has picked up Verdandi",
+      "JP": "プレイヤーがヴェルダンディを引き取った。",
+      "KR": "플레이어가 Verdandi를 잡았습니다."
+    }
   },
   "Chapter - 0 - Alienation of the World": {
     "Translation": "Chapter - 0 - Alienation of the World",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第0章 世界的孤立",
+      "TW": "第0章 世界的孤立",
+      "US": "Chapter - 0 - Alienation of the World",
+      "JP": "第0章 世界の外来",
+      "KR": ""
+    }
   }
 }

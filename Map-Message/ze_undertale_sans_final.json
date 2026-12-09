@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Sea_Sedge": {
     "Translation": "Map by Sea_Sedge",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Sea_Sedge",
+      "TW": "地圖作者：Sea_Sedge",
+      "US": "Map by Sea_Sedge",
+      "JP": "マップ制作：Sea_Sedge",
+      "KR": "맵 제작: Sea_Sedge"
+    }
   },
   "Ported by oVo": {
     "Translation": "Ported by oVo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：oVo",
+      "TW": "移植者：oVo",
+      "US": "Port by oVo",
+      "JP": "移植：oVo",
+      "KR": "포팅: oVo"
+    }
   },
   "The road will open in 25 seconds": {
     "Translation": "The road will open in 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在25秒内开通",
+      "TW": "路線將在25秒內開通",
+      "US": "The road will open in 25 seconds",
+      "JP": "道路は25秒で開きます。",
+      "KR": "도로는 25초 안에 열립니다."
+    }
   },
   "-Map by Sea_Sedge-": {
     "Translation": "-Map by Sea_Sedge-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 Sea_Sedge-",
+      "TW": "地圖 由 Sea_Sedge-",
+      "US": "-Map by Sea_Sedge-",
+      "JP": "地図 によって Sea_Sedge-",
+      "KR": "-지도에 의해 Sea_Sedge-"
+    }
   },
   "-Ported by oVo-": {
     "Translation": "-Ported by oVo-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 OVO -",
+      "TW": "由 OVO -",
+      "US": "-Ported by oVo-",
+      "JP": "オブ・オブ・オブ",
+      "KR": "오바마에 의해 옮겨진 - -"
+    }
   },
   "The road will open in 30 seconds": {
     "Translation": "The road will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在30秒内开通",
+      "TW": "路線將在30秒內開通",
+      "US": "The road will open in 30 seconds",
+      "JP": "30秒で道路が開きます。",
+      "KR": "도로는 30초 안에 열립니다."
+    }
   },
   "zombie teleport in 5S": {
     "Translation": "zombie teleport in 5S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "The castle will open in 20 seconds": {
     "Translation": "The castle will open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "城堡将在20秒内开放",
+      "TW": "城堡將在20秒內開放",
+      "US": "The castle will open in 20 seconds",
+      "JP": "城は20秒で開く。",
+      "KR": "성은 20초 안에 열립니다."
+    }
   },
   "The room will be open in 25 seconds": {
     "Translation": "The room will be open in 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房间将在25秒内开放",
+      "TW": "房間將在25秒內開放",
+      "US": "The room will be open in 25 seconds",
+      "JP": "部屋は25秒で開きます。",
+      "KR": "방은 25초 안에 열려있을 것이다."
+    }
   },
   "Howdy,Frisk!": {
     "Translation": "Howdy,Frisk!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "TW": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "US": "Howdy,Frisk!",
+      "JP": "フリッシュ、フリッシュ!",
+      "KR": "하디, 프리스크"
+    }
   },
   "You finally made it home.": {
     "Translation": "You finally made it home.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你终于把它带回家了。",
+      "TW": "你終於把它帶回家了。",
+      "US": "You finally made it home.",
+      "JP": "ようやく自宅で作りました。",
+      "KR": "마침내 집으로 만들었다."
+    }
   },
   "Remember when we used to play here?": {
     "Translation": "Remember when we used to play here?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你还记得我们曾经在这里玩过什么?",
+      "TW": "你還記得我們曾經在這裡玩過什麼?",
+      "US": "Remember when we used to play here?",
+      "JP": "いつここで遊んだか覚えていますか?",
+      "KR": "우리가 언제 이곳에서 놀았는지 기억하십니까?"
+    }
   },
   "Hee hee hee...": {
     "Translation": "Hee hee hee...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈哈哈哈哈哈哈",
+      "TW": "哈哈哈哈哈哈哈",
+      "US": "Hee hee hee...",
+      "JP": "こんにちはこんにちは...",
+      "KR": "헤이 헤이 헤이"
+    }
   },
   "Boy!": {
     "Translation": "Boy!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "男孩!",
+      "TW": "男孩!",
+      "US": "Boy!",
+      "JP": "男の子!",
+      "KR": "꼬마 꼬마!"
+    }
   },
   "Today's gonna be just as fun.": {
     "Translation": "Today's gonna be just as fun.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "今天的日子,也将是同样的乐趣。",
+      "TW": "今天的日子,也將是同樣的樂趣。",
+      "US": "Today's gonna be just as fun.",
+      "JP": "今日は、同じくらい楽しいことになるでしょう。",
+      "KR": "오늘은 똑같이 재미있을 것 같아요."
+    }
   }
 }

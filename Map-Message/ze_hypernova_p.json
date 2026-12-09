@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Giant red star is unstable": {
     "Translation": "Giant red star is unstable",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "红色巨星不稳定",
+      "TW": "紅色巨星不穩定",
+      "US": "Giant red star is unstable",
+      "JP": "赤い巨星が不安定",
+      "KR": "붉은 별은 불안정하다."
+    }
   },
   "Go to the top of the station and find scape pods": {
     "Translation": "Go to the top of the station and find scape pods",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到火车站的顶部,寻找逃避地板",
+      "TW": "走到火車站的頂部,尋找逃避地板",
+      "US": "Go to the top of the station and find scape pods",
+      "JP": "駅の頂点へ行って、逃げ出しのポストを見つける。",
+      "KR": "스테이션의 꼭대기에 가서 탈출 포드를 찾으십시오."
+    }
   },
   "Map by Eddie": {
     "Translation": "Map by Eddie",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Eddie",
+      "TW": "地圖作者：Eddie",
+      "US": "Map by Eddie",
+      "JP": "マップ制作：Eddie",
+      "KR": "맵 제작: Eddie"
+    }
   },
   "Special thanks to Kaemon and Hannibal (SPA)": {
     "Translation": "Special thanks to Kaemon and Hannibal (SPA)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢卡门和汉尼巴尔(SPA)",
+      "TW": "特別感謝卡門和漢尼巴爾(SPA)",
+      "US": "Special thanks to Kaemon and Hannibal (SPA)",
+      "JP": "カエモンとハニバル(SPA)に特別のおかげ",
+      "KR": "카이몬과 하니발 (SPA)에 대한 특별한 감사"
+    }
   },
   "And also thanks to i3D Community and Supreme Elite Community": {
     "Translation": "And also thanks to i3D Community and Supreme Elite Community",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此外,也感谢i3D社区和最高精英社区",
+      "TW": "此外,也感謝i3D社群和最高精英社群",
+      "US": "And also thanks to i3D Community and Supreme Elite Community",
+      "JP": "また、i3DコミュニティとSupreme Eliteコミュニティのおかげです。",
+      "KR": "또한 i3D 커뮤니티와 Supreme Elite 커뮤니티 덕분에"
+    }
   }
 }

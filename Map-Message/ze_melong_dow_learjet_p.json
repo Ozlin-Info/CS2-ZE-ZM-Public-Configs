@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "@@ please wait a learjet!!!! @@": {
     "Translation": "@@ please wait a learjet!!!! @@",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "@@ 请等待一张学习!!! @@",
+      "TW": "@@ 請等待一張學習!!! @@",
+      "US": "@@ please wait a learjet!!!! @@",
+      "JP": "@@ レアジェットを待ってください!!! @@",
+      "KR": "@@ 기꺼이 리더십을 기다리십시오!!!! @@"
+    }
   },
   "@@ no one on island!! @@": {
     "Translation": "@@ no one on island!! @@",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "@@ 岛上没有人!!! @@",
+      "TW": "@@ 島上沒有人!!! @@",
+      "US": "@@ no one on island!! @@",
+      "JP": "島には誰もいない!!",
+      "KR": "섬에 있는 사람은 없어!!"
+    }
   },
   "@@ Nuke launched! all die!! ha ha ha @@": {
     "Translation": "@@ Nuke launched! all die!! ha ha ha @@",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "@ @ Nuke 推出! 所有死亡!! ha ha ha @@",
+      "TW": "@ @ Nuke 推出! 所有死亡!! ha ha ha @@",
+      "US": "@@ Nuke launched! all die!! ha ha ha @@",
+      "JP": "@ @ ノーキー 発売! すべてが死ぬ!! ハハハ @ ハハハ",
+      "KR": "@ @ Nuke 시작! 모두 죽어!! ha ha ha @@"
+    }
   }
 }

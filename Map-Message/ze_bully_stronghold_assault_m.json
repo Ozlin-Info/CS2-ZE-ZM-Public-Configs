@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 15 Seconds door opening... ": {
     "Translation": " 15 Seconds door opening... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒门开门",
+      "TW": "15秒門開門",
+      "US": "15 Seconds door opening...",
+      "JP": "15秒間のドアオープン...",
+      "KR": "15초간 문을 열고..."
+    }
   },
   " Last 5 Seconds... ": {
     "Translation": " Last 5 Seconds... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒...",
+      "TW": "最後5秒...",
+      "US": "Last 5 Seconds...",
+      "JP": "最後の5秒...",
+      "KR": "지난 5초 동안..."
+    }
   },
   " FALL BACK! ": {
     "Translation": " FALL BACK! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK!",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " 20 Seconds door opening... ": {
     "Translation": " 20 Seconds door opening... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒门开门",
+      "TW": "20秒門開門",
+      "US": "20 Seconds door opening...",
+      "JP": "20秒間のドアオープン",
+      "KR": "20초간 문을 열고..."
+    }
   },
   "[B]  BOSS STARTING FOR 5 SECONDS": {
     "Translation": "[B]  BOSS STARTING FOR 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[B]  BOSS STARTING FOR 5 SECONDS",
+      "JP": "ボス・スタート 5秒",
+      "KR": ""
+    }
   },
   "[B] Shoot Boss!": {
     "Translation": "[B] Shoot Boss!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[B] Shoot Boss!",
+      "JP": "ボスを撃つ!",
+      "KR": ""
+    }
   },
   "[B] Boss Hp: +++++": {
     "Translation": "[B] Boss Hp: +++++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[B] Boss Hp: +++++",
+      "JP": "[B] ボス Hp: +++++",
+      "KR": "[B] 보스 Hp : + + + + + + + +"
+    }
   },
   "[B] Boss Hp: ++++": {
     "Translation": "[B] Boss Hp: ++++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[B] Boss Hp: ++++",
+      "JP": "[B] ボス Hp: ++++",
+      "KR": "[B] 보스 Hp : + + + + +"
+    }
   },
   "[B] Boss Hp: +++": {
     "Translation": "[B] Boss Hp: +++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[B] Boss Hp: +++",
+      "JP": "[B] ボス Hp: +++",
+      "KR": "[B] 보스 Hp : + + + +"
+    }
   },
   "[B] Boss Hp: ++": {
     "Translation": "[B] Boss Hp: ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[B] Boss Hp: ++",
+      "JP": "[B] ボス Hp: ++",
+      "KR": "[B] 보스 Hp : +"
+    }
   },
   "[B] Boss Hp: +": {
     "Translation": "[B] Boss Hp: +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[B] Boss Hp: +",
+      "JP": "[B] ボス Hp: +",
+      "KR": "[B] 보스 Hp : +"
+    }
   },
   "[B] Boss Hp: Zero  Boss Die!": {
     "Translation": "[B] Boss Hp: Zero  Boss Die!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉西洋文学 〉Boss Hp: Zero Boss Die!",
+      "TW": "首頁 〉外文書 〉西洋文學 〉Boss Hp: Zero Boss Die!",
+      "US": "[B] Boss Hp: Zero  Boss Die!",
+      "JP": "ボス・Hp:ゼロ・ボスが死ぬ!",
+      "KR": "[B] 보스 Hp : 제로 보스 죽어!"
+    }
   },
   "FALL BACK!  Defense The Castle": {
     "Translation": "FALL BACK!  Defense The Castle",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 防守城堡",
+      "TW": "下一篇: 防守城堡",
+      "US": "FALL BACK!  Defense The Castle",
+      "JP": "復帰!城を守る",
+      "KR": "다시 돌아가라 - 성을 지키라"
+    }
   },
   "Final Door Opening for 15 Seconds": {
     "Translation": "Final Door Opening for 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门开15秒",
+      "TW": "最後一扇門開15秒",
+      "US": "Final Door Opening for 15 Seconds",
+      "JP": "最終ドアが15秒で開きます。",
+      "KR": "마지막 문 열기 15초"
+    }
   },
   "Fall Back!  Get in White!": {
     "Translation": "Fall Back!  Get in White!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回来吧!白色!",
+      "TW": "回來吧!白色!",
+      "US": "Fall Back!  Get in White!",
+      "JP": "ホワイトに戻る!ホワイトに戻る!",
+      "KR": "흰색으로 돌아가라! 흰색으로 돌아가라!"
+    }
   },
   "HUMANS WIN!  EVERYONE RTV!": {
     "Translation": "HUMANS WIN!  EVERYONE RTV!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "HUMANS WIN!  EVERYONE RTV!",
+      "JP": "",
+      "KR": "모든 사람을 망치고, 모든 사람을 RTV!"
+    }
   }
 }

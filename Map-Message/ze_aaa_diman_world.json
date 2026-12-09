@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by R1cko27": {
     "Translation": "Map by R1cko27",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：R1cko27",
+      "TW": "地圖作者：R1cko27",
+      "US": "Map by R1cko27",
+      "JP": "マップ制作：R1cko27",
+      "KR": "맵 제작: R1cko27"
+    }
   },
   " LOSERS": {
     "Translation": " LOSERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "失败者",
+      "TW": "失敗者",
+      "US": "LOSERS",
+      "JP": "敗者",
+      "KR": "손실자"
+    }
   },
   "Шреки Уходят!!!!": {
     "Translation": "Шреки Уходят!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "⁇ 子去了!!!",
+      "TW": "⁇ 子去了!!!",
+      "US": "The shrinkes are gone!!!",
+      "JP": "クジラは出る!!!",
+      "KR": "⁇ 은  ⁇ 은  ⁇ 은!!"
+    }
   },
   "Jump Down!": {
     "Translation": "Jump Down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳下吧!",
+      "TW": "跳下吧!",
+      "US": "Jump Down!",
+      "JP": "ジャンプダウン!",
+      "KR": "내려가기 위하여!"
+    }
   },
   "Shoot at Shrek to remove the fence": {
     "Translation": "Shoot at Shrek to remove the fence",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击Shrek去取消洞穴",
+      "TW": "射擊Shrek去取消洞穴",
+      "US": "Shoot at Shrek to remove the fence",
+      "JP": "シュレックを撃ち落とし、穴を取り除く",
+      "KR": "⁇ 을 제거하기 위해 Shrek에 총격"
+    }
   }
 }

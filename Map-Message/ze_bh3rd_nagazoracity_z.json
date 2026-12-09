@@ -1,254 +1,639 @@
-{  
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
+{
   "管理员将关卡更改为ZM": {
     "Translation": "The admin has changed the level to ZM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员将关卡更改为ZM",
+      "TW": "管理員將關卡更改為ZM",
+      "US": "The admin has changed the level to ZM",
+      "JP": "管理者がZMにスイッチを変更します。",
+      "KR": "관리자는 스위치를 ZM로 변경합니다."
+    }
   },
   "管理员将关卡更改为第一关": {
     "Translation": "The admin has changed the level to the first level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员将关卡更改为第一关",
+      "TW": "管理員將關卡更改為第一關",
+      "US": "The admin has changed the level to the first level",
+      "JP": "管理者は、最初の関数にカバーを変更します。",
+      "KR": "관리자는 카드를 첫 번째 링크로 변경합니다."
+    }
   },
   "管理员将关卡更改为第二关": {
     "Translation": "The admin has changed the level to the second level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员将关卡更改为第二关",
+      "TW": "管理員將關卡更改為第二關",
+      "US": "The admin has changed the level to the second level",
+      "JP": "",
+      "KR": "관리자는 두 번째 링크로 링크를 변경합니다."
+    }
   },
   "这是个错误关卡，请联系作者": {
     "Translation": "This is an incorrect level, please contact the author",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是个错误关卡，请联系作者",
+      "TW": "這是個錯誤關卡，請聯絡作者",
+      "US": "This is an incorrect level, please contact the author",
+      "JP": "間違った内容ですので、著者に連絡してください。",
+      "KR": "오류가 발생했으니 저자와 연락해 주시기 바랍니다."
+    }
   },
   "生存130秒": {
     "Translation": "Survive for 130 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存130秒",
+      "TW": "生存130秒",
+      "US": "Survive for 130 seconds",
+      "JP": "生存130秒",
+      "KR": "생존 시간 130초"
+    }
   },
   "ME社......雷电龙马......经济犯罪......": {
     "Translation": "ME Corp...... Thunder Dragon Horse...... Economic crime......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ME社......雷电龙马......经济犯罪......",
+      "TW": "ME社......雷電龍馬......經濟犯罪......",
+      "US": "ME Corp...... Thunder Dragon Horse...... Economic crime......",
+      "JP": "レイエル・ローン馬...経済犯罪...",
+      "KR": "제 회사...레일리 론마...경제범죄..."
+    }
   },
   "仓库调查完毕.最后一块拼图已经集齐!": {
     "Translation": "Warehouse investigation completed. The last puzzle piece has been gathered!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "仓库调查完毕.最后一块拼图已经集齐!",
+      "TW": "倉庫調查完畢.最後一塊拼圖已經集齊!",
+      "US": "Warehouse investigation completed. The last puzzle piece has been gathered!",
+      "JP": "倉庫調査が完了!最後のパズルが集まりました!",
+      "KR": "창고 조사는 완료되었습니다.마지막 퍼즐은 이미 수집되었습니다!"
+    }
   },
   "保护学院长,直到巫女小姐治疗完毕(别让僵尸碰到德莉莎和八重樱)": {
     "Translation": "Protect the academy head until the priestess finishes healing (don't let zombies touch Delisa and Yae Sakura)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保护学院长,直到巫女小姐治疗完毕(别让僵尸碰到德莉莎和八重樱)",
+      "TW": "保護學院長,直到巫女小姐治療完畢(別讓殭屍碰到德莉莎和八重櫻)",
+      "US": "Protect the academy head until the priestess finishes healing (don't let zombies touch Delisa and Yae Sakura)",
+      "JP": "マジシャン・ミス・セラピーが終わるまで、学部長を守る(ゾンビがデリサと八重桜に衝突させないでください)",
+      "KR": ""
+    }
   },
   "分析完成!": {
     "Translation": "Analysis completed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "分析完成!",
+      "TW": "分析完成!",
+      "US": "Analysis completed!",
+      "JP": "分析完了!",
+      "KR": "분석이 완료되었습니다!"
+    }
   },
   "哟哟哟,这不是学援长吗?几天不见这么拉了~": {
     "Translation": "Yo yo yo, isn't this the academy head? Haven't seen you for a few days, looking so down~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哟哟哟,这不是学援长吗?几天不见这么拉了~",
+      "TW": "喲喲喲,這不是學援長嗎?幾天不見這麼拉了~",
+      "US": "Yo yo yo, isn't this the academy head? Haven't seen you for a few days, looking so down~",
+      "JP": "ああああああああああああああああああああああああ",
+      "KR": "이게 졸업생이 아니냐? 며칠이 지났다."
+    }
   },
   "守住,直到把汽车移动到指定位置!": {
     "Translation": "Hold the position until the car is moved to the designated location!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住,直到把汽车移动到指定位置!",
+      "TW": "守住,直到把汽車移動到指定位置!",
+      "US": "Hold the position until the car is moved to the designated location!",
+      "JP": "車が指定された場所に移動するまで、保管してください!",
+      "KR": "차를 지정된 위치로 이동할 때까지 유지!"
+    }
   },
   "守住这里,直到c4爆炸!": {
     "Translation": "Hold this position until the C4 explodes!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里,直到c4爆炸!",
+      "TW": "守住這裡,直到c4爆炸!",
+      "US": "Hold this position until the C4 explodes!",
+      "JP": "C4が爆発するまでここを守ってください!",
+      "KR": "C4 폭발 할 때까지 여기에 머무르십시오!"
+    }
   },
   "守住这里,直到梯子落下!": {
     "Translation": "Hold this position until the ladder drops!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里,直到梯子落下!",
+      "TW": "守住這裡,直到梯子落下!",
+      "US": "Hold this position until the ladder drops!",
+      "JP": "階段が下るまでここを守ってください。",
+      "KR": "계단이 떨어질 때까지 여기에 머물러 있습니다!"
+    }
   },
   "守住这里,直到调查完毕!": {
     "Translation": "Hold this position until the investigation is completed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这里,直到调查完毕!",
+      "TW": "守住這裡,直到調查完畢!",
+      "US": "Hold this position until the investigation is completed!",
+      "JP": "調査が終わるまでここに留まる!",
+      "KR": "조사가 끝날 때까지 여기에 머무르십시오!"
+    }
   },
   "安保系统已破解!": {
     "Translation": "Security system has been hacked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安保系统已破解!",
+      "TW": "安保系統已破解!",
+      "US": "Security system has been hacked!",
+      "JP": "セキュリティシステムが壊れてしまいました!",
+      "KR": "보안 시스템이 붕괴되었습니다!"
+    }
   },
   "安全屋门已经打开,速度进入!": {
     "Translation": "The safe house door is open, hurry in!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全屋门已经打开,速度进入!",
+      "TW": "安全屋門已經開啟,速度進入!",
+      "US": "The safe house door is open, hurry in!",
+      "JP": "セキュリティドアがオープンし、スピード入り!",
+      "KR": "안전 문이 열려 있고 빠른 속도로 들어갑니다!"
+    }
   },
   "实验室资料搜索完毕.速度进入配电房!": {
     "Translation": "Laboratory data search completed. Hurry to the distribution room!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "实验室资料搜索完毕.速度进入配电房!",
+      "TW": "實驗室資料搜尋完畢.速度進入配電房!",
+      "US": "Laboratory data search completed. Hurry to the distribution room!",
+      "JP": "実験室情報検索が完了!電力配電室への入り口!",
+      "KR": "실험실 데이터 검색이 완료되었습니다.속도로 전기 공급실에 들어가십시오!"
+    }
   },
   "已呼叫电梯.": {
     "Translation": "Elevator has been called.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已呼叫电梯.",
+      "TW": "已呼叫電梯.",
+      "US": "Elevator has been called.",
+      "JP": "エレベーターを呼び出した。",
+      "KR": "엘리베이터를 불렀다."
+    }
   },
   "已经呼叫撤退直升机,撑住!": {
     "Translation": "Retreat helicopter has been called, hold on!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已经呼叫撤退直升机,撑住!",
+      "TW": "已經呼叫撤退直升機,撐住!",
+      "US": "Retreat helicopter has been called, hold on!",
+      "JP": "ヘリコプターを引っ張り出して、立ち止まって!",
+      "KR": "헬리콥터를 꺼내서 멈추게 하소서!"
+    }
   },
   "已经打开长空壁的泄洪阀!": {
     "Translation": "The floodgate of the Long Sky Wall has been opened!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已经打开长空壁的泄洪阀!",
+      "TW": "已經開啟長空壁的洩洪閥!",
+      "US": "The floodgate of the Long Sky Wall has been opened!",
+      "JP": "長い空の壁の噴水バルトがオープンしました!",
+      "KR": "오래된 벽을 열어 놓은 바람 밸브!"
+    }
   },
   "征服宝石......第三律者......植入手术......": {
     "Translation": "Conquering gem...... Third Lawgiver...... Implant surgery......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "征服宝石......第三律者......植入手术......",
+      "TW": "征服寶石......第三律者......植入手術......",
+      "US": "Conquering gem...... Third Lawgiver...... Implant surgery......",
+      "JP": "宝石を征服...第三の弁護士...移植手術...",
+      "KR": "보석을 정복하는 ... 세 번째 변호사 ... 임플레이션 수술 ..."
+    }
   },
   "征讨拟似律者的时候翻车了?不愧是你": {
     "Translation": "Did you crash while dealing with the pseudo-lawgiver? Just like you.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "征讨拟似律者的时候翻车了?不愧是你",
+      "TW": "征討擬似律者的時候翻車了?不愧是你",
+      "US": "Did you crash while dealing with the pseudo-lawgiver? Just like you.",
+      "JP": "弁護士としての運転を決めるときは?",
+      "KR": "변호사와 같이 차를 타고 갈 때  ⁇ 니까?"
+    }
   },
   "接到线报,神社下面的实验室可能和大崩坏有关!": {
     "Translation": "Received intelligence that the laboratory beneath the shrine may be related to the Great Collapse!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接到线报,神社下面的实验室可能和大崩坏有关!",
+      "TW": "接到線報,神社下面的實驗室可能和大崩壞有關!",
+      "US": "Received intelligence that the laboratory beneath the shrine may be related to the Great Collapse!",
+      "JP": "線紙を受け取ると、神社の下の実験室は大崩壊と関連する可能性があります!",
+      "KR": "라디오를 받았을 때, 성당 아래의 실험실은 큰 붕괴와 관련이있을 수 있습니다!"
+    }
   },
   "暂时击退死士,速度进入安全屋!": {
     "Translation": "Temporarily fend off the dead soldiers, hurry into the safe house!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "暂时击退死士,速度进入安全屋!",
+      "TW": "暫時擊退死士,速度進入安全屋!",
+      "US": "Temporarily fend off the dead soldiers, hurry into the safe house!",
+      "JP": "死者を一時的に打ち切って、安全室に入る!",
+      "KR": "죽은 사람을 일시적으로 격추하고 안전집으로 빠르게 들어가라!"
+    }
   },
   "根据资料显示,这附近还有一个办事处和一个仓库.": {
     "Translation": "According to the data, there is also an office and a warehouse nearby.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "根据资料显示,这附近还有一个办事处和一个仓库.",
+      "TW": "根據資料顯示,這附近還有一個辦事處和一個倉庫.",
+      "US": "According to the data, there is also an office and a warehouse nearby.",
+      "JP": "情報によると、近くにはオフィスと倉庫がある。",
+      "KR": "정보에 따르면 이 근처에는 사무실과 창고가 있습니다."
+    }
   },
   "桥已炸毁,撤退!": {
     "Translation": "The bridge has been destroyed, retreat!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥已炸毁,撤退!",
+      "TW": "橋已炸燬,撤退!",
+      "US": "The bridge has been destroyed, retreat!",
+      "JP": "橋が爆発し、撤退!",
+      "KR": "다리가 폭발하고 퇴근!"
+    }
   },
   "检测到有死士进入,灭杀程序启动!": {
     "Translation": "Detected dead soldiers entering, extermination protocol activated!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到有死士进入,灭杀程序启动!",
+      "TW": "檢測到有死士進入,滅殺程式啟動!",
+      "US": "Detected dead soldiers entering, extermination protocol activated!",
+      "JP": "死者が入ってきて、殺人手続きが始まります!",
+      "KR": "죽은 자가 들어오는 것을 발견하고, 살인 절차가 시작되었습니다!"
+    }
   },
   "检测到神社下方有生命特征!": {
     "Translation": "Detected life signs beneath the shrine!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到神社下方有生命特征!",
+      "TW": "檢測到神社下方有生命特徵!",
+      "US": "Detected life signs beneath the shrine!",
+      "JP": "神殿の下に生命の特徴があることを発見する!",
+      "KR": "성당 아래에 생명의 특징이 있는 것을 발견하십시오!"
+    }
   },
   "正在分析内网IP!": {
     "Translation": "Analyzing internal network IP!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在分析内网IP!",
+      "TW": "正在分析內網IP!",
+      "US": "Analyzing internal network IP!",
+      "JP": "インターネットのIPを分析!",
+      "KR": "인터넷 IP를 분석하고 있습니다!"
+    }
   },
   "正在搜查办事处资料......": {
     "Translation": "Searching office data......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在搜查办事处资料......",
+      "TW": "正在搜查辦事處資料......",
+      "US": "Searching office data......",
+      "JP": "オフィスの情報を調べている...",
+      "KR": "사무실 정보를 찾고 있는 ..."
+    }
   },
   "正在收集实验室资料!": {
     "Translation": "Collecting laboratory data!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在收集实验室资料!",
+      "TW": "正在收集實驗室資料!",
+      "US": "Collecting laboratory data!",
+      "JP": "実験室のデータを収集しています!",
+      "KR": "실험실 데이터를 수집하고 있습니다!"
+    }
   },
   "正在破解仓库安保系统!": {
     "Translation": "Hacking the warehouse security system!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在破解仓库安保系统!",
+      "TW": "正在破解倉庫安保系統!",
+      "US": "Hacking the warehouse security system!",
+      "JP": "倉庫のセキュリティシステムを破壊!",
+      "KR": "저장소 보안 시스템을 파괴하고 있습니다!"
+    }
   },
   "死士从另一边下来了!": {
     "Translation": "Dead soldiers have come down from the other side!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "死士从另一边下来了!",
+      "TW": "死士從另一邊下來了!",
+      "US": "Dead soldiers have come down from the other side!",
+      "JP": "死者はもう片側から降りてきた。",
+      "KR": "죽은 자는 다른 쪽에서 내려갔다!"
+    }
   },
   "死士从另一边来了!": {
     "Translation": "Dead soldiers are coming from the other side!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "死士从另一边来了!",
+      "TW": "死士從另一邊來了!",
+      "US": "Dead soldiers are coming from the other side!",
+      "JP": "死者はもう一方から来た。",
+      "KR": "죽은 사람은 다른 쪽에서 온다!"
+    }
   },
   "水中崩坏能浓度已达到安全水平!": {
     "Translation": "The concentration of collapse energy in the water has reached a safe level!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水中崩坏能浓度已达到安全水平!",
+      "TW": "水中崩壞能濃度已達到安全水平!",
+      "US": "The concentration of collapse energy in the water has reached a safe level!",
+      "JP": "水中崩壊能力濃度が安全レベルに達した!",
+      "KR": "물 속의 붕괴 능력 농도는 안전 수준에 도달했습니다!"
+    }
   },
   "汽车已移动到指定位置!": {
     "Translation": "The car has been moved to the designated location!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "汽车已移动到指定位置!",
+      "TW": "汽車已移動到指定位置!",
+      "US": "The car has been moved to the designated location!",
+      "JP": "車は指定された場所に移動しました!",
+      "KR": "차량은 지정된 위치로 이동했습니다!"
+    }
   },
   "没有保护好学援长,任务失败!": {
     "Translation": "Failed to protect the academy head, mission failed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有保护好学援长,任务失败!",
+      "TW": "沒有保護好學援長,任務失敗!",
+      "US": "Failed to protect the academy head, mission failed!",
+      "JP": "保護の良い学習助理、任務が失敗!",
+      "KR": "훌륭한 교육 지원이 없어, 임무는 실패!"
+    }
   },
   "电梯已抵达!": {
     "Translation": "The elevator has arrived!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯已抵达!",
+      "TW": "電梯已抵達!",
+      "US": "The elevator has arrived!",
+      "JP": "エレベーターが到着!",
+      "KR": "엘리베이터가 도착했습니다!"
+    }
   },
   "直升机即将到达,我们撤退!": {
     "Translation": "The helicopter is about to arrive; we are retreating!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机即将到达,我们撤退!",
+      "TW": "直升機即將到達,我們撤退!",
+      "US": "The helicopter is about to arrive; we are retreating!",
+      "JP": "ヘリコプターが近づいて、我々は撤退する!",
+      "KR": "헬리콥터가 다가오고 우리는 뒤로 물러났다!"
+    }
   },
   "等待水中崩坏能浓度下降!": {
     "Translation": "Waiting for the concentration of collapse energy in the water to decrease!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待水中崩坏能浓度下降!",
+      "TW": "等待水中崩壞能濃度下降!",
+      "US": "Waiting for the concentration of collapse energy in the water to decrease!",
+      "JP": "水中崩壊を待つと濃度が下がる!",
+      "KR": "물에 붕괴를 기다리는 것은 농도가 떨어질 수 있습니다!"
+    }
   },
   "该死!死士上直升机了,任务失败!": {
     "Translation": "Damn it! The dead soldiers got on the helicopter; mission failed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死!死士上直升机了,任务失败!",
+      "TW": "該死!死士上直升機了,任務失敗!",
+      "US": "Damn it! The dead soldiers got on the helicopter; mission failed!",
+      "JP": "ヘリコプターに乗り、ミッションが失敗!",
+      "KR": "헬리콥터를 타고 죽은 사람, 임무는 실패!"
+    }
   },
   "资料搜集完毕!": {
     "Translation": "Data collection completed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "资料搜集完毕!",
+      "TW": "資料蒐集完畢!",
+      "US": "Data collection completed!",
+      "JP": "データ収集が完了!",
+      "KR": "데이터 수집이 완료되었습니다!"
+    }
   },
   "跳!": {
     "Translation": "Jump!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳!",
+      "TW": "跳!",
+      "US": "Jump!",
+      "JP": "ジャンプ!",
+      "KR": "춤을 추세요 !"
+    }
   },
   "这扇门坚持不了多久,从后门逃离!": {
     "Translation": "This door won't hold much longer; escape through the back door!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这扇门坚持不了多久,从后门逃离!",
+      "TW": "這扇門堅持不了多久,從後門逃離!",
+      "US": "This door won't hold much longer; escape through the back door!",
+      "JP": "このドアは長く続くことがなく、後ろのドアから逃げる!",
+      "KR": "이 문은 얼마나 오래 견딜 수 없으며, 뒤쪽 문에서 도망 갔다!"
+    }
   },
   "这辆大巴挡住了去路.守住这里,直到c4爆炸!": {
     "Translation": "This bus is blocking the way. Hold this position until the C4 explodes!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这辆大巴挡住了去路.守住这里,直到c4爆炸!",
+      "TW": "這輛大巴擋住了去路.守住這裡,直到c4爆炸!",
+      "US": "This bus is blocking the way. Hold this position until the C4 explodes!",
+      "JP": "このバスは道を止め、C4が爆発するまでここに留まる!",
+      "KR": "이 버스는 도로를 막고 C4 폭발 할 때까지 여기에 머물렀다!"
+    }
   },
   "逆熵......激进派......可可利亚......": {
     "Translation": "Anti-entropy...... Radicals...... Coccolia......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逆熵......激进派......可可利亚......",
+      "TW": "逆熵......激進派......可可利亞......",
+      "US": "Anti-entropy...... Radicals...... Coccolia......",
+      "JP": "反 ⁇ ...激進派...コカリア...",
+      "KR": "반대  ⁇ ... 극단주의자... 콜리아..."
+    }
   },
   "当前版本号码为005": {
     "Translation": "Current version number is 005",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前版本号码为005",
+      "TW": "當前版本號碼為005",
+      "US": "Current version number is 005",
+      "JP": "現在のバージョン番号は005",
+      "KR": "현재 버전 번호는 005입니다."
+    }
   },
   "BUG反馈请前往Dc频道": {
     "Translation": "For bug feedback, please go to the Discord channel",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "BUG反馈请前往Dc频道",
+      "TW": "BUG反饋請前往Dc頻道",
+      "US": "For bug feedback, please go to the Discord channel",
+      "JP": "BUGのフィードバックは、DCチャンネルにアクセスしてください。",
+      "KR": "BUG 의견은 DC 채널에 가십시오."
+    }
   },
   "discord.gg/eXR7xumCfP": {
     "Translation": "discord.gg/eXR7xumCfP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "discord.gg/eXR7xumCfP 和",
+      "TW": "discord.gg/eXR7xumCfP 和",
+      "US": "discord.gg/eXR7xumCfP",
+      "JP": "discord.gg/eXR7xumCfP を参照",
+      "KR": "discord.gg/eXR7xumCfP에 대한 정보"
+    }
   }
 }

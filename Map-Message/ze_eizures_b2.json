@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map created by BluEgluE": {
     "Translation": "Map created by BluEgluE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：BluEgluE",
+      "TW": "地圖作者：BluEgluE",
+      "US": "Map by BluEgluE",
+      "JP": "マップ制作：BluEgluE",
+      "KR": "맵 제작: BluEgluE"
+    }
   },
   "Ported by Geronimo": {
     "Translation": "Ported by Geronimo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：Geronimo",
+      "TW": "移植者：Geronimo",
+      "US": "Port by Geronimo",
+      "JP": "移植：Geronimo",
+      "KR": "포팅: Geronimo"
+    }
   },
   "This is my first map. Apologize if there are any bugs": {
     "Translation": "This is my first map. Apologize if there are any bugs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图,请原谅有任何错误。",
+      "TW": "這是我的第一張地圖,請原諒有任何錯誤。",
+      "US": "This is my first map. Apologize if there are any bugs",
+      "JP": "これが私の最初の地図です. バグがある場合はごめんなさい。",
+      "KR": "이것은 내 첫 번째 지도입니다. 오류가 있으면 사과합니다."
+    }
   },
   "Thanks for playing, good luck!": {
     "Translation": "Thanks for playing, good luck!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你玩,祝你好运!",
+      "TW": "謝謝你玩,祝你好運!",
+      "US": "Thanks for playing, good luck!",
+      "JP": "遊んでくれてありがとう、おめでとう!",
+      "KR": "게임을 해주셔서 감사합니다, 행운이 좋습니다!"
+    }
   },
   "Door open in 25s": {
     "Translation": "Door open in 25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "Now Playing": {
     "Translation": "Now Playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在玩",
+      "TW": "現在玩",
+      "US": "Now Playing",
+      "JP": "今は遊ぶ",
+      "KR": "지금 놀고 있는"
+    }
   },
   "Donbor  Smoke": {
     "Translation": "Donbor  Smoke",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "唐布尔烟",
+      "TW": "唐布林煙",
+      "US": "Donbor  Smoke",
+      "JP": "ドンボール煙",
+      "KR": "도니어 흡연"
+    }
   },
   "Keep defend 30s": {
     "Translation": "Keep defend 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防守30年代",
+      "TW": "保持防守30年代",
+      "US": "Keep defend 30s",
+      "JP": "防衛30年",
+      "KR": "30년생 방어를 계속하라"
+    }
   },
   "Gate open in 30s": {
     "Translation": "Gate open in 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 30 秒后打开！",
+      "TW": "大門將在 30 秒後開啟！",
+      "US": "Gate opens in 30 seconds!",
+      "JP": "30秒後にゲートが開く！",
+      "KR": "30초 후 정문이 열립니다!"
+    }
   },
   "Keep hold 15s": {
     "Translation": "Keep hold 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持 15s",
+      "TW": "保持 15s",
+      "US": "Keep hold 15s",
+      "JP": "続けて15",
+      "KR": "15S를 유지하십시오"
+    }
   },
   "Hold the defense 30s": {
     "Translation": "Hold the defense 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防御30s",
+      "TW": "保持防禦30s",
+      "US": "Hold the defense 30s",
+      "JP": "防衛30年",
+      "KR": "방어를 유지하십시오 30s"
+    }
   },
   "Door open in 20s": {
     "Translation": "Door open in 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "Keep hold 30s": {
     "Translation": "Keep hold 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持30s",
+      "TW": "保持30s",
+      "US": "Keep hold 30s",
+      "JP": "続けて30",
+      "KR": "30세를 지키는 것"
+    }
   },
   "Door open 15s": {
     "Translation": "Door open 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门15",
+      "TW": "開門15",
+      "US": "Door open 15s",
+      "JP": "オープンドア 15",
+      "KR": "열려 있는 문 15"
+    }
   },
   "Donbor  Against The Law": {
     "Translation": "Donbor  Against The Law",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "唐布尔反对法律",
+      "TW": "唐布林反對法律",
+      "US": "Donbor  Against The Law",
+      "JP": "ドンボール対法",
+      "KR": "Donbor 법에 반대"
+    }
   }
 }

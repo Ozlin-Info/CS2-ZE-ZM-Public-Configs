@@ -1,154 +1,379 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "You need to defend for 23 seconds.": {
     "Translation": "You need to defend for 23 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要防守23秒。",
+      "TW": "你需要防守23秒。",
+      "US": "You need to defend for 23 seconds.",
+      "JP": "23秒間防御する必要がある。",
+      "KR": "23 초 동안 방어해야합니다."
+    }
   },
   "you need hold 25s": {
     "Translation": "you need hold 25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要25S",
+      "TW": "你需要25S",
+      "US": "you need hold 25s",
+      "JP": "あなたは25Sを維持する必要があります。",
+      "KR": "당신은 25S를 유지해야합니다."
+    }
   },
   "I remember here, here is my back mountain": {
     "Translation": "I remember here, here is my back mountain",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我记得这里,这里是我的背山。",
+      "TW": "我記得這裡,這裡是我的背山。",
+      "US": "I remember here, here is my back mountain",
+      "JP": "こっちは私の背中山。",
+      "KR": "나는 여기서 기억한다, 여기 내 뒤쪽 산"
+    }
   },
   "From here you can reach my house directly": {
     "Translation": "From here you can reach my house directly",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从这里,你可以直接到达我的房子。",
+      "TW": "從這裡,你可以直接到達我的房子。",
+      "US": "From here you can reach my house directly",
+      "JP": "ここから、直接私の家に到着できます。",
+      "KR": "여기에서 당신은 내 집에 직접 도달 할 수 있습니다."
+    }
   },
   "Zombie shortcut open": {
     "Translation": "Zombie shortcut open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie shortcut open",
+      "JP": "ゾンビ ショートカットオープン",
+      "KR": "좀비 짧은 열기"
+    }
   },
   "we need hold 40s": {
     "Translation": "we need hold 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "we need hold 40s",
+      "JP": "40を維持する必要がある。",
+      "KR": "우리는 40 세를 유지해야합니다."
+    }
   },
   "you need hold 20s": {
     "Translation": "you need hold 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要保持20",
+      "TW": "你需要保持20",
+      "US": "you need hold 20s",
+      "JP": "あなたは20を維持する必要があります。",
+      "KR": "당신은 20 세를 유지해야합니다."
+    }
   },
   "Initiate the zombie side in 4 seconds": {
     "Translation": "Initiate the zombie side in 4 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4秒内启动僵尸侧面",
+      "TW": "4秒內啟動殭屍側面",
+      "US": "Initiate the zombie side in 4 seconds",
+      "JP": "4秒でゾンビ側をスタートさせる",
+      "KR": "4초 만에 좀비 측면을 시작합니다."
+    }
   },
   "Wooden boat leaves after 7S": {
     "Translation": "Wooden boat leaves after 7S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木造船在7S之后离开",
+      "TW": "木造船在7S之後離開",
+      "US": "Wooden boat leaves after 7S",
+      "JP": "木造船は7S後に出発。",
+      "KR": "7S 후에 나무 보트가 떠난다."
+    }
   },
   "Zombie transfer has started": {
     "Translation": "Zombie transfer has started",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸转移开始了",
+      "TW": "殭屍轉移開始了",
+      "US": "Zombie transfer has started",
+      "JP": "ゾンビ転送が始まりました。",
+      "KR": "좀비 전송이 시작되었습니다."
+    }
   },
   "Zombie transmission also has 13S": {
     "Translation": "Zombie transmission also has 13S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie transmission also has 13S",
+      "JP": "ゾンビ放送も13S",
+      "KR": ""
+    }
   },
   "hold 20s": {
     "Translation": "hold 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "hold 20s",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "you need hold 15s": {
     "Translation": "you need hold 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要保持15s",
+      "TW": "你需要保持15s",
+      "US": "you need hold 15s",
+      "JP": "持つ必要は15",
+      "KR": "당신은 15S를 유지해야합니다."
+    }
   },
   "Zombies are still transmitted after 7S": {
     "Translation": "Zombies are still transmitted after 7S",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在7S之后仍在播放",
+      "TW": "殭屍在7S之後仍在播放",
+      "US": "Zombies are still transmitted after 7S",
+      "JP": "ゾンビは7S後にも放送されている。",
+      "KR": "좀비는 7S 이후에도 여전히 전송되고 있습니다."
+    }
   },
   "you need hold 40s": {
     "Translation": "you need hold 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要保持40",
+      "TW": "你需要保持40",
+      "US": "you need hold 40s",
+      "JP": "あなたは40を維持する必要があります。",
+      "KR": "당신은 40 세를 유지해야합니다."
+    }
   },
   "you need hold 30s": {
     "Translation": "you need hold 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要保持30s",
+      "TW": "你需要保持30s",
+      "US": "you need hold 30s",
+      "JP": "持つ必要は30",
+      "KR": "당신은 30 세를 유지해야합니다."
+    }
   },
   "Warning: zombies open near the road": {
     "Translation": "Warning: zombies open near the road",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告:僵尸在路边开放",
+      "TW": "警告:殭屍在路邊開放",
+      "US": "Warning: zombies open near the road",
+      "JP": "警告:道路の近くでゾンビが開かれる",
+      "KR": "경고 : 도로 근처에서 좀비가 열립니다."
+    }
   },
   "Something seems to have disappeared": {
     "Translation": "Something seems to have disappeared",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有些东西似乎已经消失了。",
+      "TW": "有些東西似乎已經消失了。",
+      "US": "Something seems to have disappeared",
+      "JP": "何かが消えたようだ。",
+      "KR": "뭔가 사라진 것 같아요."
+    }
   },
   "There seems to be no road above": {
     "Translation": "There seems to be no road above",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "似乎没有上方的道路。",
+      "TW": "似乎沒有上方的道路。",
+      "US": "There seems to be no road above",
+      "JP": "上に道はないようだ。",
+      "KR": "위에는 길이 없어 보인다."
+    }
   },
   "I am optimistic about the road under your feet. How come back? Do you understand?": {
     "Translation": "I am optimistic about the road under your feet. How come back? Do you understand?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我对你的脚下的路很乐观,你怎么回来?你明白吗?",
+      "TW": "我對你的腳下的路很樂觀,你怎麼回來?你明白嗎?",
+      "US": "I am optimistic about the road under your feet. How come back? Do you understand?",
+      "JP": "足の下の道について楽観的ですか? どうやって戻ってくるの? わかりますか?",
+      "KR": "나는 당신의 발 아래의 길에 대해 낙관적입니다.어떻게 돌아올 수 있습니까?"
+    }
   },
   "zombie coming watch you back": {
     "Translation": "zombie coming watch you back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸来看你回来",
+      "TW": "殭屍來看你回來",
+      "US": "zombie coming watch you back",
+      "JP": "ゾンビが戻ってきて見る",
+      "KR": "좀비가 돌아와서 당신을 지켜보고"
+    }
   },
   "Warning: trap is activated": {
     "Translation": "Warning: trap is activated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告:陷阱已启动",
+      "TW": "警告:陷阱已啟動",
+      "US": "Warning: trap is activated",
+      "JP": "警告: トラップがアクティベート",
+      "KR": "경고: 트랩이 활성화되었습니다."
+    }
   },
   "Warning: Zombie launches near the road": {
     "Translation": "Warning: Zombie launches near the road",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告:僵尸在路上发射",
+      "TW": "警告:殭屍在路上發射",
+      "US": "Warning: Zombie launches near the road",
+      "JP": "警告:ゾンビが道路の近くで打ち上げる",
+      "KR": "경고: 도로 근처에서 좀비가 발사됩니다."
+    }
   },
   "Zombies approaching the road": {
     "Translation": "Zombies approaching the road",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸走近道路",
+      "TW": "殭屍走近道路",
+      "US": "Zombies approaching the road",
+      "JP": "ゾンビが道に近づく",
+      "KR": "도로에 가까운 좀비"
+    }
   },
   "tip:You can't pass on the chessboard You must pass on the chess piece": {
     "Translation": "tip:You can't pass on the chessboard You must pass on the chess piece",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:你不能通过棋牌 你必须通过棋牌",
+      "TW": "提示:你不能透過棋牌 你必須透過棋牌",
+      "US": "tip:You can't pass on the chessboard You must pass on the chess piece",
+      "JP": "ヒント:あなたはチェスボードを通過することはできません あなたはチェスパーツを通過する必要があります",
+      "KR": "팁: 체스 보드를 통과 할 수 없습니다 체스 조각을 통과해야합니다"
+    }
   },
   "Zombie checkerboard teleport": {
     "Translation": "Zombie checkerboard teleport",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie checkerboard teleport",
+      "JP": "ゾンビチェックボード テレポート",
+      "KR": ""
+    }
   },
   "you need hold 14s": {
     "Translation": "you need hold 14s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要保持14s",
+      "TW": "你需要保持14s",
+      "US": "you need hold 14s",
+      "JP": "14S 持つ必要がある",
+      "KR": "당신은 14S를 유지해야합니다."
+    }
   },
   "you need hold 45s": {
     "Translation": "you need hold 45s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要保持45s",
+      "TW": "你需要保持45s",
+      "US": "you need hold 45s",
+      "JP": "あなたは45Sを維持する必要があります",
+      "KR": "당신은 45s를 유지해야합니다."
+    }
   },
   "you need hold 22s": {
     "Translation": "you need hold 22s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要保持22s",
+      "TW": "你需要保持22s",
+      "US": "you need hold 22s",
+      "JP": "22S 持つ必要がある",
+      "KR": "당신은 22S를 유지해야합니다."
+    }
   }
 }

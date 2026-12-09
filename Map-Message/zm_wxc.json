@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "20s解锁按钮": {
     "Translation": "20s unlock button",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20s解锁按钮",
+      "TW": "20s解鎖按鈕",
+      "US": "20s unlock button",
+      "JP": "20s ボタンを開く",
+      "KR": "20s 버튼을 닫습니다."
+    }
   }
 }

@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Angry sun and chainchomps hate AFKS": {
     "Translation": " Angry sun and chainchomps hate AFKS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "愤怒的阳光和链条打击 恨 AFKS",
+      "TW": "憤怒的陽光和鏈條打擊 恨 AFKS",
+      "US": "Angry sun and chainchomps hate AFKS",
+      "JP": "怒る太陽とチェーンチャンプは憎む AFKS",
+      "KR": "분노한 태양과 쇠사슬 쇠사슬 혐오 AFKS"
+    }
   },
   " Bowser and his minions are attacking!! ": {
     "Translation": " Bowser and his minions are attacking!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "波塞和他的小兵正在攻击!!!",
+      "TW": "波塞和他的小兵正在攻擊!!!",
+      "US": "Bowser and his minions are attacking!!",
+      "JP": "ボーサーと彼のミニオンが攻撃している!!!",
+      "KR": "Bowser와 그의 미니온이 공격하고 있습니다!!"
+    }
   },
   " Middle Wall opens in 10 seconds": {
     "Translation": " Middle Wall opens in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间墙在10秒内打开",
+      "TW": "中間牆在10秒內開啟",
+      "US": "Middle Wall opens in 10 seconds",
+      "JP": "中間壁が10秒で開きます。",
+      "KR": "중간 벽은 10초 만에 열립니다."
+    }
   },
   "BlockWall Breaks in 30 seconds!": {
     "Translation": "BlockWall Breaks in 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "BlockWall在30秒内打破!",
+      "TW": "BlockWall在30秒內打破!",
+      "US": "BlockWall Breaks in 30 seconds!",
+      "JP": "ブロックウォールが30秒で崩壊!",
+      "KR": "블록홀이 30초 만에 끊어지게 됩니다!"
+    }
   },
   "BlockWall is open": {
     "Translation": "BlockWall is open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "BlockWall 开放",
+      "TW": "BlockWall 開放",
+      "US": "BlockWall is open",
+      "JP": "ブロックウォールがオープン",
+      "KR": "블록홀이 열려있다."
+    }
   },
   " Thomp will open in 20 seconds!!": {
     "Translation": " Thomp will open in 20 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西门子将在20秒内打开!!!",
+      "TW": "西門子將在20秒內開啟!!!",
+      "US": "Thomp will open in 20 seconds!!",
+      "JP": "20秒でオープン!!",
+      "KR": "20초 안에 열리게 될 것 같아요!!"
+    }
   },
   " Star Door opens in 20 seconds ": {
     "Translation": " Star Door opens in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "星门在20秒内打开",
+      "TW": "星門在20秒內開啟",
+      "US": "Star Door opens in 20 seconds",
+      "JP": "スター・ドアは20秒で開きます。",
+      "KR": "20초 만에 별 문이 열립니다."
+    }
   },
   " Star Door opens in 10 seconds ": {
     "Translation": " Star Door opens in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "星门在10秒内打开",
+      "TW": "星門在10秒內開啟",
+      "US": "Star Door opens in 10 seconds",
+      "JP": "スター・ドアは10秒で開きます。",
+      "KR": "별 문은 10초 만에 열립니다."
+    }
   },
   " Star Door open ": {
     "Translation": " Star Door open ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "明星之门开放",
+      "TW": "明星之門開放",
+      "US": "Star Door open",
+      "JP": "スタードアオープン",
+      "KR": "별 문 열기"
+    }
   },
   " Angry Sun will scorch everything in his reach in 90 seconds!! ": {
     "Translation": " Angry Sun will scorch everything in his reach in 90 seconds!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "愤怒的太阳将在90秒内完成一切!!!",
+      "TW": "憤怒的太陽將在90秒內完成一切!!!",
+      "US": "Angry Sun will scorch everything in his reach in 90 seconds!!",
+      "JP": "怒りの太陽は90秒で全てを打ち上げる!!!",
+      "KR": "Angry Sun은 90 초 안에 모든 것을  ⁇ 니다!!"
+    }
   },
   " Clouds will raise in 30 seconds ": {
     "Translation": " Clouds will raise in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云将在30秒内升起",
+      "TW": "雲將在30秒內升起",
+      "US": "Clouds will raise in 30 seconds",
+      "JP": "雲は30秒で上昇する",
+      "KR": "구름이 30초 안에 올라갈 것이다."
+    }
   },
   " Clouds will raise in 10 seconds ": {
     "Translation": " Clouds will raise in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云彩将在10秒内升起",
+      "TW": "雲彩將在10秒內升起",
+      "US": "Clouds will raise in 10 seconds",
+      "JP": "雲は10秒で上昇する",
+      "KR": "구름이 10초 안에 올라갈 수 있다."
+    }
   },
   " Get to the top of the tower before it is too late!! ": {
     "Translation": " Get to the top of the tower before it is too late!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达塔顶之前,太晚了!!!",
+      "TW": "到達塔頂之前,太晚了!!!",
+      "US": "Get to the top of the tower before it is too late!!",
+      "JP": "遅すぎる前に塔の頂点に到着する!!!",
+      "KR": "너무 늦기 전에 타워의 꼭대기에 도달하십시오!!"
+    }
   },
   " Scorch in 30 seconds!!": {
     "Translation": " Scorch in 30 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "以30秒内打破!!",
+      "TW": "以30秒內打破!!",
+      "US": "Scorch in 30 seconds!!",
+      "JP": "30秒でスコア!!",
+      "KR": "30초만에  ⁇ 을  ⁇ 다!!"
+    }
   },
   " Left Ladder wall opens in 5 seconds": {
     "Translation": " Left Ladder wall opens in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Left Ladder wall opens in 5 seconds",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

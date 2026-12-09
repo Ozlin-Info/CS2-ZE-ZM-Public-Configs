@@ -1,169 +1,418 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by CriSsys": {
     "Translation": "Map by CriSsys",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：CriSsys",
+      "TW": "地圖作者：CriSsys",
+      "US": "Map by CriSsys",
+      "JP": "マップ制作：CriSsys",
+      "KR": "맵 제작: CriSsys"
+    }
   },
   "Help tips opinions and adjustements by Aeris004": {
     "Translation": "Help tips opinions and adjustements by Aeris004",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "帮助提示意见和调整由Aeris004",
+      "TW": "幫助提示意見和調整由Aeris004",
+      "US": "Help tips opinions and adjustements by Aeris004",
+      "JP": "Aeris004による意見と調整のヒントを助ける",
+      "KR": "Aeris004의 의견 및 조정에 대한 도움말 팁"
+    }
   },
   "Thanks to FireWavezZ": {
     "Translation": "Thanks to FireWavezZ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢FireWavezZ",
+      "TW": "感謝FireWavezZ",
+      "US": "Thanks to FireWavezZ",
+      "JP": "ファイアワイズのおかげ",
+      "KR": "덕분에 FireWavezZ"
+    }
   },
   "!!! THIS IS A WARMUP ROUND !!!": {
     "Translation": "!!! THIS IS A WARMUP ROUND !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一个温暖圈!!!",
+      "TW": "這是一個溫暖圈!!!",
+      "US": "!!! THIS IS A WARMUP ROUND !!!",
+      "JP": "温かい回りです!!!",
+      "KR": "이것은 따뜻한 링크입니다 !!!"
+    }
   },
   "!!! WAITING FOR MORE PLAYERS !!!": {
     "Translation": "!!! WAITING FOR MORE PLAYERS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待更多玩家!!!",
+      "TW": "等待更多玩家!!!",
+      "US": "!!! WAITING FOR MORE PLAYERS !!!",
+      "JP": "もっとプレイヤーを待つ!!!",
+      "KR": "더 많은 플레이어를 기다리고 있습니다 !!!"
+    }
   },
   "!!! FIRST ZOMBIE INFECTION DISABLE FOR THIS ROUND !!!": {
     "Translation": "!!! FIRST ZOMBIE INFECTION DISABLE FOR THIS ROUND !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "!!! FIRST ZOMBIE INFECTION DISABLE FOR THIS ROUND !!!",
+      "JP": "",
+      "KR": "!!! 첫 번째 좀비 감염이 이 라운드에 불가능합니다 !!!"
+    }
   },
   "!!! GAME WILL START IN FEW SECOND !!!": {
     "Translation": "!!! GAME WILL START IN FEW SECOND !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游戏将在五秒钟开始!!!",
+      "TW": "遊戲將在五秒鐘開始!!!",
+      "US": "!!! GAME WILL START IN FEW SECOND !!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "!!! CURRENT DIFFICULTY : EASY !!!": {
     "Translation": "!!! CURRENT DIFFICULTY : EASY !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 快乐!!!",
+      "TW": "此分類上一篇: 快樂!!!",
+      "US": "!!! CURRENT DIFFICULTY : EASY !!!",
+      "JP": "シンプルな回転!!! 簡単な回転!!!",
+      "KR": "쉬운 방법 : 쉬운 방법 : 쉬운 방법 !!!"
+    }
   },
   "Naruto will open the way ! Follow him !": {
     "Translation": "Naruto will open the way ! Follow him !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "纳鲁托将开启道路!跟随他!",
+      "TW": "納魯託將開啟道路!跟隨他!",
+      "US": "Naruto will open the way ! Follow him !",
+      "JP": "ナルトが道を開く! 彼を追いかけて!",
+      "KR": "나루토가 길을 열어 줄 것입니다!그를 따라라!"
+    }
   },
   "HOLD THIS POSTION": {
     "Translation": "HOLD THIS POSTION",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置",
+      "TW": "保持這個位置",
+      "US": "HOLD THIS POSTION",
+      "JP": "このポジションを維持する",
+      "KR": "그 위치를 유지하라"
+    }
   },
   "20 SECONDS LEFT": {
     "Translation": "20 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "Cave way will open in 20s !": {
     "Translation": "Cave way will open in 20s !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洞穴之路将在20年代开通!",
+      "TW": "洞穴之路將在20年代開通!",
+      "US": "Cave way will open in 20s !",
+      "JP": "洞窟の道は20年代に開かれます!",
+      "KR": "20세기 후에 오픈할 수 있는 지하철!"
+    }
   },
   "10 SECONDS LEFT": {
     "Translation": "10 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "Cave way will open in 10s !": {
     "Translation": "Cave way will open in 10s !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洞穴之路将在10年代开通!",
+      "TW": "洞穴之路將在10年代開通!",
+      "US": "Cave way will open in 10s !",
+      "JP": "洞窟の道は10分で開きます!",
+      "KR": "10년 안에 오픈할 수 있는 지하철!"
+    }
   },
   "5 SECONDS LEFT": {
     "Translation": "5 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "DOORS OPENING NOW": {
     "Translation": "DOORS OPENING NOW",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在开门",
+      "TW": "現在開門",
+      "US": "DOORS OPENING NOW",
+      "JP": "ドアは今すぐ開きます",
+      "KR": "지금 문을 열고"
+    }
   },
   "HOLD THIS POSITION": {
     "Translation": "HOLD THIS POSITION",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置",
+      "TW": "保持這個位置",
+      "US": "HOLD THIS POSITION",
+      "JP": "この立場を守る",
+      "KR": "그 위치를 유지하라"
+    }
   },
   "CITY AFK TELEPORT IN 10s": {
     "Translation": "CITY AFK TELEPORT IN 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CITY AFK TELEPORT IN 10s",
+      "JP": "",
+      "KR": ""
+    }
   },
   "15 SECOND LEFT": {
     "Translation": "15 SECOND LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 15 秒！",
+      "TW": "還剩 15 秒！",
+      "US": "15 seconds left!",
+      "JP": "残り15秒！",
+      "KR": "15초 남았습니다!"
+    }
   },
   "10 SECOND LEFT": {
     "Translation": "10 SECOND LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "5 SECOND LEFT": {
     "Translation": "5 SECOND LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "FORTRESS AFK TELEPORT IN 10s": {
     "Translation": "FORTRESS AFK TELEPORT IN 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "FORTRESS AFK TELEPORT IN 10s",
+      "JP": "",
+      "KR": ""
+    }
   },
   "FORTRESS AFK TELEPORT": {
     "Translation": "FORTRESS AFK TELEPORT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "FORTRESS AFK TELEPORT",
+      "JP": "",
+      "KR": ""
+    }
   },
   "!!! NEXT DIFFICULTY : NORMAL !!!": {
     "Translation": "!!! NEXT DIFFICULTY : NORMAL !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 平凡!!!",
+      "TW": "此分類上一篇: 平凡!!!",
+      "US": "!!! NEXT DIFFICULTY : NORMAL !!!",
+      "JP": "次へ 次へ 次へ 次へ 次へ 次へ 次へ 次へ 次へ 次へ 次へ",
+      "KR": "다음 글다음 : 평범한 가치!!"
+    }
   },
   "!!! CURRENT DIFFICULTY : NORMAL !!!": {
     "Translation": "!!! CURRENT DIFFICULTY : NORMAL !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 正常的!!!",
+      "TW": "此分類上一篇: 正常的!!!",
+      "US": "!!! CURRENT DIFFICULTY : NORMAL !!!",
+      "JP": "まさに「普通の違い」です!!!",
+      "KR": "현재의 차이점 : 정상 !!!"
+    }
   },
   "25 SECONDS LEFT": {
     "Translation": "25 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 25 秒！",
+      "TW": "還剩 25 秒！",
+      "US": "25 seconds left!",
+      "JP": "残り25秒！",
+      "KR": "25초 남았습니다!"
+    }
   },
   "30 SECONDS LEFT": {
     "Translation": "30 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   "DOOR WILL OPEN IN 15 SECONDS": {
     "Translation": "DOOR WILL OPEN IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "DOOR WILL OPEN IN 5 SECONDS": {
     "Translation": "DOOR WILL OPEN IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "SECOND DOOR WILL OPEN IN 15 SECONDS": {
     "Translation": "SECOND DOOR WILL OPEN IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二门将在15秒内打开",
+      "TW": "第二門將在15秒內開啟",
+      "US": "SECOND DOOR WILL OPEN IN 15 SECONDS",
+      "JP": "二番目のドアは15秒で開きます。",
+      "KR": "두 번째 문은 15초 안에 열립니다."
+    }
   },
   "!!! NEXT DIFFICULTY : HARD !!!": {
     "Translation": "!!! NEXT DIFFICULTY : HARD !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 难道:难道!!!",
+      "TW": "下一篇: 難道:難道!!!",
+      "US": "!!! NEXT DIFFICULTY : HARD !!!",
+      "JP": "次へ 次へ 次へ 次へ 次へ 次へ 次へ 次へ!!!",
+      "KR": "다음 글다음 : 힘든 것들!!"
+    }
   },
   "!!! CURRENT DIFFICULTY : HARD !!!": {
     "Translation": "!!! CURRENT DIFFICULTY : HARD !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 难难难!!!",
+      "TW": "此分類上一篇: 難難難!!!",
+      "US": "!!! CURRENT DIFFICULTY : HARD !!!",
+      "JP": "こっちの問題は、難しかった!!!",
+      "KR": "현재의 차이점 : 어려운 !!!"
+    }
   }
 }

@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map created by Bart": {
     "Translation": "Map created by Bart",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Bart",
+      "TW": "地圖作者：Bart",
+      "US": "Map by Bart",
+      "JP": "マップ制作：Bart",
+      "KR": "맵 제작: Bart"
+    }
   },
   "Door will open in 15 seconds": {
     "Translation": "Door will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "Spawn teleport will activate in 15 seconds": {
     "Translation": "Spawn teleport will activate in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Spawn teleport will activate in 15 seconds",
+      "JP": "スパウンテレポートが15秒で起動",
+      "KR": "스파운드 텔레포트가 15초 안에 활성화됩니다."
+    }
   },
   "Hold for 30 seconds": {
     "Translation": "Hold for 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   }
 }

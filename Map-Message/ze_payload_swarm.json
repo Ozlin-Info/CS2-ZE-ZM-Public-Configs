@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " VERSION 1.5 ": {
     "Translation": " VERSION 1.5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本 1.5",
+      "TW": "版本 1.5",
+      "US": "VERSION 1.5",
+      "JP": "バージョン 1.5",
+      "KR": "버전 1.5"
+    }
   },
   " CASUAL DIFFICULTY - ZOMBIE HP 600 ": {
     "Translation": " CASUAL DIFFICULTY - ZOMBIE HP 600 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CASUAL DIFFICULTY - ZOMBIE HP 600",
+      "JP": "",
+      "KR": ""
+    }
   },
   " VERSION 1.7 ": {
     "Translation": " VERSION 1.7 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本 1.7",
+      "TW": "版本 1.7",
+      "US": "VERSION 1.7",
+      "JP": "バージョン 1.7",
+      "KR": "버전 1.7"
+    }
   }
 }

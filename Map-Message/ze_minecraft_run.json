@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Survive 45 seconds": {
     "Translation": "Survive 45 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存45秒",
+      "TW": "生存45秒",
+      "US": "Survive 45 seconds",
+      "JP": "生き残る45秒",
+      "KR": "생존 45초"
+    }
   },
   "Hold 55 Seconds": {
     "Translation": "Hold 55 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 55 秒！",
+      "TW": "守住 55 秒！",
+      "US": "Hold 55 Seconds",
+      "JP": "55秒間持ちこたえろ！",
+      "KR": "55초 동안 버텨!"
+    }
   },
   "The boat will leave in 20 seconds": {
     "Translation": "The boat will leave in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船将在20秒内离开",
+      "TW": "船將在20秒內離開",
+      "US": "The boat will leave in 20 seconds",
+      "JP": "船は20秒で出る。",
+      "KR": "배는 20초 안에 떠날 것이다."
+    }
   },
   "Hold 45 Seconds": {
     "Translation": "Hold 45 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 45 秒！",
+      "TW": "守住 45 秒！",
+      "US": "Hold 45 Seconds",
+      "JP": "45秒間持ちこたえろ！",
+      "KR": "45초 동안 버텨!"
+    }
   },
   "Hold 60 Seconds": {
     "Translation": "Hold 60 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 60 秒！",
+      "TW": "守住 60 秒！",
+      "US": "Hold 60 Seconds",
+      "JP": "60秒間持ちこたえろ！",
+      "KR": "60초 동안 버텨!"
+    }
   },
   "teleport zombies in 15 seconds , Don't stay on the first floor": {
     "Translation": "teleport zombies in 15 seconds , Don't stay on the first floor",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "teleport zombies in 15 seconds , Don't stay on the first floor",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

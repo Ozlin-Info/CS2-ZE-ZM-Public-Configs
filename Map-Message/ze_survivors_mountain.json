@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "!!! LEVEL 1  !!!": {
     "Translation": "!!! LEVEL 1  !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   "!!! COLD MOUNTAIN !!!": {
     "Translation": "!!! COLD MOUNTAIN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒冷的山!!!",
+      "TW": "寒冷的山!!!",
+      "US": "!!! COLD MOUNTAIN !!!",
+      "JP": "寒い山!!!",
+      "KR": "차가운 산을 가져다 주세요!!"
+    }
   },
   "!!! THE COLD HURTS !!!": {
     "Translation": "!!! THE COLD HURTS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒冷的衣服!!!",
+      "TW": "寒冷的衣服!!!",
+      "US": "!!! THE COLD HURTS !!!",
+      "JP": "寒いハート!!!",
+      "KR": "차가운 옷을 입고 다녀오세요!!"
+    }
   },
   "!!! FIRE BARRELS HEALS !!!": {
     "Translation": "!!! FIRE BARRELS HEALS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火火 火 火 火 火!!!",
+      "TW": "火火 火 火 火 火!!!",
+      "US": "!!! FIRE BARRELS HEALS !!!",
+      "JP": "火のバレルがうまくいく!!!",
+      "KR": "화재가 건강해요!!"
+    }
   },
   " PREVIOUS FIRE EXTINGUISHING ": {
     "Translation": " PREVIOUS FIRE EXTINGUISHING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:火灾延长",
+      "TW": "上一篇:火災延長",
+      "US": "PREVIOUS FIRE EXTINGUISHING",
+      "JP": "火災拡大",
+      "KR": "화재 연장"
+    }
   },
   "!!! HOLD 50 SECONDS !!!": {
     "Translation": "!!! HOLD 50 SECONDS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 50 秒！",
+      "TW": "守住 50 秒！",
+      "US": "!!! HOLD 50 SECONDS !!!",
+      "JP": "50秒間持ちこたえろ！",
+      "KR": "50초 동안 버텨!"
+    }
   },
   "!!! HUMANS WIN !!!": {
     "Translation": "!!! HUMANS WIN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类胜利！",
+      "TW": "人類勝利！",
+      "US": "!!! HUMANS WIN !!!",
+      "JP": "人間の勝利！",
+      "KR": "인간 승리!"
+    }
   },
   "!!! LEVEL 2 !!!": {
     "Translation": "!!! LEVEL 2 !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 2 关",
+      "TW": "第 2 關",
+      "US": "Level 2",
+      "JP": "レベル 2",
+      "KR": "레벨 2"
+    }
   }
 }

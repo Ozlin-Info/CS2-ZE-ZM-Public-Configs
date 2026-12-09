@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " STAGE 1 : GARDEN MODE": {
     "Translation": " STAGE 1 : GARDEN MODE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1 : GARDEN MODE",
+      "JP": "ステージ1:ガーデン・モード",
+      "KR": "단계 1 : 정원 패션"
+    }
   },
   " Map made by Moray ": {
     "Translation": " Map made by Moray ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Moray",
+      "TW": "地圖作者：Moray",
+      "US": "Map by Moray",
+      "JP": "マップ制作：Moray",
+      "KR": "맵 제작: Moray"
+    }
   },
   " Special thanks to hobbit ": {
     "Translation": " Special thanks to hobbit ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢霍比特",
+      "TW": "特別感謝霍位元",
+      "US": "Special thanks to hobbit",
+      "JP": "ハビットのおかげで",
+      "KR": "덕분에 하비트"
+    }
   },
   " HOLD 20 SECONDS ": {
     "Translation": " HOLD 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "HOLD 20 SECONDS",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   " PLAYER HAS PICKED UP ZOMBIE GRAVITY ": {
     "Translation": " PLAYER HAS PICKED UP ZOMBIE GRAVITY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "PLAYER HAS PICKED UP ZOMBIE GRAVITY",
+      "JP": "",
+      "KR": "플레이어가 좀비 무게를 잡았습니다."
+    }
   },
   " PLAYER HAS PICKED UP ZOMBIE HEAL ": {
     "Translation": " PLAYER HAS PICKED UP ZOMBIE HEAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有玩家捡起了僵尸治疗道具！",
+      "TW": "有玩家撿起了殭屍治療道具！",
+      "US": "A player picked up Zombie Heal!",
+      "JP": "プレイヤーがゾンビ回復アイテムを拾った！",
+      "KR": "플레이어가 좀비 회복 아이템을 주웠습니다!"
+    }
   },
   " ROUTE1 : HOLD 20 SECONDS ": {
     "Translation": " ROUTE1 : HOLD 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路1:保持20秒",
+      "TW": "路1:保持20秒",
+      "US": "ROUTE1 : HOLD 20 SECONDS",
+      "JP": "",
+      "KR": "경로 1 : 20 초 동안 유지"
+    }
   }
 }

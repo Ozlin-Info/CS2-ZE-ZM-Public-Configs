@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE INDUSTRIAL DEJAVU  ORIGINALY MADE IN ONE DAY ": {
     "Translation": " ZE INDUSTRIAL DEJAVU  ORIGINALY MADE IN ONE DAY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 工业化工厂在一天内创建",
+      "TW": "上一篇: 工業化工廠在一天內建立",
+      "US": "ZE INDUSTRIAL DEJAVU  ORIGINALY MADE IN ONE DAY",
+      "JP": "",
+      "KR": ""
+    }
   },
   " CURRENT MODE: EASY ": {
     "Translation": " CURRENT MODE: EASY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "时尚:Easy",
+      "TW": "時尚:Easy",
+      "US": "CURRENT MODE: EASY",
+      "JP": "モード:EASY",
+      "KR": "모델 번호:Easy"
+    }
   },
   " NO ZOMBIE WEAPONS & REGULAR HEALTH ": {
     "Translation": " NO ZOMBIE WEAPONS & REGULAR HEALTH ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无僵尸武器和正常健康",
+      "TW": "無殭屍武器和正常健康",
+      "US": "NO ZOMBIE WEAPONS & REGULAR HEALTH",
+      "JP": "無ゾンビの武器と健康規則",
+      "KR": ""
+    }
   },
   " HELPING PUSHES ACTIVATED ON EASY MODE ": {
     "Translation": " HELPING PUSHES ACTIVATED ON EASY MODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "助理洗衣机在轻松模式下启动",
+      "TW": "助理洗衣機在輕鬆模式下啟動",
+      "US": "HELPING PUSHES ACTIVATED ON EASY MODE",
+      "JP": "シンプルなモードでアクティベートされたアシスタントシャワー",
+      "KR": "쉬운 모드에서 활성화된 샤워 도움말"
+    }
   },
   " Door opens in 20 seconds! ": {
     "Translation": " Door opens in 20 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " Resist for 30 seconds! ": {
     "Translation": " Resist for 30 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗30秒!",
+      "TW": "抵抗30秒!",
+      "US": "Resist for 30 seconds!",
+      "JP": "30秒間抵抗する!",
+      "KR": "30초 동안 저항하라!"
+    }
   },
   " Resist for 10 more seconds! ": {
     "Translation": " Resist for 10 more seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待10秒!",
+      "TW": "等待10秒!",
+      "US": "Resist for 10 more seconds!",
+      "JP": "さらに10秒も耐えましょう!",
+      "KR": "10 초 더 저항하십시오!"
+    }
   },
   " GO! GO! GO! MOVE OUT! ": {
     "Translation": " GO! GO! GO! MOVE OUT! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走",
+      "TW": "走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走",
+      "US": "GO! GO! GO! MOVE OUT!",
+      "JP": "出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出",
+      "KR": ""
+    }
   },
   " Strangely near door opens in 12 seconds. ": {
     "Translation": " Strangely near door opens in 12 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪的接近门在12秒内打开。",
+      "TW": "奇怪的接近門在12秒內開啟。",
+      "US": "Strangely near door opens in 12 seconds.",
+      "JP": "ドアが12秒で開きます。",
+      "KR": "이상하게 가까운 문은 12 초 안에 열립니다."
+    }
   },
   " ZE INDUSTRIAL DEJAVU - ORIGINALY MADE IN ONE DAY ": {
     "Translation": " ZE INDUSTRIAL DEJAVU - ORIGINALY MADE IN ONE DAY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉西洋文学 〉ZE INDUSTRIAL DEJAVU - ORIGINAL MADE IN ONE DAY",
+      "TW": "首頁 〉外文書 〉西洋文學 〉ZE INDUSTRIAL DEJAVU - ORIGINAL MADE IN ONE DAY",
+      "US": "ZE INDUSTRIAL DEJAVU - ORIGINALY MADE IN ONE DAY",
+      "JP": "オリジナルタイトル:MADE IN ONE DAY",
+      "KR": ""
+    }
   }
 }

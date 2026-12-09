@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_aragami_v1_1": {
     "Translation": "ze_aragami_v1_1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_aragami_v1_1",
+      "TW": "ze_aragami_v1_1",
+      "US": "ze_aragami_v1_1",
+      "JP": "ze_aragami_v1_1",
+      "KR": "ze_aragami_v1_1"
+    }
   },
   "Map by Qahnaarin": {
     "Translation": "Map by Qahnaarin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Qahnaarin",
+      "TW": "地圖作者：Qahnaarin",
+      "US": "Map by Qahnaarin",
+      "JP": "マップ制作：Qahnaarin",
+      "KR": "맵 제작: Qahnaarin"
+    }
   },
   "GFL 2020 Unofficial Mapping Contest": {
     "Translation": "GFL 2020 Unofficial Mapping Contest",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "GFL 2020 非正式地图竞赛",
+      "TW": "GFL 2020 非正式地圖競賽",
+      "US": "GFL 2020 Unofficial Mapping Contest",
+      "JP": "GFL 2020 非公式マッピングコンテスト",
+      "KR": "GFL 2020 비공식 지도 대회"
+    }
   },
   "Please enjoy": {
     "Translation": "Please enjoy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请享受",
+      "TW": "請享受",
+      "US": "Please enjoy",
+      "JP": "お楽しみください",
+      "KR": "즐기시기 바랍니다"
+    }
   },
   "The door will open in 40s": {
     "Translation": "The door will open in 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 40 秒后打开！",
+      "TW": "門將在 40 秒後開啟！",
+      "US": "Door opens in 40 seconds!",
+      "JP": "40秒後に扉が開く！",
+      "KR": "40초 후 문이 열립니다!"
+    }
   },
   "The door will open in 10s": {
     "Translation": "The door will open in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "The door is opened": {
     "Translation": "The door is opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的",
+      "TW": "門是開放的",
+      "US": "The door is opened",
+      "JP": "ドアが開いている",
+      "KR": "문이 열렸다"
+    }
   }
 }

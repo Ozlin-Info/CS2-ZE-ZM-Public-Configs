@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "TELEPORTING IN 30 SECONDS": {
     "Translation": "TELEPORTING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30 秒后传送！",
+      "TW": "30 秒後傳送！",
+      "US": "Teleport in 30 seconds!",
+      "JP": "30秒後に転送される！",
+      "KR": "30초 후 순간이동합니다!"
+    }
   },
   "AFK TP AFTER 5 SECONDS": {
     "Translation": "AFK TP AFTER 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TP AFTER 5 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   "BREAK THE CUBE": {
     "Translation": "BREAK THE CUBE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破杯子",
+      "TW": "打破杯子",
+      "US": "BREAK THE CUBE",
+      "JP": "キューブを破る",
+      "KR": "큐브를 깨뜨리라"
+    }
   },
   "TELEPORTING IN 30 SECONDS ": {
     "Translation": "TELEPORTING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30 秒后传送！",
+      "TW": "30 秒後傳送！",
+      "US": "Teleport in 30 seconds!",
+      "JP": "30秒後に転送される！",
+      "KR": "30초 후 순간이동합니다!"
+    }
   },
   "AFK TP IN 5 SECONDS": {
     "Translation": "AFK TP IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 5 秒后启动！",
+      "TW": "AFK 傳送將在 5 秒後啟動！",
+      "US": "AFK teleport in 5 seconds!",
+      "JP": "5秒後に AFK 転送が作動する！",
+      "KR": "5초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "HOLD 10 SECONDS": {
     "Translation": "HOLD 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "HOLD 10 SECONDS",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   "HOLD ONE MORE 10 SECONDS ": {
     "Translation": "HOLD ONE MORE 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持10秒以上",
+      "TW": "保持10秒以上",
+      "US": "HOLD ONE MORE 10 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   "DEFEND 30 SECONDS ": {
     "Translation": "DEFEND 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "DEFEND 30 SECONDS",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "AFK TP IN 10 SECONDS ": {
     "Translation": "AFK TP IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 10 秒后启动！",
+      "TW": "AFK 傳送將在 10 秒後啟動！",
+      "US": "AFK teleport in 10 seconds!",
+      "JP": "10秒後に AFK 転送が作動する！",
+      "KR": "10초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "SURVIVE 50 SECONDS ": {
     "Translation": "SURVIVE 50 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存50秒",
+      "TW": "生存50秒",
+      "US": "SURVIVE 50 SECONDS",
+      "JP": "生き残る50秒",
+      "KR": "생존 50초"
+    }
   },
   "AFK TELEPORT AFTER 5 SECONDS ": {
     "Translation": "AFK TELEPORT AFTER 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TELEPORT AFTER 5 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

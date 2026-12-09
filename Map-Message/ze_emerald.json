@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Struppi ": {
     "Translation": " Map by Struppi ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Struppi",
+      "TW": "地圖作者：Struppi",
+      "US": "Map by Struppi",
+      "JP": "マップ制作：Struppi",
+      "KR": "맵 제작: Struppi"
+    }
   },
   " Gate opens in 20 seconds ": {
     "Translation": " Gate opens in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 20 秒后打开！",
+      "TW": "大門將在 20 秒後開啟！",
+      "US": "Gate opens in 20 seconds!",
+      "JP": "20秒後にゲートが開く！",
+      "KR": "20초 후 정문이 열립니다!"
+    }
   },
   " Crate explodes in 35 seconds ": {
     "Translation": " Crate explodes in 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "克拉特在35秒内爆炸",
+      "TW": "克拉特在35秒內爆炸",
+      "US": "Crate explodes in 35 seconds",
+      "JP": "35秒でクライアントが爆発",
+      "KR": "35초 만에 폭발"
+    }
   },
   " Gate opens in 15 seconds ": {
     "Translation": " Gate opens in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   " Door opens in 15 seconds ": {
     "Translation": " Door opens in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " Door opens in 30 seconds ": {
     "Translation": " Door opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "||| Map by Struppi |||": {
     "Translation": "||| Map by Struppi |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Struppi",
+      "TW": "地圖作者：Struppi",
+      "US": "Map by Struppi",
+      "JP": "マップ制作：Struppi",
+      "KR": "맵 제작: Struppi"
+    }
   },
   "||| Gate opens in 20 seconds |||": {
     "Translation": "||| Gate opens in 20 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 20 秒后打开！",
+      "TW": "大門將在 20 秒後開啟！",
+      "US": "Gate opens in 20 seconds!",
+      "JP": "20秒後にゲートが開く！",
+      "KR": "20초 후 정문이 열립니다!"
+    }
   },
   "||| Crate explodes in 35 seconds |||": {
     "Translation": "||| Crate explodes in 35 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Crate explodes in 35 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Gate opens in 15 seconds |||": {
     "Translation": "||| Gate opens in 15 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   "||| Door opens in 15 seconds |||": {
     "Translation": "||| Door opens in 15 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "||| Door opens in 30 seconds |||": {
     "Translation": "||| Door opens in 30 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "||| Survive for 20 seconds |||": {
     "Translation": "||| Survive for 20 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Survive for 20 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Bring the Emerald to the rescue zone |||": {
     "Translation": "||| Bring the Emerald to the rescue zone |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Bring the Emerald to the rescue zone |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Defend for 15 seconds |||": {
     "Translation": "||| Defend for 15 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "||| Defend for 15 seconds |||",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "||| Helicopter arrives in 15 seconds |||": {
     "Translation": "||| Helicopter arrives in 15 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在15秒内到达直升机",
+      "TW": "直升機在15秒內到達直升機",
+      "US": "||| Helicopter arrives in 15 seconds |||",
+      "JP": "ヘリコプターが15秒で到着",
+      "KR": "헬리콥터가 15초 안에 도착한다."
+    }
   },
   "||| Get in the Helicopter |||": {
     "Translation": "||| Get in the Helicopter |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Get in the Helicopter |||",
+      "JP": "ヘリコプター ヘリコプター ヘリコプター ヘリコプター",
+      "KR": "헬리콥터 헬리콥터 헬리콥터 헬리콥터"
+    }
   },
   "||| Missing Emerald |||": {
     "Translation": "||| Missing Emerald |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Missing Emerald |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Round Failed |||": {
     "Translation": "||| Round Failed |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Round Failed |||",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

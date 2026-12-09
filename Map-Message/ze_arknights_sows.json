@@ -1,174 +1,431 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "左乐：此次前赴大荒城，有博士协助，想必路途会轻松不少": {
     "Translation": "Zuo Le: With the Doctor's assistance on our journey to the Great Wilderness City, it should be much easier.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：此次前赴大荒城，有博士协助，想必路途会轻松不少",
+      "TW": "左樂：此次前赴大荒城，有博士協助，想必路途會輕鬆不少",
+      "US": "Zuo Le: With the Doctor's assistance on our journey to the Great Wilderness City, it should be much easier.",
+      "JP": "左乐:今回、大荒城へ行き、医師の助けがあるので、確かに道が簡単になるでしょう。",
+      "KR": "왼乐: 이번에 큰 荒城로 가서, 의사의 도움을 받았는데, 확실히 길이 훨씬 쉬울 것입니다."
+    }
   },
   "左乐:博士，前方道路开放还有20s": {
     "Translation": "Zuo Le: Doctor, the path ahead will be open for another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐:博士，前方道路开放还有20s",
+      "TW": "左樂:博士，前方道路開放還有20s",
+      "US": "Zuo Le: Doctor, the path ahead will be open for another 20 seconds.",
+      "JP": "左利き:ドクター、前道はまだ20s開いています",
+      "KR": "왼쪽 : 박사, 앞쪽 도로가 열려있다 20s"
+    }
   },
   "左乐:山洞的入口还需要30s开放": {
     "Translation": "Zuo Le: The cave entrance will still need 30 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐:山洞的入口还需要30s开放",
+      "TW": "左樂:山洞的入口還需要30s開放",
+      "US": "Zuo Le: The cave entrance will still need 30 seconds to open.",
+      "JP": "左利き:洞窟の入り口も30s開く必要があります。",
+      "KR": "왼쪽 : 구덩이 입구는 30s 더 열려야합니다."
+    }
   },
   "左乐:博士，前方的道路还有20s清理，这里的藤蔓可以攀爬，注意脚下": {
     "Translation": "Zuo Le: Doctor, the path ahead will take another 20 seconds to clear; the vines here can be climbed, so watch your step.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐:博士，前方的道路还有20s清理，这里的藤蔓可以攀爬，注意脚下",
+      "TW": "左樂:博士，前方的道路還有20s清理，這裡的藤蔓可以攀爬，注意腳下",
+      "US": "Zuo Le: Doctor, the path ahead will take another 20 seconds to clear; the vines here can be climbed, so watch your step.",
+      "JP": "左利:ドクター、前方の道には20sの掃除があり、ここで藤羽は登り、足の下に注意を払うことができます。",
+      "KR": ""
+    }
   },
   "左乐:博士，山洞的出口还需要30s清理": {
     "Translation": "Zuo Le: Doctor, the cave exit still needs 30 seconds to clear.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐:博士，山洞的出口还需要30s清理",
+      "TW": "左樂:博士，山洞的出口還需要30s清理",
+      "US": "Zuo Le: Doctor, the cave exit still needs 30 seconds to clear.",
+      "JP": "左利き:ドクター、洞窟の出口も30sの掃除が必要です。",
+      "KR": "왼쪽: 박사, 구멍의 출구는 또한 30s 청소가 필요합니다."
+    }
   },
   "左乐:博士，前面就是大荒城了，道路还有30s开放": {
     "Translation": "Zuo Le: Doctor, we're almost at the Great Wilderness City; the path ahead will be open for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐:博士，前面就是大荒城了，道路还有30s开放",
+      "TW": "左樂:博士，前面就是大荒城了，道路還有30s開放",
+      "US": "Zuo Le: Doctor, we're almost at the Great Wilderness City; the path ahead will be open for another 30 seconds.",
+      "JP": "左利:ドクター、前面は大荒城、道路はまだ30s開いています。",
+      "KR": "왼쪽 : 박사, 앞에는 큰 광산 도시가 있고, 도로는 30s 더 열려 있습니다."
+    }
   },
   "左乐：大荒城大门还有20s打开": {
     "Translation": "Zuo Le: The main gate of the Great Wilderness City will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：大荒城大门还有20s打开",
+      "TW": "左樂：大荒城大門還有20s開啟",
+      "US": "Zuo Le: The main gate of the Great Wilderness City will open in 20 seconds.",
+      "JP": "左利き:大荒城のドアはまだ20s開いている",
+      "KR": "왼쪽 : 큰 광산 도시 문은 20s 더 열려있다."
+    }
   },
   "左乐：前方门还有30s打开": {
     "Translation": "Zuo Le: The door ahead will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：前方门还有30s打开",
+      "TW": "左樂：前方門還有30s開啟",
+      "US": "Zuo Le: The door ahead will open in 30 seconds.",
+      "JP": "左利き:前門も30s開いている。",
+      "KR": "왼쪽 : 앞 문은 30s 더 열려 있습니다."
+    }
   },
   "祖宗发射器将在15s内充能完毕，请远离轰炸区域": {
     "Translation": "The Ancestor Launcher will be charged in 15 seconds; please stay away from the bombing area.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祖宗发射器将在15s内充能完毕，请远离轰炸区域",
+      "TW": "祖宗發射器將在15s內充能完畢，請遠離轟炸區域",
+      "US": "The Ancestor Launcher will be charged in 15 seconds; please stay away from the bombing area.",
+      "JP": "祖父発射器は15秒以内に完成するので、爆撃区から遠ざかってください。",
+      "KR": "아버지 발사기는 15s 내에 완성 될 것입니다, 폭격 영역에서 멀리하십시오"
+    }
   },
   "左乐：博士，我们已经进入大荒城": {
     "Translation": "Zuo Le: Doctor, we have entered the Great Wilderness City.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，我们已经进入大荒城",
+      "TW": "左樂：博士，我們已經進入大荒城",
+      "US": "Zuo Le: Doctor, we have entered the Great Wilderness City.",
+      "JP": "ドクター、我々は大荒城に入った。",
+      "KR": "박사님, 저희는 이제 큰 광야에 들어갔습니다."
+    }
   },
   "左乐：由于天灾和邪魔污染等原因，大荒城农田耕种使用划分好的移动地块，以及密切监测农作物生长状态的无人机": {
     "Translation": "Zuo Le: Due to natural disasters and demonic pollution, the farmland in the Great Wilderness City uses designated mobile plots, with drones closely monitoring crop growth.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：由于天灾和邪魔污染等原因，大荒城农田耕种使用划分好的移动地块，以及密切监测农作物生长状态的无人机",
+      "TW": "左樂：由於天災和邪魔汙染等原因，大荒城農田耕種使用劃分好的移動地塊，以及密切監測農作物生長狀態的無人機",
+      "US": "Zuo Le: Due to natural disasters and demonic pollution, the farmland in the Great Wilderness City uses designated mobile plots, with drones closely monitoring crop growth.",
+      "JP": "左利:自然災害や邪魔汚染などの原因で、大荒城農場の栽培は分割された移動地を使用し、農作物の成長状態を密接に監視する無人機。",
+      "KR": "左乐: 자연 재해와 방해 오염과 같은 이유로, 대막시 농장 농업은 잘 분리 된 이동 토양을 사용하고, 농작물의 성장을 긴밀히 모니터링하는 무인 항공기"
+    }
   },
   "左乐：博士，前方就是大荒城每年祭祀使用的广场了，道路还有40s开放。": {
     "Translation": "Zuo Le: Doctor, ahead is the square used for annual sacrifices in the Great Wilderness City; the path will be open for another 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，前方就是大荒城每年祭祀使用的广场了，道路还有40s开放。",
+      "TW": "左樂：博士，前方就是大荒城每年祭祀使用的廣場了，道路還有40s開放。",
+      "US": "Zuo Le: Doctor, ahead is the square used for annual sacrifices in the Great Wilderness City; the path will be open for another 40 seconds.",
+      "JP": "左利:ドクター、前面は大荒城の毎年犠牲に使われている広場であり、道路は40sも開いている。",
+      "KR": "左乐: 박사, 앞쪽은 매년 큰 荒城 祭祭祭使用的广场, 도로는 40s 여전히 열려 있습니다."
+    }
   },
   "左乐：每年劳作人民都会在此向神农祈福，以求来年风调雨顺": {
     "Translation": "Zuo Le: Every year, the hardworking people come here to pray to Shennong for a bountiful harvest in the coming year.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：每年劳作人民都会在此向神农祈福，以求来年风调雨顺",
+      "TW": "左樂：每年勞作人民都會在此向神農祈福，以求來年風調雨順",
+      "US": "Zuo Le: Every year, the hardworking people come here to pray to Shennong for a bountiful harvest in the coming year.",
+      "JP": "左利:毎年働く人々がここで神農家に祈り、来年の風が雨を降らせるために祈る。",
+      "KR": "왼乐: 일하는 사람들은 매년 이곳에서 신농에게 기도하며, 내년에는 바람이 흐르기를 바란다."
+    }
   },
   "左乐：前方的道路好像正在施工，我们走旁边的祭祀台吧": {
     "Translation": "Zuo Le: It seems the road ahead is under construction; let's take the side altar instead.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：前方的道路好像正在施工，我们走旁边的祭祀台吧",
+      "TW": "左樂：前方的道路好像正在施工，我們走旁邊的祭祀臺吧",
+      "US": "Zuo Le: It seems the road ahead is under construction; let's take the side altar instead.",
+      "JP": "左利き:前方の道が建てられているように見える、私たちは隣の犠牲のテーブルに行く。",
+      "KR": "왼쪽: 앞쪽의 도로가 건설되고 있는 것처럼 보인다, 우리는 옆에 있는 희생장으로 가자."
+    }
   },
   "左乐：博士，祭祀台上的人有些多，我们稍等20s": {
     "Translation": "Zuo Le: Doctor, there are quite a few people on the altar; let's wait for 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，祭祀台上的人有些多，我们稍等20s",
+      "TW": "左樂：博士，祭祀臺上的人有些多，我們稍等20s",
+      "US": "Zuo Le: Doctor, there are quite a few people on the altar; let's wait for 20 seconds.",
+      "JP": "左利き:ドクター、犠牲のテーブルにいる人が多すぎる、私たちは20sを少し待つ",
+      "KR": "왼쪽 : 박사, 희생 테이블에있는 사람들이 많습니다, 우리는 약간 20s를 기다리고 있습니다."
+    }
   },
   "左乐：祭祀台上的建筑，据说是传说中的神农使用的神农锁": {
     "Translation": "Zuo Le: The structure on the altar is said to be the Shennong Lock used by the legendary Shennong.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：祭祀台上的建筑，据说是传说中的神农使用的神农锁",
+      "TW": "左樂：祭祀臺上的建築，據說是傳說中的神農使用的神農鎖",
+      "US": "Zuo Le: The structure on the altar is said to be the Shennong Lock used by the legendary Shennong.",
+      "JP": "左乐:犠牲のテーブルの建物は、伝説の神農家が使用する神農家の鍵であると主張されている。",
+      "KR": "左乐: 희생 테이블에 건물, 전설적으로 신농에서 사용하는 신농 锁"
+    }
   },
   "左乐：除了神农锁，神农还拥有一把可医治万物的神农尺，以后有时间再和博士慢慢道来": {
     "Translation": "Zuo Le: In addition to the Shennong Lock, Shennong also possesses the Shennong Ruler, which can heal all things; I will tell you more about it later when we have time.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：除了神农锁，神农还拥有一把可医治万物的神农尺，以后有时间再和博士慢慢道来",
+      "TW": "左樂：除了神農鎖，神農還擁有一把可醫治萬物的神農尺，以後有時間再和博士慢慢道來",
+      "US": "Zuo Le: In addition to the Shennong Lock, Shennong also possesses the Shennong Ruler, which can heal all things; I will tell you more about it later when we have time.",
+      "JP": "左乐:神農鎖に加えて、神農家には、すべてのものを癒す神農足があるので、その後も医師とゆっくりと進む時間がある。",
+      "KR": "左乐: 神农锁 외에, 神农도 모든 것을 치유할 수 있는 神农脚 하나를 가지고 있으며, 나중에 다시 박사와 천천히 다가갈 시간이 있을 것입니다."
+    }
   },
   "左乐：博士，跟紧我，你是第一次来大荒城，最好不要乱跑": {
     "Translation": "Zuo Le: Doctor, stay close to me; it's your first time in the Great Wilderness City, so it's best not to wander off.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，跟紧我，你是第一次来大荒城，最好不要乱跑",
+      "TW": "左樂：博士，跟緊我，你是第一次來大荒城，最好不要亂跑",
+      "US": "Zuo Le: Doctor, stay close to me; it's your first time in the Great Wilderness City, so it's best not to wander off.",
+      "JP": "ドクター、私を追いかけて、あなたは大荒城に来たのは初めてだよ、逃げないでください。",
+      "KR": "박사, 나를 따르라, 너는 처음으로 큰 광산에 와서, 더 나은 도망치지 말라."
+    }
   },
   "左乐：博士，前方的道路还有20s开放": {
     "Translation": "Zuo Le: Doctor, the path ahead will be open for another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，前方的道路还有20s开放",
+      "TW": "左樂：博士，前方的道路還有20s開放",
+      "US": "Zuo Le: Doctor, the path ahead will be open for another 20 seconds.",
+      "JP": "左利き:ドクター、前方の道はまだ20sオープン",
+      "KR": "왼쪽 : 박사, 앞쪽 도로는 20s 더 열려 있습니다."
+    }
   },
   "左乐：博士，前方就是农田区域了，道路还有30s开放": {
     "Translation": "Zuo Le: Doctor, we're approaching the farmland area; the path will be open for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，前方就是农田区域了，道路还有30s开放",
+      "TW": "左樂：博士，前方就是農田區域了，道路還有30s開放",
+      "US": "Zuo Le: Doctor, we're approaching the farmland area; the path will be open for another 30 seconds.",
+      "JP": "左利:ドクター、前面は農場地域、道路はまだ30s開いている。",
+      "KR": "左乐: 박사, 앞쪽은 농장 지역이고, 도로는 30s 더 열려 있습니다."
+    }
   },
   "左乐：前方稻田的监测无人机似乎有些不对劲，博士请小心": {
     "Translation": "Zuo Le: The monitoring drones in the rice fields ahead seem a bit off; please be careful, Doctor.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：前方稻田的监测无人机似乎有些不对劲，博士请小心",
+      "TW": "左樂：前方稻田的監測無人機似乎有些不對勁，博士請小心",
+      "US": "Zuo Le: The monitoring drones in the rice fields ahead seem a bit off; please be careful, Doctor.",
+      "JP": "左利き:前面の米田の監視無人機は何かが間違っているように見える、ドクターは気をつけてください。",
+      "KR": "왼쪽: 앞 쌀밭의 모니터링 무인 항공기는 뭔가 잘못된 것처럼 보인다, 박사 조심하십시오"
+    }
   },
   "左乐：博士小心，之前清除的邪魔污染还有残留": {
     "Translation": "Zuo Le: Doctor, be careful; there are still remnants of the demonic pollution we cleared before.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士小心，之前清除的邪魔污染还有残留",
+      "TW": "左樂：博士小心，之前清除的邪魔汙染還有殘留",
+      "US": "Zuo Le: Doctor, be careful; there are still remnants of the demonic pollution we cleared before.",
+      "JP": "左利:ドクターは気をつけて、以前の邪魔汚染は残っている。",
+      "KR": "左乐: 박사 조심, 이전에 제거 된 장애 오염은 남아있다"
+    }
   },
   "左乐：这里的水田已经被污染了": {
     "Translation": "Zuo Le: The water fields here have been contaminated.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：这里的水田已经被污染了",
+      "TW": "左樂：這裡的水田已經被汙染了",
+      "US": "Zuo Le: The water fields here have been contaminated.",
+      "JP": "左利き:ここの水田はすでに汚染されている。",
+      "KR": "왼쪽 : 여기 물밭은 이미 오염되었습니다."
+    }
   },
   "左乐：博士，下一扇门打开还有30s": {
     "Translation": "Zuo Le: Doctor, the next door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，下一扇门打开还有30s",
+      "TW": "左樂：博士，下一扇門開啟還有30s",
+      "US": "Zuo Le: Doctor, the next door will open in 30 seconds.",
+      "JP": "ドクター、次のドアが開いて、30sが残る。",
+      "KR": "왼쪽 : 박사, 다음 문이 열리면 30s 더 있습니다."
+    }
   },
   "左乐：只靠我们的力量无法解决这些污染，需要尽快前往大荒城核心启动净化装置": {
     "Translation": "Zuo Le: We can't solve this pollution with our strength alone; we need to head to the core of the Great Wilderness City to activate the purification device as soon as possible.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：只靠我们的力量无法解决这些污染，需要尽快前往大荒城核心启动净化装置",
+      "TW": "左樂：只靠我們的力量無法解決這些汙染，需要儘快前往大荒城核心啟動淨化裝置",
+      "US": "Zuo Le: We can't solve this pollution with our strength alone; we need to head to the core of the Great Wilderness City to activate the purification device as soon as possible.",
+      "JP": "左利き:我々の力だけがこれらの汚染を解決できず、できるだけ早く大荒城の中心に移動し、清掃装置を開始する必要がある。",
+      "KR": "왼쪽: 우리의 힘으로만이 오염을 해결할 수 없으며, 가능한 한 빨리 대사시의 중심에 가서 청소 장치를 시작해야합니다."
+    }
   },
   "左乐：博士，下一扇门打开还有20s": {
     "Translation": "Zuo Le: Doctor, the next door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，下一扇门打开还有20s",
+      "TW": "左樂：博士，下一扇門開啟還有20s",
+      "US": "Zuo Le: Doctor, the next door will open in 20 seconds.",
+      "JP": "ドクター、次のドアが開く20s",
+      "KR": "왼쪽 : 박사, 다음 문이 열리면 20s 더 있습니다."
+    }
   },
   "左乐：打开实验室大门的钥匙应该就在实验室里面，仔细找一找吧": {
     "Translation": "Zuo Le: The key to open the laboratory door should be inside the lab; please look carefully.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：打开实验室大门的钥匙应该就在实验室里面，仔细找一找吧",
+      "TW": "左樂：開啟實驗室大門的鑰匙應該就在實驗室裡面，仔細找一找吧",
+      "US": "Zuo Le: The key to open the laboratory door should be inside the lab; please look carefully.",
+      "JP": "左利き:実験室のドアを開ける鍵は、実験室の内側にあり、注意深く探すべきです。",
+      "KR": "실험실 문을 열어주는 열쇠는 실험실 안에 있어야 하며, 조심스럽게 찾아보세요."
+    }
   },
   "左乐：大门钥匙在这里": {
     "Translation": "Zuo Le: The main door key is here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：大门钥匙在这里",
+      "TW": "左樂：大門鑰匙在這裡",
+      "US": "Zuo Le: The main door key is here.",
+      "JP": "左:ドアの鍵はこちら",
+      "KR": "왼쪽 : 문 열쇠는 여기에 있습니다"
+    }
   },
   "左乐：博士，前方区域还有20s开放": {
     "Translation": "Zuo Le: Doctor, the area ahead will remain open for another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，前方区域还有20s开放",
+      "TW": "左樂：博士，前方區域還有20s開放",
+      "US": "Zuo Le: Doctor, the area ahead will remain open for another 20 seconds.",
+      "JP": "左利き:ドクター、前面の領域はまだ20sオープン",
+      "KR": "왼쪽 : 박사, 전면 영역은 20s 더 열려 있습니다."
+    }
   },
   "左乐：博士，前面就是大荒城的核心城了，我们要抓紧时间": {
     "Translation": "Zuo Le: Doctor, ahead is the core city of the Great Wilderness; we need to hurry.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：博士，前面就是大荒城的核心城了，我们要抓紧时间",
+      "TW": "左樂：博士，前面就是大荒城的核心城了，我們要抓緊時間",
+      "US": "Zuo Le: Doctor, ahead is the core city of the Great Wilderness; we need to hurry.",
+      "JP": "左利:ドクター、前面は大荒城の中心都市だ、我々は時間を取るべきだ。",
+      "KR": "왼쪽 : 박사, 앞에는 큰 荒城의 핵심 도시입니다, 우리는 시간을 잡아야합니다."
+    }
   },
   "左乐：前方移动地块下降还有30s": {
     "Translation": "Zuo Le: The moving plot ahead will descend in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：前方移动地块下降还有30s",
+      "TW": "左樂：前方移動地塊下降還有30s",
+      "US": "Zuo Le: The moving plot ahead will descend in 30 seconds.",
+      "JP": "左利き:前向きの移動地点が下がり、さらに30s",
+      "KR": "왼쪽 : 앞쪽으로 움직이는 땅은 30s 더 떨어집니다."
+    }
   },
   "左乐：核心城门打开还需要30s": {
     "Translation": "Zuo Le: The core city gate will take another 30 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左乐：核心城门打开还需要30s",
+      "TW": "左樂：核心城門開啟還需要30s",
+      "US": "Zuo Le: The core city gate will take another 30 seconds to open.",
+      "JP": "左利き:中心都市のドアを開くには30sも必要です。",
+      "KR": "왼쪽 : 중앙 도시 문을 열면 30s가 필요합니다."
+    }
   },
   "PRTS：净化装置将在15s后运行": {
     "Translation": "PRTS: The purification device will activate in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS：净化装置将在15s后运行",
+      "TW": "PRTS：淨化裝置將在15s後執行",
+      "US": "PRTS: The purification device will activate in 15 seconds.",
+      "JP": "PRTS:クリーニングデバイスは15s後に実行されます",
+      "KR": "PRTS : 청소 장치는 15s 후에 실행됩니다."
+    }
   }
 }

@@ -1,259 +1,652 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE UT2004 CONVOY": {
     "Translation": " ZE UT2004 CONVOY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2004年 通行",
+      "TW": "2004年 通行",
+      "US": "ZE UT2004 CONVOY",
+      "JP": "2004年 コンボーイ",
+      "KR": "2004년 운송"
+    }
   },
   " NOVICE DIFFICULTY": {
     "Translation": " NOVICE DIFFICULTY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "新闻差异",
+      "TW": "新聞差異",
+      "US": "NOVICE DIFFICULTY",
+      "JP": "ニュースの違い",
+      "KR": "뉴스 차이점"
+    }
   },
   " Map by SubDelt@": {
     "Translation": " Map by SubDelt@",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SubDelt@",
+      "TW": "地圖作者：SubDelt@",
+      "US": "Map by SubDelt@",
+      "JP": "マップ制作：SubDelt@",
+      "KR": "맵 제작: SubDelt@"
+    }
   },
   " Thanks to": {
     "Translation": " Thanks to",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢",
+      "TW": "感謝",
+      "US": "Thanks to",
+      "JP": "おかげで",
+      "KR": "덕분에"
+    }
   },
   " Cuniczek and Kaemon - helping with Propper": {
     "Translation": " Cuniczek and Kaemon - helping with Propper",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Cuniczek 和 Kaemon - 帮助 Propper",
+      "TW": "Cuniczek 和 Kaemon - 幫助 Propper",
+      "US": "Cuniczek and Kaemon - helping with Propper",
+      "JP": "Cuniczek と Kaemon - Propper を助ける",
+      "KR": "Cuniczek와 Kaemon - Propper와 함께 도와주기"
+    }
   },
   " Kaesar - providing UT2004 models": {
     "Translation": " Kaesar - providing UT2004 models",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kaesar - 提供 UT2004 模型",
+      "TW": "Kaesar - 提供 UT2004 模型",
+      "US": "Kaesar - providing UT2004 models",
+      "JP": "Kaesar - UT2004 モデルを提供する",
+      "KR": "카이사르 - UT2004 모델을 제공"
+    }
   },
   " JorisCeoen - modeling help": {
     "Translation": " JorisCeoen - modeling help",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "JorisCeoen - 模型助理",
+      "TW": "JorisCeoen - 模型助理",
+      "US": "JorisCeoen - modeling help",
+      "JP": "JorisCeoen - モデルサポート",
+      "KR": "JorisCeoen - 모델링 도움말"
+    }
   },
   " Enviolinador - lots of general help": {
     "Translation": " Enviolinador - lots of general help",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Enviolinador - 很多一般的帮助",
+      "TW": "Enviolinador - 很多一般的幫助",
+      "US": "Enviolinador - lots of general help",
+      "JP": "Enviolinador - 多くの一般的な助け",
+      "KR": "Enviolinador - 많은 일반적인 도움"
+    }
   },
   " EXTEND THE BOARDING PLATFORM TO GAIN ACCESS TO THE REPAIR VESSEL ": {
     "Translation": " EXTEND THE BOARDING PLATFORM TO GAIN ACCESS TO THE REPAIR VESSEL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "扩展船舶平台,获得修理船舶的访问",
+      "TW": "擴充套件船舶平臺,獲得修理船舶的訪問",
+      "US": "EXTEND THE BOARDING PLATFORM TO GAIN ACCESS TO THE REPAIR VESSEL",
+      "JP": "船舶の修理にアクセスするために船舶プラットフォームを拡張する",
+      "KR": "수리선에 접근할 수 있도록 배송 플랫폼을 확장합니다."
+    }
   },
   " BERSERK COMBO has been acquired": {
     "Translation": " BERSERK COMBO has been acquired",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "BERSERK COMBO 已被收购",
+      "TW": "BERSERK COMBO 已被收購",
+      "US": "BERSERK COMBO has been acquired",
+      "JP": "BERSERK COMBOが買収されました。",
+      "KR": "베르세르크 컴보가 구매되었습니다."
+    }
   },
   " THE BOARDING PLATFORM EXTENDS IN 35 SECONDS ": {
     "Translation": " THE BOARDING PLATFORM EXTENDS IN 35 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "航行平台在35秒内扩展",
+      "TW": "航行平臺在35秒內擴充套件",
+      "US": "THE BOARDING PLATFORM EXTENDS IN 35 SECONDS",
+      "JP": "35秒で拡大するボードプラットフォーム",
+      "KR": "배송 플랫폼은 35초 만에 확장됩니다."
+    }
   },
   " THE BOARDING PLATFORM EXTENDS IN 15 SECONDS ": {
     "Translation": " THE BOARDING PLATFORM EXTENDS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "航行平台在15秒内扩展",
+      "TW": "航行平臺在15秒內擴充套件",
+      "US": "THE BOARDING PLATFORM EXTENDS IN 15 SECONDS",
+      "JP": "ボードプラットフォームが15秒で拡大",
+      "KR": "배송 플랫폼은 15초 만에 확장됩니다."
+    }
   },
   " THE BOARDING PLATFORM EXTENDS IN 5 SECONDS ": {
     "Translation": " THE BOARDING PLATFORM EXTENDS IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "航行平台在5秒内扩展",
+      "TW": "航行平臺在5秒內擴充套件",
+      "US": "THE BOARDING PLATFORM EXTENDS IN 5 SECONDS",
+      "JP": "5秒で船舶拡張",
+      "KR": "5초 만에 배치 플랫폼이 확장됩니다."
+    }
   },
   " THE BOARDING PLATFORM HAS BEEN EXTENDED ": {
     "Translation": " THE BOARDING PLATFORM HAS BEEN EXTENDED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "航行平台已扩展",
+      "TW": "航行平臺已擴充套件",
+      "US": "THE BOARDING PLATFORM HAS BEEN EXTENDED",
+      "JP": "プラットフォームが拡大しました。",
+      "KR": "배송 플랫폼이 확장되었습니다."
+    }
   },
   " DESTROY THE DOOR OF THE REPAIR VESSEL ": {
     "Translation": " DESTROY THE DOOR OF THE REPAIR VESSEL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破修理船的门",
+      "TW": "打破修理船的門",
+      "US": "DESTROY THE DOOR OF THE REPAIR VESSEL",
+      "JP": "修理船のドアを破壊する",
+      "KR": "수리관의 문을 찢어 버리라"
+    }
   },
   " THE EXPLOSIVES ARE IN PLACE! ": {
     "Translation": " THE EXPLOSIVES ARE IN PLACE! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸物在现场!",
+      "TW": "爆炸物在現場!",
+      "US": "THE EXPLOSIVES ARE IN PLACE!",
+      "JP": "爆発物が現地に!",
+      "KR": "폭발물은 현장에 있습니다!"
+    }
   },
   " EXPLOSION IN 40 SECONDS ": {
     "Translation": " EXPLOSION IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒内爆炸",
+      "TW": "40秒內爆炸",
+      "US": "EXPLOSION IN 40 SECONDS",
+      "JP": "40秒で爆発",
+      "KR": "40초 만에 폭발"
+    }
   },
   " EXPLOSION IN 20 SECONDS ": {
     "Translation": " EXPLOSION IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内爆炸",
+      "TW": "20秒內爆炸",
+      "US": "EXPLOSION IN 20 SECONDS",
+      "JP": "20秒で爆発",
+      "KR": "20초 만에 폭발"
+    }
   },
   " EXPLOSION IN 5 SECONDS ": {
     "Translation": " EXPLOSION IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内爆炸",
+      "TW": "5秒內爆炸",
+      "US": "EXPLOSION IN 5 SECONDS",
+      "JP": "5秒で爆発",
+      "KR": "5초 만에 폭발"
+    }
   },
   " YOU MUST OPEN THE REAR DOOR OF THE REPAIR VESSEL ": {
     "Translation": " YOU MUST OPEN THE REAR DOOR OF THE REPAIR VESSEL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你必须打开修理车的后门。",
+      "TW": "你必須開啟修理車的後門。",
+      "US": "YOU MUST OPEN THE REAR DOOR OF THE REPAIR VESSEL",
+      "JP": "修理のドアを開けなければなりません。",
+      "KR": "당신은 수리 벨트의 뒤쪽 문을 열어야합니다."
+    }
   },
   " Tip - You can do this by standing near the lever at the rear part of the vessel": {
     "Translation": " Tip - You can do this by standing near the lever at the rear part of the vessel",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示 - 你可以这样做,站在船的背部的直升机旁边。",
+      "TW": "提示 - 你可以這樣做,站在船的背部的直升機旁邊。",
+      "US": "Tip - You can do this by standing near the lever at the rear part of the vessel",
+      "JP": "ヒント - あなたは船の裏側のリバーの近くに立つことによってこれを行うことができます",
+      "KR": "팁 - 당신은 배의 뒤쪽에있는 상자 근처에 서서 이것을 할 수 있습니다."
+    }
   },
   " THE REAR DOOR HAS BEEN OPENED ": {
     "Translation": " THE REAR DOOR HAS BEEN OPENED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "后门已开放",
+      "TW": "後門已開放",
+      "US": "THE REAR DOOR HAS BEEN OPENED",
+      "JP": "後ろのドアがオープン",
+      "KR": "뒤쪽 문이 열려있다."
+    }
   },
   " REINFORCEMENTS ARE ON THE WAY! ": {
     "Translation": " REINFORCEMENTS ARE ON THE WAY! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "改进正在路上!",
+      "TW": "改進正在路上!",
+      "US": "REINFORCEMENTS ARE ON THE WAY!",
+      "JP": "改良は途中です!",
+      "KR": "업데이트가 진행 중입니다!"
+    }
   },
   " YOU MUST OPEN THE SIDE DOORS OF THE REPAIR VESSEL ": {
     "Translation": " YOU MUST OPEN THE SIDE DOORS OF THE REPAIR VESSEL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你必须打开修理门的侧门。",
+      "TW": "你必須開啟修理門的側門。",
+      "US": "YOU MUST OPEN THE SIDE DOORS OF THE REPAIR VESSEL",
+      "JP": "修理室の側のドアを開けなければなりません。",
+      "KR": "당신은 수리 벨트의 측면 문을 열어야합니다."
+    }
   },
   " WARNING! INBOUND AIRSTRIKE! ": {
     "Translation": " WARNING! INBOUND AIRSTRIKE! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告! 飞行员!",
+      "TW": "警告! 飛行員!",
+      "US": "WARNING! INBOUND AIRSTRIKE!",
+      "JP": "警告! 飛行機の入り口!",
+      "KR": "경고 : 공격을 촉구하라!"
+    }
   },
   " SEEK SHELTER WITHIN THE REPAIR VESSEL IMMEDIATELY! ": {
     "Translation": " SEEK SHELTER WITHIN THE REPAIR VESSEL IMMEDIATELY! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查找救护车与维修车间即时!",
+      "TW": "查詢救護車與維修車間即時!",
+      "US": "SEEK SHELTER WITHIN THE REPAIR VESSEL IMMEDIATELY!",
+      "JP": "直ちに救急車の修理を求める!",
+      "KR": "수리사와 함께 헬리콥터를 찾아보세요!"
+    }
   },
   " SIDE DOORS OPEN IN 45 SECONDS ": {
     "Translation": " SIDE DOORS OPEN IN 45 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在45秒内开放",
+      "TW": "門在45秒內開放",
+      "US": "SIDE DOORS OPEN IN 45 SECONDS",
+      "JP": "ドアは45秒で開きます。",
+      "KR": "45초 안에 문을 열어보세요."
+    }
   },
   " SIDE DOORS OPEN IN 20 SECONDS ": {
     "Translation": " SIDE DOORS OPEN IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在20秒内开放",
+      "TW": "門在20秒內開放",
+      "US": "SIDE DOORS OPEN IN 20 SECONDS",
+      "JP": "20秒でドアがオープン",
+      "KR": "20초 안에 문을 열어보세요."
+    }
   },
   " SIDE DOORS OPEN IN 5 SECONDS ": {
     "Translation": " SIDE DOORS OPEN IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内打开门",
+      "TW": "5秒內開啟門",
+      "US": "SIDE DOORS OPEN IN 5 SECONDS",
+      "JP": "5秒でドアがオープン",
+      "KR": "5초 만에 문을 열어보세요."
+    }
   },
   " SIDE DOORS ARE OPENING ": {
     "Translation": " SIDE DOORS ARE OPENING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门口正在开放",
+      "TW": "門口正在開放",
+      "US": "SIDE DOORS ARE OPENING",
+      "JP": "ドアの向こう側が開いている",
+      "KR": "옆 문이 열려있다."
+    }
   },
   " YOU MUST INFILTRATE THE N.E.X.U.S. TRAILER ": {
     "Translation": " YOU MUST INFILTRATE THE N.E.X.U.S. TRAILER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您必须登录N.E.X.U.S 拖拉机",
+      "TW": "您必須登入N.E.X.U.S 拖拉機",
+      "US": "YOU MUST INFILTRATE THE N.E.X.U.S. TRAILER",
+      "JP": "N.E.X.U.S トレイラーを参照",
+      "KR": "당신은 N.E.X.U.S 트레일러를 입력해야합니다."
+    }
   },
   " N.E.X.U.S. TRAILER HATCH OPENS IN 40 SECONDS ": {
     "Translation": " N.E.X.U.S. TRAILER HATCH OPENS IN 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "N.E.X.U.S 拖拉机在 40 秒内开幕",
+      "TW": "N.E.X.U.S 拖拉機在 40 秒內開幕",
+      "US": "N.E.X.U.S. TRAILER HATCH OPENS IN 40 SECONDS",
+      "JP": "N.E.X.U.S. トレイラー ハッチ 40秒でオープン",
+      "KR": "N.E.X.U.S. 트레일러가 40초 만에 열립니다."
+    }
   },
   " N.E.X.U.S. TRAILER HATCH OPENS IN 20 SECONDS ": {
     "Translation": " N.E.X.U.S. TRAILER HATCH OPENS IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "N.E.X.U.S 拖拉机在 20 秒内开幕",
+      "TW": "N.E.X.U.S 拖拉機在 20 秒內開幕",
+      "US": "N.E.X.U.S. TRAILER HATCH OPENS IN 20 SECONDS",
+      "JP": "N.E.X.U.S. トレイラーは20秒でオープン",
+      "KR": "N.E.X.U.S. 트레일러는 20초 만에 열립니다."
+    }
   },
   " N.E.X.U.S. TRAILER HATCH OPENS IN 5 SECONDS ": {
     "Translation": " N.E.X.U.S. TRAILER HATCH OPENS IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "N.E.X.U.S. 拖拉机在 5 秒内开幕",
+      "TW": "N.E.X.U.S. 拖拉機在 5 秒內開幕",
+      "US": "N.E.X.U.S. TRAILER HATCH OPENS IN 5 SECONDS",
+      "JP": "N.E.X.U.S. トレイラーが5秒でオープン",
+      "KR": "N.E.X.U.S. 트레일러가 5초 만에 열립니다."
+    }
   },
   " N.E.X.U.S. TRAILER HATCH IS OPEN! ": {
     "Translation": " N.E.X.U.S. TRAILER HATCH IS OPEN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "N.E.X.U.S. 电视节目已开放!",
+      "TW": "N.E.X.U.S. 電視節目已開放!",
+      "US": "N.E.X.U.S. TRAILER HATCH IS OPEN!",
+      "JP": "N.E.X.U.S. トレイラーハッチがオープン!",
+      "KR": "N.E.X.U.S. 트레일러 해치가 열려 있습니다!"
+    }
   },
   " YOU CAN NOW RETRIEVE THE N.E.X.U.S. MISSILES ": {
     "Translation": " YOU CAN NOW RETRIEVE THE N.E.X.U.S. MISSILES ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您现在可以追踪N.E.X.US 导弹",
+      "TW": "您現在可以追蹤N.E.X.US 導彈",
+      "US": "YOU CAN NOW RETRIEVE THE N.E.X.U.S. MISSILES",
+      "JP": "「N.E.X.U.S.ミサイル」を発射",
+      "KR": "이제 N.E.X.US 미사일을 추적할 수 있습니다."
+    }
   },
   " WE ARE LEAVING IN 10 SECONDS! ": {
     "Translation": " WE ARE LEAVING IN 10 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们在10秒内退出!",
+      "TW": "我們在10秒內退出!",
+      "US": "WE ARE LEAVING IN 10 SECONDS!",
+      "JP": "10秒で出る!",
+      "KR": "우리는 10 초 안에 사라질 것입니다!"
+    }
   },
   " 5 ": {
     "Translation": " 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   " 4 ": {
     "Translation": " 4 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   " 3 ": {
     "Translation": " 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   " 2 ": {
     "Translation": " 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   " THE N.E.X.U.S. MISSILES HAVE BEEN SECURED ": {
     "Translation": " THE N.E.X.U.S. MISSILES HAVE BEEN SECURED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "美国N.E.X 导弹已安全",
+      "TW": "美國N.E.X 導彈已安全",
+      "US": "THE N.E.X.U.S. MISSILES HAVE BEEN SECURED",
+      "JP": "",
+      "KR": "N.E.X.미국 미사일이 안전해졌다."
+    }
   },
   " MOVING ON TO EXPERIENCED DIFFICULTY ": {
     "Translation": " MOVING ON TO EXPERIENCED DIFFICULTY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "转向经历的差异",
+      "TW": "轉向經歷的差異",
+      "US": "MOVING ON TO EXPERIENCED DIFFICULTY",
+      "JP": "経験豊富な差異に移る",
+      "KR": "경험이 있는 차이점으로 이동하기"
+    }
   },
   " EXPERIENCED DIFFICULTY": {
     "Translation": " EXPERIENCED DIFFICULTY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "经验差异",
+      "TW": "經驗差異",
+      "US": "EXPERIENCED DIFFICULTY",
+      "JP": "経験豊富な違い",
+      "KR": "경험이 있는 차이점"
+    }
   },
   " THE FORWARD WEAPON CACHE HAS BEEN STOLEN! ": {
     "Translation": " THE FORWARD WEAPON CACHE HAS BEEN STOLEN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 可口可乐的杯子是可口可乐的",
+      "TW": "上一篇: 可口可樂的杯子是可口可樂的",
+      "US": "THE FORWARD WEAPON CACHE HAS BEEN STOLEN!",
+      "JP": "前回のカフェは、すごいですね!",
+      "KR": "옛날 무장한 커피는 굉장히 훌륭했습니다!"
+    }
   },
   " LIGHTNING RIFLE has been acquired": {
     "Translation": " LIGHTNING RIFLE has been acquired",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灯火已被收购",
+      "TW": "燈火已被收購",
+      "US": "LIGHTNING RIFLE has been acquired",
+      "JP": "ライトリングライフが購入されました。",
+      "KR": "빛의 빛이 구입되었습니다."
+    }
   },
   "Enemies reached the objective": {
     "Translation": "Enemies reached the objective",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敌人达到目标",
+      "TW": "敵人達到目標",
+      "US": "Enemies reached the objective",
+      "JP": "敵が目標を達成",
+      "KR": "적들이 목표를 달성했다."
+    }
   },
   " REDEEMER has been acquired": {
     "Translation": " REDEEMER has been acquired",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "雷达已被收购",
+      "TW": "雷達已被收購",
+      "US": "REDEEMER has been acquired",
+      "JP": "レディーマーが買収",
+      "KR": "리더는 구매되었습니다."
+    }
   },
   " NO FRIENDLY FORCES DETECTED ON THE TRUCK ": {
     "Translation": " NO FRIENDLY FORCES DETECTED ON THE TRUCK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有友好部队在轨道上被发现",
+      "TW": "沒有友好部隊在軌道上被發現",
+      "US": "NO FRIENDLY FORCES DETECTED ON THE TRUCK",
+      "JP": "トラックで発見された友好部隊はない。",
+      "KR": "트랙에서 발견된 친절한 군대가 없습니다."
+    }
   }
 }

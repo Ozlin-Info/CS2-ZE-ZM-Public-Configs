@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "   Map by Energy[2x2]    ": {
     "Translation": "   Map by Energy[2x2]    ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Energy[2x2]",
+      "TW": "地圖作者：Energy[2x2]",
+      "US": "Map by Energy[2x2]",
+      "JP": "マップ制作：Energy[2x2]",
+      "KR": "맵 제작: Energy[2x2]"
+    }
   },
   "   Remake for css by uVerin    ": {
     "Translation": "   Remake for css by uVerin    ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回复 CSS 由 uVerin",
+      "TW": "回覆 CSS 由 uVerin",
+      "US": "Remake for css by uVerin",
+      "JP": "css のリメイク by uVerin",
+      "KR": "css에 대한 리메이크 by uVerin"
+    }
   },
   "| | | Map by Energy[2x2] | | | ": {
     "Translation": "| | | Map by Energy[2x2] | | | ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Energy[2x2]",
+      "TW": "地圖作者：Energy[2x2]",
+      "US": "Map by Energy[2x2]",
+      "JP": "マップ制作：Energy[2x2]",
+      "KR": "맵 제작: Energy[2x2]"
+    }
   },
   "| | | Remake for css by uVerin | | | ": {
     "Translation": "| | | Remake for css by uVerin | | | ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "| | | Remake for css by uVerin | | |",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

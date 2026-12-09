@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Defend for 35 seconds ": {
     "Translation": " Defend for 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 35 秒！",
+      "TW": "守住 35 秒！",
+      "US": "Defend for 35 seconds",
+      "JP": "35秒間持ちこたえろ！",
+      "KR": "35초 동안 버텨!"
+    }
   }
 }

@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "You will be teleported in 2 minutes.": {
     "Translation": "You will be teleported in 2 minutes.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "You will be teleported in 2 minutes.",
+      "JP": "2分以内にテレポートされます。",
+      "KR": "2분 안에 전송될 예정입니다."
+    }
   },
   "Map created by warluthy.": {
     "Translation": "Map created by warluthy.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：warluthy.",
+      "TW": "地圖作者：warluthy.",
+      "US": "Map by warluthy.",
+      "JP": "マップ制作：warluthy.",
+      "KR": "맵 제작: warluthy."
+    }
   },
   "Defend the House for 2 minutes.": {
     "Translation": "Defend the House for 2 minutes.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保守房子2分钟。",
+      "TW": "保守房子2分鐘。",
+      "US": "Defend the House for 2 minutes.",
+      "JP": "家を2分間守る。",
+      "KR": "집을 2 분 동안 방어하십시오."
+    }
   },
   "Doors will OPEN in 20 seconds.": {
     "Translation": "Doors will OPEN in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在20秒内打开。",
+      "TW": "門將在20秒內開啟。",
+      "US": "Doors will OPEN in 20 seconds.",
+      "JP": "ドアは20秒で開きます。",
+      "KR": "문은 20초 안에 열립니다."
+    }
   },
   "Second Doors will OPEN in 50 seconds.": {
     "Translation": "Second Doors will OPEN in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二门将在50秒内打开。",
+      "TW": "第二門將在50秒內開啟。",
+      "US": "Second Doors will OPEN in 50 seconds.",
+      "JP": "",
+      "KR": "두 번째 문은 50 초 안에 열립니다."
+    }
   }
 }

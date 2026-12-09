@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map by chicago ben": {
     "Translation": "map by chicago ben",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：chicago ben",
+      "TW": "地圖作者：chicago ben",
+      "US": "Map by chicago ben",
+      "JP": "マップ制作：chicago ben",
+      "KR": "맵 제작: chicago ben"
+    }
   },
   "dem beanz #2 oepnz in liek 20 secondz :^)": {
     "Translation": "dem beanz #2 oepnz in liek 20 secondz :^)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "dem beanz #2 oepnz in liek 20 secondz :^)",
+      "JP": "デム・ベンツ #2 oepnz in liek 20 secondz :^)",
+      "KR": "데미 벤츠 #2 oepnz in liek 20 secondz :^)"
+    }
   },
   "dem beanz #1 oepnz in liek 20 secondz :^)": {
     "Translation": "dem beanz #1 oepnz in liek 20 secondz :^)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "dem beanz #1 oepnz in liek 20 secondz :^)",
+      "JP": "デム・ベンズ #1 oepnz in liek 20 secondz :^)",
+      "KR": "데미 벤츠 #1 oepnz in liek 20 secondz :^)"
+    }
   },
   "dem beanz #3 oepnz in liek 20 secondz :^)": {
     "Translation": "dem beanz #3 oepnz in liek 20 secondz :^)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "dem beanz #3 oepnz in liek 20 secondz :^)",
+      "JP": "デム・ベンツ #3 oepnz in liek 20 secondz :^)",
+      "KR": "데미 벤츠 #3 oepnz in liek 20 secondz :^)"
+    }
   },
   "dem beanz #4 oepnz in liek 20 secondz :^)": {
     "Translation": "dem beanz #4 oepnz in liek 20 secondz :^)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "dem beanz #4 oepnz in liek 20 secondz :^)",
+      "JP": "デム・ベンズ #4 oepnz in liek 20 secondz :^)",
+      "KR": "데미 벤츠 #4 oepnz in liek 20 secondz :^)"
+    }
   }
 }

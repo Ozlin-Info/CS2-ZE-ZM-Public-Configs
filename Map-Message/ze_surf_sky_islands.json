@@ -1,144 +1,353 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ZE_SURF_SKY_ISLANDS": {
     "Translation": "ZE_SURF_SKY_ISLANDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_SURF_SKY_ISLANDS",
+      "TW": "ZE_SURF_SKY_ISLANDS",
+      "US": "ZE_SURF_SKY_ISLANDS",
+      "JP": "ZE_SURF_SKY_ISLANDS",
+      "KR": "ZE_SURF_SKY_ISLANDS"
+    }
   },
   "Version:test8_4": {
     "Translation": "Version:test8_4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本:test8_4",
+      "TW": "版本:test8_4",
+      "US": "Version:test8_4",
+      "JP": "バージョン:test8_4",
+      "KR": "버전 : 테스트8_4"
+    }
   },
   "Defend for 15 seconds": {
     "Translation": "Defend for 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Defend for 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "SKY": {
     "Translation": "SKY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天空",
+      "TW": "天空",
+      "US": "SKY",
+      "JP": "天空",
+      "KR": "하늘"
+    }
   },
   "A player picked up ice": {
     "Translation": "A player picked up ice",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名球员拿起冰",
+      "TW": "一名球員拿起冰",
+      "US": "A player picked up ice",
+      "JP": "プレイヤーが氷を上げた。",
+      "KR": "플레이어가 얼음을 잡았다."
+    }
   },
   "A player used ice magic": {
     "Translation": "A player used ice magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家使用冰魔法",
+      "TW": "玩家使用冰魔法",
+      "US": "A player used ice magic",
+      "JP": "アイスマジックを使った選手",
+      "KR": "아이스 마법을 사용한 선수"
+    }
   },
   "Fly": {
     "Translation": "Fly",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞翔",
+      "TW": "飛翔",
+      "US": "Fly",
+      "JP": "フライト",
+      "KR": "비행기"
+    }
   },
   "Teleport in 30 seconds": {
     "Translation": "Teleport in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30 秒后传送！",
+      "TW": "30 秒後傳送！",
+      "US": "Teleport in 30 seconds!",
+      "JP": "30秒後に転送される！",
+      "KR": "30초 후 순간이동합니다!"
+    }
   },
   "Zombies come": {
     "Translation": "Zombies come",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸来了",
+      "TW": "殭屍來了",
+      "US": "Zombies come",
+      "JP": "ゾンビが来る",
+      "KR": "좀비가 와서"
+    }
   },
   "Teleport in 5 seconds": {
     "Translation": "Teleport in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5 秒后传送！",
+      "TW": "5 秒後傳送！",
+      "US": "Teleport in 5 seconds!",
+      "JP": "5秒後に転送される！",
+      "KR": "5초 후 순간이동합니다!"
+    }
   },
   "Wall break in 5 seconds": {
     "Translation": "Wall break in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙壁在5秒内破裂",
+      "TW": "牆壁在5秒內破裂",
+      "US": "Wall break in 5 seconds",
+      "JP": "5秒で壁を壊す",
+      "KR": "벽이 5초 만에 붕괴"
+    }
   },
   "FLAME": {
     "Translation": "FLAME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火焰",
+      "TW": "火焰",
+      "US": "FLAME",
+      "JP": "花火",
+      "KR": "불꽃"
+    }
   },
   "Defend for another 20 seconds": {
     "Translation": "Defend for another 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守20秒",
+      "TW": "防守20秒",
+      "US": "Defend for another 20 seconds",
+      "JP": "さらに20秒間防衛。",
+      "KR": "20초 더 방어하라."
+    }
   },
   "5 seconds": {
     "Translation": "5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "Version:test9": {
     "Translation": "Version:test9",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本:test9",
+      "TW": "版本:test9",
+      "US": "Version:test9",
+      "JP": "バージョン:テスト9",
+      "KR": "모델 번호:test9"
+    }
   },
   "Version:test10": {
     "Translation": "Version:test10",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本:test10",
+      "TW": "版本:test10",
+      "US": "Version:test10",
+      "JP": "バージョン:テスト10",
+      "KR": "모델 번호:test10"
+    }
   },
   "OCEAN": {
     "Translation": "OCEAN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海洋",
+      "TW": "海洋",
+      "US": "OCEAN",
+      "JP": "海洋",
+      "KR": "바다"
+    }
   },
   "Defend for 20 seconds": {
     "Translation": "Defend for 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Defend for 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "A player picked up flame magic": {
     "Translation": "A player picked up flame magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拿起火焰魔法",
+      "TW": "一名玩家拿起火焰魔法",
+      "US": "A player picked up flame magic",
+      "JP": "プレイヤーが火の魔法を引き上げた。",
+      "KR": "플레이어가 불타는 마법을 잡았다."
+    }
   },
   "A player used flame magic": {
     "Translation": "A player used flame magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家使用火焰魔法",
+      "TW": "玩家使用火焰魔法",
+      "US": "A player used flame magic",
+      "JP": "花火魔法の使い方",
+      "KR": "플레이어가 불타는 마법을 사용했습니다."
+    }
   },
   "Defend for another 30 seconds": {
     "Translation": "Defend for another 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守30秒",
+      "TW": "防守30秒",
+      "US": "Defend for another 30 seconds",
+      "JP": "さらに30秒間防衛。",
+      "KR": "30초 더 방어하라."
+    }
   },
   "Jump": {
     "Translation": "Jump",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳！",
+      "TW": "跳！",
+      "US": "Jump",
+      "JP": "ジャンプ！",
+      "KR": "점프!"
+    }
   },
   "Map by 三百度幸运12121": {
     "Translation": "Map by 三百度幸运12121",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：三百度幸运12121",
+      "TW": "地圖作者：三百度幸運12121",
+      "US": "Map by 三百度幸运12121",
+      "JP": "マップ制作：三百度幸运12121",
+      "KR": "맵 제작: 三百度幸运12121"
+    }
   },
   "Version:test11": {
     "Translation": "Version:test11",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本:test11",
+      "TW": "版本:test11",
+      "US": "Version:test11",
+      "JP": "バージョン:テスト11",
+      "KR": "모델 번호:test11"
+    }
   },
   "Version:test12": {
     "Translation": "Version:test12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本:test12",
+      "TW": "版本:test12",
+      "US": "Version:test12",
+      "JP": "バージョン:テスト12",
+      "KR": "모델 번호:test12"
+    }
   },
   "特别感谢僵尸乐园和x社区为此图提供测试": {
     "Translation": "特别感谢僵尸乐园和x社区为此图提供测试",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢僵尸乐园和x社区为此图提供测试",
+      "TW": "特別感謝殭屍樂園和x社群為此圖提供測試",
+      "US": "Special thanks to the Zombie Park and X community for testing this map.",
+      "JP": "ゾンビパークとXコミュニティがこのグラフをテストしてくれたことに特別に感謝します。",
+      "KR": "좀비 파크와 X 커뮤니티가 이 그림에 대한 테스트를 제공해 주셔서 특별히 감사합니다."
+    }
   },
   "感谢所有参与过测试版本游玩的玩家": {
     "Translation": "感谢所有参与过测试版本游玩的玩家",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢所有参与过测试版本游玩的玩家",
+      "TW": "感謝所有參與過測試版本遊玩的玩家",
+      "US": "Thanks to all the players who participated in the test version game.",
+      "JP": "試用版をプレイしたプレイヤーに感謝。",
+      "KR": "테스트 버전 게임에 참여한 모든 플레이어에게 감사드립니다."
+    }
   }
 }

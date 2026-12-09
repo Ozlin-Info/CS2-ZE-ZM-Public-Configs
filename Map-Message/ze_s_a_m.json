@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_S_A_M ver:2.1.3": {
     "Translation": "ze_S_A_M ver:2.1.3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_S_A_M 见:2.1.3",
+      "TW": "ze_S_A_M 見:2.1.3",
+      "US": "ze_S_A_M ver:2.1.3",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Map by Tenshi.": {
     "Translation": "Map by Tenshi.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Tenshi.",
+      "TW": "地圖作者：Tenshi.",
+      "US": "Map by Tenshi.",
+      "JP": "マップ制作：Tenshi.",
+      "KR": "맵 제작: Tenshi."
+    }
   },
   "Special Thanks: Lopb, @Seth, Kxnrl": {
     "Translation": "Special Thanks: Lopb, @Seth, Kxnrl",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢:Lopb, @Seth, Kxnrl",
+      "TW": "特別感謝:Lopb, @Seth, Kxnrl",
+      "US": "Special Thanks: Lopb, @Seth, Kxnrl",
+      "JP": "特別感謝: ロップ、 @Seth、 Kxnrl",
+      "KR": "특별 감사: Lopb, @Seth, Kxnrl"
+    }
   },
   "Stage 1": {
     "Translation": "Stage 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   "ze_S_A_M ver:2.2.8": {
     "Translation": "ze_S_A_M ver:2.2.8",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_S_A_M 见:2.2.8",
+      "TW": "ze_S_A_M 見:2.2.8",
+      "US": "ze_S_A_M ver:2.2.8",
+      "JP": "",
+      "KR": ""
+    }
   },
   "The town gate will open in 15 seconds": {
     "Translation": "The town gate will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "城门将在15秒内开放",
+      "TW": "城門將在15秒內開放",
+      "US": "The town gate will open in 15 seconds",
+      "JP": "市の門は15秒で開きます。",
+      "KR": "도시 문은 15초 안에 열립니다."
+    }
   },
   "The door will open in 30 seconds": {
     "Translation": "The door will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "DRAW": {
     "Translation": "DRAW",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "德拉",
+      "TW": "德拉",
+      "US": "DRAW",
+      "JP": "ドライブ",
+      "KR": "드래곤"
+    }
   },
   "TRAMPLE": {
     "Translation": "TRAMPLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特朗普",
+      "TW": "特朗普",
+      "US": "TRAMPLE",
+      "JP": "トランプ",
+      "KR": "트럼프"
+    }
   },
   "SHAKE WAVE": {
     "Translation": "SHAKE WAVE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "沙克波",
+      "TW": "沙克波",
+      "US": "SHAKE WAVE",
+      "JP": "シェイクワイ",
+      "KR": "셰이크 와이브"
+    }
   },
   "ze_S_A_M ver:2.2.9": {
     "Translation": "ze_S_A_M ver:2.2.9",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_S_A_M 参见:2.2.9",
+      "TW": "ze_S_A_M 參見:2.2.9",
+      "US": "ze_S_A_M ver:2.2.9",
+      "JP": "",
+      "KR": ""
+    }
   },
   "A player has picked up Water Magic": {
     "Translation": "A player has picked up Water Magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拿起水魔法",
+      "TW": "一名玩家拿起水魔法",
+      "US": "A player has picked up Water Magic",
+      "JP": "プレイヤーが水の魔法を取り上げた。",
+      "KR": "플레이어가 물 마법을 획득했습니다."
+    }
   },
   "A player has picked up Gravity Magic": {
     "Translation": "A player has picked up Gravity Magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了重力魔法",
+      "TW": "一名玩家收集了重力魔法",
+      "US": "A player has picked up Gravity Magic",
+      "JP": "プレイヤーがGravity Magicを獲得",
+      "KR": "한 플레이어가 Gravity Magic을 획득했습니다."
+    }
   },
   "A player has picked up Earth Magic": {
     "Translation": "A player has picked up Earth Magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起地球魔法",
+      "TW": "玩家拿起地球魔法",
+      "US": "A player has picked up Earth Magic",
+      "JP": "プレイヤーが地球の魔法を取り上げた。",
+      "KR": "플레이어가 지구 마법을 획득했다."
+    }
   },
   "ze_S_A_M ver:2.3.1": {
     "Translation": "ze_S_A_M ver:2.3.1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_S_A_M 见:2.3.1",
+      "TW": "ze_S_A_M 見:2.3.1",
+      "US": "ze_S_A_M ver:2.3.1",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

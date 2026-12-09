@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " THE PLANE IS GOING TO CRASH ": {
     "Translation": " THE PLANE IS GOING TO CRASH ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "计划正在崩溃",
+      "TW": "計劃正在崩潰",
+      "US": "THE PLANE IS GOING TO CRASH",
+      "JP": "計画が崩壊する。",
+      "KR": "계획이 붕괴되고 있다."
+    }
   },
   " BRACE YOURSELVES ": {
     "Translation": " BRACE YOURSELVES ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "兄弟姐妹",
+      "TW": "兄弟姐妹",
+      "US": "BRACE YOURSELVES",
+      "JP": "ブラッシュ・オースルヴェス",
+      "KR": "브라질의 도움"
+    }
   },
   " Follow the game trails through the island interior to reach Embryonic Research B. ": {
     "Translation": " Follow the game trails through the island interior to reach Embryonic Research B. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随游戏路线通过岛内到达胚胎研究B。",
+      "TW": "跟隨遊戲路線透過島內到達胚胎研究B。",
+      "US": "Follow the game trails through the island interior to reach Embryonic Research B.",
+      "JP": "Embryonic Research B に到達するために島内を通ってゲームのトラックをフォローします。",
+      "KR": "Embryonic Research B에 도달하기 위해 섬 내부를 통해 게임 트랙을 따르십시오."
+    }
   },
   "AFK TELE 20 SECONDS": {
     "Translation": "AFK TELE 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TELE 20 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   "AFK TELE 10 SECONDS": {
     "Translation": "AFK TELE 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK TELE 10 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

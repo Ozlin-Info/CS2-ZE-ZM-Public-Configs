@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Limon.": {
     "Translation": "Map by Limon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Limon.",
+      "TW": "地圖作者：Limon.",
+      "US": "Map by Limon.",
+      "JP": "マップ制作：Limon.",
+      "KR": "맵 제작: Limon."
+    }
   },
   "GAME WILL START in 15 sec! GL HF": {
     "Translation": "GAME WILL START in 15 sec! GL HF",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游戏将在15秒内开始!Gl HF",
+      "TW": "遊戲將在15秒內開始!Gl HF",
+      "US": "GAME WILL START in 15 sec! GL HF",
+      "JP": "ゲームは15秒でスタートする!",
+      "KR": "게임은 15 초 안에 시작됩니다!"
+    }
   },
   "SPAWN ZONE": {
     "Translation": "SPAWN ZONE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "斯波恩区",
+      "TW": "斯波恩區",
+      "US": "SPAWN ZONE",
+      "JP": "スペインゾーン",
+      "KR": "스파운 지역"
+    }
   },
   "Teleporting zombies to Zombie Room in 7 sec": {
     "Translation": "Teleporting zombies to Zombie Room in 7 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting zombies to Zombie Room in 7 sec",
+      "JP": "",
+      "KR": "7초 만에 좀비 방으로 텔레포트"
+    }
   },
   "Go to middleearth map to start playing": {
     "Translation": "Go to middleearth map to start playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去中间地图开始玩游戏",
+      "TW": "去中間地圖開始玩遊戲",
+      "US": "Go to middleearth map to start playing",
+      "JP": "ゲームを始めるためにMidleearth地図に移動する",
+      "KR": "Midleearth 지도로 이동하여 게임을 시작하십시오."
+    }
   },
   "LVL1 ROAD TO ISENGARD": {
     "Translation": "LVL1 ROAD TO ISENGARD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "LVL1 到 伊森加德之路",
+      "TW": "LVL1 到 伊森加德之路",
+      "US": "LVL1 ROAD TO ISENGARD",
+      "JP": "LVL1 アイセンガードへの道",
+      "KR": "LVL1 이스엔가르트로 가는 길"
+    }
   },
   "Teleporting AFK's to cave in 30sec": {
     "Translation": "Teleporting AFK's to cave in 30sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting AFK's to cave in 30sec",
+      "JP": "",
+      "KR": ""
+    }
   },
   "LOOK OUT FOR SPIDER TRAPS!!": {
     "Translation": "LOOK OUT FOR SPIDER TRAPS!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看完《蜘蛛之旅》!!",
+      "TW": "看完《蜘蛛之旅》!!",
+      "US": "LOOK OUT FOR SPIDER TRAPS!!",
+      "JP": "スパイダー・トラップスを見る!!",
+      "KR": "스파이더 트래프를 위해 밖으로 나가라!!"
+    }
   },
   "Random": {
     "Translation": "Random",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "随机",
+      "TW": "隨機",
+      "US": "Random",
+      "JP": "ランダム",
+      "KR": "우연한"
+    }
   },
   "Resist 20s!": {
     "Translation": "Resist 20s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗20年代!",
+      "TW": "抵抗20年代!",
+      "US": "Resist 20s!",
+      "JP": "20年代に抵抗!",
+      "KR": "20년대에 저항하라!"
+    }
   },
   "GO": {
     "Translation": "GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走！",
+      "TW": "走！",
+      "US": "GO",
+      "JP": "行け！",
+      "KR": "가자!"
+    }
   },
   "Teleporting Zombies to spawn in 15 sec": {
     "Translation": "Teleporting Zombies to spawn in 15 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting Zombies to spawn in 15 sec",
+      "JP": "",
+      "KR": "15초 만에 좀비를 탐색하기 위한 텔레포트"
+    }
   },
   "Go to middle-earth map to start playing": {
     "Translation": "Go to middle-earth map to start playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到中地图开始玩游戏",
+      "TW": "走到中地圖開始玩遊戲",
+      "US": "Go to middle-earth map to start playing",
+      "JP": "地中海地図に移動して遊び始める",
+      "KR": "게임을 시작하기 위해 중간 지도의 지도로 이동합니다."
+    }
   }
 }

@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Teleport activates in 20 seconds": {
     "Translation": "Teleport activates in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport activates in 20 seconds",
+      "JP": "",
+      "KR": "텔레포트는 20초 만에 활성화됩니다."
+    }
   },
   "Resist for 60 seconds": {
     "Translation": "Resist for 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗60秒",
+      "TW": "抵抗60秒",
+      "US": "Resist for 60 seconds",
+      "JP": "60秒間の抵抗",
+      "KR": "60초 동안 저항"
+    }
   },
   " Resist 60 seconds ": {
     "Translation": " Resist 60 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗60秒",
+      "TW": "抵抗60秒",
+      "US": "Resist 60 seconds",
+      "JP": "耐久性 60秒",
+      "KR": "60초 저항"
+    }
   },
   "Zombies are coming!": {
     "Translation": "Zombies are coming!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸来了!",
+      "TW": "殭屍來了!",
+      "US": "Zombies are coming!",
+      "JP": "ゾンビが来る!",
+      "KR": "좀비가 다가오고 있습니다!"
+    }
   }
 }

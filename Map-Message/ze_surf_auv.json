@@ -1,164 +1,405 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "- 20S后僵尸出笼 -": {
     "Translation": "- Zombies will release in 20 seconds -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 20S后僵尸出笼 -",
+      "TW": "- 20S後殭屍出籠 -",
+      "US": "- Zombies will release in 20 seconds -",
+      "JP": "20S後、ゾンビが檻から出てくる。",
+      "KR": "- 20S 후 좀비 밖으로 나가 -"
+    }
   },
   "- 15S后僵尸出笼 -": {
     "Translation": "- Zombies will release in 15 seconds -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 15S后僵尸出笼 -",
+      "TW": "- 15S後殭屍出籠 -",
+      "US": "- Zombies will release in 15 seconds -",
+      "JP": "15S後、ゾンビが檻から出てくる。",
+      "KR": "- 15S 후 좀비 밖으로 나가 -"
+    }
   },
   "- 小游戏时间 -": {
     "Translation": "- Mini-game time -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 小游戏时间 -",
+      "TW": "- 小遊戲時間 -",
+      "US": "- Mini-game time -",
+      "JP": "小さなゲーム時間・・・",
+      "KR": "- 작은 게임 시간 -"
+    }
   },
   "- 正在抽取小游戏 -": {
     "Translation": "- Choosing mini-game -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 正在抽取小游戏 -",
+      "TW": "- 正在抽取小遊戲 -",
+      "US": "- Choosing mini-game -",
+      "JP": "小さなゲームを引き出し、",
+      "KR": "- 작은 게임을 추출 -"
+    }
   },
   "- 速降 -": {
     "Translation": "- Rapid descent -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 速降 -",
+      "TW": "- 速降 -",
+      "US": "- Rapid descent -",
+      "JP": "急落 -",
+      "KR": "빠른 내려가기 -"
+    }
   },
   "- 在时限内到达终点 -": {
     "Translation": "- Reach the finish line within the time limit -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 在时限内到达终点 -",
+      "TW": "- 在時限內到達終點 -",
+      "US": "- Reach the finish line within the time limit -",
+      "JP": "時間内に到着する -",
+      "KR": "- 시간 내에 끝에 도착 -"
+    }
   },
   "- 每一位人类玩家到达终点，人类阵营+5HP -": {
     "Translation": "- Each human player reaching the finish line grants +5HP to the human side -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 每一位人类玩家到达终点，人类阵营+5HP -",
+      "TW": "- 每一位人類玩家到達終點，人類陣營+5HP -",
+      "US": "- Each human player reaching the finish line grants +5HP to the human side -",
+      "JP": "- 人間のプレイヤーは、人類のキャンプ+5HPに到達する。",
+      "KR": "- 모든 인간 플레이어가 끝에 도달, 인간 캠프 + 5HP -"
+    }
   },
   "- 每一位僵尸玩家到达终点，人类阵营-15HP -": {
     "Translation": "- Each zombie player reaching the finish line deducts -15HP from the human side -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 每一位僵尸玩家到达终点，人类阵营-15HP -",
+      "TW": "- 每一位殭屍玩家到達終點，人類陣營-15HP -",
+      "US": "- Each zombie player reaching the finish line deducts -15HP from the human side -",
+      "JP": "- 各ゾンビプレイヤーが終点に到達し、ヒューマンキャンプ15HP -",
+      "KR": "- 모든 좀비 플레이어가 끝에 도달, 인류 캠프-15HP -"
+    }
   },
   "- 小游戏结束，血量修正中 -": {
     "Translation": "- Mini-game finished, adjusting health -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 小游戏结束，血量修正中 -",
+      "TW": "- 小遊戲結束，血量修正中 -",
+      "US": "- Mini-game finished, adjusting health -",
+      "JP": "小さなゲームが終わり、血液量が修正されます。",
+      "KR": "- 작은 게임이 끝나고, 혈액 수치 수정 -"
+    }
   },
   "- 即将返回小屋 -": {
     "Translation": "- Returning to the cabin soon -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 即将返回小屋 -",
+      "TW": "- 即將返回小屋 -",
+      "US": "- Returning to the cabin soon -",
+      "JP": "家に戻るのが近い・・・。",
+      "KR": "집으로 돌아가기 곧 -"
+    }
   },
   "- 七色花 -": {
     "Translation": "- Seven-colored flower -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 七色花 -",
+      "TW": "- 七色花 -",
+      "US": "- Seven-colored flower -",
+      "JP": "七色の花 -",
+      "KR": ""
+    }
   },
   "- 与四周颜色不同的板子会碎裂 -": {
     "Translation": "- Boards with different colors from the surroundings will break -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 与四周颜色不同的板子会碎裂 -",
+      "TW": "- 與四周顏色不同的板子會碎裂 -",
+      "US": "- Boards with different colors from the surroundings will break -",
+      "JP": "- 四輪色の異なる板が壊れる -",
+      "KR": ""
+    }
   },
   "- 僵尸阵营全军覆没 -": {
     "Translation": "- Zombie side has been completely wiped out -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 僵尸阵营全军覆没 -",
+      "TW": "- 殭屍陣營全軍覆沒 -",
+      "US": "- Zombie side has been completely wiped out -",
+      "JP": "ゾンビキャンプ全体が崩壊した。",
+      "KR": "- 좀비 캠프 전체 군대 붕괴 -"
+    }
   },
   "- 人类阵营+20HP -": {
     "Translation": "- Human side +20HP -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 人类阵营+20HP -",
+      "TW": "- 人類陣營+20HP -",
+      "US": "- Human side +20HP -",
+      "JP": "人類キャンプ+20HP",
+      "KR": "- 인류 캠프 + 20HP -"
+    }
   },
   "- 扔手雷 -": {
     "Translation": "- Throw grenades (Spam E to get nades) -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 扔手雷 -",
+      "TW": "- 扔手雷 -",
+      "US": "- Throw grenades (Spam E to get nades) -",
+      "JP": "弾丸を投げる・・・",
+      "KR": "- 던지기 기어 -"
+    }
   },
   "- 在时限内，用手雷命中移动方块，并达到规定次数 -": {
     "Translation": "- Hit the moving blocks with grenades within the time limit, and reach the required number -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 在时限内，用手雷命中移动方块，并达到规定次数 -",
+      "TW": "- 在時限內，用手雷命中移動方塊，並達到規定次數 -",
+      "US": "- Hit the moving blocks with grenades within the time limit, and reach the required number -",
+      "JP": "時間の間に、手のひらで命を動かし、定められた数に達する。",
+      "KR": "- 시간 기간 내에, 핸드 라인으로 쿼터를 움직이고, 지정된 번호에 도달 -"
+    }
   },
   "- 雷杀失败 -": {
     "Translation": "- Grenade kill failed -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 雷杀失败 -",
+      "TW": "- 雷殺失敗 -",
+      "US": "- Grenade kill failed -",
+      "JP": "レイが失敗した・・・。",
+      "KR": "- 레이 살인 실패 -"
+    }
   },
   "- 人类阵营-20HP -": {
     "Translation": "- Human side -20HP -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 人类阵营-20HP -",
+      "TW": "- 人類陣營-20HP -",
+      "US": "- Human side -20HP -",
+      "JP": "人類キャンプ20HP",
+      "KR": "- 인류 캠프 20HP -"
+    }
   },
   "- 小游戏结束 -": {
     "Translation": "- Mini-game ended -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 小游戏结束 -",
+      "TW": "- 小遊戲結束 -",
+      "US": "- Mini-game ended -",
+      "JP": "小さなゲームが終わり・・・。",
+      "KR": "- 작은 게임 끝 -"
+    }
   },
   "- 5S后传送 -": {
     "Translation": "- Teleport in 5 seconds -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 5S后传送 -",
+      "TW": "- 5S後傳送 -",
+      "US": "- Teleport in 5 seconds -",
+      "JP": "5S後送信 -",
+      "KR": "- 5S 후 전송 -"
+    }
   },
   "- 10S后僵尸出笼 -": {
     "Translation": "- Zombies will emerge in 10 seconds -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 10S后僵尸出笼 -",
+      "TW": "- 10S後殭屍出籠 -",
+      "US": "- Zombies will emerge in 10 seconds -",
+      "JP": "10S後、ゾンビが檻から出てくる。",
+      "KR": "- 10S 후 좀비 밖으로 -"
+    }
   },
   "- 20 -": {
     "Translation": "- 20 -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 20 -",
+      "TW": "- 20 -",
+      "US": "- 20 -",
+      "JP": "- 20 -",
+      "KR": "- 20 -"
+    }
   },
   "- 30S后启用传送门 -": {
     "Translation": "- Portal will be activated in 30 seconds -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 30S后启用传送门 -",
+      "TW": "- 30S後啟用傳送門 -",
+      "US": "- Portal will be activated in 30 seconds -",
+      "JP": "30S後、送信ドアを有効にする。",
+      "KR": "- 30S 후 전송 문을 활성화 -"
+    }
   },
   "- 看谁滑的远 -": {
     "Translation": "- See who surf further -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 看谁滑的远 -",
+      "TW": "- 看誰滑的遠 -",
+      "US": "- See who surf further -",
+      "JP": "誰が遠くに滑るかを見る。",
+      "KR": "누가 멀리 떨어져 있는지 보라."
+    }
   },
   "- 人类胜利 -": {
     "Translation": "- Human win -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 人类胜利 -",
+      "TW": "- 人類勝利 -",
+      "US": "- Human win -",
+      "JP": "人間の勝利・・・",
+      "KR": "인류의 승리 -"
+    }
   },
   "- 平局 -": {
     "Translation": "- Round draw -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 平局 -",
+      "TW": "- 平局 -",
+      "US": "- Round draw -",
+      "JP": "平等 -",
+      "KR": "균형 -"
+    }
   },
   "- 人类+20HP -": {
     "Translation": "- Human +20HP -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 人类+20HP -",
+      "TW": "- 人類+20HP -",
+      "US": "- Human +20HP -",
+      "JP": "人間+20HP",
+      "KR": "- 인간 + 20HP -"
+    }
   },
   "- 地图制作：咸自矜持 & 金轮的YR -": {
     "Translation": "- Mapper：咸自矜持 & 金轮的YR -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 地图制作：咸自矜持 & 金轮的YR -",
+      "TW": "- 地圖製作：鹹自矜持 & 金輪的YR -",
+      "US": "- Map Making: Salt Self Holding & YR of Gold Wheel -",
+      "JP": "- 地図作成: 塩自 ⁇ 持 & 金輪のYR -",
+      "KR": "- 지도 제조: 샐러드 스테인레스 & 황금 롤의 YR -"
+    }
   },
   "- 猪猪炸弹 -": {
     "Translation": "- Piggy bomb -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 猪猪炸弹 -",
+      "TW": "- 豬豬炸彈 -",
+      "US": "- Piggy bomb -",
+      "JP": "豚の爆弾・・・",
+      "KR": "- 돼지 폭탄 -"
+    }
   },
   "- 躲避猪头 -": {
     "Translation": "= Dodge the pigs =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 躲避猪头 -",
+      "TW": "- 躲避豬頭 -",
+      "US": "= Dodge the pigs =",
+      "JP": "豚の頭から逃げる。",
+      "KR": "- 돼지 머리를 피하십시오 -"
+    }
   },
   "- 被炸五次判为失败 -": {
     "Translation": "- If you hit five times, you fail -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "- 被炸五次判为失败 -",
+      "TW": "- 被炸五次判為失敗 -",
+      "US": "- If you hit five times, you fail -",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "COMPLEX GATE OPENING IN 20 SECONDS": {
     "Translation": "COMPLEX GATE OPENING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开复杂门",
+      "TW": "20秒內開啟復雜門",
+      "US": "COMPLEX GATE OPENING IN 20 SECONDS",
+      "JP": "コンプレックスゲートが20秒でオープン",
+      "KR": "20초 만에 복잡한 문이 열립니다."
+    }
   },
   "COMPLEX GATE OPENING IN 5 SECONDS": {
     "Translation": "COMPLEX GATE OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内打开复杂门",
+      "TW": "5秒內開啟復雜門",
+      "US": "COMPLEX GATE OPENING IN 5 SECONDS",
+      "JP": "コンプレックスゲートが5秒でオープン",
+      "KR": "5초 만에 복잡한 문이 열립니다."
+    }
   },
   "SEWER OPENING IN 20 SECONDS": {
     "Translation": "SEWER OPENING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下水道将在 20 秒后开放！",
+      "TW": "下水道將在 20 秒後開放！",
+      "US": "Sewer access opens in 20 seconds!",
+      "JP": "20秒後に下水道への入口が開く！",
+      "KR": "20초 후 하수도 입구가 열립니다!"
+    }
   },
   "SEWER OPENING IN 5 SECONDS": {
     "Translation": "SEWER OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下水道将在 5 秒后开放！",
+      "TW": "下水道將在 5 秒後開放！",
+      "US": "Sewer access opens in 5 seconds!",
+      "JP": "5秒後に下水道への入口が開く！",
+      "KR": "5초 후 하수도 입구가 열립니다!"
+    }
   }
 }

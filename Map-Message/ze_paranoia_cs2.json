@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "This is my first map,thanks for playing": {
     "Translation": "This is my first map,thanks for playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图,谢谢你玩。",
+      "TW": "這是我的第一張地圖,謝謝你玩。",
+      "US": "This is my first map,thanks for playing",
+      "JP": "初めての地図です、遊んでくれてありがとう。",
+      "KR": "이게 내 첫 카드, 게임 감사합니다."
+    }
   },
   "30 seconds": {
     "Translation": "30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "20 seconds": {
     "Translation": "20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   " Get to the top ": {
     "Translation": " Get to the top ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达顶部",
+      "TW": "到達頂部",
+      "US": "Get to the top",
+      "JP": "トップへ行く",
+      "KR": "꼭대기에 올라가라"
+    }
   },
   "ZMtp enabled ": {
     "Translation": "ZMtp enabled ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZMtp 启用",
+      "TW": "ZMtp 啟用",
+      "US": "ZMtp enabled",
+      "JP": "ZMtp を有効にする",
+      "KR": "ZMtp 활성화"
+    }
   },
   "40 seconds": {
     "Translation": "40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   "25 sceonds": {
     "Translation": "25 sceonds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒钟",
+      "TW": "25秒鐘",
+      "US": "25 sceonds",
+      "JP": "25 シーズン",
+      "KR": "25 시리즈"
+    }
   },
   "25 seconds": {
     "Translation": "25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒",
+      "TW": "25秒",
+      "US": "25s",
+      "JP": "25秒",
+      "KR": "25초"
+    }
   },
   " Keep going down ": {
     "Translation": " Keep going down ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "继续下走",
+      "TW": "繼續下走",
+      "US": "Keep going down",
+      "JP": "続けて下り",
+      "KR": "계속 내려가라"
+    }
   }
 }

@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by prof_yaffle": {
     "Translation": "Map by prof_yaffle",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：prof_yaffle",
+      "TW": "地圖作者：prof_yaffle",
+      "US": "Map by prof_yaffle",
+      "JP": "マップ制作：prof_yaffle",
+      "KR": "맵 제작: prof_yaffle"
+    }
   },
   "Map Modified by LeGrem": {
     "Translation": "Map Modified by LeGrem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 LeGrem 修改",
+      "TW": "地圖 由 LeGrem 修改",
+      "US": "Map Modified by LeGrem",
+      "JP": "地図 変更 によって LeGrem",
+      "KR": "지도 LeGrem에 의해 수정"
+    }
   },
   "Left Elevator Leaving in 15s": {
     "Translation": "Left Elevator Leaving in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左电梯在15年后离开",
+      "TW": "左電梯在15年後離開",
+      "US": "Left Elevator Leaving in 15s",
+      "JP": "左のエレベーターが15年後に出る。",
+      "KR": "왼쪽 엘리베이터가 15 세에 떠나"
+    }
   },
   "Train departs in 90 seconds": {
     "Translation": "Train departs in 90 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在90秒内出发",
+      "TW": "火車在90秒內出發",
+      "US": "Train departs in 90 seconds",
+      "JP": "電車は90秒で出発。",
+      "KR": "기차는 90초 만에 출발한다."
+    }
   },
   "Train departs in 60 seconds": {
     "Translation": "Train departs in 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在60秒内出发",
+      "TW": "火車在60秒內出發",
+      "US": "Train departs in 60 seconds",
+      "JP": "電車は60秒で出発。",
+      "KR": "기차는 60초 만에 출발한다."
+    }
   },
   "Train departs in 30 seconds": {
     "Translation": "Train departs in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在30秒内出发",
+      "TW": "火車在30秒內出發",
+      "US": "Train departs in 30 seconds",
+      "JP": "電車は30秒で出発。",
+      "KR": "열차는 30초 만에 출발한다."
+    }
   },
   "Train departs in 15 seconds": {
     "Translation": "Train departs in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在15秒内出发",
+      "TW": "火車在15秒內出發",
+      "US": "Train departs in 15 seconds",
+      "JP": "電車は15秒で出発。",
+      "KR": "열차는 15초 만에 출발한다."
+    }
   },
   "Train depart": {
     "Translation": "Train depart",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车出发",
+      "TW": "火車出發",
+      "US": "Train depart",
+      "JP": "列車出発",
+      "KR": "기차 출발"
+    }
   }
 }
