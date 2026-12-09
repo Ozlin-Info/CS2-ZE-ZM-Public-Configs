@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Teleport activates in 20 seconds": {
     "Translation": "Teleport activates in 20 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Resist for 60 seconds": {
     "Translation": "Resist for 60 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Resist 60 seconds ": {
     "Translation": " Resist 60 seconds ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Zombies are coming!": {
     "Translation": "Zombies are coming!",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

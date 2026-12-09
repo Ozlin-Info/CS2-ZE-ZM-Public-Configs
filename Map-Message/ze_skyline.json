@@ -2,18 +2,18 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Map ported and fix by Stella": {
     "Translation": "Map ported and fix by Stella",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Original map by Nexon CSO": {
     "Translation": "Original map by Nexon CSO",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

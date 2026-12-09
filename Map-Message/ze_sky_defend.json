@@ -2,38 +2,38 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "ze_sky_defend": {
     "Translation": "ze_sky_defend",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Map by Smurf": {
     "Translation": "Map by Smurf",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "rot zakroj": {
     "Translation": "rot zakroj",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "DEFEND 30 SECONDS": {
     "Translation": "DEFEND 30 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "BACK BACK BACK": {
     "Translation": "BACK BACK BACK",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "ZM TELEPORT 10 SEC": {
     "Translation": "ZM TELEPORT 10 SEC",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "感谢游玩该地图,该张地图拥有超过20个神器": {
     "Translation": "Thanks for playing this map, this map has more than 20 items",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "每个神器都有不同的效果": {
     "Translation": "每个神器都有不同的效果",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "但目前还只是测试版本": {
     "Translation": "但目前还只是测试版本",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "如果你发现了BUG,可联系我修复!": {
     "Translation": "如果你发现了BUG,可联系我修复!",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

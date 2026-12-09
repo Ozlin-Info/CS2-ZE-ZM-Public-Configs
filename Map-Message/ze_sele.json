@@ -2,23 +2,23 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "ze_sele": {
     "Translation": "ze_sele",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Special thanks to Koen": {
     "Translation": "Special thanks to Koen",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Map by Maqu": {
     "Translation": "Map by Maqu",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
