@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "BGMvoodoo+kingdom+ (kirara+magic+remix)": {
     "Translation": "BGMvoodoo+kingdom+ (kirara+magic+remix)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "BGMvoodoo+kingdom+ (kirara+magic+remix)",
+      "JP": "BGMvoodoo + キングドーム + (キララ + マジック + リミックス)",
+      "KR": "BGMvoodoo + kingdom + (키라라 + 마법 + 리믹스)"
+    }
   }
 }

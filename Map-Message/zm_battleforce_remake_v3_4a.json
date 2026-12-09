@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "CS2 Port by Johnny Rottyon": {
     "Translation": "CS2 Port by Johnny Rottyon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：Johnny Rottyon",
+      "TW": "CS2 移植：Johnny Rottyon",
+      "US": "CS2 port by Johnny Rottyon",
+      "JP": "CS2移植：Johnny Rottyon",
+      "KR": "CS2 포팅: Johnny Rottyon"
+    }
   },
   "CSGO Port by Truyn": {
     "Translation": "CSGO Port by Truyn",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CSGO 港口 由 Truyn",
+      "TW": "CSGO 港口 由 Truyn",
+      "US": "CSGO Port by Truyn",
+      "JP": "CSGO ポート by Truyn",
+      "KR": "CSGO 포트 by Truyn"
+    }
   },
   "Thx original author": {
     "Translation": "Thx original author",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "X 原创作者",
+      "TW": "X 原創作者",
+      "US": "Thx original author",
+      "JP": "Thx オリジナル作家",
+      "KR": "Thx 원본 작가"
+    }
   }
 }

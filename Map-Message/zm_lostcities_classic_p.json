@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map:Zm_Lostcities  Mapper:Jayson": {
     "Translation": "Map:Zm_Lostcities  Mapper:Jayson",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图:Zm_Lostcities 地图:Jayson",
+      "TW": "地圖:Zm_Lostcities 地圖:Jayson",
+      "US": "Map:Zm_Lostcities  Mapper:Jayson",
+      "JP": "地図:Zm_Lostcities 地図:Jayson",
+      "KR": "지도:Zm_Lostcities 지도:Jayson"
+    }
   },
   "Map Change:Kirisame": {
     "Translation": "Map Change:Kirisame",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图变更:Kirisame",
+      "TW": "地圖變更:Kirisame",
+      "US": "Map Change:Kirisame",
+      "JP": "地図変更:Kirisame",
+      "KR": "지도 변경:Kirisame"
+    }
   },
   "Special Thanks:UUZ": {
     "Translation": "Special Thanks:UUZ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢:UUZ",
+      "TW": "特別感謝:UUZ",
+      "US": "Special Thanks:UUZ",
+      "JP": "特別感謝:UUZ",
+      "KR": "특별 감사 :UUZ"
+    }
   },
   "Map Test:Hatedtong and Otaku": {
     "Translation": "Map Test:Hatedtong and Otaku",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图测试:Hatedtong和Otaku",
+      "TW": "地圖測試:Hatedtong和Otaku",
+      "US": "Map Test:Hatedtong and Otaku",
+      "JP": "地図テスト:HatedtongとOtaku",
+      "KR": "지도 테스트:Hatedtong 및 Otaku"
+    }
   }
 }

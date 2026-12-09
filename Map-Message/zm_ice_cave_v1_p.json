@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Created By Misaka19090": {
     "Translation": "Map Created By Misaka19090",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Misaka19090",
+      "TW": "地圖作者：Misaka19090",
+      "US": "Map by Misaka19090",
+      "JP": "マップ制作：Misaka19090",
+      "KR": "맵 제작: Misaka19090"
+    }
   }
 }

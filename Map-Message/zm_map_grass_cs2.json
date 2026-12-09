@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY STK ": {
     "Translation": " MAP BY STK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：STK",
+      "TW": "地圖作者：STK",
+      "US": "Map by STK",
+      "JP": "マップ制作：STK",
+      "KR": "맵 제작: STK"
+    }
   }
 }

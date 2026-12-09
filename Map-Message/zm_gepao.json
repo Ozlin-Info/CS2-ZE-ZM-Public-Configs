@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "地图: 葛炮奇思妙想": {
     "Translation": "地图: 葛炮奇思妙想",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图: 葛炮奇思妙想",
+      "TW": "地圖: 葛炮奇思妙想",
+      "US": "Map: Guns of Wonder",
+      "JP": "地図: ゴンゴン奇妙想",
+      "KR": "지도 :  ⁇   ⁇   ⁇   ⁇   ⁇   ⁇   ⁇   ⁇   ⁇   ⁇"
+    }
   },
   "版本: Alpha 1.7": {
     "Translation": "版本: Alpha 1.7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本: Alpha 1.7",
+      "TW": "版本: Alpha 1.7",
+      "US": "Version: Alpha 1.7",
+      "JP": "バージョン: Alpha 1.7",
+      "KR": "버전: 알파 1.7"
+    }
   },
   "作者: CD意识.": {
     "Translation": "作者: CD意识.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：CD意识.",
+      "TW": "地圖作者：CD意識.",
+      "US": "Map by CD意识.",
+      "JP": "マップ制作：CD意识.",
+      "KR": "맵 제작: CD意识."
+    }
   },
   "'Lua脚本加载成功,版本1.7'": {
     "Translation": "'Lua脚本加载成功,版本1.7'",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "'Lua脚本加载成功,版本1.7'",
+      "TW": "'Lua指令碼載入成功,版本1.7'",
+      "US": "'Lua script upload successfully, version 1.7'",
+      "JP": "「Lua 脚本の充電成功、バージョン 1.7」",
+      "KR": "'Lua 스크립트 업로드 성공, 버전 1.7'"
+    }
   },
   "地图为ZED社区ZM创作设计": {
     "Translation": "地图为ZED社区ZM创作设计",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图为ZED社区ZM创作设计",
+      "TW": "地圖為ZED社群ZM創作設計",
+      "US": "Map Design for ZED Community ZM Creation",
+      "JP": "地図 ZED コミュニティ ZM の創造のためのデザイン",
+      "KR": "지도 ZED 커뮤니티 ZM에 대한 창조 디자인"
+    }
   },
   "感谢ZED社区反馈与支持": {
     "Translation": "感谢ZED社区反馈与支持",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢ZED社区反馈与支持",
+      "TW": "感謝ZED社群反饋與支援",
+      "US": "Thanks for the feedback and support of the ZED community.",
+      "JP": "ZEDコミュニティのフィードバックとサポートに感謝",
+      "KR": "ZED 커뮤니티 리뷰 및 지원 감사합니다."
+    }
   },
   "感谢HatedTong,BotCirno等玩家的测试反馈.谢谢你们!": {
     "Translation": "感谢HatedTong,BotCirno等玩家的测试反馈.谢谢你们!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢HatedTong,BotCirno等玩家的测试反馈.谢谢你们!",
+      "TW": "感謝HatedTong,BotCirno等玩家的測試反饋.謝謝你們!",
+      "US": "Thanks for the test feedback from HatedTong, BotCirno and others.",
+      "JP": "HatedTong、BotCirnoなどのプレイヤーからのテストフィードバックに感謝します!ありがとうございます!",
+      "KR": "HatedTong, BotCirno 등 플레이어의 테스트 리뷰 감사합니다."
+    }
   }
 }

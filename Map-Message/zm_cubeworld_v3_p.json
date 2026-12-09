@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " zm_cubeworld_v3 by timmycakes ": {
     "Translation": " zm_cubeworld_v3 by timmycakes ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "zm_cubeworld_v3 由 timmycakes",
+      "TW": "zm_cubeworld_v3 由 timmycakes",
+      "US": "zm_cubeworld_v3 by timmycakes",
+      "JP": "zm_cubeworld_v3 によって timmycakes",
+      "KR": "zm_cubeworld_v3 에 의해 timmycakes"
+    }
   },
   " ported by Chatgris ": {
     "Translation": " ported by Chatgris ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：Chatgris",
+      "TW": "移植者：Chatgris",
+      "US": "Port by Chatgris",
+      "JP": "移植：Chatgris",
+      "KR": "포팅: Chatgris"
+    }
   }
 }

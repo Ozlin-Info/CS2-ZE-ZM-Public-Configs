@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Kryofrip. Disfruten esta hecho con amor. Steam : ferchaxd": {
     "Translation": "Map by Kryofrip. Disfruten esta hecho con amor. Steam : ferchaxd",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Kryofrip. Disfruten esta hecho con amor. Steam : ferchaxd",
+      "TW": "地圖作者：Kryofrip. Disfruten esta hecho con amor. Steam : ferchaxd",
+      "US": "Map by Kryofrip. Disfruten esta hecho con amor. Steam : ferchaxd",
+      "JP": "マップ制作：Kryofrip. Disfruten esta hecho con amor. Steam : ferchaxd",
+      "KR": "맵 제작: Kryofrip. Disfruten esta hecho con amor. Steam : ferchaxd"
+    }
   }
 }
