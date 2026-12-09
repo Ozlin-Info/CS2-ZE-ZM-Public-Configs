@@ -1,299 +1,756 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by ub admuns & friends": {
     "Translation": "Map by ub admuns & friends, EN Translation: Allenw @ Ozlin server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ub admuns & friends",
+      "TW": "地圖作者：ub admuns & friends",
+      "US": "Map by ub admuns & friends, EN Translation: Allenw @ Ozlin server",
+      "JP": "マップ制作：ub admuns & friends",
+      "KR": "맵 제작: ub admuns & friends"
+    }
   },
   "第零章 向乐欲之所瓯博讷修道院出发!(热身回合)": {
     "Translation": "Chapter Zero: Departing for the Abbey of Pleasure in Orbonne! (Warm-up Round)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第零章 向乐欲之所瓯博讷修道院出发!(热身回合)",
+      "TW": "第零章 向樂欲之所甌博訥修道院出發!(熱身回合)",
+      "US": "Chapter Zero: Departing for the Abbey of Pleasure in Orbonne! (Warm-up Round)",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Special thanks zoya": {
     "Translation": "Special thanks to Zoya",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Zoya",
+      "TW": "特別感謝Zoya",
+      "US": "Special thanks to Zoya",
+      "JP": "特別のおかげZoya",
+      "KR": "특별한 감사 ZOY"
+    }
   },
   "第一章 初探乐欲之所瓯博讷修道院!": {
     "Translation": "Chapter One: Initial Exploration of the Abbey of Pleasure in Orbonne!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一章 初探乐欲之所瓯博讷修道院!",
+      "TW": "第一章 初探樂欲之所甌博訥修道院!",
+      "US": "Chapter One: Initial Exploration of the Abbey of Pleasure in Orbonne!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "通往山谷外的道路30s后开放": {
     "Translation": "The road to the valley will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往山谷外的道路30s后开放",
+      "TW": "通往山谷外的道路30s後開放",
+      "US": "The road to the valley will open in 30 seconds.",
+      "JP": "谷外への道は30s後に開く",
+      "KR": "계곡 밖으로 가는 도로는 30s 후에 열립니다."
+    }
   },
   "这是!?看来没错了...这里就是传说中的乐欲之所瓯博讷修道院了": {
     "Translation": "Is this!? It seems correct... This is the legendary Abbey of Pleasure in Orbonne.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是!?看来没错了...这里就是传说中的乐欲之所瓯博讷修道院了",
+      "TW": "這是!?看來沒錯了...這裡就是傳說中的樂欲之所甌博訥修道院了",
+      "US": "Is this!? It seems correct... This is the legendary Abbey of Pleasure in Orbonne.",
+      "JP": "見た目は正しい...ここは伝説の喜びの ⁇  ⁇ 修道院です。",
+      "KR": "이것은 옳은 것처럼 보인다...이것이 전설적인 기쁨의  ⁇  ⁇  ⁇  수도원이다."
+    }
   },
   "可恶!通往桥面的路被神秘力量封锁了,需要15s破解": {
     "Translation": "Damn! The road to the bridge is blocked by a mysterious force, it will take 15 seconds to unlock.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可恶!通往桥面的路被神秘力量封锁了,需要15s破解",
+      "TW": "可惡!通往橋面的路被神秘力量封鎖了,需要15s破解",
+      "US": "Damn! The road to the bridge is blocked by a mysterious force, it will take 15 seconds to unlock.",
+      "JP": "橋への道は、神秘的な力によって封鎖され、15秒の解体が必要です。",
+      "KR": "다리로 가는 길은 신비한 힘에 의해 차단되었으며 15s가 필요합니다."
+    }
   },
   "进入瓯博讷修道院的入口将于20s后开放": {
     "Translation": "The entrance to the Abbey of Orbonne will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入瓯博讷修道院的入口将于20s后开放",
+      "TW": "進入甌博訥修道院的入口將於20s後開放",
+      "US": "The entrance to the Abbey of Orbonne will open in 20 seconds.",
+      "JP": "シンボルト修道院への入り口は20s後に開きます。",
+      "KR": "⁇ 보텐 수도원 입구는 20s 후에 열릴 것입니다."
+    }
   },
   "这建筑不像是自然生成在这与世隔绝的密林深处,看来已经荒废许久了,四周一片寂寥静默让人不寒而栗...": {
     "Translation": "This building doesn't seem to be naturally formed in this secluded forest; it appears to have been abandoned for a long time. The surrounding silence is chilling...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这建筑不像是自然生成在这与世隔绝的密林深处,看来已经荒废许久了,四周一片寂寥静默让人不寒而栗...",
+      "TW": "這建築不像是自然生成在這與世隔絕的密林深處,看來已經荒廢許久了,四周一片寂寥靜默讓人不寒而慄...",
+      "US": "This building doesn't seem to be naturally formed in this secluded forest; it appears to have been abandoned for a long time. The surrounding silence is chilling...",
+      "JP": "この建物は、自然に生まれたこの世界と隔離された森の深さでは、長い間荒廃してきたように見える、四周一の静けさが、人々を冷やして揺さぶるようなものではありません。",
+      "KR": "이 건물은 자연이 이 세상과 분리된 숲의 깊은 곳에서 생성된 것과 같지 않으며, 오랫동안 썩어 버렸던 것처럼 보이고, 묵묵의 한 조각이 사람을 냉각하지 않고 흔들리는 것처럼 보인다."
+    }
   },
   "两侧的道路被未知的能量封锁了,看来有一股神秘的力量在干涉我们,貌似只能去一探究竟了...": {
     "Translation": "The roads on both sides are blocked by unknown energy. It seems a mysterious force is interfering with us; we have no choice but to investigate...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "两侧的道路被未知的能量封锁了,看来有一股神秘的力量在干涉我们,貌似只能去一探究竟了...",
+      "TW": "兩側的道路被未知的能量封鎖了,看來有一股神秘的力量在干涉我們,貌似只能去一探究竟了...",
+      "US": "The roads on both sides are blocked by unknown energy. It seems a mysterious force is interfering with us; we have no choice but to investigate...",
+      "JP": "両側の道は未知のエネルギーによって封鎖されており、神秘的な力が私たちに干渉しているように見える。",
+      "KR": "두 측면의 도로는 알려지지 않은 에너지에 의해 차단되었고, 우리를 개입하는 신비한 힘이 있는 것처럼 보이고, 그것이 무엇인지 탐구할 수 있는 것처럼 보인다."
+    }
   },
   "我们需要15s时间来架设传送阵": {
     "Translation": "We need 15 seconds to set up the teleportation array.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要15s时间来架设传送阵",
+      "TW": "我們需要15s時間來架設傳送陣",
+      "US": "We need 15 seconds to set up the teleportation array.",
+      "JP": "送信を構築するのに15時間かかります。",
+      "KR": "우리는 전송 라인을 구축하기 위해 15s 시간이 필요합니다."
+    }
   },
   "机工士-我是姆斯塔迪奥，想继续前进，要先过我这关！": {
     "Translation": "Mechanic: I am Mustadio. If you want to proceed, you must get past me first!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-我是姆斯塔迪奥，想继续前进，要先过我这关！",
+      "TW": "機工士-我是姆斯塔迪奧，想繼續前進，要先過我這關！",
+      "US": "Mechanic: I am Mustadio. If you want to proceed, you must get past me first!",
+      "JP": "機械工事 - 私はムスタディオで、前進したい、先に私にこれを結びつけてください!",
+      "KR": "기계공사 - 나는 몬스타디오이고, 앞으로 나아가고 싶어, 먼저 나에게 이 링크를 가져 가라!"
+    }
   },
   "机工士-能量爆发充能中": {
     "Translation": "Mechanic: Energy burst charging.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-能量爆发充能中",
+      "TW": "機工士-能量爆發充能中",
+      "US": "Mechanic: Energy burst charging.",
+      "JP": "エンジニア - エネルギー爆発",
+      "KR": "기계사 - 에너지 폭발 충분한 에너지"
+    }
   },
   "机工士-躲得了吗？": {
     "Translation": "Mechanic: Can you dodge this?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-躲得了吗？",
+      "TW": "機工士-躲得了嗎？",
+      "US": "Mechanic: Can you dodge this?",
+      "JP": "機械工 - 隠れていますか?",
+      "KR": "기계사 - 숨겨져 있습니까?"
+    }
   },
   "机工士-这点小问题我分分钟就能修好!": {
     "Translation": "Mechanic: I can fix this little problem in no time!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-这点小问题我分分钟就能修好!",
+      "TW": "機工士-這點小問題我分分鐘就能修好!",
+      "US": "Mechanic: I can fix this little problem in no time!",
+      "JP": "",
+      "KR": "기계사 - 이 작은 문제를 몇 분 안에 고칠 수 있습니다!"
+    }
   },
   "机工士-瞄准！": {
     "Translation": "Mechanic: Aim!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-瞄准！",
+      "TW": "機工士-瞄準！",
+      "US": "Mechanic: Aim!",
+      "JP": "機械工事 - ターゲット!",
+      "KR": "엔지니어 - 목표를 달성!"
+    }
   },
   "机工士-有两下子啊……但是你能抵挡住这个吗？！": {
     "Translation": "Mechanic: Impressive, huh... But can you withstand this?!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-有两下子啊……但是你能抵挡住这个吗？！",
+      "TW": "機工士-有兩下子啊……但是你能抵擋住這個嗎？！",
+      "US": "Mechanic: Impressive, huh... But can you withstand this?!",
+      "JP": "機械工士 - 二つある...しかし、あなたはそれに抵抗できるだろうか?",
+      "KR": "기계사 - 두 가지가 있습니다...그러나 당신은 그것을 저항 할 수 있습니까?!"
+    }
   },
   "(不好！我们的弱点已被看穿，避免跟他对视，以防被找到弱点击破！)": {
     "Translation": "(Oh no! Our weakness has been exposed, avoid making eye contact to prevent being found out!)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(不好！我们的弱点已被看穿，避免跟他对视，以防被找到弱点击破！)",
+      "TW": "(不好！我們的弱點已被看穿，避免跟他對視，以防被找到弱點選破！)",
+      "US": "(Oh no! Our weakness has been exposed, avoid making eye contact to prevent being found out!)",
+      "JP": "(いや!私たちの弱点は見通し、彼と対面するのを避け、弱点が見つかるのを防ぐ!)",
+      "KR": "우리의 약점은 뚫고 있었고, 약점이 찢어지지 않도록 그를 대적하는 것을 피하십시오!"
+    }
   },
   "机工士-最终圣约！": {
     "Translation": "Mechanic: Final Covenant!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-最终圣约！",
+      "TW": "機工士-最終聖約！",
+      "US": "Mechanic: Final Covenant!",
+      "JP": "機械工士 - 最後の聖約!",
+      "KR": "기계사 - 마지막으로 성약!"
+    }
   },
   "机工士-电能激荡充能中": {
     "Translation": "Mechanic: Electrical energy surging during charging.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-电能激荡充能中",
+      "TW": "機工士-電能激盪充能中",
+      "US": "Mechanic: Electrical energy surging during charging.",
+      "JP": "機械工士 - 電力が充電",
+      "KR": "기계사 - 전기 에너지가 충분히 충분합니다."
+    }
   },
   "机工士-维护:协同指令": {
     "Translation": "Mechanic: Maintenance: Coordinated command.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-维护:协同指令",
+      "TW": "機工士-維護:協同指令",
+      "US": "Mechanic: Maintenance: Coordinated command.",
+      "JP": "機械工事 - 維持:協力指示",
+      "KR": "기계사 - 유지 보수 : 협력 지침"
+    }
   },
   "机工士-制导飞弹已发射": {
     "Translation": "Mechanic: Guided missile has been launched.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-制导飞弹已发射",
+      "TW": "機工士-制導飛彈已發射",
+      "US": "Mechanic: Guided missile has been launched.",
+      "JP": "機械工士・コントロールミサイルが発射",
+      "KR": "기계사 - 제어 미사일 발사되었습니다."
+    }
   },
   "机工士-维护:连续指令": {
     "Translation": "Mechanic: Maintenance: Continuous command.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-维护:连续指令",
+      "TW": "機工士-維護:連續指令",
+      "US": "Mechanic: Maintenance: Continuous command.",
+      "JP": "機械工事 - メンテナンス:継続指示",
+      "KR": "기계사 - 유지 보수 : 지속적인 지시"
+    }
   },
   "机工士-左右双舷扫射充能中...": {
     "Translation": "Mechanic: Port and starboard broadside attack charging...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-左右双舷扫射充能中...",
+      "TW": "機工士-左右雙舷掃射充能中...",
+      "US": "Mechanic: Port and starboard broadside attack charging...",
+      "JP": "機械工士 - 右の二輪スライド充電力...",
+      "KR": "기계공사 - 오른쪽 쌍둥이 촬영 충전력 ..."
+    }
   },
   "机工士-电能聚焦充能中": {
     "Translation": "Mechanic: Electrical energy focusing during charging.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-电能聚焦充能中",
+      "TW": "機工士-電能聚焦充能中",
+      "US": "Mechanic: Electrical energy focusing during charging.",
+      "JP": "機械工士 - 電力集中力充電",
+      "KR": "엔지니어 - 전기 에너지가 충분한 에너지에 집중"
+    }
   },
   "机工士-右左双舷扫射充能中...": {
     "Translation": "Mechanic: Right and left broadside attack charging...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-右左双舷扫射充能中...",
+      "TW": "機工士-右左雙舷掃射充能中...",
+      "US": "Mechanic: Right and left broadside attack charging...",
+      "JP": "機械工士 - 右 左 二輪 射撃充電力 ...",
+      "KR": "기계사 - 오른쪽 왼쪽 쌍둥이 스파이더 충전력 ..."
+    }
   },
   "机工士-永远的旅行…终于…结束了…谢谢你…黄道勇士…": {
     "Translation": "Mechanic: The eternal journey... finally... it's over... Thank you... Zodiac Warrior...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机工士-永远的旅行…终于…结束了…谢谢你…黄道勇士…",
+      "TW": "機工士-永遠的旅行…終於…結束了…謝謝你…黃道勇士…",
+      "US": "Mechanic: The eternal journey... finally... it's over... Thank you... Zodiac Warrior...",
+      "JP": "機械工士 - 永遠の旅...ついに...終わった...ありがとう...黄道戦士...",
+      "KR": "기계사 - 영원한 여행... 마침내... 끝났다... 감사합니다... 황도 전사..."
+    }
   },
   "干得好，我们已击败机工士-姆斯塔迪奥，接下来继续前进吧！": {
     "Translation": "Well done, we have defeated Mechanic Mustadio, let's continue forward!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "干得好，我们已击败机工士-姆斯塔迪奥，接下来继续前进吧！",
+      "TW": "幹得好，我們已擊敗機工士-姆斯塔迪奧，接下來繼續前進吧！",
+      "US": "Well done, we have defeated Mechanic Mustadio, let's continue forward!",
+      "JP": "うまくやった、我々は機械工士・ムスタディオを打ち負かし、その後進んでいこう!",
+      "KR": "잘 해, 우리는 기계공사 - 몬스타디오를 이겼고, 앞으로 나아가자!"
+    }
   },
   "深入瓯博讷修道院的入口将于20s后开放": {
     "Translation": "The entrance to the Abbey of Orbonne will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "深入瓯博讷修道院的入口将于20s后开放",
+      "TW": "深入甌博訥修道院的入口將於20s後開放",
+      "US": "The entrance to the Abbey of Orbonne will open in 20 seconds.",
+      "JP": "深くの ⁇ 博 ⁇ 修道院の入り口は20s後に開きます。",
+      "KR": "깊은  ⁇ 보텐 수도원의 입구는 20s 후에 열릴 것입니다."
+    }
   },
   "历尽沧桑的腐朽建筑上依稀能辨出试炼之间几字...看来这或许是迷宫深处的出口?不过箭在弦上亦无退路了...": {
     "Translation": "On the decayed building, faint traces of the trials can be seen... Could this be the exit deep within the labyrinth? But with the arrow drawn, there's no turning back...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "历尽沧桑的腐朽建筑上依稀能辨出试炼之间几字...看来这或许是迷宫深处的出口?不过箭在弦上亦无退路了...",
+      "TW": "歷盡滄桑的腐朽建築上依稀能辨出試煉之間幾字...看來這或許是迷宮深處的出口?不過箭在弦上亦無退路了...",
+      "US": "On the decayed building, faint traces of the trials can be seen... Could this be the exit deep within the labyrinth? But with the arrow drawn, there's no turning back...",
+      "JP": "長い昔の腐敗した建物では、試練の間のいくつかの言葉をよく分けることができず・・・おそらくこれは迷宮の深い出口なのか?しかし、矢は線上にも退路がない...",
+      "KR": "오랜 세월 동안 썩은 건물에서 시험 사이의 몇 단어를 알 수 있는 것은 거의 없지만...이것은 아마도 미로 깊은 곳의 출구일지도 모른다."
+    }
   },
   "我们需要20s破解此处的守护魔法,坚持住!": {
     "Translation": "We need 20 seconds to break the protective magic here, hold on!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要20s破解此处的守护魔法,坚持住!",
+      "TW": "我們需要20s破解此處的守護魔法,堅持住!",
+      "US": "We need 20 seconds to break the protective magic here, hold on!",
+      "JP": "20sはここで守護魔法を破る必要があり、続けてください!",
+      "KR": "우리는 20s 여기에서 경비 마법을 파괴해야하고, 계속!"
+    }
   },
   "女妖-桀桀...让我夺走你的灵魂...": {
     "Translation": "Witch: Hehehe... Let me take your soul...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "女妖-桀桀...让我夺走你的灵魂...",
+      "TW": "女妖-桀桀...讓我奪走你的靈魂...",
+      "US": "Witch: Hehehe... Let me take your soul...",
+      "JP": "悪魔女...君の魂を奪い取ってくれ...",
+      "KR": "악마 -  ⁇ ...내가 당신의 영혼을 빼앗아 가게 하소서."
+    }
   },
   "拦路的女妖被我们击退了 继续前进!": {
     "Translation": "The blocking witch has been repelled by us, continue forward!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拦路的女妖被我们击退了 继续前进!",
+      "TW": "攔路的女妖被我們擊退了 繼續前進!",
+      "US": "The blocking witch has been repelled by us, continue forward!",
+      "JP": "道を止める悪魔が私たちに打ち落とされ、進んでいきます!",
+      "KR": "멈추는 악마가 우리를 쫓아내고 앞으로 나아갑니다!"
+    }
   },
   "一位玩家习得圣愈魔法": {
     "Translation": "A player has acquired Holy Healing Magic.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家习得圣愈魔法",
+      "TW": "一位玩家習得聖愈魔法",
+      "US": "A player has acquired Holy Healing Magic.",
+      "JP": "魔法を習得する選手。",
+      "KR": "한 선수가 마법을 습득한다."
+    }
   },
   "怨灵-aughhh!!!": {
     "Translation": "Wraith: Aaughhh!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "怨灵-aughhh!!!",
+      "TW": "怨靈-aughhh!!!",
+      "US": "Wraith: Aaughhh!!!",
+      "JP": "こんにちは!Aughhh!!!",
+      "KR": ""
+    }
   },
   "wtf!这是什么!!!": {
     "Translation": "Wtf! What is this!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "wtf!这是什么!!!",
+      "TW": "wtf!這是什麼!!!",
+      "US": "Wtf! What is this!!!",
+      "JP": "Wtf!これは何ですか!!!",
+      "KR": "WTF 이게 뭐야!!"
+    }
   },
   "什么!?竟然无法通过...难道要命丧于此?坚定守住就有办法!": {
     "Translation": "What!? We can't get through... Are we to perish here? If we hold firm, there must be a way!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "什么!?竟然无法通过...难道要命丧于此?坚定守住就有办法!",
+      "TW": "什麼!?竟然無法透過...難道要命喪於此?堅定守住就有辦法!",
+      "US": "What!? We can't get through... Are we to perish here? If we hold firm, there must be a way!",
+      "JP": "",
+      "KR": "이거 멈추지 않겠습니까? 굳이 지키는 방법이 있습니까?"
+    }
   },
   "真是命悬一线啊...不过到底发生了什么?": {
     "Translation": "It's a matter of life and death... But what exactly happened?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "真是命悬一线啊...不过到底发生了什么?",
+      "TW": "真是命懸一線啊...不過到底發生了什麼?",
+      "US": "It's a matter of life and death... But what exactly happened?",
+      "JP": "やっぱり一線が止まってるけど、何が起きているの?",
+      "KR": ""
+    }
   },
   "圣骑士-你被拉姆萨引导而来，但是你有足够的力量去继承他的意志吗？": {
     "Translation": "Holy Knight: You were guided here by Ramza, but do you have the strength to inherit his will?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣骑士-你被拉姆萨引导而来，但是你有足够的力量去继承他的意志吗？",
+      "TW": "聖騎士-你被拉姆薩引導而來，但是你有足夠的力量去繼承他的意志嗎？",
+      "US": "Holy Knight: You were guided here by Ramza, but do you have the strength to inherit his will?",
+      "JP": "聖騎士 - あなたはラムサによって導かれていますが、あなたは彼の意志を相続するのに十分な力を持っていますか?",
+      "KR": "성 아버지 - 라임사가 당신을 인도하지만, 당신은 그의 뜻을 상속 할 수있는 충분한 힘이 있습니까?"
+    }
   },
   "圣骑士-幻光波！": {
     "Translation": "Holy Knight: Illumination Wave!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣骑士-幻光波！",
+      "TW": "聖騎士-幻光波！",
+      "US": "Holy Knight: Illumination Wave!",
+      "JP": "聖騎士 - 幻波!",
+      "KR": "성 황제 - 환상 파도!"
+    }
   },
   "圣骑士-生无常，命无怜，葬身之徒皆迷暗！不动无明剑！": {
     "Translation": "Holy Knight: Life is impermanent, fate is merciless, all who perish are lost in darkness! Unmoving Sword of Ignorance!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣骑士-生无常，命无怜，葬身之徒皆迷暗！不动无明剑！",
+      "TW": "聖騎士-生無常，命無憐，葬身之徒皆迷暗！不動無明劍！",
+      "US": "Holy Knight: Life is impermanent, fate is merciless, all who perish are lost in darkness! Unmoving Sword of Ignorance!",
+      "JP": "聖騎士 - 無常生、命無憐れみ、埋葬者全員が迷惑! 動かない無明剣!",
+      "KR": "거룩한 기사 - 생명은 평범하지 않고, 생명은 무자비하며, 묻힌 사람들은 모두 어두워졌습니다!"
+    }
   },
   "圣骑士-上天之意铭刻于胸，空荡之魂杂念皆空！圣光爆裂破！": {
     "Translation": "Holy Knight: The will of heaven is inscribed on my chest, the empty soul is free of distractions! Holy Light Explosion!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣骑士-上天之意铭刻于胸，空荡之魂杂念皆空！圣光爆裂破！",
+      "TW": "聖騎士-上天之意銘刻於胸，空蕩之魂雜念皆空！聖光爆裂破！",
+      "US": "Holy Knight: The will of heaven is inscribed on my chest, the empty soul is free of distractions! Holy Light Explosion!",
+      "JP": "聖騎士 - 天の意志が胸に刻まれ、空の魂の思いが空っぽ! 聖光が爆発!",
+      "KR": "성 아버지 - 하늘의 뜻은 가슴에 기록되어 있고, 빈 영혼의 생각은 모두 텅 비어있다!"
+    }
   },
   "圣骑士-邪神乱清心，杂念生小人，唯有圣者净心化人！乱命割杀打！": {
     "Translation": "Holy Knight: The evil god disrupts the mind, distractions give rise to petty people; only the holy can purify the heart! Chaotic Death Slash!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣骑士-邪神乱清心，杂念生小人，唯有圣者净心化人！乱命割杀打！",
+      "TW": "聖騎士-邪神亂清心，雜念生小人，唯有聖者淨心化人！亂命割殺打！",
+      "US": "Holy Knight: The evil god disrupts the mind, distractions give rise to petty people; only the holy can purify the heart! Chaotic Death Slash!",
+      "JP": "聖騎士 - 邪神は心を混乱させ、混乱を生み出した小人、聖人だけが心をきれいにする! 混乱命を割り殺す!",
+      "KR": "거룩한 아버지 - 악한 신은 마음을 깨끗하게하고, 어리석은 사람은 작은 사람, 오직 거룩한 사람은 사람을 깨끗하게합니다!"
+    }
   },
   "圣骑士-死兆之星七影断联，命运之络死亡侵残。北斗骨碎打！": {
     "Translation": "Holy Knight: The Star of Death severed seven shadows, the web of fate is invaded by death. Big Dipper Bone Smash!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣骑士-死兆之星七影断联，命运之络死亡侵残。北斗骨碎打！",
+      "TW": "聖騎士-死兆之星七影斷聯，命運之絡死亡侵殘。北斗骨碎打！",
+      "US": "Holy Knight: The Star of Death severed seven shadows, the web of fate is invaded by death. Big Dipper Bone Smash!",
+      "JP": "聖騎士 - 死のしるしの星七影断結、運命の連鎖死侵。",
+      "KR": ""
+    }
   },
   "恶灵:桀桀": {
     "Translation": "Evil Spirit: Hehehe",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恶灵:桀桀",
+      "TW": "惡靈:桀桀",
+      "US": "Evil Spirit: Hehehe",
+      "JP": "悪霊: ⁇",
+      "KR": "악마 :  ⁇"
+    }
   },
   "圣骑士-空中力量翻涌，地上敌人震惊，狂雷闪电皆汇聚手中！无双惊电突！": {
     "Translation": "Holy Knight: Power surges in the air, enemies on the ground are stunned, wild lightning gathers in my hands! Unmatched Lightning Strike!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣骑士-空中力量翻涌，地上敌人震惊，狂雷闪电皆汇聚手中！无双惊电突！",
+      "TW": "聖騎士-空中力量翻湧，地上敵人震驚，狂雷閃電皆匯聚手中！無雙驚電突！",
+      "US": "Holy Knight: Power surges in the air, enemies on the ground are stunned, wild lightning gathers in my hands! Unmatched Lightning Strike!",
+      "JP": "聖騎士 - 空気の力が吹き飛ばし、地上の敵が震え、狂雷の輝きがみんな手の中に集まって! 衝撃的な電突なし!",
+      "KR": "성 아버지 - 공기의 힘이 흐르고, 지상의 적들이 충격을 받았고, 광산의 번개가 모두 손에 모였습니다!"
+    }
   },
   "已选择第?章!": {
     "Translation": "Chapter ? has been selected!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已选择第?章!",
+      "TW": "已選擇第?章!",
+      "US": "Chapter ? has been selected!",
+      "JP": "選ばれた?章!",
+      "KR": ""
+    }
   },
   "已选择第三章!": {
     "Translation": "Chapter Three has been selected!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已选择第三章!",
+      "TW": "已選擇第三章!",
+      "US": "Chapter Three has been selected!",
+      "JP": "",
+      "KR": "세 번째 장을 선택했습니다!"
+    }
   },
   "已选择第二章!": {
     "Translation": "Chapter Two has been selected!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已选择第二章!",
+      "TW": "已選擇第二章!",
+      "US": "Chapter Two has been selected!",
+      "JP": "",
+      "KR": "두 번째 장을 선택했습니다!"
+    }
   },
   "已选择第一章!": {
     "Translation": "Chapter One has been selected!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已选择第一章!",
+      "TW": "已選擇第一章!",
+      "US": "Chapter One has been selected!",
+      "JP": "",
+      "KR": "첫 번째 장을 선택했습니다!"
+    }
   },
   "已选择核爆!": {
     "Translation": "Nuclear Explosion has been selected!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已选择核爆!",
+      "TW": "已選擇核爆!",
+      "US": "Nuclear Explosion has been selected!",
+      "JP": "核爆弾を選んだ!",
+      "KR": "핵폭탄을 선택한 것!"
+    }
   },
   "一位玩家习得烈焰魔法": {
     "Translation": "A player has learned Fire Magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家习得烈焰魔法",
+      "TW": "一位玩家習得烈焰魔法",
+      "US": "A player has learned Fire Magic",
+      "JP": "プレイヤーが火の魔法を習う",
+      "KR": "플레이어가 불꽃 마법을 연습합니다."
+    }
   },
   "妖灵王-啦啦啦~人类来和我一起玩吧!": {
     "Translation": "Spirit King La La La~ Humans, come play with me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "妖灵王-啦啦啦~人类来和我一起玩吧!",
+      "TW": "妖靈王-啦啦啦~人類來和我一起玩吧!",
+      "US": "Spirit King La La La~ Humans, come play with me!",
+      "JP": "悪霊王 - ラララ - 人類は私と遊んでください!",
+      "KR": "괴물 왕 - 라 라 라 - 인류가 나와 함께 놀아라!"
+    }
   },
   "可恶!不要在混乱魔法中乱了阵脚!": {
     "Translation": "Damn! Don't lose your footing in the chaos magic!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可恶!不要在混乱魔法中乱了阵脚!",
+      "TW": "可惡!不要在混亂魔法中亂了陣腳!",
+      "US": "Damn! Don't lose your footing in the chaos magic!",
+      "JP": "魔法の混乱に足を混乱させないで!",
+      "KR": "마법의 혼란 속에서 발을 흔들지 마라!"
+    }
   },
   "捣乱的妖灵王已被击退,重整队形继续前进!": {
     "Translation": "The troublesome Spirit King has been repelled. Regroup and continue forward!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "捣乱的妖灵王已被击退,重整队形继续前进!",
+      "TW": "搗亂的妖靈王已被擊退,重整隊形繼續前進!",
+      "US": "The troublesome Spirit King has been repelled. Regroup and continue forward!",
+      "JP": "混乱した悪霊王は倒れ、再構築チームの形が進んでいきます!",
+      "KR": "혼란스러운 악마 왕은 격추되었고, 재구성 팀 형태는 앞으로 나아갑니다!"
+    }
   },
   "一位玩家习得寒霜魔法": {
     "Translation": "A player has learned frost magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家习得寒霜魔法",
+      "TW": "一位玩家習得寒霜魔法",
+      "US": "A player has learned frost magic",
+      "JP": "冷凍魔法を習得する選手。",
+      "KR": "한 선수가 마법을 습득합니다."
+    }
   },
   "一位玩家习得抹除魔法": {
     "Translation": "A player has learned erase magic",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家习得抹除魔法",
+      "TW": "一位玩家習得抹除魔法",
+      "US": "A player has learned erase magic",
+      "JP": "プレイヤーが魔法を消す",
+      "KR": "한 플레이어가 마법을 제거하는 데 익숙합니다."
+    }
   },
   "一位玩家习得狂暴魔法": {
     "Translation": "一位玩家习得狂暴魔法",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家习得狂暴魔法",
+      "TW": "一位玩家習得狂暴魔法",
+      "US": "A player practices the magic.",
+      "JP": "魔法使いが狂気の魔法使い。",
+      "KR": "한 플레이어가 잔인한 마법을 습득합니다."
+    }
   }
 }

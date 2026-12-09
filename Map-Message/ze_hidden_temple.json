@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "### WELCOME TO : HIDDEN TEMPLE ##": {
     "Translation": "### WELCOME TO : HIDDEN TEMPLE ##",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到: 隐藏的寺庙",
+      "TW": "歡迎來到: 隱藏的寺廟",
+      "US": "### WELCOME TO : HIDDEN TEMPLE ##",
+      "JP": "こんにちは「神殿」へ",
+      "KR": "###에 오신 것을 환영합니다 : 숨겨진 성전 ##"
+    }
   },
   "### WARMUP  50 SECONDS LEFT ###": {
     "Translation": "### WARMUP  50 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP  50 SECONDS LEFT ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### MAP CREATED BY NARAKA ###": {
     "Translation": "### MAP CREATED BY NARAKA ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：NARAKA",
+      "TW": "地圖作者：NARAKA",
+      "US": "Map by NARAKA",
+      "JP": "マップ制作：NARAKA",
+      "KR": "맵 제작: NARAKA"
+    }
   },
   "### WARMUP  40 SECONDS LEFT ###": {
     "Translation": "### WARMUP  40 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP  40 SECONDS LEFT ###",
+      "JP": "温暖化(40秒間)",
+      "KR": ""
+    }
   },
   "### WARMUP  30 SECONDS LEFT ###": {
     "Translation": "### WARMUP  30 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP  30 SECONDS LEFT ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### WARMUP  20 SECONDS LEFT ###": {
     "Translation": "### WARMUP  20 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP  20 SECONDS LEFT ###",
+      "JP": "温暖化(20秒間)",
+      "KR": "# # # 뜨거운 20 초 왼쪽 # # # #"
+    }
   },
   "### WARMUP  10 SECONDS LEFT ###": {
     "Translation": "### WARMUP  10 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP  10 SECONDS LEFT ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### WARMUP OVER  RESTARTING ROUND ###": {
     "Translation": "### WARMUP OVER  RESTARTING ROUND ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP OVER  RESTARTING ROUND ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### GATES OPEN IN 30 SECONDS ###": {
     "Translation": "### GATES OPEN IN 30 SECONDS ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##30秒内打开门",
+      "TW": "##30秒內開啟門",
+      "US": "### GATES OPEN IN 30 SECONDS ###",
+      "JP": "「30秒でドアが開く」",
+      "KR": "### 30 초 안에 문을 열어주세요 ###"
+    }
   },
   "### 10 SECOND REMAINING ###": {
     "Translation": "### 10 SECOND REMAINING ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "### DEFEND UNTIL GATES CLOSED ###": {
     "Translation": "### DEFEND UNTIL GATES CLOSED ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### DEFEND UNTIL GATES CLOSED ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### HOLD THIS AREA FOR 30 SECONDS ###": {
     "Translation": "### HOLD THIS AREA FOR 30 SECONDS ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 保持这个区域 30 秒",
+      "TW": "此分類上一篇: 保持這個區域 30 秒",
+      "US": "### HOLD THIS AREA FOR 30 SECONDS ###",
+      "JP": "「30秒間この領域を維持する」",
+      "KR": "###이 영역을 30 초 동안 유지하십시오 ###"
+    }
   },
   "### 10 SECONDS REMAINING ###": {
     "Translation": "### 10 SECONDS REMAINING ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "### FALL BACK NOW !!! ### ": {
     "Translation": "### FALL BACK NOW !!! ### ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### FALL BACK NOW !!! ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### WARMUP - 50 SECONDS LEFT ###": {
     "Translation": "### WARMUP - 50 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP - 50 SECONDS LEFT ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### WARMUP - 40 SECONDS LEFT ###": {
     "Translation": "### WARMUP - 40 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP - 40 SECONDS LEFT ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### WARMUP - 30 SECONDS LEFT ###": {
     "Translation": "### WARMUP - 30 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP - 30 SECONDS LEFT ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### WARMUP - 20 SECONDS LEFT ###": {
     "Translation": "### WARMUP - 20 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP - 20 SECONDS LEFT ###",
+      "JP": "",
+      "KR": "# # # 뜨거운 - 20 초 왼쪽 # # # #"
+    }
   },
   "### WARMUP - 10 SECONDS LEFT ###": {
     "Translation": "### WARMUP - 10 SECONDS LEFT ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP - 10 SECONDS LEFT ###",
+      "JP": "",
+      "KR": ""
+    }
   },
   "### WARMUP OVER - RESTARTING ROUND ###": {
     "Translation": "### WARMUP OVER - RESTARTING ROUND ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP OVER - RESTARTING ROUND ###",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

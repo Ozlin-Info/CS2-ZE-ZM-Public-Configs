@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Prior to the explosion c4 25 seconds": {
     "Translation": "Prior to the explosion c4 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Prior to the explosion c4 25 seconds",
+      "JP": "爆発前 C4 25秒",
+      "KR": "C4 폭발 전 25초"
+    }
   },
   "Elevator going down through 35 seconds": {
     "Translation": "Elevator going down through 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在35秒内下降",
+      "TW": "電梯在35秒內下降",
+      "US": "Elevator going down through 35 seconds",
+      "JP": "エレベーターが35秒で降りる。",
+      "KR": "엘리베이터가 35초 내려가고 있다."
+    }
   },
   "Elevator will leave after 30 seconds": {
     "Translation": "Elevator will leave after 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯30秒后离开",
+      "TW": "電梯30秒後離開",
+      "US": "Elevator will leave after 30 seconds",
+      "JP": "エレベーターは30秒後に離れる。",
+      "KR": "엘리베이터는 30초 후에 떠날 것입니다."
+    }
   },
   "Elevator going down through 40 seconds": {
     "Translation": "Elevator going down through 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在40秒内下降",
+      "TW": "電梯在40秒內下降",
+      "US": "Elevator going down through 40 seconds",
+      "JP": "エレベーターは40秒で降りる。",
+      "KR": "엘리베이터가 40초 안에 내려간다."
+    }
   },
   "35 seconds to opening the door": {
     "Translation": "35 seconds to opening the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒,打开门。",
+      "TW": "35秒,開啟門。",
+      "US": "35 seconds to opening the door",
+      "JP": "35秒でドアを開ける。",
+      "KR": "문을 열기 위해 35초"
+    }
   },
   "15 seconds to opening the door": {
     "Translation": "15 seconds to opening the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒开门",
+      "TW": "15秒開門",
+      "US": "15 seconds to opening the door",
+      "JP": "ドアを開けるのに15秒",
+      "KR": "문을 열기 위해 15초"
+    }
   },
   "60 seconds to opening the door": {
     "Translation": "60 seconds to opening the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒,打开门。",
+      "TW": "60秒,開啟門。",
+      "US": "60 seconds to opening the door",
+      "JP": "ドアを開けるのに60秒",
+      "KR": "문을 열기 위해 60초"
+    }
   },
   "DESTROY wire for start nuke!!!": {
     "Translation": "DESTROY wire for start nuke!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破线路开始 nuke!!!",
+      "TW": "打破線路開始 nuke!!!",
+      "US": "DESTROY wire for start nuke!!!",
+      "JP": "デストロイヤーの電線をスタートさせる!!!",
+      "KR": "파괴 케이블을 시작하기 위해 nuke!!!"
+    }
   },
   "10 seconds to closing the door": {
     "Translation": "10 seconds to closing the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒关门",
+      "TW": "10秒關門",
+      "US": "10 seconds to closing the door",
+      "JP": "ドアを閉めるのに10秒。",
+      "KR": "문을 닫기 위해 10초"
+    }
   },
   "!!!5!!!": {
     "Translation": "!!!5!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "!!!5!!!",
+      "TW": "!!!5!!!",
+      "US": "!!!5!!!",
+      "JP": "!!!5!!!",
+      "KR": "!!!5!!!"
+    }
   },
   "!!!4!!!": {
     "Translation": "!!!4!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "!!!4!!!",
+      "TW": "!!!4!!!",
+      "US": "!!!4!!!",
+      "JP": "!!!4!!!",
+      "KR": "!!!4!!!"
+    }
   },
   "!!!3!!!": {
     "Translation": "!!!3!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "!!!3!!!",
+      "TW": "!!!3!!!",
+      "US": "!!!3!!!",
+      "JP": "!!!3!!!",
+      "KR": "!!!3!!!"
+    }
   },
   "!!!2!!!": {
     "Translation": "!!!2!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "!!!2!!!",
+      "TW": "!!!2!!!",
+      "US": "!!!2!!!",
+      "JP": "!!!2!!!",
+      "KR": "!!!2!!!"
+    }
   },
   "!!!1!!!": {
     "Translation": "!!!1!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "!!!1!!!",
+      "TW": "!!!1!!!",
+      "US": "!!!1!!!",
+      "JP": "!!!1!!!",
+      "KR": "!!!1!!!"
+    }
   },
   "!!!GO!!!": {
     "Translation": "!!!GO!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走！",
+      "TW": "走！",
+      "US": "!!!GO!!!",
+      "JP": "行け！",
+      "KR": "가자!"
+    }
   }
 }

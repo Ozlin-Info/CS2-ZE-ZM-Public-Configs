@@ -1,349 +1,886 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY: Hannibal[SPA] (Rafuron) ": {
     "Translation": " MAP BY: Hannibal[SPA] (Rafuron) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Hannibal[SPA] (Rafuron)",
+      "TW": "地圖作者：Hannibal[SPA] (Rafuron)",
+      "US": "Map by Hannibal[SPA] (Rafuron)",
+      "JP": "マップ制作：Hannibal[SPA] (Rafuron)",
+      "KR": "맵 제작: Hannibal[SPA] (Rafuron)"
+    }
   },
   " Server settings initialized ": {
     "Translation": " Server settings initialized ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "服务器设置启动",
+      "TW": "伺服器設定啟動",
+      "US": "Server settings initialized",
+      "JP": "サーバー設定開始",
+      "KR": "서버 설정 시작"
+    }
   },
   " Tips and Adjustements: Maese Danielot ": {
     "Translation": " Tips and Adjustements: Maese Danielot ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示和调整:Maese Danielot",
+      "TW": "提示和調整:Maese Danielot",
+      "US": "Tips and Adjustements: Maese Danielot",
+      "JP": "アドバイスと調整:Maese Danielot",
+      "KR": "조언 및 조정: Maese Danielot"
+    }
   },
   " Optimization and Helping: Kaemon ": {
     "Translation": " Optimization and Helping: Kaemon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "优化与帮助:卡门",
+      "TW": "最佳化與幫助:卡門",
+      "US": "Optimization and Helping: Kaemon",
+      "JP": "最適化とサポート:カエモン",
+      "KR": "최적화 및 도움말 : Kaemon"
+    }
   },
   "CURRENT DIFFICULTY   NORMAL  ": {
     "Translation": "CURRENT DIFFICULTY   NORMAL  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "常见差异 正常差异",
+      "TW": "常見差異 正常差異",
+      "US": "CURRENT DIFFICULTY   NORMAL",
+      "JP": "異常の正常性",
+      "KR": "정상적인 흐름의 차이"
+    }
   },
   " MATERIAS AT LVL 1 ": {
     "Translation": " MATERIAS AT LVL 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "LVL 1 中的材料",
+      "TW": "LVL 1 中的材料",
+      "US": "MATERIAS AT LVL 1",
+      "JP": "LVL1の物質",
+      "KR": ""
+    }
   },
   " Door is opening in 7 seconds ": {
     "Translation": " Door is opening in 7 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在7秒内打开",
+      "TW": "門在7秒內開啟",
+      "US": "Door is opening in 7 seconds",
+      "JP": "ドアは7秒で開きます。",
+      "KR": "문은 7초 만에 열립니다."
+    }
   },
   " A player has adquired FIRE MATERIA ": {
     "Translation": " A player has adquired FIRE MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收购了火物质",
+      "TW": "一名玩家收購了火物質",
+      "US": "A player has adquired FIRE MATERIA",
+      "JP": "プレイヤーがFIRE MATERIALを取得",
+      "KR": "플레이어가 화재 물질을 획득했다."
+    }
   },
   " A player has adquired ELECTRO MATERIA ": {
     "Translation": " A player has adquired ELECTRO MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收购了电力",
+      "TW": "一名玩家收購了電力",
+      "US": "A player has adquired ELECTRO MATERIA",
+      "JP": "プレイヤーが電気物質を買収",
+      "KR": "플레이어가 전기 물질을 획득했다."
+    }
   },
   "Superior door opening in 30 seconds": {
     "Translation": "Superior door opening in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "超级门在30秒内开放",
+      "TW": "超級門在30秒內開放",
+      "US": "Superior door opening in 30 seconds",
+      "JP": "30秒でドアオープン",
+      "KR": "30초 만에 더 높은 문 열기"
+    }
   },
   " DOOR OPENS IN 5 s ": {
     "Translation": " DOOR OPENS IN 5 s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " A player has adquired ICE MATERIA ": {
     "Translation": " A player has adquired ICE MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收购了冰材料",
+      "TW": "一名玩家收購了冰材料",
+      "US": "A player has adquired ICE MATERIA",
+      "JP": "プレイヤーがアイスマテリアを買収",
+      "KR": "플레이어가 얼음 물질을 획득했습니다."
+    }
   },
   " A player has adquired WIND MATERIA ": {
     "Translation": " A player has adquired WIND MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收购了WIND MATERIA。",
+      "TW": "一名玩家收購了WIND MATERIA。",
+      "US": "A player has adquired WIND MATERIA",
+      "JP": "プレイヤーがWIND MATERIAを取得",
+      "KR": "플레이어가 WIND MATERIA를 획득했습니다."
+    }
   },
   "Door opening in 10 seconds": {
     "Translation": "Door opening in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   " A player has adquired GRAVITY MATERIA ": {
     "Translation": " A player has adquired GRAVITY MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了重量物质",
+      "TW": "一名玩家獲得了重量物質",
+      "US": "A player has adquired GRAVITY MATERIA",
+      "JP": "プレーヤーが重力物質を獲得",
+      "KR": "한 플레이어가 무게를 획득했습니다."
+    }
   },
   "Door is opening in 10 seconds": {
     "Translation": "Door is opening in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在10秒内打开",
+      "TW": "門在10秒內開啟",
+      "US": "Door is opening in 10 seconds",
+      "JP": "ドアは10秒で開きます。",
+      "KR": "문은 10초 만에 열립니다."
+    }
   },
   "Door is opening in 5": {
     "Translation": "Door is opening in 5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在5点开放",
+      "TW": "門在5點開放",
+      "US": "Door is opening in 5",
+      "JP": "ドアは5で開きます。",
+      "KR": "문이 열리면 5"
+    }
   },
   "Door is open": {
     "Translation": "Door is open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "Door is open",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   "Elevator is leaving in 10s": {
     "Translation": "Elevator is leaving in 10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在10年代离开",
+      "TW": "電梯在10年代離開",
+      "US": "Elevator is leaving in 10s",
+      "JP": "エレベーターは10年で離れる。",
+      "KR": "엘리베이터가 10년 안에 떠나고 있다."
+    }
   },
   " We have reached the core  ...": {
     "Translation": " We have reached the core  ...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们已经到达了核心......",
+      "TW": "我們已經到達了核心......",
+      "US": "We have reached the core  ...",
+      "JP": "コアに到達しました・・・",
+      "KR": "우리는 핵심에 도달했습니다 ..."
+    }
   },
   " ... Cloud is planting the bomb  ": {
     "Translation": " ... Cloud is planting the bomb  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "云正在种植炸弹",
+      "TW": "雲正在種植炸彈",
+      "US": "... Cloud is planting the bomb",
+      "JP": "雲が爆弾を植える",
+      "KR": "구름이 폭탄을 심고 있다."
+    }
   },
   " Bomb has been planted    Run ": {
     "Translation": " Bomb has been planted    Run ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸被种植 跑步",
+      "TW": "爆炸被種植 跑步",
+      "US": "Bomb has been planted    Run",
+      "JP": "爆弾が植えられました 走る",
+      "KR": "폭탄이 던져졌습니다."
+    }
   },
   "Keep shooting ! We dont know what it can do ": {
     "Translation": "Keep shooting ! We dont know what it can do ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "继续射击!我们不知道它能做什么",
+      "TW": "繼續射擊!我們不知道它能做什麼",
+      "US": "Keep shooting ! We dont know what it can do",
+      "JP": "ショットを止めろ!何ができるかわからない。",
+      "KR": "촬영을 계속하십시오!우리는 그것이 무엇을 할 수 있는지 모릅니다."
+    }
   },
   " The monster is going to attack ! ": {
     "Translation": " The monster is going to attack ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "怪物会攻击!",
+      "TW": "怪物會攻擊!",
+      "US": "The monster is going to attack !",
+      "JP": "モンスターが攻撃する!",
+      "KR": "괴물은 공격을 할 것입니다!"
+    }
   },
   "Its dead  Go go! Run upstairs ! ": {
     "Translation": "Its dead  Go go! Run upstairs ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他的死去吧!跑上楼!",
+      "TW": "他的死去吧!跑上樓!",
+      "US": "Its dead  Go go! Run upstairs !",
+      "JP": "死んで行け!上昇!",
+      "KR": "그들의 죽은 자가 가라!하나님을 위로 올라가라!"
+    }
   },
   " EXPLOSION IN 145 SECONDS ": {
     "Translation": " EXPLOSION IN 145 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "145秒内爆炸",
+      "TW": "145秒內爆炸",
+      "US": "EXPLOSION IN 145 SECONDS",
+      "JP": "145秒で爆発",
+      "KR": "145초 만에 폭발"
+    }
   },
   "  110 SECONDS LEFT ": {
     "Translation": "  110 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 110 秒！",
+      "TW": "還剩 110 秒！",
+      "US": "110 seconds left!",
+      "JP": "残り110秒！",
+      "KR": "110초 남았습니다!"
+    }
   },
   " A player has adquired HEAL MATERIA ": {
     "Translation": " A player has adquired HEAL MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了健康物质",
+      "TW": "一名玩家獲得了健康物質",
+      "US": "A player has adquired HEAL MATERIA",
+      "JP": "プレイヤーが健康物質を取得",
+      "KR": "플레이어가 건강한 물질을 획득했습니다."
+    }
   },
   "  100 SECONDS LEFT ": {
     "Translation": "  100 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 100 秒！",
+      "TW": "還剩 100 秒！",
+      "US": "100 seconds left!",
+      "JP": "残り100秒！",
+      "KR": "100초 남았습니다!"
+    }
   },
   "  90 SECONDS LEFT ": {
     "Translation": "  90 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 90 秒！",
+      "TW": "還剩 90 秒！",
+      "US": "90 seconds left!",
+      "JP": "残り90秒！",
+      "KR": "90초 남았습니다!"
+    }
   },
   "  80 SECONDS LEFT ": {
     "Translation": "  80 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 80 秒！",
+      "TW": "還剩 80 秒！",
+      "US": "80 seconds left!",
+      "JP": "残り80秒！",
+      "KR": "80초 남았습니다!"
+    }
   },
   " DOOR OPENS IN 35 S ": {
     "Translation": " DOOR OPENS IN 35 S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 35 秒后打开！",
+      "TW": "門將在 35 秒後開啟！",
+      "US": "Door opens in 35 seconds!",
+      "JP": "35秒後に扉が開く！",
+      "KR": "35초 후 문이 열립니다!"
+    }
   },
   " Go to the control room and try to open it earlier ": {
     "Translation": " Go to the control room and try to open it earlier ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去控制室,试着早点打开。",
+      "TW": "去控制室,試著早點開啟。",
+      "US": "Go to the control room and try to open it earlier",
+      "JP": "コントロールルームに行って、早めにオープンしてみてください。",
+      "KR": "컨트롤 룸에 가서 일찍 열어보세요."
+    }
   },
   "  70 SECONDS LEFT ": {
     "Translation": "  70 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 70 秒！",
+      "TW": "還剩 70 秒！",
+      "US": "70 seconds left!",
+      "JP": "残り70秒！",
+      "KR": "70초 남았습니다!"
+    }
   },
   " Well done! Door is opening in 10 seconds ": {
     "Translation": " Well done! Door is opening in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:门在10秒内打开",
+      "TW": "上一篇:門在10秒內開啟",
+      "US": "Well done! Door is opening in 10 seconds",
+      "JP": "オープン!10秒でドアが開きます。",
+      "KR": "문이 열리면 10초 안에 열립니다."
+    }
   },
   "  60 SECONDS LEFT ": {
     "Translation": "  60 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 60 秒！",
+      "TW": "還剩 60 秒！",
+      "US": "60 seconds left!",
+      "JP": "残り60秒！",
+      "KR": "60초 남았습니다!"
+    }
   },
   "  50 SECONDS LEFT ": {
     "Translation": "  50 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 50 秒！",
+      "TW": "還剩 50 秒！",
+      "US": "50 seconds left!",
+      "JP": "残り50秒！",
+      "KR": "50초 남았습니다!"
+    }
   },
   "  40 SECONDS LEFT ": {
     "Translation": "  40 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   },
   "  30 SECONDS LEFT ": {
     "Translation": "  30 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   "  20 SECONDS LEFT ": {
     "Translation": "  20 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "Congratulations ! You beat NORMAL mode ! The challenge begins at HARD mode ! ": {
     "Translation": "Congratulations ! You beat NORMAL mode ! The challenge begins at HARD mode ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "恭喜!你打败了正常模式!挑战开始于硬模式!",
+      "TW": "恭喜!你打敗了正常模式!挑戰開始於硬模式!",
+      "US": "Congratulations ! You beat NORMAL mode ! The challenge begins at HARD mode !",
+      "JP": "こんにちは! ノーマルモードで勝ちました! 挑戦はハードモードで始まります!",
+      "KR": "축하합니다!NORMAL 모드를 이겼습니다!이 도전은 하드 모드에서 시작됩니다!"
+    }
   },
   "CURRENT DIFFICULTY   HARD  ": {
     "Translation": "CURRENT DIFFICULTY   HARD  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "常见差异 硬",
+      "TW": "常見差異 硬",
+      "US": "CURRENT DIFFICULTY   HARD",
+      "JP": "急激な差異",
+      "KR": "빈번한 차이점이 힘든"
+    }
   },
   " MATERIAS AT LVL 2 ": {
     "Translation": " MATERIAS AT LVL 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "物品在LVL2",
+      "TW": "物品在LVL2",
+      "US": "MATERIAS AT LVL 2",
+      "JP": "LVL2の物質",
+      "KR": ""
+    }
   },
   " TIP: GRENADES MAKE A LOT OF DAMAGE  USE IT ": {
     "Translation": " TIP: GRENADES MAKE A LOT OF DAMAGE  USE IT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:格雷纳德使很多女士使用它",
+      "TW": "提示:格雷納德使很多女士使用它",
+      "US": "TIP: GRENADES MAKE A LOT OF DAMAGE  USE IT",
+      "JP": "タグ : グラナードは多くの女性がそれを使用する",
+      "KR": "팁: 그레나데스는 그것을 많이 사용합니다."
+    }
   },
   " Dont stop shooting ! Dont let him attack !": {
     "Translation": " Dont stop shooting ! Dont let him attack !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要停止射击!不要让他攻击!",
+      "TW": "不要停止射擊!不要讓他攻擊!",
+      "US": "Dont stop shooting ! Dont let him attack !",
+      "JP": "射撃を止めないで!攻撃を止めないで!",
+      "KR": "총격을 멈추지 마세요!그를 공격하지 마세요!"
+    }
   },
   " Bahamut is in attack position  Keep firing !! ": {
     "Translation": " Bahamut is in attack position  Keep firing !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特处于攻击位置 保持射击!!!",
+      "TW": "巴哈穆特處於攻擊位置 保持射擊!!!",
+      "US": "Bahamut is in attack position  Keep firing !!",
+      "JP": "バハムトは攻撃の位置にあります 停戦!!",
+      "KR": "Bahamut는 공격 위치에 있습니다 화재를 계속하십시오 !!"
+    }
   },
   " Bahamut is going to cast Mega Flare !! Shoot !! ": {
     "Translation": " Bahamut is going to cast Mega Flare !! Shoot !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特将播放Mega Flare !! 射击 !!",
+      "TW": "巴哈穆特將播放Mega Flare !! 射擊 !!",
+      "US": "Bahamut is going to cast Mega Flare !! Shoot !!",
+      "JP": "バハムトはメガフラアを演奏するつもりです!!ショット!!",
+      "KR": "Bahamut은 Mega Flare를 촬영 할 것입니다 !!"
+    }
   },
   " BAHAMUT IS GOING TO EXTERMINATE ALL US ! DONT STOP SHOOTING ": {
     "Translation": " BAHAMUT IS GOING TO EXTERMINATE ALL US ! DONT STOP SHOOTING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特要消灭我们所有人!不要停止射击",
+      "TW": "巴哈穆特要消滅我們所有人!不要停止射擊",
+      "US": "BAHAMUT IS GOING TO EXTERMINATE ALL US ! DONT STOP SHOOTING",
+      "JP": "バハムトは私たち全員を滅ぼすつもりだ! ショットを止めないで!",
+      "KR": "바하무트는 우리 모두를 멸망시키려고 노력하고 있습니다! 멈추지 마세요!"
+    }
   },
   "Bahamut has been defeated !  Go go! Run upstairs ! ": {
     "Translation": "Bahamut has been defeated !  Go go! Run upstairs ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特被打败了!走吧!跑上楼!",
+      "TW": "巴哈穆特被打敗了!走吧!跑上樓!",
+      "US": "Bahamut has been defeated !  Go go! Run upstairs !",
+      "JP": "バハムトが敗北! 行って!上昇!",
+      "KR": "바하무트가 패배했습니다!가 가라!위로 올라가라!"
+    }
   },
   " EXPLOSION IN 120 SECONDS ": {
     "Translation": " EXPLOSION IN 120 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "120秒内爆炸",
+      "TW": "120秒內爆炸",
+      "US": "EXPLOSION IN 120 SECONDS",
+      "JP": "120秒で爆発",
+      "KR": "120초에 폭발"
+    }
   },
   " RUN! ": {
     "Translation": " RUN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "  10 SECONDS LEFT ": {
     "Translation": "  10 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " A player has adquired EARTH MATERIA ": {
     "Translation": " A player has adquired EARTH MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收购了地球物质",
+      "TW": "一名玩家收購了地球物質",
+      "US": "A player has adquired EARTH MATERIA",
+      "JP": "プレイヤーが地球物質を買収",
+      "KR": "한 플레이어가 지구 물질을 획득했습니다."
+    }
   },
   " A player has adquired ULTIMA MATERIA ": {
     "Translation": " A player has adquired ULTIMA MATERIA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收到了最后的物质",
+      "TW": "玩家收到了最後的物質",
+      "US": "A player has adquired ULTIMA MATERIA",
+      "JP": "プレイヤーが最後の物質を獲得",
+      "KR": "플레이어가 최종 물질을 획득했습니다."
+    }
   },
   " ZOMBIES HAVE INFECTED THE BUNKER ": {
     "Translation": " ZOMBIES HAVE INFECTED THE BUNKER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸感染了银行家",
+      "TW": "殭屍感染了銀行家",
+      "US": "ZOMBIES HAVE INFECTED THE BUNKER",
+      "JP": "ゾンビがバンカーに感染",
+      "KR": "좀비가 뱅커를 감염시켰다."
+    }
   },
   "CURRENT DIFFICULTY   EXTREME II  ": {
     "Translation": "CURRENT DIFFICULTY   EXTREME II  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "极端差异 II",
+      "TW": "極端差異 II",
+      "US": "CURRENT DIFFICULTY   EXTREME II",
+      "JP": "極端な差異 II",
+      "KR": "흐름의 차이점 II"
+    }
   },
   " MATERIAS AT LVL 3 ": {
     "Translation": " MATERIAS AT LVL 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "物品在LVL3",
+      "TW": "物品在LVL3",
+      "US": "MATERIAS AT LVL 3",
+      "JP": "LVL3の物質",
+      "KR": ""
+    }
   },
   " COLOR DUE TO EXTREME DIFFICULTY ": {
     "Translation": " COLOR DUE TO EXTREME DIFFICULTY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "色彩差异极大",
+      "TW": "色彩差異極大",
+      "US": "COLOR DUE TO EXTREME DIFFICULTY",
+      "JP": "色は極端な差異を引き起こす",
+      "KR": "색상은 극단적 인 차이를 가져옵니다."
+    }
   },
   " BAHAMUT IS CASTING  PREPARE YOURSELF ": {
     "Translation": " BAHAMUT IS CASTING  PREPARE YOURSELF ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特正在准备自己",
+      "TW": "巴哈穆特正在準備自己",
+      "US": "BAHAMUT IS CASTING  PREPARE YOURSELF",
+      "JP": "バハムトは自分自身を準備する。",
+      "KR": "바하무트가 자기 자신을 준비하고 있다."
+    }
   },
   " BAHAMUT HAS CAST WIND ": {
     "Translation": " BAHAMUT HAS CAST WIND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特城堡风",
+      "TW": "巴哈穆特城堡風",
+      "US": "BAHAMUT HAS CAST WIND",
+      "JP": "バハムト・ハス・カスト・ウィンド",
+      "KR": "바하무트의 잔디 윈드"
+    }
   },
   " EXPLOSION IN 130 SECONDS ": {
     "Translation": " EXPLOSION IN 130 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "130秒内爆炸",
+      "TW": "130秒內爆炸",
+      "US": "EXPLOSION IN 130 SECONDS",
+      "JP": "130秒で爆発",
+      "KR": "130초 만에 폭발"
+    }
   },
   "  120 SECONDS LEFT ": {
     "Translation": "  120 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 120 秒！",
+      "TW": "還剩 120 秒！",
+      "US": "120 seconds left!",
+      "JP": "残り120秒！",
+      "KR": "120초 남았습니다!"
+    }
   },
   " 30 SECONDS LEFT ": {
     "Translation": " 30 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   " 20 SECONDS LEFT ": {
     "Translation": " 20 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " 10 SECONDS LEFT ": {
     "Translation": " 10 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " BAHAMUT IS DEAD  KEEP RUNNING ": {
     "Translation": " BAHAMUT IS DEAD  KEEP RUNNING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特是死头跑步",
+      "TW": "巴哈穆特是死頭跑步",
+      "US": "BAHAMUT IS DEAD  KEEP RUNNING",
+      "JP": "バハムトは死んだ頭を走る。",
+      "KR": "바하무트는 죽은 머리 달리기"
+    }
   },
   " BAHAMUT HAS CAST GRAVITY ": {
     "Translation": " BAHAMUT HAS CAST GRAVITY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特的痛苦",
+      "TW": "巴哈穆特的痛苦",
+      "US": "BAHAMUT HAS CAST GRAVITY",
+      "JP": "バハムトは重さが低い。",
+      "KR": "바하무트는 무거운 무게를 가지고 있다."
+    }
   },
   " BAHAMUT HAS HEALED 300 HIT POINTS": {
     "Translation": " BAHAMUT HAS HEALED 300 HIT POINTS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特治愈了300点",
+      "TW": "巴哈穆特治癒了300點",
+      "US": "BAHAMUT HAS HEALED 300 HIT POINTS",
+      "JP": "バハムトは300ヒットポイントを回復",
+      "KR": "바하무트는 300 히트 포인트를 치유했다."
+    }
   }
 }

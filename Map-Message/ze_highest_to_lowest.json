@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_highest_to_lowest ": {
     "Translation": " ze_highest_to_lowest ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_highest_to_lowest",
+      "TW": "ze_highest_to_lowest",
+      "US": "ze_highest_to_lowest",
+      "JP": "ze_highest_to_lowest",
+      "KR": "ze_highest_to_lowest"
+    }
   },
   " Map created by thas ": {
     "Translation": " Map created by thas ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：thas",
+      "TW": "地圖作者：thas",
+      "US": "Map by thas",
+      "JP": "マップ制作：thas",
+      "KR": "맵 제작: thas"
+    }
   },
   " You are in the highest building ": {
     "Translation": " You are in the highest building ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你在最高的建筑",
+      "TW": "你在最高的建築",
+      "US": "You are in the highest building",
+      "JP": "あなたは最高の建物に",
+      "KR": "당신은 가장 높은 건물에 있습니다"
+    }
   },
   " Try to go to lowest building ! ": {
     "Translation": " Try to go to lowest building ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "试着去最低楼!",
+      "TW": "試著去最低樓!",
+      "US": "Try to go to lowest building !",
+      "JP": "最下位の建物へ行ってみよう!",
+      "KR": "가장 낮은 건물에 가보세요!"
+    }
   },
   " Defend for 15 seconds ": {
     "Translation": " Defend for 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Defend for 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " Remaining buildings : 6 ": {
     "Translation": " Remaining buildings : 6 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余的建筑: 6",
+      "TW": "剩餘的建築: 6",
+      "US": "Remaining buildings : 6",
+      "JP": "残りの建物: 6",
+      "KR": "남아있는 건물 : 6"
+    }
   },
   " Defend for 30 seconds ": {
     "Translation": " Defend for 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Defend for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " Remaining buildings : 5 ": {
     "Translation": " Remaining buildings : 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余的建筑: 5",
+      "TW": "剩餘的建築: 5",
+      "US": "Remaining buildings : 5",
+      "JP": "残りの建物:5件",
+      "KR": "남아있는 건물 : 5"
+    }
   },
   " Remaining buildings : 4 ": {
     "Translation": " Remaining buildings : 4 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余的建筑: 4",
+      "TW": "剩餘的建築: 4",
+      "US": "Remaining buildings : 4",
+      "JP": "残りの建物: 4",
+      "KR": "남아있는 건물 : 4"
+    }
   },
   " Remaining buildings : 3 ": {
     "Translation": " Remaining buildings : 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余的建筑:3",
+      "TW": "剩餘的建築:3",
+      "US": "Remaining buildings : 3",
+      "JP": "残りの建物: 3",
+      "KR": "남아있는 건물 : 3"
+    }
   },
   " Defend for 35 seconds ": {
     "Translation": " Defend for 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 35 秒！",
+      "TW": "守住 35 秒！",
+      "US": "Defend for 35 seconds",
+      "JP": "35秒間持ちこたえろ！",
+      "KR": "35초 동안 버텨!"
+    }
   },
   " Remaining buildings : 2 ": {
     "Translation": " Remaining buildings : 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余的建筑: 2",
+      "TW": "剩餘的建築: 2",
+      "US": "Remaining buildings : 2",
+      "JP": "残りの建物:2",
+      "KR": "남아있는 건물 : 2"
+    }
   },
   " Remaining buildings : 1 ": {
     "Translation": " Remaining buildings : 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余的建筑: 1",
+      "TW": "剩餘的建築: 1",
+      "US": "Remaining buildings : 1",
+      "JP": "残りの建物: 1",
+      "KR": "남아있는 건물 : 1"
+    }
   },
   " Final Defend ! Defend for 45 seconds ! ": {
     "Translation": " Final Defend ! Defend for 45 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的防守!防守45秒!",
+      "TW": "最後的防守!防守45秒!",
+      "US": "Final Defend ! Defend for 45 seconds !",
+      "JP": "最終防衛!45秒間防衛!",
+      "KR": "마지막 방어! 45 초 동안 방어!"
+    }
   },
   " Humans Win ! ": {
     "Translation": " Humans Win ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类胜利！",
+      "TW": "人類勝利！",
+      "US": "Humans Win !",
+      "JP": "人間の勝利！",
+      "KR": "인간 승리!"
+    }
   }
 }

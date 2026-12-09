@@ -1,369 +1,938 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Fako Reactor by Goober": {
     "Translation": "Fako Reactor by Goober",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Fako Reactor 由 Goober",
+      "TW": "Fako Reactor 由 Goober",
+      "US": "Fako Reactor by Goober",
+      "JP": "Fako Reactor ゴーバー",
+      "KR": "Fako Reactor의 발음을 Fako Reactor [en]"
+    }
   },
   "welcome...": {
     "Translation": "welcome...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎...",
+      "TW": "歡迎...",
+      "US": "welcome...",
+      "JP": "ようこそ...",
+      "KR": "오신 것을 환영합니다..."
+    }
   },
   "to the greatest map": {
     "Translation": "to the greatest map",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到最大的地图",
+      "TW": "到最大的地圖",
+      "US": "to the greatest map",
+      "JP": "最大の地図へ",
+      "KR": "가장 큰 지도에"
+    }
   },
   "EVER!1!!!1111!11!!!!11!!!!!": {
     "Translation": "EVER!1!!!1111!11!!!!11!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "EVER!1!!!1111!11!!!!11!!!!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "the iconic bahamut from ze_ffvii_mako_reactor_v5 is attacking!!!11!": {
     "Translation": "the iconic bahamut from ze_ffvii_mako_reactor_v5 is attacking!!!11!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "来自 ze_ffvii_mako_reactor_v5 的标志性 bahamut 正在攻击!!!11!",
+      "TW": "來自 ze_ffvii_mako_reactor_v5 的標誌性 bahamut 正在攻擊!!!11!",
+      "US": "the iconic bahamut from ze_ffvii_mako_reactor_v5 is attacking!!!11!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "we must destroy the fako reactor for some reason!11!!!1!": {
     "Translation": "we must destroy the fako reactor for some reason!11!!!1!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须为某种原因摧毁Fako反应堆!11!!!1!",
+      "TW": "我們必須為某種原因摧毀Fako反應堆!11!!!1!",
+      "US": "we must destroy the fako reactor for some reason!11!!!1!",
+      "JP": "私たちは何らかの理由でファコ反応器を破壊しなければなりません!11!!!1!",
+      "KR": "우리는 어떤 이유로 파코 반응기를 파괴해야합니다!11!!!1!"
+    }
   },
   "GATE OPENING IN 30 SECONDS": {
     "Translation": "GATE OPENING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 30 秒后打开！",
+      "TW": "大門將在 30 秒後開啟！",
+      "US": "Gate opens in 30 seconds!",
+      "JP": "30秒後にゲートが開く！",
+      "KR": "30초 후 정문이 열립니다!"
+    }
   },
   "i mean": {
     "Translation": "i mean",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我意思",
+      "TW": "我意思",
+      "US": "i mean",
+      "JP": "意味する",
+      "KR": "나는 의미한다"
+    }
   },
   "GATE OPENING IN 30 MINUTEs": {
     "Translation": "GATE OPENING IN 30 MINUTEs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30分钟内开放",
+      "TW": "門在30分鐘內開放",
+      "US": "GATE OPENING IN 30 MINUTEs",
+      "JP": "",
+      "KR": "30분 안에 문이 열립니다."
+    }
   },
   "the fako reactor is near...": {
     "Translation": "the fako reactor is near...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Fako 反应堆接近...",
+      "TW": "Fako 反應堆接近...",
+      "US": "the fako reactor is near...",
+      "JP": "ファコ反応器が近づいて...",
+      "KR": "파코 원자력 발전소가 가까운 곳에 있습니다."
+    }
   },
   "i can smell it...": {
     "Translation": "i can smell it...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我可以闻到它......",
+      "TW": "我可以聞到它......",
+      "US": "i can smell it...",
+      "JP": "臭いが出来ます・・・",
+      "KR": "냄새를 맡을 수 있어..."
+    }
   },
   "i can feel it...": {
     "Translation": "i can feel it...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我能感觉到......",
+      "TW": "我能感覺到......",
+      "US": "i can feel it...",
+      "JP": "感じることができる...",
+      "KR": "나는 그것을 느낄 수있다 ..."
+    }
   },
   "i can be it...": {
     "Translation": "i can be it...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我可以是......",
+      "TW": "我可以是......",
+      "US": "i can be it...",
+      "JP": "僕はそれができる...",
+      "KR": "나는 그것이 될 수 있다..."
+    }
   },
   "i can taste it...": {
     "Translation": "i can taste it...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我可以品尝它......",
+      "TW": "我可以品嚐它......",
+      "US": "i can taste it...",
+      "JP": "味わえる・・・",
+      "KR": "나는 그것을 맛볼 수있다 ..."
+    }
   },
   " surely that button on top of that tower unlocks something :clueless: ": {
     "Translation": " surely that button on top of that tower unlocks something :clueless: ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那座塔顶上的那个按钮肯定会打开某种东西:无关紧要:",
+      "TW": "那座塔頂上的那個按鈕肯定會開啟某種東西:無關緊要:",
+      "US": "surely that button on top of that tower unlocks something :clueless:",
+      "JP": "このタワーの上のボタンが何かをオフにすることは確実です :clueless:",
+      "KR": "그 탑 위에 있는 그 버튼이 확실히 무언가를 열어줍니다 :clueless:"
+    }
   },
   "we're getting closer...": {
     "Translation": "we're getting closer...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们越来越接近......",
+      "TW": "我們越來越接近......",
+      "US": "we're getting closer...",
+      "JP": "もっと近づいてきた...",
+      "KR": "우리는 점점 더 가까워지고 있습니다 ..."
+    }
   },
   "to the iconic map known as ze_ffvii_fako_reactor": {
     "Translation": "to the iconic map known as ze_ffvii_fako_reactor",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图标地图称为 ze_ffvii_fako_reactor",
+      "TW": "圖示地圖稱為 ze_ffvii_fako_reactor",
+      "US": "to the iconic map known as ze_ffvii_fako_reactor",
+      "JP": "ze_ffvii_fako_reactor と呼ばれるアイコンの地図へ",
+      "KR": "에서 지도의 아이콘으로 알려진 ze_ffvii_fako_reactor"
+    }
   },
   "electric boogaloo": {
     "Translation": "electric boogaloo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电气博加洛",
+      "TW": "電氣博加洛",
+      "US": "electric boogaloo",
+      "JP": "電気ボガロ",
+      "KR": "전기 보가루"
+    }
   },
   "SOMEONE ENTERED THE BARREL PIT": {
     "Translation": "SOMEONE ENTERED THE BARREL PIT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人打破了巴雷尔·皮特",
+      "TW": "有人打破了巴雷爾·皮特",
+      "US": "SOMEONE ENTERED THE BARREL PIT",
+      "JP": "誰かがバレエ・ピットに突入",
+      "KR": "누군가가 바렐 피트에 들어갔다."
+    }
   },
   "GATE OPENING IN 15 SECONDS": {
     "Translation": "GATE OPENING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   "GATE OPENING IN 5 SECONDS": {
     "Translation": "GATE OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 5 秒后打开！",
+      "TW": "大門將在 5 秒後開啟！",
+      "US": "Gate opens in 5 seconds!",
+      "JP": "5秒後にゲートが開く！",
+      "KR": "5초 후 정문이 열립니다!"
+    }
   },
   "the fako looms near...": {
     "Translation": "the fako looms near...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "福克斯在接近......",
+      "TW": "福克斯在接近......",
+      "US": "the fako looms near...",
+      "JP": "ファコは近づいて...",
+      "KR": "⁇ 은 근처에 있는  ⁇ 은 ..."
+    }
   },
   "the fako dooms near...": {
     "Translation": "the fako dooms near...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Fako Dooms 接近...",
+      "TW": "Fako Dooms 接近...",
+      "US": "the fako dooms near...",
+      "JP": "ファコ・ドームが近づいて...",
+      "KR": "푸드가 가까운 곳에 있는 푸드..."
+    }
   },
   "the fako blooms near...": {
     "Translation": "the fako blooms near...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "花朵花在附近......",
+      "TW": "花朵花在附近......",
+      "US": "the fako blooms near...",
+      "JP": "花の花が近づいて...",
+      "KR": "꽃이 피는 꽃이 가까운 ..."
+    }
   },
   "the fako cooms near...": {
     "Translation": "the fako cooms near...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "福克斯近...",
+      "TW": "福克斯近...",
+      "US": "the fako cooms near...",
+      "JP": "ファコ・コムズが近づいて...",
+      "KR": "푸드 코미디가 가까운 곳에 ..."
+    }
   },
   "we inch closer to fako reactor, the greatest zombie escape map that has ever zombie escaped": {
     "Translation": "we inch closer to fako reactor, the greatest zombie escape map that has ever zombie escaped",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "we inch closer to fako reactor, the greatest zombie escape map that has ever zombie escaped",
+      "JP": "私たちはファコ反応器に近づいて、ゾンビが逃げたことのある最大のゾンビ脱出地図です。",
+      "KR": "우리는 파코 반응기, 가장 큰 좀비 탈출 지도에 더 가까이, 좀비가 탈출 한"
+    }
   },
   "aerith my beloved babe": {
     "Translation": "aerith my beloved babe",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爱情 爱情 爱情 爱情 爱情",
+      "TW": "愛情 愛情 愛情 愛情 愛情",
+      "US": "aerith my beloved babe",
+      "JP": "愛するベイビー 愛するベイビー",
+      "KR": "에어리트 나의 사랑하는 아기"
+    }
   },
   "embrace the door and lord goober will open it...": {
     "Translation": "embrace the door and lord goober will open it...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拥抱门,戈伯先生会打开门。",
+      "TW": "擁抱門,戈伯先生會開啟門。",
+      "US": "embrace the door and lord goober will open it...",
+      "JP": "ドアを抱きしめて、ゴーバー先生が開く。",
+      "KR": "문을 껴안고, 고버 씨가 열리라."
+    }
   },
   "i promise...": {
     "Translation": "i promise...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我承诺......",
+      "TW": "我承諾......",
+      "US": "i promise...",
+      "JP": "約束...",
+      "KR": "나는 약속한다..."
+    }
   },
   "GATE OPENING IN 40 SECONDS": {
     "Translation": "GATE OPENING IN 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 40 秒后打开！",
+      "TW": "大門將在 40 秒後開啟！",
+      "US": "Gate opens in 40 seconds!",
+      "JP": "40秒後にゲートが開く！",
+      "KR": "40초 후 정문이 열립니다!"
+    }
   },
   "ttifa door #4, my love": {
     "Translation": "ttifa door #4, my love",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Ttifa 门 #4 我的爱情",
+      "TW": "Ttifa 門 #4 我的愛情",
+      "US": "ttifa door #4, my love",
+      "JP": "ttifa ドア #4 私の愛",
+      "KR": ""
+    }
   },
   "GATE OPENING IN 10 SECONDS": {
     "Translation": "GATE OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   "let there be barrels": {
     "Translation": "let there be barrels",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让酒吧有",
+      "TW": "讓酒吧有",
+      "US": "let there be barrels",
+      "JP": "バレエが残る",
+      "KR": "배럴이 있어야 합니다."
+    }
   },
   "the bridge doth disappear'eth...": {
     "Translation": "the bridge doth disappear'eth...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那座大桥就消失了......",
+      "TW": "那座大橋就消失了......",
+      "US": "the bridge doth disappear'eth...",
+      "JP": "橋が消えてしまい・・・。",
+      "KR": "다리가 사라지고 나서..."
+    }
   },
   "thou must'eth find'eth le bridge": {
     "Translation": "thou must'eth find'eth le bridge",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你必须找到,你必须找到,你必须找到桥梁。",
+      "TW": "你必須找到,你必須找到,你必須找到橋樑。",
+      "US": "thou must'eth find'eth le bridge",
+      "JP": "あなたがたは、橋を見つけるべきである。",
+      "KR": "당신은 다리를 찾아야 합니다."
+    }
   },
   "mama": {
     "Translation": "mama",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "妈妈",
+      "TW": "媽媽",
+      "US": "mama",
+      "JP": "ママ",
+      "KR": "어머니"
+    }
   },
   "papa": {
     "Translation": "papa",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爸爸",
+      "TW": "爸爸",
+      "US": "papa",
+      "JP": "パパ",
+      "KR": "아빠"
+    }
   },
   "the iconic button of yore has been pressed": {
     "Translation": "the iconic button of yore has been pressed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Yore 的标志性按钮已被压缩",
+      "TW": "Yore 的標誌性按鈕已被壓縮",
+      "US": "the iconic button of yore has been pressed",
+      "JP": "Yoreのボタンが押されました。",
+      "KR": "Yore의 아이콘 버튼이 눌러졌습니다."
+    }
   },
   "HOLD FOR 40 SECONDS": {
     "Translation": "HOLD FOR 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "HOLD FOR 40 SECONDS",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   "best song coming up ": {
     "Translation": "best song coming up ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳歌曲上映",
+      "TW": "最佳歌曲上映",
+      "US": "best song coming up",
+      "JP": "最高の歌が上がる",
+      "KR": "최고의 노래가 올라오는"
+    }
   },
   "theres nothing": {
     "Translation": "theres nothing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无所不在",
+      "TW": "無所不在",
+      "US": "theres nothing",
+      "JP": "何もない",
+      "KR": "아무것도  ⁇ 지"
+    }
   },
   "to fear": {
     "Translation": "to fear",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要害怕",
+      "TW": "要害怕",
+      "US": "to fear",
+      "JP": "恐れること",
+      "KR": "두려워하는 것"
+    }
   },
   "your saviors": {
     "Translation": "your saviors",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你的救世主",
+      "TW": "你的救世主",
+      "US": "your saviors",
+      "JP": "あなたの救い主",
+      "KR": "당신의 구원자들"
+    }
   },
   "are here": {
     "Translation": "are here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是这里",
+      "TW": "是這裡",
+      "US": "are here",
+      "JP": "こっち",
+      "KR": "여기에 있다"
+    }
   },
   "the ship is coming down": {
     "Translation": "the ship is coming down",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船即将降落",
+      "TW": "船即將降落",
+      "US": "the ship is coming down",
+      "JP": "船が降りてくる。",
+      "KR": "배가 내려오고 있다."
+    }
   },
   "oh me oh my, the fako, it cry": {
     "Translation": "oh me oh my, the fako, it cry",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我的,我的,我的,我的,我的,我的,我的,我的。",
+      "TW": "我的,我的,我的,我的,我的,我的,我的,我的。",
+      "US": "oh me oh my, the fako, it cry",
+      "JP": "あああああああああああああああああ",
+      "KR": ""
+    }
   },
   "coming down": {
     "Translation": "coming down",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下降",
+      "TW": "下降",
+      "US": "coming down",
+      "JP": "降りる",
+      "KR": "내려오는"
+    }
   },
   "the fako is...": {
     "Translation": "the fako is...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "法科是......",
+      "TW": "法科是......",
+      "US": "the fako is...",
+      "JP": "ファコは・・・",
+      "KR": "파코는 ..."
+    }
   },
   "right behind that gate there!": {
     "Translation": "right behind that gate there!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "就在那门后面!",
+      "TW": "就在那門後面!",
+      "US": "right behind that gate there!",
+      "JP": "その門の後ろに!",
+      "KR": "바로 그 문 뒤에!"
+    }
   },
   "open it open it open it open it": {
     "Translation": "open it open it open it open it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打开它 打开它 打开它 打开它",
+      "TW": "開啟它 開啟它 開啟它 開啟它",
+      "US": "open it open it open it open it",
+      "JP": "オープン オープン オープン オープン",
+      "KR": "열기 열기 열기 열기 열기 열기 열기 열기 열기 열기"
+    }
   },
   "GATE OPENING IN 45 SECONDS": {
     "Translation": "GATE OPENING IN 45 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 45 秒后打开！",
+      "TW": "大門將在 45 秒後開啟！",
+      "US": "Gate opens in 45 seconds!",
+      "JP": "45秒後にゲートが開く！",
+      "KR": "45초 후 정문이 열립니다!"
+    }
   },
   "the second iconic button of yore has been pressed": {
     "Translation": "the second iconic button of yore has been pressed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "the second iconic button of yore has been pressed",
+      "JP": "",
+      "KR": "Yore의 두 번째 아이콘 버튼이 눌러졌습니다."
+    }
   },
   "we'll start the epic journey of ze_ffvii_fako_reactor": {
     "Translation": "we'll start the epic journey of ze_ffvii_fako_reactor",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将开始 ze_ffvii_fako_reactor 的传奇旅程",
+      "TW": "我們將開始 ze_ffvii_fako_reactor 的傳奇旅程",
+      "US": "we'll start the epic journey of ze_ffvii_fako_reactor",
+      "JP": "エピックな旅を始めます ze_ffvii_fako_reactor",
+      "KR": ""
+    }
   },
   "GATE CLOSES IN 45 SECONDS": {
     "Translation": "GATE CLOSES IN 45 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在45秒内关闭",
+      "TW": "門在45秒內關閉",
+      "US": "GATE CLOSES IN 45 SECONDS",
+      "JP": "",
+      "KR": "45초 안에 문을 닫습니다."
+    }
   },
   "FINAL HOLD": {
     "Translation": "FINAL HOLD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最终保留",
+      "TW": "最終保留",
+      "US": "FINAL HOLD",
+      "JP": "最終保有",
+      "KR": "최종 홀드"
+    }
   },
   "END OF THE WORLD IN 50 SECONDS": {
     "Translation": "END OF THE WORLD IN 50 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒内世界的终结",
+      "TW": "50秒內世界的終結",
+      "US": "END OF THE WORLD IN 50 SECONDS",
+      "JP": "50秒で世界の終わり",
+      "KR": "50초 만에 세계의 끝"
+    }
   },
   "this is the end for you...fako reactor...": {
     "Translation": "this is the end for you...fako reactor...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这就是你......Fako反应堆的结局......",
+      "TW": "這就是你......Fako反應堆的結局......",
+      "US": "this is the end for you...fako reactor...",
+      "JP": "これが、あなたにとっての終わり...ファコ・レイヤー...",
+      "KR": "이것은 당신을위한 끝입니다 ... 파코 반응기 ..."
+    }
   },
   "END OF THE WORLD IN 40 SECONDS": {
     "Translation": "END OF THE WORLD IN 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒内世界的终结",
+      "TW": "40秒內世界的終結",
+      "US": "END OF THE WORLD IN 40 SECONDS",
+      "JP": "40秒で世界の終わり",
+      "KR": "40초 만에 세계의 종말"
+    }
   },
   "END OF THE WORLD IN 30 SECONDS": {
     "Translation": "END OF THE WORLD IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内世界的终结",
+      "TW": "30秒內世界的終結",
+      "US": "END OF THE WORLD IN 30 SECONDS",
+      "JP": "30秒で世界の終わり",
+      "KR": "30초 만에 세계의 종말"
+    }
   },
   "END OF THE WORLD IN 20 SECONDS": {
     "Translation": "END OF THE WORLD IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内世界的终结",
+      "TW": "20秒內世界的終結",
+      "US": "END OF THE WORLD IN 20 SECONDS",
+      "JP": "20秒で世界の終わり",
+      "KR": "20초 만에 세계의 종말"
+    }
   },
   "GET READY FOR LASERS": {
     "Translation": "GET READY FOR LASERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备好激光",
+      "TW": "準備好鐳射",
+      "US": "GET READY FOR LASERS",
+      "JP": "レーザーの準備",
+      "KR": "레이저를 준비하라"
+    }
   },
   "END OF THE WORLD IN 10 SECONDS": {
     "Translation": "END OF THE WORLD IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内世界的终结",
+      "TW": "10秒內世界的終結",
+      "US": "END OF THE WORLD IN 10 SECONDS",
+      "JP": "10秒で世界の終わり",
+      "KR": "10초 만에 세계의 끝"
+    }
   },
   "the door closeth": {
     "Translation": "the door closeth",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭",
+      "TW": "門關閉",
+      "US": "the door closeth",
+      "JP": "ドアが閉まる",
+      "KR": "문이 닫혀"
+    }
   },
   "LOOK OUT": {
     "Translation": "LOOK OUT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外观",
+      "TW": "外觀",
+      "US": "LOOK OUT",
+      "JP": "外見",
+      "KR": "밖으로 나가라"
+    }
   },
   "YOU'VE BEATEN FAKO REACTOR!!!!!": {
     "Translation": "YOU'VE BEATEN FAKO REACTOR!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您已被称为Beaten Fako Reactor!!!",
+      "TW": "您已被稱為Beaten Fako Reactor!!!",
+      "US": "YOU'VE BEATEN FAKO REACTOR!!!!!",
+      "JP": "ビートン・ファコ・レイクター!!!",
+      "KR": "당신은 베이틴 파코 리커를 가지고있다!!!"
+    }
   },
   "t-tifa door #4, my love": {
     "Translation": "t-tifa door #4, my love",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "t-tifa 门 #4 我的爱情",
+      "TW": "t-tifa 門 #4 我的愛情",
+      "US": "t-tifa door #4, my love",
+      "JP": "t-tifa ドア #4 私の愛",
+      "KR": "T-tifa 문 #4, 나의 사랑"
+    }
   },
   " GATE OPENING IN 15 SECONDS ": {
     "Translation": " GATE OPENING IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   " DEFEND DEFEND DEFEND ": {
     "Translation": " DEFEND DEFEND DEFEND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御防御防御防御防御防御防御防御防御防御防御防御",
+      "TW": "防禦防禦防禦防禦防禦防禦防禦防禦防禦防禦防禦防禦",
+      "US": "DEFEND DEFEND DEFEND",
+      "JP": "防御防御防御防御防御防御防御防御防御防御防御防御防御防御防御防御防御",
+      "KR": ""
+    }
   },
   " GATE OPENING IN 5 SECONDS ": {
     "Translation": " GATE OPENING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 5 秒后打开！",
+      "TW": "大門將在 5 秒後開啟！",
+      "US": "Gate opens in 5 seconds!",
+      "JP": "5秒後にゲートが開く！",
+      "KR": "5초 후 정문이 열립니다!"
+    }
   },
   " ANNOYING BARRIER OPENS IN 15 SECONDS ": {
     "Translation": " ANNOYING BARRIER OPENS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内开启新门槛",
+      "TW": "15秒內開啟新門檻",
+      "US": "ANNOYING BARRIER OPENS IN 15 SECONDS",
+      "JP": "ブレーキは15秒で開きます。",
+      "KR": "15초 안에 오픈할 수 있는 갱신 장벽"
+    }
   },
   " ANNOYING BARRIER OPENING ": {
     "Translation": " ANNOYING BARRIER OPENING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开幕式 开幕式",
+      "TW": "開幕式 開幕式",
+      "US": "ANNOYING BARRIER OPENING",
+      "JP": "オープン障壁の更新",
+      "KR": "개방 장벽의 개방"
+    }
   },
   "HOLD FOR 30 SECONDS": {
     "Translation": "HOLD FOR 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "HOLD FOR 30 SECONDS",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   }
 }

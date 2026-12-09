@@ -1,134 +1,327 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ZE_FFVII_COSMO_CANYON": {
     "Translation": "ZE_FFVII_COSMO_CANYON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_FFVII_COSMO_CANYON",
+      "TW": "ZE_FFVII_COSMO_CANYON",
+      "US": "ZE_FFVII_COSMO_CANYON",
+      "JP": "ZE_FFVII_COSMO_CANYON",
+      "KR": "ZE_FFVII_COSMO_CANYON"
+    }
   },
   "Map by Headshooter.SC & HaRyDe": {
     "Translation": "Map by Headshooter.SC & HaRyDe",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Headshooter.SC & HaRyDe",
+      "TW": "地圖作者：Headshooter.SC & HaRyDe",
+      "US": "Map by Headshooter.SC & HaRyDe",
+      "JP": "マップ制作：Headshooter.SC & HaRyDe",
+      "KR": "맵 제작: Headshooter.SC & HaRyDe"
+    }
   },
   "WARMUP ROUND": {
     "Translation": "WARMUP ROUND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   "NORMAL MODE": {
     "Translation": "NORMAL MODE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "普通模式",
+      "TW": "普通模式",
+      "US": "Normal mode",
+      "JP": "ノーマルモード",
+      "KR": "일반 모드"
+    }
   },
   "[Cloud] Hmm.. Seems like the engines are broken.. We are stuck in the middle of this desert!": {
     "Translation": "[Cloud] Hmm.. Seems like the engines are broken.. We are stuck in the middle of this desert!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来像发动机被打破......我们陷入了这个沙漠的中间!",
+      "TW": "看起來像發動機被打破......我們陷入了這個沙漠的中間!",
+      "US": "[Cloud] Hmm.. Seems like the engines are broken.. We are stuck in the middle of this desert!",
+      "JP": "エンジンが壊れてしまったように見える...私たちはこの砂漠の真ん中に閉じ込められている!",
+      "KR": "[Cloud] Hmm.. 엔진이 찢어지는 것처럼 보인다..우리는 이 사막의 중간에 갇혀 있습니다!"
+    }
   },
   "[RedXIII] Do not worry. I know this place.. I was born in here..": {
     "Translation": "[RedXIII] Do not worry. I know this place.. I was born in here..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要担心,我知道这个地方......我出生在这里。",
+      "TW": "不要擔心,我知道這個地方......我出生在這裡。",
+      "US": "[RedXIII] Do not worry. I know this place.. I was born in here..",
+      "JP": "心配しないで、私はこの場所を知っています・・・私はここで生まれたのです。",
+      "KR": "[RedXIII] 걱정하지 마십시오.나는 이 곳을 알고있다..나는 여기에서 태어났다.."
+    }
   },
   "[Cloud] Well.. That means.. That we can find some staff to make our ship working again.. Right?": {
     "Translation": "[Cloud] Well.. That means.. That we can find some staff to make our ship working again.. Right?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[云] 好......这意味着......我们可以找到一些员工来让我们的船再次工作......对吗?",
+      "TW": "[雲] 好......這意味著......我們可以找到一些員工來讓我們的船再次工作......對嗎?",
+      "US": "[Cloud] Well.. That means.. That we can find some staff to make our ship working again.. Right?",
+      "JP": "[雲] いいえ・・・それは、私たちが船を再び動作させるためにスタッフを見つけることができることを意味します。",
+      "KR": "[클라우드] 괜찮습니다..그것은 우리가 우리 배를 다시 작동시키는 직원을 찾을 수 있다는 것을 의미합니다.."
+    }
   },
   "[RedXIII] Of course. But I need to do something first.. I will see you in the Gi Cave. ": {
     "Translation": "[RedXIII] Of course. But I need to do something first.. I will see you in the Gi Cave. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当然,但我必须先做一些事情......我会看到你在吉洞里。",
+      "TW": "當然,但我必須先做一些事情......我會看到你在吉洞裡。",
+      "US": "[RedXIII] Of course. But I need to do something first.. I will see you in the Gi Cave.",
+      "JP": "もちろん、まず何かをしなければなりませんが、私はあなたをギ洞窟で見るでしょう。",
+      "KR": "[RedXIII] 당연히, 그러나 먼저 뭔가를 해야 합니다..나는 Gi Cave에서 당신을 볼 것입니다."
+    }
   },
   "[RedXIII] There I will give you all the stuff you need. ": {
     "Translation": "[RedXIII] There I will give you all the stuff you need. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在那里,我会给你你所需要的一切。",
+      "TW": "在那裡,我會給你你所需要的一切。",
+      "US": "[RedXIII] There I will give you all the stuff you need.",
+      "JP": "そこでわたしはあなたがたに必要なすべてのものを与える。",
+      "KR": "[RedXIII] 거기서 내가 너희에게 너희가 필요로 하는 모든 것을 주겠다."
+    }
   },
   "[Cloud] No problem. I will wait for you in there..": {
     "Translation": "[Cloud] No problem. I will wait for you in there..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没问题,我会等你在那里。",
+      "TW": "沒問題,我會等你在那裡。",
+      "US": "[Cloud] No problem. I will wait for you in there..",
+      "JP": "こっちで待ってますよ～～～～～～",
+      "KR": "[클라우드] 아무런 문제가 없습니다.내가 그곳에서 당신을 기다릴 것입니다.."
+    }
   },
   "Cover here for 5 seconds before we clear this obstacle": {
     "Translation": "Cover here for 5 seconds before we clear this obstacle",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此处覆盖5秒,直到我们清除此障碍",
+      "TW": "此處覆蓋5秒,直到我們清除此障礙",
+      "US": "Cover here for 5 seconds before we clear this obstacle",
+      "JP": "この障壁を解消する前に5秒間ここをカバーします。",
+      "KR": "이 장애물을 해결하기 전에 5 초 동안 여기를 덮으십시오."
+    }
   },
   "We are almost at Cosmo Canyon": {
     "Translation": "We are almost at Cosmo Canyon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们几乎在Cosmo Canyon",
+      "TW": "我們幾乎在Cosmo Canyon",
+      "US": "We are almost at Cosmo Canyon",
+      "JP": "コスモ・カニオンに近い。",
+      "KR": "우리는 Cosmo Canyon에 있습니다."
+    }
   },
   "Defend here for 25 seconds until the gates open": {
     "Translation": "Defend here for 25 seconds until the gates open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保守这里25秒,直到门开放。",
+      "TW": "保守這裡25秒,直到門開放。",
+      "US": "Defend here for 25 seconds until the gates open",
+      "JP": "門が開くまで、ここで25秒間守ってください。",
+      "KR": "문이 열리기 전까지 25초 동안 여기에 머무르십시오."
+    }
   },
   "Gates are open. Welcome to Cosmo Canyon": {
     "Translation": "Gates are open. Welcome to Cosmo Canyon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放,欢迎来到Cosmo Canyon",
+      "TW": "門開放,歡迎來到Cosmo Canyon",
+      "US": "Gates are open. Welcome to Cosmo Canyon",
+      "JP": "ゲートが開いています コスモ・カニオンへようこそ",
+      "KR": "문이 열려 있습니다.Cosmo Canyon에 환영합니다."
+    }
   },
   "A player has picked up ELECTRO materia": {
     "Translation": "A player has picked up ELECTRO materia",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了电气物质",
+      "TW": "一名玩家收集了電氣物質",
+      "US": "A player has picked up ELECTRO materia",
+      "JP": "プレーヤーが電気物質を取り出した。",
+      "KR": "플레이어가 전기 물질을 획득했다."
+    }
   },
   "The barman will open the door in 5 seconds": {
     "Translation": "The barman will open the door in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "酒手将在5秒内打开门",
+      "TW": "酒手將在5秒內開啟門",
+      "US": "The barman will open the door in 5 seconds",
+      "JP": "バーマンは5秒でドアを開ける。",
+      "KR": "술꾼은 5초 안에 문을 열어야 한다."
+    }
   },
   "Zombies are coming. Defend Cosmo Bar for 25 seconds before we open the back door ": {
     "Translation": "Zombies are coming. Defend Cosmo Bar for 25 seconds before we open the back door ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies are coming. Defend Cosmo Bar for 25 seconds before we open the back door",
+      "JP": "ゾンビが来る! 後ろのドアを開ける前に25秒間コスモバーを守る",
+      "KR": "좀비가 오고 있습니다.우리가 뒤쪽 문을 열기 전에 25 초 동안 코스모 바를 방어하십시오."
+    }
   },
   "5 SECONDS LEFT": {
     "Translation": "5 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "FALL BACK": {
     "Translation": "FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "A player has picked up WIND materia": {
     "Translation": "A player has picked up WIND materia",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了WIND materia",
+      "TW": "一名玩家收集了WIND materia",
+      "US": "A player has picked up WIND materia",
+      "JP": "プレイヤーがウィンド・マテリアを獲得",
+      "KR": "플레이어가 WIND MATERIAL을 획득했습니다."
+    }
   },
   "[Red-XIII] Do not worry. I know this place.. I was born in here..": {
     "Translation": "[Red-XIII] Do not worry. I know this place.. I was born in here..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“不要担心,我知道这个地方......我出生在这里。",
+      "TW": "“不要擔心,我知道這個地方......我出生在這裡。",
+      "US": "[Red-XIII] Do not worry. I know this place.. I was born in here..",
+      "JP": "心配しないで、私はこの場所を知っています・・・私はここで生まれたのです。",
+      "KR": "[Red-XIII] 걱정하지 마십시오.나는 이 곳을 알고있다..나는 여기에서 태어났다.."
+    }
   },
   "[Red-XIII] Of course. But I need to do something first.. I will see you in the Gi Cave. ": {
     "Translation": "[Red-XIII] Of course. But I need to do something first.. I will see you in the Gi Cave. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当然,但我必须先做一些事情......我会见到你在吉洞里。",
+      "TW": "當然,但我必須先做一些事情......我會見到你在吉洞裡。",
+      "US": "[Red-XIII] Of course. But I need to do something first.. I will see you in the Gi Cave.",
+      "JP": "もちろん、まず何かをしなければなりませんが、私はあなたをギ洞窟で見るでしょう。",
+      "KR": "[Red-XIII] 물론.하지만 먼저 뭔가를 해야합니다..나는 Gi Cave에서 당신을 볼 것입니다."
+    }
   },
   "[Red-XIII] There I will give you all the stuff you need. ": {
     "Translation": "[Red-XIII] There I will give you all the stuff you need. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在那里,我将给你所有你需要的东西。",
+      "TW": "在那裡,我將給你所有你需要的東西。",
+      "US": "[Red-XIII] There I will give you all the stuff you need.",
+      "JP": "そこでわたしはあなたがたに必要なすべてのものを与える。",
+      "KR": "[Red-XIII] 거기서 내가 너희에게 필요한 모든 것을 주리라."
+    }
   },
   "A player has picked up EARTH materia": {
     "Translation": "A player has picked up EARTH materia",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了地球物质",
+      "TW": "一名玩家收集了地球物質",
+      "US": "A player has picked up EARTH materia",
+      "JP": "プレイヤーが地球の物質を取り上げた。",
+      "KR": "한 플레이어가 지구 물질을 획득했습니다."
+    }
   },
   "THE EXPLOSIVE WILL BLOW UP THE ROCK IN 25 SECONDS": {
     "Translation": "THE EXPLOSIVE WILL BLOW UP THE ROCK IN 25 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸物将在25秒内击落岩石",
+      "TW": "爆炸物將在25秒內擊落岩石",
+      "US": "THE EXPLOSIVE WILL BLOW UP THE ROCK IN 25 SECONDS",
+      "JP": "爆発物が25秒で岩を落とす",
+      "KR": "폭발물이 25초 안에 록을  ⁇ 다."
+    }
   }
 }

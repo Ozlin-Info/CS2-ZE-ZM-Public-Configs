@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Farmhouse Escape! ": {
     "Translation": " Farmhouse Escape! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "农场逃跑!",
+      "TW": "農場逃跑!",
+      "US": "Farmhouse Escape!",
+      "JP": "農家逃げる!",
+      "KR": "농장 탈출!"
+    }
   },
   " Created by Jack Bauer ": {
     "Translation": " Created by Jack Bauer ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由Jack Bauer创作",
+      "TW": "由Jack Bauer創作",
+      "US": "Created by Jack Bauer",
+      "JP": "ジャック・バウアーの創作",
+      "KR": "Jack Bauer에 의해 만들어진"
+    }
   },
   " For any information contact me on steam Steam Community ID  JackBauer123 ": {
     "Translation": " For any information contact me on steam Steam Community ID  JackBauer123 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如需任何资讯,请联络 Steam 社区 ID JackBauer123",
+      "TW": "如需任何資訊,請聯絡 Steam 社群 ID JackBauer123",
+      "US": "For any information contact me on steam Steam Community ID  JackBauer123",
+      "JP": "詳細については、Steam Community ID JackBauer123 で私に連絡してください。",
+      "KR": "모든 정보는 Steam 커뮤니티 ID JackBauer123에서 저희에게 연락하십시오."
+    }
   },
   " YOU ARE PLAYING ON EASY DIFFICULTY!! NOOBS!! ": {
     "Translation": " YOU ARE PLAYING ON EASY DIFFICULTY!! NOOBS!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你玩得很容易的麻烦!!! NOOBS!!!",
+      "TW": "你玩得很容易的麻煩!!! NOOBS!!!",
+      "US": "YOU ARE PLAYING ON EASY DIFFICULTY!! NOOBS!!",
+      "JP": "難易度が低い!! ノーブス!!",
+      "KR": "쉬운 차이로 놀고 있습니까!!"
+    }
   },
   " For any information contact me on steam Steam Community ID -- JackBauer123 ": {
     "Translation": " For any information contact me on steam Steam Community ID -- JackBauer123 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有关任何信息,请在 Steam 社区 ID 联系我 - JackBauer123",
+      "TW": "有關任何資訊,請在 Steam 社群 ID 聯絡我 - JackBauer123",
+      "US": "For any information contact me on steam Steam Community ID -- JackBauer123",
+      "JP": "情報については、Steam コミュニティ ID で私に連絡してください - JackBauer123",
+      "KR": "모든 정보는 Steam 커뮤니티 ID - JackBauer123에서 저희에게 연락하십시오."
+    }
   }
 }

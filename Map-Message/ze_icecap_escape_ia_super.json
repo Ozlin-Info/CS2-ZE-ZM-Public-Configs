@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "热身回合...攀登岛屿...": {
     "Translation": "Warm-up round... climbing the island...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合...攀登岛屿...",
+      "TW": "熱身回合...攀登島嶼...",
+      "US": "Warm-up round... climbing the island...",
+      "JP": "熱い回り...島に登る...",
+      "KR": "뜨거운 회전 ... 섬에 올라가는 ..."
+    }
   },
   "无皮肤": {
     "Translation": "No skin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无皮肤",
+      "TW": "無皮膚",
+      "US": "No skin",
+      "JP": "皮膚なし",
+      "KR": "피부 없음"
+    }
   },
   "模式正在加载中...": {
     "Translation": "Loading mode...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "模式正在加载中...",
+      "TW": "模式正在載入中...",
+      "US": "Loading mode...",
+      "JP": "モデルは充電中...",
+      "KR": "모드는 충전 중에 ..."
+    }
   }
 }

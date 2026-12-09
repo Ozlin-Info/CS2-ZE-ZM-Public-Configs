@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Ma/l/go": {
     "Translation": "Map by Ma/l/go",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Ma/l/go",
+      "TW": "地圖作者：Ma/l/go",
+      "US": "Map by Ma/l/go",
+      "JP": "マップ制作：Ma/l/go",
+      "KR": "맵 제작: Ma/l/go"
+    }
   },
   "45": {
     "Translation": "45",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45",
+      "TW": "45",
+      "US": "45",
+      "JP": "45",
+      "KR": "45"
+    }
   },
   "30": {
     "Translation": "30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   "15": {
     "Translation": "15",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   "5": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   " HEAL Materia has been found. ": {
     "Translation": " HEAL Materia has been found. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "健康物质已被发现。",
+      "TW": "健康物質已被發現。",
+      "US": "HEAL Materia has been found.",
+      "JP": "健康物質が見つかりました。",
+      "KR": "건강한 물질이 발견되었습니다."
+    }
   }
 }

@@ -1,214 +1,535 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "PRESS ALL 3 LEVERS TO OPEN THE GATES UP AHEAD": {
     "Translation": "PRESS ALL 3 LEVERS TO OPEN THE GATES UP AHEAD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打印所有3个门,打开门",
+      "TW": "列印所有3個門,開啟門",
+      "US": "PRESS ALL 3 LEVERS TO OPEN THE GATES UP AHEAD",
+      "JP": "すべての3つの扉を開け、頭にドアを開けます。",
+      "KR": ""
+    }
   },
   "THE FIRST LEVER HAS BEEN PRESSED": {
     "Translation": "THE FIRST LEVER HAS BEEN PRESSED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一张被打印了",
+      "TW": "第一張被列印了",
+      "US": "THE FIRST LEVER HAS BEEN PRESSED",
+      "JP": "最初にプレッシャーをしました。",
+      "KR": "첫 번째는 압박을 받았습니다."
+    }
   },
   "THE SECOND LEVER HAS BEEN PRESSED": {
     "Translation": "THE SECOND LEVER HAS BEEN PRESSED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二名被压迫",
+      "TW": "第二名被壓迫",
+      "US": "THE SECOND LEVER HAS BEEN PRESSED",
+      "JP": "",
+      "KR": "두 번째는 압박을 받았습니다."
+    }
   },
   "ONE MORE TO GO...": {
     "Translation": "ONE MORE TO GO...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有一个要去......",
+      "TW": "還有一個要去......",
+      "US": "ONE MORE TO GO...",
+      "JP": "もうひとつ行く...",
+      "KR": "더 가야 할 것들..."
+    }
   },
   "ALL LEVERS HAVE BEEN PRESSED": {
     "Translation": "ALL LEVERS HAVE BEEN PRESSED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有人都被压迫",
+      "TW": "所有人都被壓迫",
+      "US": "ALL LEVERS HAVE BEEN PRESSED",
+      "JP": "すべてのペットが圧迫された。",
+      "KR": "모두가 압박을 받았습니다."
+    }
   },
   "THE GATES ARE OPENING IN 30 SECONDS": {
     "Translation": "THE GATES ARE OPENING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内开放",
+      "TW": "門在30秒內開放",
+      "US": "THE GATES ARE OPENING IN 30 SECONDS",
+      "JP": "ドアは30秒で開きます。",
+      "KR": "문은 30초 안에 열립니다."
+    }
   },
   "THE GATES ARE OPENING": {
     "Translation": "THE GATES ARE OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门正在开放",
+      "TW": "門正在開放",
+      "US": "THE GATES ARE OPENING",
+      "JP": "門が開いている",
+      "KR": "문이 열려있다"
+    }
   },
   "FALL BACK TOWARDS THE TOWER": {
     "Translation": "FALL BACK TOWARDS THE TOWER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "落后塔 落后塔",
+      "TW": "落後塔 落後塔",
+      "US": "FALL BACK TOWARDS THE TOWER",
+      "JP": "タワーを落とす。",
+      "KR": "탑을 뒤로 돌리며"
+    }
   },
   "ONE LEVER HAS BEEN PRESSED": {
     "Translation": "ONE LEVER HAS BEEN PRESSED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人被压迫",
+      "TW": "有人被壓迫",
+      "US": "ONE LEVER HAS BEEN PRESSED",
+      "JP": "圧迫された人",
+      "KR": "한 명이 압박을 받았다."
+    }
   },
   "NOW FIND THE FINAL LEVER": {
     "Translation": "NOW FIND THE FINAL LEVER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在找到了最后的底部",
+      "TW": "現在找到了最後的底部",
+      "US": "NOW FIND THE FINAL LEVER",
+      "JP": "最後のレベルを見つける",
+      "KR": "최종 레버를 찾으세요."
+    }
   },
   "BOTH LEVERS HAVE BEEN PRESSED": {
     "Translation": "BOTH LEVERS HAVE BEEN PRESSED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上帝被压迫",
+      "TW": "上帝被壓迫",
+      "US": "BOTH LEVERS HAVE BEEN PRESSED",
+      "JP": "レイアウトが圧迫された",
+      "KR": "⁇ 은 압박을 받았습니다."
+    }
   },
   "THE GATE WILL OPEN IN 30 SECONDS": {
     "Translation": "THE GATE WILL OPEN IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 30 秒后打开！",
+      "TW": "大門將在 30 秒後開啟！",
+      "US": "Gate opens in 30 seconds!",
+      "JP": "30秒後にゲートが開く！",
+      "KR": "30초 후 정문이 열립니다!"
+    }
   },
   "THE GATE IS OPENING": {
     "Translation": "THE GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门正在开放",
+      "TW": "門正在開放",
+      "US": "THE GATE IS OPENING",
+      "JP": "ドアがオープン",
+      "KR": "문이 열려있다"
+    }
   },
   "FALL BACK": {
     "Translation": "FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "THE ELEVATOR IS LEAVING IN 15 SECONDS": {
     "Translation": "THE ELEVATOR IS LEAVING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在15秒内升起",
+      "TW": "電梯在15秒內升起",
+      "US": "THE ELEVATOR IS LEAVING IN 15 SECONDS",
+      "JP": "エレベーターは15秒で走る。",
+      "KR": "엘리베이터가 15초 안에 떨어진다."
+    }
   },
   "THE ELEVATOR IS LEAVING": {
     "Translation": "THE ELEVATOR IS LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降者正在下楼",
+      "TW": "升降者正在下樓",
+      "US": "THE ELEVATOR IS LEAVING",
+      "JP": "エレベーターが降りる",
+      "KR": "엘리베이터가 내려가고 있다."
+    }
   },
   "THE GATE WILL OPEN IN 60 SECONDS": {
     "Translation": "THE GATE WILL OPEN IN 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 60 秒后打开！",
+      "TW": "大門將在 60 秒後開啟！",
+      "US": "Gate opens in 60 seconds!",
+      "JP": "60秒後にゲートが開く！",
+      "KR": "60초 후 정문이 열립니다!"
+    }
   },
   "FIND A HIDING SPOT AND HOLD OUT UNTIL THEN": {
     "Translation": "FIND A HIDING SPOT AND HOLD OUT UNTIL THEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寻找一个隐藏点,并保持它",
+      "TW": "尋找一個隱藏點,並保持它",
+      "US": "FIND A HIDING SPOT AND HOLD OUT UNTIL THEN",
+      "JP": "隠し場所を見つけて、その場所から抜け出してください。",
+      "KR": "숨겨진 장소를 찾고 그 밖으로 나가라."
+    }
   },
   "10 SECONDS LEFT": {
     "Translation": "10 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "THE GATE IS OPEN": {
     "Translation": "THE GATE IS OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的",
+      "TW": "門是開放的",
+      "US": "THE GATE IS OPEN",
+      "JP": "ドアが開いています。",
+      "KR": "문이 열려있다"
+    }
   },
   "HOLD HERE UNTIL THE DOORS OPEN": {
     "Translation": "HOLD HERE UNTIL THE DOORS OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持在门口开放",
+      "TW": "保持在門口開放",
+      "US": "HOLD HERE UNTIL THE DOORS OPEN",
+      "JP": "ドアを開けながらここに留まる。",
+      "KR": "문을 열고 여기에 머무르십시오."
+    }
   },
   "THE GATE WILL OPEN IN 10 SECONDS": {
     "Translation": "THE GATE WILL OPEN IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   "THE OUTER GATE WILL OPEN IN 10 SECONDS": {
     "Translation": "THE OUTER GATE WILL OPEN IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外门将在10秒内打开",
+      "TW": "外門將在10秒內開啟",
+      "US": "THE OUTER GATE WILL OPEN IN 10 SECONDS",
+      "JP": "外の門は10秒で開きます。",
+      "KR": "10초 안에 문이 열리다."
+    }
   },
   "THE OUTER GATE IS OPENING": {
     "Translation": "THE OUTER GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外门正在开放",
+      "TW": "外門正在開放",
+      "US": "THE OUTER GATE IS OPENING",
+      "JP": "外の門が開いている。",
+      "KR": "외부 문이 열려있다."
+    }
   },
   "HOLD FOR 20 SECONDS": {
     "Translation": "HOLD FOR 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "HOLD FOR 20 SECONDS",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "ELEVATOR IS LEAVING IN 10 SECONDS": {
     "Translation": "ELEVATOR IS LEAVING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在10秒内下跌",
+      "TW": "電梯在10秒內下跌",
+      "US": "ELEVATOR IS LEAVING IN 10 SECONDS",
+      "JP": "エレベーターは10秒で上昇",
+      "KR": "엘리베이터가 10초 안에 떨어진다."
+    }
   },
   "ELEVATOR IS LEAVING IN 5 SECONDS": {
     "Translation": "ELEVATOR IS LEAVING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在5秒内下跌",
+      "TW": "電梯在5秒內下跌",
+      "US": "ELEVATOR IS LEAVING IN 5 SECONDS",
+      "JP": "エレベーターが5秒で上昇",
+      "KR": "엘리베이터가 5초 안에 떨어진다"
+    }
   },
   "ELEVATOR IS LEAVING": {
     "Translation": "ELEVATOR IS LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降者正在下楼",
+      "TW": "升降者正在下樓",
+      "US": "ELEVATOR IS LEAVING",
+      "JP": "エレベーターが上昇",
+      "KR": "엘리베이터가 움직인다"
+    }
   },
   "THE GATES WILL OPEN IN 10 SECONDS": {
     "Translation": "THE GATES WILL OPEN IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在10秒内打开",
+      "TW": "門將在10秒內開啟",
+      "US": "THE GATES WILL OPEN IN 10 SECONDS",
+      "JP": "ドアは10秒で開きます。",
+      "KR": "문은 10초 안에 열리게 됩니다."
+    }
   },
   "THE TOWER GATE WILL OPEN IN 15 SECONDS": {
     "Translation": "THE TOWER GATE WILL OPEN IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "塔门将在15秒内开放",
+      "TW": "塔門將在15秒內開放",
+      "US": "THE TOWER GATE WILL OPEN IN 15 SECONDS",
+      "JP": "タワーゲートは15秒で開きます。",
+      "KR": "탑 문은 15초 안에 열립니다."
+    }
   },
   "THE TOWER GATE IS OPEN": {
     "Translation": "THE TOWER GATE IS OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "塔门开放",
+      "TW": "塔門開放",
+      "US": "THE TOWER GATE IS OPEN",
+      "JP": "タワーの門が開いています。",
+      "KR": "탑 문이 열려 있습니다."
+    }
   },
   "THE UPPER TOWER GATE WILL OPEN IN 20 SECONDS": {
     "Translation": "THE UPPER TOWER GATE WILL OPEN IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一座塔门将在20秒内开放",
+      "TW": "上一座塔門將在20秒內開放",
+      "US": "THE UPPER TOWER GATE WILL OPEN IN 20 SECONDS",
+      "JP": "トップタワーの門は20秒で開かれます。",
+      "KR": "상단 타워 문은 20초 안에 열립니다."
+    }
   },
   "THE UPPER TOWER GATE IS OPEN": {
     "Translation": "THE UPPER TOWER GATE IS OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "顶塔门已开放",
+      "TW": "頂塔門已開放",
+      "US": "THE UPPER TOWER GATE IS OPEN",
+      "JP": "トップタワーの門が開かれている。",
+      "KR": "상단 타워 문이 열려 있습니다."
+    }
   },
   "THE GATE WILL OPEN IN 15 SECONDS": {
     "Translation": "THE GATE WILL OPEN IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   "FIND A HIDING SPOT AND HOLD OUT FOR 60 SECONDS": {
     "Translation": "FIND A HIDING SPOT AND HOLD OUT FOR 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找一个隐藏点,保持60秒",
+      "TW": "找一個隱藏點,保持60秒",
+      "US": "FIND A HIDING SPOT AND HOLD OUT FOR 60 SECONDS",
+      "JP": "隠し場所を見つけ、60秒間外に保つ。",
+      "KR": "숨겨진 장소를 찾고 60초 동안 밖으로 나가십시오."
+    }
   },
   "CLIMB THE TOWER": {
     "Translation": "CLIMB THE TOWER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天气塔",
+      "TW": "天氣塔",
+      "US": "CLIMB THE TOWER",
+      "JP": "",
+      "KR": "클리밍 타워"
+    }
   },
   "HOLD FOR 15 SECONDS": {
     "Translation": "HOLD FOR 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "HOLD FOR 15 SECONDS",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "FALL BACK TOWARDS THE TOP": {
     "Translation": "FALL BACK TOWARDS THE TOP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下跌的市场上涨",
+      "TW": "下跌的市場上漲",
+      "US": "FALL BACK TOWARDS THE TOP",
+      "JP": "FALL BACK トップ トップ",
+      "KR": "상단 상단 상단 상단 상단 상단"
+    }
   },
   "IT'S COMING": {
     "Translation": "IT'S COMING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它来了",
+      "TW": "它來了",
+      "US": "IT'S COMING",
+      "JP": "それが来る",
+      "KR": "그것은 오고"
+    }
   },
   "PREPARE YOURSELF": {
     "Translation": "PREPARE YOURSELF",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备自己",
+      "TW": "準備自己",
+      "US": "PREPARE YOURSELF",
+      "JP": "自己準備",
+      "KR": "자신을 준비하라"
+    }
   },
   "THE ZOMBIE CAGE IS OPEN": {
     "Translation": "THE ZOMBIE CAGE IS OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE ZOMBIE CAGE IS OPEN",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

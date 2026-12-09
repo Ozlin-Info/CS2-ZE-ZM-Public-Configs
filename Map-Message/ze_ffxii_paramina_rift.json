@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE FFXII PARAMINA RIFT ": {
     "Translation": " ZE FFXII PARAMINA RIFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "FFXII 帕拉米纳里夫特",
+      "TW": "FFXII 帕拉米納裡夫特",
+      "US": "ZE FFXII PARAMINA RIFT",
+      "JP": "FFXII パラミナ リフト",
+      "KR": "파라미나 리프트 파라미나 리프트"
+    }
   },
   " [STAGE 1] PARAMINA RIFT ": {
     "Translation": " [STAGE 1] PARAMINA RIFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[STAGE 1] PARAMINA RIFT",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Stage 1  Find a way through Paramina Rift and locate the ": {
     "Translation": "Stage 1  Find a way through Paramina Rift and locate the ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "步骤1 通过 Paramina Rift 找到路径,并找到",
+      "TW": "步驟1 透過 Paramina Rift 找到路徑,並找到",
+      "US": "Stage 1  Find a way through Paramina Rift and locate the",
+      "JP": "ステージ1 パラミナリフトを通して道を見つけて、その場所を見つける",
+      "KR": "단계 1 Paramina Rift를 통해 길을 찾고"
+    }
   },
   " [DIFFICULTY] NORMAL ": {
     "Translation": " [DIFFICULTY] NORMAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不同(正常)",
+      "TW": "不同(正常)",
+      "US": "[DIFFICULTY] NORMAL",
+      "JP": "異常(異常)",
+      "KR": "[정상적인 분류] 정상적인"
+    }
   },
   " MAP BY SLAYERDRAGON & NOCTALI ": {
     "Translation": " MAP BY SLAYERDRAGON & NOCTALI ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SLAYERDRAGON & NOCTALI",
+      "TW": "地圖作者：SLAYERDRAGON & NOCTALI",
+      "US": "Map by SLAYERDRAGON & NOCTALI",
+      "JP": "マップ制作：SLAYERDRAGON & NOCTALI",
+      "KR": "맵 제작: SLAYERDRAGON & NOCTALI"
+    }
   },
   " MAP Ported To CSGO By Asami ": {
     "Translation": " MAP Ported To CSGO By Asami ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 Asami 向 CSGO 提交",
+      "TW": "地圖 由 Asami 向 CSGO 提交",
+      "US": "MAP Ported To CSGO By Asami",
+      "JP": "マップがASAMIによってCSGOに送られました。",
+      "KR": "ASAMI에 의해 CSGO에 가져온 지도"
+    }
   },
   " MAP Ported To CS2 By Futues Rewrtten & Tenshi. ": {
     "Translation": " MAP Ported To CS2 By Futues Rewrtten & Tenshi. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "MAP 引入 CS2 由 Futues Rewrtten & Tenshi。",
+      "TW": "MAP 引入 CS2 由 Futues Rewrtten & Tenshi。",
+      "US": "MAP Ported To CS2 By Futues Rewrtten & Tenshi.",
+      "JP": "MAP は Futues Rewrtten & Tenshi によって CS2 に導入されました。",
+      "KR": "MAP는 Futues Rewrtten & Tenshi에 의해 CS2에 전달되었습니다."
+    }
   },
   "1/5 TOWERS DESTROYED!": {
     "Translation": "1/5 TOWERS DESTROYED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "1/5 TOWERS DESTROYED!",
+      "JP": "タワーの5分の1が破壊された。",
+      "KR": "1 / 5 탑이 파괴되었습니다!"
+    }
   },
   "35 GIL OBTAINED BY DEACTIVATING A TOWER": {
     "Translation": "35 GIL OBTAINED BY DEACTIVATING A TOWER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35吉尔通过关闭塔获得",
+      "TW": "35吉爾透過關閉塔獲得",
+      "US": "35 GIL OBTAINED BY DEACTIVATING A TOWER",
+      "JP": "35ギル タワーを無効にすることによって得られる",
+      "KR": "35 GIL 탑을 비활성화함으로써 얻은"
+    }
   },
   " GATE OPENS IN 15 SECONDS ": {
     "Translation": " GATE OPENS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   " GATE OPENS IN 5 SECONDS ": {
     "Translation": " GATE OPENS IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 5 秒后打开！",
+      "TW": "大門將在 5 秒後開啟！",
+      "US": "Gate opens in 5 seconds!",
+      "JP": "5秒後にゲートが開く！",
+      "KR": "5초 후 정문이 열립니다!"
+    }
   },
   "Stage 1 - Find a way through Paramina Rift and locate the ": {
     "Translation": "Stage 1 - Find a way through Paramina Rift and locate the ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "步骤1 - 通过Paramina Rift找到路径,并找到",
+      "TW": "步驟1 - 透過Paramina Rift找到路徑,並找到",
+      "US": "Stage 1 - Find a way through Paramina Rift and locate the",
+      "JP": "ステージ1 - パラミナリフトを通して道を見つけ、その場所を見つける",
+      "KR": "단계 1 - Paramina Rift를 통해 길을 찾고 위치를 찾으십시오."
+    }
   },
   " Player has learned AERO (WIND MAGICK)": {
     "Translation": " Player has learned AERO (WIND MAGICK)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家学到了AERO(Wind Magic)",
+      "TW": "玩家學到了AERO(Wind Magic)",
+      "US": "Player has learned AERO (WIND MAGICK)",
+      "JP": "AERO(ウィンド・マジック)",
+      "KR": "플레이어는 AERO (Wind Magic)를 배웠습니다."
+    }
   },
   " GATES OPEN IN 30 SECONDS ": {
     "Translation": " GATES OPEN IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内开放",
+      "TW": "門在30秒內開放",
+      "US": "GATES OPEN IN 30 SECONDS",
+      "JP": "30秒でドアを開く",
+      "KR": "30초 만에 문을 열어보세요."
+    }
   },
   " GATES OPEN IN 5 SECONDS ": {
     "Translation": " GATES OPEN IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内开门",
+      "TW": "5秒內開門",
+      "US": "GATES OPEN IN 5 SECONDS",
+      "JP": "5秒でドアがオープン",
+      "KR": "5초 안에 문을 열어보세요."
+    }
   },
   " Player has learned POISON (POISON MAGICK)": {
     "Translation": " Player has learned POISON (POISON MAGICK)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家学到时间(时间魔法)",
+      "TW": "玩家學到時間(時間魔法)",
+      "US": "Player has learned POISON (POISON MAGICK)",
+      "JP": "プレイヤーが学んだ時間(時間魔法)",
+      "KR": "플레이어가 배운 순간 (POISON MAGICK)"
+    }
   },
   " Player has learned BLIZZARD (ICE MAGICK)": {
     "Translation": " Player has learned BLIZZARD (ICE MAGICK)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家学会了BLIZZARD(ICE MAGICK)",
+      "TW": "玩家學會了BLIZZARD(ICE MAGICK)",
+      "US": "Player has learned BLIZZARD (ICE MAGICK)",
+      "JP": "プレイヤーはBlizzard(アイスマジック)を学びました。",
+      "KR": "플레이어는 BLIZZARD (ICE MAGICK)를 배웠습니다."
+    }
   },
   " HOLD 25 SECONDS ": {
     "Translation": " HOLD 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "HOLD 25 SECONDS",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   " 5 SECONDS LEFT ": {
     "Translation": " 5 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " HOLD 20 SECONDS BEFORE A RANDOM PATH OPENS ": {
     "Translation": " HOLD 20 SECONDS BEFORE A RANDOM PATH OPENS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "随机路线开启前20秒",
+      "TW": "隨機路線開啟前20秒",
+      "US": "HOLD 20 SECONDS BEFORE A RANDOM PATH OPENS",
+      "JP": "ランダムパスが開く前に20秒間待つ。",
+      "KR": "우연한 경로가 열리기 전에 20초 동안 유지하십시오."
+    }
   },
   " HOLD 5 MORE SECONDS ": {
     "Translation": " HOLD 5 MORE SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持5秒以上",
+      "TW": "保持5秒以上",
+      "US": "HOLD 5 MORE SECONDS",
+      "JP": "5秒以上続ける",
+      "KR": "5 초 더 유지"
+    }
   },
   " THE LEFT WAY HAS BEEN OPENED ": {
     "Translation": " THE LEFT WAY HAS BEEN OPENED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路已开放",
+      "TW": "左路已開放",
+      "US": "THE LEFT WAY HAS BEEN OPENED",
+      "JP": "左の道が開かれた。",
+      "KR": "왼쪽이 열려있다"
+    }
   },
   "TREASURE +71 GIL FOUND": {
     "Translation": "TREASURE +71 GIL FOUND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "交易 +71 GIL FOUND",
+      "TW": "交易 +71 GIL FOUND",
+      "US": "TREASURE +71 GIL FOUND",
+      "JP": "トレーザー +71 GIL FOUND",
+      "KR": "트레사우어 +71 GIL FOUND"
+    }
   }
 }

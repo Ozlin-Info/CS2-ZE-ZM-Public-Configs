@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 10 MINUTES TO ESCAPE ": {
     "Translation": " 10 MINUTES TO ESCAPE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃跑10分钟",
+      "TW": "逃跑10分鐘",
+      "US": "10 MINUTES TO ESCAPE",
+      "JP": "逃げるのに10分",
+      "KR": "탈출하기 위한 10분"
+    }
   },
   " 5 MINUTES TO ESCAPE ": {
     "Translation": " 5 MINUTES TO ESCAPE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5分钟逃跑",
+      "TW": "5分鐘逃跑",
+      "US": "5 MINUTES TO ESCAPE",
+      "JP": "逃げる5分",
+      "KR": "탈출하기 5분"
+    }
   },
   " 3 MINUTES TO ESCAPE ": {
     "Translation": " 3 MINUTES TO ESCAPE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃避3分钟",
+      "TW": "逃避3分鐘",
+      "US": "3 MINUTES TO ESCAPE",
+      "JP": "逃げるのに3分",
+      "KR": "탈출을 위한 3분"
+    }
   },
   " 1 MINUTE TO ESCAPE ": {
     "Translation": " 1 MINUTE TO ESCAPE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "1 MINUTE TO ESCAPE",
+      "JP": "逃げる1分",
+      "KR": "탈출하기 1분"
+    }
   },
   " THE CHOPPER MUST TAKE OFF IN THE NEXT 30 SECONDS TO AVOID ROUND LOSS ": {
     "Translation": " THE CHOPPER MUST TAKE OFF IN THE NEXT 30 SECONDS TO AVOID ROUND LOSS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冠军必须在接下来的30秒内停下来,以便预测失败。",
+      "TW": "冠軍必須在接下來的30秒內停下來,以便預測失敗。",
+      "US": "THE CHOPPER MUST TAKE OFF IN THE NEXT 30 SECONDS TO AVOID ROUND LOSS",
+      "JP": "チャンピオンは、次の30秒で敗北を予測するために中止する必要があります。",
+      "KR": "챔피언은 다음 30초 안에 잃어버린 라운드를 전파해야 한다."
+    }
   },
   " 10 SECONDS TO ESCAPE ": {
     "Translation": " 10 SECONDS TO ESCAPE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃避的10秒",
+      "TW": "逃避的10秒",
+      "US": "10 SECONDS TO ESCAPE",
+      "JP": "逃げるための10秒",
+      "KR": "탈출하기 위한 10초"
+    }
   },
   " TOO LATE ": {
     "Translation": " TOO LATE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有 晚",
+      "TW": "所有 晚",
+      "US": "TOO LATE",
+      "JP": "すべて遅い",
+      "KR": "늦은 모든"
+    }
   },
   " DOOR OPENING IN 25 SECONDS ": {
     "Translation": " DOOR OPENING IN 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " BUNKER DOORS OPENING IN 15 SECONDS ": {
     "Translation": " BUNKER DOORS OPENING IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内开门",
+      "TW": "15秒內開門",
+      "US": "BUNKER DOORS OPENING IN 15 SECONDS",
+      "JP": "バンカーのドアが15秒で開く",
+      "KR": "15초 만에 문을 열어보세요."
+    }
   },
   " BUNKER PATH: BARRICADE AND RESIST 40 SECONDS ": {
     "Translation": " BUNKER PATH: BARRICADE AND RESIST 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:BUNKER PATH:BARRICADE AND RESIST 40 SECONDS",
+      "TW": "上一篇:BUNKER PATH:BARRICADE AND RESIST 40 SECONDS",
+      "US": "BUNKER PATH: BARRICADE AND RESIST 40 SECONDS",
+      "JP": "バンカー・パス:バリケードと抵抗40秒",
+      "KR": "버너 패트: 배리케드와 저항 40 초"
+    }
   },
   " BUNKER PATH: 20 SECONDS LEFT ": {
     "Translation": " BUNKER PATH: 20 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "波克路:20秒",
+      "TW": "波克路:20秒",
+      "US": "BUNKER PATH: 20 SECONDS LEFT",
+      "JP": "バンカーパス:20秒",
+      "KR": "벤커 경로 : 20초 왼쪽"
+    }
   },
   " FREEZERAY PICKED UP ": {
     "Translation": " FREEZERAY PICKED UP ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冰淇淋 点燃",
+      "TW": "冰淇淋 點燃",
+      "US": "FREEZERAY PICKED UP",
+      "JP": "冷蔵庫 アップ",
+      "KR": "냉장고가 뽑혀있다"
+    }
   },
   " BUNKER PATH: 5 SECONDS ": {
     "Translation": " BUNKER PATH: 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "步行时间: 5 秒",
+      "TW": "步行時間: 5 秒",
+      "US": "BUNKER PATH: 5 SECONDS",
+      "JP": "バンカーパス:5秒",
+      "KR": "벤커 패스 : 5 초"
+    }
   },
   " BUNKER PATH: FALL BACK! ": {
     "Translation": " BUNKER PATH: FALL BACK! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇:下载:下载回归!",
+      "TW": "下一篇:下載:下載迴歸!",
+      "US": "BUNKER PATH: FALL BACK!",
+      "JP": "バンカー・パス:戻ってくる!",
+      "KR": "원래 제목: Fall Back!"
+    }
   },
   " FOREST PATH: RESIST 20 SECONDS": {
     "Translation": " FOREST PATH: RESIST 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "森林之路:抵抗20秒",
+      "TW": "森林之路:抵抗20秒",
+      "US": "FOREST PATH: RESIST 20 SECONDS",
+      "JP": "森の道:抵抗20秒",
+      "KR": "숲의 길 : 저항 20 초"
+    }
   },
   " FOREST PATH: 5 SECONDS ": {
     "Translation": " FOREST PATH: 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "森林之路:5秒",
+      "TW": "森林之路:5秒",
+      "US": "FOREST PATH: 5 SECONDS",
+      "JP": "森の道:5秒",
+      "KR": "숲의 길 : 5 초"
+    }
   },
   " FOREST PATH: RETREAT! ": {
     "Translation": " FOREST PATH: RETREAT! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 森林之路:退出!",
+      "TW": "上一篇: 森林之路:退出!",
+      "US": "FOREST PATH: RETREAT!",
+      "JP": "森の道:退場!",
+      "KR": "원래 제목: Retreat!"
+    }
   }
 }

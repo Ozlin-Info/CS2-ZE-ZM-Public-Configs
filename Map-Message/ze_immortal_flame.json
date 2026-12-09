@@ -1,224 +1,561 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "~ Door will open in 15s ~": {
     "Translation": "~ Door will open in 15s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "~ Door will open in 15s ~",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "~ Door is now open ~": {
     "Translation": "~ Door is now open ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“现在门已经打开了。",
+      "TW": "“現在門已經開啟了。",
+      "US": "~ Door is now open ~",
+      "JP": "「ドアは今開いている」",
+      "KR": "* 문은 이제 열려 있습니다~"
+    }
   },
   "~ Door will open in 25s ~": {
     "Translation": "~ Door will open in 25s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "~ Door will open in 25s ~",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "~ Afk tele enable in 10s ~": {
     "Translation": "~ Afk tele enable in 10s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可在10s中使用的 Afk Tele",
+      "TW": "可在10s中使用的 Afk Tele",
+      "US": "~ Afk tele enable in 10s ~",
+      "JP": "",
+      "KR": "~ Afk tele 가능 10s ~"
+    }
   },
   "~ Upper door open in 30s ~": {
     "Translation": "~ Upper door open in 30s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上门在30年代开放",
+      "TW": "上門在30年代開放",
+      "US": "~ Upper door open in 30s ~",
+      "JP": "・30年代にオープンする上門",
+      "KR": "* 30년대에 열려 있는 문"
+    }
   },
   "~ Upper door is now open ~": {
     "Translation": "~ Upper door is now open ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“上门已经开放了”",
+      "TW": "“上門已經開放了”",
+      "US": "~ Upper door is now open ~",
+      "JP": "「上門は今開いている」",
+      "KR": "* 상단 문은 이제 열려 있습니다~"
+    }
   },
   "~ Bottom door open in 25s ~": {
     "Translation": "~ Bottom door open in 25s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "底门在25年代开放",
+      "TW": "底門在25年代開放",
+      "US": "~ Bottom door open in 25s ~",
+      "JP": "●25年代にドアがオープン",
+      "KR": "~ 25세에 열려 있는 밑문 ~"
+    }
   },
   "~ Bottom door is now open ~": {
     "Translation": "~ Bottom door is now open ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“底门现在开了。",
+      "TW": "“底門現在開了。",
+      "US": "~ Bottom door is now open ~",
+      "JP": "「下のドアは今開いています。",
+      "KR": "* 아래 문은 이제 열려 있습니다~"
+    }
   },
   "~ Upper door open in 25s ~": {
     "Translation": "~ Upper door open in 25s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“25年代上门开放”",
+      "TW": "“25年代上門開放”",
+      "US": "~ Upper door open in 25s ~",
+      "JP": "「25年代にドアがオープン」",
+      "KR": "~ 상단 문은 25 세에 열립니다 ~"
+    }
   },
   "~ Both portals open in 20s ~": {
     "Translation": "~ Both portals open in 20s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "两门门户在20年代开放",
+      "TW": "兩門門戶在20年代開放",
+      "US": "~ Both portals open in 20s ~",
+      "JP": "二つのポータルが20年代にオープン",
+      "KR": "* 두 포털은 20세기에 열립니다~"
+    }
   },
   "~ Both portals are now open ~": {
     "Translation": "~ Both portals are now open ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“现在两门门户都开放了。",
+      "TW": "“現在兩門門戶都開放了。",
+      "US": "~ Both portals are now open ~",
+      "JP": "「両ポータルがオープン」",
+      "KR": "* 두 개의 포털이 이제 열려 있습니다~"
+    }
   },
   "~ Last portal open in 15s ~": {
     "Translation": "~ Last portal open in 15s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一个门户在15年代开放",
+      "TW": "最後一個門戶在15年代開放",
+      "US": "~ Last portal open in 15s ~",
+      "JP": "最後のポータルは15年で開かれた。",
+      "KR": "~ 마지막 포털 15 세에 열렸다 ~"
+    }
   },
   "~ Last portal is now open ~": {
     "Translation": "~ Last portal is now open ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的门户现在开放了",
+      "TW": "最後的門戶現在開放了",
+      "US": "~ Last portal is now open ~",
+      "JP": "最後のポータルがオープン♪",
+      "KR": "~ 마지막 포털이 이제 열려 있습니다~"
+    }
   },
   "~ Portal will close in 30s ~": {
     "Translation": "~ Portal will close in 30s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门户将在30年代关闭",
+      "TW": "門戶將在30年代關閉",
+      "US": "~ Portal will close in 30s ~",
+      "JP": "ポータルは30年代に閉鎖する",
+      "KR": "~ 포털은 30 세에 닫을 것입니다 ~"
+    }
   },
   "~ Last afk tele enable in 5s ~": {
     "Translation": "~ Last afk tele enable in 5s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "~ 最后 afk tele 可在 5s ~",
+      "TW": "~ 最後 afk tele 可在 5s ~",
+      "US": "~ Last afk tele enable in 5s ~",
+      "JP": "",
+      "KR": "~ 마지막 afk 텔레 5s에서 가능 ~"
+    }
   },
   "Truth be told": {
     "Translation": "Truth be told",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "真相被告知",
+      "TW": "真相被告知",
+      "US": "Truth be told",
+      "JP": "真実を語る",
+      "KR": "진실을 말해 주세요"
+    }
   },
   "It's a lonely road": {
     "Translation": "It's a lonely road",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一个孤独的道路",
+      "TW": "這是一個孤獨的道路",
+      "US": "It's a lonely road",
+      "JP": "ひとりぼっちの道",
+      "KR": "혼자 있는 길이야"
+    }
   },
   "~ Portal will close in 10s ~": {
     "Translation": "~ Portal will close in 10s ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门户将在10年代关闭",
+      "TW": "門戶將在10年代關閉",
+      "US": "~ Portal will close in 10s ~",
+      "JP": "ポータルは10年以内に閉鎖する",
+      "KR": "~ 포털은 10 세 안에 닫을 것입니다 ~"
+    }
   },
   "Chasing your dreams": {
     "Translation": "Chasing your dreams",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "追逐你的梦想",
+      "TW": "追逐你的夢想",
+      "US": "Chasing your dreams",
+      "JP": "あなたの夢を追いかける",
+      "KR": "당신의 꿈을 추구하는"
+    }
   },
   "And all that we are": {
     "Translation": "And all that we are",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "而我们所拥有的所有",
+      "TW": "而我們所擁有的所有",
+      "US": "And all that we are",
+      "JP": "そして、私たちがいるすべての",
+      "KR": "그리고 우리가 있는 모든 것들"
+    }
   },
   "And could ever be": {
     "Translation": "And could ever be",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许曾经是",
+      "TW": "也許曾經是",
+      "US": "And could ever be",
+      "JP": "いつでもあり得る",
+      "KR": "언제나 될 수 있는"
+    }
   },
   "Is within our reach": {
     "Translation": "Is within our reach",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在我们的范围内",
+      "TW": "在我們的範圍內",
+      "US": "Is within our reach",
+      "JP": "わたしたちの範囲内にある",
+      "KR": "우리의 접근 속에 있는"
+    }
   },
   "Ignite the fire": {
     "Translation": "Ignite the fire",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "忽略火焰",
+      "TW": "忽略火焰",
+      "US": "Ignite the fire",
+      "JP": "火を無視する",
+      "KR": "불을 무시하라"
+    }
   },
   "Pure hearts can never expire": {
     "Translation": "Pure hearts can never expire",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "纯洁的心永远不会消失",
+      "TW": "純潔的心永遠不會消失",
+      "US": "Pure hearts can never expire",
+      "JP": "純粋な心は決して消えない。",
+      "KR": "깨끗한 마음은 결코 끝나지 않는다."
+    }
   },
   "May the bridges that we burn": {
     "Translation": "May the bridges that we burn",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们燃烧的桥梁",
+      "TW": "讓我們燃燒的橋樑",
+      "US": "May the bridges that we burn",
+      "JP": "燃え尽くす橋",
+      "KR": "우리가 불태우는 다리들"
+    }
   },
   "Light the way": {
     "Translation": "Light the way",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "照亮道路",
+      "TW": "照亮道路",
+      "US": "Light the way",
+      "JP": "光の道",
+      "KR": "길을 빛나게"
+    }
   },
   "From the ash we rise": {
     "Translation": "From the ash we rise",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从灰尘中,我们站起来",
+      "TW": "從灰塵中,我們站起來",
+      "US": "From the ash we rise",
+      "JP": "灰から立ち上がる",
+      "KR": "우리가 일어나는 모래에서"
+    }
   },
   "Like phoenix taking flights": {
     "Translation": "Like phoenix taking flights",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "像福尼克斯飞行",
+      "TW": "像福尼克斯飛行",
+      "US": "Like phoenix taking flights",
+      "JP": "フェニックスが飛行機を飛ばす",
+      "KR": "페닉스처럼 비행을 타고"
+    }
   },
   "Blaze an immortal": {
     "Translation": "Blaze an immortal",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Blaze an immortal",
+      "JP": "無死の輝き",
+      "KR": "불멸의 불멸의 불멸"
+    }
   },
   "F L A M E": {
     "Translation": "F L A M E",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "F L A M E",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Blaze like an immortal flame": {
     "Translation": "Blaze like an immortal flame",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "像不朽的火焰一样闪烁",
+      "TW": "像不朽的火焰一樣閃爍",
+      "US": "Blaze like an immortal flame",
+      "JP": "まるで不滅の炎のように輝く。",
+      "KR": "불타는 불꽃처럼 불타는"
+    }
   },
   "Shine like the sun": {
     "Translation": "Shine like the sun",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "像太阳一样光明",
+      "TW": "像太陽一樣光明",
+      "US": "Shine like the sun",
+      "JP": "太陽のように輝く",
+      "KR": "햇빛처럼 빛나는"
+    }
   },
   "Piercing the sky": {
     "Translation": "Piercing the sky",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破天空",
+      "TW": "打破天空",
+      "US": "Piercing the sky",
+      "JP": "空を落とす",
+      "KR": "하늘을 뚫고"
+    }
   },
   "Die": {
     "Translation": "Die",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "死去",
+      "TW": "死去",
+      "US": "Die",
+      "JP": "死ぬ",
+      "KR": "죽음"
+    }
   },
   "Rise from the fire": {
     "Translation": "Rise from the fire",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从火中升起",
+      "TW": "從火中升起",
+      "US": "Rise from the fire",
+      "JP": "火から立ち上がる",
+      "KR": "불에서 일어나는"
+    }
   },
   "Begin again": {
     "Translation": "Begin again",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "重新开始",
+      "TW": "重新開始",
+      "US": "Begin again",
+      "JP": "再び始める",
+      "KR": "다시 시작하세요"
+    }
   },
   "Flame": {
     "Translation": "Flame",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火焰",
+      "TW": "火焰",
+      "US": "Flame",
+      "JP": "花火",
+      "KR": "불꽃"
+    }
   },
   "Blaze an immortal flame": {
     "Translation": "Blaze an immortal flame",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "燃烧一个不朽的火焰",
+      "TW": "燃燒一個不朽的火焰",
+      "US": "Blaze an immortal flame",
+      "JP": "無死の炎を燃やし",
+      "KR": "불이 불이 불이 불이 불이"
+    }
   },
   "~ 8 ~": {
     "Translation": "~ 8 ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "~ 8 ~",
+      "TW": "~ 8 ~",
+      "US": "~ 8 ~",
+      "JP": "~ 8 ~",
+      "KR": "~ 8 ~"
+    }
   },
   "Waited all our lives": {
     "Translation": "Waited all our lives",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待我们的一生",
+      "TW": "等待我們的一生",
+      "US": "Waited all our lives",
+      "JP": "すべての命を待つ",
+      "KR": "우리의 모든 삶을 기다리며"
+    }
   },
   "Just to burn this bright": {
     "Translation": "Just to burn this bright",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要燃烧这个光明",
+      "TW": "要燃燒這個光明",
+      "US": "Just to burn this bright",
+      "JP": "この光を燃やして",
+      "KR": "이 빛을 불태우기 위해서"
+    }
   },
   "-Map by Chartapilus-": {
     "Translation": "-Map by Chartapilus-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 Chartapilus-",
+      "TW": "地圖 由 Chartapilus-",
+      "US": "-Map by Chartapilus-",
+      "JP": "地図 チャルタピルス -",
+      "KR": "- 지도에 의해 Chartapilus-"
+    }
   },
   "-Port by 花澪墨音 -": {
     "Translation": "-Port by 花澪墨音 -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-Port by 花澪墨音 -",
+      "TW": "-Port by 花澪墨音 -",
+      "US": "-Port by 花 ⁇ 墨音 -",
+      "JP": "ポート by 花 ⁇  墨音 -",
+      "KR": "- 포트 by 花 ⁇  墨音 -"
+    }
   }
 }

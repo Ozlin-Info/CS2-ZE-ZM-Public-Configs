@@ -1,309 +1,782 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "アルビオンだったもの :": {
     "Translation": "Formerly Albion:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "以前的阿尔比亚:",
+      "TW": "以前的阿爾比亞:",
+      "US": "Formerly Albion:",
+      "JP": "アルビオンだったもの :",
+      "KR": "이전에 알비온 :"
+    }
   },
   "「ここがセレスティアルの深層...」": {
     "Translation": "「This is the deep layer of Celestial...」 英語翻訳: ChatGPT + AllenW @ Ozlin サーバー",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“这里是塞尔维亚的深层......”",
+      "TW": "“這裡是塞爾維亞的深層......”",
+      "US": "“This is the depth of Celestial.”",
+      "JP": "「ここがセレスティアルの深層...」",
+      "KR": "“이것은 세레시얼의 깊은 곳입니다.”"
+    }
   },
   "「私の仮説通り、ここにも生態系が存在している...」": {
     "Translation": "「As my hypothesis suggested, there is an ecosystem here as well...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“正如我的假设所表明的那样,这里也有一个生态系统......”",
+      "TW": "“正如我的假設所表明的那樣,這裡也有一個生態系統......”",
+      "US": "「As my hypothesis suggested, there is an ecosystem here as well...」",
+      "JP": "「私の仮説通り、ここにも生態系が存在している...」",
+      "KR": "“내 가설이 제안한 바와 같이, 여기서도 생태계가 있다.”"
+    }
   },
   "「いつまでこの殻が耐えるかわからないけど...」": {
     "Translation": "「I don’t know how long this shell can hold...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我不知道这支盾牌能持久多久......”",
+      "TW": "“我不知道這支盾牌能持久多久......”",
+      "US": "「I don’t know how long this shell can hold...」",
+      "JP": "「いつまでこの殻が耐えるかわからないけど...」",
+      "KR": "“이  ⁇ 이 얼마나 오래 걸릴지 모르겠다.”"
+    }
   },
   "「とにかく前に進まなくては...」": {
     "Translation": "「In any case, we must move forward...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“不管怎样,我们都必须前进......”",
+      "TW": "“不管怎樣,我們都必須前進......”",
+      "US": "「In any case, we must move forward...」",
+      "JP": "「とにかく前に進まなくては...」",
+      "KR": "“어쨌든 우리는 앞으로 나아가야 한다.”"
+    }
   },
   "「これよりフラグメント作戦を開始...」": {
     "Translation": "「Starting the Fragment Operation now...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“开始现在的碎片操作......”",
+      "TW": "“開始現在的碎片操作......”",
+      "US": "「Starting the Fragment Operation now...」",
+      "JP": "「これよりフラグメント作戦を開始...」",
+      "KR": "“이제 부분 작업을 시작하십시오...”"
+    }
   },
   "! 30 sec !": {
     "Translation": "! 30 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒!",
+      "TW": "30秒!",
+      "US": "! 30 sec !",
+      "JP": "30秒!",
+      "KR": "30 세크를  ⁇ 니다!"
+    }
   },
   "! 10 sec !": {
     "Translation": "! 10 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒!",
+      "TW": "10秒!",
+      "US": "! 10 sec !",
+      "JP": "10秒!",
+      "KR": "10 세트  ⁇ !"
+    }
   },
   " restart Lv1 ": {
     "Translation": " restart Level 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "重新启动 Lv1",
+      "TW": "重新啟動 Lv1",
+      "US": "restart Level 1",
+      "JP": "再起動 Lv1",
+      "KR": "다시 시작 Lv1"
+    }
   },
   " restart Lv2 ": {
     "Translation": " restart Level 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "重新启动 Lv2",
+      "TW": "重新啟動 Lv2",
+      "US": "restart Level 2",
+      "JP": "Lv2 再起動",
+      "KR": "다시 시작 Lv2"
+    }
   },
   " restart Lv3 ": {
     "Translation": " restart Level 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "重新启动 Lv3",
+      "TW": "重新啟動 Lv3",
+      "US": "restart Level 3",
+      "JP": "再起動 Lv3",
+      "KR": "다시 시작 Lv3"
+    }
   },
   "「では今回の最終試練を言い渡そう」": {
     "Translation": "「Then, I will announce this time's final trial.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“然后,我会宣布这次的最后审判。",
+      "TW": "“然後,我會宣佈這次的最後審判。",
+      "US": "「Then, I will announce this time's final trial.」",
+      "JP": "「では今回の最終試練を言い渡そう」",
+      "KR": "“그때, 이번에 마지막 재판을 발표할 것이다.”"
+    }
   },
   "「なにか良からぬことが起きてるは間違いない...」": {
     "Translation": "「Something bad has definitely happened...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“什么坏事一定发生了......”",
+      "TW": "“什麼壞事一定發生了......”",
+      "US": "「Something bad has definitely happened...」",
+      "JP": "「なにか良からぬことが起きてるは間違いない...」",
+      "KR": "뭔가 나쁜 일은 확실히 일어났다...”"
+    }
   },
   "「彼らにもコミュニティが存在するのかしら...」": {
     "Translation": "「Do they also have their own community...?」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“他们也有自己的社区吗?”",
+      "TW": "“他們也有自己的社群嗎?”",
+      "US": "「Do they also have their own community...?」",
+      "JP": "「彼らにもコミュニティが存在するのかしら...」",
+      "KR": "“그들은 또한 자신의 공동체를 가지고 있습니까?”"
+    }
   },
   "「彼らは何を言っているのかしら...」": {
     "Translation": "「What are they saying...?」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“他们说什么......?”",
+      "TW": "“他們說什麼......?”",
+      "US": "「What are they saying...?」",
+      "JP": "「彼らは何を言っているのかしら...」",
+      "KR": "“그들은 무엇을 말하고 있는가...?”"
+    }
   },
   "せんせい :": {
     "Translation": "Teacher:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "教师:",
+      "TW": "教師:",
+      "US": "Teacher:",
+      "JP": "せんせい :",
+      "KR": "교사 :"
+    }
   },
   "セラフィックメイデン :": {
     "Translation": "Seraphic Maiden:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "塞拉菲克·梅登:",
+      "TW": "塞拉菲克·梅登:",
+      "US": "Seraphic Maiden:",
+      "JP": "セラフィックメイデン :",
+      "KR": "세라피크 마이든 :"
+    }
   },
   "セレスティアルファクターA :": {
     "Translation": "Celestial Factor A:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天体因素A:",
+      "TW": "天體因素A:",
+      "US": "Celestial Factor A:",
+      "JP": "セレスティアルファクターA :",
+      "KR": "하늘의 요소 A :"
+    }
   },
   "セレスティアルファクターB :": {
     "Translation": "Celestial Factor B:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天空因素B:",
+      "TW": "天空因素B:",
+      "US": "Celestial Factor B:",
+      "JP": "セレスティアルファクターB :",
+      "KR": "하늘의 요소 B :"
+    }
   },
   "セレスティアルファクターC :": {
     "Translation": "Celestial Factor C:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天体因子C:",
+      "TW": "天體因子C:",
+      "US": "Celestial Factor C:",
+      "JP": "セレスティアルファクターC :",
+      "KR": "하늘의 C 요소 :"
+    }
   },
   "？？？ :": {
     "Translation": "??? :",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "？？？ :",
+      "TW": "？？？ :",
+      "US": "？？？ :",
+      "JP": "？？？ :",
+      "KR": "？？？ :"
+    }
   },
   "! 20 sec !": {
     "Translation": "! 20 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒!",
+      "TW": "20秒!",
+      "US": "! 20 sec !",
+      "JP": "20秒!",
+      "KR": "20 세크!"
+    }
   },
   "! 3 sec !": {
     "Translation": "! 3 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3秒!",
+      "TW": "3秒!",
+      "US": "! 3 sec !",
+      "JP": "3セクシー!",
+      "KR": "3 세트  ⁇ !"
+    }
   },
   "! 40 sec !": {
     "Translation": "! 40 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "! 40 sec !",
+      "JP": "40秒!",
+      "KR": "40 세크를  ⁇ 니다!"
+    }
   },
   "! ??? 20 sec !": {
     "Translation": "! ??? 20 sec !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,20秒。",
+      "TW": "是的,20秒。",
+      "US": "! ??? 20 sec !",
+      "JP": "",
+      "KR": ""
+    }
   },
   "! アースヒールを習得した！ !": {
     "Translation": "! Learned Earth Heal! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "学会了地球治愈!",
+      "TW": "學會了地球治癒!",
+      "US": "! Learned Earth Heal! !",
+      "JP": "! アースヒールを習得した！ !",
+      "KR": "지구를 치유하는 법을 배운다!!"
+    }
   },
   "! キラークイーン・レリクスを習得した！ !": {
     "Translation": "! Learned Killer Queen: Relics! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "学习杀手女王:宗教!",
+      "TW": "學習殺手女王:宗教!",
+      "US": "! Learned Killer Queen: Relics! !",
+      "JP": "! キラークイーン・レリクスを習得した！ !",
+      "KR": "배운 살인자 여왕 : 릴릭스! !"
+    }
   },
   "! フラッシュファイアを習得した！ !": {
     "Translation": "! Learned Flash Fire! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "学习Flash火!",
+      "TW": "學習Flash火!",
+      "US": "! Learned Flash Fire! !",
+      "JP": "! フラッシュファイアを習得した！ !",
+      "KR": "플래시 화재를 배운다!!"
+    }
   },
   "! ボス戦開始まで 10 sec !": {
     "Translation": "! 10 sec until boss battle starts !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "! 10 sec until boss battle starts !",
+      "JP": "! ボス戦開始まで 10 sec !",
+      "KR": ""
+    }
   },
   "! ボス戦開始まで 60 sec !": {
     "Translation": "! 60 sec until boss battle starts !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "! 60 sec until boss battle starts !",
+      "JP": "! ボス戦開始まで 60 sec !",
+      "KR": ""
+    }
   },
   "! 七支刀プログラムを入手した！ !": {
     "Translation": "! Obtained the Seven Swords Program! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "获取了七剑计划!",
+      "TW": "獲取了七劍計劃!",
+      "US": "! Obtained the Seven Swords Program! !",
+      "JP": "! 七支刀プログラムを入手した！ !",
+      "KR": "일곱 개의 검 프로그램을 받았습니다! !"
+    }
   },
   "! 七支刀プログラムを習得した！ !": {
     "Translation": "! Learned the Seven Swords Program! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "了解《七剑》的故事!",
+      "TW": "瞭解《七劍》的故事!",
+      "US": "! Learned the Seven Swords Program! !",
+      "JP": "! 七支刀プログラムを習得した！ !",
+      "KR": "일곱 개의 검 프로그램을 배우십시오! !"
+    }
   },
   "! 戦闘勝利！！ !": {
     "Translation": "! Victory in battle!! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "! 戦闘胜利！！ !",
+      "TW": "! 戦闘勝利！！ !",
+      "US": "! Victory in battle!! !",
+      "JP": "戦いの勝利!!",
+      "KR": "전투 승리! !"
+    }
   },
   "! 挑戦状を入手した！ !": {
     "Translation": "! Obtained a challenge letter! !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "收到挑战信!!!",
+      "TW": "收到挑戰信!!!",
+      "US": "! Obtained a challenge letter! !",
+      "JP": "! 挑戦状を入手した！ !",
+      "KR": "도전 편지를 받았습니다!!"
+    }
   },
   "「□〇□△×□？〇×□△△□！！」": {
     "Translation": "「□〇□△×□？〇×□△△□！！」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "「□〇□△×□？〇×□△△□！！」",
+      "TW": "「□〇□△×□？〇×□△△□！！」",
+      "US": "「□〇□△×□？〇×□△△□！！」",
+      "JP": "「□〇□△×□？〇×□△△□！！」",
+      "KR": "「□〇□△×□？〇×□△△□！！」"
+    }
   },
   "「□〇□△×」": {
     "Translation": "「□〇□△×」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "「□〇□△×」",
+      "TW": "「□〇□△×」",
+      "US": "「□〇□△×」",
+      "JP": "「□〇□△×」",
+      "KR": "「□〇□△×」"
+    }
   },
   "「△□！××〇△□×××」": {
     "Translation": "「△□！××〇△□×××」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "「△□！××〇△□×××」",
+      "TW": "「△□！××〇△□×××」",
+      "US": "「△□！××〇△□×××」",
+      "JP": "「△□！××〇△□×××」",
+      "KR": "「△□！××〇△□×××」"
+    }
   },
   "「〇△□〇×□〇△□？」": {
     "Translation": "「〇△□〇×□〇△□？」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "「〇△□〇×□〇△□？」",
+      "TW": "「〇△□〇×□〇△□？」",
+      "US": "「〇△□〇×□〇△□？」",
+      "JP": "「〇△□〇×□〇△□？」",
+      "KR": "「〇△□〇×□〇△□？」"
+    }
   },
   "「あなたが...セラフィックメイデン...」": {
     "Translation": "「You are... the Seraphic Maiden...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“你是......塞拉菲克·梅登......”",
+      "TW": "“你是......塞拉菲克·梅登......”",
+      "US": "「You are... the Seraphic Maiden...」",
+      "JP": "「あなたが...セラフィックメイデン...」",
+      "KR": "“당신은 ... 세라피크 마이든입니다...”"
+    }
   },
   "「ここは更なる意識レイヤ、集合的無意識を超えた究極深層...」": {
     "Translation": "「This is a deeper layer of consciousness, the ultimate depth beyond the collective unconscious...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“这是一个更深的意识层,超越集体无意识的最终深度......”",
+      "TW": "“這是一個更深的意識層,超越集體無意識的最終深度......”",
+      "US": "「This is a deeper layer of consciousness, the ultimate depth beyond the collective unconscious...」",
+      "JP": "「ここは更なる意識レイヤ、集合的無意識を超えた究極深層...」",
+      "KR": "“이것은 의식의 더 깊은 층, 집단 무의식을 넘어 최종 깊이입니다.”"
+    }
   },
   "「ここまで意識が保持できることが不思議...」": {
     "Translation": "「It is a wonder that consciousness can be maintained this far...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“奇怪的是,意识可以保持到这么远......”",
+      "TW": "“奇怪的是,意識可以保持到這麼遠......”",
+      "US": "「It is a wonder that consciousness can be maintained this far...」",
+      "JP": "「ここまで意識が保持できることが不思議...」",
+      "KR": "“이제까지 의식이 유지될 수 있다는 것은 놀라운 일이다.”"
+    }
   },
   "「この胸に突き刺さるような憎悪...」": {
     "Translation": "「A hatred that pierces my heart...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“一个仇恨打破了我的心......”",
+      "TW": "“一個仇恨打破了我的心......”",
+      "US": "「A hatred that pierces my heart...」",
+      "JP": "「この胸に突き刺さるような憎悪...」",
+      "KR": "“나의 마음을 흔들어주는 증오...”"
+    }
   },
   "「それはやってみなければ分からない！」": {
     "Translation": "「You won't know until you try!」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“你不会知道,直到你尝试!”",
+      "TW": "“你不會知道,直到你嘗試!”",
+      "US": "「You won't know until you try!」",
+      "JP": "「それはやってみなければ分からない！」",
+      "KR": "“당신이 시도 할 때까지 알 수 없습니다!”"
+    }
   },
   "「だけどこの先から...」": {
     "Translation": "「But from here on...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“但是从这里到......”",
+      "TW": "“但是從這裡到......”",
+      "US": "「But from here on...」",
+      "JP": "「だけどこの先から...」",
+      "KR": "“그러나 여기서부터 ...”"
+    }
   },
   "「だけどもう戻れないという可能性も...」": {
     "Translation": "「But there's also the possibility that I can't go back...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“但是也有可能我不能回来......”",
+      "TW": "“但是也有可能我不能回來......”",
+      "US": "「But there's also the possibility that I can't go back...」",
+      "JP": "「だけどもう戻れないという可能性も...」",
+      "KR": "“그러나 나는 다시 돌아갈 수 없을 가능성이 있다...”"
+    }
   },
   "「とてつもなく憎悪の力を感じる...」": {
     "Translation": "「I feel an incredible power of hatred...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我感觉到一个令人难以置信的仇恨力量......”",
+      "TW": "“我感覺到一個令人難以置信的仇恨力量......”",
+      "US": "「I feel an incredible power of hatred...」",
+      "JP": "「とてつもなく憎悪の力を感じる...」",
+      "KR": "“나는 증오의 놀라운 힘을 느낀다.”"
+    }
   },
   "「まさかこんな深くまで続いているとは...」": {
     "Translation": "「I never expected it to continue this deep...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我从来没有想过它会继续这么深......”",
+      "TW": "“我從來沒有想過它會繼續這麼深......”",
+      "US": "「I never expected it to continue this deep...」",
+      "JP": "「まさかこんな深くまで続いているとは...」",
+      "KR": "“나는 그 깊은 곳을 계속할 것으로 예상한 적이 없다.”"
+    }
   },
   "「もう少しで...」": {
     "Translation": "「Just a little more...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "”““再一点......”",
+      "TW": "”““再一點......”",
+      "US": "「Just a little more...」",
+      "JP": "「もう少しで...」",
+      "KR": "“그냥 조금 더...”"
+    }
   },
   "「ソンナ カラノゲンソウノタメニ、ワタシハコロサレルノカ。ナカナカオモシロイ。」": {
     "Translation": "「For such a shell fantasy, will I be killed? How interesting.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“为了这样的幻想,我会被杀了吗?有趣的。",
+      "TW": "“為了這樣的幻想,我會被殺了嗎?有趣的。",
+      "US": "「For such a shell fantasy, will I be killed? How interesting.」",
+      "JP": "「ソンナ カラノゲンソウノタメニ、ワタシハコロサレルノカ。ナカナカオモシロイ。」",
+      "KR": "“이러한 셰일 판타지, 나는 죽일 것이다? 얼마나 흥미로운.”"
+    }
   },
   "「デハクルガイイ。オノレノ アヤマチヲ オモイシルトイイサ！」": {
     "Translation": "「Then come. Reflect on your mistakes!」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“然后来吧!反思你的错误!”",
+      "TW": "“然後來吧!反思你的錯誤!”",
+      "US": "「Then come. Reflect on your mistakes!」",
+      "JP": "「デハクルガイイ。オノレノ アヤマチヲ オモイシルトイイサ！」",
+      "KR": "“그러면 와서, 당신의 실수를 반영하십시오!”"
+    }
   },
   "「ホウ、ヨクココマデ タドリツイタモノダ。」": {
     "Translation": "「Hmph, it's not easy to come this far.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“Hmph,走这么远并不容易。",
+      "TW": "“Hmph,走這麼遠並不容易。",
+      "US": "「Hmph, it's not easy to come this far.」",
+      "JP": "「ホウ、ヨクココマデ タドリツイタモノダ。」",
+      "KR": "“Hmph, 이렇게 멀리 갈 수는 쉽지 않다.”"
+    }
   },
   "「ワタシニ ナマエナドナイ。シカシ アリガタク チョウダイシテオコウ。」": {
     "Translation": "「I have no name. But thank you for this opportunity.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我没有名字,但谢谢你这个机会。",
+      "TW": "“我沒有名字,但謝謝你這個機會。",
+      "US": "「I have no name. But thank you for this opportunity.」",
+      "JP": "「ワタシニ ナマエナドナイ。シカシ アリガタク チョウダイシテオコウ。」",
+      "KR": "“나는 이름이 없지만 기회에 감사드립니다.”"
+    }
   },
   "「ワタシヲ破壊シタトコロデ、憎悪ガキエルコトハナイ。」": {
     "Translation": "「Even if you destroy me, hatred will not disappear.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“即使你毁了我,仇恨也不会消失。",
+      "TW": "“即使你毀了我,仇恨也不會消失。",
+      "US": "「Even if you destroy me, hatred will not disappear.」",
+      "JP": "「ワタシヲ破壊シタトコロデ、憎悪ガキエルコトハナイ。」",
+      "KR": "“너희가 나를 파괴하더라도 증오는 사라지지 않을 것이다.”"
+    }
   },
   "「今更私に引き返すという選択肢はなかったんだ...」": {
     "Translation": "「Now there is no option for me to turn back...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“现在我没有办法回头......”",
+      "TW": "“現在我沒有辦法回頭......”",
+      "US": "「Now there is no option for me to turn back...」",
+      "JP": "「今更私に引き返すという選択肢はなかったんだ...」",
+      "KR": "“지금은 다시 돌아갈 수 있는 옵션이 없습니다.”"
+    }
   },
   "「君たちに挑戦してもらう試練はこれだ！」": {
     "Translation": "「This is the trial you will challenge!」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“这就是你要挑战的审判!”",
+      "TW": "“這就是你要挑戰的審判!”",
+      "US": "「This is the trial you will challenge!」",
+      "JP": "「君たちに挑戦してもらう試練はこれだ！」",
+      "KR": "“이것이 당신이 도전할 재판입니다!”"
+    }
   },
   "「憎悪トハ、無ノサキカラウマレシモノ。ヒトガノゾムモノデハナイ。世界ガノゾムノダ。」": {
     "Translation": "「Hatred is born from the void. It is not what humans desire. It is what the world craves.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“害怕是从空虚中产生的,不是人类想要的,而是世界想要的。",
+      "TW": "“害怕是從空虛中產生的,不是人類想要的,而是世界想要的。",
+      "US": "「Hatred is born from the void. It is not what humans desire. It is what the world craves.」",
+      "JP": "「憎悪トハ、無ノサキカラウマレシモノ。ヒトガノゾムモノデハナイ。世界ガノゾムノダ。」",
+      "KR": "“두려움은 헛소리에서 태어나고, 인간이 원하는 것이 아니라 세상이 원하는 것이다.”"
+    }
   },
   "「挑戦状を手に入れたようだな」": {
     "Translation": "「It seems you have obtained the challenge letter.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“你似乎得到了挑战信。",
+      "TW": "“你似乎得到了挑戰信。",
+      "US": "「It seems you have obtained the challenge letter.」",
+      "JP": "「挑戦状を手に入れたようだな」",
+      "KR": "“당신은 도전 편지를 얻은 것 같아요.”"
+    }
   },
   "「準備ができた者からそのサークルへ飛び込みなさい」": {
     "Translation": "「Those who are ready, jump into that circle.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“那些准备好的人,就跳进那个圈子。",
+      "TW": "“那些準備好的人,就跳進那個圈子。",
+      "US": "「Those who are ready, jump into that circle.」",
+      "JP": "「準備ができた者からそのサークルへ飛び込みなさい」",
+      "KR": "준비된 자들은 그 회로에 뛰어들어라.”"
+    }
   },
   "「研究対象はおそらくこの先...」": {
     "Translation": "「The research subject is likely ahead...」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“研究主题可能在前面......”",
+      "TW": "“研究主題可能在前面......”",
+      "US": "「The research subject is likely ahead...」",
+      "JP": "「研究対象はおそらくこの先...」",
+      "KR": "“이 연구의 주제는 아마 앞으로 나아갈 것입니다...”"
+    }
   },
   "「私はあなたを抹殺しにきた。人々を救うために。」": {
     "Translation": "「I have come to annihilate you, to save the people.」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我来毁灭你,拯救人民。",
+      "TW": "“我來毀滅你,拯救人民。",
+      "US": "「I have come to annihilate you, to save the people.」",
+      "JP": "「私はあなたを抹殺しにきた。人々を救うために。」",
+      "KR": "“내가 너희를 파괴하러 와서 백성을 구원하러 왔노라.”"
+    }
   }
 }

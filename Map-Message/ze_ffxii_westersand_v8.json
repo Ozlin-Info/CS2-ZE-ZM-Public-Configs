@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " [HARD MODE] ": {
     "Translation": " [HARD MODE] ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(重型时尚)",
+      "TW": "(重型時尚)",
+      "US": "[HARD MODE]",
+      "JP": "(ハードモード)",
+      "KR": "[중고 패션]"
+    }
   },
   " MAP BY SLAYERDRAGON & NOCTALI ": {
     "Translation": " MAP BY SLAYERDRAGON & NOCTALI ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SLAYERDRAGON & NOCTALI",
+      "TW": "地圖作者：SLAYERDRAGON & NOCTALI",
+      "US": "Map by SLAYERDRAGON & NOCTALI",
+      "JP": "マップ制作：SLAYERDRAGON & NOCTALI",
+      "KR": "맵 제작: SLAYERDRAGON & NOCTALI"
+    }
   },
   " Be aware of fake donations  groups and profiles ! ": {
     "Translation": " Be aware of fake donations  groups and profiles ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请注意虚假捐赠团体和个人资料!",
+      "TW": "請注意虛假捐贈團體和個人資料!",
+      "US": "Be aware of fake donations  groups and profiles !",
+      "JP": "偽の寄付グループやプロフィールに気づいてください!",
+      "KR": "가짜 기부 그룹 및 프로필에 대해 알아보십시오!"
+    }
   },
   " Defend until the guards open the airport. ": {
     "Translation": " Defend until the guards open the airport. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守,直到警卫开机场。",
+      "TW": "防守,直到警衛開機場。",
+      "US": "Defend until the guards open the airport.",
+      "JP": "警備員が空港を開くまで防衛する。",
+      "KR": "경비원이 공항을 열 때까지 방어하십시오."
+    }
   },
   " Airport opened. ": {
     "Translation": " Airport opened. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机场开放。",
+      "TW": "機場開放。",
+      "US": "Airport opened.",
+      "JP": "空港がオープン。",
+      "KR": "공항이 열렸다."
+    }
   },
   " Defend 30 seconds until the guards open the hallway. ": {
     "Translation": " Defend 30 seconds until the guards open the hallway. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守 30 秒,直到守卫开通路线。",
+      "TW": "防守 30 秒,直到守衛開通路線。",
+      "US": "Defend 30 seconds until the guards open the hallway.",
+      "JP": "警備員がハリウッドを開くまで30秒間防御します。",
+      "KR": "경비원이 홀을 열 때까지 30초 동안 방어하십시오."
+    }
   },
   " 5 Seconds left ": {
     "Translation": " 5 Seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " Defend here so the guards will open the gates to the city ! ": {
     "Translation": " Defend here so the guards will open the gates to the city ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Defend here so the guards will open the gates to the city !",
+      "JP": "ここを守って、警備員が街の扉を開くように!",
+      "KR": "여기서 방어하라 경비원들이 도시의 문을 열어 주리라!"
+    }
   },
   " Cover here till the boxes explode ": {
     "Translation": " Cover here till the boxes explode ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖到盒子爆炸",
+      "TW": "覆蓋到盒子爆炸",
+      "US": "Cover here till the boxes explode",
+      "JP": "ボックスが爆発するまでここを覆う。",
+      "KR": "상자가 폭발할 때까지 여기를 덮으십시오."
+    }
   },
   " A player has learned Electro magick. ": {
     "Translation": " A player has learned Electro magick. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个玩家已经学会了Electro魔法。",
+      "TW": "一個玩家已經學會了Electro魔法。",
+      "US": "A player has learned Electro magick.",
+      "JP": "プレイヤーはエレクトロマジックを学んだ。",
+      "KR": "플레이어는 Electro 마법을 배웠습니다."
+    }
   },
   " Be aware of fake donations - groups and profiles ! ": {
     "Translation": " Be aware of fake donations - groups and profiles ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "了解虚假捐赠 - 团体和个人资料!",
+      "TW": "瞭解虛假捐贈 - 團體和個人資料!",
+      "US": "Be aware of fake donations - groups and profiles !",
+      "JP": "偽の寄付について知っておいてください - グループとプロフィール!",
+      "KR": "가짜 기부에 대해 알아보십시오 - 그룹 및 프로필!"
+    }
   },
   " A player has learned Fire magick. ": {
     "Translation": " A player has learned Fire magick. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个玩家学会了火魔法。",
+      "TW": "一個玩家學會了火魔法。",
+      "US": "A player has learned Fire magick.",
+      "JP": "プレイヤーは火の魔法を学んだ。",
+      "KR": "플레이어는 화재 마법을 배웠습니다."
+    }
   },
   " The first door will open in 10 seconds ": {
     "Translation": " The first door will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一扇门将在10秒内打开",
+      "TW": "第一扇門將在10秒內開啟",
+      "US": "The first door will open in 10 seconds",
+      "JP": "最初のドアは10秒で開きます。",
+      "KR": "첫 번째 문은 10 초 안에 열립니다."
+    }
   },
   " The second door will open in 15 seconds ": {
     "Translation": " The second door will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二门将在15秒内打开",
+      "TW": "第二門將在15秒內開啟",
+      "US": "The second door will open in 15 seconds",
+      "JP": "",
+      "KR": "두 번째 문은 15 초 안에 열립니다."
+    }
   },
   " Keep defending!! ": {
     "Translation": " Keep defending!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防守!!!",
+      "TW": "保持防守!!!",
+      "US": "Keep defending!!",
+      "JP": "守り続ける!!",
+      "KR": "계속 방어하라!!"
+    }
   }
 }

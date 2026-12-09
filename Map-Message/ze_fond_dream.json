@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " level 1 ": {
     "Translation": " Level 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " level 2 ": {
     "Translation": " Level 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 2 关",
+      "TW": "第 2 關",
+      "US": "Level 2",
+      "JP": "レベル 2",
+      "KR": "레벨 2"
+    }
   },
   " level 3 ": {
     "Translation": " Level 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 3 关",
+      "TW": "第 3 關",
+      "US": "Level 3",
+      "JP": "レベル 3",
+      "KR": "레벨 3"
+    }
   },
   " level RTV ": {
     "Translation": " RTV Level ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "RTV 级别",
+      "TW": "RTV 級別",
+      "US": "RTV Level",
+      "JP": "レベル RTV",
+      "KR": "레벨 RTV"
+    }
   },
   " load RTV ": {
     "Translation": " Load RTV Level ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电源 RTV",
+      "TW": "電源 RTV",
+      "US": "Load RTV Level",
+      "JP": "RTV 充電",
+      "KR": "RTV 로드"
+    }
   },
   " load level 1 ": {
     "Translation": " Load Level 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "负载级别1",
+      "TW": "負載級別1",
+      "US": "load level 1",
+      "JP": "負荷レベル1",
+      "KR": "부하 수준 1"
+    }
   },
   " load level 2 ": {
     "Translation": " Load Level 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "负载级别2",
+      "TW": "負載級別2",
+      "US": "load level 2",
+      "JP": "負荷レベル2",
+      "KR": "부하 레벨 2"
+    }
   },
   " load level 3 ": {
     "Translation": " Load Level 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "负载级别3",
+      "TW": "負載級別3",
+      "US": "load level 3",
+      "JP": "負荷レベル3",
+      "KR": "부하 레벨 3"
+    }
   },
   " 倒逆空雨 ": {
     "Translation": " Reverse Sky Rain ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "倒逆空雨",
+      "TW": "倒逆空雨",
+      "US": "Reverse Sky Rain",
+      "JP": "逆空雨",
+      "KR": "반대로 비가 내리다."
+    }
   },
   " 堕时 ": {
     "Translation": " Time Fall ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "堕时",
+      "TW": "墮時",
+      "US": "Time Fall",
+      "JP": "落下時",
+      "KR": "떨어질 때"
+    }
   },
   " 拓时之空 ": {
     "Translation": " Expanding Time Space ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拓时之空",
+      "TW": "拓時之空",
+      "US": "Expanding Time Space",
+      "JP": "タイムの空",
+      "KR": "타이틀의 공간"
+    }
   },
   " 拓空 ": {
     "Translation": " Expanding Space ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拓空",
+      "TW": "拓空",
+      "US": "Expanding Space",
+      "JP": "トゥーヴァー",
+      "KR": "⁇  공기"
+    }
   },
   " 时空教条 ": {
     "Translation": " Time-Space Dogma ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "时空教条",
+      "TW": "時空教條",
+      "US": "Time-Space Dogma",
+      "JP": "タイムスペース教義",
+      "KR": "시간공간 교리"
+    }
   },
   " 时空潮涌 ": {
     "Translation": " Time-Space Surge ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "时空潮涌",
+      "TW": "時空潮湧",
+      "US": "Time-Space Surge",
+      "JP": "時間の流れ",
+      "KR": "시간의 흐름"
+    }
   },
   " 空间涌动 ": {
     "Translation": " Space Flow ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空间涌动",
+      "TW": "空間湧動",
+      "US": "Space Flow",
+      "JP": "スペースが流れる。",
+      "KR": "공간이 흐르고"
+    }
   },
   " 等价之钟 ": {
     "Translation": " Clock of Equivalence ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等价之钟",
+      "TW": "等價之鐘",
+      "US": "Clock of Equivalence",
+      "JP": "同等価格の時計",
+      "KR": "동등한 가격의 시계"
+    }
   },
   " 规流飞梭 ": {
     "Translation": " Regulated Flow Shuttle ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "规流飞梭",
+      "TW": "規流飛梭",
+      "US": "Regulated Flow Shuttle",
+      "JP": "規則飛行",
+      "KR": "정규 흐름 비행"
+    }
   },
   " 迭代空壳 ": {
     "Translation": " Iterative Shell ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "迭代空壳",
+      "TW": "迭代空殼",
+      "US": "Iterative Shell",
+      "JP": "イタリア 空き毛",
+      "KR": "빈 껍질을 반복한다."
+    }
   },
   " 飞空之梭 ": {
     "Translation": " Sky Shuttle ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞空之梭",
+      "TW": "飛空之梭",
+      "US": "Sky Shuttle",
+      "JP": "空の旅",
+      "KR": "비행의 길"
+    }
   },
   "10 seconds": {
     "Translation": "10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   }
 }

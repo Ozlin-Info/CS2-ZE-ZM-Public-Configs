@@ -1,194 +1,483 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_Forsaken_Temple ": {
     "Translation": " ze_Forsaken_Temple ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_Forsaken_Temple",
+      "TW": "ze_Forsaken_Temple",
+      "US": "ze_Forsaken_Temple",
+      "JP": "ze_Forsaken_Temple",
+      "KR": "ze_Forsaken_Temple"
+    }
   },
   " Map by Brian ": {
     "Translation": " Map by Brian ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Brian",
+      "TW": "地圖作者：Brian",
+      "US": "Map by Brian",
+      "JP": "マップ制作：Brian",
+      "KR": "맵 제작: Brian"
+    }
   },
   " WARM UP  60 SEC ": {
     "Translation": " WARM UP  60 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度60秒",
+      "TW": "溫度60秒",
+      "US": "WARM UP  60 SEC",
+      "JP": "温暖化 60セック",
+      "KR": "뜨거운 60 SEC"
+    }
   },
   " CS2 Port by @Seth ": {
     "Translation": " CS2 Port by @Seth ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：@Seth",
+      "TW": "CS2 移植：@Seth",
+      "US": "CS2 port by @Seth",
+      "JP": "CS2移植：@Seth",
+      "KR": "CS2 포팅: @Seth"
+    }
   },
   " WARM UP  50 SEC ": {
     "Translation": " WARM UP  50 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖50秒",
+      "TW": "溫暖50秒",
+      "US": "WARM UP  50 SEC",
+      "JP": "温暖化50セック",
+      "KR": "뜨거운 50 SEC"
+    }
   },
   " WARM UP  40 SEC ": {
     "Translation": " WARM UP  40 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度高达40秒",
+      "TW": "溫度高達40秒",
+      "US": "WARM UP  40 SEC",
+      "JP": "温暖化 40セック",
+      "KR": "뜨거운 40 SEC"
+    }
   },
   " TIP: one player must touch the closed door to trigger ": {
     "Translation": " TIP: one player must touch the closed door to trigger ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:一个玩家必须触摸关闭的门来启动",
+      "TW": "提示:一個玩家必須觸控關閉的門來啟動",
+      "US": "TIP: one player must touch the closed door to trigger",
+      "JP": "",
+      "KR": "팁: 한 플레이어가 닫힌 문을 터치하여 시작해야합니다."
+    }
   },
   " WARM UP  30 SEC ": {
     "Translation": " WARM UP  30 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖30秒",
+      "TW": "溫暖30秒",
+      "US": "WARM UP  30 SEC",
+      "JP": "温暖化30セック",
+      "KR": "뜨거운 30 SEC"
+    }
   },
   " TIP: most zombie teleports are quick so do not overdefend! ": {
     "Translation": " TIP: most zombie teleports are quick so do not overdefend! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TIP: most zombie teleports are quick so do not overdefend!",
+      "JP": "ヒント:ほとんどのゾンビテレポートは速いので、過剰に防衛しないでください!",
+      "KR": "조언: 대부분의 좀비 텔레포트는 빠르므로 과도하게 방어하지 마십시오!"
+    }
   },
   " WARM UP  20 SEC ": {
     "Translation": " WARM UP  20 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖20秒",
+      "TW": "溫暖20秒",
+      "US": "WARM UP  20 SEC",
+      "JP": "温暖化20セック",
+      "KR": "뜨거운 20 세크"
+    }
   },
   " TIP: search for key items when the console tells you to do so ": {
     "Translation": " TIP: search for key items when the console tells you to do so ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:当控制台告诉你这样做时,搜索关键项目",
+      "TW": "提示:當控制檯告訴你這樣做時,搜尋關鍵專案",
+      "US": "TIP: search for key items when the console tells you to do so",
+      "JP": "ヒント:コンソールがあなたにそうすることを伝えるときにキーアイテムを検索する",
+      "KR": "팁: 콘솔이 당신에게 그렇게 말할 때 키 항목을 검색합니다."
+    }
   },
   " WARM UP  10 SEC ": {
     "Translation": " WARM UP  10 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖10秒",
+      "TW": "溫暖10秒",
+      "US": "WARM UP  10 SEC",
+      "JP": "温暖化 10セック",
+      "KR": "뜨거운 10 SEC"
+    }
   },
   " Admin room is located behind the spawn ": {
     "Translation": " Admin room is located behind the spawn ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理室位于喷泉后面",
+      "TW": "管理室位於噴泉後面",
+      "US": "Admin room is located behind the spawn",
+      "JP": "管理室はスパウンの後ろに位置しています。",
+      "KR": "관리실은 스파우나 뒤에 위치하고 있습니다."
+    }
   },
   " Let's begin the adventure! ": {
     "Translation": " Let's begin the adventure! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们开始冒险吧!",
+      "TW": "讓我們開始冒險吧!",
+      "US": "Let's begin the adventure!",
+      "JP": "冒険を始めよう!",
+      "KR": "우리는 모험을 시작하자!"
+    }
   },
   " STAGE 1: Underground ": {
     "Translation": " STAGE 1: Underground ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1: Underground",
+      "JP": "ステージ1:地下",
+      "KR": "단계 1 : 지하"
+    }
   },
   " Left fence is breaking in 30s ": {
     "Translation": " Left fence is breaking in 30s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左边窗口在30年代崩溃",
+      "TW": "左邊視窗在30年代崩潰",
+      "US": "Left fence is breaking in 30s",
+      "JP": "左の壁が30年代に崩壊する",
+      "KR": "왼쪽 막대기가 30년대에 붕괴되고 있다."
+    }
   },
   " Door is opening in 40s ": {
     "Translation": " Door is opening in 40s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40年代开门",
+      "TW": "40年代開門",
+      "US": "Door is opening in 40s",
+      "JP": "40年代にドアがオープン。",
+      "KR": "문은 40년대에 열렸다."
+    }
   },
   " Find and press TWO buttons ": {
     "Translation": " Find and press TWO buttons ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查找和按两个按钮",
+      "TW": "查詢和按兩個按鈕",
+      "US": "Find and press TWO buttons",
+      "JP": "",
+      "KR": "두 개의 버튼을 찾고 누르십시오."
+    }
   },
   " Button 2 pressed ": {
     "Translation": " Button 2 pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下按钮2",
+      "TW": "按下按鈕2",
+      "US": "Button 2 pressed",
+      "JP": "ボタン2 押す",
+      "KR": "버튼 2 압축"
+    }
   },
   " Button 1 pressed ": {
     "Translation": " Button 1 pressed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下1按钮",
+      "TW": "按下1按鈕",
+      "US": "Button 1 pressed",
+      "JP": "ボタン1 押す",
+      "KR": "버튼 1 눌러"
+    }
   },
   " Nicely done ": {
     "Translation": " Nicely done ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无数完成",
+      "TW": "無數完成",
+      "US": "Nicely done",
+      "JP": "無事完成",
+      "KR": "괜찮게 만들어진"
+    }
   },
   " Door is opening in 20s ": {
     "Translation": " Door is opening in 20s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在20年代开放",
+      "TW": "門在20年代開放",
+      "US": "Door is opening in 20s",
+      "JP": "20年代にドアが開かれる。",
+      "KR": "문은 20년대에 열립니다."
+    }
   },
   " WARM UP - 60 SEC ": {
     "Translation": " WARM UP - 60 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 - 60 SEC",
+      "TW": "溫暖 - 60 SEC",
+      "US": "WARM UP - 60 SEC",
+      "JP": "温泉 - 60セック",
+      "KR": "뜨거운 위 - 60 SEC"
+    }
   },
   " WARM UP - 50 SEC ": {
     "Translation": " WARM UP - 50 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 - 50 SEC",
+      "TW": "溫暖 - 50 SEC",
+      "US": "WARM UP - 50 SEC",
+      "JP": "温暖化 - 50セック",
+      "KR": "뜨거운 상승 - 50 SEC"
+    }
   },
   " WARM UP - 40 SEC ": {
     "Translation": " WARM UP - 40 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 - 40 SEC",
+      "TW": "溫暖 - 40 SEC",
+      "US": "WARM UP - 40 SEC",
+      "JP": "温暖化 - 40セック",
+      "KR": "뜨거운 위 - 40 SEC"
+    }
   },
   " WARM UP - 30 SEC ": {
     "Translation": " WARM UP - 30 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 - 30 SEC",
+      "TW": "溫暖 - 30 SEC",
+      "US": "WARM UP - 30 SEC",
+      "JP": "温暖化 - 30セック",
+      "KR": "뜨거운 - 30 SEC"
+    }
   },
   " WARM UP - 20 SEC ": {
     "Translation": " WARM UP - 20 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 - 20 SEC",
+      "TW": "溫暖 - 20 SEC",
+      "US": "WARM UP - 20 SEC",
+      "JP": "温暖化 - 20セック",
+      "KR": "뜨거운 - 20 SEC"
+    }
   },
   " WARM UP - 10 SEC ": {
     "Translation": " WARM UP - 10 SEC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 - 10 SEC",
+      "TW": "溫暖 - 10 SEC",
+      "US": "WARM UP - 10 SEC",
+      "JP": "温暖化 - 10セック",
+      "KR": "뜨거운 - 10 SEC"
+    }
   },
   " Door is opening in 35s ": {
     "Translation": " Door is opening in 35s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在35年代开放",
+      "TW": "門在35年代開放",
+      "US": "Door is opening in 35s",
+      "JP": "35年代にドアがオープン。",
+      "KR": "문이 열리면 35년대에"
+    }
   },
   " It's seems the door is locked ": {
     "Translation": " It's seems the door is locked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来门被锁了。",
+      "TW": "看起來門被鎖了。",
+      "US": "It's seems the door is locked",
+      "JP": "ドアが閉まっているようだ。",
+      "KR": "문이 닫혀 있는 것처럼 보인다."
+    }
   },
   " Hint: key item owner must touch the locked door ": {
     "Translation": " Hint: key item owner must touch the locked door ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:关键物品所有者必须触摸锁门",
+      "TW": "提示:關鍵物品所有者必須觸控鎖門",
+      "US": "Hint: key item owner must touch the locked door",
+      "JP": "ヒント:キーアイテムの所有者は閉じたドアに触れる必要があります。",
+      "KR": "팁: 키 항목 소유자는 잠겨있는 문을 만져야합니다."
+    }
   },
   " Use the key to unlock it ": {
     "Translation": " Use the key to unlock it ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用密钥打开它",
+      "TW": "使用金鑰開啟它",
+      "US": "Use the key to unlock it",
+      "JP": "鍵を使い、開けます。",
+      "KR": "열쇠를 사용하여 열쇠를 꺼내"
+    }
   },
   " Nicely done! The door is going to unlock! ": {
     "Translation": " Nicely done! The door is going to unlock! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧!门要开了!",
+      "TW": "好吧!門要開了!",
+      "US": "Nicely done! The door is going to unlock!",
+      "JP": "うーん!ドアが開く!",
+      "KR": ""
+    }
   },
   " JUMP! ": {
     "Translation": " JUMP! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳！",
+      "TW": "跳！",
+      "US": "JUMP!",
+      "JP": "ジャンプ！",
+      "KR": "점프!"
+    }
   },
   " Door is opening in 25s ": {
     "Translation": " Door is opening in 25s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在25年代开放",
+      "TW": "門在25年代開放",
+      "US": "Door is opening in 25s",
+      "JP": "ドアは25年代に開かれる。",
+      "KR": "문이 열리면 25년대에"
+    }
   },
   " Door is closing in 10s ": {
     "Translation": " Door is closing in 10s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭10秒",
+      "TW": "門關閉10秒",
+      "US": "Door is closing in 10s",
+      "JP": "ドアは10分で閉まります。",
+      "KR": "문은 10년 안에 닫혀있다."
+    }
   },
   " Divine Tears - crouch ": {
     "Translation": " Divine Tears - crouch ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神的眼泪 - 克鲁奇",
+      "TW": "神的眼淚 - 克魯奇",
+      "US": "Divine Tears - crouch",
+      "JP": "神の涙 - クロック",
+      "KR": "신성한 눈물 - 크루치"
+    }
   }
 }

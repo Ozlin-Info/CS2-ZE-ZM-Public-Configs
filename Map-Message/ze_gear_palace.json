@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By ArteSurf【STEAM_1:0:142903751】": {
     "Translation": "Map By ArteSurf【STEAM_1:0:142903751】",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ArteSurf【STEAM_1:0:142903751】",
+      "TW": "地圖作者：ArteSurf【STEAM_1:0:142903751】",
+      "US": "Map by ArteSurf【STEAM_1:0:142903751】",
+      "JP": "マップ制作：ArteSurf【STEAM_1:0:142903751】",
+      "KR": "맵 제작: ArteSurf【STEAM_1:0:142903751】"
+    }
   },
   "建议将画质调为最高以获得良好的效果": {
     "Translation": "It is recommended to adjust the image quality to the highest level to achieve the best results.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "建议将画质调为最高以获得良好的效果",
+      "TW": "建議將畫質調為最高以獲得良好的效果",
+      "US": "It is recommended to adjust the image quality to the highest level to achieve the best results.",
+      "JP": "良い結果を得るために画像の質を最高に調整することをお勧めします。",
+      "KR": "좋은 결과를 얻기 위해 그림의 품질을 최대한 조정하는 것이 좋습니다."
+    }
   },
   "No human, Stage1 Fail": {
     "Translation": "No human, Stage1 Fail",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有人,阶段1失败",
+      "TW": "沒有人,階段1失敗",
+      "US": "No human, Stage1 Fail",
+      "JP": "ステージ1 失敗",
+      "KR": ""
+    }
   },
   "STAGE1 Clean": {
     "Translation": "STAGE1 Clean",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 清洁",
+      "TW": "第1章 清潔",
+      "US": "STAGE1 Clean",
+      "JP": "ステージ1 クリーン",
+      "KR": "단계 1 깨끗한"
+    }
   },
   "40seconds left": {
     "Translation": "40seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   }
 }

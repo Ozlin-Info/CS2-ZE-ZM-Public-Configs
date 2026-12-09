@@ -1,179 +1,444 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "RUN TO THE CT FLIGHING BOAT": {
     "Translation": "RUN TO THE CT FLIGHING BOAT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "RUN TO THE CT FLIGHING BOAT",
+      "JP": "",
+      "KR": "CT 비행선으로 가기"
+    }
   },
   "FOLLOW THE BLUE LIGHT": {
     "Translation": "FOLLOW THE BLUE LIGHT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随蓝光",
+      "TW": "跟隨藍光",
+      "US": "FOLLOW THE BLUE LIGHT",
+      "JP": "ブルーライトをフォロー",
+      "KR": "파란 빛을 따르라"
+    }
   },
   "MAP BY LeGrem": {
     "Translation": "MAP BY LeGrem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：LeGrem",
+      "TW": "地圖作者：LeGrem",
+      "US": "Map by LeGrem",
+      "JP": "マップ制作：LeGrem",
+      "KR": "맵 제작: LeGrem"
+    }
   },
   "CT FLIGHING BOAT LEAVING IN 15 SECONDS": {
     "Translation": "CT FLIGHING BOAT LEAVING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CT FLIGHING BOAT LEAVING IN 15 SECONDS",
+      "JP": "",
+      "KR": "CT 비행기 15초 만에 비행"
+    }
   },
   "ZOMBIES FLIGHING BOAT LEAVING IN 10 SECONDS": {
     "Translation": "ZOMBIES FLIGHING BOAT LEAVING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在10秒内飞行",
+      "TW": "殭屍在10秒內飛行",
+      "US": "ZOMBIES FLIGHING BOAT LEAVING IN 10 SECONDS",
+      "JP": "ゾンビが10秒で飛ぶ船",
+      "KR": "10초 만에 배를 타고 날아다니는 좀비"
+    }
   },
   "CT FLIGHING BOAT LEAVING": {
     "Translation": "CT FLIGHING BOAT LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CT 飞行船 飞行",
+      "TW": "CT 飛行船 飛行",
+      "US": "CT FLIGHING BOAT LEAVING",
+      "JP": "CT フライトボート リビング",
+      "KR": "CT 비행 보트 운송"
+    }
   },
   "ZOMBIES FLIGHING BOAT LEAVING": {
     "Translation": "ZOMBIES FLIGHING BOAT LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES FLIGHING BOAT LEAVING",
+      "JP": "ゾンビ 飛ぶボート",
+      "KR": ""
+    }
   },
   "BREAK THE WOODEN BLOCKER ON TOP": {
     "Translation": "BREAK THE WOODEN BLOCKER ON TOP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破水块在顶部",
+      "TW": "打破水塊在頂部",
+      "US": "BREAK THE WOODEN BLOCKER ON TOP",
+      "JP": "",
+      "KR": "위에 물 차단기를 뚫고"
+    }
   },
   "THE OTHER NEED TO COVER": {
     "Translation": "THE OTHER NEED TO COVER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "其余需要覆盖",
+      "TW": "其餘需要覆蓋",
+      "US": "THE OTHER NEED TO COVER",
+      "JP": "もう一つは、カバーする必要性",
+      "KR": "덮어야 할 다른 것들"
+    }
   },
   "DOORS CLOSING IN 25 SECONDS": {
     "Translation": "DOORS CLOSING IN 25 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒内关门",
+      "TW": "25秒內關門",
+      "US": "DOORS CLOSING IN 25 SECONDS",
+      "JP": "25秒でドア閉鎖",
+      "KR": "25초 안에 문을 닫습니다."
+    }
   },
   "DOORS CLOSING IN 5 SECONDS": {
     "Translation": "DOORS CLOSING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内关门",
+      "TW": "5秒內關門",
+      "US": "DOORS CLOSING IN 5 SECONDS",
+      "JP": "5秒でドア閉鎖",
+      "KR": "5초 안에 문을 닫습니다."
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "FLYING BOAT WILL LEAVE IN 15 SECONDS": {
     "Translation": "FLYING BOAT WILL LEAVE IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞船将在15秒内飞行",
+      "TW": "飛船將在15秒內飛行",
+      "US": "FLYING BOAT WILL LEAVE IN 15 SECONDS",
+      "JP": "飛行機は15秒で飛ぶ。",
+      "KR": "비행선은 15초 안에 출발할 예정이다."
+    }
   },
   "COVER 25 SECONDS": {
     "Translation": "COVER 25 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖25秒",
+      "TW": "覆蓋25秒",
+      "US": "COVER 25 SECONDS",
+      "JP": "25秒のカバー",
+      "KR": "덮개 25초"
+    }
   },
   "5 SECONDS LEFT": {
     "Translation": "5 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "START THE GENERATOR TO OPEN THE DOOR": {
     "Translation": "START THE GENERATOR TO OPEN THE DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发电机打开门",
+      "TW": "發電機開啟門",
+      "US": "START THE GENERATOR TO OPEN THE DOOR",
+      "JP": "発電機がドアを開く",
+      "KR": "제너터가 문을 열기 시작합니다."
+    }
   },
   "ACTIVATE THE GENERATOR": {
     "Translation": "ACTIVATE THE GENERATOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "启动发电机",
+      "TW": "啟動發電機",
+      "US": "ACTIVATE THE GENERATOR",
+      "JP": "ジェネレーターを起動",
+      "KR": "발전기를 활성화하라"
+    }
   },
   "DOOR WILL OPEN IN 30 SECONDS": {
     "Translation": "DOOR WILL OPEN IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "RUN TO THE LAB": {
     "Translation": "RUN TO THE LAB",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到实验室",
+      "TW": "走到實驗室",
+      "US": "RUN TO THE LAB",
+      "JP": "ラボへ走る",
+      "KR": "실험실로 가기"
+    }
   },
   "COVER 20 SECONDS": {
     "Translation": "COVER 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖20秒",
+      "TW": "覆蓋20秒",
+      "US": "COVER 20 SECONDS",
+      "JP": "20秒のカバー",
+      "KR": "덮개 20초"
+    }
   },
   "FLIGHING BOAT LEAVING IN 15 SECONDS": {
     "Translation": "FLIGHING BOAT LEAVING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞行船在15秒内飞行",
+      "TW": "飛行船在15秒內飛行",
+      "US": "FLIGHING BOAT LEAVING IN 15 SECONDS",
+      "JP": "15秒で飛ぶ船",
+      "KR": "비행기 비행기 15초 만에 비행"
+    }
   },
   "RUN TO THE AIRPORT BUILDING": {
     "Translation": "RUN TO THE AIRPORT BUILDING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到机场建筑",
+      "TW": "走到機場建築",
+      "US": "RUN TO THE AIRPORT BUILDING",
+      "JP": "空港建物へ向かう",
+      "KR": "공항 건물로 가기"
+    }
   },
   "COVER 45 SECONDS": {
     "Translation": "COVER 45 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖 45 秒",
+      "TW": "覆蓋 45 秒",
+      "US": "COVER 45 SECONDS",
+      "JP": "45秒のカバー",
+      "KR": "덮개 45초"
+    }
   },
   "20 SECONDS LEFT": {
     "Translation": "20 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "WAIT C4 EXPLOSION": {
     "Translation": "WAIT C4 EXPLOSION",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4 爆炸",
+      "TW": "C4 爆炸",
+      "US": "WAIT C4 EXPLOSION",
+      "JP": "C4 爆発",
+      "KR": "C4 폭발"
+    }
   },
   " WAIT FLYING BOAT AT THE TOP OF THE LIGHTHOUSE": {
     "Translation": " WAIT FLYING BOAT AT THE TOP OF THE LIGHTHOUSE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待飞船到灯台顶部",
+      "TW": "等待飛船到燈臺頂部",
+      "US": "WAIT FLYING BOAT AT THE TOP OF THE LIGHTHOUSE",
+      "JP": "光屋の頂上に飛ぶ船を待つ。",
+      "KR": "빛집 꼭대기에 날아가는 배를 기다리십시오."
+    }
   },
   "WAIT THE FLYING BOAT 15 SECONDS": {
     "Translation": "WAIT THE FLYING BOAT 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待飞船15秒",
+      "TW": "等待飛船15秒",
+      "US": "WAIT THE FLYING BOAT 15 SECONDS",
+      "JP": "飛行機を待つ15秒",
+      "KR": "비행기를 기다리는 시간 15초"
+    }
   },
   "FLYING BOAT LEAVING IN 10 SECONDS": {
     "Translation": "FLYING BOAT LEAVING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞行船在10秒内飞行",
+      "TW": "飛行船在10秒內飛行",
+      "US": "FLYING BOAT LEAVING IN 10 SECONDS",
+      "JP": "10秒で飛ぶ船",
+      "KR": "10초 만에 비행기 탑승"
+    }
   },
   "RUN TO THE CONTROL ROOM AND ACTIVATE THE PANEL": {
     "Translation": "RUN TO THE CONTROL ROOM AND ACTIVATE THE PANEL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入控制室并启动面板",
+      "TW": "進入控制室並啟動面板",
+      "US": "RUN TO THE CONTROL ROOM AND ACTIVATE THE PANEL",
+      "JP": "コントロールルームに移動してパネルを起動します。",
+      "KR": "컨트롤 룸으로 이동하고 패널을 활성화하십시오."
+    }
   },
   "CONTROL PANEL ACTIVATED": {
     "Translation": "CONTROL PANEL ACTIVATED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "控制面板启动",
+      "TW": "控制面板啟動",
+      "US": "CONTROL PANEL ACTIVATED",
+      "JP": "コントロールパネル アクティベート",
+      "KR": "컨트롤 패널 활동"
+    }
   },
   "TAKE THE LADDER": {
     "Translation": "TAKE THE LADDER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TAKE THE LADDER",
+      "JP": "",
+      "KR": ""
+    }
   },
   "RUN TO THE NEXT CONTROL PANEL": {
     "Translation": "RUN TO THE NEXT CONTROL PANEL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到下一个控制面板",
+      "TW": "走到下一個控制面板",
+      "US": "RUN TO THE NEXT CONTROL PANEL",
+      "JP": "次のコントロールパネルへ",
+      "KR": "다음 컨트롤 패널으로 이동합니다."
+    }
   },
   "RUN TO THE LAST CONTROL PANEL": {
     "Translation": "RUN TO THE LAST CONTROL PANEL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到最后的控制面板",
+      "TW": "走到最後的控制面板",
+      "US": "RUN TO THE LAST CONTROL PANEL",
+      "JP": "最後のコントロールパネルへ",
+      "KR": "마지막 컨트롤 패널으로 이동"
+    }
   },
   "LIFT LEAVING IN 15 SECONDS": {
     "Translation": "LIFT LEAVING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LIFT LEAVING IN 15 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

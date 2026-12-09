@@ -1,189 +1,470 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "你们要进入工厂": {
     "Translation": "You need to enter the factory.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你们要进入工厂",
+      "TW": "你們要進入工廠",
+      "US": "You need to enter the factory.",
+      "JP": "工場に入ります。",
+      "KR": "공장에 들어가야 한다."
+    }
   },
   "找到违规的证据": {
     "Translation": "Find the evidence of violations.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到违规的证据",
+      "TW": "找到違規的證據",
+      "US": "Find the evidence of violations.",
+      "JP": "違法な証拠を見つける",
+      "KR": "불법적인 증거를 찾는다."
+    }
   },
   "后面就是老板的追兵": {
     "Translation": "The boss's pursuers are right behind you.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "后面就是老板的追兵",
+      "TW": "後面就是老闆的追兵",
+      "US": "The boss's pursuers are right behind you.",
+      "JP": "後ろは上司の追いかけ。",
+      "KR": "그 뒤에는 상사의 추격이 있다."
+    }
   },
   "门将在 25 秒后打开": {
     "Translation": "The door will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开",
+      "TW": "門將在 25 秒後開啟",
+      "US": "The door will open in 25 seconds.",
+      "JP": "ドアは25秒後に開きます。",
+      "KR": "문은 25초 후에 열립니다."
+    }
   },
   "电梯门将在 15 秒后打开": {
     "Translation": "The elevator door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门将在 15 秒后打开",
+      "TW": "電梯門將在 15 秒後開啟",
+      "US": "The elevator door will open in 15 seconds.",
+      "JP": "エレベーターのドアは15秒後に開きます。",
+      "KR": "엘리베이터 문은 15초 후에 열립니다."
+    }
   },
   "感谢Source2开发部大佬的技术帮助": {
     "Translation": "Thanks to the Source2 development team for their technical assistance.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢Source2开发部大佬的技术帮助",
+      "TW": "感謝Source2開發部大佬的技術幫助",
+      "US": "Thanks to the Source2 development team for their technical assistance.",
+      "JP": "Source2開発部の技術支援に感謝します。",
+      "KR": "Source2 개발부의 기술 지원에 감사드립니다."
+    }
   },
   "compile help by ice & 莫等闲贤咸": {
     "Translation": "Compile help by ice & Mo DengXian",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "compile help by ice & 莫等闲贤咸",
+      "TW": "compile help by ice & 莫等閒賢鹹",
+      "US": "Compile help by ice & Mo DengXian",
+      "JP": "compile help by ice & モーチーフ・サル",
+      "KR": "compile help by ice & 푸드 푸드 푸드 푸드"
+    }
   },
   "门将在 15 秒后打开": {
     "Translation": "The door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开",
+      "TW": "門將在 15 秒後開啟",
+      "US": "The door will open in 15 seconds.",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "문은 15초 후에 열립니다."
+    }
   },
   "墙将在 15 秒后破碎": {
     "Translation": "The wall will break in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙将在 15 秒后破碎",
+      "TW": "牆將在 15 秒後破碎",
+      "US": "The wall will break in 15 seconds.",
+      "JP": "壁は15秒後に壊れる。",
+      "KR": "벽은 15초 후에 붕괴됩니다."
+    }
   },
   "僵尸将在 20 秒后传送": {
     "Translation": "Zombies will teleport in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 20 秒后传送",
+      "TW": "殭屍將在 20 秒後傳送",
+      "US": "Zombies will teleport in 20 seconds.",
+      "JP": "ゾンビは20秒後に送られる。",
+      "KR": "좀비는 20초 후에 전달됩니다."
+    }
   },
   "祝，武运昌隆": {
     "translation": "Good luck in your endeavors",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝，武运昌隆",
+      "TW": "祝，武運昌隆",
+      "US": "Good luck in your endeavors",
+      "JP": "おめでとう、武運チャロン。",
+      "KR": "축하드려요, 샤오미  ⁇"
+    }
   },
   "门将在 5 秒后打开": {
     "translation": " The door will open in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开",
+      "TW": "門將在 5 秒後開啟",
+      "US": "The door will open in 5 seconds",
+      "JP": "ドアは5秒後に開きます。",
+      "KR": "문은 5초 후에 열립니다."
+    }
   },
   " 20 秒": {
     "translation": " 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "门将在 20 秒后打开": {
     "translation": " The door will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开",
+      "TW": "門將在 20 秒後開啟",
+      "US": "The door will open in 20 seconds",
+      "JP": "ドアは20秒後に開きます。",
+      "KR": "문은 20초 후에 열립니다."
+    }
   },
   "门将在 10 秒后打开": {
     "translation": " The door will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开",
+      "TW": "門將在 10 秒後開啟",
+      "US": "The door will open in 10 seconds",
+      "JP": "ドアは10秒後に開きます。",
+      "KR": "문은 10초 후에 열립니다."
+    }
   },
   "钥匙已被拾取": {
     "translation": "The key has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "钥匙已被拾取",
+      "TW": "鑰匙已被拾取",
+      "US": "The key has been picked up",
+      "JP": "鍵が取り出された。",
+      "KR": "열쇠가 꺼져 왔습니다."
+    }
   },
   "管道将在 10 秒后打开": {
     "translation": " The pipe will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管道将在 10 秒后打开",
+      "TW": "管道將在 10 秒後開啟",
+      "US": "The pipe will open in 10 seconds",
+      "JP": "パイプは10秒後に開きます。",
+      "KR": "파이프는 10 초 후에 열립니다."
+    }
   },
   "电梯门将在 8 秒后关闭": {
     "translation": " The elevator door will close in 8 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门将在 8 秒后关闭",
+      "TW": "電梯門將在 8 秒後關閉",
+      "US": "The elevator door will close in 8 seconds",
+      "JP": "エレベーターのドアは8秒後に閉まります。",
+      "KR": "엘리베이터 문은 8초 후에 닫습니다."
+    }
   },
   "门将在 30 秒后打开": {
     "translation": " The door will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开",
+      "TW": "門將在 30 秒後開啟",
+      "US": "The door will open in 30 seconds",
+      "JP": "ドアは30秒後に開きます。",
+      "KR": "문은 30초 후에 열립니다."
+    }
   },
   "门将在 35 秒后打开": {
     "translation": " The door will open in 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 35 秒后打开",
+      "TW": "門將在 35 秒後開啟",
+      "US": "The door will open in 35 seconds",
+      "JP": "ドアは35秒後に開きます。",
+      "KR": "문은 35초 후에 열립니다."
+    }
   },
   "电梯门将在 25 秒后打开": {
     "translation": " The elevator door will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门将在 25 秒后打开",
+      "TW": "電梯門將在 25 秒後開啟",
+      "US": "The elevator door will open in 25 seconds",
+      "JP": "エレベーターのドアは25秒後に開きます。",
+      "KR": "엘리베이터 문은 25초 후에 열립니다."
+    }
   },
   "电梯门将在 5 秒后关闭": {
     "translation": " The elevator door will close in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门将在 5 秒后关闭",
+      "TW": "電梯門將在 5 秒後關閉",
+      "US": "The elevator door will close in 5 seconds",
+      "JP": "エレベーターのドアは5秒後に閉まります。",
+      "KR": "엘리베이터 문은 5초 후에 닫습니다."
+    }
   },
   "管道在 20 秒后打开": {
     "translation": " The pipe will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管道在 20 秒后打开",
+      "TW": "管道在 20 秒後開啟",
+      "US": "The pipe will open in 20 seconds",
+      "JP": "パイプは20秒後に開きます。",
+      "KR": "파이프는 20초 후에 열립니다."
+    }
   },
   "墙将在 15 秒后被破坏": {
     "translation": " The wall will be destroyed in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙将在 15 秒后被破坏",
+      "TW": "牆將在 15 秒後被破壞",
+      "US": "The wall will be destroyed in 15 seconds",
+      "JP": "壁は15秒後に破壊される。",
+      "KR": "벽은 15초 후에 파괴됩니다."
+    }
   },
   "电梯门将在 20 秒后打开": {
     "translation": " The elevator door will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门将在 20 秒后打开",
+      "TW": "電梯門將在 20 秒後開啟",
+      "US": "The elevator door will open in 20 seconds",
+      "JP": "エレベーターのドアは20秒後に開きます。",
+      "KR": "엘리베이터 문은 20초 후에 열립니다."
+    }
   },
   "门将在 4 秒后关闭": {
     "translation": "The door will close in 4 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 4 秒后关闭",
+      "TW": "門將在 4 秒後關閉",
+      "US": "The door will close in 4 seconds",
+      "JP": "ドアは4秒後に閉まります。",
+      "KR": "문은 4초 후에 닫습니다."
+    }
   },
   "僵尸将在 10 秒后传送": {
     "translation": " Zombies will teleport in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送",
+      "TW": "殭屍將在 10 秒後傳送",
+      "US": "Zombies will teleport in 10 seconds",
+      "JP": "ゾンビは10秒後に送られる。",
+      "KR": "좀비는 10초 후에 전달됩니다."
+    }
   },
   "管道将在 20 秒后打开": {
     "translation": " The pipe will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管道将在 20 秒后打开",
+      "TW": "管道將在 20 秒後開啟",
+      "US": "The pipe will open in 20 seconds",
+      "JP": "パイプは20秒後に開きます。",
+      "KR": "파이프는 20초 후에 열립니다."
+    }
   },
   "我们好像失败了?": {
     "translation": "Do we seem to have failed?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们好像失败了?",
+      "TW": "我們好像失敗了?",
+      "US": "Do we seem to have failed?",
+      "JP": "失敗したような気がしますか?",
+      "KR": "우리는 실패한 것처럼 보일까?"
+    }
   },
   "前面的马路可以离开这里": {
     "translation": "The road ahead can take us out of here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前面的马路可以离开这里",
+      "TW": "前面的馬路可以離開這裡",
+      "US": "The road ahead can take us out of here",
+      "JP": "前方の道はここから離れる。",
+      "KR": "앞의 길은 여기서 떠날 수 있다."
+    }
   },
   "那边似乎还有东西......": {
     "translation": "There seems to be something over there...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那边似乎还有东西......",
+      "TW": "那邊似乎還有東西......",
+      "US": "There seems to be something over there...",
+      "JP": "そこに何かがあるようだ・・・。",
+      "KR": "그 옆에는 무언가가 있는 것 같아요.."
+    }
   },
   "要去看看吗?": {
     "translation": "Should we go check it out?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要去看看吗?",
+      "TW": "要去看看嗎?",
+      "US": "Should we go check it out?",
+      "JP": "見に行きたい?",
+      "KR": "보러 가고 싶습니까?"
+    }
   },
   "从这里离开吧": {
     "translation": "Let's leave from here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从这里离开吧",
+      "TW": "從這裡離開吧",
+      "US": "Let's leave from here",
+      "JP": "ここから離れ。",
+      "KR": "여기서 떠나라."
+    }
   },
   "最后的门将在 20 秒后打开": {
     "translation": " The last door will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的门将在 20 秒后打开",
+      "TW": "最後的門將在 20 秒後開啟",
+      "US": "The last door will open in 20 seconds",
+      "JP": "最後のドアは20秒後に開きます。",
+      "KR": "마지막 문은 20초 후에 열립니다."
+    }
   },
   " 15 秒": {
     "translation": " 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
   },
   "门将在 65 秒后打开": {
     "translation": " The door will open in 65 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 65 秒后打开",
+      "TW": "門將在 65 秒後開啟",
+      "US": "The door will open in 65 seconds",
+      "JP": "ドアは65秒後に開きます。",
+      "KR": "문은 65초 후에 열립니다."
+    }
   }
 }

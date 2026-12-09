@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_FFXIV_Wanderers_Palace_Rebirth": {
     "Translation": "ze_FFXIV_Wanderers_Palace_Rebirth",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_FFXIV_Wanderers_Palace_Rebirth",
+      "TW": "ze_FFXIV_Wanderers_Palace_Rebirth",
+      "US": "ze_FFXIV_Wanderers_Palace_Rebirth",
+      "JP": "ze_FFXIV_Wanderers_Palace_Rebirth",
+      "KR": "ze_FFXIV_Wanderers_Palace_Rebirth"
+    }
   },
   "Upgrade from ze_FFXIV_Wanderers_Palace_v4 created by Altima": {
     "Translation": "Upgrade from ze_FFXIV_Wanderers_Palace_v4 created by Altima",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从 ze_FFXIV_Wanderers_Palace_v4 升级,由 Altima 创建",
+      "TW": "從 ze_FFXIV_Wanderers_Palace_v4 升級,由 Altima 建立",
+      "US": "Upgrade from ze_FFXIV_Wanderers_Palace_v4 created by Altima",
+      "JP": "ze_FFXIV_Wanderers_Palace_v4 からアップグレードする Altima によって作成された",
+      "KR": ""
+    }
   },
   "Map ported and remade by Runa & Tenshi.": {
     "Translation": "Map ported and remade by Runa & Tenshi.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图由 Runa & Tenshi 引导和修复。",
+      "TW": "地圖由 Runa & Tenshi 引導和修復。",
+      "US": "Map ported and remade by Runa & Tenshi.",
+      "JP": "地図は、Runa & Tenshiによってポートされ、修正されています。",
+      "KR": "지도는 Runa & Tenshi에 의해 포트 및 수정되었습니다."
+    }
   },
   "Boat will leave in 15 seconds": {
     "Translation": "Boat will leave in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船将在15秒内离开",
+      "TW": "船將在15秒內離開",
+      "US": "Boat will leave in 15 seconds",
+      "JP": "船は15秒で出発する。",
+      "KR": "배는 15초 안에 떠날 것이다."
+    }
   },
   " Normal ": {
     "Translation": " Normal ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正常",
+      "TW": "正常",
+      "US": "Normal",
+      "JP": "正常",
+      "KR": "정상적인"
+    }
   },
   "A player has picked up Radiant Finale(Ammo)": {
     "Translation": "A player has picked up Radiant Finale(Ammo)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了Radiant Finale(Ammo)",
+      "TW": "一名玩家收集了Radiant Finale(Ammo)",
+      "US": "A player has picked up Radiant Finale(Ammo)",
+      "JP": "プレイヤーがRadiant Finale(Ammo)を獲得",
+      "KR": "플레이어가 Radiant Finale(Ammo)를 획득했습니다."
+    }
   },
   "Door will open in 10 seconds": {
     "Translation": "Door will open in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "A player has picked up Doton(Dirt)": {
     "Translation": "A player has picked up Doton(Dirt)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收到了Doton(Dirt)",
+      "TW": "一名玩家收到了Doton(Dirt)",
+      "US": "A player has picked up Doton(Dirt)",
+      "JP": "プレイヤーがDoton(Dirt)を獲得",
+      "KR": "한 플레이어가 Doton(Dirt)을 뽑았습니다."
+    }
   },
   "A player has picked up High Thunder Ⅱ(Thunder)": {
     "Translation": "A player has picked up High Thunder Ⅱ(Thunder)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收集了High Thunder II(Thunder)",
+      "TW": "玩家收集了High Thunder II(Thunder)",
+      "US": "A player has picked up High Thunder Ⅱ(Thunder)",
+      "JP": "プレイヤーがハイ・トゥンダーII(Thunder)を獲得",
+      "KR": "한 플레이어가 High Thunder II(Thunder)를 획득했습니다."
+    }
   },
   "Door will open in 30 seconds": {
     "Translation": "Door will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "Lalafel: Please take me on the adventure together!!!": {
     "Translation": "Lalafel: Please take me on the adventure together!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Lalafel:请把我带到冒险中!!!",
+      "TW": "Lalafel:請把我帶到冒險中!!!",
+      "US": "Lalafel: Please take me on the adventure together!!!",
+      "JP": "ララフェル:私を冒険に連れて行ってください!!!",
+      "KR": "Lalafel : 저를 함께 모험에 데려가 주시기 바랍니다!!!"
+    }
   }
 }

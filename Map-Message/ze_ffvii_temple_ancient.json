@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Created by Microsoft Edge and DarkRoad": {
     "Translation": "Map Created by Microsoft Edge and DarkRoad",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Microsoft Edge and DarkRoad",
+      "TW": "地圖作者：Microsoft Edge and DarkRoad",
+      "US": "Map by Microsoft Edge and DarkRoad",
+      "JP": "マップ制作：Microsoft Edge and DarkRoad",
+      "KR": "맵 제작: Microsoft Edge and DarkRoad"
+    }
   },
   "WARMUP ROUND": {
     "Translation": "WARMUP ROUND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   "Thanks Batnik_Ref.smd for animation TRIFACE": {
     "Translation": "Thanks Batnik_Ref.smd for animation TRIFACE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢 Batnik_Ref.smd 为动画 TRIFACE",
+      "TW": "謝謝 Batnik_Ref.smd 為動畫 TRIFACE",
+      "US": "Thanks Batnik_Ref.smd for animation TRIFACE",
+      "JP": "アニメーション TRIFACE に感謝 Batnik_Ref.smd",
+      "KR": "애니메이션 TRIFACE에 대한 Batnik_Ref.smd 감사합니다"
+    }
   },
   "[AERIS] This is the Temple of the Ancients": {
     "Translation": "[AERIS] This is the Temple of the Ancients",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是古代的神殿。",
+      "TW": "這是古代的神殿。",
+      "US": "[AERIS] This is the Temple of the Ancients",
+      "JP": "これが古代の神殿である。",
+      "KR": "[아레스] 이것이 고대의 성전이다"
+    }
   },
   "[AERIS] I feel it! the knowledge of the Ancients floating": {
     "Translation": "[AERIS] I feel it! the knowledge of the Ancients floating",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "古人云:古人云:古人云:古人云:古人云:",
+      "TW": "古人云:古人云:古人云:古人云:古人云:",
+      "US": "[AERIS] I feel it! the knowledge of the Ancients floating",
+      "JP": "知(し)らざる(知(し)らざる)知(し)らざる知(し)らざる知(し)らざる知(し)らざる知(し)らざる知(し)らざる",
+      "KR": "[AERIS] 나는 그것을 느낀다! 옛날의 지식이 흐르는"
+    }
   },
   "[AERIS] I want to go inside!": {
     "Translation": "[AERIS] I want to go inside!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "TW": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "US": "[AERIS] I want to go inside!",
+      "JP": "エリザベス:入りたがりたい!",
+      "KR": "[아일랜드] 내 안으로 들어가고 싶다!"
+    }
   },
   "STAGE 1 [NORMAL]": {
     "Translation": "STAGE 1 [NORMAL]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1［普通］",
+      "TW": "階段 1［普通］",
+      "US": "Stage 1 [Normal]",
+      "JP": "ステージ 1［ノーマル］",
+      "KR": "스테이지 1 [일반]"
+    }
   },
   "[CLOUD] If we want enter the ancient temple first activate teleport crystal!": {
     "Translation": "[CLOUD] If we want enter the ancient temple first activate teleport crystal!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[CLOUD] If we want enter the ancient temple first activate teleport crystal!",
+      "JP": "[CLOUD] 古代寺院に入りたい場合は、まずテレポートクリスタルを有効にしてください!",
+      "KR": ""
+    }
   },
   "[CLOUD] Hold this area for 10 seconds!": {
     "Translation": "[CLOUD] Hold this area for 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[CLOUD] 保持这个区域 10 秒!",
+      "TW": "[CLOUD] 保持這個區域 10 秒!",
+      "US": "[CLOUD] Hold this area for 10 seconds!",
+      "JP": "[CLOUD] この領域を10秒間保つ!",
+      "KR": "[CLOUD] 이 영역을 10 초 동안 유지하십시오!"
+    }
   },
   "[AERIS] I know it's going to be tough": {
     "Translation": "[AERIS] I know it's going to be tough",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(AERIS)我知道这将是艰难的。",
+      "TW": "(AERIS)我知道這將是艱難的。",
+      "US": "[AERIS] I know it's going to be tough",
+      "JP": "(エリザベス) 難しいことになることを知っています。",
+      "KR": "[아일랜드] 나는 그것이 어려울 것이라는 것을 알고있다"
+    }
   },
   "[AERIS] Anyway": {
     "Translation": "[AERIS] Anyway",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无论如何",
+      "TW": "無論如何",
+      "US": "[AERIS] Anyway",
+      "JP": "(いずれにせよ)",
+      "KR": "[비행기] 어쨌든"
+    }
   },
   "[AERIS] Cloud has been moved to another part of temple": {
     "Translation": "[AERIS] Cloud has been moved to another part of temple",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[AERIS] 云已被转移到另一个寺庙部分",
+      "TW": "[AERIS] 雲已被轉移到另一個寺廟部分",
+      "US": "[AERIS] Cloud has been moved to another part of temple",
+      "JP": "雲が寺院の別の部分に移動した。",
+      "KR": "[AERIS] 구름이 다른 성전으로 옮겨졌다."
+    }
   },
   "[AERIS] Find way to next part of temple": {
     "Translation": "[AERIS] Find way to next part of temple",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[AERIS] 寻找到圣殿下方的路径",
+      "TW": "[AERIS] 尋找到聖殿下方的路徑",
+      "US": "[AERIS] Find way to next part of temple",
+      "JP": "[AERIS] 神殿の次の部分への道を見つける",
+      "KR": "[AERIS] 성전의 다음 부분으로 가는 길을 찾으십시오."
+    }
   },
   "Hold this area for 10 seconds!": {
     "Translation": "Hold this area for 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个区域10秒!",
+      "TW": "保持這個區域10秒!",
+      "US": "Hold this area for 10 seconds!",
+      "JP": "このエリアを10秒間保管!",
+      "KR": "이 영역을 10 초 동안 유지하십시오!"
+    }
   },
   "Go Go Go": {
     "Translation": "Go Go Go",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去去去",
+      "TW": "去去去",
+      "US": "Go Go Go",
+      "JP": "行き行き",
+      "KR": "가 가 가 가 가 가 가"
+    }
   },
   "Thanks Batnik_Ref.smd for animation TRI-FACE": {
     "Translation": "Thanks Batnik_Ref.smd for animation TRI-FACE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢Batnik_Ref.smd为动画TRI-FACE",
+      "TW": "謝謝Batnik_Ref.smd為動畫TRI-FACE",
+      "US": "Thanks Batnik_Ref.smd for animation TRI-FACE",
+      "JP": "アニメーションのためのBatnik_Ref.smd ありがとう TRI-FACE",
+      "KR": "애니메이션 TRI-FACE에 대한 Batnik_Ref.smd 감사합니다"
+    }
   }
 }

@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[GTA 3] MAP MADE BY: ODM": {
     "Translation": "[GTA 3] MAP MADE BY: ODM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[GTA 3] MAP MADE BY: ODM",
+      "JP": "",
+      "KR": ""
+    }
   },
   "[GTA 3] 5 SECONDS FOR BARRICADE OPENING...": {
     "Translation": "[GTA 3] 5 SECONDS FOR BARRICADE OPENING...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[GTA 3] 5 秒钟 开幕式",
+      "TW": "[GTA 3] 5 秒鐘 開幕式",
+      "US": "[GTA 3] 5 SECONDS FOR BARRICADE OPENING...",
+      "JP": "[GTA 3] バリカードオープニングのための5秒",
+      "KR": "[GTA 3] 5 초 배리케이드 오픈을위한 ..."
+    }
   },
   "[GTA 3] GO! GO! GO!  BRIDGE": {
     "Translation": "[GTA 3] GO! GO! GO!  BRIDGE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[GTA 3] GO! GO! GO!  BRIDGE",
+      "JP": "",
+      "KR": "[GTA 3] GO! GO! GO! 브리지"
+    }
   },
   "[GTA 3] GO! GO! GO! - BRIDGE": {
     "Translation": "[GTA 3] GO! GO! GO! - BRIDGE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【GTA 3] GO! GO! GO! - 桥梁",
+      "TW": "【GTA 3] GO! GO! GO! - 橋樑",
+      "US": "[GTA 3] GO! GO! GO! - BRIDGE",
+      "JP": "",
+      "KR": "[GTA 3] GO! GO! GO! - 브리지"
+    }
   }
 }

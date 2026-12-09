@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "++ Ze Floating Rocks Survival ++": {
     "Translation": "++ Ze Floating Rocks Survival ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "超越超越超越超越超越超越超越超越超越",
+      "TW": "超越超越超越超越超越超越超越超越超越",
+      "US": "++ Ze Floating Rocks Survival ++",
+      "JP": "フラワー・ロックズ・サバイバル ++",
+      "KR": "+ 수영장 수영장 수영장 수영장 수영장 수영장 수영장 + +"
+    }
   },
   "++ Map by Matias-TM ++": {
     "Translation": "++ Map by Matias-TM ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Matias-TM",
+      "TW": "地圖作者：Matias-TM",
+      "US": "Map by Matias-TM",
+      "JP": "マップ制作：Matias-TM",
+      "KR": "맵 제작: Matias-TM"
+    }
   },
   "++ Sky by komaokc ++": {
     "Translation": "++ Sky by komaokc ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 天空 由 komaokc ++",
+      "TW": "+ 天空 由 komaokc ++",
+      "US": "++ Sky by komaokc ++",
+      "JP": "+ 天空 によって komaokc ++",
+      "KR": "+ 하늘에 의해 코마오크 ++"
+    }
   },
   "++ Teleport in 30 seconds ++": {
     "Translation": "++ Teleport in 30 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30 秒后传送！",
+      "TW": "30 秒後傳送！",
+      "US": "Teleport in 30 seconds!",
+      "JP": "30秒後に転送される！",
+      "KR": "30초 후 순간이동합니다!"
+    }
   },
   "++ Teleport in 5 seconds ++": {
     "Translation": "++ Teleport in 5 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5 秒后传送！",
+      "TW": "5 秒後傳送！",
+      "US": "Teleport in 5 seconds!",
+      "JP": "5秒後に転送される！",
+      "KR": "5초 후 순간이동합니다!"
+    }
   },
   "++ Stage 01 : House ++": {
     "Translation": "++ Stage 01 : House ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ + 阶段 01 : 家 + +",
+      "TW": "+ + 階段 01 : 家 + +",
+      "US": "++ Stage 01 : House ++",
+      "JP": "+ ステージ 01 : ハウス ++",
+      "KR": "+ 단계 01 : 집 + +"
+    }
   },
   "++ Defend 120 seconds ++": {
     "Translation": "++ Defend 120 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 120 秒！",
+      "TW": "守住 120 秒！",
+      "US": "++ Defend 120 seconds ++",
+      "JP": "120秒間持ちこたえろ！",
+      "KR": "120초 동안 버텨!"
+    }
   },
   "++ Here comes the zombies! ++": {
     "Translation": "++ Here comes the zombies! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ + 这里是僵尸! +",
+      "TW": "+ + 這裡是殭屍! +",
+      "US": "++ Here comes the zombies! ++",
+      "JP": "+ ここにゾンビが来る! +",
+      "KR": "+ 여기서 좀비가 온다! +"
+    }
   },
   "++ Defend 5 seconds ++": {
     "Translation": "++ Defend 5 seconds ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 5 秒！",
+      "TW": "守住 5 秒！",
+      "US": "++ Defend 5 seconds ++",
+      "JP": "5秒間持ちこたえろ！",
+      "KR": "5초 동안 버텨!"
+    }
   },
   "++ Stage 02 : Storage ++": {
     "Translation": "++ Stage 02 : Storage ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 阶段 02 : 存储 +",
+      "TW": "+ 階段 02 : 儲存 +",
+      "US": "++ Stage 02 : Storage ++",
+      "JP": "ステージ 02 : ストレージ ++",
+      "KR": "+ 단계 02 : 스토리지 + +"
+    }
   },
   "++ Stage 03 : Train Station +": {
     "Translation": "++ Stage 03 : Train Station +",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 阶段 03 : 火车站 +",
+      "TW": "+ 階段 03 : 火車站 +",
+      "US": "++ Stage 03 : Train Station +",
+      "JP": "ステージ 03 : 電車駅 +",
+      "KR": "+ 단계 03 : 기차역 +"
+    }
   },
   "++ Go to the roof! ++": {
     "Translation": "++ Go to the roof! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ + 走到天花板上! +",
+      "TW": "+ + 走到天花板上! +",
+      "US": "++ Go to the roof! ++",
+      "JP": "+ 屋根に向かって行こう! +",
+      "KR": "+ 지붕에 가라! +"
+    }
   }
 }

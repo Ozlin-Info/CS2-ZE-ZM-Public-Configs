@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Stage-1": {
     "Translation": "Stage-1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段1",
+      "TW": "階段1",
+      "US": "Stage-1",
+      "JP": "ステージ1",
+      "KR": "단계 1"
+    }
   },
   "《25s》": {
     "Translation": "《25s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第25集",
+      "TW": "第25集",
+      "US": "《25s》",
+      "JP": "",
+      "KR": "25세대"
+    }
   },
   "《20s》": {
     "Translation": "《20s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20年代",
+      "TW": "20年代",
+      "US": "《20s》",
+      "JP": "",
+      "KR": "20세대"
+    }
   },
   "《15s》": {
     "Translation": "《15s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "《15s》",
+      "JP": "",
+      "KR": "15세대"
+    }
   },
   "《80s》": {
     "Translation": "《80s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "80年代",
+      "TW": "80年代",
+      "US": "《80s》",
+      "JP": "80年代",
+      "KR": "80년대의"
+    }
   },
   "Stage-2": {
     "Translation": "Stage-2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段2",
+      "TW": "階段2",
+      "US": "Stage-2",
+      "JP": "ステージ2",
+      "KR": "단계 2"
+    }
   },
   "《30s》": {
     "Translation": "《30s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "《30s》",
+      "JP": "30年代",
+      "KR": "30세대"
+    }
   },
   "《35s》": {
     "Translation": "《35s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第35集",
+      "TW": "第35集",
+      "US": "《35s》",
+      "JP": "",
+      "KR": "제35회"
+    }
   },
   "《50s》": {
     "Translation": "《50s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "《50s》",
+      "JP": "50年代",
+      "KR": "50세대"
+    }
   },
   "Stage-3": {
     "Translation": "Stage-3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段3",
+      "TW": "階段3",
+      "US": "Stage-3",
+      "JP": "ステージ3",
+      "KR": "단계 3"
+    }
   },
   "《230s》": {
     "Translation": "《230s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第230章",
+      "TW": "第230章",
+      "US": "《230s》",
+      "JP": "230年代",
+      "KR": "230년대"
+    }
   },
   "《180s》": {
     "Translation": "《180s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第180章",
+      "TW": "第180章",
+      "US": "《180s》",
+      "JP": "180年代",
+      "KR": "180년대"
+    }
   },
   "《120s》": {
     "Translation": "《120s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第120章",
+      "TW": "第120章",
+      "US": "《120s》",
+      "JP": "120年代",
+      "KR": "120년대"
+    }
   },
   "《90s》": {
     "Translation": "《90s》",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "90年代",
+      "TW": "90年代",
+      "US": "《90s》",
+      "JP": "90年代",
+      "KR": "90년대"
+    }
   },
   "Thanks you for playing": {
     "Translation": "Thanks you for playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你玩",
+      "TW": "謝謝你玩",
+      "US": "Thanks you for playing",
+      "JP": "遊んでくれてありがとう。",
+      "KR": "게임을 해주셔서 감사합니다."
+    }
   },
   "RTV": {
     "Translation": "RTV",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "RTV",
+      "TW": "RTV",
+      "US": "RTV",
+      "JP": "RTV",
+      "KR": "RTV"
+    }
   },
   " Auto Bunnyhopping Enabled ": {
     "Translation": " Auto Bunnyhopping Enabled ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "自动购买Bunnyhopping",
+      "TW": "自動購買Bunnyhopping",
+      "US": "Auto Bunnyhopping Enabled",
+      "JP": "Auto Bunnyhopping オプション",
+      "KR": "자동차 Bunnyhopping 활성화"
+    }
   },
   " It's Laser Party ! ": {
     "Translation": " It's Laser Party ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是激光派对!",
+      "TW": "這是鐳射派對!",
+      "US": "It's Laser Party !",
+      "JP": "レーザーパーティーです!",
+      "KR": "이것은 레이저 파티입니다!"
+    }
   },
   " InVisible Laser Started ": {
     "Translation": " InVisible Laser Started ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可见的激光启动",
+      "TW": "可見的鐳射啟動",
+      "US": "InVisible Laser Started",
+      "JP": "無視レーザーがスタート",
+      "KR": "눈에 띄지 않은 레이저 시작"
+    }
   }
 }

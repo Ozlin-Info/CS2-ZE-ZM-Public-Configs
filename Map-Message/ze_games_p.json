@@ -1,179 +1,444 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "-=[ Welcome to Zombie Games ]=-": {
     "Translation": "-=[ Welcome to Zombie Games ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Welcome to Zombie Games ]=-",
+      "JP": "",
+      "KR": "-= [ 좀비 게임에 오신 것을 환영합니다 ]=-"
+    }
   },
   "-=[ Starting game: Obstacle Race ]=-": {
     "Translation": "-=[ Starting game: Obstacle Race ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Obstacle Race",
+      "TW": "此分類上一篇: Obstacle Race",
+      "US": "-=[ Starting game: Obstacle Race ]=-",
+      "JP": "【ゲームスタート:障壁レース】",
+      "KR": "[ 게임 시작 : 장애물 경주 ]=-"
+    }
   },
   "-=[ You have 1 minute to reach the end ]=-": {
     "Translation": "-=[ You have 1 minute to reach the end ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(你有1分钟才能到达结局)",
+      "TW": "(你有1分鐘才能到達結局)",
+      "US": "-=[ You have 1 minute to reach the end ]=-",
+      "JP": "(終わりまで1分しか持っていません)",
+      "KR": "-=[ 끝까지 1분이 있어야 합니다]=-"
+    }
   },
   "-=[ You have 40 seconds ]=-": {
     "Translation": "-=[ You have 40 seconds ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ You have 40 seconds ]=-",
+      "JP": "",
+      "KR": "[당신은 40 초가 있습니다 ]=-"
+    }
   },
   "-=[ You have 20 more seconds ]=-": {
     "Translation": "-=[ You have 20 more seconds ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ You have 20 more seconds ]=-",
+      "JP": "",
+      "KR": "[당신은 20 초 더 가지고있다 ]=-"
+    }
   },
   "-=[ Hurry, 10 seconds left ]=-": {
     "Translation": "-=[ Hurry, 10 seconds left ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【急,10秒留下】",
+      "TW": "【急,10秒留下】",
+      "US": "-=[ Hurry, 10 seconds left ]=-",
+      "JP": "",
+      "KR": "-= [ 서둘러, 10 초 남아있다 ]=-"
+    }
   },
   "-=[ 5 ]=-": {
     "Translation": "-=[ 5 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-=[ 5 ]=-",
+      "TW": "-=[ 5 ]=-",
+      "US": "-=[ 5 ]=-",
+      "JP": "-=[ 5 ]=-",
+      "KR": "-=[ 5 ]=-"
+    }
   },
   "-=[ 4 ]=-": {
     "Translation": "-=[ 4 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-=[ 4 ]=-",
+      "TW": "-=[ 4 ]=-",
+      "US": "-=[ 4 ]=-",
+      "JP": "-=[ 4 ]=-",
+      "KR": "-=[ 4 ]=-"
+    }
   },
   "-=[ 3 ]=-": {
     "Translation": "-=[ 3 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-=[ 3 ]=-",
+      "TW": "-=[ 3 ]=-",
+      "US": "-=[ 3 ]=-",
+      "JP": "-=[ 3 ]=-",
+      "KR": "-=[ 3 ]=-"
+    }
   },
   "-=[ 2 ]=-": {
     "Translation": "-=[ 2 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-=[ 2 ]=-",
+      "TW": "-=[ 2 ]=-",
+      "US": "-=[ 2 ]=-",
+      "JP": "-=[ 2 ]=-",
+      "KR": "-=[ 2 ]=-"
+    }
   },
   "-=[ 1 ]=-": {
     "Translation": "-=[ 1 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-=[ 1 ]=-",
+      "TW": "-=[ 1 ]=-",
+      "US": "-=[ 1 ]=-",
+      "JP": "-=[ 1 ]=-",
+      "KR": "-=[ 1 ]=-"
+    }
   },
   "-=[ Select your first game ]=-": {
     "Translation": "-=[ Select your first game ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【选择你的第一场比赛】",
+      "TW": "【選擇你的第一場比賽】",
+      "US": "-=[ Select your first game ]=-",
+      "JP": "【初のゲームを選択する】",
+      "KR": "[당신의 첫 번째 게임을 선택하십시오 ]=-"
+    }
   },
   "-=[ Autopick in 1 minute ]=-": {
     "Translation": "-=[ Autopick in 1 minute ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Autopick in 1 minute ]=-",
+      "JP": "",
+      "KR": "-=[ 1 분 안에 Autopick ]=-"
+    }
   },
   "-=[ Hard Mode :: CT/T == 1 ]=-": {
     "Translation": "-=[ Hard Mode :: CT/T == 1 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(重型模式:CT/T = 1 )=-",
+      "TW": "(重型模式:CT/T = 1 )=-",
+      "US": "-=[ Hard Mode :: CT/T == 1 ]=-",
+      "JP": "ハードモード : CT/T = 1 )=-",
+      "KR": "-=[ 하드 모드 :: CT/T == 1 ]=-"
+    }
   },
   "-=[ Easy Mode :: CT/T  4 ]=-": {
     "Translation": "-=[ Easy Mode :: CT/T  4 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Easy Mode :: CT/T  4 ]=-",
+      "JP": "シンプルなモード:CT/T4=-",
+      "KR": "-=[ 쉬운 모드 :: CT/T 4 ]=-"
+    }
   },
   "-=[ Starting game: Conveyor ]=-": {
     "Translation": "-=[ Starting game: Conveyor ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【游戏开端:Conveyor】",
+      "TW": "【遊戲開端:Conveyor】",
+      "US": "-=[ Starting game: Conveyor ]=-",
+      "JP": "【ゲームスタート:コンベイヤー】",
+      "KR": "-=[ 게임 시작 : 컨베이어 ]=-"
+    }
   },
   "-=[ Easy Mode ]=-": {
     "Translation": "-=[ Easy Mode ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Easy Mode ]=-",
+      "JP": "シンプルなモード==",
+      "KR": "-= [ 간단한 모드 ]=-"
+    }
   },
   "-=[ Survive until next ratio mode ]=-": {
     "Translation": "-=[ Survive until next ratio mode ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Survive until next ratio mode ]=-",
+      "JP": "次回のレシアムモードまで生き残る(=)",
+      "KR": "-=[ 다음 비율 모드까지 생존]=-"
+    }
   },
   "-=[ Extreme Mode :: CT/T  1 ]=-": {
     "Translation": "-=[ Extreme Mode :: CT/T  1 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "◎ 极端模式: CT/T 1 )=-",
+      "TW": "◎ 極端模式: CT/T 1 )=-",
+      "US": "-=[ Extreme Mode :: CT/T  1 ]=-",
+      "JP": "極端なモード:CT/T1=-",
+      "KR": "-=[ 극단 모드 :: CT/T 1 ]=-"
+    }
   },
   "-=[ Starting game: Obstacle ]=-": {
     "Translation": "-=[ Starting game: Obstacle ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: [ 开始游戏: 障碍 ]=-",
+      "TW": "此分類上一篇: [ 開始遊戲: 障礙 ]=-",
+      "US": "-=[ Starting game: Obstacle ]=-",
+      "JP": "【ゲームのスタート:障壁】",
+      "KR": "[ 게임 시작 : 장애물 ]=-"
+    }
   },
   "-=[ Extreme Mode ]=-": {
     "Translation": "-=[ Extreme Mode ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【极端模式】",
+      "TW": "【極端模式】",
+      "US": "-=[ Extreme Mode ]=-",
+      "JP": "【極端なモード】=",
+      "KR": "-= [ 극단적 인 모드 ]=-"
+    }
   },
   "-=[ Survive 90 Seconds... ]=-": {
     "Translation": "-=[ Survive 90 Seconds... ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "◎ 生存 90 秒( )",
+      "TW": "◎ 生存 90 秒( )",
+      "US": "-=[ Survive 90 Seconds... ]=-",
+      "JP": "",
+      "KR": ""
+    }
   },
   "-=[ Here come the zombies ]=-": {
     "Translation": "-=[ Here come the zombies ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Here come the zombies ]=-",
+      "JP": "(ここにゾンビが来る)",
+      "KR": "[여기서 좀비들이 오고 싶다]"
+    }
   },
   "-=[ You have 60 seconds ]=-": {
     "Translation": "-=[ You have 60 seconds ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【你有60秒】",
+      "TW": "【你有60秒】",
+      "US": "-=[ You have 60 seconds ]=-",
+      "JP": "",
+      "KR": "[당신은 60 초가 있습니다 ]=-"
+    }
   },
   "-=[ Zombie spawn has advanced ]=-": {
     "Translation": "-=[ Zombie spawn has advanced ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Zombie spawn has advanced ]=-",
+      "JP": "",
+      "KR": "-= [ 좀비 스파운이 진행되었습니다 ]=-"
+    }
   },
   "-=[ Starting game: Drop ]=-": {
     "Translation": "-=[ Starting game: Drop ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【游戏开始:Drop】=-",
+      "TW": "【遊戲開始:Drop】=-",
+      "US": "-=[ Starting game: Drop ]=-",
+      "JP": "【ゲームスタート:ドロップ】",
+      "KR": "[ 게임 시작 : 던지기 ]=-"
+    }
   },
   "-=[ Survive 60 Seconds... ]=-": {
     "Translation": "-=[ Survive 60 Seconds... ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Survive 60 Seconds... ]=-",
+      "JP": "",
+      "KR": ""
+    }
   },
   "-=[ Activating in 5 ]=-": {
     "Translation": "-=[ Activating in 5 ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Activating in 5 ]=-",
+      "JP": "",
+      "KR": "-=[ 5에서 활성화]=-"
+    }
   },
   "-=[ It's time for the final minigame ]=-": {
     "Translation": "-=[ It's time for the final minigame ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,现在是最后一场迷你游戏的时间。",
+      "TW": "是的,現在是最後一場迷你遊戲的時間。",
+      "US": "-=[ It's time for the final minigame ]=-",
+      "JP": "(最後のミニゲームの時間です)",
+      "KR": "[최종 미니 게임을 위한 시간]"
+    }
   },
   "-=[ Starting game: Frogger ]=-": {
     "Translation": "-=[ Starting game: Frogger ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: [ 开始游戏: Frogger ]=-",
+      "TW": "此分類上一篇: [ 開始遊戲: Frogger ]=-",
+      "US": "-=[ Starting game: Frogger ]=-",
+      "JP": "【ゲームスタート:フロガー】",
+      "KR": "-=[ 게임 시작 : Frogger ]=-"
+    }
   },
   "-=[ Collect the gems in 45 seconds ]=-": {
     "Translation": "-=[ Collect the gems in 45 seconds ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "◎(在45秒内收集珠宝)",
+      "TW": "◎(在45秒內收集珠寶)",
+      "US": "-=[ Collect the gems in 45 seconds ]=-",
+      "JP": "(45秒で宝石を収集する)",
+      "KR": "-=(45초 안에 기름을 모으는 것)=-"
+    }
   },
   "-=[ Zombies are free ]=-": {
     "Translation": "-=[ Zombies are free ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Zombies are free ]=-",
+      "JP": "【ゾンビは無料】",
+      "KR": "[ 좀비는 자유롭다] [ 좀비는 자유롭다]"
+    }
   },
   "-=[ Starting game: Murder in the dark ]=-": {
     "Translation": "-=[ Starting game: Murder in the dark ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 黑暗中的杀人(The Murder in the Dark)",
+      "TW": "此分類上一篇: 黑暗中的殺人(The Murder in the Dark)",
+      "US": "-=[ Starting game: Murder in the dark ]=-",
+      "JP": "【ゲームスタート:暗闇の中の殺人】",
+      "KR": "[ 게임 시작 : 어둠 속의 살인]"
+    }
   },
   "-=[ Zombies are blind!!!! ]=-": {
     "Translation": "-=[ Zombies are blind!!!! ]=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "-=[ Zombies are blind!!!! ]=-",
+      "JP": "ゾンビは盲目です!!!",
+      "KR": ""
+    }
   }
 }

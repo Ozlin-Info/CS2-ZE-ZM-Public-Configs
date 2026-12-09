@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map made by salem": {
     "Translation": "map made by salem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：salem",
+      "TW": "地圖作者：salem",
+      "US": "Map by salem",
+      "JP": "マップ制作：salem",
+      "KR": "맵 제작: salem"
+    }
   },
   "elevator leaving in 5 sec": {
     "Translation": "elevator leaving in 5 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内升降",
+      "TW": "5秒內升降",
+      "US": "elevator leaving in 5 sec",
+      "JP": "5秒でエレベーターを離れる",
+      "KR": "엘리베이터가 5초 안에 떠난다."
+    }
   },
   "the boat will depart in 10 secs": {
     "Translation": "the boat will depart in 10 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船将在10秒内离开",
+      "TW": "船將在10秒內離開",
+      "US": "the boat will depart in 10 secs",
+      "JP": "船は10秒で出発する。",
+      "KR": "배는 10초 안에 출발한다."
+    }
   },
   "gate will open in 10 secs": {
     "Translation": "gate will open in 10 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   "the truck will go in 5 secs": {
     "Translation": "the truck will go in 5 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "卡车将在5秒内开车",
+      "TW": "卡車將在5秒內開車",
+      "US": "the truck will go in 5 secs",
+      "JP": "トラックは5秒で行きます。",
+      "KR": "트럭은 5초 안에 출발한다."
+    }
   },
   "the door will open in 30 seconds": {
     "Translation": "the door will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "the security door will open in 20 secs": {
     "Translation": "the security door will open in 20 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全门将在20秒内打开",
+      "TW": "安全門將在20秒內開啟",
+      "US": "the security door will open in 20 secs",
+      "JP": "セキュリティドアは20秒で開きます。",
+      "KR": "보안 문은 20초 안에 열립니다."
+    }
   },
   "security door has been opened": {
     "Translation": "security door has been opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全门已开放",
+      "TW": "安全門已開放",
+      "US": "security door has been opened",
+      "JP": "セキュリティドアが開かれた。",
+      "KR": "보안 문이 열렸다."
+    }
   },
   " the hazard door will open in 20 secs ": {
     "Translation": " the hazard door will open in 20 secs ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "危险门将在20秒内打开",
+      "TW": "危險門將在20秒內開啟",
+      "US": "the hazard door will open in 20 secs",
+      "JP": "危険ドアは20秒で開きます。",
+      "KR": "위험 문은 20초 안에 열립니다."
+    }
   },
   "the final door will open now": {
     "Translation": "the final door will open now",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门现在开了。",
+      "TW": "最後一扇門現在開了。",
+      "US": "the final door will open now",
+      "JP": "最後のドアは今すぐ開きます。",
+      "KR": "마지막 문은 이제 열립니다."
+    }
   },
   "get safely into the bunker and launch the nuke!": {
     "Translation": "get safely into the bunker and launch the nuke!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全地进入公园,开启诺基!",
+      "TW": "安全地進入公園,開啟諾基!",
+      "US": "get safely into the bunker and launch the nuke!",
+      "JP": "安全にバンクルに入って、ノックを打ち上げる!",
+      "KR": "안전하게 벤커에 들어가서 노크를 발사하십시오!"
+    }
   },
   " the nerve gas will be enabled in 30 Seconds ": {
     "Translation": " the nerve gas will be enabled in 30 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经气体将在30秒内启动",
+      "TW": "神經氣體將在30秒內啟動",
+      "US": "the nerve gas will be enabled in 30 Seconds",
+      "JP": "神経ガスは30秒で起動します。",
+      "KR": "신경 가스가 30초 안에 활성화됩니다."
+    }
   },
   "HOLD ZOMBIES BACK! BUNKER DOOR WILL CLOSE SOON! ": {
     "Translation": "HOLD ZOMBIES BACK! BUNKER DOOR WILL CLOSE SOON! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 保守僵尸回归! 班克门将于明天关闭",
+      "TW": "下一篇: 保守殭屍迴歸! 班克門將於明天關閉",
+      "US": "HOLD ZOMBIES BACK! BUNKER DOOR WILL CLOSE SOON!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " the nerve gas will be enabled in 15 Seconds ": {
     "Translation": " the nerve gas will be enabled in 15 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经气体将在15秒内启动",
+      "TW": "神經氣體將在15秒內啟動",
+      "US": "the nerve gas will be enabled in 15 Seconds",
+      "JP": "神経ガスは15秒で起動します。",
+      "KR": "신경 가스가 15초 안에 활성화됩니다."
+    }
   }
 }

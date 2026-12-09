@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "DEFEND! The door is locked": {
     "Translation": "DEFEND! The door is locked",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守!门关闭",
+      "TW": "防守!門關閉",
+      "US": "DEFEND! The door is locked",
+      "JP": "防御!ドアが閉まっている。",
+      "KR": "방어! 문이 닫혀있다"
+    }
   },
   "Hold it for a bit more": {
     "Translation": "Hold it for a bit more",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持它稍微多一点",
+      "TW": "保持它稍微多一點",
+      "US": "Hold it for a bit more",
+      "JP": "もう少し持って行こう。",
+      "KR": "조금 더 붙잡아라"
+    }
   },
   "Fall back": {
     "Translation": "Fall back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "Fall back",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "The windows are barricaded off": {
     "Translation": "The windows are barricaded off",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "窗户被封锁",
+      "TW": "窗戶被封鎖",
+      "US": "The windows are barricaded off",
+      "JP": "窓がブレイクされている。",
+      "KR": "창문이 끊어져서 벗어난다."
+    }
   },
   "Hold this position until we break it": {
     "Translation": "Hold this position until we break it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置,直到我们打破它",
+      "TW": "保持這個位置,直到我們打破它",
+      "US": "Hold this position until we break it",
+      "JP": "この姿勢を断ち切るまで続けてください。",
+      "KR": "우리가 그것을 깨뜨릴 때까지 이 위치를 유지하십시오."
+    }
   },
   "Keep it steady": {
     "Translation": "Keep it steady",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持稳定",
+      "TW": "保持穩定",
+      "US": "Keep it steady",
+      "JP": "安定を保つ",
+      "KR": "안정적으로 유지하라"
+    }
   },
   "The window barricades are broken through": {
     "Translation": "The window barricades are broken through",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "窗口障碍被打破",
+      "TW": "視窗障礙被打破",
+      "US": "The window barricades are broken through",
+      "JP": "窓ガラスが壊れてしまいます。",
+      "KR": "창문 바리케이드가 깨진다."
+    }
   },
   "RUN!": {
     "Translation": "RUN!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "Lockdown sequence enable": {
     "Translation": "Lockdown sequence enable",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Lockdown 序列可用",
+      "TW": "Lockdown 序列可用",
+      "US": "Lockdown sequence enable",
+      "JP": "ロックダウンセクションが可能",
+      "KR": "Lockdown sequence 옵션"
+    }
   },
   "Upstairs window malfunction in both rooms": {
     "Translation": "Upstairs window malfunction in both rooms",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上层窗口在两间房间的故障",
+      "TW": "上層視窗在兩間房間的故障",
+      "US": "Upstairs window malfunction in both rooms",
+      "JP": "両室の窓の機能不良",
+      "KR": "상단 창문 오류는 두 방에서"
+    }
   },
   "Downstairs window malfunction": {
     "Translation": "Downstairs window malfunction",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下层窗口故障",
+      "TW": "下層視窗故障",
+      "US": "Downstairs window malfunction",
+      "JP": "ダウンロードウィンドウ機能不良",
+      "KR": "아래쪽 창문 장애"
+    }
   },
   "Emergency sequence enabled": {
     "Translation": "Emergency sequence enabled",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "紧急序列启用",
+      "TW": "緊急序列啟用",
+      "US": "Emergency sequence enabled",
+      "JP": "緊急順序が有効",
+      "KR": "응급실 수행 가능"
+    }
   },
   "Nerve Gas release inbound": {
     "Translation": "Nerve Gas release inbound",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经气体释放入口",
+      "TW": "神經氣體釋放入口",
+      "US": "Nerve Gas release inbound",
+      "JP": "神経ガス放出入力",
+      "KR": "신경 가스 배출 삽입"
+    }
   },
   "Nerve Gas in 90 seconds": {
     "Translation": "Nerve Gas in 90 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "90秒内神经气体",
+      "TW": "90秒內神經氣體",
+      "US": "Nerve Gas in 90 seconds",
+      "JP": "90秒で神経ガス",
+      "KR": "90초 만에 신경 가스"
+    }
   },
   "Get to the lab for safety": {
     "Translation": "Get to the lab for safety",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去实验室安全",
+      "TW": "去實驗室安全",
+      "US": "Get to the lab for safety",
+      "JP": "セキュリティのためにラボへ",
+      "KR": "안전을 위해 실험실에 가세요."
+    }
   },
   "Nerve Gas in 30 seconds": {
     "Translation": "Nerve Gas in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内神经气体",
+      "TW": "30秒內神經氣體",
+      "US": "Nerve Gas in 30 seconds",
+      "JP": "30秒で神経ガス",
+      "KR": "30초 만에 신경 가스"
+    }
   },
   "Nerve Gas in 15 seconds": {
     "Translation": "Nerve Gas in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内神经气体",
+      "TW": "15秒內神經氣體",
+      "US": "Nerve Gas in 15 seconds",
+      "JP": "15秒で神経ガス",
+      "KR": "15초 만에 신경 가스"
+    }
   },
   "Nerve Gas in 5 seconds": {
     "Translation": "Nerve Gas in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内神经气体",
+      "TW": "5秒內神經氣體",
+      "US": "Nerve Gas in 5 seconds",
+      "JP": "5秒で神経ガス",
+      "KR": "5초 만에 신경 가스"
+    }
   },
   "Nerve Gas imminent!!! CLOSE THE DOOR!!!!": {
     "Translation": "Nerve Gas imminent!!! CLOSE THE DOOR!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经气体即将到来!!! 关上门!!!",
+      "TW": "神經氣體即將到來!!! 關上門!!!",
+      "US": "Nerve Gas imminent!!! CLOSE THE DOOR!!!!",
+      "JP": "神経ガスが近づく!!! ドアを閉じる!!!",
+      "KR": ""
+    }
   },
   "Press emergency sequence and set this place on lockdown!": {
     "Translation": "Press emergency sequence and set this place on lockdown!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下紧急序列,并将此位置设置为锁下!",
+      "TW": "按下緊急序列,並將此位置設定為鎖下!",
+      "US": "Press emergency sequence and set this place on lockdown!",
+      "JP": "緊急順序を押して、この場所をロックダウンに設定します!",
+      "KR": "응급 순서를 누르고 이 장소를 잠금으로 설정하십시오!"
+    }
   },
   "Nerve Gas release in 90 seconds": {
     "Translation": "Nerve Gas release in 90 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "90秒内释放神经气体",
+      "TW": "90秒內釋放神經氣體",
+      "US": "Nerve Gas release in 90 seconds",
+      "JP": "90秒で神経ガスを放出",
+      "KR": "90초 만에 신경 가스 배출"
+    }
   },
   "Tram leaving in 15 seconds": {
     "Translation": "Tram leaving in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在15秒内离开",
+      "TW": "火車在15秒內離開",
+      "US": "Tram leaving in 15 seconds",
+      "JP": "電車は15秒で出る。",
+      "KR": "15초 만에 트램을 떠나다"
+    }
   }
 }

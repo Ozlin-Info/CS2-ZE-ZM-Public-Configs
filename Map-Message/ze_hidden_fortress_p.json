@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Soft Serve ": {
     "Translation": " Map by Soft Serve ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Soft Serve",
+      "TW": "地圖作者：Soft Serve",
+      "US": "Map by Soft Serve",
+      "JP": "マップ制作：Soft Serve",
+      "KR": "맵 제작: Soft Serve"
+    }
   },
   " 5 seconds left ": {
     "Translation": " 5 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " Nuke in 30 seconds ": {
     "Translation": " Nuke in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 30 秒后发生！",
+      "TW": "核爆將在 30 秒後發生！",
+      "US": "Nuke in 30 seconds!",
+      "JP": "30秒後に核爆発！",
+      "KR": "30초 후 핵폭발이 발생합니다!"
+    }
   },
   " Nuke in 20 seconds ": {
     "Translation": " Nuke in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 20 秒后发生！",
+      "TW": "核爆將在 20 秒後發生！",
+      "US": "Nuke in 20 seconds!",
+      "JP": "20秒後に核爆発！",
+      "KR": "20초 후 핵폭발이 발생합니다!"
+    }
   },
   " Nuke in 10 seconds ": {
     "Translation": " Nuke in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 10 秒后发生！",
+      "TW": "核爆將在 10 秒後發生！",
+      "US": "Nuke in 10 seconds!",
+      "JP": "10秒後に核爆発！",
+      "KR": "10초 후 핵폭발이 발생합니다!"
+    }
   },
   " Humans have failed to escape! ": {
     "Translation": " Humans have failed to escape! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已经逃脱了!",
+      "TW": "人類已經逃脫了!",
+      "US": "Humans have failed to escape!",
+      "JP": "人間は逃げない!",
+      "KR": "인간은 도망치지 못했다!"
+    }
   },
   " Humans have escaped! ": {
     "Translation": " Humans have escaped! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已经逃跑了!",
+      "TW": "人類已經逃跑了!",
+      "US": "Humans have escaped!",
+      "JP": "人間は逃げた!",
+      "KR": "인간은 도망갔다!"
+    }
   }
 }

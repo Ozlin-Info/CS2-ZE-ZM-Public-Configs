@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Hold For 25seconds": {
     "Translation": "Hold For 25seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "Hold For 25seconds",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   "Hold For 30seconds": {
     "Translation": "Hold For 30seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold For 30seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "A player has picked up Ammo": {
     "Translation": "A player has picked up Ammo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名球员拿起了阿姆斯",
+      "TW": "一名球員拿起了阿姆斯",
+      "US": "A player has picked up Ammo",
+      "JP": "プレイヤーがアムモを引き上げた。",
+      "KR": "플레이어가 아마추어를 뽑았습니다."
+    }
   },
   "infinite Ammo Remaining: 10seconds": {
     "Translation": "infinite Ammo Remaining: 10seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无限的阿姆留下:10秒",
+      "TW": "無限的阿姆留下:10秒",
+      "US": "infinite Ammo Remaining: 10seconds",
+      "JP": "無限のアムム 残り: 10秒",
+      "KR": "무한한 암모 남아있다 : 10초"
+    }
   },
   "Hold For 35seconds": {
     "Translation": "Hold For 35seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 35 秒！",
+      "TW": "守住 35 秒！",
+      "US": "Hold For 35seconds",
+      "JP": "35秒間持ちこたえろ！",
+      "KR": "35초 동안 버텨!"
+    }
   },
   "Door is closing in 20seconds": {
     "Translation": "Door is closing in 20seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在20秒内关闭",
+      "TW": "門在20秒內關閉",
+      "US": "Door is closing in 20seconds",
+      "JP": "ドアは20秒で閉まります。",
+      "KR": "20초 안에 문이 닫혀있다."
+    }
   },
   "Teleport all players outside the door in 5seconds": {
     "Translation": "Teleport all players outside the door in 5seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport all players outside the door in 5seconds",
+      "JP": "",
+      "KR": "모든 플레이어를 5초 안에 문 밖으로 전송합니다."
+    }
   },
   "Hold For 20seconds": {
     "Translation": "Hold For 20seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Hold For 20seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "The Door is closing in 10seconds": {
     "Translation": "The Door is closing in 10seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在10秒内关闭",
+      "TW": "門在10秒內關閉",
+      "US": "The Door is closing in 10seconds",
+      "JP": "ドアは10秒で閉まります。",
+      "KR": "문은 10초 안에 닫습니다."
+    }
   },
   "Boss approaching": {
     "Translation": "Boss approaching",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss approaching",
+      "JP": "ボスが近づく",
+      "KR": "보스가 가까이 다가오는"
+    }
   },
   "Boss is dead,Fall Back!!!": {
     "Translation": "Boss is dead,Fall Back!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss is dead,Fall Back!!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Hold For 25seconds,Teleport all players not in the glowing range in 5seconds": {
     "Translation": "Hold For 25seconds,Teleport all players not in the glowing range in 5seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Hold For 25seconds,Teleport all players not in the glowing range in 5seconds",
+      "JP": "",
+      "KR": "25초 동안 유지, 5초 안에 빛나는 범위에 있지 않은 모든 플레이어를 전송"
+    }
   }
 }

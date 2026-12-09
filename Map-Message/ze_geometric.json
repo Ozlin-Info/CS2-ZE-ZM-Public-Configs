@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " STAGE SQUARE ": {
     "Translation": " STAGE SQUARE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段平面",
+      "TW": "階段平面",
+      "US": "STAGE SQUARE",
+      "JP": "ステージ 平面",
+      "KR": "단계 평방"
+    }
   },
   "Current BGM: MAZRDOLL::#V[Sempronius]   AcuticNotes": {
     "Translation": "Current BGM: MAZRDOLL::#V[Sempronius]   AcuticNotes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: MAZRDOLL::#V(Sempronius) AcuticNotes",
+      "TW": "此分類上一篇: MAZRDOLL::#V(Sempronius) AcuticNotes",
+      "US": "Current BGM: MAZRDOLL::#V[Sempronius]   AcuticNotes",
+      "JP": "現在のBGM:MAZRDOLL::#V[Sempronius] AcuticNotes",
+      "KR": "현재 BGM : MAZRDOLL::#V[Sempronius] AcuticNotes"
+    }
   },
   " Hold for 25 seconds ": {
     "Translation": " Hold for 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "Hold for 25 seconds",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   "- STAGE SQUARE -": {
     "Translation": "- STAGE SQUARE -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平面层 -",
+      "TW": "平面層 -",
+      "US": "- STAGE SQUARE -",
+      "JP": "ステージ 階段 -",
+      "KR": "쿼터 쿼터 -"
+    }
   },
   "Current BGM: MAZRDOLL::#V[Sempronius]   -AcuticNotes": {
     "Translation": "Current BGM: MAZRDOLL::#V[Sempronius]   -AcuticNotes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前的BGM:MAZRDOLL::#V(Sempronius) -AcuticNotes",
+      "TW": "目前的BGM:MAZRDOLL::#V(Sempronius) -AcuticNotes",
+      "US": "Current BGM: MAZRDOLL::#V[Sempronius]   -AcuticNotes",
+      "JP": "現在のBGM:MAZRDOLL::#V(Sempronius) -AcuticNotes",
+      "KR": "현재 BGM : MAZRDOLL::#V[Sempronius] -AcuticNotes"
+    }
   },
   " Hold for 30 seconds ": {
     "Translation": " Hold for 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " Hold for 15 seconds ": {
     "Translation": " Hold for 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Hold for 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   }
 }
