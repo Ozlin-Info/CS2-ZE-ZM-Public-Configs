@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome ! Boats Will Leave in 10 Seconds ": {
     "Translation": " Welcome ! Boats Will Leave in 10 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到!船只将在10秒内离开",
+      "TW": "歡迎來到!船隻將在10秒內離開",
+      "US": "Welcome ! Boats Will Leave in 10 Seconds",
+      "JP": "ボートは10秒で出発!",
+      "KR": "보트는 10초 안에 떠날 것입니다."
+    }
   }
 }

@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "The door will open in 45 seconds. Cover!!": {
     "Translation": "The door will open in 45 seconds. Cover!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在45秒内打开! 覆盖!!",
+      "TW": "門在45秒內開啟! 覆蓋!!",
+      "US": "The door will open in 45 seconds. Cover!!",
+      "JP": "ドアは45秒で開きます!カバー!!",
+      "KR": "문은 45초 안에 열리게 됩니다!!"
+    }
   },
   "Door is open 10 sec": {
     "Translation": "Door is open 10 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放10秒",
+      "TW": "門開放10秒",
+      "US": "Door is open 10 sec",
+      "JP": "ドアは10秒開きます。",
+      "KR": "문이 열려있다 10초"
+    }
   },
   "Elevator is leaving in 35s": {
     "Translation": "Elevator is leaving in 35s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在35年代离开",
+      "TW": "電梯在35年代離開",
+      "US": "Elevator is leaving in 35s",
+      "JP": "エレベーターは35年で離れる。",
+      "KR": "엘리베이터는 35 세에 떠납니다."
+    }
   },
   "Elevator is leaving in 5s": {
     "Translation": "Elevator is leaving in 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在5S上班",
+      "TW": "電梯在5S上班",
+      "US": "Elevator is leaving in 5s",
+      "JP": "エレベーターは5Sで離れる",
+      "KR": "엘리베이터는 5s에서 떠나고 있습니다."
+    }
   },
   "Boat will arrive in 30 seconds": {
     "Translation": "Boat will arrive in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船将在30秒内到达",
+      "TW": "船將在30秒內到達",
+      "US": "Boat will arrive in 30 seconds",
+      "JP": "船は30秒で到着する。",
+      "KR": "배가 30초 안에 도착한다."
+    }
   },
   " Boss Fight in 10s ": {
     "Translation": " Boss Fight in 10s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss Fight in 10s",
+      "JP": "ボスは10年で戦う。",
+      "KR": ""
+    }
   },
   " Boss Fight in 5s ": {
     "Translation": " Boss Fight in 5s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss Fight in 5s",
+      "JP": "ボス戦 5S",
+      "KR": "5S에서 싸우는 보스"
+    }
   },
   " Nades do more damage ": {
     "Translation": " Nades do more damage ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "手雷伤害更高！",
+      "TW": "手榴彈傷害更高！",
+      "US": "Grenades do more damage!",
+      "JP": "グレネードの方がダメージが大きい！",
+      "KR": "수류탄이 더 큰 피해를 줍니다!"
+    }
   },
   " Boss is dead  Escape ! ": {
     "Translation": " Boss is dead  Escape ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss is dead  Escape !",
+      "JP": "ボスは死んだ逃げ!",
+      "KR": ""
+    }
   },
   "The door will open in 30 seconds. Cover!!": {
     "Translation": "The door will open in 30 seconds. Cover!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内打开,覆盖!!!",
+      "TW": "門在30秒內開啟,覆蓋!!!",
+      "US": "The door will open in 30 seconds. Cover!!",
+      "JP": "",
+      "KR": "문은 30초 안에 열리게 됩니다!!"
+    }
   }
 }

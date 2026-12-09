@@ -1,219 +1,548 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Creator : Platin": {
     "Translation": "Map Creator : Platin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Platin",
+      "TW": "地圖作者：Platin",
+      "US": "Map by Platin",
+      "JP": "マップ制作：Platin",
+      "KR": "맵 제작: Platin"
+    }
   },
   "TEST SERVER : MAPEADORES": {
     "Translation": "TEST SERVER : MAPEADORES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器:MAPEADORES",
+      "TW": "測試伺服器:MAPEADORES",
+      "US": "TEST SERVER : MAPEADORES",
+      "JP": "テストサーバー:MAPEADORES",
+      "KR": "테스트 서버 : MAPEADORES"
+    }
   },
   " BLUE LIGHTS WILL SHOW YOU THE WAY ": {
     "Translation": " BLUE LIGHTS WILL SHOW YOU THE WAY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "蓝光将向你展示道路",
+      "TW": "藍光將向你展示道路",
+      "US": "BLUE LIGHTS WILL SHOW YOU THE WAY",
+      "JP": "ブルーライトがあなたを示す",
+      "KR": "블루 빛이 당신에게 길을 보여줄 것입니다"
+    }
   },
   " DEFENSE AREAS WILL APPEAR AS BLUE PROTECTION ": {
     "Translation": " DEFENSE AREAS WILL APPEAR AS BLUE PROTECTION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御区将作为蓝色保护区",
+      "TW": "防禦區將作為藍色保護區",
+      "US": "DEFENSE AREAS WILL APPEAR AS BLUE PROTECTION",
+      "JP": "防衛領域は青い保護として開放される。",
+      "KR": "파란색 방어가 될 수 있는 방어 영역"
+    }
   },
   " THE DOOR WILL OPEN IN 20 SECONDS  ": {
     "Translation": " THE DOOR WILL OPEN IN 20 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " ZOMBIE TELEPORT 5 SECONDS  ": {
     "Translation": " ZOMBIE TELEPORT 5 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " DOOR OPENING  ": {
     "Translation": " DOOR OPENING  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放",
+      "TW": "門開放",
+      "US": "DOOR OPENING",
+      "JP": "ドアオープン",
+      "KR": "문 열기"
+    }
   },
   " THE DOOR WILL OPEN IN 30 SECONDS  ": {
     "Translation": " THE DOOR WILL OPEN IN 30 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " THE DOOR WILL OPEN IN 25 SECONDS  ": {
     "Translation": " THE DOOR WILL OPEN IN 25 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " THE DOOR WILL OPEN IN 5 SECONDS, GO BACK  ": {
     "Translation": " THE DOOR WILL OPEN IN 5 SECONDS, GO BACK  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内打开门,回来吧!",
+      "TW": "5秒內開啟門,回來吧!",
+      "US": "THE DOOR WILL OPEN IN 5 SECONDS, GO BACK",
+      "JP": "ドアが5秒で開きますので、戻ってきます。",
+      "KR": "5초 안에 문이 열리면 다시 오세요."
+    }
   },
   " DOOR OPENING , GO BACK ": {
     "Translation": " DOOR OPENING , GO BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,回来",
+      "TW": "開門,回來",
+      "US": "DOOR OPENING , GO BACK",
+      "JP": "ドアを開け、戻る。",
+      "KR": "문을 열고 다시 가라"
+    }
   },
   " THE DOOR WILL OPEN IN 35 SECONDS  ": {
     "Translation": " THE DOOR WILL OPEN IN 35 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 35 秒后打开！",
+      "TW": "門將在 35 秒後開啟！",
+      "US": "Door opens in 35 seconds!",
+      "JP": "35秒後に扉が開く！",
+      "KR": "35초 후 문이 열립니다!"
+    }
   },
   " DOOR OPENING! ,GO TO THE NEXT DEFENSE AREA  ": {
     "Translation": " DOOR OPENING! ,GO TO THE NEXT DEFENSE AREA  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门!走到下一个防守区。",
+      "TW": "開門!走到下一個防守區。",
+      "US": "DOOR OPENING! ,GO TO THE NEXT DEFENSE AREA",
+      "JP": "ドアオープン! 次の防衛領域へ",
+      "KR": "문을 열고, 다음 방어 영역으로 가십시오."
+    }
   },
   " GO BACK!! GO TO THE NEXT DEFENSE AREA ": {
     "Translation": " GO BACK!! GO TO THE NEXT DEFENSE AREA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 回去防守区!",
+      "TW": "下一篇: 回去防守區!",
+      "US": "GO BACK!! GO TO THE NEXT DEFENSE AREA",
+      "JP": "次へ! 次へ! 次へ! 次へ! 次へ!",
+      "KR": "다음 방어 영역으로 가라!!"
+    }
   },
   " ZOMBIE TELEPORT 5 SECONDS ": {
     "Translation": " ZOMBIE TELEPORT 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " DOOR OPENING, GO BACK ": {
     "Translation": " DOOR OPENING, GO BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,回来",
+      "TW": "開門,回來",
+      "US": "DOOR OPENING, GO BACK",
+      "JP": "ドアを開け、戻る。",
+      "KR": "문을 열고 다시 가라"
+    }
   },
   " THE DOOR WILL OPEN IN 15 SECONDS  ": {
     "Translation": " THE DOOR WILL OPEN IN 15 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " DOOR OPENING, GO BACK  ": {
     "Translation": " DOOR OPENING, GO BACK  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,回来",
+      "TW": "開門,回來",
+      "US": "DOOR OPENING, GO BACK",
+      "JP": "ドアを開け、戻る。",
+      "KR": "문을 열고 다시 가라"
+    }
   },
   " DOOR WILL CLOSE AFTER 10 SECONDS RUN RUN RUN ": {
     "Translation": " DOOR WILL CLOSE AFTER 10 SECONDS RUN RUN RUN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR WILL CLOSE AFTER 10 SECONDS RUN RUN RUN",
+      "JP": "ドアは10秒後に閉鎖",
+      "KR": ""
+    }
   },
   " DOOR CLOSING  ": {
     "Translation": " DOOR CLOSING  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭",
+      "TW": "門關閉",
+      "US": "DOOR CLOSING",
+      "JP": "ドア閉鎖",
+      "KR": "문 닫기"
+    }
   },
   " DESTROY YOUR MACHINE  ": {
     "Translation": " DESTROY YOUR MACHINE  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏你的机器",
+      "TW": "破壞你的機器",
+      "US": "DESTROY YOUR MACHINE",
+      "JP": "機械を破壊する",
+      "KR": "당신의 기계를 파괴하십시오"
+    }
   },
   " WATCH OUT FOR FIRES AND ZOMBIE CAGES ": {
     "Translation": " WATCH OUT FOR FIRES AND ZOMBIE CAGES ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查看火星和僵尸蛋糕",
+      "TW": "檢視火星和殭屍蛋糕",
+      "US": "WATCH OUT FOR FIRES AND ZOMBIE CAGES",
+      "JP": "フェアとゾンビのケーキをチェックする",
+      "KR": "바람과 좀비 케이크를 보세요."
+    }
   },
   " ZOMBIE GATES OPENING, DEFEND ": {
     "Translation": " ZOMBIE GATES OPENING, DEFEND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE GATES OPENING, DEFEND",
+      "JP": "ゾンビゲート開放、防衛",
+      "KR": ""
+    }
   },
   " ACTIVATING FLAME LAUNCH ": {
     "Translation": " ACTIVATING FLAME LAUNCH ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激活火焰启动",
+      "TW": "啟用火焰啟動",
+      "US": "ACTIVATING FLAME LAUNCH",
+      "JP": "アクティベーション フラーム スタート",
+      "KR": "활성화 플래그 시작"
+    }
   },
   "-- The machine was destroyed.--": {
     "Translation": "-- The machine was destroyed.--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机器被摧毁了......",
+      "TW": "機器被摧毀了......",
+      "US": "-- The machine was destroyed.--",
+      "JP": "機械が破壊された・・・。",
+      "KR": "- 기계가 파괴되었습니다. -"
+    }
   },
   " STOP EVACUATION ": {
     "Translation": " STOP EVACUATION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "停止疏散",
+      "TW": "停止疏散",
+      "US": "STOP EVACUATION",
+      "JP": "避難停止",
+      "KR": "탈출 중지"
+    }
   },
   " DOOR OPRNING ": {
     "Translation": " DOOR OPRNING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门",
+      "TW": "開門",
+      "US": "DOOR OPRNING",
+      "JP": "ドアオープン",
+      "KR": "문을 열어"
+    }
   },
   " THE DOOR WILL OPEN IN 5 SECONDS  ": {
     "Translation": " THE DOOR WILL OPEN IN 5 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " GO BACK! GO TO THE NEXT DEFENSE AREA ": {
     "Translation": " GO BACK! GO TO THE NEXT DEFENSE AREA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回归!回归下一个防守区",
+      "TW": "迴歸!迴歸下一個防守區",
+      "US": "GO BACK! GO TO THE NEXT DEFENSE AREA",
+      "JP": "次へ 次へ 次へ 次へ 次へ 次へ",
+      "KR": "다음 방어 영역으로 가세요!"
+    }
   },
   " ZOMBIE TELEPORT 10 SECONDS  ": {
     "Translation": " ZOMBIE TELEPORT 10 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " DOOR OPENING, RUN RUN  ": {
     "Translation": " DOOR OPENING, RUN RUN  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,走路",
+      "TW": "開門,走路",
+      "US": "DOOR OPENING, RUN RUN",
+      "JP": "ドア・オープン、走り回り",
+      "KR": "문을 열고, 달리기"
+    }
   },
   " THE DOOR WILL OPEN IN 25 SECONDS  , GO BACK": {
     "Translation": " THE DOOR WILL OPEN IN 25 SECONDS  , GO BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒内打开门,回来吧!",
+      "TW": "25秒內開啟門,回來吧!",
+      "US": "THE DOOR WILL OPEN IN 25 SECONDS  , GO BACK",
+      "JP": "25秒でドアが開きますので、戻ってきます。",
+      "KR": "25초 안에 문을 열고 다시 오세요."
+    }
   },
   " GO TO THE NEXT DEFENSE AREA ": {
     "Translation": " GO TO THE NEXT DEFENSE AREA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到下一个防守区",
+      "TW": "走到下一個防守區",
+      "US": "GO TO THE NEXT DEFENSE AREA",
+      "JP": "次の防衛領域へ",
+      "KR": "다음 방어 영역으로 이동합니다."
+    }
   },
   " ZOMBIE TELEPORT 10 SECONDS ": {
     "Translation": " ZOMBIE TELEPORT 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " THE DOOR OPENING , GO BACK": {
     "Translation": " THE DOOR OPENING , GO BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,回来吧",
+      "TW": "開門,回來吧",
+      "US": "THE DOOR OPENING , GO BACK",
+      "JP": "ドアが開いて、戻ってくる。",
+      "KR": "문을 열고 다시 가라"
+    }
   },
   " EVACUATION WILL STOP AFTER 30 SECONDS ": {
     "Translation": " EVACUATION WILL STOP AFTER 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "避难将在30秒后停止",
+      "TW": "避難將在30秒後停止",
+      "US": "EVACUATION WILL STOP AFTER 30 SECONDS",
+      "JP": "避難は30秒後に止まる。",
+      "KR": "탈출은 30초 후에 중단될 예정이다."
+    }
   },
   " HUMAN TELEPORT 3 SECONDS ": {
     "Translation": " HUMAN TELEPORT 3 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "HUMAN TELEPORT 3 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   " EVACUATION HALTED! MISSION COMPLATED ": {
     "Translation": " EVACUATION HALTED! MISSION COMPLATED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 救援!任务完成",
+      "TW": "下一篇: 救援!任務完成",
+      "US": "EVACUATION HALTED! MISSION COMPLATED",
+      "JP": "ミッション終了!ミッション終了!",
+      "KR": "미션 완료! - 미션 완료"
+    }
   },
   " EVACUATION HALTED ": {
     "Translation": " EVACUATION HALTED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "避难停止",
+      "TW": "避難停止",
+      "US": "EVACUATION HALTED",
+      "JP": "避難停止",
+      "KR": "탈출이 멈춘다"
+    }
   },
   " ZOMBIE TELEPORT 3 SECONDS ": {
     "Translation": " ZOMBIE TELEPORT 3 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 3 秒后传送！",
+      "TW": "殭屍將在 3 秒後傳送！",
+      "US": "Zombies teleport in 3 seconds!",
+      "JP": "3秒後にゾンビが転送される！",
+      "KR": "3초 후 좀비가 순간이동합니다!"
+    }
   },
   " LASER ACTIVATED ": {
     "Translation": " LASER ACTIVATED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光激活",
+      "TW": "鐳射啟用",
+      "US": "LASER ACTIVATED",
+      "JP": "レーザー活性化",
+      "KR": "레이저 활동"
+    }
   },
   " HUMAN WIN ": {
     "Translation": " HUMAN WIN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类胜利",
+      "TW": "人類勝利",
+      "US": "HUMAN WIN",
+      "JP": "ヒューマン勝",
+      "KR": "인간이 승리"
+    }
   }
 }

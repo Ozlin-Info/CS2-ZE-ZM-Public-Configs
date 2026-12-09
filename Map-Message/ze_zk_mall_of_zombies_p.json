@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map created by dAllas ": {
     "Translation": " Map created by dAllas ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：dAllas",
+      "TW": "地圖作者：dAllas",
+      "US": "Map by dAllas",
+      "JP": "マップ制作：dAllas",
+      "KR": "맵 제작: dAllas"
+    }
   },
   " TIPS and HELP from Kim [pF] and MikeyMuse  ": {
     "Translation": " TIPS and HELP from Kim [pF] and MikeyMuse  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示和帮助来自Kim [pF]和MikeyMuse",
+      "TW": "提示和幫助來自Kim [pF]和MikeyMuse",
+      "US": "TIPS and HELP from Kim [pF] and MikeyMuse",
+      "JP": "キム(pF)とマイケイムーズからのヒントと助け",
+      "KR": "김 [pF]과 마이키무즈의 팁과 도움"
+    }
   },
   " The backend door will open in 30 seconds ": {
     "Translation": " The backend door will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "后端门将在30秒内打开",
+      "TW": "後端門將在30秒內開啟",
+      "US": "The backend door will open in 30 seconds",
+      "JP": "後ろのドアは30秒で開きます。",
+      "KR": "뒷문은 30초 안에 열립니다."
+    }
   },
   " Elevator is activated ": {
     "Translation": " Elevator is activated ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯已启动。",
+      "TW": "電梯已啟動。",
+      "US": "Elevator is activated",
+      "JP": "エレベーターが作動した。",
+      "KR": "엘리베이터가 작동합니다."
+    }
   },
   " Elevator doors opens in 30 sec ": {
     "Translation": " Elevator doors opens in 30 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门在30秒内打开",
+      "TW": "電梯門在30秒內開啟",
+      "US": "Elevator doors opens in 30 sec",
+      "JP": "エレベーターのドアは30秒で開きます。",
+      "KR": "엘리베이터 문은 30초 만에 열립니다."
+    }
   },
   " Elevator doors closes in 15 seconds ": {
     "Translation": " Elevator doors closes in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯门关闭15秒",
+      "TW": "電梯門關閉15秒",
+      "US": "Elevator doors closes in 15 seconds",
+      "JP": "エレベーターのドアが15秒で閉鎖",
+      "KR": "엘리베이터 문은 15초 만에 닫습니다."
+    }
   },
   " Stair grid is now accessible ": {
     "Translation": " Stair grid is now accessible ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "楼梯网现在可用",
+      "TW": "樓梯網現在可用",
+      "US": "Stair grid is now accessible",
+      "JP": "階段ネットワークは現在アクセス可能",
+      "KR": "계단 네트워크는 이제 접근 가능"
+    }
   },
   " The blast door will close after 30 seconds ": {
     "Translation": " The blast door will close after 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸门在30秒后关闭",
+      "TW": "爆炸門在30秒後關閉",
+      "US": "The blast door will close after 30 seconds",
+      "JP": "爆発のドアは30秒後に閉じます。",
+      "KR": "폭발 문은 30초 후에 닫습니다."
+    }
   },
   " The fence will break when the door is fully closed! ": {
     "Translation": " The fence will break when the door is fully closed! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭后,门会被打破!",
+      "TW": "門關閉後,門會被打破!",
+      "US": "The fence will break when the door is fully closed!",
+      "JP": "ドアが完全に閉まったら穴が壊れます!",
+      "KR": "문이 완전히 닫혀있을 때 구멍이 깨질 것입니다!"
+    }
   },
   " The TNT will blow in 40 seconds ": {
     "Translation": " The TNT will blow in 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TNT将在40秒内爆炸",
+      "TW": "TNT將在40秒內爆炸",
+      "US": "The TNT will blow in 40 seconds",
+      "JP": "TNTは40秒で爆発する",
+      "KR": "TNT는 40초 안에 폭발할 것이다."
+    }
   },
   " 3 ": {
     "Translation": " 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   " 2 ": {
     "Translation": " 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   " BOOM ": {
     "Translation": " BOOM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸",
+      "TW": "爆炸",
+      "US": "BOOM",
+      "JP": "ブーム",
+      "KR": "부오미"
+    }
   },
   " GO GO GO ": {
     "Translation": " GO GO GO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去去去去",
+      "TW": "去去去去",
+      "US": "GO GO GO",
+      "JP": "行き行き行き",
+      "KR": "가 가 가 가 가 가 가"
+    }
   },
   " Last elevator is leaving in 20 seconds ": {
     "Translation": " Last elevator is leaving in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:电梯在20秒内离开",
+      "TW": "上一篇:電梯在20秒內離開",
+      "US": "Last elevator is leaving in 20 seconds",
+      "JP": "エレベーターは20秒で離れる。",
+      "KR": "마지막 엘리베이터는 20초 만에 떠난다."
+    }
   },
   " Ladder grid will break in 10 seconds ": {
     "Translation": " Ladder grid will break in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Ladder grid will break in 10 seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   " The Train will leave in 30 seconds ": {
     "Translation": " The Train will leave in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车将在30秒内离开",
+      "TW": "火車將在30秒內離開",
+      "US": "The Train will leave in 30 seconds",
+      "JP": "電車は30秒で出発する。",
+      "KR": "열차는 30초 안에 출발한다."
+    }
   },
   " TIPS and HELP from Kim [pF] and Mikey-Muse  ": {
     "Translation": " TIPS and HELP from Kim [pF] and Mikey-Muse  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示和帮助来自Kim [pF]和Mikey-Muse",
+      "TW": "提示和幫助來自Kim [pF]和Mikey-Muse",
+      "US": "TIPS and HELP from Kim [pF] and Mikey-Muse",
+      "JP": "キム(pF)とマイケイ・ムーズからのヒントと助け",
+      "KR": "김 [pF]과 마이키-무즈의 팁과 도움"
+    }
   }
 }

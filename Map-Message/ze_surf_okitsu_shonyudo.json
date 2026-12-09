@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "! ワイヤーを取り壊すまで 30 秒 !": {
     "Translation": "! 30 seconds until the wire is destroyed !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒,直到电线被摧毁!",
+      "TW": "30秒,直到電線被摧毀!",
+      "US": "! 30 seconds until the wire is destroyed !",
+      "JP": "! ワイヤーを取り壊すまで 30 秒 !",
+      "KR": "30초가 지나면 케이블이 파괴될 때까지!"
+    }
   },
   "! ワイヤーを取り壊すまで 10 秒 !": {
     "Translation": "! 10 seconds until the wire is destroyed !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到电线被摧毁!",
+      "TW": "10秒,直到電線被摧毀!",
+      "US": "! 10 seconds until the wire is destroyed !",
+      "JP": "! ワイヤーを取り壊すまで 10 秒 !",
+      "KR": "10초가 지나면 케이블이 파괴될 때까지!"
+    }
   },
   "!まもなくゾンビが開放されます !": {
     "Translation": "! Zombies will be released soon !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将释放的僵尸!",
+      "TW": "即將釋放的殭屍!",
+      "US": "! Zombies will be released soon !",
+      "JP": "!まもなくゾンビが開放されます !",
+      "KR": "좀비가 곧 풀려나갈 것 같아요!"
+    }
   },
   "! ドアが開くまで 30 秒 !": {
     "Translation": "! 30 seconds until the door opens !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒,直到门打开。",
+      "TW": "30秒,直到門開啟。",
+      "US": "! 30 seconds until the door opens !",
+      "JP": "! ドアが開くまで 30 秒 !",
+      "KR": "문이 열릴 때까지 30초!"
+    }
   },
   "! ドアが開くまで 10 秒 !": {
     "Translation": "! 10 seconds until the door opens !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到门打开。",
+      "TW": "10秒,直到門開啟。",
+      "US": "! 10 seconds until the door opens !",
+      "JP": "! ドアが開くまで 10 秒 !",
+      "KR": "문이 열릴 때까지 10초!"
+    }
   },
   "! 足場を上げるまで 30 秒 !": {
     "Translation": "! 30 seconds until the platform rises !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒,直到平台升起!",
+      "TW": "30秒,直到平臺升起!",
+      "US": "! 30 seconds until the platform rises !",
+      "JP": "! 足場を上げるまで 30 秒 !",
+      "KR": "플랫폼이 올라갈 때까지 30초!"
+    }
   },
   "! 足場を上げるまで 10 秒 !": {
     "Translation": "! 10 seconds until the platform rises !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到平台上涨!",
+      "TW": "10秒,直到平臺上漲!",
+      "US": "! 10 seconds until the platform rises !",
+      "JP": "! 足場を上げるまで 10 秒 !",
+      "KR": "플랫폼이 올라갈 때까지 10초!"
+    }
   },
   "! 橋を上げるまで 30 秒 !": {
     "Translation": "! 30 seconds until the bridge rises !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒,直到桥梁升起!",
+      "TW": "30秒,直到橋樑升起!",
+      "US": "! 30 seconds until the bridge rises !",
+      "JP": "! 橋を上げるまで 30 秒 !",
+      "KR": ""
+    }
   },
   "! 橋を上げるまで 10 秒 !": {
     "Translation": "! 10 seconds until the bridge rises !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒钟,直到桥梁升起!",
+      "TW": "10秒鐘,直到橋樑升起!",
+      "US": "! 10 seconds until the bridge rises !",
+      "JP": "! 橋を上げるまで 10 秒 !",
+      "KR": "10초가 지나면 다리가 올라갈 때까지!"
+    }
   },
   "! 運搬機の起動まで 40 秒 !": {
     "Translation": "! 40 seconds until the transporter activates !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒,直到运输器启动!",
+      "TW": "40秒,直到運輸器啟動!",
+      "US": "! 40 seconds until the transporter activates !",
+      "JP": "! 運搬機の起動まで 40 秒 !",
+      "KR": "40초가 지나면 운송기가 활성화됩니다!"
+    }
   },
   "! 運搬機の起動まで 10 秒 !": {
     "Translation": "! 10 seconds until the transporter activates !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到运输器启动!",
+      "TW": "10秒,直到運輸器啟動!",
+      "US": "! 10 seconds until the transporter activates !",
+      "JP": "! 運搬機の起動まで 10 秒 !",
+      "KR": "운송기가 활성화 될 때까지 10초!"
+    }
   },
   "! 大岩をどかす 10 秒 !": {
     "Translation": "! 10 seconds until the boulder is moved !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到泡沫移动!",
+      "TW": "10秒,直到泡沫移動!",
+      "US": "! 10 seconds until the boulder is moved !",
+      "JP": "! 大岩をどかす 10 秒 !",
+      "KR": "10초가 지나면 벨더가 움직일 때까지!"
+    }
   },
   "! 大岩をどかす 20 秒 !": {
     "Translation": "! 20 seconds until the boulder is moved !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒,直到泡沫移动!",
+      "TW": "20秒,直到泡沫移動!",
+      "US": "! 20 seconds until the boulder is moved !",
+      "JP": "! 大岩をどかす 20 秒 !",
+      "KR": "20초가 지나면 벨더가 움직일 때까지!"
+    }
   },
   "! 大岩をどかす 30 秒 !": {
     "Translation": "! 30 seconds until the boulder is moved !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒,直到泡沫移动!",
+      "TW": "30秒,直到泡沫移動!",
+      "US": "! 30 seconds until the boulder is moved !",
+      "JP": "! 大岩をどかす 30 秒 !",
+      "KR": "30초가 지나면 벨더가 움직일 때까지!"
+    }
   },
   "! 別の起動ボタンも必要のようだ... !": {
     "Translation": "! It seems another activation button is needed... !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "! 似乎需要另一个启动按钮...... !",
+      "TW": "! 似乎需要另一個啟動按鈕...... !",
+      "US": "! It seems another activation button is needed... !",
+      "JP": "! 別の起動ボタンも必要のようだ... !",
+      "KR": "또 하나의 활성화 버튼이 필요하다고 생각합니다!!"
+    }
   },
   "! ワイヤーを取り壊すまで 50 秒 !": {
     "Translation": "! 50 seconds until the wire is destroyed !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒,直到电线被摧毁!",
+      "TW": "50秒,直到電線被摧毀!",
+      "US": "! 50 seconds until the wire is destroyed !",
+      "JP": "! ワイヤーを取り壊すまで 50 秒 !",
+      "KR": "50초가 지나면 케이블이 파괴될 때까지!"
+    }
   },
   "! 倒木を取り除いている 30 秒 !": {
     "Translation": "! 30 seconds until the fallen tree is removed !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒,直到掉落的树被移除!",
+      "TW": "30秒,直到掉落的樹被移除!",
+      "US": "! 30 seconds until the fallen tree is removed !",
+      "JP": "! 倒木を取り除いている 30 秒 !",
+      "KR": "떨어진 나무가 제거 될 때까지 30 초!"
+    }
   },
   "! 倒木を取り除いている 40 秒 !": {
     "Translation": "! 40 seconds until the fallen tree is removed !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒,直到掉落的树被移除!",
+      "TW": "40秒,直到掉落的樹被移除!",
+      "US": "! 40 seconds until the fallen tree is removed !",
+      "JP": "! 倒木を取り除いている 40 秒 !",
+      "KR": "떨어진 나무가 제거 될 때까지 40 초!"
+    }
   },
   "! ドアが開くまで 40 秒 !": {
     "Translation": "! 40 seconds until the door opens !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒,直到门打开。",
+      "TW": "40秒,直到門開啟。",
+      "US": "! 40 seconds until the door opens !",
+      "JP": "! ドアが開くまで 40 秒 !",
+      "KR": "문이 열릴 때까지 40초!"
+    }
   },
   "! 倒木を取り除いている 10 秒 !": {
     "Translation": "! 10 seconds until the fallen tree is removed !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到掉落的树被移除!",
+      "TW": "10秒,直到掉落的樹被移除!",
+      "US": "! 10 seconds until the fallen tree is removed !",
+      "JP": "! 倒木を取り除いている 10 秒 !",
+      "KR": "떨어진 나무가 제거 될 때까지 10 초!"
+    }
   },
   "! ここが最後の防衛です！ 60 秒 !": {
     "Translation": "! This is the last defense! 60 seconds !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是最后的防守!60秒!",
+      "TW": "這是最後的防守!60秒!",
+      "US": "! This is the last defense! 60 seconds !",
+      "JP": "! ここが最後の防衛です！ 60 秒 !",
+      "KR": "이것은 마지막 방어입니다! 60 초!"
+    }
   },
   "! ここが最後の防衛です！ 10 秒 !": {
     "Translation": "! This is the last defense! 10 seconds !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是最后的防守!10秒!",
+      "TW": "這是最後的防守!10秒!",
+      "US": "! This is the last defense! 10 seconds !",
+      "JP": "! ここが最後の防衛です！ 10 秒 !",
+      "KR": "이것이 마지막 방어입니다! 10 초!"
+    }
   }
 }

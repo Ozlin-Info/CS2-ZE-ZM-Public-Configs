@@ -1,144 +1,353 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Thank you to Creal and 爱莉希雅大护法 for their help": {
     "Translation": "Thank you to Creal and 爱莉希雅大护法 for their help",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Thank you to Creal and 爱莉希雅大护法 for their help",
+      "TW": "Thank you to Creal and 愛莉希雅大護法 for their help",
+      "US": "Thank you to Creal and Elijah for their help.",
+      "JP": "Thank you to Creal and エリシア マッサージ for their help",
+      "KR": ""
+    }
   },
   "防御机关将在45秒后打开": {
     "Translation": "The defense mechanism will open in 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机关将在45秒后打开",
+      "TW": "防禦機關將在45秒後開啟",
+      "US": "The defense mechanism will open in 45 seconds.",
+      "JP": "防衛機関は45秒以内に開放される。",
+      "KR": "방어 기관은 45초 후에 열립니다."
+    }
   },
   "防御机关将在35秒后打开": {
     "Translation": "The defense mechanism will open in 35 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机关将在35秒后打开",
+      "TW": "防禦機關將在35秒後開啟",
+      "US": "The defense mechanism will open in 35 seconds.",
+      "JP": "防衛機関は35秒以内に開放される。",
+      "KR": "방어 기관은 35초 후에 열립니다."
+    }
   },
   "防御机关将在25秒后打开": {
     "Translation": "The defense mechanism will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机关将在25秒后打开",
+      "TW": "防禦機關將在25秒後開啟",
+      "US": "The defense mechanism will open in 25 seconds.",
+      "JP": "防衛機関は25秒以内に開放される。",
+      "KR": "방어 기관은 25초 후에 열립니다."
+    }
   },
   "防御机关将在15秒后打开": {
     "Translation": "The defense mechanism will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机关将在15秒后打开",
+      "TW": "防禦機關將在15秒後開啟",
+      "US": "The defense mechanism will open in 15 seconds.",
+      "JP": "防衛機関は15秒以内に開放される。",
+      "KR": "방어 기관은 15초 후에 열립니다."
+    }
   },
   "防御机关将在5秒后打开": {
     "Translation": "The defense mechanism will open in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机关将在5秒后打开",
+      "TW": "防禦機關將在5秒後開啟",
+      "US": "The defense mechanism will open in 5 seconds.",
+      "JP": "防衛機関は5秒後に開放される。",
+      "KR": "방어 기관은 5초 후에 열립니다."
+    }
   },
   "The defense mechanism door has been opened, please retreat quickly": {
     "Translation": "The defense mechanism door has been opened, please retreat quickly",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制门已打开,请快速撤回",
+      "TW": "防禦機制門已開啟,請快速撤回",
+      "US": "The defense mechanism door has been opened, please retreat quickly",
+      "JP": "防御メカニズムのドアが開いたので、早速撤退してください。",
+      "KR": "방어 메커니즘 문이 열렸습니다, 빨리 철회하십시오"
+    }
   },
   "ZM will TP in 15 seconds": {
     "Translation": "ZM will TP in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM将在15秒内推翻",
+      "TW": "ZM將在15秒內推翻",
+      "US": "ZM will TP in 15 seconds",
+      "JP": "ZMは15秒でTPになる。",
+      "KR": "ZM은 15초 만에 TP를 제공합니다."
+    }
   },
   "The defense mechanism will open in 40 seconds": {
     "Translation": "The defense mechanism will open in 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制将在40秒内开放",
+      "TW": "防禦機制將在40秒內開放",
+      "US": "The defense mechanism will open in 40 seconds",
+      "JP": "防御機械は40秒で開く。",
+      "KR": "방어 기계는 40초 안에 열립니다."
+    }
   },
   "The defense mechanism will open in 30 seconds": {
     "Translation": "The defense mechanism will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制将在30秒内开放",
+      "TW": "防禦機制將在30秒內開放",
+      "US": "The defense mechanism will open in 30 seconds",
+      "JP": "防御機械は30秒で開放される。",
+      "KR": "방어 메커니즘은 30초 안에 열립니다."
+    }
   },
   "The defense mechanism will open in 20 seconds": {
     "Translation": "The defense mechanism will open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制将在20秒内开放",
+      "TW": "防禦機制將在20秒內開放",
+      "US": "The defense mechanism will open in 20 seconds",
+      "JP": "防御機構は20秒で開放される。",
+      "KR": "방어 메커니즘은 20초 안에 열립니다."
+    }
   },
   "The defense mechanism will open in 10 seconds": {
     "Translation": "The defense mechanism will open in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制将在10秒内打开",
+      "TW": "防禦機制將在10秒內開啟",
+      "US": "The defense mechanism will open in 10 seconds",
+      "JP": "防御機械は10秒で開きます。",
+      "KR": "방어 메커니즘은 10초 안에 열립니다."
+    }
   },
   "The transportation agency will start in 30 seconds": {
     "Translation": "The transportation agency will start in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "运输机构将在30秒内启动",
+      "TW": "運輸機構將在30秒內啟動",
+      "US": "The transportation agency will start in 30 seconds",
+      "JP": "交通機関は30秒で始まる。",
+      "KR": "운송 기관은 30 초 안에 시작됩니다."
+    }
   },
   "The transportation agency will start in 20 seconds": {
     "Translation": "The transportation agency will start in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "运输机构将在20秒内启动",
+      "TW": "運輸機構將在20秒內啟動",
+      "US": "The transportation agency will start in 20 seconds",
+      "JP": "交通機関は20秒でスタートする。",
+      "KR": "운송 기관은 20 초 안에 시작됩니다."
+    }
   },
   "The transportation agency will start in 10 seconds": {
     "Translation": "The transportation agency will start in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "运输机构将在10秒内启动",
+      "TW": "運輸機構將在10秒內啟動",
+      "US": "The transportation agency will start in 10 seconds",
+      "JP": "交通機関は10秒で始まる。",
+      "KR": "운송 기관은 10 초 안에 시작됩니다."
+    }
   },
   "The transportation agency will start in 5 seconds": {
     "Translation": "The transportation agency will start in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "运输机构将在5秒内开始",
+      "TW": "運輸機構將在5秒內開始",
+      "US": "The transportation agency will start in 5 seconds",
+      "JP": "交通機関は5秒で始まる。",
+      "KR": "5초 안에 운송이 시작될 예정입니다."
+    }
   },
   "The transportation agency has been activated, please remain vigilant": {
     "Translation": "The transportation agency has been activated, please remain vigilant",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "运输机构已启动,请保持警惕",
+      "TW": "運輸機構已啟動,請保持警惕",
+      "US": "The transportation agency has been activated, please remain vigilant",
+      "JP": "交通機関が起動しましたので、注意してください。",
+      "KR": "운송 기관이 활성화되었으므로 조심하시기 바랍니다."
+    }
   },
   "ZM will TP in 5 seconds": {
     "Translation": "ZM will TP in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM 将在 5 秒内推出",
+      "TW": "ZM 將在 5 秒內推出",
+      "US": "ZM will TP in 5 seconds",
+      "JP": "ZMは5秒でTPになる。",
+      "KR": "ZM은 5초 만에 TP를 제공합니다."
+    }
   },
   "The defense mechanism will open in 25 seconds": {
     "Translation": "The defense mechanism will open in 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制将在25秒内开放",
+      "TW": "防禦機制將在25秒內開放",
+      "US": "The defense mechanism will open in 25 seconds",
+      "JP": "防御機械が25秒で開かれる。",
+      "KR": "방어 메커니즘은 25초 안에 열립니다."
+    }
   },
   "The defense mechanism will open in 15 seconds": {
     "Translation": "The defense mechanism will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制将在15秒内开放",
+      "TW": "防禦機制將在15秒內開放",
+      "US": "The defense mechanism will open in 15 seconds",
+      "JP": "防御機械が15秒で開かれる。",
+      "KR": "방어 메커니즘은 15초 안에 열립니다."
+    }
   },
   "The defense mechanism will open in 5 seconds": {
     "Translation": "The defense mechanism will open in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制将在5秒内打开",
+      "TW": "防禦機制將在5秒內開啟",
+      "US": "The defense mechanism will open in 5 seconds",
+      "JP": "防御機械が5秒で開かれる。",
+      "KR": "방어 메커니즘은 5초 안에 열립니다."
+    }
   },
   "ZM will TP in 10 seconds": {
     "Translation": "ZM will TP in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM将在10秒内推翻",
+      "TW": "ZM將在10秒內推翻",
+      "US": "ZM will TP in 10 seconds",
+      "JP": "ZMが10秒でTPを発表",
+      "KR": "ZM은 10초 안에 TP를 제공합니다."
+    }
   },
   "The defense mechanism has been opened, please retreat quickly": {
     "Translation": "The defense mechanism has been opened, please retreat quickly",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御机制已开放,请快速撤回",
+      "TW": "防禦機制已開放,請快速撤回",
+      "US": "The defense mechanism has been opened, please retreat quickly",
+      "JP": "防御メカニズムが開かれていますので、早速撤退してください。",
+      "KR": "방어 메커니즘이 열렸습니다, 빨리 철회하십시오"
+    }
   },
   "The escape channel will open in 60 seconds": {
     "Translation": "The escape channel will open in 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃避频道将在60秒内开放",
+      "TW": "逃避頻道將在60秒內開放",
+      "US": "The escape channel will open in 60 seconds",
+      "JP": "脱出チャンネルは60秒で開きます。",
+      "KR": "탈출 채널은 60초 안에 열립니다."
+    }
   },
   "The escape channel will open in 30 seconds": {
     "Translation": "The escape channel will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃避频道将在30秒内开放",
+      "TW": "逃避頻道將在30秒內開放",
+      "US": "The escape channel will open in 30 seconds",
+      "JP": "脱出チャンネルは30秒で開きます。",
+      "KR": "탈출 채널은 30초 안에 열립니다."
+    }
   },
   "The escape passage has been opened, run!": {
     "Translation": "The escape passage has been opened, run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃避通道已经打开了,跑!",
+      "TW": "逃避通道已經開啟了,跑!",
+      "US": "The escape passage has been opened, run!",
+      "JP": "脱出通路が開かれ、走りましょう!",
+      "KR": "탈출 통로가 열려있다, 달리기!"
+    }
   },
   "Someone has passed the finish line and will carry out a nuclear explosion in 20 seconds": {
     "Translation": "Someone has passed the finish line and will carry out a nuclear explosion in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人通过了终点线,将在20秒内进行核爆炸。",
+      "TW": "有人透過了終點線,將在20秒內進行核爆炸。",
+      "US": "Someone has passed the finish line and will carry out a nuclear explosion in 20 seconds",
+      "JP": "誰かが完成線を渡り、20秒で核爆発を実施する。",
+      "KR": "누군가가 마무리 라인을 통과하고 20 초 안에 핵 폭발을 수행 할 것입니다."
+    }
   }
 }

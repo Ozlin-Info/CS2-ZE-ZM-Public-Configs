@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " LEVEL: EASY ": {
     "Translation": " LEVEL: EASY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: 方便",
+      "TW": "標籤: 方便",
+      "US": "LEVEL: EASY",
+      "JP": "レベル: 便利",
+      "KR": "레벨 : 쉬운"
+    }
   },
   "MAP BY TaskuVaras": {
     "Translation": "MAP BY TaskuVaras",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：TaskuVaras",
+      "TW": "地圖作者：TaskuVaras",
+      "US": "Map by TaskuVaras",
+      "JP": "マップ制作：TaskuVaras",
+      "KR": "맵 제작: TaskuVaras"
+    }
   },
   "defend for 30 seconds": {
     "Translation": "defend for 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "defend for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "5 seconds to go": {
     "Translation": "5 seconds to go",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "GO! GO! GO!": {
     "Translation": "GO! GO! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去吧!去吧!去吧!去吧!",
+      "TW": "去吧!去吧!去吧!去吧!",
+      "US": "GO! GO! GO!",
+      "JP": "こんにちは! こんにちは! こんにちは!",
+      "KR": ""
+    }
   },
   "teleporting everyone to first floor": {
     "Translation": "teleporting everyone to first floor",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "teleporting everyone to first floor",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "我不知道这个选择...是否正确..": {
     "Translation": "我不知道这个选择...是否正确..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我不知道这个选择...是否正确..",
+      "TW": "我不知道這個選擇...是否正確..",
+      "US": "I don’t know if this choice is right.",
+      "JP": "この選択が正しいかどうかはわかりません・・・。",
+      "KR": "나는 그 선택이 옳은지 모르겠다.."
+    }
   },
   "我将我的队员陷入了水深火热之中....": {
     "Translation": "我将我的队员陷入了水深火热之中....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我将我的队员陷入了水深火热之中....",
+      "TW": "我將我的隊員陷入了水深火熱之中....",
+      "US": "I put my team into the deep water fire.",
+      "JP": "私のチームメンバーを深い水の炎の中に投げ込んだ。",
+      "KR": "나는 내 팀원들을 물의 깊은 불 속에 갇혔다."
+    }
   },
   "我愧对他们....": {
     "Translation": "我愧对他们....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我愧对他们....",
+      "TW": "我愧對他們....",
+      "US": "I am ashamed of them...",
+      "JP": "恥ずかしがり・・・",
+      "KR": "나는 그들을 부끄러워한다..."
+    }
   },
   "我辜负了他们的信任....": {
     "Translation": "我辜负了他们的信任....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我辜负了他们的信任....",
+      "TW": "我辜負了他們的信任....",
+      "US": "I lost their trust...",
+      "JP": "彼らの信頼を失った・・・。",
+      "KR": "나는 그들의 신뢰를 잃어버렸다."
+    }
   },
   "死的人应该是我....": {
     "Translation": "死的人应该是我....",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "死的人应该是我....",
+      "TW": "死的人應該是我....",
+      "US": "The dead must be me.",
+      "JP": "死んだ人は私だったら・・・",
+      "KR": "죽은 사람은 내가 될 것이다."
+    }
   },
   "他们为此付出了生命...": {
     "Translation": "他们为此付出了生命...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他们为此付出了生命...",
+      "TW": "他們為此付出了生命...",
+      "US": "They paid their lives for this...",
+      "JP": "彼らはそのために命を払った...",
+      "KR": "그들은 그 이유로 생명을 지불했습니다 ..."
+    }
   },
   "门还有20秒开": {
     "Translation": "门还有20秒开",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门还有20秒开",
+      "TW": "門還有20秒開",
+      "US": "The door is open for 20 seconds.",
+      "JP": "ドアは20秒も開いています。",
+      "KR": "문은 20초 더 열려있다."
+    }
   }
 }

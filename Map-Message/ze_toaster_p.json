@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY  LUFFAREN": {
     "Translation": "MAP BY  LUFFAREN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：LUFFAREN",
+      "TW": "地圖作者：LUFFAREN",
+      "US": "Map by LUFFAREN",
+      "JP": "マップ制作：LUFFAREN",
+      "KR": "맵 제작: LUFFAREN"
+    }
   },
   "DO NOT TRY TO TAKE SHORTCUTS  IT WILL RESULT IN TELEPORTING BACK": {
     "Translation": "DO NOT TRY TO TAKE SHORTCUTS  IT WILL RESULT IN TELEPORTING BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DO NOT TRY TO TAKE SHORTCUTS  IT WILL RESULT IN TELEPORTING BACK",
+      "JP": "",
+      "KR": ""
+    }
   },
   "FOLLOW THE ARROWS TO AVOID DEAD ENDS": {
     "Translation": "FOLLOW THE ARROWS TO AVOID DEAD ENDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "追踪到达Avoid Dead End的途径",
+      "TW": "追蹤到達Avoid Dead End的途徑",
+      "US": "FOLLOW THE ARROWS TO AVOID DEAD ENDS",
+      "JP": "死の終わりを追いかける方法",
+      "KR": "죽은 끝을 추구하는 방법을 따르십시오."
+    }
   },
   "LEVER GOING UP IN 5 SECONDS": {
     "Translation": "LEVER GOING UP IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVER GOING UP IN 5 SECONDS",
+      "JP": "5秒で上昇",
+      "KR": "5초 안에 상승하는 것"
+    }
   },
   "DOOR OPENING IN 10 SECONDS": {
     "Translation": "DOOR OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "DOOR IS OPEN  FALL BACK": {
     "Translation": "DOOR IS OPEN  FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的落后",
+      "TW": "門是開放的落後",
+      "US": "DOOR IS OPEN  FALL BACK",
+      "JP": "ドアはオープン・ダウン・バック",
+      "KR": "문은 다시 열려 있습니다."
+    }
   },
   "A JALAPENO HAS BEEN PICKED UP": {
     "Translation": "A JALAPENO HAS BEEN PICKED UP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "A JALAPENO HAS BEEN PICKED UP",
+      "JP": "ジャラペノが打ち上げられた。",
+      "KR": "한 잔의 잔치가 뽑혀있다."
+    }
   },
   "INCOMING TOAST  LEFT CHAMBER": {
     "Translation": "INCOMING TOAST  LEFT CHAMBER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客房 客房 左",
+      "TW": "客房 客房 左",
+      "US": "INCOMING TOAST  LEFT CHAMBER",
+      "JP": "入場室 入場室",
+      "KR": "오른쪽 방에 들어가서"
+    }
   },
   "INCOMING TOAST  RIGHT CHAMBER": {
     "Translation": "INCOMING TOAST  RIGHT CHAMBER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房间 房间 房间 房间",
+      "TW": "房間 房間 房間 房間",
+      "US": "INCOMING TOAST  RIGHT CHAMBER",
+      "JP": "収入の右の部屋",
+      "KR": "오른쪽 룸 룸 룸"
+    }
   },
   "THE PEANUT BUTTER HAS BEEN PICKED UP": {
     "Translation": "THE PEANUT BUTTER HAS BEEN PICKED UP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE PEANUT BUTTER HAS BEEN PICKED UP",
+      "JP": "ピアノボタンが上昇",
+      "KR": "피아노 버터가 꺼져 나갔다."
+    }
   },
   "MAP BY - LUFFAREN": {
     "Translation": "MAP BY - LUFFAREN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：- LUFFAREN",
+      "TW": "地圖作者：- LUFFAREN",
+      "US": "Map by - LUFFAREN",
+      "JP": "マップ制作：- LUFFAREN",
+      "KR": "맵 제작: - LUFFAREN"
+    }
   },
   "DO NOT TRY TO TAKE SHORTCUTS - IT WILL RESULT IN TELEPORTING BACK": {
     "Translation": "DO NOT TRY TO TAKE SHORTCUTS - IT WILL RESULT IN TELEPORTING BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DO NOT TRY TO TAKE SHORTCUTS - IT WILL RESULT IN TELEPORTING BACK",
+      "JP": "",
+      "KR": ""
+    }
   },
   "INCOMING TOAST - RIGHT CHAMBER": {
     "Translation": "INCOMING TOAST - RIGHT CHAMBER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房间 - 正确的房间",
+      "TW": "房間 - 正確的房間",
+      "US": "INCOMING TOAST - RIGHT CHAMBER",
+      "JP": "タイトル(英名):Right Room",
+      "KR": "오른쪽 방 - 오른쪽 방"
+    }
   },
   "INCOMING TOAST - LEFT CHAMBER": {
     "Translation": "INCOMING TOAST - LEFT CHAMBER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客房 - 左房",
+      "TW": "客房 - 左房",
+      "US": "INCOMING TOAST - LEFT CHAMBER",
+      "JP": "入場室 - 左室",
+      "KR": "왼쪽 방 - 왼쪽 방"
+    }
   },
   "INCOMING TOAST - BOTH CHAMBERS": {
     "Translation": "INCOMING TOAST - BOTH CHAMBERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客房 - 客房 - 客房",
+      "TW": "客房 - 客房 - 客房",
+      "US": "INCOMING TOAST - BOTH CHAMBERS",
+      "JP": "",
+      "KR": "상품 간략설명 : BOTH CAMERS"
+    }
   }
 }

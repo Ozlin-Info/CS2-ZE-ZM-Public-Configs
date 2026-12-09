@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 20 ": {
     "Translation": " 20 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " 15 ": {
     "Translation": " 15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   " 10 ": {
     "Translation": " 10 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10",
+      "TW": "10",
+      "US": "10",
+      "JP": "10",
+      "KR": "10"
+    }
   },
   " 5 ": {
     "Translation": " 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "| 20 |": {
     "Translation": "| 20 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 20 |",
+      "TW": "| 20 |",
+      "US": "| 20 |",
+      "JP": "| 20 |",
+      "KR": "| 20 |"
+    }
   },
   "| 15 |": {
     "Translation": "| 15 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 15 |",
+      "TW": "| 15 |",
+      "US": "| 15 |",
+      "JP": "| 15 |",
+      "KR": "| 15 |"
+    }
   },
   "| 10 |": {
     "Translation": "| 10 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 10 |",
+      "TW": "| 10 |",
+      "US": "| 10 |",
+      "JP": "| 10 |",
+      "KR": "| 10 |"
+    }
   },
   "| 5 |": {
     "Translation": "| 5 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 5 |",
+      "TW": "| 5 |",
+      "US": "| 5 |",
+      "JP": "| 5 |",
+      "KR": "| 5 |"
+    }
   }
 }

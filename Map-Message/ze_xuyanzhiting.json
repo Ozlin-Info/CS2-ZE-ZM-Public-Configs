@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "有些东西在下坠，有些东西在上升，或许都是幽灵，或许都是虚无的思绪": {
     "Translation": "Some things are falling, some things are rising; perhaps they are all ghosts, perhaps they are thoughts of nothingness.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有些东西在下坠，有些东西在上升，或许都是幽灵，或许都是虚无的思绪",
+      "TW": "有些東西在下墜，有些東西在上升，或許都是幽靈，或許都是虛無的思緒",
+      "US": "Some things are falling, some things are rising; perhaps they are all ghosts, perhaps they are thoughts of nothingness.",
+      "JP": "何かが下がり、何かが上がり、あるいは幽霊、あるいは空虚な思考。",
+      "KR": "어떤 것들이 떨어지고, 어떤 것들이 올라가고, 어쩌면 유령들, 어쩌면 헛된 생각들일지도 모른다."
+    }
   },
   "它们如同你梦境中的一般的欢迎你": {
     "Translation": "They welcome you just like in your dreams.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它们如同你梦境中的一般的欢迎你",
+      "TW": "它們如同你夢境中的一般的歡迎你",
+      "US": "They welcome you just like in your dreams.",
+      "JP": "まるで夢の中の一般的な歓迎のようだ。",
+      "KR": "그들은 당신의 꿈에서 일반적인 것처럼 당신을 환영합니다."
+    }
   },
   "可这里只有失望和混乱...": {
     "Translation": "But here there is only disappointment and chaos...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可这里只有失望和混乱...",
+      "TW": "可這裡只有失望和混亂...",
+      "US": "But here there is only disappointment and chaos...",
+      "JP": "ところが、そこには失望と混乱が・・・。",
+      "KR": "그러나 여기에는 실망과 혼란이 있습니다."
+    }
   }
 }

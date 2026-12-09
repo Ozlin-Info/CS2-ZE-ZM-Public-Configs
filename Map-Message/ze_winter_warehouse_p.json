@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by w6a7z99  ": {
     "Translation": " Map by w6a7z99  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：w6a7z99",
+      "TW": "地圖作者：w6a7z99",
+      "US": "Map by w6a7z99",
+      "JP": "マップ制作：w6a7z99",
+      "KR": "맵 제작: w6a7z99"
+    }
   },
   " Spawn Prefab by Dawnter ": {
     "Translation": " Spawn Prefab by Dawnter ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Spawn Prefab 由 Dawnter",
+      "TW": "Spawn Prefab 由 Dawnter",
+      "US": "Spawn Prefab by Dawnter",
+      "JP": "Spawn Prefab by Dawnter の記事一覧",
+      "KR": "스파운 프레파브 Dawnter"
+    }
   },
   " Helicopter Prefab by AuroraF ": {
     "Translation": " Helicopter Prefab by AuroraF ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机 由 AuroraF 预备",
+      "TW": "直升機 由 AuroraF 預備",
+      "US": "Helicopter Prefab by AuroraF",
+      "JP": "ヘリコプター Prefab by AuroraF",
+      "KR": "헬리콥터 Prefab by AuroraF"
+    }
   },
   "TIP: You should go to the roof in less than 30 seconds.": {
     "Translation": "TIP: You should go to the roof in less than 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:你应该在不到30秒内到达天花板。",
+      "TW": "提示:你應該在不到30秒內到達天花板。",
+      "US": "TIP: You should go to the roof in less than 30 seconds.",
+      "JP": "アドバイス: 30秒以内に屋根に向かうべきです。",
+      "KR": "팁: 30 초 이내에 지붕에 가야합니다."
+    }
   },
   "TIP: Roof entry is now open. Defend for 50 seconds!": {
     "Translation": "TIP: Roof entry is now open. Defend for 50 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:屋顶入口现在开放!防守50秒!",
+      "TW": "提示:屋頂入口現在開放!防守50秒!",
+      "US": "TIP: Roof entry is now open. Defend for 50 seconds!",
+      "JP": "タイトル:屋根入り口がオープン! 50秒間防衛!",
+      "KR": "팁: 지붕 입구는 이제 열려 있습니다. 50 초 동안 방어하십시오!"
+    }
   },
   "TIP: Prepare to fall back. Helicopter leaves in 20 seconds.": {
     "Translation": "TIP: Prepare to fall back. Helicopter leaves in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:准备好落后,直升机在20秒内离开。",
+      "TW": "提示:準備好落後,直升機在20秒內離開。",
+      "US": "TIP: Prepare to fall back. Helicopter leaves in 20 seconds.",
+      "JP": "ヘリコプターは20秒で降りる。",
+      "KR": "헬리콥터는 20초 만에 퇴원합니다."
+    }
   },
   "TIP: Helicopter departs in 10 seconds!": {
     "Translation": "TIP: Helicopter departs in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:直升机在10秒内出发!",
+      "TW": "提示:直升機在10秒內出發!",
+      "US": "TIP: Helicopter departs in 10 seconds!",
+      "JP": "ヘリコプターが10秒で出発!",
+      "KR": "헬리콥터가 10초 안에 출발한다!"
+    }
   }
 }

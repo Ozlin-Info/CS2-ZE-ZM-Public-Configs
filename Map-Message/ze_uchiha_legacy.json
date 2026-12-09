@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "STAGE 1: ITACHI": {
     "Translation": "STAGE 1: ITACHI",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1: ITACHI",
+      "JP": "ステージ1:イタチ",
+      "KR": "1단계: 이타치"
+    }
   },
   "LEFT DOOR OPENS IN 30 SECONDS": {
     "Translation": "LEFT DOOR OPENS IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左门在30秒内打开",
+      "TW": "左門在30秒內開啟",
+      "US": "LEFT DOOR OPENS IN 30 SECONDS",
+      "JP": "左のドアが30秒で開きます。",
+      "KR": "왼쪽 문은 30초 만에 열립니다."
+    }
   },
   "GATE OPENS IN 15 SECONDS": {
     "Translation": "GATE OPENS IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   " PLAYER HAS PICKED UP DOTON ": {
     "Translation": " PLAYER HAS PICKED UP DOTON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了多顿",
+      "TW": "玩家打了多頓",
+      "US": "PLAYER HAS PICKED UP DOTON",
+      "JP": "プレーヤーがドットンを押し上げた。",
+      "KR": "플레이어가 도튼을 뽑았다."
+    }
   },
   "GATE OPENS IN 25 SECONDS": {
     "Translation": "GATE OPENS IN 25 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 25 秒后打开！",
+      "TW": "大門將在 25 秒後開啟！",
+      "US": "Gate opens in 25 seconds!",
+      "JP": "25秒後にゲートが開く！",
+      "KR": "25초 후 정문이 열립니다!"
+    }
   },
   "GATE OPENS IN 20 SECONDS": {
     "Translation": "GATE OPENS IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 20 秒后打开！",
+      "TW": "大門將在 20 秒後開啟！",
+      "US": "Gate opens in 20 seconds!",
+      "JP": "20秒後にゲートが開く！",
+      "KR": "20초 후 정문이 열립니다!"
+    }
   },
   " PLAYER HAS PICKED UP SUITON ": {
     "Translation": " PLAYER HAS PICKED UP SUITON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了套房",
+      "TW": "玩家打了套房",
+      "US": "PLAYER HAS PICKED UP SUITON",
+      "JP": "プレイヤーがスイートを打ち上げた。",
+      "KR": "플레이어가 스위트를 뽑았다."
+    }
   },
   "GATE OPENS IN 10 SECONDS": {
     "Translation": "GATE OPENS IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   "ITACHI DOORS OPENS IN 15 SECONDS": {
     "Translation": "ITACHI DOORS OPENS IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "伊塔奇大门在15秒内打开",
+      "TW": "伊塔奇大門在15秒內開啟",
+      "US": "ITACHI DOORS OPENS IN 15 SECONDS",
+      "JP": "イタチのドアは15秒で開きます。",
+      "KR": "ITACHI 문은 15초 만에 열립니다."
+    }
   },
   " GET IN FAST ": {
     "Translation": " GET IN FAST ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快点",
+      "TW": "快點",
+      "US": "GET IN FAST",
+      "JP": "急いで",
+      "KR": "빠르게 들어가라"
+    }
   },
   " DO NOT LET ZOMBIES ENTER ": {
     "Translation": " DO NOT LET ZOMBIES ENTER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要让僵尸进入",
+      "TW": "不要讓殭屍進入",
+      "US": "DO NOT LET ZOMBIES ENTER",
+      "JP": "ゾンビが入ってこないで",
+      "KR": "좀비가 들어오지 마세요."
+    }
   },
   " ITACHI IS USING A STRONG GENJUTSU ": {
     "Translation": " ITACHI IS USING A STRONG GENJUTSU ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ITACHI IS USING A STRONG GENJUTSU",
+      "JP": "イタチは強力なジェンジュツーを使用しています。",
+      "KR": "ITACHI는 강한 유니폼을 사용하고 있습니다."
+    }
   },
   " STAY IN THE MIDDLE ": {
     "Translation": " STAY IN THE MIDDLE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在中间",
+      "TW": "留在中間",
+      "US": "STAY IN THE MIDDLE",
+      "JP": "真ん中に留まる",
+      "KR": "중간에 머무르세요"
+    }
   }
 }

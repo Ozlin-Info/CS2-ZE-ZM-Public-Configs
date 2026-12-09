@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by RelaxingWalls": {
     "Translation": "Map by RelaxingWalls",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：RelaxingWalls",
+      "TW": "地圖作者：RelaxingWalls",
+      "US": "Map by RelaxingWalls",
+      "JP": "マップ制作：RelaxingWalls",
+      "KR": "맵 제작: RelaxingWalls"
+    }
   },
   "Map made for SteamGamers Mapping Competition": {
     "Translation": "Map made for SteamGamers Mapping Competition",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "SteamGamers 地图竞赛",
+      "TW": "SteamGamers 地圖競賽",
+      "US": "Map made for SteamGamers Mapping Competition",
+      "JP": "SteamGamers Mapping Competition で作成された地図",
+      "KR": "SteamGamers Mapping Competition에 대한 지도"
+    }
   },
   "Escape Venice through the Grand Canal and to the Escape Island!": {
     "Translation": "Escape Venice through the Grand Canal and to the Escape Island!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃离威尼斯,穿越大运河,到逃离岛!",
+      "TW": "逃離威尼斯,穿越大運河,到逃離島!",
+      "US": "Escape Venice through the Grand Canal and to the Escape Island!",
+      "JP": "ヴェネツィアから大運河を渡り、逃げ島へ逃げましょう!",
+      "KR": "그랜드 채널을 통해 베니스를 탈출하고 탈출 섬으로 이동하십시오!"
+    }
   },
   "Boat 1 leaving in 10secs!": {
     "Translation": "Boat 1 leaving in 10secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船1在10秒内出发!",
+      "TW": "船1在10秒內出發!",
+      "US": "Boat 1 leaving in 10secs!",
+      "JP": "ボート1は10秒で出発!",
+      "KR": "배 1은 10초 안에 출발합니다!"
+    }
   },
   "Boat 2 leaving in 5secs!": {
     "Translation": "Boat 2 leaving in 5secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船2在5秒内离开!",
+      "TW": "船2在5秒內離開!",
+      "US": "Boat 2 leaving in 5secs!",
+      "JP": "ボート2は5秒で出発!",
+      "KR": "배 2는 5초 안에 출발합니다!"
+    }
   },
   "Boat house door open!": {
     "Translation": "Boat house door open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船房门开放!",
+      "TW": "船房門開放!",
+      "US": "Boat house door open!",
+      "JP": "ボートハウスのドアがオープン!",
+      "KR": "배의 문이 열려있다!"
+    }
   },
   "AFK Teleport in 45 seconds!": {
     "Translation": "AFK Teleport in 45 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 45 秒后启动！",
+      "TW": "AFK 傳送將在 45 秒後啟動！",
+      "US": "AFK teleport in 45 seconds!",
+      "JP": "45秒後に AFK 転送が作動する！",
+      "KR": "45초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "Left bridge charges set for 15secs! ": {
     "Translation": "Left bridge charges set for 15secs! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左桥的负载设置为15秒!",
+      "TW": "左橋的負載設定為15秒!",
+      "US": "Left bridge charges set for 15secs!",
+      "JP": "左の橋の料金は15秒!",
+      "KR": "왼쪽 다리 충전은 15secs로 설정됩니다!"
+    }
   },
   "Helicopter leaving in 75secs!": {
     "Translation": "Helicopter leaving in 75secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在75秒内出发!",
+      "TW": "直升機在75秒內出發!",
+      "US": "Helicopter leaving in 75secs!",
+      "JP": "ヘリコプターは75秒で出発!",
+      "KR": "헬리콥터는 75초 안에 출발합니다!"
+    }
   },
   "Helicopter leaving in 30secs!": {
     "Translation": "Helicopter leaving in 30secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在30秒内出发!",
+      "TW": "直升機在30秒內出發!",
+      "US": "Helicopter leaving in 30secs!",
+      "JP": "ヘリコプターは30秒で出発!",
+      "KR": "헬리콥터는 30초 안에 출발!"
+    }
   },
   "Helicopter leaving in 5secs!": {
     "Translation": "Helicopter leaving in 5secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在5秒内出发!",
+      "TW": "直升機在5秒內出發!",
+      "US": "Helicopter leaving in 5secs!",
+      "JP": "ヘリコプターは5秒で出発!",
+      "KR": "헬리콥터는 5초 안에 출발합니다!"
+    }
   },
   "Nukes ready for launch!": {
     "Translation": "Nukes ready for launch!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚准备发射!",
+      "TW": "諾基亞準備發射!",
+      "US": "Nukes ready for launch!",
+      "JP": "原子力発射の準備が整った!",
+      "KR": "노트북이 발사할 준비가 되었습니다!"
+    }
   },
   "Nuke in 10secs!": {
     "Translation": "Nuke in 10secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 10 秒后发生！",
+      "TW": "核爆將在 10 秒後發生！",
+      "US": "Nuke in 10 seconds!",
+      "JP": "10秒後に核爆発！",
+      "KR": "10초 후 핵폭발이 발생합니다!"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   }
 }

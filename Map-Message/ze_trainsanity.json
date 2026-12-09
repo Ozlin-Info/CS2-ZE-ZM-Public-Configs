@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " created by king buzzo ": {
     "Translation": " created by king buzzo ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由King Buzzo创建",
+      "TW": "由King Buzzo建立",
+      "US": "created by king buzzo",
+      "JP": "キング・ブッツォによって作られた",
+      "KR": "킹 부즈 (King Buzzo)에 의해 만들어진"
+    }
   },
   " max rooms: 5 ": {
     "Translation": " max rooms: 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "max 客房:5",
+      "TW": "max 客房:5",
+      "US": "max rooms: 5",
+      "JP": "マックス ルーム:5",
+      "KR": "max 객실 : 5개"
+    }
   },
   "--- created by king buzzo ---": {
     "Translation": "--- created by king buzzo ---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由王布佐创建......",
+      "TW": "由王布佐建立......",
+      "US": "--- created by king buzzo ---",
+      "JP": "王・ブズーによって作られた、",
+      "KR": ""
+    }
   }
 }

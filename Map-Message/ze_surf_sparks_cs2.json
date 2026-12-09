@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by ApeXe & Bushido": {
     "Translation": "Map by ApeXe & Bushido",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ApeXe & Bushido",
+      "TW": "地圖作者：ApeXe & Bushido",
+      "US": "Map by ApeXe & Bushido",
+      "JP": "マップ制作：ApeXe & Bushido",
+      "KR": "맵 제작: ApeXe & Bushido"
+    }
   },
   "Based on the map surf_aura": {
     "Translation": "Based on the map surf_aura",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基于地图 surf_aura",
+      "TW": "基於地圖 surf_aura",
+      "US": "Based on the map surf_aura",
+      "JP": "地図に基づいて surf_aura",
+      "KR": "지도를 바탕으로 surf_aura"
+    }
   },
   "Activating teleport in 20 seconds": {
     "Translation": "Activating teleport in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Activating teleport in 20 seconds",
+      "JP": "20秒でテレポートを起動する",
+      "KR": "20초 만에 텔레포트를 활성화"
+    }
   },
   "Teleport activated": {
     "Translation": "Teleport activated",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport activated",
+      "JP": "",
+      "KR": "텔레포트 활동"
+    }
   },
   "Resist 80 seconds": {
     "Translation": "Resist 80 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗80秒",
+      "TW": "抵抗80秒",
+      "US": "Resist 80 seconds",
+      "JP": "80秒の抵抗",
+      "KR": "저항 80초"
+    }
   },
   "Defend 80 seconds": {
     "Translation": "Defend 80 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 80 秒！",
+      "TW": "守住 80 秒！",
+      "US": "Defend 80 seconds",
+      "JP": "80秒間持ちこたえろ！",
+      "KR": "80초 동안 버텨!"
+    }
   },
   "Try to pass this surf": {
     "Translation": "Try to pass this surf",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "试着通过这个冲浪",
+      "TW": "試著透過這個衝浪",
+      "US": "Try to pass this surf",
+      "JP": "このサーフィンを試してみてください。",
+      "KR": "이 서핑을 통과하십시오."
+    }
   },
   "Everyone is immune during this time": {
     "Translation": "Everyone is immune during this time",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "每个人在这个时候都免疫。",
+      "TW": "每個人在這個時候都免疫。",
+      "US": "Everyone is immune during this time",
+      "JP": "誰もがこの時期に免疫を持っている。",
+      "KR": "이 시간 동안 모든 사람은 면역이 있습니다."
+    }
   },
   "You did it": {
     "Translation": "You did it",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你做了",
+      "TW": "你做了",
+      "US": "You did it",
+      "JP": "あなたはやった",
+      "KR": "당신은 그것을"
+    }
   },
   "Now relax and wait for the time to end": {
     "Translation": "Now relax and wait for the time to end",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在放松,等待时间结束。",
+      "TW": "現在放鬆,等待時間結束。",
+      "US": "Now relax and wait for the time to end",
+      "JP": "リラックスして終わる時間を待つ。",
+      "KR": "이제 휴식을 취하고 끝날 때를 기다리십시오."
+    }
   },
   "Platform breaks in 20 seconds": {
     "Translation": "Platform breaks in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平台在20秒内崩溃",
+      "TW": "平臺在20秒內崩潰",
+      "US": "Platform breaks in 20 seconds",
+      "JP": "プラットフォームが20秒で崩壊",
+      "KR": "플랫폼이 20초 만에 붕괴"
+    }
   },
   "Watch out for lasers!": {
     "Translation": "Watch out for lasers!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意激光!",
+      "TW": "注意鐳射!",
+      "US": "Watch out for lasers!",
+      "JP": "レーザーに気をつけろ!",
+      "KR": "레이저를 조심하세요!"
+    }
   },
   "You won the map congratulations!": {
     "Translation": "You won the map congratulations!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你赢得了地图祝贺!",
+      "TW": "你贏得了地圖祝賀!",
+      "US": "You won the map congratulations!",
+      "JP": "地図を獲得おめでとうございます!",
+      "KR": "당신은 지도를 승리 축하합니다!"
+    }
   }
 }

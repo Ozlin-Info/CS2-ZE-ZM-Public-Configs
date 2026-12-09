@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "The ship is sinking! You have 5 minutes to get to the surface!!!": {
     "Translation": "The ship is sinking! You have 5 minutes to get to the surface!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船正在沉没!你有5分钟到达表面!!!",
+      "TW": "船正在沉沒!你有5分鐘到達表面!!!",
+      "US": "The ship is sinking! You have 5 minutes to get to the surface!!!",
+      "JP": "船が降りてくる! 表面に到達するのに5分がある!!!",
+      "KR": "배가 떨어지고 있습니다! 5 분이면 표면에 도달 할 수 있습니다!!!"
+    }
   },
   "Map created by DoomsKnight and Mousey. ": {
     "Translation": "Map created by DoomsKnight and Mousey. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：DoomsKnight and Mousey.",
+      "TW": "地圖作者：DoomsKnight and Mousey.",
+      "US": "Map by DoomsKnight and Mousey.",
+      "JP": "マップ制作：DoomsKnight and Mousey.",
+      "KR": "맵 제작: DoomsKnight and Mousey."
+    }
   },
   "Final Door will open in 60 seconds": {
     "Translation": "Final Door will open in 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门将在60秒内打开",
+      "TW": "最後一扇門將在60秒內開啟",
+      "US": "Final Door will open in 60 seconds",
+      "JP": "最終ドアは60秒で開きます。",
+      "KR": "마지막 문은 60초 안에 열립니다."
+    }
   },
   "Main elevator's second doors now unlocked": {
     "Translation": "Main elevator's second doors now unlocked",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主要电梯的第二个门已经关闭",
+      "TW": "主要電梯的第二個門已經關閉",
+      "US": "Main elevator's second doors now unlocked",
+      "JP": "",
+      "KR": "엘리베이터의 두 번째 문은 이제 열려 있습니다."
+    }
   },
   "Final Door will open in 30 seconds": {
     "Translation": "Final Door will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门将在30秒内打开",
+      "TW": "最後一扇門將在30秒內開啟",
+      "US": "Final Door will open in 30 seconds",
+      "JP": "最終ドアは30秒で開きます。",
+      "KR": "마지막 문은 30초 안에 열립니다."
+    }
   },
   "Final Door will open unlock in 5 seconds": {
     "Translation": "Final Door will open unlock in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门将在5秒内打开",
+      "TW": "最後一扇門將在5秒內開啟",
+      "US": "Final Door will open unlock in 5 seconds",
+      "JP": "最終ドアは5秒で開く。",
+      "KR": "마지막 문은 5초 안에 열립니다."
+    }
   },
   "The boats will leave in 2 minutes! ": {
     "Translation": "The boats will leave in 2 minutes! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The boats will leave in 2 minutes!",
+      "JP": "船は2分で出る!",
+      "KR": "배는 2분 안에 떠나야 합니다!"
+    }
   },
   "The boats will leave in 1 minute!": {
     "Translation": "The boats will leave in 1 minute!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The boats will leave in 1 minute!",
+      "JP": "ボートは1分で出る!",
+      "KR": "보트는 1분 안에 떠날 것입니다!"
+    }
   },
   "The boats will leave in 30 seconds!": {
     "Translation": "The boats will leave in 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只将在30秒内离开!",
+      "TW": "船隻將在30秒內離開!",
+      "US": "The boats will leave in 30 seconds!",
+      "JP": "船は30秒で出る!",
+      "KR": "배는 30초 안에 떠날 것입니다!"
+    }
   },
   "The boats will leave in 10 seconds!": {
     "Translation": "The boats will leave in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只将在10秒内离开!",
+      "TW": "船隻將在10秒內離開!",
+      "US": "The boats will leave in 10 seconds!",
+      "JP": "ボートは10秒で出る!",
+      "KR": "배는 10초 안에 떠날 것입니다!"
+    }
   },
   "The boats have left!!!": {
     "Translation": "The boats have left!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只已经离开了!!!",
+      "TW": "船隻已經離開了!!!",
+      "US": "The boats have left!!!",
+      "JP": "ボートは出てきた!!!",
+      "KR": "배들이 떠나고 있네요!!"
+    }
   },
   "Tested by FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die and Scarface.": {
     "Translation": "Tested by FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die and Scarface.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die 和 Scarface 测试。",
+      "TW": "由FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die 和 Scarface 測試。",
+      "US": "Tested by FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die and Scarface.",
+      "JP": "FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die と Scarface によってテストされました。",
+      "KR": "FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die 및 Scarface에 의해 테스트."
+    }
   },
   "Elevator 2 is leaving in 5 seconds": {
     "Translation": "Elevator 2 is leaving in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯2将在5秒内离开",
+      "TW": "電梯2將在5秒內離開",
+      "US": "Elevator 2 is leaving in 5 seconds",
+      "JP": "エレベーター2は5秒で離れる。",
+      "KR": "엘리베이터 2는 5초 만에 떠나고 있다."
+    }
   },
   "Main elevator is leaving in 15 seconds!!": {
     "Translation": "Main elevator is leaving in 15 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首席电梯在15秒内离开!!!",
+      "TW": "首席電梯在15秒內離開!!!",
+      "US": "Main elevator is leaving in 15 seconds!!",
+      "JP": "エレベーターは15秒で出る!!!",
+      "KR": "엘리베이터는 15초 안에 떠나고 있습니다!!"
+    }
   },
   "Main elevator is leaving in 5 seconds!!": {
     "Translation": "Main elevator is leaving in 5 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主要电梯在5秒内离开!!!",
+      "TW": "主要電梯在5秒內離開!!!",
+      "US": "Main elevator is leaving in 5 seconds!!",
+      "JP": "エレベーターは5秒で出る!!!",
+      "KR": "엘리베이터는 5초 안에 떠나고 있습니다!!"
+    }
   },
   "Lasers will be de-activated in 20 seconds": {
     "Translation": "Lasers will be de-activated in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光将在20秒内被禁用",
+      "TW": "鐳射將在20秒內被禁用",
+      "US": "Lasers will be de-activated in 20 seconds",
+      "JP": "レーザーは20秒で無効になります。",
+      "KR": "레이저는 20초 안에 비활성화됩니다."
+    }
   },
   "Lasers will be de-activated in 5 seconds": {
     "Translation": "Lasers will be de-activated in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光将在5秒内被禁用",
+      "TW": "鐳射將在5秒內被禁用",
+      "US": "Lasers will be de-activated in 5 seconds",
+      "JP": "レーザーは5秒で無効になります。",
+      "KR": "레이저가 5초 안에 비활성화됩니다."
+    }
   }
 }

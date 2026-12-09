@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY MIDRAN KIDRAN": {
     "Translation": "MAP BY MIDRAN KIDRAN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：MIDRAN KIDRAN",
+      "TW": "地圖作者：MIDRAN KIDRAN",
+      "US": "Map by MIDRAN KIDRAN",
+      "JP": "マップ制作：MIDRAN KIDRAN",
+      "KR": "맵 제작: MIDRAN KIDRAN"
+    }
   },
   "SPECIAL THANKS TO MAPEADORES FOR TESTING": {
     "Translation": "SPECIAL THANKS TO MAPEADORES FOR TESTING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 Mapeadores 参与测试！",
+      "TW": "特別感謝 Mapeadores 參與測試！",
+      "US": "Special thanks to Mapeadores for testing!",
+      "JP": "テストに協力してくれた Mapeadores に感謝！",
+      "KR": "테스트에 참여해 주신 Mapeadores에게 감사드립니다!"
+    }
   },
   " DOOR BREAKS IN 10 SECONDS ": {
     "Translation": " DOOR BREAKS IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内打开门",
+      "TW": "10秒內開啟門",
+      "US": "DOOR BREAKS IN 10 SECONDS",
+      "JP": "10秒でドアブレイク",
+      "KR": "10초 안에 문을 두드리겠습니다."
+    }
   },
   " DOOR BREAKS IN 20 SECONDS ": {
     "Translation": " DOOR BREAKS IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门",
+      "TW": "20秒內開啟門",
+      "US": "DOOR BREAKS IN 20 SECONDS",
+      "JP": "20秒でドアブレイク",
+      "KR": "20초 안에 문을 두드리겠습니다."
+    }
   },
   " GATE BREAKS IN 30 SECONDS ": {
     "Translation": " GATE BREAKS IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内打破门",
+      "TW": "30秒內打破門",
+      "US": "GATE BREAKS IN 30 SECONDS",
+      "JP": "30秒でゲートブレイク",
+      "KR": "30초 만에 문이 붕괴되었습니다."
+    }
   },
   "!!! ZOMBIES TELEPORT IN 5 SECONDS !!!": {
     "Translation": "!!! ZOMBIES TELEPORT IN 5 SECONDS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   " SEWER COVER BREAKS IN 15 SECONDS ": {
     "Translation": " SEWER COVER BREAKS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "SEWER COVER BREAKS IN 15 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   "!!! ZOMBIES TELEPORT IN 10 SECONDS !!!": {
     "Translation": "!!! ZOMBIES TELEPORT IN 10 SECONDS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " GATE OPENS IN 20 SECONDS ": {
     "Translation": " GATE OPENS IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 20 秒后打开！",
+      "TW": "大門將在 20 秒後開啟！",
+      "US": "Gate opens in 20 seconds!",
+      "JP": "20秒後にゲートが開く！",
+      "KR": "20초 후 정문이 열립니다!"
+    }
   },
   " CRATES BREAK IN 15 SECONDS ": {
     "Translation": " CRATES BREAK IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "克拉特斯在15秒内爆炸",
+      "TW": "克拉特斯在15秒內爆炸",
+      "US": "CRATES BREAK IN 15 SECONDS",
+      "JP": "クラテスが15秒で崩壊",
+      "KR": "크라테스가 15초 만에 붕괴"
+    }
   },
   " FINAL DOOR OPENS IN 20 SECONDS ": {
     "Translation": " FINAL DOOR OPENS IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内开门",
+      "TW": "20秒內開門",
+      "US": "FINAL DOOR OPENS IN 20 SECONDS",
+      "JP": "最終ドアは20秒で開きます。",
+      "KR": "20초 만에 최종 문이 열립니다."
+    }
   },
   " FINAL DOOR CLOSES IN 15 SECONDS ": {
     "Translation": " FINAL DOOR CLOSES IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一门在15秒内关闭",
+      "TW": "最後一門在15秒內關閉",
+      "US": "FINAL DOOR CLOSES IN 15 SECONDS",
+      "JP": "最終ドアは15秒で閉鎖。",
+      "KR": "15초 만에 마지막 문을 닫습니다."
+    }
   }
 }

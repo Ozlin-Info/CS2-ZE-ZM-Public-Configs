@@ -1,239 +1,600 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " STARTING GAME.. GOOD LUCK & HAVE FUN ": {
     "Translation": " STARTING GAME.. GOOD LUCK & HAVE FUN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游戏开幕式:好运和有乐趣",
+      "TW": "遊戲開幕式:好運和有樂趣",
+      "US": "STARTING GAME.. GOOD LUCK & HAVE FUN",
+      "JP": "スタートゲーム:おめでとう、お楽しみください。",
+      "KR": "게임 시작 : 좋은 행운과 즐거움"
+    }
   },
   " READ THE CONSOLE COMMANDS ": {
     "Translation": " READ THE CONSOLE COMMANDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阅读控制台命令",
+      "TW": "閱讀控制檯命令",
+      "US": "READ THE CONSOLE COMMANDS",
+      "JP": "コンソールのコマンドを読む",
+      "KR": "Console 명령을 읽으십시오."
+    }
   },
   " Welcome to ze_voodoo_islands ": {
     "Translation": " Welcome to ze_voodoo_islands ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到 ze_voodoo_islands",
+      "TW": "歡迎來到 ze_voodoo_islands",
+      "US": "Welcome to ze_voodoo_islands",
+      "JP": "ze_voodoo_islands へようこそ",
+      "KR": "에 오신 것을 환영합니다 ze_voodoo_islands"
+    }
   },
   " The voodoo master has challenged you to survive on 3 different islands ": {
     "Translation": " The voodoo master has challenged you to survive on 3 different islands ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "沃多大师挑战了你在3个不同的岛屿上生存",
+      "TW": "沃多大師挑戰了你在3個不同的島嶼上生存",
+      "US": "The voodoo master has challenged you to survive on 3 different islands",
+      "JP": "ヴォドゥーマスターは、3つの異なる島で生き残ることを挑戦しました。",
+      "KR": "VODOO 마스터는 3 개의 다른 섬에서 생존하도록 도전했습니다."
+    }
   },
   " If you succeed you will enter heaven ": {
     "Translation": " If you succeed you will enter heaven ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你成功,你会进入天堂。",
+      "TW": "如果你成功,你會進入天堂。",
+      "US": "If you succeed you will enter heaven",
+      "JP": "成功したら天国に入る。",
+      "KR": "만약 당신이 성공한다면 당신은 하늘에 들어갈 것입니다."
+    }
   },
   " In 10 seconds you will be teleported to the first island ": {
     "Translation": " In 10 seconds you will be teleported to the first island ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "In 10 seconds you will be teleported to the first island",
+      "JP": "10秒以内に、最初の島にテレポートされます。",
+      "KR": "10초 안에 당신은 첫 섬으로 텔레포트됩니다."
+    }
   },
   " Good luck puny mortals... ": {
     "Translation": " Good luck puny mortals... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "幸运的死刑......",
+      "TW": "幸運的死刑......",
+      "US": "Good luck puny mortals...",
+      "JP": "幸運は死者を罰する。",
+      "KR": "행운은 사망자들을 처벌한다."
+    }
   },
   " Muahahaha... ": {
     "Translation": " Muahahaha... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "穆哈哈",
+      "TW": "穆哈哈",
+      "US": "Muahahaha...",
+      "JP": "ムハンマド...",
+      "KR": "무하하하..."
+    }
   },
   " 10 seconds till zombies are unleashed ": {
     "Translation": " 10 seconds till zombies are unleashed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到僵尸被释放",
+      "TW": "10秒,直到殭屍被釋放",
+      "US": "10 seconds till zombies are unleashed",
+      "JP": "ゾンビが解放されるまで10秒",
+      "KR": "좀비가 풀려날 때까지 10초"
+    }
   },
   " Survive there for 90 secs ": {
     "Translation": " Survive there for 90 secs ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在那里90秒",
+      "TW": "留在那裡90秒",
+      "US": "Survive there for 90 secs",
+      "JP": "90秒間生き残る",
+      "KR": "90세기 동안 살아남을 수 있다."
+    }
   },
   " Zombies have been unleashed. Defend against the zombies ": {
     "Translation": " Zombies have been unleashed. Defend against the zombies ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被释放 防守僵尸",
+      "TW": "殭屍被釋放 防守殭屍",
+      "US": "Zombies have been unleashed. Defend against the zombies",
+      "JP": "ゾンビは解放され、ゾンビに対して防衛",
+      "KR": "좀비가 풀려났습니다. 좀비에 대한 방어"
+    }
   },
   " 10 seconds till gates will open. Prepare to run ": {
     "Translation": " 10 seconds till gates will open. Prepare to run ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,门打开,准备开门。",
+      "TW": "10秒,門開啟,準備開門。",
+      "US": "10 seconds till gates will open. Prepare to run",
+      "JP": "開くまで10秒、ドアが開きます。",
+      "KR": "문이 열리기까지 10초가 걸리는데 준비가 되어 있습니다."
+    }
   },
   " The gates are open and the zombies have been trapped. GOGOGO ": {
     "Translation": " The gates are open and the zombies have been trapped. GOGOGO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的,僵尸被抓住了。",
+      "TW": "門是開放的,殭屍被抓住了。",
+      "US": "The gates are open and the zombies have been trapped. GOGOGO",
+      "JP": "ゲートが開いて、ゾンビが捕まえられました(ゴゴゴ)",
+      "KR": "문이 열리고 좀비가 잡혀있다. - GOGOGO"
+    }
   },
   " Zombies have been unleashed from the cage ": {
     "Translation": " Zombies have been unleashed from the cage ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸从笼子里被释放",
+      "TW": "殭屍從籠子裡被釋放",
+      "US": "Zombies have been unleashed from the cage",
+      "JP": "ゾンビが檻から抜け出された。",
+      "KR": "좀비들이 상자에서 벗어났다."
+    }
   },
   " Boat leaves in 10 seconds ": {
     "Translation": " Boat leaves in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在10秒内离开",
+      "TW": "船在10秒內離開",
+      "US": "Boat leaves in 10 seconds",
+      "JP": "船は10秒で出る。",
+      "KR": "배는 10초 안에 떠나고 있다."
+    }
   },
   " Well done humans. You survived the first island ": {
     "Translation": " Well done humans. You survived the first island ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:你生存了第一座岛",
+      "TW": "上一篇:你生存了第一座島",
+      "US": "Well done humans. You survived the first island",
+      "JP": "優秀な人々!あなたは最初の島を生き延びた。",
+      "KR": "훌륭한 인간, 당신은 첫 번째 섬을 살아남았다."
+    }
   },
   " 10s left till zombies are trapped. Prepare to run to the teleporter ": {
     "Translation": " 10s left till zombies are trapped. Prepare to run to the teleporter ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10s left till zombies are trapped. Prepare to run to the teleporter",
+      "JP": "ゾンビが捕まえるまで残る10年、テレポーターに向かう準備",
+      "KR": "좀비가 잡혀있을 때까지 10 년 남아있다. teleporter에 실행 준비"
+    }
   },
   " The zombies have been trapped and the teleporter to the next island have been activated. GOGOGO": {
     "Translation": " The zombies have been trapped and the teleporter to the next island have been activated. GOGOGO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被抓获,接下来的岛屿的电报被激活。",
+      "TW": "殭屍被抓獲,接下來的島嶼的電報被啟用。",
+      "US": "The zombies have been trapped and the teleporter to the next island have been activated. GOGOGO",
+      "JP": "ゾンビは捕まえられ、次の島へのテレポーターが活性化されました。",
+      "KR": "좀비가 잡혀 있고 다음 섬의 텔레포터가 활성화되었습니다."
+    }
   },
   " 12 seconds till zombies are unleashed ": {
     "Translation": " 12 seconds till zombies are unleashed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "12秒,直到僵尸被释放",
+      "TW": "12秒,直到殭屍被釋放",
+      "US": "12 seconds till zombies are unleashed",
+      "JP": "ゾンビが解放されるまで12秒",
+      "KR": "좀비가 풀려날 때까지 12초"
+    }
   },
   " You made it to the final island ": {
     "Translation": " You made it to the final island ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你把它带到最后的岛屿。",
+      "TW": "你把它帶到最後的島嶼。",
+      "US": "You made it to the final island",
+      "JP": "最後の島へ行った。",
+      "KR": "마지막 섬으로 가서 섬으로 갔다."
+    }
   },
   " Survive here for 90 secs ": {
     "Translation": " Survive here for 90 secs ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里90秒",
+      "TW": "留在這裡90秒",
+      "US": "Survive here for 90 secs",
+      "JP": "90秒で生き残る",
+      "KR": "여기서 90초 동안 살아남아라."
+    }
   },
   " The voodoo master will take you to the escape route to heaven ": {
     "Translation": " The voodoo master will take you to the escape route to heaven ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "伏道大师将带你到天堂的逃避之路",
+      "TW": "伏道大師將帶你到天堂的逃避之路",
+      "US": "The voodoo master will take you to the escape route to heaven",
+      "JP": "ヴォドゥーのマスターがあなたを天国への脱出の道に連れて行きます。",
+      "KR": "VODOO 마스터가 하늘로 도망가는 길로 당신을 데려갈 것입니다."
+    }
   },
   " Voodoo master has created a force field from preventing you from falling off island": {
     "Translation": " Voodoo master has created a force field from preventing you from falling off island",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Voodoo 主人创造了一个力量领域,阻止你从岛上掉下来",
+      "TW": "Voodoo 主人創造了一個力量領域,阻止你從島上掉下來",
+      "US": "Voodoo master has created a force field from preventing you from falling off island",
+      "JP": "Voodoo マスターは、あなたが島から落ちるのを防ぐ力のフィールドを作成しました",
+      "KR": "Voodoo 마스터는 당신이 섬에서 떨어지는 것을 막는 힘 필드를 만들었습니다."
+    }
   },
   " 10 seconds till escape route opens ": {
     "Translation": " 10 seconds till escape route opens ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒到逃避路线开通",
+      "TW": "10秒到逃避路線開通",
+      "US": "10 seconds till escape route opens",
+      "JP": "脱出路線が開くまで10秒",
+      "KR": "탈출 경로가 열리기까지 10초"
+    }
   },
   " Entrance to escape route is now open and the zombies have been trapped. GOGOGO ": {
     "Translation": " Entrance to escape route is now open and the zombies have been trapped. GOGOGO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃避路线的入口已经开放,僵尸已经被抓住了。",
+      "TW": "逃避路線的入口已經開放,殭屍已經被抓住了。",
+      "US": "Entrance to escape route is now open and the zombies have been trapped. GOGOGO",
+      "JP": "脱出への入り口は現在開かれ、ゾンビは捕まえられています。",
+      "KR": "탈출 경로의 입구는 이제 열려 있고 좀비가 잡혀있다. - GOGOGO"
+    }
   },
   " Floating boxes will activate in 15 seconds ": {
     "Translation": " Floating boxes will activate in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "浮动盒子将在15秒内启动",
+      "TW": "浮動盒子將在15秒內啟動",
+      "US": "Floating boxes will activate in 15 seconds",
+      "JP": "フラワーボックスが15秒で起動します。",
+      "KR": "흐르는 상자는 15 초 안에 활성화됩니다."
+    }
   },
   " Floating boxes are activated. GOGOGO ": {
     "Translation": " Floating boxes are activated. GOGOGO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "浮动盒子被激活. GOGOGO",
+      "TW": "浮動盒子被啟用. GOGOGO",
+      "US": "Floating boxes are activated. GOGOGO",
+      "JP": "フライトボックスがアクティベートです. GOGOGO",
+      "KR": "흐르는 상자가 활성화됩니다.GOGOGO"
+    }
   },
   " Teleporter activates in 30 seconds ": {
     "Translation": " Teleporter activates in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电信在30秒内启动",
+      "TW": "電信在30秒內啟動",
+      "US": "Teleporter activates in 30 seconds",
+      "JP": "テレビは30秒で起動します。",
+      "KR": "텔레포터는 30초 만에 활성화됩니다."
+    }
   },
   " God hates zombies. Only humans allowed in heaven ": {
     "Translation": " God hates zombies. Only humans allowed in heaven ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上帝讨厌僵尸,只有人类在天堂被允许",
+      "TW": "上帝討厭殭屍,只有人類在天堂被允許",
+      "US": "God hates zombies. Only humans allowed in heaven",
+      "JP": "神はゾンビを憎んでいますが、天国では人間だけが許されるのです。",
+      "KR": "하나님은 좀비를 싫어하십니다.하늘에서 인간만 허용"
+    }
   },
   " Zombies will go in hell ": {
     "Translation": " Zombies will go in hell ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将进入地狱",
+      "TW": "殭屍將進入地獄",
+      "US": "Zombies will go in hell",
+      "JP": "ゾンビは地獄へ",
+      "KR": "좀비가 지옥에 가고 있다."
+    }
   },
   " Teleporter activates in 15 seconds ": {
     "Translation": " Teleporter activates in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电信在15秒内启动",
+      "TW": "電信在15秒內啟動",
+      "US": "Teleporter activates in 15 seconds",
+      "JP": "テレビは15秒で起動します。",
+      "KR": "텔레포터는 15초 만에 활성화됩니다."
+    }
   },
   " Teleporter activates in 5 seconds ": {
     "Translation": " Teleporter activates in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电信在5秒内启动",
+      "TW": "電信在5秒內啟動",
+      "US": "Teleporter activates in 5 seconds",
+      "JP": "テレビは5秒で起動します。",
+      "KR": "텔레포터는 5초 만에 활성화됩니다."
+    }
   },
   " Well you made it to heaven. Beatiful isnt it? ": {
     "Translation": " Well you made it to heaven. Beatiful isnt it? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你把它带到天上,好吗?",
+      "TW": "你把它帶到天上,好嗎?",
+      "US": "Well you made it to heaven. Beatiful isnt it?",
+      "JP": "天国へ行ったよ、それでいいのか?",
+      "KR": "하늘로 가서 하늘로 가서 하늘로 가서 하늘로 가서 하늘로 가서 하늘로 가서"
+    }
   },
   " Take a look around and explore. Enjoy your stay ": {
     "Translation": " Take a look around and explore. Enjoy your stay ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看看周围,探索,享受您的住宿",
+      "TW": "看看周圍,探索,享受您的住宿",
+      "US": "Take a look around and explore. Enjoy your stay",
+      "JP": "周りを見て、探し出して、ご滞在をお楽しみください",
+      "KR": "주위를 둘러보고 탐험하십시오.당신의 숙박을 즐기십시오."
+    }
   },
   " Yeah yeah it was the original map. I'm gonna change the islands ! ": {
     "Translation": " Yeah yeah it was the original map. I'm gonna change the islands ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的。",
+      "TW": "是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的。",
+      "US": "Yeah yeah it was the original map. I'm gonna change the islands !",
+      "JP": "オリジナルの地図だったので、島を変えよう!",
+      "KR": "예, 예, 그것은 원래의 지도였습니다.나는 섬을 바꿀 것입니다!"
+    }
   },
   " Muahahahahahah ": {
     "Translation": " Muahahahahahah ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "穆哈哈哈哈哈",
+      "TW": "穆哈哈哈哈哈",
+      "US": "Muahahahahahah",
+      "JP": "ムハンマド",
+      "KR": "무하하하하하"
+    }
   },
   " HEY WAIT WHAT IS THIS ?! ": {
     "Translation": " HEY WAIT WHAT IS THIS ?! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待什么是这个?!",
+      "TW": "等待什麼是這個?!",
+      "US": "HEY WAIT WHAT IS THIS ?!",
+      "JP": "待って何だ!?",
+      "KR": "이게 무슨 일이냐고 기다리고 있나?!"
+    }
   },
   " OH SHIT !! ": {
     "Translation": " OH SHIT !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "TW": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "US": "OH SHIT !!",
+      "JP": "",
+      "KR": "오 히트 히트!!"
+    }
   },
   " Level 2  The islands start changing ": {
     "Translation": " Level 2  The islands start changing ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Level 2  The islands start changing",
+      "JP": "レベル2 島々が変わり始める",
+      "KR": "레벨 2 섬은 변화하기 시작합니다."
+    }
   },
   " Zombies have been unleashed ": {
     "Translation": " Zombies have been unleashed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被释放",
+      "TW": "殭屍被釋放",
+      "US": "Zombies have been unleashed",
+      "JP": "ゾンビが解放された。",
+      "KR": "좀비가 쫓겨났다."
+    }
   },
   " Defend against the zombies ": {
     "Translation": " Defend against the zombies ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守僵尸",
+      "TW": "防守殭屍",
+      "US": "Defend against the zombies",
+      "JP": "ゾンビに対する防衛",
+      "KR": "좀비에 대한 방어"
+    }
   },
   " GO GO GO !! ": {
     "Translation": " GO GO GO !! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去吧,去吧!!!",
+      "TW": "去吧,去吧!!!",
+      "US": "GO GO GO !!",
+      "JP": "行って行って!!",
+      "KR": "가 가 가 가 가 가!!"
+    }
   },
   " The gates are open and the zombies have been trapped ": {
     "Translation": " The gates are open and the zombies have been trapped ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放,僵尸被抓住了。",
+      "TW": "門開放,殭屍被抓住了。",
+      "US": "The gates are open and the zombies have been trapped",
+      "JP": "ドアが開いてゾンビが捕まった。",
+      "KR": "문이 열리고 좀비가 잡혀있다."
+    }
   },
   " 8 seconds till zombies are unleashed ": {
     "Translation": " 8 seconds till zombies are unleashed ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "8秒钟,直到僵尸被释放",
+      "TW": "8秒鐘,直到殭屍被釋放",
+      "US": "8 seconds till zombies are unleashed",
+      "JP": "ゾンビが解放されるまで8秒",
+      "KR": "좀비가 풀릴 때까지 8초"
+    }
   },
   " Boat leaves in 9 seconds ": {
     "Translation": " Boat leaves in 9 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在9秒内离开",
+      "TW": "船在9秒內離開",
+      "US": "Boat leaves in 9 seconds",
+      "JP": "船は9秒で出る。",
+      "KR": "9초 안에 배를 떠나다."
+    }
   }
 }

@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY live action cow ": {
     "Translation": " MAP BY live action cow ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：live action cow",
+      "TW": "地圖作者：live action cow",
+      "US": "Map by live action cow",
+      "JP": "マップ制作：live action cow",
+      "KR": "맵 제작: live action cow"
+    }
   },
   " WARM UP ": {
     "Translation": " WARM UP ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖上",
+      "TW": "溫暖上",
+      "US": "WARM UP",
+      "JP": "温かい上",
+      "KR": "뜨거운 위"
+    }
   },
   " WARM UP ENDING IN 5 SECONDS ": {
     "Translation": " WARM UP ENDING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖在5秒内结束",
+      "TW": "溫暖在5秒內結束",
+      "US": "WARM UP ENDING IN 5 SECONDS",
+      "JP": "温暖化が5秒で終わる",
+      "KR": "5초 만에 뜨거움이 끝나고"
+    }
   },
   " IN TO THE FIRE ": {
     "Translation": " IN TO THE FIRE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到火中",
+      "TW": "到火中",
+      "US": "IN TO THE FIRE",
+      "JP": "火の中へ",
+      "KR": "불에 들어가기"
+    }
   },
   " 15 ": {
     "Translation": " 15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   }
 }

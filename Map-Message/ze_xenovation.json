@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "== Map By Rakka ==": {
     "Translation": "== Map By Rakka ==",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Rakka",
+      "TW": "地圖作者：Rakka",
+      "US": "Map by Rakka",
+      "JP": "マップ制作：Rakka",
+      "KR": "맵 제작: Rakka"
+    }
   },
   "== Port By SIRloin ==": {
     "Translation": "== Port By SIRloin ==",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：SIRloin",
+      "TW": "移植者：SIRloin",
+      "US": "Port by SIRloin",
+      "JP": "移植：SIRloin",
+      "KR": "포팅: SIRloin"
+    }
   },
   "== Original Material By Antosha ==": {
     "Translation": "== Original Material By Antosha ==",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "== 原始材料 由 Antosha ==",
+      "TW": "== 原始材料 由 Antosha ==",
+      "US": "== Original Material By Antosha ==",
+      "JP": "オリジナルタイトル: オリジナルタイトル: Antosha",
+      "KR": "== 원본 재료 에 의해 Antosha =="
+    }
   },
   "== SPECIAL THANKS : Hweyeon , Tsukasa , Koen ==": {
     "Translation": "== SPECIAL THANKS : Hweyeon , Tsukasa , Koen ==",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Hweyeon , Tsukasa , Koen",
+      "TW": "此分類上一篇: Hweyeon , Tsukasa , Koen",
+      "US": "== SPECIAL THANKS : Hweyeon , Tsukasa , Koen ==",
+      "JP": "特別のおかげ : ハウイオン , チュカサ , コエン ==",
+      "KR": "덕분에 덕분에 덕분에 Hweyeon, Tsukasa, Koen"
+    }
   },
   "== THANKS SERVERS : Zeddy Servers ==": {
     "Translation": "== THANKS SERVERS : Zeddy Servers ==",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢服务员:Zeddy服务员",
+      "TW": "謝謝服務員:Zeddy服務員",
+      "US": "== THANKS SERVERS : Zeddy Servers ==",
+      "JP": "おかげさまでサーバー:Zeddy Server",
+      "KR": "덕분에 서버 : Zeddy 서버 ="
+    }
   },
   " HOLD 25 SECONDS ": {
     "Translation": " HOLD 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "HOLD 25 SECONDS",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   " FALL BACK ": {
     "Translation": " FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   }
 }

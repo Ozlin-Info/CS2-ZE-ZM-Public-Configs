@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " STAGE 1 : VILLAGE MODE ": {
     "Translation": " STAGE 1 : VILLAGE MODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1 : VILLAGE MODE",
+      "JP": "ステージ1 : ファッション ファッション",
+      "KR": "단계 1 : 마을 패션"
+    }
   },
   " SUNNY LEVEL ": {
     "Translation": " SUNNY LEVEL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太阳水平",
+      "TW": "太陽水平",
+      "US": "SUNNY LEVEL",
+      "JP": "太陽レベル",
+      "KR": "태양 수준"
+    }
   },
   " Map made by Moray ": {
     "Translation": " Map made by Moray ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Moray",
+      "TW": "地圖作者：Moray",
+      "US": "Map by Moray",
+      "JP": "マップ制作：Moray",
+      "KR": "맵 제작: Moray"
+    }
   },
   " PLAYER HAS PICKED UP ZOMBIE HEAL ": {
     "Translation": " PLAYER HAS PICKED UP ZOMBIE HEAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有玩家捡起了僵尸治疗道具！",
+      "TW": "有玩家撿起了殭屍治療道具！",
+      "US": "A player picked up Zombie Heal!",
+      "JP": "プレイヤーがゾンビ回復アイテムを拾った！",
+      "KR": "플레이어가 좀비 회복 아이템을 주웠습니다!"
+    }
   }
 }

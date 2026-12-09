@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY P'A'SS ": {
     "Translation": " MAP BY P'A'SS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：P'A'SS",
+      "TW": "地圖作者：P'A'SS",
+      "US": "Map by P'A'SS",
+      "JP": "マップ制作：P'A'SS",
+      "KR": "맵 제작: P'A'SS"
+    }
   },
   " Hold until the City Doors Open! ": {
     "Translation": " Hold until the City Doors Open! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直到城门开放!",
+      "TW": "直到城門開放!",
+      "US": "Hold until the City Doors Open!",
+      "JP": "市の扉が開くまで続けてください!",
+      "KR": "도시 문이 열리기 전까지 계속!"
+    }
   },
   " Cover the windows until we find a way out of here ": {
     "Translation": " Cover the windows until we find a way out of here ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关上窗户,直到我们找到出路。",
+      "TW": "關上窗戶,直到我們找到出路。",
+      "US": "Cover the windows until we find a way out of here",
+      "JP": "窓を覆うまで、ここから抜け出す方法を見つける。",
+      "KR": "창문을 덮고 여기서 밖으로 나갈 길을 찾을 때까지"
+    }
   },
   " Kitchen and living room windows are broken! ": {
     "Translation": " Kitchen and living room windows are broken! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "厨房和客厅的窗户被打破了!",
+      "TW": "廚房和客廳的窗戶被打破了!",
+      "US": "Kitchen and living room windows are broken!",
+      "JP": "キッチンとリビングルームの窓が壊れてしまいました!",
+      "KR": "부엌과 거실 창문이 깨진다!"
+    }
   },
   " RESIST ": {
     "Translation": " RESIST ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗",
+      "TW": "抵抗",
+      "US": "RESIST",
+      "JP": "抵抗",
+      "KR": "저항"
+    }
   },
   " GET DOWN IN THE BASEMENT NOW ": {
     "Translation": " GET DOWN IN THE BASEMENT NOW ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在就下楼了。",
+      "TW": "現在就下樓了。",
+      "US": "GET DOWN IN THE BASEMENT NOW",
+      "JP": "ベースに降りて行く。",
+      "KR": "이제 바닥에 내려가서"
+    }
   }
 }

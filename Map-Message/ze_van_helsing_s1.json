@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "WELCOME": {
     "Translation": "WELCOME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎",
+      "TW": "歡迎",
+      "US": "WELCOME",
+      "JP": "こんにちは",
+      "KR": "환영"
+    }
   },
   "# VAN HELSING #": {
     "Translation": "# VAN HELSING #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "饰 Van Helsing",
+      "TW": "飾 Van Helsing",
+      "US": "# VAN HELSING #",
+      "JP": "ヴァン・ヘルシング",
+      "KR": "# 밴 헬싱 #"
+    }
   },
   " STAGE : 1 ": {
     "Translation": " STAGE : 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段: 1",
+      "TW": "階段: 1",
+      "US": "STAGE : 1",
+      "JP": "ステージ: 1",
+      "KR": "단계 : 1"
+    }
   },
   "Zombie TP 7 SEC!": {
     "Translation": "Zombie TP 7 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 7 秒后传送！",
+      "TW": "殭屍將在 7 秒後傳送！",
+      "US": "Zombies teleport in 7 seconds!",
+      "JP": "7秒後にゾンビが転送される！",
+      "KR": "7초 후 좀비가 순간이동합니다!"
+    }
   },
   "Find your way out.": {
     "Translation": "Find your way out.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找出你的路",
+      "TW": "找出你的路",
+      "US": "Find your way out.",
+      "JP": "あなたの道を見つけて。",
+      "KR": "당신의 길을 찾아라."
+    }
   },
   "Stay away from dark tunnels.": {
     "Translation": "Stay away from dark tunnels.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "远离黑暗隧道。",
+      "TW": "遠離黑暗隧道。",
+      "US": "Stay away from dark tunnels.",
+      "JP": "暗いトンネルから遠ざかる。",
+      "KR": "어두운 터널에서 멀리 떨어져 있습니다."
+    }
   },
   "Zombie TP 5 SEC!": {
     "Translation": "Zombie TP 5 SEC!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "The manhole cover will open in 25 seconds.": {
     "Translation": "The manhole cover will open in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毛巾覆盖器将在25秒内打开。",
+      "TW": "毛巾覆蓋器將在25秒內開啟。",
+      "US": "The manhole cover will open in 25 seconds.",
+      "JP": "マニュアルカバーは25秒で開きます。",
+      "KR": "벽돌 덮개는 25 초 안에 열립니다."
+    }
   },
   "10 seconds to go.": {
     "Translation": "10 seconds to go.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走10秒。",
+      "TW": "走10秒。",
+      "US": "10 seconds to go.",
+      "JP": "10秒で行きます。",
+      "KR": "10초가 지나가야 합니다."
+    }
   },
   "OPENING. RUN RUN": {
     "Translation": "OPENING. RUN RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开口 开口 开口",
+      "TW": "開口 開口 開口",
+      "US": "OPENING. RUN RUN",
+      "JP": "オープン・ルーン",
+      "KR": "원제 : Run Run"
+    }
   },
   "Zombie TP 10 sec!": {
     "Translation": "Zombie TP 10 sec!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "The hospital door will open in 30 seconds.": {
     "Translation": "The hospital door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "医院门将在30秒内打开。",
+      "TW": "醫院門將在30秒內開啟。",
+      "US": "The hospital door will open in 30 seconds.",
+      "JP": "病院のドアは30秒で開きます。",
+      "KR": "병원 문은 30초 안에 열립니다."
+    }
   },
   "Last 10 sec!": {
     "Translation": "Last 10 sec!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后10秒!",
+      "TW": "最後10秒!",
+      "US": "Last 10 sec!",
+      "JP": "最後の10秒!",
+      "KR": "지난 10초!"
+    }
   },
   "Door Opening RUN !": {
     "Translation": "Door Opening RUN !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门开门!",
+      "TW": "開門開門!",
+      "US": "Door Opening RUN !",
+      "JP": "ドアを開け!",
+      "KR": "문을 열어 주세요!"
+    }
   }
 }

@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Hold 30 seconds": {
     "Translation": "Hold 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "5 seconds": {
     "Translation": "5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "Zombie shortcut #1 opened": {
     "Translation": "Zombie shortcut #1 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie shortcut #1 opened",
+      "JP": "",
+      "KR": ""
+    }
   },
   "A way will open in 20 seconds": {
     "Translation": "A way will open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路在20秒内打开",
+      "TW": "路在20秒內開啟",
+      "US": "A way will open in 20 seconds",
+      "JP": "20秒で開かれる道",
+      "KR": "20초 안에 도로가 열리다."
+    }
   },
   "Zombie shortcut #2 opened": {
     "Translation": "Zombie shortcut #2 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie shortcut #2 opened",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Hold for 30 seconds": {
     "Translation": "Hold for 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "5 more seconds": {
     "Translation": "5 more seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 5 秒！",
+      "TW": "再等 5 秒！",
+      "US": "5 more seconds!",
+      "JP": "あと5秒！",
+      "KR": "5초만 더!"
+    }
   },
   "Zombie shortcut #3 opened": {
     "Translation": "Zombie shortcut #3 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie shortcut #3 opened",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Hold for 40 seconds": {
     "Translation": "Hold for 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "Hold for 40 seconds",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   "Zombie shortcut #4 opened": {
     "Translation": "Zombie shortcut #4 opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie shortcut #4 opened",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Last 50 seconds": {
     "Translation": "Last 50 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后50秒",
+      "TW": "最後50秒",
+      "US": "Last 50 seconds",
+      "JP": "最後の50秒",
+      "KR": "지난 50초"
+    }
   },
   "Final zombie shortcut opened": {
     "Translation": "Final zombie shortcut opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Final zombie shortcut opened",
+      "JP": "最後のゾンビショートカットがオープン",
+      "KR": "최종 좀비 짧은 열기"
+    }
   },
   "Thanks for playing": {
     "Translation": "Thanks for playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你玩",
+      "TW": "謝謝你玩",
+      "US": "Thanks for playing",
+      "JP": "遊んでくれてありがとう",
+      "KR": "게임을 해주셔서 감사합니다."
+    }
   },
   "Map by easter": {
     "Translation": "Map by easter",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：easter",
+      "TW": "地圖作者：easter",
+      "US": "Map by easter",
+      "JP": "マップ制作：easter",
+      "KR": "맵 제작: easter"
+    }
   },
   "Assets from townescaper": {
     "Translation": "Assets from townescaper",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "市长的财产",
+      "TW": "市長的財產",
+      "US": "Assets from townescaper",
+      "JP": "市役所の資産",
+      "KR": "도시의 자산에 대하여"
+    }
   },
   "Some zombies survived the nuke!": {
     "Translation": "Some zombies survived the nuke!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Some zombies survived the nuke!",
+      "JP": "ゾンビがノックを生き延びた!",
+      "KR": "좀비가 노크를 살아남았다!"
+    }
   },
   "Go hunt them down!": {
     "Translation": "Go hunt them down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去追他们吧!",
+      "TW": "去追他們吧!",
+      "US": "Go hunt them down!",
+      "JP": "追いかける!",
+      "KR": "그들을 쫓아내라!"
+    }
   },
   "Water is now deadly!": {
     "Translation": "Water is now deadly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水现在是致命的!",
+      "TW": "水現在是致命的!",
+      "US": "Water is now deadly!",
+      "JP": "水は今は致命的です!",
+      "KR": "물은 이제 치명적입니다!"
+    }
   }
 }

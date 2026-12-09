@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_temple_of_phantom_v2 ": {
     "Translation": " ze_temple_of_phantom_v2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_temple_of_phantom_v2",
+      "TW": "ze_temple_of_phantom_v2",
+      "US": "ze_temple_of_phantom_v2",
+      "JP": "ze_temple_of_phantom_v2",
+      "KR": "ze_temple_of_phantom_v2"
+    }
   },
   " Phase 1 ": {
     "Translation": " Phase 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Phase 1",
+      "JP": "段階1",
+      "KR": "단계 1"
+    }
   },
   "Light Summoning Magic has been picked up": {
     "Translation": "Light Summoning Magic has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光 Summoning Magic 已被收集",
+      "TW": "光 Summoning Magic 已被收集",
+      "US": "Light Summoning Magic has been picked up",
+      "JP": "ライト・サムニング・マジックが取り上げられました。",
+      "KR": "Light Summoning Magic는 이미 촬영되었습니다."
+    }
   },
   "Secret Chaos has been picked up": {
     "Translation": "Secret Chaos has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "秘密混乱被抓获",
+      "TW": "秘密混亂被抓獲",
+      "US": "Secret Chaos has been picked up",
+      "JP": "秘密の混乱が解消された。",
+      "KR": "비밀의 혼란이 펼쳐졌다."
+    }
   },
   "Release chaotic magic to blind enemies": {
     "Translation": "Release chaotic magic to blind enemies",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "释放混沌的魔法给盲敌",
+      "TW": "釋放混沌的魔法給盲敵",
+      "US": "Release chaotic magic to blind enemies",
+      "JP": "盲目の敵に混沌とした魔法を放出する",
+      "KR": "미친 적들에게 혼란스러운 마법을 풀어주십시오."
+    }
   },
   "Right click can destroy all human artifact effects instantly": {
     "Translation": "Right click can destroy all human artifact effects instantly",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正确点击可以立即摧毁所有人类艺术效应",
+      "TW": "正確點選可以立即摧毀所有人類藝術效應",
+      "US": "Right click can destroy all human artifact effects instantly",
+      "JP": "右クリックは、人間のすべての芸術効果をすぐに破壊することができます。",
+      "KR": "오른쪽 클릭은 즉시 인간의 모든 예술 효과를 파괴 할 수 있습니다."
+    }
   },
   "Void Mystery has been picked up": {
     "Translation": "Void Mystery has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空虚的神秘被抓获",
+      "TW": "空虛的神秘被抓獲",
+      "US": "Void Mystery has been picked up",
+      "JP": "空っぽの謎が解き放つ。",
+      "KR": "비밀의 비밀이 꺼져 나왔다."
+    }
   },
   "Release the Son of Death from the Void and rush towards the target": {
     "Translation": "Release the Son of Death from the Void and rush towards the target",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把死之子从空中解放出来,匆匆走向目标。",
+      "TW": "把死之子從空中解放出來,匆匆走向目標。",
+      "US": "Release the Son of Death from the Void and rush towards the target",
+      "JP": "死の息子を空から解放し、目標に向かって急いでください。",
+      "KR": "죽음의 아들을 헛소리에서 풀어주고 목표를 향해 서둘러"
+    }
   },
   "Right click to form a Void Shield to resist human attacks": {
     "Translation": "Right click to form a Void Shield to resist human attacks",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右键创建一个空盾,以抵抗人类攻击",
+      "TW": "右鍵建立一個空盾,以抵抗人類攻擊",
+      "US": "Right click to form a Void Shield to resist human attacks",
+      "JP": "人間の攻撃に抵抗するための空の盾を形成するための右クリック",
+      "KR": "오른쪽 클릭으로 인간 공격에 저항하기 위해 빈 방패를 형성합니다."
+    }
   },
   "Secret of Ice has been picked up": {
     "Translation": "Secret of Ice has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冰的秘密已被揭露",
+      "TW": "冰的秘密已被揭露",
+      "US": "Secret of Ice has been picked up",
+      "JP": "アイスの秘密が解き明かされました。",
+      "KR": "얼음의 비밀이 밝혀졌다."
+    }
   },
   "Freeze enemies around 5 seconds after release": {
     "Translation": "Freeze enemies around 5 seconds after release",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "释放后5秒左右冷冻敌人",
+      "TW": "釋放後5秒左右冷凍敵人",
+      "US": "Freeze enemies around 5 seconds after release",
+      "JP": "解放後5秒以内に敵を凍結",
+      "KR": "냉동 후 5초 후에 적을 냉동"
+    }
   },
   "Right click to release a small snowstorm to slow down surrounding enemies": {
     "Translation": "Right click to release a small snowstorm to slow down surrounding enemies",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右键释放一个小雪暴缓慢周围的敌人",
+      "TW": "右鍵釋放一個小雪暴緩慢周圍的敵人",
+      "US": "Right click to release a small snowstorm to slow down surrounding enemies",
+      "JP": "右クリックして、周囲の敵を遅らせるために小さな雪の嵐を解放します。",
+      "KR": "오른쪽 클릭으로 작은 스노우 폭풍을 풀어 주변의 적들을 느리게합니다."
+    }
   }
 }

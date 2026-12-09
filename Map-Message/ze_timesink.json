@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " PROLOGUE ": {
     "Translation": " PROLOGUE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "宣言",
+      "TW": "宣言",
+      "US": "PROLOGUE",
+      "JP": "プロジェクト",
+      "KR": "찬송"
+    }
   },
   " 50 SECONDS LEFT ": {
     "Translation": " 50 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 50 秒！",
+      "TW": "還剩 50 秒！",
+      "US": "50 seconds left!",
+      "JP": "残り50秒！",
+      "KR": "50초 남았습니다!"
+    }
   },
   " 20 SECONDS LEFT ": {
     "Translation": " 20 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " 10 SECONDS LEFT ": {
     "Translation": " 10 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " MIDDLE PLATFORM MOVING IN 30 SECONDS ": {
     "Translation": " MIDDLE PLATFORM MOVING IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "平面平台在30秒内移动",
+      "TW": "平面平臺在30秒內移動",
+      "US": "MIDDLE PLATFORM MOVING IN 30 SECONDS",
+      "JP": "ミッドルプラットフォームが30秒で動く",
+      "KR": "미드 플랫폼이 30초 만에 움직인다."
+    }
   },
   " ZOMBIES TELEPORT AROUND THE AREA IN 10 SECONDS ": {
     "Translation": " ZOMBIES TELEPORT AROUND THE AREA IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES TELEPORT AROUND THE AREA IN 10 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   " STAY IN THE VERY MIDDLE ": {
     "Translation": " STAY IN THE VERY MIDDLE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在大中间",
+      "TW": "留在大中間",
+      "US": "STAY IN THE VERY MIDDLE",
+      "JP": "真ん中に留まる",
+      "KR": "중간에 서있어"
+    }
   }
 }

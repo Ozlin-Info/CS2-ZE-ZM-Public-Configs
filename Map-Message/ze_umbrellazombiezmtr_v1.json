@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Created By : Platin": {
     "Translation": "Map Created By : Platin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Platin",
+      "TW": "地圖作者：Platin",
+      "US": "Map by Platin",
+      "JP": "マップ制作：Platin",
+      "KR": "맵 제작: Platin"
+    }
   },
   "Test Servers : Mapeadores  GFL  ZMTR": {
     "Translation": "Test Servers : Mapeadores  GFL  ZMTR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器:Mapeadores GFL ZMTR",
+      "TW": "測試伺服器:Mapeadores GFL ZMTR",
+      "US": "Test Servers : Mapeadores  GFL  ZMTR",
+      "JP": "テストサーバー : Mapeadores GFL ZMTR",
+      "KR": "테스트 서버 : Mapeadores GFL ZMTR"
+    }
   },
   "Press the button in the security room": {
     "Translation": "Press the button in the security room",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在安全室中按下按钮",
+      "TW": "在安全室中按下按鈕",
+      "US": "Press the button in the security room",
+      "JP": "セキュリティルームのボタンを押す",
+      "KR": "보안실에서 버튼을 누르십시오."
+    }
   },
   "Test Servers : Mapeadores | GFL | ZMTR": {
     "Translation": "Test Servers : Mapeadores | GFL | ZMTR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器 : Mapeadores♰ GFL♰ ZMTR",
+      "TW": "測試伺服器 : Mapeadores♰ GFL♰ ZMTR",
+      "US": "Test Servers : Mapeadores | GFL | ZMTR",
+      "JP": "テストサーバー : マッペーダーズ  ⁇  GFL  ⁇  ZMTR",
+      "KR": "테스트 서버 : Mapeadores♰ GFL♰ ZMTR"
+    }
   }
 }

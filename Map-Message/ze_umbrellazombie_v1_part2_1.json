@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Creator : Platin": {
     "Translation": "Map Creator : Platin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Platin",
+      "TW": "地圖作者：Platin",
+      "US": "Map by Platin",
+      "JP": "マップ制作：Platin",
+      "KR": "맵 제작: Platin"
+    }
   },
   "Test Server : Mapeadores  GFL": {
     "Translation": "Test Server : Mapeadores  GFL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器:Mapeadores GFL",
+      "TW": "測試伺服器:Mapeadores GFL",
+      "US": "Test Server : Mapeadores  GFL",
+      "JP": "テストサーバー:Mapeadores GFL",
+      "KR": "테스트 서버 : Mapeadores GFL"
+    }
   },
   "RUN !!!": {
     "Translation": "RUN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN !!!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   " The door will open in 30 seconds ": {
     "Translation": " The door will open in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " ZOMBIE TELEPORT 10 SECONDS ": {
     "Translation": " ZOMBIE TELEPORT 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " THE DOOR OPENING ": {
     "Translation": " THE DOOR OPENING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开门",
+      "TW": "門開門",
+      "US": "THE DOOR OPENING",
+      "JP": "ドアオープン",
+      "KR": "문 열기"
+    }
   },
   "Test Server : Mapeadores | GFL": {
     "Translation": "Test Server : Mapeadores | GFL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器:Mapeadores 和 GFL",
+      "TW": "測試伺服器:Mapeadores 和 GFL",
+      "US": "Test Server : Mapeadores | GFL",
+      "JP": "テストサーバー : Mapeadores ワイン GFL",
+      "KR": ""
+    }
   }
 }

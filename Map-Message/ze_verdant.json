@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map Modified! ": {
     "Translation": " Map Modified! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图修改了!",
+      "TW": "地圖修改了!",
+      "US": "Map Modified!",
+      "JP": "地図変更!",
+      "KR": "지도가 변경되었습니다!"
+    }
   },
   "| ROCKS WILL BREAK IN 20 SEC |": {
     "Translation": "| ROCKS WILL BREAK IN 20 SEC |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "雷克斯将在20秒内爆发",
+      "TW": "雷克斯將在20秒內爆發",
+      "US": "| ROCKS WILL BREAK IN 20 SEC |",
+      "JP": "ロックズは20セクションで崩壊する",
+      "KR": "20세기 안에 녹아갈 수 있는 로크스"
+    }
   },
   "| FIRST DOOR WILL OPEN IN 15 SEC |": {
     "Translation": "| FIRST DOOR WILL OPEN IN 15 SEC |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首门将在15秒内开放",
+      "TW": "首門將在15秒內開放",
+      "US": "| FIRST DOOR WILL OPEN IN 15 SEC |",
+      "JP": "ドアは15セクションで開きます。",
+      "KR": "첫 번째 문은 15 세기 후에 열릴 것입니다."
+    }
   },
   "| LIFT WILL MOVE IN 15 SECONDS |": {
     "Translation": "| LIFT WILL MOVE IN 15 SECONDS |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降台将在 15 秒后移动！",
+      "TW": "升降臺將在 15 秒後移動！",
+      "US": "Lift moves in 15 seconds!",
+      "JP": "15秒後にリフトが動く！",
+      "KR": "15초 후 승강기가 움직입니다!"
+    }
   },
   "| WAIT HERE FOR 15 SECONDS |": {
     "Translation": "| WAIT HERE FOR 15 SECONDS |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 15 秒！",
+      "TW": "等 15 秒！",
+      "US": "| WAIT HERE FOR 15 SECONDS |",
+      "JP": "15秒待て！",
+      "KR": "15초 기다려!"
+    }
   },
   "| DOORS WILL OPEN IN 10 SEC |": {
     "Translation": "| DOORS WILL OPEN IN 10 SEC |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西门将在10秒内开放",
+      "TW": "西門將在10秒內開放",
+      "US": "| DOORS WILL OPEN IN 10 SEC |",
+      "JP": "ドアは10秒で開きます。",
+      "KR": "10세기 안에 문이 열리게 됩니다."
+    }
   },
   " You took too long to trigger, slaying all humans... ": {
     "Translation": " You took too long to trigger, slaying all humans... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你花了太长时间来推开,把所有的人都推开......",
+      "TW": "你花了太長時間來推開,把所有的人都推開......",
+      "US": "You took too long to trigger, slaying all humans...",
+      "JP": "あなたは、すべての人間を揺さぶり、すべての人間を揺さぶるのに、あまりにも長い時間がかかりました。",
+      "KR": "당신은 모든 인간을 흔들고, 모든 인간을 흔들기 위해 너무 오래 걸렸습니다."
+    }
   }
 }

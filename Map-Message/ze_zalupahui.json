@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Special for Fox ": {
     "Translation": " Special for Fox ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "福克斯的特色",
+      "TW": "福克斯的特色",
+      "US": "Special for Fox",
+      "JP": "フォックスの特別",
+      "KR": "Fox에 대한 특별한 정보"
+    }
   },
   "Pudge will disappear in 30 sec": {
     "Translation": "Pudge will disappear in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "泡沫将在30秒内消失",
+      "TW": "泡沫將在30秒內消失",
+      "US": "Pudge will disappear in 30 sec",
+      "JP": "30秒で消えていく。",
+      "KR": "푸드가 30초 안에 사라질 것이다."
+    }
   },
   "Pudge will disappear in 5 sec": {
     "Translation": "Pudge will disappear in 5 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内将消失泡沫",
+      "TW": "5秒內將消失泡沫",
+      "US": "Pudge will disappear in 5 sec",
+      "JP": "5秒で消えていく。",
+      "KR": "푸드가 5초 안에 사라질 것이다."
+    }
   },
   "You get vac ban in 60 sec.": {
     "Translation": "You get vac ban in 60 sec.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您可以在60秒内获得Vac禁令。",
+      "TW": "您可以在60秒內獲得Vac禁令。",
+      "US": "You get vac ban in 60 sec.",
+      "JP": "60秒でワックバランスを取る。",
+      "KR": "당신은 60 초 안에 백 금지를 얻을 수 있습니다."
+    }
   },
   "Leave from server or you get vac ban.": {
     "Translation": "Leave from server or you get vac ban.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "离开服务器,或者你得到Vac禁令。",
+      "TW": "離開伺服器,或者你得到Vac禁令。",
+      "US": "Leave from server or you get vac ban.",
+      "JP": "サーバーから離れるか、バックバンクを受け取るか。",
+      "KR": "서버에서 벗어나거나 vac 금지를 받게 됩니다."
+    }
   },
   "OMG it's a Fox": {
     "Translation": "OMG it's a Fox",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "OMG 是Fox",
+      "TW": "OMG 是Fox",
+      "US": "OMG it's a Fox",
+      "JP": "OMG それはフォックス",
+      "KR": "OMG 그것은 폭스"
+    }
   },
   "Kill him": {
     "Translation": "Kill him",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杀了他",
+      "TW": "殺了他",
+      "US": "Kill him",
+      "JP": "殺して",
+      "KR": "그를 죽여라"
+    }
   }
 }
