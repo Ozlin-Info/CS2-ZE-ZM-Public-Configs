@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 8 秒后到来！",
+      "TW": "殭屍將在 8 秒後到來！",
       "US": "--zombie coming in 8s--",
       "JP": "ゾンビが8年ぶり・・・",
-      "KR": ""
+      "KR": "좀비가 8초 후 도착합니다!"
     }
   },
   "--Defense 25s--": {
@@ -177,7 +177,7 @@
       "CN": "--z_road 开放 -",
       "TW": "--z_road 開放 -",
       "US": "--z_road opened--",
-      "JP": "",
+      "JP": "z_road が開いた！",
       "KR": "--z_road 열려있는 -"
     }
   },
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 5 秒后到来！",
+      "TW": "殭屍將在 5 秒後到來！",
       "US": "--zombie coming in 5s--",
       "JP": "ゾンビが5Sでやってくる・・・",
-      "KR": ""
+      "KR": "좀비가 5초 후 도착합니다!"
     }
   },
   "--zombie coming in 4s--": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 4 秒后到来！",
+      "TW": "殭屍將在 4 秒後到來！",
       "US": "--zombie coming in 4s--",
       "JP": "ゾンビは4Sでやってくる。",
-      "KR": ""
+      "KR": "좀비가 4초 후 도착합니다!"
     }
   },
   "--zombie coming in 3s--": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 3 秒后到来！",
+      "TW": "殭屍將在 3 秒後到來！",
       "US": "--zombie coming in 3s--",
       "JP": "ゾンビが3Sでやってくる・・・",
-      "KR": ""
+      "KR": "좀비가 3초 후 도착합니다!"
     }
   },
   "--zombie coming in 2s--": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 2 秒后到来！",
+      "TW": "殭屍將在 2 秒後到來！",
       "US": "--zombie coming in 2s--",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビは 2 秒後に来る！",
+      "KR": "좀비가 2초 후 도착합니다!"
     }
   },
   "--zombie coming in 1s--": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 1 秒后到来！",
+      "TW": "殭屍將在 1 秒後到來！",
       "US": "--zombie coming in 1s--",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビは 1 秒後に来る！",
+      "KR": "좀비가 1초 후 도착합니다!"
     }
   },
   "--zombie coming--": {
@@ -252,8 +252,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸来了！",
+      "TW": "殭屍來了！",
       "US": "--zombie coming--",
       "JP": "ゾンビが来る・・・",
       "KR": "좀비가 와서 -"
@@ -291,8 +291,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Z 将在 5 秒后传送！",
+      "TW": "Z 將在 5 秒後傳送！",
       "US": "-- Z teleport in 5s  --",
       "JP": "テレポート 5S で",
       "KR": "- Z 텔레포트 5s -"
@@ -304,8 +304,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Z 将在 4 秒后传送！",
+      "TW": "Z 將在 4 秒後傳送！",
       "US": "-- Z teleport in 4s  --",
       "JP": "テレポート 4S で",
       "KR": "- Z 텔레포트 4s -"
@@ -317,10 +317,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Z 将在 3 秒后传送！",
+      "TW": "Z 將在 3 秒後傳送！",
       "US": "-- Z teleport in 3s  --",
-      "JP": "",
+      "JP": "Z が 3 秒後に転送される！",
       "KR": "- Z 텔레포트 3s -"
     }
   },
@@ -330,8 +330,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Z 将在 2 秒后传送！",
+      "TW": "Z 將在 2 秒後傳送！",
       "US": "-- Z teleport in 2s  --",
       "JP": "テレポート2Sで、",
       "KR": "-- Z 텔레포트 2s -"
@@ -343,10 +343,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Z 将在 1 秒后传送！",
+      "TW": "Z 將在 1 秒後傳送！",
       "US": "-- Z teleport in 1s  --",
-      "JP": "",
+      "JP": "Z が 1 秒後に転送される！",
       "KR": "-- Z 텔레포트 1s -"
     }
   },
@@ -408,8 +408,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "列车将在 2 秒后出发！",
+      "TW": "列車將在 2 秒後出發！",
       "US": "--train leave in 2s--",
       "JP": "列車休暇2S～",
       "KR": "- 기차 출발 2S -"
@@ -421,8 +421,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "列车将在 1 秒后出发！",
+      "TW": "列車將在 1 秒後出發！",
       "US": "--train leave in 1s--",
       "JP": "列車の休暇は1S・・・。",
       "KR": "- 1S에서 열차를 떠나야 한다."

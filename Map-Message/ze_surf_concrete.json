@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
       "US": "Zombie tp at 15 seconds",
       "JP": "ゾンビは15秒で",
-      "KR": ""
+      "KR": "좀비가 15초 후에 순간이동합니다!"
     }
   },
   "Hold 45 seconds": {
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 30 秒后传送！",
+      "TW": "殭屍將在 30 秒後傳送！",
       "US": "Zombie tp at 30 seconds",
       "JP": "ゾンビは30秒で",
       "KR": "30초 만에 좀비 tp"
@@ -148,8 +148,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 20 秒后传送！",
+      "TW": "殭屍將在 20 秒後傳送！",
       "US": "Zombie tp at 20 seconds",
       "JP": "20秒でゾンビを",
       "KR": "20초 만에 좀비 tp"

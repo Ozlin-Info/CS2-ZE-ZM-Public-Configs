@@ -9,7 +9,7 @@
       "TW": "# # # # 歡迎來到逃亡 # # #",
       "US": "### WELCOME TO CRAZY ESCAPE ###",
       "JP": "こんにちは、逃げ出しを歓迎します♪",
-      "KR": ""
+      "KR": "Crazy Escape에 오신 것을 환영합니다!"
     }
   },
   "### MAP CREATED BY NARAKA  ###": {
@@ -35,7 +35,7 @@
       "TW": "###特別感謝:Moltard ##",
       "US": "### SPECIAL THANKS : Moltard ###",
       "JP": "特別感謝:モルタード",
-      "KR": ""
+      "KR": "Moltard에게 특별히 감사드립니다!"
     }
   },
   "### GRAMMAR CORRECTION BY: ###": {
@@ -48,7 +48,7 @@
       "TW": "###語法糾正:###",
       "US": "### GRAMMAR CORRECTION BY: ###",
       "JP": "### グラマ コレクションによって: ###",
-      "KR": ""
+      "KR": "문법 교정:"
     }
   },
   "### [GFL] : reduct [SMALL LOAN] ###": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "人类将在 20 秒后传送！",
+      "TW": "人類將在 20 秒後傳送！",
       "US": "### HUMANS WILL BE TELEPORTED IN 20 SECONDS ###",
-      "JP": "",
-      "KR": ""
+      "JP": "人間は 20 秒後に転送される！",
+      "KR": "인간이 20초 후 순간이동합니다!"
     }
   },
   "### 10 SECONDS REMAINING ###": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸即将传送！",
+      "TW": "殭屍即將傳送！",
       "US": "### ZOMBIES WILL BE TELEPORTED SOON ###",
-      "JP": "",
-      "KR": ""
+      "JP": "まもなくゾンビが転送される！",
+      "KR": "곧 좀비가 순간이동합니다!"
     }
   },
   "### ZOMBIES ARE HERE !! ###": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "5 秒后将进行传送！",
+      "TW": "5 秒後將進行傳送！",
       "US": "### TELEPORT INCOMING IN 5 SECONDS ###",
-      "JP": "",
-      "KR": ""
+      "JP": "5 秒後に転送される！",
+      "KR": "5초 후 순간이동합니다!"
     }
   },
   "### GET TO THE TOP OF THE TOWER ###": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "到塔顶去！",
+      "TW": "到塔頂去！",
       "US": "### GET TO THE TOP OF THE TOWER ###",
       "JP": "タワーの頂上へ向かう####",
-      "KR": ""
+      "KR": "탑 꼭대기로 가세요!"
     }
   },
   "### ZOMBIES WILL BE TELEPORTED IN 30 SECONDS ###": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "守在这里，狠狠干它！",
+      "TW": "守在這裡，狠狠打它！",
       "US": "### HOLD HERE AND SHOOT MADAFAKA ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ここを守って、あいつを撃て！",
+      "KR": "여기를 지키면서 저놈을 쏘세요!"
     }
   },
   "### 50 SECONDS REMAINING ###": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "塔会在 10 秒后爆炸！",
+      "TW": "塔會在 10 秒後爆炸！",
       "US": "### TOWER WILL EXPLODE IN 10 SECONDS ###",
       "JP": "タワーは10秒で爆発する。",
-      "KR": ""
+      "KR": "탑이 10초 후 폭발합니다!"
     }
   },
   "### KAABOOOMMMMM ###": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "留在绿光区域，等待传送！",
+      "TW": "留在綠光區域，等待傳送！",
       "US": "### STAY IN THE GREEN LIGHT FOR TELEPORT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "緑の光の中で転送を待て！",
+      "KR": "초록빛 안에서 순간이동을 기다리세요!"
     }
   },
   "### OTHERWISE YOU WILL BE TELEPORTED TO JAIL ###": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "否则你会被传送进牢房！",
+      "TW": "否則你會被傳送進牢房！",
       "US": "### OTHERWISE YOU WILL BE TELEPORTED TO JAIL ###",
-      "JP": "",
-      "KR": ""
+      "JP": "さもないと牢屋に転送されるぞ！",
+      "KR": "그렇지 않으면 감옥으로 순간이동합니다!"
     }
   },
   "### WAIT HERE TO RACE AGAINST ZOMBIES IN 5 SECONDS ###": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "在这里等 5 秒，就要和僵尸赛跑了！",
+      "TW": "在這裡等 5 秒，就要和殭屍賽跑了！",
       "US": "### WAIT HERE TO RACE AGAINST ZOMBIES IN 5 SECONDS ###",
       "JP": "「5秒でゾンビと戦う」",
-      "KR": ""
+      "KR": "여기서 기다리세요. 5초 후 좀비와 달리기 시합이 시작됩니다!"
     }
   },
   "### REACH THE OTHER SIDE BEFORE ZOMBIES !!! ###": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "别拖延，否则就要受罚！",
+      "TW": "別拖延，否則就要受罰！",
       "US": "### DONT DELAY OR BE PUNISHED ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ぐずぐずしていると罰を受けるぞ！",
+      "KR": "지체하면 벌을 받습니다!"
     }
   },
   "### 20 SECONDS REMAINING ###": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "没站在绿光区的人类和僵尸",
+      "TW": "沒站在綠光區的人類和殭屍",
       "US": "### HUMANS AND ZOMBIES NOT IN GREEN LIGHT ZONE ###",
       "JP": "人間とゾンビは緑の光の領域にいない。",
-      "KR": ""
+      "KR": "초록빛 구역 밖의 인간과 좀비는"
     }
   },
   "### WILL BE TELEPORTED TO BOSS JAIL ###": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "都将被传送到 Boss 牢房！",
+      "TW": "都將被傳送到 Boss 牢房！",
       "US": "### WILL BE TELEPORTED TO BOSS JAIL ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ボスの牢屋に転送される！",
+      "KR": "보스 감옥으로 순간이동합니다!"
     }
   },
   "### 5 SECONDS UNTL THE NEXT TELEPORT ###": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有 5 秒进行下一次传送！",
+      "TW": "還有 5 秒進行下一次傳送！",
       "US": "### 5 SECONDS UNTL THE NEXT TELEPORT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "次の転送まであと 5 秒！",
+      "KR": "다음 순간이동까지 5초 남았습니다!"
     }
   },
   "### WHEN SINNER APPEARS ON THE CROSS, SHOOT IT ###": {
@@ -399,7 +399,7 @@
       "TW": "###當雪在十字架上出現時,射擊它###",
       "US": "### WHEN SINNER APPEARS ON THE CROSS, SHOOT IT ###",
       "JP": "十字架に雪が現れたとき、それを撃つ。",
-      "KR": ""
+      "KR": "Sinner가 십자가에 나타나면 쏘세요!"
     }
   },
   "### SINNER INCOMING IN 10 SECONDS ###": {
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "那是 Sinner，干掉他！",
+      "TW": "那是 Sinner，幹掉他！",
       "US": "### THAT IS A SINNER KILL HIM ###",
       "JP": "「あれは罪人だよ」と「あれは罪人だよ」",
-      "KR": ""
+      "KR": "저자가 Sinner입니다. 처치하세요!"
     }
   },
   "### BEFORE HE RELEASES THE ZOMBIES IN 90 SECONDS ###": {
@@ -447,8 +447,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "赶在他 90 秒后放出僵尸之前！",
+      "TW": "趕在他 90 秒後放出殭屍之前！",
       "US": "### BEFORE HE RELEASES THE ZOMBIES IN 90 SECONDS ###",
       "JP": "ゾンビを90秒でリリースする前に",
       "KR": "### 그는 90 초 안에 좀비를 풀어주기 전에 ##"
@@ -464,7 +464,7 @@
       "TW": "###SINNER:你的罪惡是你! 面對它 ###",
       "US": "### SINNER: YOUR SINS ARE GONNA HURT YOU!! FACE IT ###",
       "JP": "「あなたの罪は、あなたを傷つけることだ!!」",
-      "KR": ""
+      "KR": "Sinner: 너희 죗값을 치르게 될 것이다! 똑바로 마주해라!"
     }
   },
   "### DEFEND THE 2 DUCTS!! ZOMBIES CAN COME FROM THERE ###": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "守住这 2 条管道！僵尸可能从那里过来！",
+      "TW": "守住這 2 條管道！殭屍可能從那裡過來！",
       "US": "### DEFEND THE 2 DUCTS!! ZOMBIES CAN COME FROM THERE ###",
       "JP": "「2つのドックスを守る!」ゾンビはここから来る。",
-      "KR": ""
+      "KR": "덕트 2개를 막으세요! 좀비가 그쪽으로 올 수 있습니다!"
     }
   },
   "### THE SINNER WILL UNLEASH THE ZOMBIES IN 60 SECONDS ###": {
@@ -502,7 +502,7 @@
       "CN": "此分类上一篇: Sinner Is Dead",
       "TW": "此分類上一篇: Sinner Is Dead",
       "US": "### SINNER IS DEAD ###",
-      "JP": "",
+      "JP": "Sinner を倒した！",
       "KR": "# # 죄인은 죽었다 # #"
     }
   },
@@ -512,10 +512,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "人类将在 10 秒后被传送至最终目的地。",
+      "TW": "人類將在 10 秒後被傳送至最終目的地。",
       "US": "### HUMANS WILL BE TELEPORTED TO THE FINAL DESTINATION IN 10 SECONDS ##",
-      "JP": "",
+      "JP": "人間は 10 秒後に最終地点へ転送される。",
       "KR": "# # # 인간은 10 초 안에 최종 목적지로 전송됩니다 # #"
     }
   },
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "在最后这个位置守住 1 分钟！",
+      "TW": "在最後這個位置守住 1 分鐘！",
       "US": "### HOLD THIS LAST PLACE FOR 1 MINUTE ###",
       "JP": "最後の場所を1分間保管してください。",
-      "KR": ""
+      "KR": "이 마지막 지점을 1분 동안 지키세요!"
     }
   },
   "### BRIDGES WILL BREAK BEFORE ZOMBIES ARE TELEPORTED ###": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "桥会在僵尸传送前断掉！",
+      "TW": "橋會在殭屍傳送前斷掉！",
       "US": "### BRIDGES WILL BREAK BEFORE ZOMBIES ARE TELEPORTED ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビが転送される前に橋が壊れる！",
+      "KR": "좀비가 순간이동하기 전에 다리가 무너집니다!"
     }
   },
   "### ZOMBIES INCOMING IN 10 SECONDS ###": {
@@ -551,8 +551,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在 10 秒后抵达！",
+      "TW": "殭屍將在 10 秒後抵達！",
       "US": "### ZOMBIES INCOMING IN 10 SECONDS ###",
       "JP": "ゾンビは10秒で収入する",
       "KR": "# # # 10 초 안에 수입하는 좀비"
@@ -568,7 +568,7 @@
       "TW": "##不要讓殭屍觸控電視,或者你會失去##",
       "US": "### DON'T LET ZOMBIES TOUCH THE TV OR YOU WILL LOSE ###",
       "JP": "### ゾンビがテレビに触れないで、あなたは失うだろう ##",
-      "KR": ""
+      "KR": "좀비가 TV에 손대면 패배합니다. 막으세요!"
     }
   },
   "### ZOMBIES HAVE ARRIVED ###": {
@@ -577,11 +577,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸已经来了！",
+      "TW": "殭屍已經來了！",
       "US": "### ZOMBIES HAVE ARRIVED ###",
       "JP": "ゾンビがやってきた##",
-      "KR": ""
+      "KR": "좀비가 도착했습니다!"
     }
   },
   "### Thanks to ACME who found the bug here! ###": {
@@ -619,8 +619,8 @@
       "CN": "# # # 走到另一边 # #",
       "TW": "# # # 走到另一邊 # #",
       "US": "### RUN TO THE OTHER SIDE  ###",
-      "JP": "",
-      "KR": ""
+      "JP": "向こう側まで走れ！",
+      "KR": "반대편으로 달리세요!"
     }
   },
   "### AND SHOOT THOSE ZOMBIES  ### ": {
@@ -632,7 +632,7 @@
       "CN": "##和射击这些僵尸 ##",
       "TW": "##和射擊這些殭屍 ##",
       "US": "### AND SHOOT THOSE ZOMBIES  ###",
-      "JP": "",
+      "JP": "そしてゾンビどもを撃て！",
       "KR": "# # # # 그리고 이 좀비를 쏘다 # # #"
     }
   },
@@ -642,11 +642,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "设法到对面去！",
+      "TW": "設法到對面去！",
       "US": "### MAKE YOUR WAY TO THE OTHER SIDE ###",
-      "JP": "",
-      "KR": ""
+      "JP": "向こう側まで進め！",
+      "KR": "반대편으로 이동하세요!"
     }
   },
   "### WHILE DEFENDING AGAINST ZOMBIES ###": {
@@ -659,7 +659,7 @@
       "TW": "###當防禦殭屍時###",
       "US": "### WHILE DEFENDING AGAINST ZOMBIES ###",
       "JP": "ゾンビとの戦いが始まる時(笑)",
-      "KR": ""
+      "KR": "좀비를 막으면서 이동하세요!"
     }
   },
   "### HUMANS, DO NOT DELAY ###": {
@@ -671,8 +671,8 @@
       "CN": "##人,不要延迟##",
       "TW": "##人,不要延遲##",
       "US": "### HUMANS, DO NOT DELAY ###",
-      "JP": "",
-      "KR": ""
+      "JP": "人間側はぐずぐずするな！",
+      "KR": "인간은 지체하지 마세요!"
     }
   },
   "### PRESS THE BUTTON ON THE OTHER SIDE ###": {
@@ -698,7 +698,7 @@
       "TW": "##你有90秒前的##",
       "US": "### YOU HAVE 90 SECONDS BEFORE ###",
       "JP": "「90秒前だよ～～」",
-      "KR": ""
+      "KR": "그 전까지 90초 남았습니다."
     }
   },
   "### HUMANS GET TELEPORTED WITH ZOMBIES AUTOMATICALLY ###": {
@@ -707,11 +707,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "人类会和僵尸一起被自动传送。",
+      "TW": "人類會和殭屍一起被自動傳送。",
       "US": "### HUMANS GET TELEPORTED WITH ZOMBIES AUTOMATICALLY ###",
-      "JP": "",
-      "KR": ""
+      "JP": "人間はゾンビと一緒に自動転送される。",
+      "KR": "인간은 좀비와 함께 자동으로 순간이동합니다."
     }
   },
   "### HOLD AND DEFEND FOR 30 SECONDS ###": {
@@ -724,7 +724,7 @@
       "TW": "### 保持和防禦30秒",
       "US": "### HOLD AND DEFEND FOR 30 SECONDS ###",
       "JP": "「30秒間守って守る」",
-      "KR": ""
+      "KR": "30초 동안 버티세요!"
     }
   },
   "### WAIT UNTIL THE DOOR OPENS ###": {
@@ -733,11 +733,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "等门打开！",
+      "TW": "等門打開！",
       "US": "### WAIT UNTIL THE DOOR OPENS ###",
       "JP": "ドアが開くのを待つ###############################################",
-      "KR": ""
+      "KR": "문이 열릴 때까지 기다리세요!"
     }
   },
   "### 10 SECONDS REMAININGS ###": {
@@ -750,7 +750,7 @@
       "TW": "##10秒留下 ##",
       "US": "### 10 SECONDS REMAININGS ###",
       "JP": "##10秒続く##",
-      "KR": ""
+      "KR": "10초 남았습니다!"
     }
   },
   "### TELEPORTING THE REST IN 5 SECONDS ###": {
@@ -759,11 +759,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "其余人将在 5 秒后传送！",
+      "TW": "其餘人將在 5 秒後傳送！",
       "US": "### TELEPORTING THE REST IN 5 SECONDS ###",
-      "JP": "",
-      "KR": ""
+      "JP": "残りの全員は 5 秒後に転送される！",
+      "KR": "나머지는 5초 후 순간이동합니다!"
     }
   },
   "### TIP: DON'T TOUCH THE CAUTION PILLARS ###": {
@@ -776,7 +776,7 @@
       "TW": "###提示:不要觸控探險飛行員 ###",
       "US": "### TIP: DON'T TOUCH THE CAUTION PILLARS ###",
       "JP": "タイトル(英名):Don't touch the search pilars",
-      "KR": ""
+      "KR": "팁: 경고 기둥에 손대지 마세요!"
     }
   },
   "### THEY WILL TELEPORT YOU BACKK LOL ###": {
@@ -785,11 +785,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "碰了会被传送回原地，哈哈！",
+      "TW": "碰了會被傳送回原地，哈哈！",
       "US": "### THEY WILL TELEPORT YOU BACKK LOL ###",
-      "JP": "",
-      "KR": ""
+      "JP": "触ると元の場所へ転送されるぞ（笑）！",
+      "KR": "닿으면 원래 위치로 순간이동합니다, 하하!"
     }
   },
   "### ZOMBIES WAIT FOR 10 SECONDS ###": {
@@ -798,11 +798,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸要等 10 秒。",
+      "TW": "殭屍要等 10 秒。",
       "US": "### ZOMBIES WAIT FOR 10 SECONDS ###",
       "JP": "ゾンビは10秒間待つ。",
-      "KR": ""
+      "KR": "좀비는 10초 동안 기다립니다."
     }
   },
   "### STAY IN THE GREEN LIGHT ZONE ###": {
@@ -811,8 +811,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "留在绿光区！",
+      "TW": "留在綠光區！",
       "US": "### STAY IN THE GREEN LIGHT ZONE ###",
       "JP": "グリーン・ライト・ゾーン(グリーン・ライト・ゾーン)",
       "KR": "# # # 녹색 빛의 영역에 머무르십시오 # #"
@@ -824,11 +824,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "30 秒后将进行传送！",
+      "TW": "30 秒後將進行傳送！",
       "US": "### TELEPORT INCOMING IN 30 SECONDS ###",
       "JP": "テレポートが30秒以内に到着",
-      "KR": ""
+      "KR": "30초 후 순간이동합니다!"
     }
   },
   "### HUMANS NOT IN THE GREEN LIGHT ZONE ###": {
@@ -837,8 +837,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "没站在绿光区的人类",
+      "TW": "沒站在綠光區的人類",
       "US": "### HUMANS NOT IN THE GREEN LIGHT ZONE ###",
       "JP": "グリーン・ライト・ゾーン(グリーン・ライト・ゾーン)に住んでいない。",
       "KR": "# # # 인간은 녹색 빛의 영역에 있지 않습니다 # # #"
@@ -850,11 +850,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "将和僵尸一起被传送！",
+      "TW": "將和殭屍一起被傳送！",
       "US": "### WILL BE TELEPORTED WITH ZOMBIES ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビと一緒に転送される！",
+      "KR": "좀비와 함께 순간이동합니다!"
     }
   },
   "### WAIT HERE FOR A BIT ###": {
@@ -863,11 +863,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "在这里稍等片刻。",
+      "TW": "在這裡稍等片刻。",
       "US": "### WAIT HERE FOR A BIT ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ここで少し待て。",
+      "KR": "여기서 잠깐 기다리세요."
     }
   },
   "### BE READY IN 5 SECONDS ###": {
@@ -880,7 +880,7 @@
       "TW": "###在5秒內做好準備",
       "US": "### BE READY IN 5 SECONDS ###",
       "JP": "5秒で準備が整った♪",
-      "KR": ""
+      "KR": "5초 안에 준비하세요!"
     }
   },
   "### HOLD HERE AND SHOOT FOR 30 SECONDS ###": {
@@ -889,11 +889,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "在这里守住并射击 30 秒！",
+      "TW": "在這裡守住並射擊 30 秒！",
       "US": "### HOLD HERE AND SHOOT FOR 30 SECONDS ###",
       "JP": "「ここにいて、30秒間撃つ」",
-      "KR": ""
+      "KR": "여기서 30초 동안 쏘면서 버티세요!"
     }
   },
   "### DONT DELAY OR YOU WILL TELEPORT WITH ZOMBIES ###": {
@@ -902,11 +902,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "别拖延，否则会和僵尸一起被传送！",
+      "TW": "別拖延，否則會和殭屍一起被傳送！",
       "US": "### DONT DELAY OR YOU WILL TELEPORT WITH ZOMBIES ###",
-      "JP": "",
-      "KR": ""
+      "JP": "ぐずぐずしているとゾンビと一緒に転送されるぞ！",
+      "KR": "지체하면 좀비와 함께 순간이동합니다!"
     }
   },
   "### WHEN EVERYONE IS HERE, NARAKA WILL SPAWN ###": {
@@ -919,7 +919,7 @@
       "TW": "“當每個人都在這裡的時候,納拉卡會跳舞。",
       "US": "### WHEN EVERYONE IS HERE, NARAKA WILL SPAWN ###",
       "JP": "誰もがここにいるとき、ナラカはスパウンする。",
-      "KR": ""
+      "KR": "모두 모이면 Naraka가 나타납니다."
     }
   },
   "### IN 10 SECONDS ###": {
@@ -932,7 +932,7 @@
       "TW": "###在10秒內########################################",
       "US": "### IN 10 SECONDS ###",
       "JP": "「10秒で」",
-      "KR": ""
+      "KR": "10초 후."
     }
   },
   "### MADUDU FAKA MADAFAKAA HUEHUE ###": {
@@ -958,7 +958,7 @@
       "TW": "山谷將消失,納拉卡將到來。",
       "US": "### THE WALL WILL DISAPPEAR AND NARAKA WILL COME ###",
       "JP": "壁が消え、ナラカが来る。",
-      "KR": ""
+      "KR": "벽이 사라지고 Naraka가 옵니다."
     }
   },
   "### YOU ALL HAVE 2 MINUTES BEFORE ###": {
@@ -967,11 +967,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "在那之前，你们还有 2 分钟。",
+      "TW": "在那之前，你們還有 2 分鐘。",
       "US": "### YOU ALL HAVE 2 MINUTES BEFORE ###",
       "JP": "「2分前だよ～～～～～～～～～～」",
-      "KR": ""
+      "KR": "그 전까지 모두에게 2분 남았습니다."
     }
   },
   "### NARAKA BECOMES IMMORTAL AND RELEASES THE ZOMBIES ###": {
@@ -984,7 +984,7 @@
       "TW": "納拉卡不朽,釋放殭屍",
       "US": "### NARAKA BECOMES IMMORTAL AND RELEASES THE ZOMBIES ###",
       "JP": "ナラカは不死身でゾンビを解放する。",
-      "KR": ""
+      "KR": "Naraka가 불사 상태가 되고 좀비를 풀어줍니다!"
     }
   }
 }

@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送即将启动！",
+      "TW": "AFK 傳送即將啟動！",
       "US": "afk teleport active soon!!",
-      "JP": "",
-      "KR": ""
+      "JP": "まもなく AFK 転送が作動する！",
+      "KR": "곧 AFK 순간이동이 활성화됩니다!"
     }
   },
   " Go!! ": {
@@ -343,8 +343,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "攻击 Boss！",
+      "TW": "攻擊 Boss！",
       "US": "Shoot Boss!!",
       "JP": "ボスショット!!",
       "KR": "쏘기 보스!!"

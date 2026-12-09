@@ -213,10 +213,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送将在 5 秒后启动！",
+      "TW": "AFK 傳送將在 5 秒後啟動！",
       "US": "## AFK TELEPORT ACTIVATED IN 5 SECONDS ##",
-      "JP": "",
+      "JP": "AFK 転送が 5 秒後に作動する！",
       "KR": "## AFK 텔레포트가 5초 만에 활성화되었습니다."
     }
   },
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸传送将在 10 秒后启动！",
+      "TW": "殭屍傳送將在 10 秒後啟動！",
       "US": "## ZOMBIE TELEPORT ACTIVATED IN 10 SECONDS ##",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビ転送が 10 秒後に作動する！",
+      "KR": "좀비 순간이동이 10초 후 활성화됩니다!"
     }
   },
   "## ZOMBIE TELEPORT ACTIVATED! ##": {
@@ -317,10 +317,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送将在 15 秒后启动！",
+      "TW": "AFK 傳送將在 15 秒後啟動！",
       "US": "## AFK TELEPORT ACTIVATED IN 15 SECONDS ##",
-      "JP": "",
+      "JP": "AFK 転送が 15 秒後に作動する！",
       "KR": "## AFK 텔레포트가 15초 만에 활성화되었습니다."
     }
   },
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "AFK 传送已启动！",
+      "TW": "AFK 傳送已啟動！",
       "US": "## AFK TELEPORT ACTIVATED ##",
-      "JP": "",
-      "KR": ""
+      "JP": "AFK 転送が作動した！",
+      "KR": "AFK 순간이동이 활성화되었습니다!"
     }
   },
   "## ELEVATOR LEAVING IN 40 SECONDS ##": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸传送将在 5 秒后启动！",
+      "TW": "殭屍傳送將在 5 秒後啟動！",
       "US": "## ZOMBIE TELEPORT ACTIVATED IN 5 SECONDS ##",
       "JP": "ゾンビ・テレポートが5秒で活性化",
-      "KR": ""
+      "KR": "좀비 순간이동이 5초 후 활성화됩니다!"
     }
   },
   "## ELEVATOR LEAVING IN 30 SECONDS ##": {
@@ -477,7 +477,7 @@
       "TW": "# # 被打了 #",
       "US": "## WALL PICKED UP ##",
       "JP": "# # ピックアップ #",
-      "KR": ""
+      "KR": "벽 아이템을 획득했습니다."
     }
   }
 }
