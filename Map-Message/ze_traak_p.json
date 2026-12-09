@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " MAP BY P'A'SS ": {
     "Translation": " MAP BY P'A'SS ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Door opens in 30 seconds ": {
     "Translation": " Door opens in 30 seconds ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " KEEP HOLDING": {
     "Translation": " KEEP HOLDING",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " DOOR IS OPENING": {
     "Translation": " DOOR IS OPENING",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

@@ -2,23 +2,23 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "UPPER LEFT ELEVATOR LEAVES IN 15 SECONDS": {
     "Translation": "UPPER LEFT ELEVATOR LEAVES IN 15 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "CENTRAL RIGHT ELEVATOR LEAVES IN 15 SECONDS": {
     "Translation": "CENTRAL RIGHT ELEVATOR LEAVES IN 15 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "CENTRAL LEFT ELEVATOR LEAVES IN 15 SECONDS": {
     "Translation": "CENTRAL LEFT ELEVATOR LEAVES IN 15 SECONDS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

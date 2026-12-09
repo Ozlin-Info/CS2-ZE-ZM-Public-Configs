@@ -2,23 +2,23 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "地图: 虚无秘境": {
     "Translation": "Map: Realm of Nothingness",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "版本: Alpha 1.0": {
     "Translation": "Version: Alpha 1.0",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "作者: CD意识.": {
     "Translation": "Author: CD Consciousness. EN Translation: AllenW @ Ozlin server",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

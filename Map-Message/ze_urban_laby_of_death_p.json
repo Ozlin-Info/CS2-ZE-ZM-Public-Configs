@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " Flamethrower has been picked up. ": {
     "Translation": " Flamethrower has been picked up. ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Flamethrower lasts about 16 secs and can be toggled. ": {
     "Translation": " Flamethrower lasts about 16 secs and can be toggled. ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Freeze Ring has been picked up. ": {
     "Translation": " Freeze Ring has been picked up. ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Freeze Ring has a cooldown of 60 secs. ": {
     "Translation": " Freeze Ring has a cooldown of 60 secs. ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
