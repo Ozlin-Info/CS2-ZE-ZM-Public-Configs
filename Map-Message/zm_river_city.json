@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "地图: 热血物语": {
     "Translation": "Map: Passionate Story",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图: 热血物语",
+      "TW": "地圖: 熱血物語",
+      "US": "Map: Passionate Story",
+      "JP": "地図:熱血の物語",
+      "KR": "지도 : 뜨거운 혈액 이야기"
+    }
   },
   "版本: Beta 1.0": {
     "Translation": "Version: Beta 1.0",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本: Beta 1.0",
+      "TW": "版本: Beta 1.0",
+      "US": "Version: Beta 1.0",
+      "JP": "バージョン:Beta 1.0",
+      "KR": "버전: 베타 1.0"
+    }
   },
   "作者: CD意识.": {
     "Translation": "Author: CD Consciousness.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：CD意识.",
+      "TW": "地圖作者：CD意識.",
+      "US": "Author: CD Consciousness.",
+      "JP": "マップ制作：CD意识.",
+      "KR": "맵 제작: CD意识."
+    }
   },
   "版本: Beta 1.7": {
     "Translation": "版本: Beta 1.7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本: Beta 1.7",
+      "TW": "版本: Beta 1.7",
+      "US": "Version: Beta 1.7",
+      "JP": "バージョン:Beta 1.7",
+      "KR": "버전: 베타 1.7"
+    }
   },
   "检测到服务器无Lua解锁插件，地图部分功能禁用": {
     "Translation": "No Lua Unlocker plugin detected, disabling some map functions",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到服务器无Lua解锁插件，地图部分功能禁用",
+      "TW": "檢測到伺服器無Lua解鎖外掛，地圖部分功能禁用",
+      "US": "No Lua Unlocker plugin detected, disabling some map functions",
+      "JP": "サーバーがLua を解除するプラグインを検出し、地図の一部機能が無効",
+      "KR": "서버가 Lua 플러그인을 해제하지 않고, 지도 일부 기능이 비활성화되었습니다."
+    }
   },
   "'Lua脚本加载成功,版本1.2'": {
     "Translation": "'Lua脚本加载成功,版本1.2'",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "'Lua脚本加载成功,版本1.2'",
+      "TW": "'Lua指令碼載入成功,版本1.2'",
+      "US": "'Lua script upload successfully, version 1.2'",
+      "JP": "「Lua スクリプト 成功アップロード、バージョン 1.2」",
+      "KR": "'Lua 스크립트 업로드 성공, 버전 1.2'"
+    }
   }
 }

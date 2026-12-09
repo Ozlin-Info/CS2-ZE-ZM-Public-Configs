@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "The summer house is still so fascinating at night": {
     "Translation": "The summer house is still so fascinating at night",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "夏季之家在夜晚仍然如此迷人",
+      "TW": "夏季之家在夜晚仍然如此迷人",
+      "US": "The summer house is still so fascinating at night",
+      "JP": "夏の家は、夜にとても魅力的な",
+      "KR": "여름 집은 여전히 밤에 너무 매력적입니다."
+    }
   },
   "Survive until the end!": {
     "Translation": "Survive until the end!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存到最后!",
+      "TW": "生存到最後!",
+      "US": "Survive until the end!",
+      "JP": "終わりまで生き残る!",
+      "KR": "끝까지 살아남으라!"
+    }
   },
   "Be careful! These glasses are fragile!": {
     "Translation": "Be careful! These glasses are fragile!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意!这些眼镜是脆弱的!",
+      "TW": "注意!這些眼鏡是脆弱的!",
+      "US": "Be careful! These glasses are fragile!",
+      "JP": "気をつけてください!このガラスは脆弱です!",
+      "KR": "조심하세요!이 안경은 부드럽습니다!"
+    }
   },
   "The water will cause damage to everyone！": {
     "Translation": "The water will cause damage to everyone！",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水会伤害所有人!",
+      "TW": "水會傷害所有人!",
+      "US": "The water will cause damage to everyone！",
+      "JP": "水は誰にでもダメージを与える!",
+      "KR": "물이 모든 사람에게 해를 끼칠 것입니다!"
+    }
   },
   "The fan will cause some pushing force on T": {
     "Translation": "The fan will cause some pushing force on T",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "球迷会引起一些推力在T",
+      "TW": "球迷會引起一些推力在T",
+      "US": "The fan will cause some pushing force on T",
+      "JP": "ファンは、Tに圧力をかける力を引き起こすだろう。",
+      "KR": "팬은 T에 약간의 압박 힘을 일으킬 것입니다."
+    }
   },
   "Be careful！ The water can cause hurt to T": {
     "Translation": "Be careful！ The water can cause hurt to T",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要小心! 水可以造成伤害",
+      "TW": "要小心! 水可以造成傷害",
+      "US": "Be careful！ The water can cause hurt to T",
+      "JP": "気をつけてください! 水はTを傷つける可能性があります。",
+      "KR": "조심하십시오!물이 T를 손상시킬 수 있습니다."
+    }
   }
 }

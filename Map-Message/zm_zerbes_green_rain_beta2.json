@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " the final elevator gets activated in 5 minutes ": {
     "Translation": " the final elevator gets activated in 5 minutes ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的电梯在5分钟内启动",
+      "TW": "最後的電梯在5分鐘內啟動",
+      "US": "the final elevator gets activated in 5 minutes",
+      "JP": "最終エレベーターが5分で起動します。",
+      "KR": "최종 엘리베이터가 5분 안에 활성화됩니다."
+    }
   }
 }

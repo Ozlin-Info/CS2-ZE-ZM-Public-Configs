@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Backbgm:ButterCupJack Stauber": {
     "Translation": "Backbgm:ButterCupJack Stauber",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉文学 〉ButterCupJack Stauber",
+      "TW": "首頁 〉外文書 〉文學 〉文學 〉ButterCupJack Stauber",
+      "US": "Backbgm:ButterCupJack Stauber",
+      "JP": "タグ:ButterCupJack Stauber",
+      "KR": "원제 :ButterCupJack Stauber"
+    }
   },
   "Map Made By:Rhyless": {
     "Translation": "Map Made By:Rhyless",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Rhyless",
+      "TW": "地圖作者：Rhyless",
+      "US": "Map by Rhyless",
+      "JP": "マップ制作：Rhyless",
+      "KR": "맵 제작: Rhyless"
+    }
   },
   "Special Thanks:Luo2Danger and HT": {
     "Translation": "Special Thanks:Luo2Danger and HT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢:Luo2Danger和HT",
+      "TW": "特別感謝:Luo2Danger和HT",
+      "US": "Special Thanks:Luo2Danger and HT",
+      "JP": "特別感謝:Luo2DangerとHT",
+      "KR": "특별 감사:Luo2Danger 및 HT"
+    }
   },
   "Special Thanks:Unscientific and Pozeddd": {
     "Translation": "Special Thanks:Unscientific and Pozeddd",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢:科学和Pozeddd",
+      "TW": "特別感謝:科學和Pozeddd",
+      "US": "Special Thanks:Unscientific and Pozeddd",
+      "JP": "特別感謝:科学的およびポゼッド",
+      "KR": "특별 감사 : 과학 및 Pozeddd"
+    }
   },
   "Map Test:Wenren WuBei": {
     "Translation": "Map Test:Wenren WuBei",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图测试:Wenren WuBei",
+      "TW": "地圖測試:Wenren WuBei",
+      "US": "Map Test:Wenren WuBei",
+      "JP": "地図テスト:Wenren WuBei",
+      "KR": "지도 테스트:Wenren WuBei"
+    }
   },
   "Map Test:SakuyaWind and Whitecat": {
     "Translation": "Map Test:SakuyaWind and Whitecat",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图测试:SakuyaWind和Whitecat",
+      "TW": "地圖測試:SakuyaWind和Whitecat",
+      "US": "Map Test:SakuyaWind and Whitecat",
+      "JP": "地図テスト:SakuyaWind and Whitecat",
+      "KR": "지도 테스트:SakuyaWind 및 Whitecat"
+    }
   },
   "Backbgm:ButterCup-Jack Stauber": {
     "Translation": "Backbgm:ButterCup-Jack Stauber",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉文学 〉ButterCup-Jack Stauber",
+      "TW": "首頁 〉外文書 〉文學 〉文學 〉ButterCup-Jack Stauber",
+      "US": "Backbgm:ButterCup-Jack Stauber",
+      "JP": "タグ:ButterCup ジャック・スタイバー",
+      "KR": "원제 :ButterCup-Jack Stauber"
+    }
   }
 }
