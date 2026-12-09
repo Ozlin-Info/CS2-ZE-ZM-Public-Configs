@@ -308,7 +308,7 @@
       "TW": "是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的! 是的",
       "US": "=MAYDAY! MAYDAY!!!=",
       "JP": "月曜日! 月曜日!!!",
-      "KR": ""
+      "KR": "메이데이! 메이데이!!!"
     }
   },
   "=Hold here for 20 seconds=": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸会被困 15 秒，或直到 CT 找到办法为止。",
+      "TW": "殭屍會被困 15 秒，或直到 CT 找到辦法為止。",
       "US": "Zombies are trapped for 15 secs or til CTs find a solution.",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビは15秒間、またはCTが解決策を見つけるまで閉じ込められる。",
+      "KR": "좀비는 15초 동안, 또는 CT가 해결책을 찾을 때까지 갇혀 있습니다."
     }
   },
   "=Zombies released in 3 seconds=": {
@@ -434,8 +434,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "特别感谢 SCA 服务器参与测试！",
+      "TW": "特別感謝 SCA 伺服器參與測試！",
       "US": "-=SPECIAL THANKS TO SCA SERVER FOR BETA TESTING!=-",
       "JP": "ベータテストのためのSCAサーバーへの特別のおかげです!",
       "KR": "-=BETA 테스트를 위한 SCA 서버에 대한 특별 감사!=-"
@@ -529,7 +529,7 @@
       "TW": "⁇ :是啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
       "US": "Lightning: Oooo Yeah!!! Did that hurt?",
       "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
-      "KR": ""
+      "KR": "라이트닝: 오, 좋아! 많이 아팠어?"
     }
   },
   "-=Door opens in 10 seconds.=-": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "门卡住了！找别的路出去！",
+      "TW": "門卡住了！找別的路出去！",
       "US": "-=DOOR JAMMED! FIND ANOTHER WAY OUT!=-",
-      "JP": "",
-      "KR": ""
+      "JP": "扉が引っかかって開かない！ 別の出口を探せ！",
+      "KR": "문이 끼었어! 다른 출구를 찾아!"
     }
   },
   "-=Zombies advance in 15 seconds.=-": {
@@ -603,8 +603,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还剩 5 秒。",
+      "TW": "還剩 5 秒。",
       "US": "-=5 seconds remaining.=-",
       "JP": "残り5秒～～～～～",
       "KR": "- 5 초 남아있다 =-"
@@ -616,11 +616,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "门开了！僵尸会被挡住 5 秒。",
+      "TW": "門開了！殭屍會被擋住 5 秒。",
       "US": "-=DOOR OPENED! Zombies held back for 5 seconds.=-",
-      "JP": "",
-      "KR": ""
+      "JP": "扉が開いた！ ゾンビは5秒間足止めされる。",
+      "KR": "문이 열렸다! 좀비는 5초 동안 막혀 있습니다."
     }
   },
   "-=Helicopter Departing in 10 Seconds.=-": {
@@ -645,7 +645,7 @@
       "CN": "是的,是的,是的,是的,是的,是的!!!",
       "TW": "是的,是的,是的,是的,是的,是的!!!",
       "US": "-=MAYDAY! MAYDAY!!!=-",
-      "JP": "",
+      "JP": "メーデー！ メーデー！",
       "KR": "월요일이야말로 월요일이야말로 월요일이야말로 월요일이야말로 월요일이야말로 월요일이다!!"
     }
   },
