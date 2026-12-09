@@ -2,13 +2,13 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "LEVEL 1 : EVACUATION POINT : ELEVATORS": {
     "Translation": "LEVEL 1 : EVACUATION POINT : ELEVATORS",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

@@ -2,478 +2,478 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "(电流声)": {
     "Translation": "(Static noise)",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "(声音突然被打断，随后又继续)": {
     "Translation": "(Sound suddenly cuts off, then resumes)",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "(收音机声渐渐消失，留下一片死寂)": {
     "Translation": "(Radio static fades into dead silence)",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "(收音机静静地嘶嘶作响，偶尔伴随着嘈杂的干扰声)": {
     "Translation": "(Radio hisses quietly with occasional interference)",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "...": {
     "Translation": "...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "……紧急新闻……断断续续的报告显示，多个区域爆发了不明病毒……人们变得极度暴力，感觉不到痛苦……请立即撤离，不要与任何人接触……记住，保持冷静，寻找安全的庇护所……": {
     "Translation": "...Emergency broadcast... Intermittent reports indicate unknown virus outbreaks in multiple zones... Victims exhibit extreme violence and pain insensitivity... Evacuate immediately, avoid all contact... Remain calm and seek secure shelter...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "……这是一个前所未有的危机……政府已经启动紧急状态……所有居民请保持警惕，关闭窗户和门，尽量储存食物和水……我们会继续为您更新信息，切勿外出……": {
     "Translation": "...Unprecedented crisis... Government has declared emergency... All civilians remain vigilant, secure windows/doors, stockpile supplies... Updates will follow. Do NOT go outside...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "一定是通讯器经过辐射区的时候损坏了": {
     "Translation": "Comms must've fried when we passed the radiation zone",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "不能让其他小队再次进入这个鬼地方": {
     "Translation": "No more teams should enter this hellhole",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "他们快来了": {
     "Translation": "They're coming",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "但愿我们可以从那里找到一线生机": {
     "Translation": "Maybe we can find hope there",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "但我们现在身处与基地下方的下水道区域": {
     "Translation": "But we're now in the sewers beneath the base",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "但是...": {
     "Translation": "But...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "先想办法出去再说": {
     "Translation": "Focus on getting out first",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "准备上去吧...": {
     "Translation": "Let's head up...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "前面的辐射物泄露了": {
     "Translation": "Radiation leak ahead",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "前面的门打不开": {
     "Translation": "Door ahead won't open",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "只能把地板干开了": {
     "Translation": "Have to break through the floor",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "地图上显示这里就是要潜入的地方": {
     "Translation": "Map shows this is our infiltration point",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "地图显示这边好像有一个通向中心区的破旧电梯": {
     "Translation": "Map shows a rundown elevator to central zone here",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "地板有一块是松的": {
     "Translation": "There's a loose floor panel",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "外面雨太大了，能见度过低": {
     "Translation": "Rain's too heavy outside, visibility zero",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "得想个办法快点打开这栅栏": {
     "Translation": "Need to open this gate fast",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "得想办法扑灭火焰": {
     "Translation": "Need to put out these flames",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "快去把门关上": {
     "Translation": "Close that door now!",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "快进到房间里来": {
     "Translation": "Get in the room now!",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "感受到了吗": {
     "Translation": "Feel that?",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "我们得再快一点了": {
     "Translation": "We need to move faster",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "我们得去打开电源": {
     "Translation": "We need to restore power",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "我们得快点赶过去": {
     "Translation": "We need to get there fast",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "我们没有退路了...": {
     "Translation": "No way back now...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "我可不想游过去": {
     "Translation": "I'm not swimming through that",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "找到灭火器了": {
     "Translation": "Found a fire extinguisher",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "无论如何，先到里面去吧": {
     "Translation": "Just get inside first",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "然后通过列车前往最近的巨型风扇口": {
     "Translation": "Then take the train to nearest vent shaft",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "看来上天还不想让我们死在这里": {
     "Translation": "Looks like fate's not done with us yet",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "看来得绕路了": {
     "Translation": "Need to find detour",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "看来此路不通": {
     "Translation": "Dead end here",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "终于可以离开这里了": {
     "Translation": "Finally getting out of here",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "至少我们得活着把消息带出去": {
     "Translation": "At least we'll live to report this",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "这扇门锁得太死了，让我把它推开": {
     "Translation": "Door's jammed shut - let me force it",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "这是...?": {
     "Translation": "This is...?",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "这电梯门卡得太死了": {
     "Translation": "Elevator doors are stuck tight",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "这边已经被全面封锁了": {
     "Translation": "Area's completely locked down",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "这里已经没有人了": {
     "Translation": "No one left here",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "长官我们已经到达了中心区外部": {
     "Translation": "Sir we've reached central zone perimeter",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "长官，情况已经确认，我们的目标是阿尔法地下基地的中心区。根据收音机的最新消息，那里是感染最严重的区域，传闻中已经有大量人员被围困": {
     "Translation": "Sir, confirmed - our target is Alpha Base central zone. Radio reports indicate worst infection rates there, rumors of mass containment",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "长官，我们暂时挡住了追击者": {
     "Translation": "Sir, hostiles temporarily held back",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "长官，我们马上到达辐射区，当前电梯速度异常缓慢，不知是否因为外部环境的影响。请问有最新指示吗?": {
     "Translation": "Sir approaching radiation zone, elevator abnormally slow - environmental interference? Any new orders?",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "主电力系统已经重启": {
     "Translation": "Main power restored",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "准备...": {
     "Translation": "Standby...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "备用电力系统已经打开了": {
     "Translation": "Backup power activated",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "大门还有10秒开启": {
     "Translation": "Gate opens in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "大门还有10秒打开": {
     "Translation": "Gate opens in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "大门还有20秒开启": {
     "Translation": "Gate opens in 20s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "大门还有20秒打开": {
     "Translation": "Gate opens in 20s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "大门还有30秒开启": {
     "Translation": "Gate opens in 30s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "大门还有40秒开启": {
     "Translation": "Gate opens in 40s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "大门还有50秒开启": {
     "Translation": "Gate opens in 50s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "快走！！": {
     "Translation": "MOVE NOW!!",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "总电源已经启动": {
     "Translation": "Main power online",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "激光已关闭": {
     "Translation": "Lasers deactivated",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "火焰熄灭了": {
     "Translation": "Fire extinguished",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "电梯还有10秒开启": {
     "Translation": "Elevator in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "电梯还有40秒开启": {
     "Translation": "Elevator in 40s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "电源已开启": {
     "Translation": "Power activated",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "管道还有10秒破开": {
     "Translation": "Pipe breach in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "管道还有20秒破开": {
     "Translation": "Pipe breach in 20s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "蒸汽即将关闭": {
     "Translation": "Steam shutdown imminent",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "还有10秒大门开启": {
     "Translation": "Gate opens in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "还有10秒钟开门": {
     "Translation": "Opening in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "还有20秒大门开启": {
     "Translation": "Gate opens in 20s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "还有30秒大门开启": {
     "Translation": "Gate opens in 30s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "通风口功率已经提高到25%": {
     "Translation": "Vents at 25% capacity",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "通风口功率已经提高到50%": {
     "Translation": "Vents at 50% capacity",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "通风口功率已经提高到75%": {
     "Translation": "Vents at 75% capacity",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "通风口功率已经过载": {
     "Translation": "Ventilation overload",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "门还有10秒钟开启": {
     "Translation": "Door opens in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神: 我们会在外面接应你们": {
     "Translation": "Jiushen: We'll extract you outside",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神: 我们的另外一支小队已经在这片区域安装了炸弹": {
     "Translation": "Jiushen: Another team planted charges here",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神: 终于联系上你们小队了": {
     "Translation": "Jiushen: Finally made contact",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神: 自从联系断了之后我就以为你们已经...": {
     "Translation": "Jiushen: After comms died I thought you were...",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神: 那边有一条通道连接到外面的水道，我在地图上给你们标识出来了": {
     "Translation": "Jiushen: There's a sewer access point - marked on your map",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神:一切行动以自保为主。记住，这些人不再是普通人，随时可能变得极端暴力。命令是优先保护队员的生命安全，确保能够带回更多幸存者": {
     "Translation": "Jiushen:Priority is survival. Remember - they're not human anymore, extremely violent. Orders: protect the team, extract survivors",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神:你们先沿着沿途标记的出口前进，确保对周围环境保持敏感。一旦确认出现敌人，合理分配任务，保护队员的安全，同时尽可能寻找幸存者。我们不能留下任何人": {
     "Translation": "Jiushen:Follow marked exit routes, stay alert. Engage hostiles strategically while searching for survivors. Leave no one behind",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神:对了，中心区可能电能已经耗尽，需要你们自己去启用备用电源": {
     "Translation": "Jiushen:Central zone power likely down - activate backup generators",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神:我们接到的命令是尽快营救幸存者，同时确保病毒不会扩散。你们是目前唯一能够执行这个任务的力量，务必要小心": {
     "Translation": "Jiushen:Orders: rescue survivors and contain outbreak. You're the only team that can do this - be careful",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "玖神:辐射水平会影响你们的生命安全。你们必须尽快穿过这片区域": {
     "Translation": "Jiushen:Radiation levels lethal - move through this area fast",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "（电流声）": {
     "Translation": "(Static)",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "我可不想进去游泳": {
     "Translation": "I'm not swimming in there",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "门还有10秒钟关闭": {
     "Translation": "Door closes in 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "通风口已经过载": {
     "Translation": "Ventilation overloaded",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "快进到房间里来!!!": {
     "Translation": "GET IN THE ROOM NOW!!!",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "门还有20秒钟关闭": {
     "Translation": "Door closes in 20s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
