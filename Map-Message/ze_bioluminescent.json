@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " You took too long to trigger! Slaying humans... ": {
     "Translation": " You took too long to trigger! Slaying humans... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你花了太长时间来开启! 破坏人类......",
+      "TW": "你花了太長時間來開啟! 破壞人類......",
+      "US": "You took too long to trigger! Slaying humans...",
+      "JP": "やっぱり長い時間にかかりました! 人間を揺さぶる!",
+      "KR": "너무 오래 걸렸어요 ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   }
 }

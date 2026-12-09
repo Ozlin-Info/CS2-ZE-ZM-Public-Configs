@@ -1,944 +1,2433 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY LUFFAREN": {
     "Translation": "MAP BY LUFFAREN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：LUFFAREN",
+      "TW": "地圖作者：LUFFAREN",
+      "US": "Map by LUFFAREN",
+      "JP": "マップ制作：LUFFAREN",
+      "KR": "맵 제작: LUFFAREN"
+    }
   },
   "This is the test version": {
     "Translation": "This is the test version",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是测试版本。",
+      "TW": "這是測試版本。",
+      "US": "This is the test version",
+      "JP": "これがテスト版です。",
+      "KR": "이것이 테스트 버전입니다."
+    }
   },
   "Base on ze_best_korea_css2": {
     "Translation": "Base on ze_best_korea_css2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基于 ze_best_korea_css2",
+      "TW": "基於 ze_best_korea_css2",
+      "US": "Base on ze_best_korea_css2",
+      "JP": "ベースは ze_best_korea_css2",
+      "KR": "기초에 ze_best_korea_css2"
+    }
   },
   "RUNNING STAGE1": {
     "Translation": "RUNNING STAGE1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑步阶段1",
+      "TW": "跑步階段1",
+      "US": "RUNNING STAGE1",
+      "JP": "レースステージ1",
+      "KR": "실행 단계1"
+    }
   },
   "遇到bug请到创意工坊反馈给我": {
     "Translation": "遇到bug请到创意工坊反馈给我",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "遇到bug请到创意工坊反馈给我",
+      "TW": "遇到bug請到創意工坊反饋給我",
+      "US": "Meet bug please to the creative workshop feedback to me.",
+      "JP": "バグに出会う クリエイティブワークショップに返信してください",
+      "KR": "버그를 만났으니 창조적 인 워크샵에 문의하시기 바랍니다."
+    }
   },
   "WELCOME TO BEST KOREA": {
     "Translation": "WELCOME TO BEST KOREA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到韩国",
+      "TW": "歡迎來到韓國",
+      "US": "WELCOME TO BEST KOREA",
+      "JP": "韓国へようこそ",
+      "KR": "최고의 한국을 환영합니다."
+    }
   },
   "WE WILL PROCESS YOUR ENTRY REQUEST": {
     "Translation": "WE WILL PROCESS YOUR ENTRY REQUEST",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将处理您的入门请求",
+      "TW": "我們將處理您的入門請求",
+      "US": "WE WILL PROCESS YOUR ENTRY REQUEST",
+      "JP": "あなたの入場要請を処理します。",
+      "KR": "우리는 귀하의 입장 요청을 처리 할 것입니다"
+    }
   },
   "PLEASE HOLD": {
     "Translation": "PLEASE HOLD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请保持",
+      "TW": "請保持",
+      "US": "PLEASE HOLD",
+      "JP": "こんにちは",
+      "KR": "주의하시기 바랍니다"
+    }
   },
   "PLEASE HOLD.": {
     "Translation": "PLEASE HOLD.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请保持。",
+      "TW": "請保持。",
+      "US": "PLEASE HOLD.",
+      "JP": "どうぞお守りください。",
+      "KR": "굳게 주세요."
+    }
   },
   "PLEASE HOLD..": {
     "Translation": "PLEASE HOLD..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请保持。",
+      "TW": "請保持。",
+      "US": "PLEASE HOLD..",
+      "JP": "こんにちは...",
+      "KR": "주의하시기 바랍니다."
+    }
   },
   "PLEASE HOLD...": {
     "Translation": "PLEASE HOLD...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请保持...",
+      "TW": "請保持...",
+      "US": "PLEASE HOLD...",
+      "JP": "こんにちは...",
+      "KR": "주의하시기 바랍니다..."
+    }
   },
   "WELCOME MY YOUNG BOYS": {
     "Translation": "WELCOME MY YOUNG BOYS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎我的年轻人",
+      "TW": "歡迎我的年輕人",
+      "US": "WELCOME MY YOUNG BOYS",
+      "JP": "こんにちは 若い子たち",
+      "KR": "내 젊은 아이들을 환영합니다"
+    }
   },
   "THE GUARDS IN THE BACK ARE A BIT SLOW": {
     "Translation": "THE GUARDS IN THE BACK ARE A BIT SLOW",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "背上的警卫是很慢的。",
+      "TW": "背上的警衛是很慢的。",
+      "US": "THE GUARDS IN THE BACK ARE A BIT SLOW",
+      "JP": "後ろの警備員は少し遅い。",
+      "KR": "뒷면에 있는 경비원은 조금 늦게"
+    }
   },
   "JUST LET THEM THINK FOR A WHILE": {
     "Translation": "JUST LET THEM THINK FOR A WHILE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让他想一想一会儿",
+      "TW": "讓他想一想一會兒",
+      "US": "JUST LET THEM THINK FOR A WHILE",
+      "JP": "しばらく考えてあげて",
+      "KR": "한동안 생각해 보자."
+    }
   },
   "THEY WERE THINKING ABOUT PIZZA": {
     "Translation": "THEY WERE THINKING ABOUT PIZZA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "想起披萨。",
+      "TW": "想起披薩。",
+      "US": "THEY WERE THINKING ABOUT PIZZA",
+      "JP": "ピザについて考えていた。",
+      "KR": "그들은 피자에 대해 생각하고 있었다."
+    }
   },
   "PATH OPENING IN 30 SECONDS": {
     "Translation": "PATH OPENING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内开启路径",
+      "TW": "30秒內開啟路徑",
+      "US": "PATH OPENING IN 30 SECONDS",
+      "JP": "30秒で開く道",
+      "KR": "30초 만에 열리는 길"
+    }
   },
   "PATH OPENING IN 10 SECONDS": {
     "Translation": "PATH OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内开启路径",
+      "TW": "10秒內開啟路徑",
+      "US": "PATH OPENING IN 10 SECONDS",
+      "JP": "10秒で開く道",
+      "KR": "10초 만에 열리는 길"
+    }
   },
   "PATH OPENING IN 5 SECONDS": {
     "Translation": "PATH OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内开启路径",
+      "TW": "5秒內開啟路徑",
+      "US": "PATH OPENING IN 5 SECONDS",
+      "JP": "5秒で開く道",
+      "KR": "5초 만에 열리는 길"
+    }
   },
   "PATH IS OPEN": {
     "Translation": "PATH IS OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路已打通！",
+      "TW": "路已打通！",
+      "US": "The path is open!",
+      "JP": "道が開いた！",
+      "KR": "길이 열렸습니다!"
+    }
   },
   "PATH OPENING IN 20 SECONDS": {
     "Translation": "PATH OPENING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内开启路径",
+      "TW": "20秒內開啟路徑",
+      "US": "PATH OPENING IN 20 SECONDS",
+      "JP": "20秒で開く道",
+      "KR": "20초 만에 열리는 길"
+    }
   },
   "YOU NEED TO EAT SOME PRINGLES": {
     "Translation": "YOU NEED TO EAT SOME PRINGLES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你需要吃一些食物。",
+      "TW": "你需要吃一些食物。",
+      "US": "YOU NEED TO EAT SOME PRINGLES",
+      "JP": "いくつかのプリングルを食べる必要があります。",
+      "KR": "당신은 몇 개의 링크를 먹어야합니다."
+    }
   },
   "HANG ON WHILE THE DOOR OPENS": {
     "Translation": "HANG ON WHILE THE DOOR OPENS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当门打开时保持",
+      "TW": "當門開啟時保持",
+      "US": "HANG ON WHILE THE DOOR OPENS",
+      "JP": "ドアが開く時には、",
+      "KR": "문이 열릴 때 멈춰라"
+    }
   },
   "5 SECONDS LEFT": {
     "Translation": "5 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "YOU ATE THE PRINGLES": {
     "Translation": "YOU ATE THE PRINGLES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你打了戒指",
+      "TW": "你打了戒指",
+      "US": "YOU ATE THE PRINGLES",
+      "JP": "あなたがたは捕らえられた。",
+      "KR": "당신은  ⁇ 을  ⁇ 니다."
+    }
   },
   "YOU SCUM": {
     "Translation": "YOU SCUM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你骗了",
+      "TW": "你騙了",
+      "US": "YOU SCUM",
+      "JP": "あなたは恥ずかしい",
+      "KR": "당신은 거짓말"
+    }
   },
   "STEP ON THE TRAM PLEASE": {
     "Translation": "STEP ON THE TRAM PLEASE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走路路,请",
+      "TW": "走路路,請",
+      "US": "STEP ON THE TRAM PLEASE",
+      "JP": "トラムで歩いてください。",
+      "KR": "트램에 걸어보세요"
+    }
   },
   "TRAM IS LEAVING IN 10 SECONDS": {
     "Translation": "TRAM IS LEAVING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在10秒内运行",
+      "TW": "火車在10秒內執行",
+      "US": "TRAM IS LEAVING IN 10 SECONDS",
+      "JP": "トラムは10秒で走る。",
+      "KR": "트램은 10초 안에 움직인다."
+    }
   },
   "TRAM IS LEAVING IN 5 SECONDS": {
     "Translation": "TRAM IS LEAVING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在5秒内运行",
+      "TW": "火車在5秒內執行",
+      "US": "TRAM IS LEAVING IN 5 SECONDS",
+      "JP": "トラムは5秒で走る。",
+      "KR": "트램은 5초 안에 움직인다."
+    }
   },
   "TRAM IS LEAVING": {
     "Translation": "TRAM IS LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车正在运行",
+      "TW": "電車正在執行",
+      "US": "TRAM IS LEAVING",
+      "JP": "トラムが走る",
+      "KR": "트램이 가고 있습니다."
+    }
   },
   "DEFEND FOR 20 SECONDS": {
     "Translation": "DEFEND FOR 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "DEFEND FOR 20 SECONDS",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "WELCOME TO THE BEST KOREAN BALLOON": {
     "Translation": "WELCOME TO THE BEST KOREAN BALLOON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到韩国最佳舞蹈",
+      "TW": "歡迎來到韓國最佳舞蹈",
+      "US": "WELCOME TO THE BEST KOREAN BALLOON",
+      "JP": "最高の韓国風船へようこそ。",
+      "KR": "최고의 한국 풍선에 오신 것을 환영합니다"
+    }
   },
   "SPONSORED BY PRINGLES": {
     "Translation": "SPONSORED BY PRINGLES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 Pringles 赞助",
+      "TW": "由 Pringles 贊助",
+      "US": "SPONSORED BY PRINGLES",
+      "JP": "プリングルによるサポート",
+      "KR": "프린글에 의해 지원"
+    }
   },
   "BALLOON DOORS WILL OPEN IN 10 SECONDS": {
     "Translation": "BALLOON DOORS WILL OPEN IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "气球门将在10秒内打开",
+      "TW": "氣球門將在10秒內開啟",
+      "US": "BALLOON DOORS WILL OPEN IN 10 SECONDS",
+      "JP": "ボールドアは10秒で開きます。",
+      "KR": "발로온 문은 10초 안에 열립니다."
+    }
   },
   "BALLOON DOORS WILL OPEN IN 5 SECONDS": {
     "Translation": "BALLOON DOORS WILL OPEN IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "气球大门将在5秒内打开",
+      "TW": "氣球大門將在5秒內開啟",
+      "US": "BALLOON DOORS WILL OPEN IN 5 SECONDS",
+      "JP": "バルロンドアは5秒で開きます。",
+      "KR": "발로온 문은 5초 안에 열립니다."
+    }
   },
   "BALLOON DOORS ARE OPENING": {
     "Translation": "BALLOON DOORS ARE OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "气球门正在开放",
+      "TW": "氣球門正在開放",
+      "US": "BALLOON DOORS ARE OPENING",
+      "JP": "バルセロナのドアがオープン",
+      "KR": "발코니 문이 열려 있습니다."
+    }
   },
   "BALLOON IS LEAVING": {
     "Translation": "BALLOON IS LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "芭蕾舞正在下载",
+      "TW": "芭蕾舞正在下載",
+      "US": "BALLOON IS LEAVING",
+      "JP": "バルセロナが走る",
+      "KR": "발레가 가고 있다."
+    }
   },
   "ENJOY THE RIDE WHILE MURDERING": {
     "Translation": "ENJOY THE RIDE WHILE MURDERING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "享受骑行时的谋杀",
+      "TW": "享受騎行時的謀殺",
+      "US": "ENJOY THE RIDE WHILE MURDERING",
+      "JP": "レースを楽しみながら殺す",
+      "KR": "살인하는 동안 운전하는 것을 즐기십시오."
+    }
   },
   "DESTINATION ETA - 30 SECONDS": {
     "Translation": "DESTINATION ETA - 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目的地 ETA - 30 秒",
+      "TW": "目的地 ETA - 30 秒",
+      "US": "DESTINATION ETA - 30 SECONDS",
+      "JP": "ターゲット エタ - 30秒",
+      "KR": "목적지 ETA - 30 초"
+    }
   },
   "DESTINATION ETA - 20 SECONDS": {
     "Translation": "DESTINATION ETA - 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目的地 ETA - 20秒",
+      "TW": "目的地 ETA - 20秒",
+      "US": "DESTINATION ETA - 20 SECONDS",
+      "JP": "目的地:エタ20秒",
+      "KR": "목적지 ETA - 20 초"
+    }
   },
   "DESTINATION ETA - 10 SECONDS": {
     "Translation": "DESTINATION ETA - 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目的地 ETA - 10 秒",
+      "TW": "目的地 ETA - 10 秒",
+      "US": "DESTINATION ETA - 10 SECONDS",
+      "JP": "ターゲット エタ 10秒",
+      "KR": "목적지 ETA - 10 초"
+    }
   },
   "DESTINATION ETA - 5 SECONDS": {
     "Translation": "DESTINATION ETA - 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目的地 ETA - 5 秒",
+      "TW": "目的地 ETA - 5 秒",
+      "US": "DESTINATION ETA - 5 SECONDS",
+      "JP": "ターゲット エタ - 5秒",
+      "KR": "목적지 ETA - 5 초"
+    }
   },
   "DESTINATION REACHED": {
     "Translation": "DESTINATION REACHED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目的地接收",
+      "TW": "目的地接收",
+      "US": "DESTINATION REACHED",
+      "JP": "目的地 到着",
+      "KR": "목적지 접근"
+    }
   },
   "ELEVATOR IS LEAVING IN 30 SECONDS": {
     "Translation": "ELEVATOR IS LEAVING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在30秒内下跌",
+      "TW": "電梯在30秒內下跌",
+      "US": "ELEVATOR IS LEAVING IN 30 SECONDS",
+      "JP": "エレベーターは30秒で上昇",
+      "KR": "엘리베이터가 30초 안에 떨어진다."
+    }
   },
   "ELEVATOR IS COMING IN 10 SECONDS": {
     "Translation": "ELEVATOR IS COMING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在10秒内到达",
+      "TW": "電梯在10秒內到達",
+      "US": "ELEVATOR IS COMING IN 10 SECONDS",
+      "JP": "エレベーターが10秒で到着。",
+      "KR": "엘리베이터가 10초 안에 도착합니다."
+    }
   },
   "ELEVATOR IS COMING IN 5 SECONDS": {
     "Translation": "ELEVATOR IS COMING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降机在5秒内到达",
+      "TW": "升降機在5秒內到達",
+      "US": "ELEVATOR IS COMING IN 5 SECONDS",
+      "JP": "エレベーターが5秒で到着",
+      "KR": "엘리베이터가 5초 안에 도착합니다."
+    }
   },
   "SOLVE THE BEST KOREAN PUZZLE": {
     "Translation": "SOLVE THE BEST KOREAN PUZZLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "解决最好的韩国泡沫",
+      "TW": "解決最好的韓國泡沫",
+      "US": "SOLVE THE BEST KOREAN PUZZLE",
+      "JP": "韓国最強のパズル解除",
+      "KR": "최고의 한국 푸즈를 해결하기"
+    }
   },
   "IF YOU ARE NAUGHTY YOU WILL DIE": {
     "Translation": "IF YOU ARE NAUGHTY YOU WILL DIE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你在那里,你会死的。",
+      "TW": "如果你在那裡,你會死的。",
+      "US": "IF YOU ARE NAUGHTY YOU WILL DIE",
+      "JP": "もしあなたが近づいたら、あなたは死ぬ。",
+      "KR": "만약 당신이 가까이 있다면, 당신은 죽을 것이다."
+    }
   },
   "ELEVATOR IS COMING": {
     "Translation": "ELEVATOR IS COMING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ELEVATOR IS COMING",
+      "JP": "エレベーターが来る",
+      "KR": "엘리베이터가 다가오고 있습니다."
+    }
   },
   "HAIL BEST KOREA": {
     "Translation": "HAIL BEST KOREA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "韩国最美",
+      "TW": "韓國最美",
+      "US": "HAIL BEST KOREA",
+      "JP": "韓国最良",
+      "KR": "최고의 한국"
+    }
   },
   "YOU DID IT": {
     "Translation": "YOU DID IT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你说了",
+      "TW": "你說了",
+      "US": "YOU DID IT",
+      "JP": "あなたは言った",
+      "KR": "당신은 그것을"
+    }
   },
   "BEST KOREA DOOR IS OPENING IN 5 SECONDS": {
     "Translation": "BEST KOREA DOOR IS OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳韩国门在5秒内开放",
+      "TW": "最佳韓國門在5秒內開放",
+      "US": "BEST KOREA DOOR IS OPENING IN 5 SECONDS",
+      "JP": "韓国最良のドアが5秒で開く",
+      "KR": "최고의 한국 문은 5초 만에 열립니다."
+    }
   },
   "BEST KOREA DOOR IS CLOSING IN 5 SECONDS": {
     "Translation": "BEST KOREA DOOR IS CLOSING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳韩国门在5秒内关闭",
+      "TW": "最佳韓國門在5秒內關閉",
+      "US": "BEST KOREA DOOR IS CLOSING IN 5 SECONDS",
+      "JP": "韓国最良のドアが5秒で閉鎖",
+      "KR": ""
+    }
   },
   "BEST KOREA DOOR IS CLOSING": {
     "Translation": "BEST KOREA DOOR IS CLOSING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳韩国门关闭",
+      "TW": "最佳韓國門關閉",
+      "US": "BEST KOREA DOOR IS CLOSING",
+      "JP": "最良の韓国ドアが閉鎖",
+      "KR": ""
+    }
   },
   "STAGE 1 WON": {
     "Translation": "STAGE 1 WON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 1 WON",
+      "JP": "ステージ1 WON",
+      "KR": "단계 1 WON"
+    }
   },
   "WELCOME...": {
     "Translation": "WELCOME...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎...",
+      "TW": "歡迎...",
+      "US": "WELCOME...",
+      "JP": "ようこそ...",
+      "KR": "환영..."
+    }
   },
   "..TO BEST KOREA!": {
     "Translation": "..TO BEST KOREA!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "韩国最好的!",
+      "TW": "韓國最好的!",
+      "US": "..TO BEST KOREA!",
+      "JP": "最高の韓国!",
+      "KR": "한국에서 가장 좋은 곳!"
+    }
   },
   "DOOR OPENING IN 10 SECONDS": {
     "Translation": "DOOR OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "DOOR OPENING IN 5 SECONDS": {
     "Translation": "DOOR OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "A BOY HAS BLOWN YOU AWAY": {
     "Translation": "A BOY HAS BLOWN YOU AWAY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个男孩会蓝你",
+      "TW": "一個男孩會藍你",
+      "US": "A BOY HAS BLOWN YOU AWAY",
+      "JP": "男の子があなたを青くする",
+      "KR": "아기가 당신을 괴롭히는 것"
+    }
   },
   "BOMB PLANTED": {
     "Translation": "BOMB PLANTED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸植物",
+      "TW": "爆炸植物",
+      "US": "BOMB PLANTED",
+      "JP": "爆弾植え",
+      "KR": "폭탄이 심어"
+    }
   },
   "DEFEND FOR 40 SECONDS": {
     "Translation": "DEFEND FOR 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "DEFEND FOR 40 SECONDS",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   "DEFEND FOR 30 SECONDS": {
     "Translation": "DEFEND FOR 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "DEFEND FOR 30 SECONDS",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "DEFEND FOR 10 SECONDS": {
     "Translation": "DEFEND FOR 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "DEFEND FOR 10 SECONDS",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   "DEFEND FOR 5 SECONDS": {
     "Translation": "DEFEND FOR 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 5 秒！",
+      "TW": "守住 5 秒！",
+      "US": "DEFEND FOR 5 SECONDS",
+      "JP": "5秒間持ちこたえろ！",
+      "KR": "5초 동안 버텨!"
+    }
   },
   "FALL BACK": {
     "Translation": "FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "MAIN GATE IS OPENING IN 15 SECONDS": {
     "Translation": "MAIN GATE IS OPENING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首门在15秒内打开",
+      "TW": "首門在15秒內開啟",
+      "US": "MAIN GATE IS OPENING IN 15 SECONDS",
+      "JP": "メインドアは15秒で開きます。",
+      "KR": "15초 안에 문이 열립니다."
+    }
   },
   "DOUBLE DOOBER GATES ARE OPENING IN 30 SECONDS": {
     "Translation": "DOUBLE DOOBER GATES ARE OPENING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "双门门将在30秒内开放",
+      "TW": "雙門門將在30秒內開放",
+      "US": "DOUBLE DOOBER GATES ARE OPENING IN 30 SECONDS",
+      "JP": "ダブルドアゲートは30秒で開きます。",
+      "KR": "두 개의 문이 30초 안에 열립니다."
+    }
   },
   "MAIN GATE IS OPENING": {
     "Translation": "MAIN GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我的门正在打开",
+      "TW": "我的門正在開啟",
+      "US": "MAIN GATE IS OPENING",
+      "JP": "ドアがオープン",
+      "KR": "내 문이 열려있다"
+    }
   },
   "DOUBLE DOOBER GATES ARE OPENING IN 15 SECONDS": {
     "Translation": "DOUBLE DOOBER GATES ARE OPENING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "双门门将在15秒内开放",
+      "TW": "雙門門將在15秒內開放",
+      "US": "DOUBLE DOOBER GATES ARE OPENING IN 15 SECONDS",
+      "JP": "ダブルドアゲートは15秒で開きます。",
+      "KR": "두 개의 문은 15 초 안에 열립니다."
+    }
   },
   "DOUBLE DOOBER GATES ARE OPENING": {
     "Translation": "DOUBLE DOOBER GATES ARE OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "双门门正在开放",
+      "TW": "雙門門正在開放",
+      "US": "DOUBLE DOOBER GATES ARE OPENING",
+      "JP": "ダブルドアゲートがオープン",
+      "KR": "두 개의 문이 열려 있습니다."
+    }
   },
   "FATHER GATE IS OPENING IN 20 SECONDS": {
     "Translation": "FATHER GATE IS OPENING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "父亲之门在20秒内开放",
+      "TW": "父親之門在20秒內開放",
+      "US": "FATHER GATE IS OPENING IN 20 SECONDS",
+      "JP": "父の門は20秒で開きます。",
+      "KR": "아버지 문은 20초 만에 열립니다."
+    }
   },
   "FATHER GATE IS OPENING IN 5 SECONDS": {
     "Translation": "FATHER GATE IS OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "父亲之门在5秒内开放",
+      "TW": "父親之門在5秒內開放",
+      "US": "FATHER GATE IS OPENING IN 5 SECONDS",
+      "JP": "父の門が5秒で開きます。",
+      "KR": "아버지 문은 5초 만에 열립니다."
+    }
   },
   "FATHER GATE IS OPENING": {
     "Translation": "FATHER GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "父亲之门开放",
+      "TW": "父親之門開放",
+      "US": "FATHER GATE IS OPENING",
+      "JP": "父の門が開かれている。",
+      "KR": "아버지 문이 열려 있습니다."
+    }
   },
   "ALLEY GATE IS OPENING IN 15 SECONDS": {
     "Translation": "ALLEY GATE IS OPENING IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "艾利门在15秒内开放",
+      "TW": "艾利門在15秒內開放",
+      "US": "ALLEY GATE IS OPENING IN 15 SECONDS",
+      "JP": "エレイ・ゲートが15秒でオープン",
+      "KR": "앨리 게이트는 15초 만에 열립니다."
+    }
   },
   "ALLEY GATE IS OPENING": {
     "Translation": "ALLEY GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "艾莉·门开门",
+      "TW": "艾莉·門開門",
+      "US": "ALLEY GATE IS OPENING",
+      "JP": "エリゲートがオープン",
+      "KR": "앨리 게이트가 열려 있습니다."
+    }
   },
   "BIG BEST GATE OPENING IN 50 SECONDS": {
     "Translation": "BIG BEST GATE OPENING IN 50 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门在50秒内开门",
+      "TW": "大門在50秒內開門",
+      "US": "BIG BEST GATE OPENING IN 50 SECONDS",
+      "JP": "50秒で最良のドアがオープン",
+      "KR": "50초 만에 가장 큰 문을 열어보세요."
+    }
   },
   "BIG BEST GATE OPENING IN 20 SECONDS": {
     "Translation": "BIG BEST GATE OPENING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳门在20秒内打开",
+      "TW": "最佳門在20秒內開啟",
+      "US": "BIG BEST GATE OPENING IN 20 SECONDS",
+      "JP": "20秒で最良のドアがオープン",
+      "KR": "20초 만에 가장 큰 문이 열립니다."
+    }
   },
   "BIG BEST GATE OPENING IN 10 SECONDS": {
     "Translation": "BIG BEST GATE OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳门在10秒内打开",
+      "TW": "最佳門在10秒內開啟",
+      "US": "BIG BEST GATE OPENING IN 10 SECONDS",
+      "JP": "10秒で最良のドアがオープン",
+      "KR": "10초 만에 가장 큰 문이 열립니다."
+    }
   },
   "BIG BEST GATE OPENING IN 5 SECONDS": {
     "Translation": "BIG BEST GATE OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳门在5秒内打开",
+      "TW": "最佳門在5秒內開啟",
+      "US": "BIG BEST GATE OPENING IN 5 SECONDS",
+      "JP": "5秒で最良のドアがオープン",
+      "KR": "5초 만에 가장 큰 문이 열립니다."
+    }
   },
   "BIG BEST GATE IS OPENING": {
     "Translation": "BIG BEST GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最佳大门开门",
+      "TW": "最佳大門開門",
+      "US": "BIG BEST GATE IS OPENING",
+      "JP": "最良のドアがオープン",
+      "KR": "최고의 문이 열리고 있습니다."
+    }
   },
   "BIG BEST KIM IS PROUD": {
     "Translation": "BIG BEST KIM IS PROUD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谁是谁是谁是谁是谁是谁是谁",
+      "TW": "誰是誰是誰是誰是誰是誰是誰",
+      "US": "BIG BEST KIM IS PROUD",
+      "JP": "最悪のキム・ソウド",
+      "KR": "가장 좋은 사람은 누구인가"
+    }
   },
   "HAVE TWO PRINGLES": {
     "Translation": "HAVE TWO PRINGLES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有两根手指",
+      "TW": "有兩根手指",
+      "US": "HAVE TWO PRINGLES",
+      "JP": "二つの指輪がある",
+      "KR": "두 개의 링크가 있습니다."
+    }
   },
   "ALLEYWAY GATE IS OPENING IN 20 SECONDS": {
     "Translation": "ALLEYWAY GATE IS OPENING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "艾利威门在20秒内开放",
+      "TW": "艾利威門在20秒內開放",
+      "US": "ALLEYWAY GATE IS OPENING IN 20 SECONDS",
+      "JP": "アレイウェイゲートが20秒で開く",
+      "KR": "알리웨이 게이트는 20초 만에 열립니다."
+    }
   },
   "ALLEYWAY GATE IS OPENING IN 5 SECONDS": {
     "Translation": "ALLEYWAY GATE IS OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ALLEYWAY GATE IS OPENING IN 5 SECONDS",
+      "JP": "アレイウェイゲートが5秒でオープン",
+      "KR": "알리웨이 게이트는 5초 만에 열립니다."
+    }
   },
   "ALLEYWAY GATE IS OPENING": {
     "Translation": "ALLEYWAY GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "艾利威门开放",
+      "TW": "艾利威門開放",
+      "US": "ALLEYWAY GATE IS OPENING",
+      "JP": "エレイウェイゲートがオープン",
+      "KR": "엘리베이터 문이 열리고 있습니다."
+    }
   },
   "APARTMENT DOOR OPENING IN 30 SECONDS": {
     "Translation": "APARTMENT DOOR OPENING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "公寓门在30秒内开放",
+      "TW": "公寓門在30秒內開放",
+      "US": "APARTMENT DOOR OPENING IN 30 SECONDS",
+      "JP": "アパートのドアは30秒で開きます。",
+      "KR": "아파트 문 30초 만에 열립니다."
+    }
   },
   "WAIT...": {
     "Translation": "WAIT...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等...",
+      "TW": "等...",
+      "US": "WAIT...",
+      "JP": "待つ...",
+      "KR": "기다려..."
+    }
   },
   "SOMETHING IS ABOUT TO HAPPEN": {
     "Translation": "SOMETHING IS ABOUT TO HAPPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有时是关于成功的。",
+      "TW": "有時是關於成功的。",
+      "US": "SOMETHING IS ABOUT TO HAPPEN",
+      "JP": "ある時、ハッピーについて",
+      "KR": "때로는 행복에 관한 것"
+    }
   },
   "WATCH OUT": {
     "Translation": "WATCH OUT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外观",
+      "TW": "外觀",
+      "US": "WATCH OUT",
+      "JP": "外見",
+      "KR": "밖으로 나가라"
+    }
   },
   "IT'S BABY BOY KIM": {
     "Translation": "IT'S BABY BOY KIM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是宝贝男孩金",
+      "TW": "這是寶貝男孩金",
+      "US": "IT'S BABY BOY KIM",
+      "JP": "ベイビー・ボーイ・キム",
+      "KR": "아기 키미 아기 키미"
+    }
   },
   "RUN FOR IT": {
     "Translation": "RUN FOR IT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跑到它",
+      "TW": "跑到它",
+      "US": "RUN FOR IT",
+      "JP": "走るために",
+      "KR": "그것을 위해 달리기"
+    }
   },
   "SOLDIERS INCOMING": {
     "Translation": "SOLDIERS INCOMING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "战士收入",
+      "TW": "戰士收入",
+      "US": "SOLDIERS INCOMING",
+      "JP": "収入兵士",
+      "KR": "전사 수입"
+    }
   },
   "DADDY DOOR IS OPENING IN 30 SECONDS": {
     "Translation": "DADDY DOOR IS OPENING IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DADDY DOOR IS OPENING IN 30 SECONDS",
+      "JP": "ダディ・ドアは30秒で開きます。",
+      "KR": ""
+    }
   },
   "DEFEND HARD": {
     "Translation": "DEFEND HARD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守硬",
+      "TW": "防守硬",
+      "US": "DEFEND HARD",
+      "JP": "防御ハード",
+      "KR": "하드 방어"
+    }
   },
   "SHORTCUT GATE IS OPENING IN 5 SECONDS": {
     "Translation": "SHORTCUT GATE IS OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "短期门在5秒内开放",
+      "TW": "短期門在5秒內開放",
+      "US": "SHORTCUT GATE IS OPENING IN 5 SECONDS",
+      "JP": "ショートドアは5秒で開きます。",
+      "KR": "짧은 문은 5초 만에 열립니다."
+    }
   },
   "SHORTCUT GATE IS OPENING": {
     "Translation": "SHORTCUT GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "短门开门",
+      "TW": "短門開門",
+      "US": "SHORTCUT GATE IS OPENING",
+      "JP": "ショートドアが開かれている。",
+      "KR": "짧은 문이 열리고 있습니다."
+    }
   },
   "DADDY DOOR IS OPENING IN 5 SECONDS": {
     "Translation": "DADDY DOOR IS OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DADDY DOOR IS OPENING IN 5 SECONDS",
+      "JP": "ダディ・ドアが5秒で開きます。",
+      "KR": ""
+    }
   },
   "DADDY DOOR IS OPENING": {
     "Translation": "DADDY DOOR IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DADDY DOOR IS OPENING",
+      "JP": "ダディ・ドアがオープン",
+      "KR": "다디 문이 열려 있습니다."
+    }
   },
   "DID DADDY HURT YA?": {
     "Translation": "DID DADDY HURT YA?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,Daddy Hurt 是吗?",
+      "TW": "是的,Daddy Hurt 是嗎?",
+      "US": "DID DADDY HURT YA?",
+      "JP": "ダディ・ハートは?",
+      "KR": "아버지께서 던져주셨나요?"
+    }
   },
   "WHERE DID DADDY DIDDLE YA?": {
     "Translation": "WHERE DID DADDY DIDDLE YA?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "老爷子说了什么?",
+      "TW": "老爺子說了什麼?",
+      "US": "WHERE DID DADDY DIDDLE YA?",
+      "JP": "ダディ・ディッドルはどこで言ったの?",
+      "KR": "어디서 할아버지 디델이 말했을까?"
+    }
   },
   "GET TO THE MIDDLE": {
     "Translation": "GET TO THE MIDDLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到中间",
+      "TW": "走到中間",
+      "US": "GET TO THE MIDDLE",
+      "JP": "ミッドルへ行く",
+      "KR": "중간에 가서"
+    }
   },
   "YOU WILL BE SAFE THERE": {
     "Translation": "YOU WILL BE SAFE THERE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你会在这里安全。",
+      "TW": "你會在這裡安全。",
+      "US": "YOU WILL BE SAFE THERE",
+      "JP": "あなたはそこで安全になる",
+      "KR": "여기서 안전하게 지내시길 바랍니다"
+    }
   },
   "IT IS COMING...": {
     "Translation": "IT IS COMING...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将到来......",
+      "TW": "即將到來......",
+      "US": "IT IS COMING...",
+      "JP": "来る...",
+      "KR": "그것은 오고있다..."
+    }
   },
   "YOUNG BABY KIM IS DEAD": {
     "Translation": "YOUNG BABY KIM IS DEAD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "未成年人金正恩死了",
+      "TW": "未成年人金正恩死了",
+      "US": "YOUNG BABY KIM IS DEAD",
+      "JP": "キムが亡くなった少年",
+      "KR": "젊은 아기 김이 죽었다."
+    }
   },
   "TAKE SHELTER INSIDE": {
     "Translation": "TAKE SHELTER INSIDE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "带上枪",
+      "TW": "帶上槍",
+      "US": "TAKE SHELTER INSIDE",
+      "JP": "シェルター入り",
+      "KR": "내부에 총격수"
+    }
   },
   "WHAT HAVE YOU DONE...": {
     "Translation": "WHAT HAVE YOU DONE...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你给了什么......",
+      "TW": "你給了什麼......",
+      "US": "WHAT HAVE YOU DONE...",
+      "JP": "あなたが与えたものは・・・",
+      "KR": "당신이 주는 것은 무엇인가..."
+    }
   },
   "ZOMBIES RELEASE IN 5 SECONDS": {
     "Translation": "ZOMBIES RELEASE IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在5秒内释放",
+      "TW": "殭屍在5秒內釋放",
+      "US": "ZOMBIES RELEASE IN 5 SECONDS",
+      "JP": "ゾンビが5秒でリリース",
+      "KR": "좀비가 5초 만에 풀려나간다."
+    }
   },
   "ZOMBIES RELEASE IN 4 SECONDS": {
     "Translation": "ZOMBIES RELEASE IN 4 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在4秒内释放",
+      "TW": "殭屍在4秒內釋放",
+      "US": "ZOMBIES RELEASE IN 4 SECONDS",
+      "JP": "ゾンビが4秒でリリース",
+      "KR": "좀비가 4초 만에 풀려난다."
+    }
   },
   "ZOMBIES RELEASE IN 3 SECONDS": {
     "Translation": "ZOMBIES RELEASE IN 3 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES RELEASE IN 3 SECONDS",
+      "JP": "ゾンビが3秒でリリース",
+      "KR": "좀비가 3초 만에 풀려나간다."
+    }
   },
   "ZOMBIES RELEASE IN 2 SECONDS": {
     "Translation": "ZOMBIES RELEASE IN 2 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES RELEASE IN 2 SECONDS",
+      "JP": "ゾンビが2秒でリリース",
+      "KR": "좀비가 2초 만에 풀려나간다."
+    }
   },
   "ZOMBIES RELEASE IN 1 SECONDS": {
     "Translation": "ZOMBIES RELEASE IN 1 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES RELEASE IN 1 SECONDS",
+      "JP": "ゾンビが1秒でリリース",
+      "KR": "좀비가 1초 만에 풀려나간다."
+    }
   },
   "ZOMBIES ARE RELEASED": {
     "Translation": "ZOMBIES ARE RELEASED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被释放",
+      "TW": "殭屍被釋放",
+      "US": "ZOMBIES ARE RELEASED",
+      "JP": "ゾンビが解放",
+      "KR": "좀비가 풀려났다."
+    }
   },
   "DOOR IS CLOSING": {
     "Translation": "DOOR IS CLOSING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭",
+      "TW": "門關閉",
+      "US": "DOOR IS CLOSING",
+      "JP": "ドアが閉まっている",
+      "KR": "문이 닫혀있다"
+    }
   },
   "STAGE 2 WON": {
     "Translation": "STAGE 2 WON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第2集 温",
+      "TW": "第2集 溫",
+      "US": "STAGE 2 WON",
+      "JP": "ステージ2 WON",
+      "KR": "단계 2 WON"
+    }
   },
   "ZOMBIE SURF PROTECTOR IS NOW ACTIVE": {
     "Translation": "ZOMBIE SURF PROTECTOR IS NOW ACTIVE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE SURF PROTECTOR IS NOW ACTIVE",
+      "JP": "",
+      "KR": ""
+    }
   },
   "DEFEND FOR SOME TIME": {
     "Translation": "DEFEND FOR SOME TIME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守一段时间",
+      "TW": "防守一段時間",
+      "US": "DEFEND FOR SOME TIME",
+      "JP": "しばらく防衛",
+      "KR": "잠시 동안 방어"
+    }
   },
   "THE GATES WILL OPEN IN BALANCED ORDER": {
     "Translation": "THE GATES WILL OPEN IN BALANCED ORDER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将以平衡的顺序开放",
+      "TW": "門將以平衡的順序開放",
+      "US": "THE GATES WILL OPEN IN BALANCED ORDER",
+      "JP": "門はバランスのとれた順序で開きます。",
+      "KR": "문은 균형 잡힌 순서로 열립니다."
+    }
   },
   "UPPER GATE IS OPENING": {
     "Translation": "UPPER GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一门门开门",
+      "TW": "上一門門開門",
+      "US": "UPPER GATE IS OPENING",
+      "JP": "トップドアがオープン",
+      "KR": "상단 문이 열리고 있습니다."
+    }
   },
   "MID GATE IS OPENING": {
     "Translation": "MID GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中门开门",
+      "TW": "中門開門",
+      "US": "MID GATE IS OPENING",
+      "JP": "ミッドゲートがオープン",
+      "KR": "중간 문이 열려 있습니다."
+    }
   },
   "LOWER GATE IS OPENING": {
     "Translation": "LOWER GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下门开门",
+      "TW": "下門開門",
+      "US": "LOWER GATE IS OPENING",
+      "JP": "下の門が開かれている。",
+      "KR": "낮은 문이 열리고 있습니다."
+    }
   },
   "DRAWBRIDGE IS OPENING IN 40 SECONDS": {
     "Translation": "DRAWBRIDGE IS OPENING IN 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在40秒内开放",
+      "TW": "火車在40秒內開放",
+      "US": "DRAWBRIDGE IS OPENING IN 40 SECONDS",
+      "JP": "ドライブブリッジは40秒でオープン",
+      "KR": "드래그브리지 40초 만에 열립니다."
+    }
   },
   "DRAWBRIDGE IS OPENING IN 5 SECONDS": {
     "Translation": "DRAWBRIDGE IS OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在5秒内开放",
+      "TW": "火車在5秒內開放",
+      "US": "DRAWBRIDGE IS OPENING IN 5 SECONDS",
+      "JP": "ドライブブリッジが5秒でオープン",
+      "KR": "드래그브리지가 5초 만에 열립니다."
+    }
   },
   "DRAWBRIDGE IS OPENING": {
     "Translation": "DRAWBRIDGE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "德拉布里奇开幕式",
+      "TW": "德拉布裡奇開幕式",
+      "US": "DRAWBRIDGE IS OPENING",
+      "JP": "ドライブブリッジがオープン",
+      "KR": "드라이브가 열리고 있습니다."
+    }
   },
   "RAM RANCH WILL WELCOME YOU IN 30 SECONDS": {
     "Translation": "RAM RANCH WILL WELCOME YOU IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "RAM RANCH 将在 30 秒内欢迎您",
+      "TW": "RAM RANCH 將在 30 秒內歡迎您",
+      "US": "RAM RANCH WILL WELCOME YOU IN 30 SECONDS",
+      "JP": "RAM RANCHは30秒であなたを歓迎します。",
+      "KR": "RAM RANCH는 30초 안에 여러분을 환영합니다."
+    }
   },
   "RAM RANCH WILL WELCOME YOU IN 5 SECONDS": {
     "Translation": "RAM RANCH WILL WELCOME YOU IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "RAM RANCH 将在 5 秒内欢迎您",
+      "TW": "RAM RANCH 將在 5 秒內歡迎您",
+      "US": "RAM RANCH WILL WELCOME YOU IN 5 SECONDS",
+      "JP": "RAM RANCHは5秒であなたを歓迎します。",
+      "KR": "RAM RANCH는 5초 안에 여러분을 환영합니다."
+    }
   },
   "WELCOME TO RAM RANCH": {
     "Translation": "WELCOME TO RAM RANCH",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到Ram Ranch",
+      "TW": "歡迎來到Ram Ranch",
+      "US": "WELCOME TO RAM RANCH",
+      "JP": "ラムランチへようこそ",
+      "KR": "라마 랭크에 오신 것을 환영합니다."
+    }
   },
   "THE PLACE WHERE MAGIC HAPPENS": {
     "Translation": "THE PLACE WHERE MAGIC HAPPENS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔法发生的地方",
+      "TW": "魔法發生的地方",
+      "US": "THE PLACE WHERE MAGIC HAPPENS",
+      "JP": "魔法が起こる場所",
+      "KR": "마법이 일어나는 곳"
+    }
   },
   "THE INNER RAM DOORS WILL OPEN IN 30 SECONDS": {
     "Translation": "THE INNER RAM DOORS WILL OPEN IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "内置 RAM 门将在 30 秒内打开",
+      "TW": "內建 RAM 門將在 30 秒內開啟",
+      "US": "THE INNER RAM DOORS WILL OPEN IN 30 SECONDS",
+      "JP": "内部のRAMドアは30秒で開きます。",
+      "KR": "내부 RAM 문은 30초 안에 열립니다."
+    }
   },
   "ZOMBIES HAVE RAMMED ONE OF THE PATHS": {
     "Translation": "ZOMBIES HAVE RAMMED ONE OF THE PATHS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸走了一条路",
+      "TW": "殭屍走了一條路",
+      "US": "ZOMBIES HAVE RAMMED ONE OF THE PATHS",
+      "JP": "ゾンビは一つの道を踏み出した。",
+      "KR": "좀비는 한 가지 길을 걷고 있다."
+    }
   },
   "YOU BETTER DEFEND HARDER NEXT TIME": {
     "Translation": "YOU BETTER DEFEND HARDER NEXT TIME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你最好在下一刻防守。",
+      "TW": "你最好在下一刻防守。",
+      "US": "YOU BETTER DEFEND HARDER NEXT TIME",
+      "JP": "次回はもっと厳しく防御します。",
+      "KR": "다음 시간에 더 힘들게 방어하십시오."
+    }
   },
   "THE INNER RAM DOORS WILL OPEN IN 10 SECONDS": {
     "Translation": "THE INNER RAM DOORS WILL OPEN IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "内置RAM门将在10秒内打开",
+      "TW": "內建RAM門將在10秒內開啟",
+      "US": "THE INNER RAM DOORS WILL OPEN IN 10 SECONDS",
+      "JP": "内部のRAMドアは10秒で開きます。",
+      "KR": "내부 RAM 문은 10초 안에 열립니다."
+    }
   },
   "THE INNER RAM DOORS WILL OPEN IN 5 SECONDS": {
     "Translation": "THE INNER RAM DOORS WILL OPEN IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "内置 RAM 门将在 5 秒内打开",
+      "TW": "內建 RAM 門將在 5 秒內開啟",
+      "US": "THE INNER RAM DOORS WILL OPEN IN 5 SECONDS",
+      "JP": "内部のRAMドアが5秒で開きます。",
+      "KR": "내부 RAM 문은 5초 안에 열립니다."
+    }
   },
   "THE INNER RAM DOORS ARE BEING RAMMED OPEN": {
     "Translation": "THE INNER RAM DOORS ARE BEING RAMMED OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "内置 RAM 门将被打开",
+      "TW": "內建 RAM 門將被開啟",
+      "US": "THE INNER RAM DOORS ARE BEING RAMMED OPEN",
+      "JP": "内側のRAMドアが開いている。",
+      "KR": "내부 RAM 문이 열려 있습니다."
+    }
   },
   "ONE OF THEM ARE DELAYED DUE TO RAMMING BALANCE": {
     "Translation": "ONE OF THEM ARE DELAYED DUE TO RAMMING BALANCE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "其中一个已经延迟了,以恢复平衡。",
+      "TW": "其中一個已經延遲了,以恢復平衡。",
+      "US": "ONE OF THEM ARE DELAYED DUE TO RAMMING BALANCE",
+      "JP": "",
+      "KR": "그들 중 한 명은 균형을 유지하기 위해 늦게 갔다."
+    }
   },
   "ELEVATOR IS LEAVING IN 20 SECONDS": {
     "Translation": "ELEVATOR IS LEAVING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在20秒内升降",
+      "TW": "電梯在20秒內升降",
+      "US": "ELEVATOR IS LEAVING IN 20 SECONDS",
+      "JP": "エレベーターが20秒で上昇",
+      "KR": "엘리베이터는 20초 안에 움직인다."
+    }
   },
   "ELEVATOR IS LEAVING IN 10 SECONDS": {
     "Translation": "ELEVATOR IS LEAVING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在10秒内下跌",
+      "TW": "電梯在10秒內下跌",
+      "US": "ELEVATOR IS LEAVING IN 10 SECONDS",
+      "JP": "エレベーターは10秒で上昇",
+      "KR": "엘리베이터가 10초 안에 떨어진다."
+    }
   },
   "ELEVATOR IS LEAVING IN 5 SECONDS": {
     "Translation": "ELEVATOR IS LEAVING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯在5秒内下跌",
+      "TW": "電梯在5秒內下跌",
+      "US": "ELEVATOR IS LEAVING IN 5 SECONDS",
+      "JP": "エレベーターが5秒で上昇",
+      "KR": "엘리베이터가 5초 안에 떨어진다"
+    }
   },
   "LAGEVATOR IS LEAVING": {
     "Translation": "LAGEVATOR IS LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拉斯维加斯正在下载",
+      "TW": "拉斯維加斯正在下載",
+      "US": "LAGEVATOR IS LEAVING",
+      "JP": "ラジオが走る",
+      "KR": "엘리베이터가 가고있다"
+    }
   },
   "SAY ADIOS TO RAM RANCH": {
     "Translation": "SAY ADIOS TO RAM RANCH",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "告别Ram Ranch",
+      "TW": "告別Ram Ranch",
+      "US": "SAY ADIOS TO RAM RANCH",
+      "JP": "ラマランチに別れを告げる",
+      "KR": "라마 랭치에 작별 인사를 하세요."
+    }
   },
   "HELLO PEASANTS": {
     "Translation": "HELLO PEASANTS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你好,渔民",
+      "TW": "你好,漁民",
+      "US": "HELLO PEASANTS",
+      "JP": "こんにちは漁師",
+      "KR": "낚시꾼들 안녕하세요"
+    }
   },
   "I HAVE A HARD TIME OPENING UP TO YOU BECAUSE FATHER IS HERE": {
     "Translation": "I HAVE A HARD TIME OPENING UP TO YOU BECAUSE FATHER IS HERE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我有一个艰难的时刻,向你开放,因为父亲在这里。",
+      "TW": "我有一個艱難的時刻,向你開放,因為父親在這裡。",
+      "US": "I HAVE A HARD TIME OPENING UP TO YOU BECAUSE FATHER IS HERE",
+      "JP": "父がここにいるから、あなたに開くのは大変な時間です。",
+      "KR": "아버지가 여기에 있기 때문에 열리는 힘든 시간을 가졌습니다."
+    }
   },
   "COULD YOU PLEASE HELP ME GET RID OF HIM?": {
     "Translation": "COULD YOU PLEASE HELP ME GET RID OF HIM?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请你帮我脱掉它吗?",
+      "TW": "請你幫我脫掉它嗎?",
+      "US": "COULD YOU PLEASE HELP ME GET RID OF HIM?",
+      "JP": "冷たいので、助けてくれますか?",
+      "KR": "냉장고를 벗어날 수 있도록 도와주십시오."
+    }
   },
   "I'M SURE I'LL BE ABLE TO OPEN UP ONCE HE'S GONE": {
     "Translation": "I'M SURE I'LL BE ABLE TO OPEN UP ONCE HE'S GONE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我肯定我会打开,一旦它消失",
+      "TW": "我肯定我會開啟,一旦它消失",
+      "US": "I'M SURE I'LL BE ABLE TO OPEN UP ONCE HE'S GONE",
+      "JP": "開けるときに開けるときに開けます。",
+      "KR": "나는 그가 떠나면 열릴 수있을 것이라고 확신합니다."
+    }
   },
   "I GET SO EMBARRASSED WHEN DADDY IS WATCHING...": {
     "Translation": "I GET SO EMBARRASSED WHEN DADDY IS WATCHING...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我很兴奋,当爸爸在看......",
+      "TW": "我很興奮,當爸爸在看......",
+      "US": "I GET SO EMBARRASSED WHEN DADDY IS WATCHING...",
+      "JP": "おじいちゃんが観てくれて、とても感動しました・・・。",
+      "KR": "아빠가 쳐다보고 있는 동안 너무 흥분해요.."
+    }
   },
   "CASTLE PIECE ADDED (1/6)": {
     "Translation": "CASTLE PIECE ADDED (1/6)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CASTLE PIECE 添加(1/6)",
+      "TW": "CASTLE PIECE 新增(1/6)",
+      "US": "CASTLE PIECE ADDED (1/6)",
+      "JP": "カストル・ピース 追加 (1/6)",
+      "KR": "카스텔 피자 추가 (1/6)"
+    }
   },
   "CASTLE PIECE ADDED (2/6)": {
     "Translation": "CASTLE PIECE ADDED (2/6)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CASTLE PIECE 添加(2/6)",
+      "TW": "CASTLE PIECE 新增(2/6)",
+      "US": "CASTLE PIECE ADDED (2/6)",
+      "JP": "カストル・ピース 追加 (2/6)",
+      "KR": "카스텔 피자 추가 (2/6)"
+    }
   },
   "CASTLE PIECE ADDED (3/6)": {
     "Translation": "CASTLE PIECE ADDED (3/6)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CASTLE PIECE 添加(3/6)",
+      "TW": "CASTLE PIECE 新增(3/6)",
+      "US": "CASTLE PIECE ADDED (3/6)",
+      "JP": "カストル・ピース 追加 (3/6)",
+      "KR": "카스텔 피자 추가 (3/6)"
+    }
   },
   "CASTLE PIECE ADDED (4/6)": {
     "Translation": "CASTLE PIECE ADDED (4/6)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CASTLE PIECE 添加(4/6)",
+      "TW": "CASTLE PIECE 新增(4/6)",
+      "US": "CASTLE PIECE ADDED (4/6)",
+      "JP": "カストル・ピース 追加(4/6)",
+      "KR": "카스텔 피에 추가 (4/6)"
+    }
   },
   "CASTLE PIECE ADDED (5/6)": {
     "Translation": "CASTLE PIECE ADDED (5/6)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CASTLE PIECE 添加(5/6)",
+      "TW": "CASTLE PIECE 新增(5/6)",
+      "US": "CASTLE PIECE ADDED (5/6)",
+      "JP": "カストル・ピース 追加(5/6)",
+      "KR": "카스텔 피에 추가 (5/6)"
+    }
   },
   "JUMP THE SORROWS AWAY": {
     "Translation": "JUMP THE SORROWS AWAY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Jump The Sorrows 阿瓦伊",
+      "TW": "Jump The Sorrows 阿瓦伊",
+      "US": "JUMP THE SORROWS AWAY",
+      "JP": "JUMP THE SORROWS AWAY サプライズ",
+      "KR": "맹세자 맹세자 맹세자"
+    }
   },
   "CASTLE PIECE ADDED (6/6)": {
     "Translation": "CASTLE PIECE ADDED (6/6)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CASTLE PIECE 添加(6/6)",
+      "TW": "CASTLE PIECE 新增(6/6)",
+      "US": "CASTLE PIECE ADDED (6/6)",
+      "JP": "カストル・ピース 追加(6/6)",
+      "KR": "카스텔 피에 추가 (6/6)"
+    }
   },
   "THE CASTLE HAS BEEN COMPLETED!": {
     "Translation": "THE CASTLE HAS BEEN COMPLETED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "城堡已经完成了!",
+      "TW": "城堡已經完成了!",
+      "US": "THE CASTLE HAS BEEN COMPLETED!",
+      "JP": "城は完成しました!",
+      "KR": "성은 완성되었습니다!"
+    }
   },
   "BONUS: each jump damages all gravestones": {
     "Translation": "BONUS: each jump damages all gravestones",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奖金:每个跳跃都会损害所有重石",
+      "TW": "獎金:每個跳躍都會損害所有重石",
+      "US": "BONUS: each jump damages all gravestones",
+      "JP": "ボーナス:すべてのジャンプがすべての重石を損なう",
+      "KR": "보너스 : 각 점프는 모든 무덤을 손상"
+    }
   },
   "DO YOU WANT SOME PRINGLES?": {
     "Translation": "DO YOU WANT SOME PRINGLES?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你想要一些花园吗?",
+      "TW": "你想要一些花園嗎?",
+      "US": "DO YOU WANT SOME PRINGLES?",
+      "JP": "あなたは、いくつかのプリングルを望んでいますか?",
+      "KR": "혹시 링크를 원하시나요?"
+    }
   },
   "LET ME ROLL TO YOU": {
     "Translation": "LET ME ROLL TO YOU",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我为你扮演角色",
+      "TW": "讓我為你扮演角色",
+      "US": "LET ME ROLL TO YOU",
+      "JP": "君に役を立てる",
+      "KR": "나를 당신에게 맡기게 해"
+    }
   },
   "EAT ME DADDY": {
     "Translation": "EAT ME DADDY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "吃我爸爸",
+      "TW": "吃我爸爸",
+      "US": "EAT ME DADDY",
+      "JP": "おじいちゃんを食べて",
+      "KR": "나를 먹어야 할아버지"
+    }
   },
   "MISSILE SILO DOOR OPENS IN 60 SECONDS": {
     "Translation": "MISSILE SILO DOOR OPENS IN 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "MISSILE SILO DOOR OPENS IN 60 SECONDS",
+      "JP": "ミサイル・シロ・ドアが60秒で開く",
+      "KR": "미사일 실로 문은 60초 만에 열립니다."
+    }
   },
   "BE SURE TO DEFEND HARD": {
     "Translation": "BE SURE TO DEFEND HARD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持安全的防御",
+      "TW": "保持安全的防禦",
+      "US": "BE SURE TO DEFEND HARD",
+      "JP": "ハードを守るために気をつけましょう",
+      "KR": "하드 방어에 대해 조심하세요."
+    }
   },
   "MISSILE SILO DOOR OPENS IN 30 SECONDS": {
     "Translation": "MISSILE SILO DOOR OPENS IN 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "MISSILE SILO DOOR OPENS IN 30 SECONDS",
+      "JP": "ミサイル・シロ・ドアが30秒で開く",
+      "KR": "미사일 실로 문 30초 만에 열립니다."
+    }
   },
   "MISSILE SILO DOOR OPENS IN 20 SECONDS": {
     "Translation": "MISSILE SILO DOOR OPENS IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "MISSILE SILO DOOR OPENS IN 20 SECONDS",
+      "JP": "ミサイル・シロ・ドアが20秒で開く",
+      "KR": ""
+    }
   },
   "MISSILE SILO DOOR OPENS IN 10 SECONDS": {
     "Translation": "MISSILE SILO DOOR OPENS IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内开启火箭门",
+      "TW": "10秒內開啟火箭門",
+      "US": "MISSILE SILO DOOR OPENS IN 10 SECONDS",
+      "JP": "ミサイル・シロ・ドアが10秒で開く",
+      "KR": "미사일 실로 문은 10초 만에 열립니다."
+    }
   },
   "PRINGLES IS BACK!": {
     "Translation": "PRINGLES IS BACK!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "王子回来了!",
+      "TW": "王子回來了!",
+      "US": "PRINGLES IS BACK!",
+      "JP": "プリングルが戻ってくる!",
+      "KR": "링크가 돌아온다!"
+    }
   },
   "QUICK CLIMB THE LADDER!": {
     "Translation": "QUICK CLIMB THE LADDER!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快爬梯子！",
+      "TW": "快爬梯子！",
+      "US": "Quick, climb the ladder!",
+      "JP": "急いではしごを登れ！",
+      "KR": "어서 사다리를 올라가세요!"
+    }
   },
   "OUTER DOOR OPENS IN 15 SECONDS": {
     "Translation": "OUTER DOOR OPENS IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内打开外门",
+      "TW": "15秒內開啟外門",
+      "US": "OUTER DOOR OPENS IN 15 SECONDS",
+      "JP": "",
+      "KR": "15초 안에 문이 열립니다."
+    }
   },
   "OUTER DOOR OPENS IN 5 SECONDS": {
     "Translation": "OUTER DOOR OPENS IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内打开外门",
+      "TW": "5秒內開啟外門",
+      "US": "OUTER DOOR OPENS IN 5 SECONDS",
+      "JP": "",
+      "KR": "5초 안에 문이 열립니다."
+    }
   },
   "OUTER DOOR IS OPENING": {
     "Translation": "OUTER DOOR IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外门正在开放",
+      "TW": "外門正在開放",
+      "US": "OUTER DOOR IS OPENING",
+      "JP": "外のドアがオープン",
+      "KR": "외부 문이 열려 있습니다."
+    }
   },
   "MAKE YOUR WAY TO THE BEST KOREAN SPACE ROCKET": {
     "Translation": "MAKE YOUR WAY TO THE BEST KOREAN SPACE ROCKET",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "朝鲜最佳太空火箭",
+      "TW": "朝鮮最佳太空火箭",
+      "US": "MAKE YOUR WAY TO THE BEST KOREAN SPACE ROCKET",
+      "JP": "韓国最優秀宇宙ロケットへの道のり",
+      "KR": "최고의 한국 우주 로켓으로 이동하십시오."
+    }
   },
   "DEFEND AS YOU SEE FIT ALONG THE WAY": {
     "Translation": "DEFEND AS YOU SEE FIT ALONG THE WAY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守如你在路上看起来合适",
+      "TW": "防守如你在路上看起來合適",
+      "US": "DEFEND AS YOU SEE FIT ALONG THE WAY",
+      "JP": "道のりで合うように見えるように守る。",
+      "KR": "길을 따라 잘 보이는 것처럼 방어하라."
+    }
   },
   "IT MAY TAKE A WHILE TO OPEN IT...": {
     "Translation": "IT MAY TAKE A WHILE TO OPEN IT...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它可能需要一段时间才能打开它......",
+      "TW": "它可能需要一段時間才能開啟它......",
+      "US": "IT MAY TAKE A WHILE TO OPEN IT...",
+      "JP": "オープンするのに時間がかかるかも・・・。",
+      "KR": "오픈하는 데 시간이 걸릴 수도 있습니다."
+    }
   },
   "surf's up dude": {
     "Translation": "surf's up dude",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冲浪的深度",
+      "TW": "衝浪的深度",
+      "US": "surf's up dude",
+      "JP": "サーフィンアップデュード",
+      "KR": "서프의 듀드"
+    }
   },
   "SHORTCUT GATE IS OPENING IN 10 SECONDS": {
     "Translation": "SHORTCUT GATE IS OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "短门在10秒内开放",
+      "TW": "短門在10秒內開放",
+      "US": "SHORTCUT GATE IS OPENING IN 10 SECONDS",
+      "JP": "ショートドアは10秒で開きます。",
+      "KR": "짧은 문은 10초 만에 열립니다."
+    }
   },
   "SPACE ROCKET DOOR OPENING IN 60 SECONDS": {
     "Translation": "SPACE ROCKET DOOR OPENING IN 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太空火箭门在60秒内开放",
+      "TW": "太空火箭門在60秒內開放",
+      "US": "SPACE ROCKET DOOR OPENING IN 60 SECONDS",
+      "JP": "宇宙ロケットドアが60秒で開放",
+      "KR": "우주 로켓 문 60초 만에 열립니다."
+    }
   },
   "SPACE ROCKET DOOR OPENING IN 20 SECONDS": {
     "Translation": "SPACE ROCKET DOOR OPENING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太空火箭门在20秒内开启",
+      "TW": "太空火箭門在20秒內開啟",
+      "US": "SPACE ROCKET DOOR OPENING IN 20 SECONDS",
+      "JP": "宇宙ロケットドアが20秒で開放",
+      "KR": "우주 로켓 문 20초 만에 열립니다."
+    }
   },
   "SPACE ROCKET DOOR OPENING IN 10 SECONDS": {
     "Translation": "SPACE ROCKET DOOR OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太空火箭门在10秒内开启",
+      "TW": "太空火箭門在10秒內開啟",
+      "US": "SPACE ROCKET DOOR OPENING IN 10 SECONDS",
+      "JP": "宇宙ロケットドアが10秒で開かれる",
+      "KR": "우주 로켓 문 10초 만에 열립니다."
+    }
   },
   "SPACE ROCKET DOOR OPENING IN 5 SECONDS": {
     "Translation": "SPACE ROCKET DOOR OPENING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太空火箭大门在5秒内开放",
+      "TW": "太空火箭大門在5秒內開放",
+      "US": "SPACE ROCKET DOOR OPENING IN 5 SECONDS",
+      "JP": "宇宙ロケットドアが5秒で開放",
+      "KR": "우주 로켓 문 5초 만에 열립니다."
+    }
   },
   "SPACE ROCKET DOOR IS OPENING": {
     "Translation": "SPACE ROCKET DOOR IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太空火箭之门开放",
+      "TW": "太空火箭之門開放",
+      "US": "SPACE ROCKET DOOR IS OPENING",
+      "JP": "宇宙ロケットドアがオープン",
+      "KR": ""
+    }
   },
   "GET INSIDE THE SPACE ROCKET": {
     "Translation": "GET INSIDE THE SPACE ROCKET",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入太空火箭",
+      "TW": "進入太空火箭",
+      "US": "GET INSIDE THE SPACE ROCKET",
+      "JP": "宇宙ロケットに入る",
+      "KR": "우주 로켓에 들어가기"
+    }
   },
   "20 SECONDS LEFT": {
     "Translation": "20 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "10 SECONDS LEFT": {
     "Translation": "10 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "INITIALIZING ROCKET TAKEOFF PROCEDURE": {
     "Translation": "INITIALIZING ROCKET TAKEOFF PROCEDURE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火箭Takeof的启动程序",
+      "TW": "火箭Takeof的啟動程式",
+      "US": "INITIALIZING ROCKET TAKEOFF PROCEDURE",
+      "JP": "ロケット・タケオフ・プロセス",
+      "KR": "타키오프 로켓 개시"
+    }
   },
   "STAGE 3 WON": {
     "Translation": "STAGE 3 WON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "STAGE 3 WON",
+      "JP": "ステージ3 WON",
+      "KR": "단계 3 WON"
+    }
   },
   "THAT'S ALL FOR NOW - MORE STAGES TO COME": {
     "Translation": "THAT'S ALL FOR NOW - MORE STAGES TO COME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 此分类上一篇: 此分类上一篇: 此分类上一篇: 此分类上一篇",
+      "TW": "此分類上一篇: 此分類上一篇: 此分類上一篇: 此分類上一篇: 此分類上一篇",
+      "US": "THAT'S ALL FOR NOW - MORE STAGES TO COME",
+      "JP": "これがすべて、これから始まるステージ",
+      "KR": "이 모든 것이 지금까지 - 더 많은 단계가 가야합니다."
+    }
   },
   "OUTER GATE IS OPENING IN 10 SECONDS": {
     "Translation": "OUTER GATE IS OPENING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外门在10秒内开放",
+      "TW": "外門在10秒內開放",
+      "US": "OUTER GATE IS OPENING IN 10 SECONDS",
+      "JP": "10秒で外のドアが開きます。",
+      "KR": "10초 안에 문이 열립니다."
+    }
   },
   "OUTER GATE IS OPENING": {
     "Translation": "OUTER GATE IS OPENING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外门开放",
+      "TW": "外門開放",
+      "US": "OUTER GATE IS OPENING",
+      "JP": "外の門が開かれている。",
+      "KR": "외부 문이 열려 있습니다."
+    }
   },
   "THE BABY SUICIDE RATE IS SKYROCKETING": {
     "Translation": "THE BABY SUICIDE RATE IS SKYROCKETING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "婴儿自杀率正在滑雪",
+      "TW": "嬰兒自殺率正在滑雪",
+      "US": "THE BABY SUICIDE RATE IS SKYROCKETING",
+      "JP": "赤ちゃんの自殺率がスキーロケット",
+      "KR": "아기 자살율이 흔들리고 있다."
+    }
   },
   "PEOPLE ARE BUYING BBY-COINS LIKE HOTCAKES": {
     "Translation": "PEOPLE ARE BUYING BBY-COINS LIKE HOTCAKES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人们正在购买像Hotcakes一样的宝贝硬币",
+      "TW": "人們正在購買像Hotcakes一樣的寶貝硬幣",
+      "US": "PEOPLE ARE BUYING BBY-COINS LIKE HOTCAKES",
+      "JP": "人々はホットケーキのようにビーチコインを買っている。",
+      "KR": "사람들은 핫케이크 같은 BBY 동전을 구입하고 있습니다."
+    }
   },
   "SHOOT THE STINK TO GAIN HP": {
     "Translation": "SHOOT THE STINK TO GAIN HP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射手座 获胜 HP",
+      "TW": "射手座 獲勝 HP",
+      "US": "SHOOT THE STINK TO GAIN HP",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

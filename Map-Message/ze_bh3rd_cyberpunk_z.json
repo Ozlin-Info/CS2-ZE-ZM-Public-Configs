@@ -1,249 +1,626 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "三份文件我们已经全部拿到!": {
     "Translation": "We have obtained all three documents!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三份文件我们已经全部拿到!",
+      "TW": "三份檔案我們已經全部拿到!",
+      "US": "We have obtained all three documents!",
+      "JP": "",
+      "KR": "우리는 이미 세 가지 문서를 얻었습니다!"
+    }
   },
   "不过看起来她更像是一名武士,而非护士.": {
     "Translation": "But she looks more like a warrior than a nurse.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不过看起来她更像是一名武士,而非护士.",
+      "TW": "不過看起來她更像是一名武士,而非護士.",
+      "US": "But she looks more like a warrior than a nurse.",
+      "JP": "彼女は看護師ではなくサムライ人だった。",
+      "KR": "그녀는 간호사가 아닌 사마리아인처럼 보였다."
+    }
   },
   "中间人:你知道你们惹出了多大麻烦!惹到神城医药只有死路一条!": {
     "Translation": "MiddleMan: Do you know how much trouble you've caused? Messing with Heliopolis Pharmaceuticals leads only to dead ends!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间人:你知道你们惹出了多大麻烦!惹到神城医药只有死路一条!",
+      "TW": "中間人:你知道你們惹出了多大麻煩!惹到神城醫藥只有死路一條!",
+      "US": "MiddleMan: Do you know how much trouble you've caused? Messing with Heliopolis Pharmaceuticals leads only to dead ends!",
+      "JP": "あなたがたはどれだけの困難を引き起こしたか知っていますか?神城の医薬品に触れるのは死の道だけです!",
+      "KR": "중간인 : 당신은 당신이 얼마나 큰 문제를 일으켰는지 알고있다!신시 의약품에 도달하는 것은 죽음의 한 가지 방법입니다!"
+    }
   },
   "中间人:名扬天下?看来只能等到下辈子了!": {
     "Translation": "MiddleMan: Famous worldwide? Looks like you'll have to wait until your next life!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间人:名扬天下?看来只能等到下辈子了!",
+      "TW": "中間人:名揚天下?看來只能等到下輩子了!",
+      "US": "MiddleMan: Famous worldwide? Looks like you'll have to wait until your next life!",
+      "JP": "まあ、あれ? まあ、あれ? まあ、あれ? まあ、あれ? まあ、あれ? まあ、あれ? まあ、あれ? まあ、あれ? まあ、あれ? ま",
+      "KR": ""
+    }
   },
   "中间人:我需要你们把降落平台的探照灯打开.": {
     "Translation": "MiddleMan: I need you to turn on the searchlights on the landing platform.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间人:我需要你们把降落平台的探照灯打开.",
+      "TW": "中間人:我需要你們把降落平臺的探照燈開啟.",
+      "US": "MiddleMan: I need you to turn on the searchlights on the landing platform.",
+      "JP": "中間人:私はあなたがたが着陸プラットフォームの探検ライトを開く必要がある。",
+      "KR": "중간인 : 나는 당신이 착륙 플랫폼의 탐지 램프를 켜야합니다."
+    }
   },
   "中间人:行了,完成任务,这次给你们四成!开关在停机坪左侧大楼内.": {
     "Translation": "MiddleMan: Alright, when task completed, this time you get 40%! The switch is in the building on the left of the helipad.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间人:行了,完成任务,这次给你们四成!开关在停机坪左侧大楼内.",
+      "TW": "中間人:行了,完成任務,這次給你們四成!開關在停機坪左側大樓內.",
+      "US": "MiddleMan: Alright, when task completed, this time you get 40%! The switch is in the building on the left of the helipad.",
+      "JP": "中間人: いいえ、任務を完了し、今回は四十パーセント! 停車場の左側の建物内でオフ。",
+      "KR": "중간인 : 괜찮아, 임무를 완료, 이번에 네 퍼센트를 주세요!"
+    }
   },
   "中间人:该死!让你们取样东西,你们怎么闹出这么大动静!": {
     "Translation": "MiddleMan: Damn it! You were supposed to collect samples, how did you make such a ruckus!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间人:该死!让你们取样东西,你们怎么闹出这么大动静!",
+      "TW": "中間人:該死!讓你們取樣東西,你們怎麼鬧出這麼大動靜!",
+      "US": "MiddleMan: Damn it! You were supposed to collect samples, how did you make such a ruckus!",
+      "JP": "どうしてこんなに大騒ぎを起こすのか! どうしてこんなに大騒ぎを起こすのか!",
+      "KR": "중간인 : 미친 녀석들, 어떻게 이렇게 큰 움직임을 일으킬 수 있습니까!"
+    }
   },
   "中间人:这件事以后再说.飞行器的观测系统坏了.": {
     "Translation": "MiddleMan: We'll discuss this later. The observation system of the aircraft is broken.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间人:这件事以后再说.飞行器的观测系统坏了.",
+      "TW": "中間人:這件事以後再說.飛行器的觀測系統壞了.",
+      "US": "MiddleMan: We'll discuss this later. The observation system of the aircraft is broken.",
+      "JP": "中間人:この件については後で再び言及します. 飛行機の観測システムが破損しました。",
+      "KR": "중간인: 이 사건은 나중에 다시 말할 것입니다.이 항공기의 관찰 시스템이 손상되었습니다."
+    }
   },
   "人的生命都是平等的,我们需要你们的帮助!": {
     "Translation": "Every life is equal; we need your help!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人的生命都是平等的,我们需要你们的帮助!",
+      "TW": "人的生命都是平等的,我們需要你們的幫助!",
+      "US": "Every life is equal; we need your help!",
+      "JP": "人間の生活は平等で、私たちはあなたの助けを必要とします!",
+      "KR": "인간의 삶은 평등하다, 우리는 당신의 도움이 필요합니다!"
+    }
   },
   "你tmd在干什么!": {
     "Translation": "What the fck are you doing!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你tmd在干什么!",
+      "TW": "你tmd在幹什麼!",
+      "US": "What the fck are you doing!",
+      "JP": "TMDは何をやっているのか。",
+      "KR": "TMD는 무엇을 하고 있는가!"
+    }
   },
   "发现一名幸存者,她应该能给予我们医疗上的帮助!": {
     "Translation": "Found a survivor; she should be able to provide us with medical assistance!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发现一名幸存者,她应该能给予我们医疗上的帮助!",
+      "TW": "發現一名倖存者,她應該能給予我們醫療上的幫助!",
+      "US": "Found a survivor; she should be able to provide us with medical assistance!",
+      "JP": "生存者を見つけたら、彼女は私たちに医療の助けを与えることができなければなりません!",
+      "KR": "살아남은 사람을 발견, 그녀는 우리에게 의료 도움을 줄 수 있어야!"
+    }
   },
   "启动成功!": {
     "Translation": "Startup successful!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "启动成功!",
+      "TW": "啟動成功!",
+      "US": "Startup successful!",
+      "JP": "スタート成功!",
+      "KR": "성공적인 시작을 시작하세요!"
+    }
   },
   "喂,天穹市警局吗?我们现在被困住了,需要帮助.": {
     "Translation": "Hello, is this the Arc City Police Department? We are trapped and need help.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "喂,天穹市警局吗?我们现在被困住了,需要帮助.",
+      "TW": "喂,天穹市警局嗎?我們現在被困住了,需要幫助.",
+      "US": "Hello, is this the Arc City Police Department? We are trapped and need help.",
+      "JP": "こんにちは、天井市警察局?私たちは今、閉じ込められて、助けを必要としています。",
+      "KR": "우리도 지금 갇혀 있고 도움이 필요합니다."
+    }
   },
   "天命的女武神?被神城医药暗算?现在被追杀?.": {
     "Translation": "The Valkyrie of Destiny? Betrayed by Heliopolis Pharmaceuticals? Now being hunted?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天命的女武神?被神城医药暗算?现在被追杀?.",
+      "TW": "天命的女武神?被神城醫藥暗算?現在被追殺?.",
+      "US": "The Valkyrie of Destiny? Betrayed by Heliopolis Pharmaceuticals? Now being hunted?",
+      "JP": "天命の女武神? 神城医薬品によって暗号化された? 現在追いかける?",
+      "KR": "신생아의 여신 무신 신? 신시 의약에 의해 숨겨져? 지금 쫓겨나고?"
+    }
   },
   "天穹市警局:不过如果你们能拿到特工留下的三份文件.": {
     "Translation": "Arc City Police Department: However, if you can get the three documents left by the agent...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天穹市警局:不过如果你们能拿到特工留下的三份文件.",
+      "TW": "天穹市警局:不過如果你們能拿到特工留下的三份檔案.",
+      "US": "Arc City Police Department: However, if you can get the three documents left by the agent...",
+      "JP": "",
+      "KR": "경찰 : 그러나 당신이 에이전트가 남긴 세 가지 문서를 얻을 수 있다면."
+    }
   },
   "天穹市警局:很抱歉,现在整个城市都陷入了混乱,我们没有人手.": {
     "Translation": "Arc City Police Department: Sorry, the whole city is in chaos right now; we have no manpower.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天穹市警局:很抱歉,现在整个城市都陷入了混乱,我们没有人手.",
+      "TW": "天穹市警局:很抱歉,現在整個城市都陷入了混亂,我們沒有人手.",
+      "US": "Arc City Police Department: Sorry, the whole city is in chaos right now; we have no manpower.",
+      "JP": "天井市警察局:ごめんなさい、今、街全体が混乱に陥り、我々は誰も手を差し伸べない。",
+      "KR": "⁇ 시 경찰: 죄송합니다, 지금은 도시 전체가 혼란에 빠졌고, 우리는 아무도 손을 잡지 못했습니다."
+    }
   },
   "天穹市警局:我们都平等,而有些人更平等.": {
     "Translation": "Arc City Police Department: We are all equal, but some are more equal.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天穹市警局:我们都平等,而有些人更平等.",
+      "TW": "天穹市警局:我們都平等,而有些人更平等.",
+      "US": "Arc City Police Department: We are all equal, but some are more equal.",
+      "JP": "天天市警察局:我々はみんな平等で、一部の人々はもっと平等である。",
+      "KR": "경찰은 “우리는 모두 평등하고, 어떤 사람들은 더 평등하다."
+    }
   },
   "天穹市警局:明白,直升机已向你们接近!": {
     "Translation": "Arc City Police Department: Understood, a helicopter is approaching you!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天穹市警局:明白,直升机已向你们接近!",
+      "TW": "天穹市警局:明白,直升機已向你們接近!",
+      "US": "Arc City Police Department: Understood, a helicopter is approaching you!",
+      "JP": "天天市警察局:ヘリコプターが近づいてきた!",
+      "KR": "헬리콥터가 가까이 다가왔다는 것을 알게 되었습니다!"
+    }
   },
   "太迟了!!!": {
     "Translation": "Too late!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "太迟了!!!",
+      "TW": "太遲了!!!",
+      "US": "Too late!!!",
+      "JP": "遅すぎる!!!",
+      "KR": "너무 늦은 것 같아요!!"
+    }
   },
   "我们可以用回收外勤人员的理由,将你们带走.": {
     "Translation": "We can take you away under the pretext of recovering field personnel.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以用回收外勤人员的理由,将你们带走.",
+      "TW": "我們可以用回收外勤人員的理由,將你們帶走.",
+      "US": "We can take you away under the pretext of recovering field personnel.",
+      "JP": "外務員のリサイクルの理由で、あなたを連れて行くことができます。",
+      "KR": "우리는 외국인을 재활용하는 이유로 당신을 데려 갈 수 있습니다."
+    }
   },
   "我的上帝!你知道现在这片地区有多少死士吗!": {
     "Translation": "My God! Do you know how many undeads are in this area now!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我的上帝!你知道现在这片地区有多少死士吗!",
+      "TW": "我的上帝!你知道現在這片地區有多少死士嗎!",
+      "US": "My God! Do you know how many undeads are in this area now!",
+      "JP": "神よ、今、この地域に何人の死者がいるか知っていますか。",
+      "KR": "“하나님, 지금 이 지역에 얼마나 많은 사망자가 있는지 아십니까?”"
+    }
   },
   "收到消息,撤退的飞行器已经到达目标地点,我们离开这里!": {
     "Translation": "Received word, the retreating aircraft has reached the target location; we are leaving here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "收到消息,撤退的飞行器已经到达目标地点,我们离开这里!",
+      "TW": "收到訊息,撤退的飛行器已經到達目標地點,我們離開這裡!",
+      "US": "Received word, the retreating aircraft has reached the target location; we are leaving here!",
+      "JP": "メッセージを受け取った後、撤退した飛行機が目的地に到着し、我々はここを去った!",
+      "KR": "메시지를 받았을 때, 철수 된 항공기가 목적지에 도달했으며, 우리는 여기에서 떠났습니다!"
+    }
   },
   "文件位置:高架桥下的屋顶上,老王土菜馆仓库,另一栋楼的屋顶.": {
     "Translation": "Document location: on the roof under the overpass, at Old Wang's local restaurant warehouse, on the roof of another building.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "文件位置:高架桥下的屋顶上,老王土菜馆仓库,另一栋楼的屋顶.",
+      "TW": "檔案位置:高架橋下的屋頂上,老王土菜館倉庫,另一棟樓的屋頂.",
+      "US": "Document location: on the roof under the overpass, at Old Wang's local restaurant warehouse, on the roof of another building.",
+      "JP": "文書の位置:高層橋の下の屋根、旧王土菜館の倉庫、別の建物の屋根。",
+      "KR": "문서 위치: 높은 층의 다리 아래의 지붕, 오래된 왕 토리 식당 저장소, 다른 건물의 지붕."
+    }
   },
   "权限获取完成,正在启动夜间降落引导系统!": {
     "Translation": "Permission obtained, starting the night landing guidance system!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "权限获取完成,正在启动夜间降落引导系统!",
+      "TW": "許可權獲取完成,正在啟動夜間降落引導系統!",
+      "US": "Permission obtained, starting the night landing guidance system!",
+      "JP": "ライセンス取得完了、夜間着陸ガイドシステムが起動しています!",
+      "KR": "권한을 얻을 완료, 밤 착륙 지침 시스템이 시작되고 있습니다!"
+    }
   },
   "权限获取还需要10秒,准备撤离!": {
     "Translation": "Permission acquisition needs another 10 seconds; prepare for evacuation!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "权限获取还需要10秒,准备撤离!",
+      "TW": "許可權獲取還需要10秒,準備撤離!",
+      "US": "Permission acquisition needs another 10 seconds; prepare for evacuation!",
+      "JP": "許可を取得するには10秒もかかるので、撤退する準備が整っています!",
+      "KR": "권한을 얻기 위해서는 10 초가 걸리며 탈출 준비가되어 있습니다!"
+    }
   },
   "正在增加电机的输出功率!": {
     "Translation": "Increasing the motor output power!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在增加电机的输出功率!",
+      "TW": "正在增加電機的輸出功率!",
+      "US": "Increasing the motor output power!",
+      "JP": "電動エンジンの出力が増えています!",
+      "KR": "전기 엔진의 출력 전력이 증가하고 있습니다!"
+    }
   },
   "正在打开卷帘门!": {
     "Translation": "Opening the rolling door!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在打开卷帘门!",
+      "TW": "正在開啟捲簾門!",
+      "US": "Opening the rolling door!",
+      "JP": "カーテンドアが開いている!",
+      "KR": "벽돌 문을 열고 있습니다!"
+    }
   },
   "注意,下方楼梯侦测到死士!": {
     "Translation": "Warning, undeads detected on the stairs below!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意,下方楼梯侦测到死士!",
+      "TW": "注意,下方樓梯偵測到死士!",
+      "US": "Warning, undeads detected on the stairs below!",
+      "JP": "階段の下に、死者を発見!",
+      "KR": "계단 아래에서 죽은 사람을 발견하십시오!"
+    }
   },
   "目前来看,我们如果想要活下去只有一条路可以走.": {
     "Translation": "At present, if we want to survive, we only have one way to go.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前来看,我们如果想要活下去只有一条路可以走.",
+      "TW": "目前來看,我們如果想要活下去只有一條路可以走.",
+      "US": "At present, if we want to survive, we only have one way to go.",
+      "JP": "生きていきたいと思ったら、ただ一つの道しか走れません。",
+      "KR": "우리가 살고 싶다면, 우리가 살 수 있는 길은 한 가지밖에 없다."
+    }
   },
   "看来找到的不止是钥匙.": {
     "Translation": "It seems we've found more than just the key.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来找到的不止是钥匙.",
+      "TW": "看來找到的不止是鑰匙.",
+      "US": "It seems we've found more than just the key.",
+      "JP": "見つけたのは、鍵のほか。",
+      "KR": "그것은 열쇠가 아닌 것처럼 보입니다."
+    }
   },
   "看来飞行器的观测系统故障也不全是坏事情!": {
     "Translation": "It seems the malfunction of the aircraft's observation system isn't entirely a bad thing!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来飞行器的观测系统故障也不全是坏事情!",
+      "TW": "看來飛行器的觀測系統故障也不全是壞事情!",
+      "US": "It seems the malfunction of the aircraft's observation system isn't entirely a bad thing!",
+      "JP": "飛行機の観測システムの故障も悪くないようです!",
+      "KR": "비행기의 관찰 시스템의 실패는 모두 나쁜 일이 아닙니다!"
+    }
   },
   "神城医药的最新研究成果已经到手,赶紧撤离!": {
     "Translation": "The latest research results from Heliopolis Pharmaceuticals are in hand; hurry and evacuate!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神城医药的最新研究成果已经到手,赶紧撤离!",
+      "TW": "神城醫藥的最新研究成果已經到手,趕緊撤離!",
+      "US": "The latest research results from Heliopolis Pharmaceuticals are in hand; hurry and evacuate!",
+      "JP": "神城医学の最新の研究成果が手元にあり、急いで撤退!",
+      "KR": "신시 의학의 최신 연구 결과가 손에 왔다, 빨리 탈출!"
+    }
   },
   "第一份文件到手!": {
     "Translation": "The first document has been obtained!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一份文件到手!",
+      "TW": "第一份檔案到手!",
+      "US": "The first document has been obtained!",
+      "JP": "最初の文書が届きました!",
+      "KR": "첫 번째 문서가 도착했습니다!"
+    }
   },
   "第三份文件到手!": {
     "Translation": "The third document has been obtained!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第三份文件到手!",
+      "TW": "第三份檔案到手!",
+      "US": "The third document has been obtained!",
+      "JP": "",
+      "KR": "세 번째 문서가 도착했습니다!"
+    }
   },
   "第二份文件!": {
     "Translation": "The second document!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二份文件!",
+      "TW": "第二份檔案!",
+      "US": "The second document!",
+      "JP": "二番目の文書!",
+      "KR": "두 번째 문서!"
+    }
   },
   "线路接通还需要5秒,准备撤离!": {
     "Translation": "The line connection needs another 5 seconds; prepare for evacuation!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "线路接通还需要5秒,准备撤离!",
+      "TW": "線路接通還需要5秒,準備撤離!",
+      "US": "The line connection needs another 5 seconds; prepare for evacuation!",
+      "JP": "線接続は5秒もかかるので、脱出する準備が整っています!",
+      "KR": "라인을 연결하는 데 5 초가 걸리며 탈출 준비가되어 있습니다!"
+    }
   },
   "老王土菜馆钥匙藏在楼后面角落里,你们得先去找钥匙!": {
     "Translation": "The key to Old Wang's local restaurant is hidden in the corner behind the building; you need to find the key first!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "老王土菜馆钥匙藏在楼后面角落里,你们得先去找钥匙!",
+      "TW": "老王土菜館鑰匙藏在樓後面角落裡,你們得先去找鑰匙!",
+      "US": "The key to Old Wang's local restaurant is hidden in the corner behind the building; you need to find the key first!",
+      "JP": "旧王土菜館の鍵は、建物の後ろの角に隠れ、まず鍵を探すべきです!",
+      "KR": "오래된 왕 땅 식당의 열쇠는 뒷 구석에 숨겨져 있고, 먼저 열쇠를 찾아야 합니다!"
+    }
   },
   "行吧,反正和神城医药的梁子已经结下,也不差多惹一个麻烦!": {
     "Translation": "Alright, we've already made enemies with Heliopolis Pharmaceuticals, so what's one more trouble!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "行吧,反正和神城医药的梁子已经结下,也不差多惹一个麻烦!",
+      "TW": "行吧,反正和神城醫藥的樑子已經結下,也不差多惹一個麻煩!",
+      "US": "Alright, we've already made enemies with Heliopolis Pharmaceuticals, so what's one more trouble!",
+      "JP": "いやいや、神城医薬品のライオンはすでに終わり、ほとんど問題を引き起こさない!",
+      "KR": "그럼에도 불구하고, 신시 의약품의 링크가 끝났고, 거의 문제를 일으키지 않았습니다!"
+    }
   },
   "该死!": {
     "Translation": "Damn it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死!",
+      "TW": "該死!",
+      "US": "Damn it!",
+      "JP": "クソ!",
+      "KR": "거짓말을 하라!"
+    }
   },
   "该死,电机卡住了!": {
     "Translation": "Damn it, the motor is stuck!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该死,电机卡住了!",
+      "TW": "該死,電機卡住了!",
+      "US": "Damn it, the motor is stuck!",
+      "JP": "クソ、電気カードが止まりました!",
+      "KR": "전기 카드가 멈췄다!"
+    }
   },
   "距离破解此处区域管制系统还需10秒钟!": {
     "Translation": "10 seconds to crack the area control system!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "距离破解此处区域管制系统还需10秒钟!",
+      "TW": "距離破解此處區域管制系統還需10秒鐘!",
+      "US": "10 seconds to crack the area control system!",
+      "JP": "この地域のコントロールシステムを破壊するには10秒もかかります!",
+      "KR": "이 지역 통제 시스템을 파괴하는 데는 10 초가 걸린다!"
+    }
   },
   "距离破解此处区域管制系统还需5秒钟!": {
     "Translation": "5 seconds to crack the area control system!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "距离破解此处区域管制系统还需5秒钟!",
+      "TW": "距離破解此處區域管制系統還需5秒鐘!",
+      "US": "5 seconds to crack the area control system!",
+      "JP": "この地域のコントロールシステムを破壊するには5秒もかかります!",
+      "KR": "이 지역 통제 시스템을 파괴하는 데 5초가 걸린다!"
+    }
   },
   "运气不错,在电机烧掉前,总算把梯子降下来了!": {
     "Translation": "Lucky enough, we finally lowered the ladder before the motor burned out!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "运气不错,在电机烧掉前,总算把梯子降下来了!",
+      "TW": "運氣不錯,在電機燒掉前,總算把梯子降下來了!",
+      "US": "Lucky enough, we finally lowered the ladder before the motor burned out!",
+      "JP": "運が良かったので、電気機が燃え上がる前に階段を降りてしまいました。",
+      "KR": "운이 좋았고, 전기차가 불타기 전에 마침내 계단을 내려갔다!"
+    }
   },
   "这与我们无关,我们出来的时候,这里就已经爆发了崩坏.": {
     "Translation": "This has nothing to do with us; when we came out, this place had already erupted into chaos.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这与我们无关,我们出来的时候,这里就已经爆发了崩坏.",
+      "TW": "這與我們無關,我們出來的時候,這裡就已經爆發了崩壞.",
+      "US": "This has nothing to do with us; when we came out, this place had already erupted into chaos.",
+      "JP": "それは私たちに関係なく、私たちが外に出るとき、ここはすでに崩壊した。",
+      "KR": "그것은 우리와 관련이 없으며, 우리가 밖으로 나갈 때, 여기서 이미 붕괴가 발생했습니다."
+    }
   },
   "这个女孩的携带的某种物质有类似兴奋剂的效果......": {
     "Translation": "The substance this girl carries has effects similar to a stimulant...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个女孩的携带的某种物质有类似兴奋剂的效果......",
+      "TW": "這個女孩的攜帶的某種物質有類似興奮劑的效果......",
+      "US": "The substance this girl carries has effects similar to a stimulant...",
+      "JP": "この女の子が運ぶ物質は、刺激剤に似た効果を持っています。",
+      "KR": "이 소녀가 운반하는 어떤 물질은 유사한 자극제 효과가있다 ..."
+    }
   },
   "这波死士清理完毕,小心,又有一波死士从房子里面出来了!": {
     "Translation": "This wave of undeads has been cleared; be careful, another wave of undeads is coming out of the house!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这波死士清理完毕,小心,又有一波死士从房子里面出来了!",
+      "TW": "這波死士清理完畢,小心,又有一波死士從房子裡面出來了!",
+      "US": "This wave of undeads has been cleared; be careful, another wave of undeads is coming out of the house!",
+      "JP": "この波死者掃除が終わり、気をつけ、もう一波死者が家の中から出てきた!",
+      "KR": "이 죽은 사람의 파도 청소가 완료되었고, 조심하십시오, 또 한 죽은 사람의 파도가 집 안에서 나왔습니다!"
+    }
   },
   "这波死士清理完毕,赶紧下去!": {
     "Translation": "This wave of undeads has been cleared; hurry down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这波死士清理完毕,赶紧下去!",
+      "TW": "這波死士清理完畢,趕緊下去!",
+      "US": "This wave of undeads has been cleared; hurry down!",
+      "JP": "クリーニングが終わり、急いで!",
+      "KR": "이 죽음의 바람이 깨끗해졌고, 빨리 가라!"
+    }
   },
   "门已打开,赶紧撤离!": {
     "Translation": "The door is open; hurry and evacuate!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门已打开,赶紧撤离!",
+      "TW": "門已開啟,趕緊撤離!",
+      "US": "The door is open; hurry and evacuate!",
+      "JP": "ドアが開いて、急いで逃げる。",
+      "KR": "문이 열려 있고, 빨리 밖으로 나가라."
+    }
   }
 }

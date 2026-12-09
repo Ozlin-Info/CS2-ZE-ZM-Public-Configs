@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Escape Ski Lift 2 Is Leaving In 20 Seconds ": {
     "Translation": " Escape Ski Lift 2 Is Leaving In 20 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Escape Ski Lift 2 Is Leaving In 20 Seconds",
+      "JP": "",
+      "KR": "탈출 스키 리프트 2 20초 만에 출발"
+    }
   },
   " Escape Boat 1 Is Leaving In 10 Seconds ": {
     "Translation": " Escape Boat 1 Is Leaving In 10 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃跑船1在10秒内离开",
+      "TW": "逃跑船1在10秒內離開",
+      "US": "Escape Boat 1 Is Leaving In 10 Seconds",
+      "JP": "脱出ボート1が10秒で出発",
+      "KR": "탈출 보트 1은 10초 만에 떠나고 있습니다."
+    }
   },
   " Escape Boat 4 Is Leaving in 25 Seconds ": {
     "Translation": " Escape Boat 4 Is Leaving in 25 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "《逃亡船4》在25秒内离开",
+      "TW": "《逃亡船4》在25秒內離開",
+      "US": "Escape Boat 4 Is Leaving in 25 Seconds",
+      "JP": "「Escape Boat 4」が25秒で発売",
+      "KR": "Escape Boat 4은 25초 만에 출발합니다."
+    }
   },
   " The Oil Rig Has Been Reached ": {
     "Translation": " The Oil Rig Has Been Reached ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "石油里格已经到达了",
+      "TW": "石油裡格已經到達了",
+      "US": "The Oil Rig Has Been Reached",
+      "JP": "石油リグが達成されました。",
+      "KR": "석유 링이 달성되었습니다."
+    }
   },
   " Nuke Squad Will Arrive in 90 Seconds ": {
     "Translation": " Nuke Squad Will Arrive in 90 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基队将在90秒内到达",
+      "TW": "諾基隊將在90秒內到達",
+      "US": "Nuke Squad Will Arrive in 90 Seconds",
+      "JP": "Nuke Squadが90秒で到着",
+      "KR": "Nuke Squad는 90초 안에 도착할 예정입니다."
+    }
   },
   " Nuke Squad Is Here ": {
     "Translation": " Nuke Squad Is Here ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚队在这里",
+      "TW": "諾基亞隊在這裡",
+      "US": "Nuke Squad Is Here",
+      "JP": "Nuke Squadはこちら",
+      "KR": "Nuke Squad는 여기에 있습니다."
+    }
   },
   " Escape Boat 2 Is Leaving In 10 Seconds ": {
     "Translation": " Escape Boat 2 Is Leaving In 10 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "《逃亡船2》在10秒内离开",
+      "TW": "《逃亡船2》在10秒內離開",
+      "US": "Escape Boat 2 Is Leaving In 10 Seconds",
+      "JP": "「Escape Boat 2」が10秒で発売",
+      "KR": "탈출 보트 2 10초 만에 출발합니다."
+    }
   },
   " Escape Ski Lift 1 Is Leaving In 20 Seconds ": {
     "Translation": " Escape Ski Lift 1 Is Leaving In 20 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "逃跑滑雪升降1在20秒内离开",
+      "TW": "逃跑滑雪升降1在20秒內離開",
+      "US": "Escape Ski Lift 1 Is Leaving In 20 Seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Escape Boat 3 Is Leaving in 25 Seconds ": {
     "Translation": " Escape Boat 3 Is Leaving in 25 Seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "《逃亡船3》将在25秒内离开",
+      "TW": "《逃亡船3》將在25秒內離開",
+      "US": "Escape Boat 3 Is Leaving in 25 Seconds",
+      "JP": "「Escape Boat 3」が25秒で発売",
+      "KR": "Escape Boat 3은 25초 만에 출발합니다."
+    }
   }
 }

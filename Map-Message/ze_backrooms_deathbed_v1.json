@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Backrooms Deathbed  ver 1.3": {
     "Translation": " Backrooms Deathbed  ver 1.3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "背房 死床 看 1.3",
+      "TW": "背房 死床 看 1.3",
+      "US": "Backrooms Deathbed  ver 1.3",
+      "JP": "バックルーム 死床 見る 1.3",
+      "KR": "뒷면 사망 침대 참조 1.3"
+    }
   },
   " Map by @Seth ": {
     "Translation": " Map by @Seth ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：@Seth",
+      "TW": "地圖作者：@Seth",
+      "US": "Map by @Seth",
+      "JP": "マップ制作：@Seth",
+      "KR": "맵 제작: @Seth"
+    }
   },
   " Backrooms Deathbed  ver 1.4": {
     "Translation": " Backrooms Deathbed  ver 1.4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "背房 死床 见 1.4",
+      "TW": "背房 死床 見 1.4",
+      "US": "Backrooms Deathbed  ver 1.4",
+      "JP": "バックルーム 死床 見る 1.4",
+      "KR": "사망자 침대 사망자 침대 1.4"
+    }
   },
   " If the music too loud,Type snd_musicvolume 0 ~ 1 in Console to adjust. ": {
     "Translation": " If the music too loud,Type snd_musicvolume 0 ~ 1 in Console to adjust. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果音乐太大,请在控制台中设置 snd_musicvolume 0 ~ 1 以调整。",
+      "TW": "如果音樂太大,請在控制檯中設定 snd_musicvolume 0 ~ 1 以調整。",
+      "US": "If the music too loud,Type snd_musicvolume 0 ~ 1 in Console to adjust.",
+      "JP": "音楽が音すぎる場合は、コンソールで snd_musicvolume 0 ~ 1 をタイプして調整します。",
+      "KR": "음악이 너무 큰 경우 콘솔에서 snd_musicvolume 0 ~ 1을 선택하여 조정합니다."
+    }
   }
 }

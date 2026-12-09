@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP MADE BY ShadoW ": {
     "Translation": " MAP MADE BY ShadoW ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ShadoW",
+      "TW": "地圖作者：ShadoW",
+      "US": "Map by ShadoW",
+      "JP": "マップ制作：ShadoW",
+      "KR": "맵 제작: ShadoW"
+    }
   },
   " LEVEL 1 ": {
     "Translation": " LEVEL 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " HOLD FOR 15 SECONDS ": {
     "Translation": " HOLD FOR 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "HOLD FOR 15 SECONDS",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " HOLD FOR 20 SECONDS!! ": {
     "Translation": " HOLD FOR 20 SECONDS!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "HOLD FOR 20 SECONDS!!",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   }
 }

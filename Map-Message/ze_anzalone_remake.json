@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " doors open 30 seconds ": {
     "Translation": " doors open 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放30秒",
+      "TW": "門開放30秒",
+      "US": "doors open 30 seconds",
+      "JP": "ドアは30秒開きます。",
+      "KR": "문 열기 30초"
+    }
   },
   " doors open 10 seconds ": {
     "Translation": " doors open 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放10秒",
+      "TW": "門開放10秒",
+      "US": "doors open 10 seconds",
+      "JP": "ドアは10秒開きます。",
+      "KR": "문 열기 10초"
+    }
   },
   " doors open 40 seconds ": {
     "Translation": " doors open 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放40秒",
+      "TW": "門開放40秒",
+      "US": "doors open 40 seconds",
+      "JP": "ドア開け40秒",
+      "KR": "문 열기 40초"
+    }
   }
 }

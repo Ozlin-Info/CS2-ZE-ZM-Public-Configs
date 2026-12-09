@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "   Speed boat leaving in 6s   ": {
     "Translation": "   Speed boat leaving in 6s   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快速船在6s中出发",
+      "TW": "快速船在6s中出發",
+      "US": "Speed boat leaving in 6s",
+      "JP": "スピードボートが6Sで出発",
+      "KR": "빠른 보트 6S에서 출발"
+    }
   },
   "   Hold this temple untill Steve does something   ": {
     "Translation": "   Hold this temple untill Steve does something   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个寺庙,直到史蒂夫做点什么",
+      "TW": "保持這個寺廟,直到史蒂夫做點什麼",
+      "US": "Hold this temple untill Steve does something",
+      "JP": "この神殿を守って、スティーブが何かするまで。",
+      "KR": "스티브가 무언가를 할 때까지 이 성전을 지키십시오."
+    }
   }
 }

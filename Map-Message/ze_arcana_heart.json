@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Arcana Heart": {
     "Translation": "Arcana Heart",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿卡纳心脏",
+      "TW": "阿卡納心臟",
+      "US": "Arcana Heart",
+      "JP": "アーカナハート",
+      "KR": "아카나 심장"
+    }
   },
   "Ver:1.6.12": {
     "Translation": "Ver:1.6.12",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Ver:1.6.12",
+      "JP": "",
+      "KR": "참조 : 1.6.12"
+    }
   },
   "「Push」": {
     "Translation": "「Push」",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "「Push」",
+      "JP": "",
+      "KR": ""
+    }
   },
   "「Function」Push zombies in the direction of the crosshair": {
     "Translation": "「Function」Push zombies in the direction of the crosshair",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“功能”推僵尸向十字架方向",
+      "TW": "“功能”推殭屍向十字架方向",
+      "US": "「Function」Push zombies in the direction of the crosshair",
+      "JP": "「機能」ゾンビを交差点の方向に押す",
+      "KR": "“기능”주위 방향으로 좀비를 밀어"
+    }
   },
   "「Duration」6 sec 「Cooldown」50 sec": {
     "Translation": "「Duration」6 sec 「Cooldown」50 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“长度” 6 秒 “Cooldown” 50 秒",
+      "TW": "“長度” 6 秒 “Cooldown” 50 秒",
+      "US": "「Duration」6 sec 「Cooldown」50 sec",
+      "JP": "「長さ」6秒「コールダウン」50秒",
+      "KR": "‘시간’ 6초 ‘코올다운’ 50초"
+    }
   }
 }

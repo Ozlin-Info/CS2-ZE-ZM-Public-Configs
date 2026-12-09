@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ZE_Aooka3": {
     "Translation": "ZE_Aooka3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_Aooka3",
+      "TW": "ZE_Aooka3",
+      "US": "ZE_Aooka3",
+      "JP": "ZE_Aooka3",
+      "KR": "ZE_Aooka3"
+    }
   },
   "Map by vueru": {
     "Translation": "Map by vueru",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：vueru",
+      "TW": "地圖作者：vueru",
+      "US": "Map by vueru",
+      "JP": "マップ制作：vueru",
+      "KR": "맵 제작: vueru"
+    }
   },
   "Port by Hephasfos   Support by BiliBili ELaiNa娜娜桑": {
     "Translation": "Port by Hephasfos   Support by BiliBili ELaiNa娜娜桑",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：Hephasfos   Support by BiliBili ELaiNa娜娜桑",
+      "TW": "移植者：Hephasfos   Support by BiliBili ELaiNa娜娜桑",
+      "US": "Port by Hephasfos   Support by BiliBili ELaiNa娜娜桑",
+      "JP": "移植：Hephasfos   Support by BiliBili ELaiNa娜娜桑",
+      "KR": "포팅: Hephasfos   Support by BiliBili ELaiNa娜娜桑"
+    }
   },
   "Thanks:冰雪葬泪Eugen  FongLishang  Spxctator": {
     "Translation": "Thanks:冰雪葬泪Eugen  FongLishang  Spxctator",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Thanks:冰雪葬泪Eugen  FongLishang  Spxctator",
+      "TW": "Thanks:冰雪葬淚Eugen  FongLishang  Spxctator",
+      "US": "Thanks: Ice Cave Tears Eugen FongLishang Spxctator",
+      "JP": "Thanks: 氷の涙を埋めるEugen FongLishang Spxctator",
+      "KR": "감사: 얼음 묻은 눈물 Eugen FongLishang Spxctator"
+    }
   },
   "ZE_Aooka": {
     "Translation": "ZE_Aooka",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_Aooka",
+      "TW": "ZE_Aooka",
+      "US": "ZE_Aooka",
+      "JP": "ZE_Aooka",
+      "KR": "ZE_Aooka"
+    }
   },
   "Start in 5 seconds": {
     "Translation": "Start in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内开始",
+      "TW": "5秒內開始",
+      "US": "Start in 5 seconds",
+      "JP": "5秒でスタート",
+      "KR": "5초만에 시작한다."
+    }
   },
   " Stage I ": {
     "Translation": " Stage I ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 I",
+      "TW": "階段 I",
+      "US": "Stage I",
+      "JP": "ステージ I",
+      "KR": "단계 I"
+    }
   },
   " A zombie has acquired Shackles Magick ": {
     "Translation": " A zombie has acquired Shackles Magick ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸收购了Shackles Magick",
+      "TW": "一個殭屍收購了Shackles Magick",
+      "US": "A zombie has acquired Shackles Magick",
+      "JP": "ゾンビがシャクルズ・マジックを買収",
+      "KR": "좀비가 Shackles Magick을 구입했습니다."
+    }
   },
   "Hold here": {
     "Translation": "Hold here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里",
+      "TW": "留在這裡",
+      "US": "Hold here",
+      "JP": "こっちに留まる",
+      "KR": "여기서 유지"
+    }
   },
   "The gate will open in 35 seconds": {
     "Translation": "The gate will open in 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 35 秒后打开！",
+      "TW": "大門將在 35 秒後開啟！",
+      "US": "Gate opens in 35 seconds!",
+      "JP": "35秒後にゲートが開く！",
+      "KR": "35초 후 정문이 열립니다!"
+    }
   },
   " A player has acquired Fire Magick ": {
     "Translation": " A player has acquired Fire Magick ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收购了Fire Magick",
+      "TW": "一名玩家收購了Fire Magick",
+      "US": "A player has acquired Fire Magick",
+      "JP": "プレイヤーがFire Magickを買収",
+      "KR": "플레이어가 Fire Magick을 구입했습니다."
+    }
   },
   " A player has acquired Electric Magick ": {
     "Translation": " A player has acquired Electric Magick ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收购了电气魔法",
+      "TW": "一名玩家收購了電氣魔法",
+      "US": "A player has acquired Electric Magick",
+      "JP": "プレイヤーが電気マジックを買収",
+      "KR": "플레이어가 전기 마법을 구입했습니다."
+    }
   },
   "Thanks:冰雪葬泪Eugen - FongLishang - Spxctator": {
     "Translation": "Thanks:冰雪葬泪Eugen - FongLishang - Spxctator",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Thanks:冰雪葬泪Eugen - FongLishang - Spxctator",
+      "TW": "Thanks:冰雪葬淚Eugen - FongLishang - Spxctator",
+      "US": "Thanks: Ice Crowing Eugen - FongLishang - Spxctator",
+      "JP": "Thanks: 氷の涙を埋めるEugen - FongLishang - Spxctator",
+      "KR": "Thanks: 얼음 묻은 눈물 Eugen - FongLishang - Spxctator"
+    }
   },
   "---ZE_Aooka---": {
     "Translation": "---ZE_Aooka---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "---ZE_Aooka---",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

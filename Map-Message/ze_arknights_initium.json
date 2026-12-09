@@ -1,634 +1,1627 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "阿米娅：博士，整合运动已经发现了这里，我们需要尽快撤离": {
     "Translation": "Amiya: Doctor, the Reunion has found us here; we need to evacuate quickly.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，整合运动已经发现了这里，我们需要尽快撤离",
+      "TW": "阿米婭：博士，整合運動已經發現了這裡，我們需要儘快撤離",
+      "US": "Amiya: Doctor, the Reunion has found us here; we need to evacuate quickly.",
+      "JP": "アミア:ドクター、統合運動はここで発見されており、私たちはできるだけ早く撤退する必要があります。",
+      "KR": "아미아 : 박사, 통합 운동은 여기에서 발견되었고, 우리는 가능한 한 빨리 탈출해야합니다."
+    }
   },
   "阿米娅：大门还有30s打开，请再坚持一下": {
     "Translation": "Amiya: The main gate will open in 30 seconds; please hold on a bit longer.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：大门还有30s打开，请再坚持一下",
+      "TW": "阿米婭：大門還有30s開啟，請再堅持一下",
+      "US": "Amiya: The main gate will open in 30 seconds; please hold on a bit longer.",
+      "JP": "ドアはまだ30秒開いているので、続けてください。",
+      "KR": "아미야 : 문은 30s 더 열려있다, 더 주의를 기울이십시오."
+    }
   },
   "阿米娅：博士，地面出口就在那里": {
     "Translation": "Amiya: Doctor, the ground exit is right there.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，地面出口就在那里",
+      "TW": "阿米婭：博士，地面出口就在那裡",
+      "US": "Amiya: Doctor, the ground exit is right there.",
+      "JP": "アミア:ドクター、地上出口はそこにあります。",
+      "KR": "아미야 : 박사, 지상 출구는 바로 거기에 있습니다."
+    }
   },
   "阿米娅：糟糕，这里已经被整合运动包围了": {
     "Translation": "Amiya: Oh no, we've been surrounded by the Reunion.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：糟糕，这里已经被整合运动包围了",
+      "TW": "阿米婭：糟糕，這裡已經被整合運動包圍了",
+      "US": "Amiya: Oh no, we've been surrounded by the Reunion.",
+      "JP": "アミア:悪い、ここはすでに統合運動に囲まれています。",
+      "KR": "아미아: 나쁘다, 여기서 이미 통합 스포츠에 둘러싸여있다."
+    }
   },
   "ACE：博士，听得到吗，15s后我将进行墙壁爆破，请注意躲避": {
     "Translation": "ACE: Doctor, do you hear me? I will blow the wall in 15 seconds; please take cover.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE：博士，听得到吗，15s后我将进行墙壁爆破，请注意躲避",
+      "TW": "ACE：博士，聽得到嗎，15s後我將進行牆壁爆破，請注意躲避",
+      "US": "ACE: Doctor, do you hear me? I will blow the wall in 15 seconds; please take cover.",
+      "JP": "ACE: ドクター、聞いたか、15s後、私は壁の爆発を行います、避けることに注意してください。",
+      "KR": "ACE : 박사, 듣고, 15s 후에 나는 벽 폭발을 수행 할 것입니다, 피하는 것을 주의하십시오"
+    }
   },
   "ACE：博士，快走，整合运动还有15s空降": {
     "Translation": "ACE: Doctor, hurry! The Reunion will drop in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE：博士，快走，整合运动还有15s空降",
+      "TW": "ACE：博士，快走，整合運動還有15s空降",
+      "US": "ACE: Doctor, hurry! The Reunion will drop in 15 seconds.",
+      "JP": "ACE: ドクター、早く行き、統合運動も15s空着",
+      "KR": "ACE : 박사, 빨리 가라, 통합 운동 15s 공기 착륙"
+    }
   },
   "阿米娅：博士，前方的道路还有20s开放": {
     "Translation": "Amiya: Doctor, the path ahead will be open for another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，前方的道路还有20s开放",
+      "TW": "阿米婭：博士，前方的道路還有20s開放",
+      "US": "Amiya: Doctor, the path ahead will be open for another 20 seconds.",
+      "JP": "アミア:ドクター、前方の道はまだ20sオープン",
+      "KR": "아미아 : 박사, 앞의 도로는 20s 더 열려있다"
+    }
   },
   "阿米娅：博士，前面是巨大的源石丛，我们已经无路可走了": {
     "Translation": "Amiya: Doctor, there's a huge cluster of Originium ahead; we have no way to go.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，前面是巨大的源石丛，我们已经无路可走了",
+      "TW": "阿米婭：博士，前面是巨大的源石叢，我們已經無路可走了",
+      "US": "Amiya: Doctor, there's a huge cluster of Originium ahead; we have no way to go.",
+      "JP": "アミア:ドクター、前には巨大な源泉のジャングルがあり、我々はもはや歩く道がない。",
+      "KR": "아미아 : 박사, 앞에는 거대한 샘물 잔이 있고, 우리는 더 이상 갈 길이 없습니다."
+    }
   },
   "ACE：井盖下方似乎通往切尔诺伯格的排水管道": {
     "Translation": "ACE: It seems that there's a drainage pipe leading to Chernobog below the manhole.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE：井盖下方似乎通往切尔诺伯格的排水管道",
+      "TW": "ACE：井蓋下方似乎通往切爾諾伯格的排水管道",
+      "US": "ACE: It seems that there's a drainage pipe leading to Chernobog below the manhole.",
+      "JP": "ACE:井井の下は、チェルノベルクへの排水管のようだ。",
+      "KR": "ACE : 굴 밑에 체르노버그로 가는 배수 파이프 라인처럼 보입니다."
+    }
   },
   "ACE:博士，我需要一点时间打开这个井盖": {
     "Translation": "ACE: Doctor, I need some time to open this manhole.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE:博士，我需要一点时间打开这个井盖",
+      "TW": "ACE:博士，我需要一點時間開啟這個井蓋",
+      "US": "ACE: Doctor, I need some time to open this manhole.",
+      "JP": "ACE: ドクター、私はこの井戸を開くのに少し時間がかかります。",
+      "KR": "ACE : 박사, 나는이 구멍을 열기 위해 약간의 시간이 필요합니다."
+    }
   },
   "ACE:好，打开了": {
     "Translation": "ACE: Alright, it's open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE:好，打开了",
+      "TW": "ACE:好，開啟了",
+      "US": "ACE: Alright, it's open.",
+      "JP": "ACE: いいえ、オープンしました。",
+      "KR": "ACE : 괜찮아, 열려 있습니다"
+    }
   },
   "ACE：博士，请尽快破坏通风口，整合运动将在40s后空降": {
     "Translation": "ACE: Doctor, please destroy the vent quickly; the Reunion will drop in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE：博士，请尽快破坏通风口，整合运动将在40s后空降",
+      "TW": "ACE：博士，請儘快破壞通風口，整合運動將在40s後空降",
+      "US": "ACE: Doctor, please destroy the vent quickly; the Reunion will drop in 40 seconds.",
+      "JP": "ACE: ドクター、できるだけ早く通風を破壊し、統合運動は40s後空に降りる",
+      "KR": "ACE : 박사, 가능한 한 빨리 환기 포트를 파괴하십시오, 통합 운동은 40s 후에 공중에서 떨어질 것입니다"
+    }
   },
   "ACE:即将空降，博士，抓稳了": {
     "Translation": "ACE: Dropping in soon, Doctor, hold on tight.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE:即将空降，博士，抓稳了",
+      "TW": "ACE:即將空降，博士，抓穩了",
+      "US": "ACE: Dropping in soon, Doctor, hold on tight.",
+      "JP": "ACE:空着が近づいており、ドクター、安定した。",
+      "KR": "ACE : 곧 공기 착륙, 박사, 견고한"
+    }
   },
   "阿米娅：博士，请给我30s的时间部署水上平台，不要掉下去了哦": {
     "Translation": "Amiya: Doctor, please give me 30 seconds to deploy the water platform; don't fall off!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，请给我30s的时间部署水上平台，不要掉下去了哦",
+      "TW": "阿米婭：博士，請給我30s的時間部署水上平臺，不要掉下去了哦",
+      "US": "Amiya: Doctor, please give me 30 seconds to deploy the water platform; don't fall off!",
+      "JP": "アミア: ドクター、水上プラットフォームを30sに配布する時間を与えてください、落ちないでください。",
+      "KR": "아미아 : 박사, 물 플랫폼을 배치하는 30s 시간을 주시기 바랍니다, 떨어지지 마십시오."
+    }
   },
   "阿米娅：整合运动还有10s空降，前方的道路还有30s开放": {
     "Translation": "Amiya: The Reunion will drop in 10 seconds; the path ahead will be open for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：整合运动还有10s空降，前方的道路还有30s开放",
+      "TW": "阿米婭：整合運動還有10s空降，前方的道路還有30s開放",
+      "US": "Amiya: The Reunion will drop in 10 seconds; the path ahead will be open for another 30 seconds.",
+      "JP": "アミア:統合運動には10s空着が残り、前道には30sも開いている。",
+      "KR": "아미아: 통합 운동은 10s 공기 착륙, 앞 도로는 30s 열려 있습니다."
+    }
   },
   "阿米娅：整合运动还有10s进行空降，前方的震撼装置还需要30s进行爆破": {
     "Translation": "Amiya: The Reunion will drop in 10 seconds; the shock device ahead needs 30 seconds to detonate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：整合运动还有10s进行空降，前方的震撼装置还需要30s进行爆破",
+      "TW": "阿米婭：整合運動還有10s進行空降，前方的震撼裝置還需要30s進行爆破",
+      "US": "Amiya: The Reunion will drop in 10 seconds; the shock device ahead needs 30 seconds to detonate.",
+      "JP": "アミア:統合運動は空着のための10秒、前方の衝撃装置は爆発のための30秒を必要とします。",
+      "KR": "아미아: 통합 운동은 공기 착륙을 위해 10s가 남아 있으며, 전면 충격 장치는 폭발을 위해 30s가 필요합니다."
+    }
   },
   "阿米娅：请大家再防守30s，前方就是1-7关卡了": {
     "Translation": "Amiya: Please hold the line for another 30 seconds; we're approaching stage 1-7.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：请大家再防守30s，前方就是1-7关卡了",
+      "TW": "阿米婭：請大家再防守30s，前方就是1-7關卡了",
+      "US": "Amiya: Please hold the line for another 30 seconds; we're approaching stage 1-7.",
+      "JP": "アミア:皆さん、30sを再防衛してください、前面は1〜7カットです。",
+      "KR": "아미야: 30s를 다시 방어하십시오, 앞쪽은 1 - 7 포인트입니다."
+    }
   },
   "阿米娅：距离任务完成还剩下30s": {
     "Translation": "Amiya: There are 30 seconds left until the mission is complete.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离任务完成还剩下30s",
+      "TW": "阿米婭：距離任務完成還剩下30s",
+      "US": "Amiya: There are 30 seconds left until the mission is complete.",
+      "JP": "アミア:任務終了まで残り30秒",
+      "KR": "아미아: 임무가 완료되기까지 30 세가 남아있다."
+    }
   },
   "阿米娅：罗德岛大门还有30s打开": {
     "Translation": "Amiya: The Rhodes Island gate will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：罗德岛大门还有30s打开",
+      "TW": "阿米婭：羅德島大門還有30s開啟",
+      "US": "Amiya: The Rhodes Island gate will open in 30 seconds.",
+      "JP": "アミア:ロッド島のドアはまだ30sオープン",
+      "KR": "아미아: 로드 섬의 문은 30s 더 열려 있습니다."
+    }
   },
   "阿米娅：正在紧急联系维什戴尔小姐，马上就能获得支援了": {
     "Translation": "Amiya: I'm urgently contacting Miss Vishdail; we'll get support soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：正在紧急联系维什戴尔小姐，马上就能获得支援了",
+      "TW": "阿米婭：正在緊急聯絡維什戴爾小姐，馬上就能獲得支援了",
+      "US": "Amiya: I'm urgently contacting Miss Vishdail; we'll get support soon.",
+      "JP": "アミア:緊急にミス・ヴィシュデールに連絡をとり、すぐに支援が得られる",
+      "KR": "아미아: 비상 연락을 받고 있는 미스 비쉬델, 즉시 지원을 받을 수 있습니다."
+    }
   },
   "祖宗发射器将在10s内充能完毕，请远离轰炸区域": {
     "Translation": "The Ancestor Launcher will be charged in 10 seconds; please stay away from the bombing area.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祖宗发射器将在10s内充能完毕，请远离轰炸区域",
+      "TW": "祖宗發射器將在10s內充能完畢，請遠離轟炸區域",
+      "US": "The Ancestor Launcher will be charged in 10 seconds; please stay away from the bombing area.",
+      "JP": "祖父発射器は10秒以内に完成するので、爆撃区から遠ざかってください。",
+      "KR": "아버지 발사기는 10s 내에 완료 될 것입니다, 폭격 영역에서 멀리하십시오."
+    }
   },
   "阿米娅：博士，我们已经到达龙门了": {
     "Translation": "Amiya: Doctor, we have arrived at Lungmen.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，我们已经到达龙门了",
+      "TW": "阿米婭：博士，我們已經到達龍門了",
+      "US": "Amiya: Doctor, we have arrived at Lungmen.",
+      "JP": "ドクター: ロンドンゲートに到着しました。",
+      "KR": "아미야 : 박사, 우리는 이미 론문에 도착했습니다."
+    }
   },
   "阿米娅：当务之急是与龙门领袖魏彦吾谈判并取得与龙门的合作，我们才有机会抵御整合运动的进攻": {
     "Translation": "Amiya: The priority is to negotiate with Lungmen's leader, Wei Yanwu, and secure cooperation; only then will we have a chance to fend off the Reunion's attack.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：当务之急是与龙门领袖魏彦吾谈判并取得与龙门的合作，我们才有机会抵御整合运动的进攻",
+      "TW": "阿米婭：當務之急是與龍門領袖魏彥吾談判並取得與龍門的合作，我們才有機會抵禦整合運動的進攻",
+      "US": "Amiya: The priority is to negotiate with Lungmen's leader, Wei Yanwu, and secure cooperation; only then will we have a chance to fend off the Reunion's attack.",
+      "JP": "アミア:緊急事項は、ロングマン指導者ワイヤムーと交渉し、ロングマンとの協力を得るため、我々は統合運動の攻撃に抵抗する機会を得るだけだ。",
+      "KR": "아미아: 긴급한 일은 롱门 지도자 와이야우와 협상하고 롱门과의 협력을 달성하는 것이며, 우리는 통합 운동의 공격에 저항할 수 있는 기회가 있다."
+    }
   },
   "前方红灯40s，请遵守龙门交规": {
     "Translation": "Red light ahead for 40 seconds; please obey Lungmen traffic rules.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方红灯40s，请遵守龙门交规",
+      "TW": "前方紅燈40s，請遵守龍門交規",
+      "US": "Red light ahead for 40 seconds; please obey Lungmen traffic rules.",
+      "JP": "前面のレッドライト40s、ローンドアの規則に従ってください。",
+      "KR": "전면 붉은 램프 40s, 라운드 문 조건을 준수하십시오"
+    }
   },
   "魏彦吾：罗德岛，我在选择盟友时只看重一点": {
     "Translation": "Wei Yanwu: Rhodes Island, I only care about one thing when choosing allies.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魏彦吾：罗德岛，我在选择盟友时只看重一点",
+      "TW": "魏彥吾：羅德島，我在選擇盟友時只看重一點",
+      "US": "Wei Yanwu: Rhodes Island, I only care about one thing when choosing allies.",
+      "JP": "ワイヤムヨー:ロッド島、私は同盟国を選ぶとき、少しだけ重視している。",
+      "KR": "웨이야우: 로드 섬, 나는 동맹국을 선택할 때 단지 약간의 관심을 가지고 있다."
+    }
   },
   "魏彦吾：那就是要拥有与我并肩的实力": {
     "Translation": "Wei Yanwu: That is, you must have the strength to stand alongside me.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魏彦吾：那就是要拥有与我并肩的实力",
+      "TW": "魏彥吾：那就是要擁有與我並肩的實力",
+      "US": "Wei Yanwu: That is, you must have the strength to stand alongside me.",
+      "JP": "ワイヤム:それは私と一緒にいる力を持つことだ。",
+      "KR": "엘리자베스: 그게 내 옆에 있는 힘이야."
+    }
   },
   "距离龙门近卫局大门打开还有20s": {
     "Translation": "20 seconds until the Lungmen Guard Bureau gate opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "距离龙门近卫局大门打开还有20s",
+      "TW": "距離龍門近衛局大門開啟還有20s",
+      "US": "20 seconds until the Lungmen Guard Bureau gate opens.",
+      "JP": "ロンドン門近衛局のドアが開かれたのは20s。",
+      "KR": "롱门 근처 경비원 문 열기까지는 20s가 남아 있습니다."
+    }
   },
   "魏彦吾：想要得到我的认可，就先和近卫局的警卫们过几招吧": {
     "Translation": "Wei Yanwu: If you want my approval, you'll have to spar with the guards of the Guard Bureau first.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魏彦吾：想要得到我的认可，就先和近卫局的警卫们过几招吧",
+      "TW": "魏彥吾：想要得到我的認可，就先和近衛局的警衛們過幾招吧",
+      "US": "Wei Yanwu: If you want my approval, you'll have to spar with the guards of the Guard Bureau first.",
+      "JP": "ワイヤムーウ:私の認定を得るには、まず近衛局の警備員といくつかのヒントをしよう。",
+      "KR": "웨이야우: 내 인정을 얻고 싶다면 먼저 경비원들과 몇 가지 조언을 해보십시오."
+    }
   },
   "阿米娅：前方的区域还有40s开放": {
     "Translation": "Amiya: The area ahead will remain open for another 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的区域还有40s开放",
+      "TW": "阿米婭：前方的區域還有40s開放",
+      "US": "Amiya: The area ahead will remain open for another 40 seconds.",
+      "JP": "アミア:前面のエリアはまだ40sオープン",
+      "KR": "아미아: 앞쪽 지역은 40s 여전히 열려 있습니다."
+    }
   },
   "阿米娅：办公室大门还有30s打开": {
     "Translation": "Amiya: The office door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：办公室大门还有30s打开",
+      "TW": "阿米婭：辦公室大門還有30s開啟",
+      "US": "Amiya: The office door will open in 30 seconds.",
+      "JP": "アミア:オフィスのドアはまだ30sオープン",
+      "KR": "아미아: 사무실 문은 30s 더 열려있다"
+    }
   },
   "已获得整合运动领袖情报1": {
     "Translation": "Information on the leader of the Reunion obtained: 1.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得整合运动领袖情报1",
+      "TW": "已獲得整合運動領袖情報1",
+      "US": "Information on the leader of the Reunion obtained: 1.",
+      "JP": "統合運動リーダー情報1",
+      "KR": "통합 운동 리더 정보가 얻은 1"
+    }
   },
   "阿米娅：博士，如果能搜集一些整合运动领袖的情报，或许有助于我们接下来的行动": {
     "Translation": "Amiya: Doctor, gathering some information on the Reunion leader might help us in our next actions.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，如果能搜集一些整合运动领袖的情报，或许有助于我们接下来的行动",
+      "TW": "阿米婭：博士，如果能蒐集一些整合運動領袖的情報，或許有助於我們接下來的行動",
+      "US": "Amiya: Doctor, gathering some information on the Reunion leader might help us in our next actions.",
+      "JP": "アミア: ドクター、運動のリーダーを統合する情報がいくつか集められるならば、次の行動に役立つかもしれない。",
+      "KR": "아미아: 박사, 통합 운동 지도자들의 일부 정보를 수집하면 다음 행동에 도움이 될 수 있습니다."
+    }
   },
   "阿米娅：办公室小门还有30s打开": {
     "Translation": "Amiya: The small office door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：办公室小门还有30s打开",
+      "TW": "阿米婭：辦公室小門還有30s開啟",
+      "US": "Amiya: The small office door will open in 30 seconds.",
+      "JP": "オフィス・ドアは30秒もオープン。",
+      "KR": "아미아: 사무실 문은 30s 더 열려있다"
+    }
   },
   "阿米娅：似乎找到了魏警官房门的钥匙": {
     "Translation": "Amiya: It seems I've found the key to Officer Wei's room.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：似乎找到了魏警官房门的钥匙",
+      "TW": "阿米婭：似乎找到了魏警官房門的鑰匙",
+      "US": "Amiya: It seems I've found the key to Officer Wei's room.",
+      "JP": "アミア:ウェイ警察官の部屋の鍵を見つけたようだ。",
+      "KR": "아미아: 와이 경찰관의 방 문 열쇠를 발견한 것처럼 보인다."
+    }
   },
   "阿米娅：好像没有别的道路了": {
     "Translation": "Amiya: It seems there are no other paths.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：好像没有别的道路了",
+      "TW": "阿米婭：好像沒有別的道路了",
+      "US": "Amiya: It seems there are no other paths.",
+      "JP": "アミア:もう道がないようだ。",
+      "KR": "아미야 : 다른 길이 없어 보인다."
+    }
   },
   "陈：没记错的话，这面墙的后面直通魏长官的办公室": {
     "Translation": "Chen: If I remember correctly, this wall leads directly to the commander's office.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "陈：没记错的话，这面墙的后面直通魏长官的办公室",
+      "TW": "陳：沒記錯的話，這面牆的後面直通魏長官的辦公室",
+      "US": "Chen: If I remember correctly, this wall leads directly to the commander's office.",
+      "JP": "この壁の後ろに、ワイ長官の事務所に直接通う。",
+      "KR": "陈: 잘못 기억하지 못하면 이 벽 뒤에 바로 와이 장관의 사무실이 있습니다."
+    }
   },
   "陈：不对，外面已经被近卫局包围了": {
     "Translation": "Chen: No, the outside is already surrounded by the Guard Bureau.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "陈：不对，外面已经被近卫局包围了",
+      "TW": "陳：不對，外面已經被近衛局包圍了",
+      "US": "Chen: No, the outside is already surrounded by the Guard Bureau.",
+      "JP": "いやいや、外は近衛局に囲まれている。",
+      "KR": "陈: 아니, 밖에서 이미 경비원에 의해 둘러싸여있다."
+    }
   },
   "已获得整合运动领袖情报2": {
     "Translation": "Information on the leader of the Reunion obtained: 2.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得整合运动领袖情报2",
+      "TW": "已獲得整合運動領袖情報2",
+      "US": "Information on the leader of the Reunion obtained: 2.",
+      "JP": "統合運動リーダー情報2",
+      "KR": "통합 운동 리더 인텔리전스 2"
+    }
   },
   "陈：试试找一找周围有没有能用的东西": {
     "Translation": "Chen: Let's try to find something useful around here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "陈：试试找一找周围有没有能用的东西",
+      "TW": "陳：試試找一找周圍有沒有能用的東西",
+      "US": "Chen: Let's try to find something useful around here.",
+      "JP": "周りには何か役に立つものがあるかどうかを調べてみよう。",
+      "KR": "주위에 쓸모가 있는 것을 찾아보세요."
+    }
   },
   "陈：博士，我需要20s的时间来引爆": {
     "Translation": "Chen: Doctor, I need 20 seconds to detonate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "陈：博士，我需要20s的时间来引爆",
+      "TW": "陳：博士，我需要20s的時間來引爆",
+      "US": "Chen: Doctor, I need 20 seconds to detonate.",
+      "JP": "ドクター:爆発するのに20秒かかる。",
+      "KR": "박사, 나는 폭발하기 위해 20 세가 필요합니다."
+    }
   },
   "阿米娅：绿色箱子里有一些炸药": {
     "Translation": "Amiya: There's some explosives in the green box.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：绿色箱子里有一些炸药",
+      "TW": "阿米婭：綠色箱子裡有一些炸藥",
+      "US": "Amiya: There's some explosives in the green box.",
+      "JP": "グリーンボックスに爆発物がある。",
+      "KR": "아미아: 녹색 상자에 폭발물이 있습니다."
+    }
   },
   "阿米娅：魏警官的办公室门还有40s打开": {
     "Translation": "Amiya: Officer Wei's office door will open in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：魏警官的办公室门还有40s打开",
+      "TW": "阿米婭：魏警官的辦公室門還有40s開啟",
+      "US": "Amiya: Officer Wei's office door will open in 40 seconds.",
+      "JP": "アミア:ワイ警察官のオフィスのドアはまだ40sオープン",
+      "KR": "아미아: 와이 경찰의 사무실 문은 40s 더 열려있다."
+    }
   },
   "魏彦吾：博士，我已经认可了罗德岛的实力，希望接下来合作愉快": {
     "Translation": "Wei Yanwu: Doctor, I have recognized Rhodes Island's strength; I hope we can cooperate happily moving forward.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魏彦吾：博士，我已经认可了罗德岛的实力，希望接下来合作愉快",
+      "TW": "魏彥吾：博士，我已經認可了羅德島的實力，希望接下來合作愉快",
+      "US": "Wei Yanwu: Doctor, I have recognized Rhodes Island's strength; I hope we can cooperate happily moving forward.",
+      "JP": "ワイヤムヨー:ドクター、私はロッド島の力を認め、今後の協力に喜びをもたらすことを願っています。",
+      "KR": "웨이야우: 박사, 나는 로드 섬의 힘을 인정하고, 나중에 협력하는 것이 즐겁기를 바랍니다."
+    }
   },
   "阿米娅：博士，我们接下来的目的地是切尔诺伯格下城区，请做好准备": {
     "Translation": "Amiya: Doctor, our next destination is the lower city of Chernobog; please prepare.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，我们接下来的目的地是切尔诺伯格下城区，请做好准备",
+      "TW": "阿米婭：博士，我們接下來的目的地是切爾諾伯格下城區，請做好準備",
+      "US": "Amiya: Doctor, our next destination is the lower city of Chernobog; please prepare.",
+      "JP": "アミア: ドクター、次の目的地はチェルノベルグ下市区です。",
+      "KR": "아미아 : 박사, 우리의 다음 목적지는 체르노버그 아래 도시 지역입니다, 준비하십시오."
+    }
   },
   "阿米娅：前方道路还有40s开放": {
     "Translation": "Amiya: The path ahead will be open for another 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方道路还有40s开放",
+      "TW": "阿米婭：前方道路還有40s開放",
+      "US": "Amiya: The path ahead will be open for another 40 seconds.",
+      "JP": "アミア:前道はまだ40sオープン",
+      "KR": "아미아: 앞길은 40s 더 열려 있습니다."
+    }
   },
   "已获得整合运动领袖情报3": {
     "Translation": "Information on the leader of the Reunion obtained: 3.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得整合运动领袖情报3",
+      "TW": "已獲得整合運動領袖情報3",
+      "US": "Information on the leader of the Reunion obtained: 3.",
+      "JP": "統合運動リーダー情報3",
+      "KR": "통합 운동 리더 정보가 얻은 3"
+    }
   },
   "阿米娅：距离门开还有30s": {
     "Translation": "Amiya: There are 30 seconds left until the door opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离门开还有30s",
+      "TW": "阿米婭：距離門開還有30s",
+      "US": "Amiya: There are 30 seconds left until the door opens.",
+      "JP": "アミア:ドアの開口から30s",
+      "KR": "아미야 : 문 열기까지 30s"
+    }
   },
   "阿米娅：还需要20s清理完道路": {
     "Translation": "Amiya: We need another 20 seconds to clear the path.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：还需要20s清理完道路",
+      "TW": "阿米婭：還需要20s清理完道路",
+      "US": "Amiya: We need another 20 seconds to clear the path.",
+      "JP": "20秒で道を掃除する。",
+      "KR": "아미아 : 20 세가 필요합니다 도로를 완성하기 위해"
+    }
   },
   "阿米娅：还需要20s清理箱子": {
     "Translation": "Amiya: We need another 20 seconds to clear the boxes.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：还需要20s清理箱子",
+      "TW": "阿米婭：還需要20s清理箱子",
+      "US": "Amiya: We need another 20 seconds to clear the boxes.",
+      "JP": "20セントのクリーニングボックスが必要です",
+      "KR": "아미아 : 20s 청소 상자도 필요합니다."
+    }
   },
   "阿米娅：旁边似乎有一个管道可以通向下一个房间": {
     "Translation": "Amiya: There seems to be a pipe here that leads to the next room.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：旁边似乎有一个管道可以通向下一个房间",
+      "TW": "阿米婭：旁邊似乎有一個管道可以通向下一個房間",
+      "US": "Amiya: There seems to be a pipe here that leads to the next room.",
+      "JP": "アミア:隣には、次の部屋に向かうパイプがあるように見える",
+      "KR": "아미아: 옆에는 다음 방으로 이동할 수있는 파이프가있는 것처럼 보입니다."
+    }
   },
   "阿米娅：距离大门打开还需要20s": {
     "Translation": "Amiya: We need another 20 seconds until the main gate opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离大门打开还需要20s",
+      "TW": "阿米婭：距離大門開啟還需要20s",
+      "US": "Amiya: We need another 20 seconds until the main gate opens.",
+      "JP": "アミア:ドアを開くまで20秒かかる",
+      "KR": "아미아 : 문을 열기까지는 20s가 필요합니다."
+    }
   },
   "已获得整合运动领袖情报4": {
     "Translation": "Information on the leader of the Reunion obtained: 4.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得整合运动领袖情报4",
+      "TW": "已獲得整合運動領袖情報4",
+      "US": "Information on the leader of the Reunion obtained: 4.",
+      "JP": "統合運動リーダー情報4",
+      "KR": "통합 운동 리더 정보가 얻은 4"
+    }
   },
   "阿米娅：管道口开放还需要10s": {
     "Translation": "Amiya: The pipe will be open in another 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：管道口开放还需要10s",
+      "TW": "阿米婭：管道口開放還需要10s",
+      "US": "Amiya: The pipe will be open in another 10 seconds.",
+      "JP": "アミア:パイプドアの開放には10sが必要",
+      "KR": "아미아 : 파이프 문 열기에는 10s가 필요합니다."
+    }
   },
   "阿米娅：前方的木箱子还需要30s移除": {
     "Translation": "Amiya: The wooden boxes ahead will need another 30 seconds to remove.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的木箱子还需要30s移除",
+      "TW": "阿米婭：前方的木箱子還需要30s移除",
+      "US": "Amiya: The wooden boxes ahead will need another 30 seconds to remove.",
+      "JP": "アミア:前面の木箱も30s削除が必要です。",
+      "KR": "아미아 : 앞에있는 나무 상자는 또한 30s 제거가 필요합니다."
+    }
   },
   "阿米娅：通风管道口打开还需要20s": {
     "Translation": "Amiya: The vent will be open in another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：通风管道口打开还需要20s",
+      "TW": "阿米婭：通風管道口開啟還需要20s",
+      "US": "Amiya: The vent will be open in another 20 seconds.",
+      "JP": "アミア:通風管の開放には20秒もかかります。",
+      "KR": "아미아 : 환기 파이프 문을 열기 위해서는 20s가 필요합니다."
+    }
   },
   "阿米娅：打开卷帘门还需要30s": {
     "Translation": "Amiya: It will take another 30 seconds to open the rolling door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：打开卷帘门还需要30s",
+      "TW": "阿米婭：開啟捲簾門還需要30s",
+      "US": "Amiya: It will take another 30 seconds to open the rolling door.",
+      "JP": "アミア:カーテンドアを開くには30sが必要です。",
+      "KR": "아미아 : 벽돌 문을 열면 30s가 필요합니다."
+    }
   },
   "阿米娅：博士，周围的温度正在急剧下降，请保持警惕": {
     "Translation": "Amiya: Doctor, the temperature is dropping rapidly; please stay alert.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，周围的温度正在急剧下降，请保持警惕",
+      "TW": "阿米婭：博士，周圍的溫度正在急劇下降，請保持警惕",
+      "US": "Amiya: Doctor, the temperature is dropping rapidly; please stay alert.",
+      "JP": "アミア:ドクター、周囲の温度が急激に下がっているので、気をつけてください。",
+      "KR": "아미아 : 박사, 주변의 온도가 급격히 떨어지고 있습니다."
+    }
   },
   "阿米娅：打开下一道卷帘门还需要20s": {
     "Translation": "Amiya: It will take another 20 seconds to open the next rolling door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：打开下一道卷帘门还需要20s",
+      "TW": "阿米婭：開啟下一道捲簾門還需要20s",
+      "US": "Amiya: It will take another 20 seconds to open the next rolling door.",
+      "JP": "アミア:次のカーテンドアを開くには20sが必要です。",
+      "KR": "아미아 : 다음 벽돌 문을 열면 20s가 필요합니다."
+    }
   },
   "霜叶：博士，我曾听说过冰原上的一支乌萨斯小队，擅长使用凝冰法术": {
     "Translation": "Frostleaf: Doctor, I've heard of a Ursus squad on the ice plains that specializes in freezing spells.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "霜叶：博士，我曾听说过冰原上的一支乌萨斯小队，擅长使用凝冰法术",
+      "TW": "霜葉：博士，我曾聽說過冰原上的一支烏薩斯小隊，擅長使用凝冰法術",
+      "US": "Frostleaf: Doctor, I've heard of a Ursus squad on the ice plains that specializes in freezing spells.",
+      "JP": "クリーム:ドクター、私は、氷の上で、氷の魔法を使用するための優れたウサスの小隊について聞いたことがあります。",
+      "KR": "⁇ : 박사, 나는 얼음에 있는 우사스의 한 팀이 얼음 마법을 잘 사용하는 것에 대해 들어 본 적이 있다."
+    }
   },
   "霜叶：尤其是他们的队长，源石技艺炉火纯青，威胁极大，请大家小心": {
     "Translation": "Frostleaf: Especially their captain, who has mastered Originium arts and poses a great threat; everyone be careful.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "霜叶：尤其是他们的队长，源石技艺炉火纯青，威胁极大，请大家小心",
+      "TW": "霜葉：尤其是他們的隊長，源石技藝爐火純青，威脅極大，請大家小心",
+      "US": "Frostleaf: Especially their captain, who has mastered Originium arts and poses a great threat; everyone be careful.",
+      "JP": "クリーム葉:特に彼らのキャプテン、源石技工炉火は純青、脅威は非常に大きい、皆さんに注意してください。",
+      "KR": "크림잎 : 특히 그들의 캡틴, 원석 기술 오일 푸른 파란색, 위협은 매우, 모두 조심하십시오"
+    }
   },
   "已获得整合运动领袖情报5": {
     "Translation": "Information on the leader of the Reunion obtained: 5.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得整合运动领袖情报5",
+      "TW": "已獲得整合運動領袖情報5",
+      "US": "Information on the leader of the Reunion obtained: 5.",
+      "JP": "運動リーダーの統合情報が得られた5",
+      "KR": "통합 운동 리더 정보가 얻은 5"
+    }
   },
   "阿米娅：门开还需要30s": {
     "Translation": "Amiya: The door will take another 30 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：门开还需要30s",
+      "TW": "阿米婭：門開還需要30s",
+      "US": "Amiya: The door will take another 30 seconds to open.",
+      "JP": "オープンは30セントかかる。",
+      "KR": "아미야 : 문을 열면 30s가 필요합니다."
+    }
   },
   "已获得整合运动领袖情报6": {
     "Translation": "Information on the leader of the Reunion obtained: 6.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得整合运动领袖情报6",
+      "TW": "已獲得整合運動領袖情報6",
+      "US": "Information on the leader of the Reunion obtained: 6.",
+      "JP": "統合運動リーダー情報6",
+      "KR": "통합 운동 지도자 정보가 얻은 6"
+    }
   },
   "阿米娅：这道门后面就是通向地面的通道了，大家再坚持30s": {
     "Translation": "Amiya: Behind this door is the passage to the surface; everyone hold on for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：这道门后面就是通向地面的通道了，大家再坚持30s",
+      "TW": "阿米婭：這道門後面就是通向地面的通道了，大家再堅持30s",
+      "US": "Amiya: Behind this door is the passage to the surface; everyone hold on for another 30 seconds.",
+      "JP": "アミア:このドアの後ろは地面への通路だし、みんなは30sを堅持している。",
+      "KR": "아미아: 이 문 뒤에는 지상으로 가는 통로가 있고, 모두가 30s를 계속 유지합니다."
+    }
   },
   "阿米娅：这扇门好像需要钥匙才能打开，去其他地方找一找吧": {
     "Translation": "Amiya: This door seems to require a key to open; let's look for one elsewhere.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：这扇门好像需要钥匙才能打开，去其他地方找一找吧",
+      "TW": "阿米婭：這扇門好像需要鑰匙才能開啟，去其他地方找一找吧",
+      "US": "Amiya: This door seems to require a key to open; let's look for one elsewhere.",
+      "JP": "このドアは、鍵を開けるために必要とされ、別の場所で探しに行こう。",
+      "KR": "이 문은 열기 위해 열쇠가 필요하다고 생각하고, 다른 곳으로 가서 찾아보세요."
+    }
   },
   "整合运动领袖情报已集齐": {
     "Translation": "All information on the Reunion leader has been gathered.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "整合运动领袖情报已集齐",
+      "TW": "整合運動領袖情報已集齊",
+      "US": "All information on the Reunion leader has been gathered.",
+      "JP": "統合運動指導者の情報が集まりました。",
+      "KR": "통합 운동 지도자 정보가 수집되었습니다."
+    }
   },
   "即将开启真结局道路": {
     "Translation": "The true ending path will soon be opened.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将开启真结局道路",
+      "TW": "即將開啟真結局道路",
+      "US": "The true ending path will soon be opened.",
+      "JP": "真の終わりの道が開かれる。",
+      "KR": "진정한 끝의 길이 열려있다."
+    }
   },
   "请各位做好准备，下一道门将在15s后打开": {
     "Translation": "Please prepare; the next door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请各位做好准备，下一道门将在15s后打开",
+      "TW": "請各位做好準備，下一道門將在15s後開啟",
+      "US": "Please prepare; the next door will open in 15 seconds.",
+      "JP": "準備が整ったので、次のドアは15セント後に開きます。",
+      "KR": "준비를 하시고, 다음 문은 15s 후에 열립니다."
+    }
   },
   "“灯火将熄” \"Extinguished Flames\"": {
     "Translation": "\"Extinguished Flames\"",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“灯火将熄” \"Extinguished Flames\"",
+      "TW": "“燈火將熄” \"Extinguished Flames\"",
+      "US": "\"Extinguished Flames\"",
+      "JP": "「花火が消える」 「Extinguished Flames」",
+      "KR": "“불이 꺼질 것” “Extinguished Flames”"
+    }
   },
   "阿米娅：周围的温度正在急速下降，我们很有可能遭遇整合运动雪怪小队领袖霜星，请各位注意": {
     "Translation": "Amiya: The temperature is dropping rapidly; we are likely to encounter the leader of the Reunion's snow monster squad, Froststar. Everyone, be careful.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：周围的温度正在急速下降，我们很有可能遭遇整合运动雪怪小队领袖霜星，请各位注意",
+      "TW": "阿米婭：周圍的溫度正在急速下降，我們很有可能遭遇整合運動雪怪小隊領袖霜星，請各位注意",
+      "US": "Amiya: The temperature is dropping rapidly; we are likely to encounter the leader of the Reunion's snow monster squad, Froststar. Everyone, be careful.",
+      "JP": "アミア:周囲の温度は急速に下がり、我々はおそらくスポーツ・シュノー・ミュージカル・リーダー・クリームスターに遭遇するだろう。",
+      "KR": "아미아 : 주변의 온도는 급속히 떨어지고 있으며, 우리는 스포츠 빙하 몬트리올 리더 크림 스타를 만날 가능성이 높습니다."
+    }
   },
   "阿米娅：二楼门打开还有30s": {
     "Translation": "Amiya: The second-floor door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：二楼门打开还有30s",
+      "TW": "阿米婭：二樓門開啟還有30s",
+      "US": "Amiya: The second-floor door will open in 30 seconds.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "阿米娅：一楼门还有30s打开": {
     "Translation": "Amiya: The first-floor door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：一楼门还有30s打开",
+      "TW": "阿米婭：一樓門還有30s開啟",
+      "US": "Amiya: The first-floor door will open in 30 seconds.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "阿米娅：距离电梯门打开还剩30s": {
     "Translation": "Amiya: There are 30 seconds left until the elevator door opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离电梯门打开还剩30s",
+      "TW": "阿米婭：距離電梯門開啟還剩30s",
+      "US": "Amiya: There are 30 seconds left until the elevator door opens.",
+      "JP": "アミア:エレベーターのドアが開くまで30秒残っている。",
+      "KR": "아미아: 엘리베이터 문 열기까지 30초 남았습니다."
+    }
   },
   "阿米娅：博士，请准备好迎接最终的战斗，寻找一个可以防守的地点": {
     "Translation": "Amiya: Doctor, please prepare for the final battle and find a defensible position.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，请准备好迎接最终的战斗，寻找一个可以防守的地点",
+      "TW": "阿米婭：博士，請準備好迎接最終的戰鬥，尋找一個可以防守的地點",
+      "US": "Amiya: Doctor, please prepare for the final battle and find a defensible position.",
+      "JP": "アミア:ドクター、最後の戦いに備えて、防御できる場所を見つけてください。",
+      "KR": "아미아 : 박사, 최종 전투에 맞서고 방어 할 수있는 장소를 찾으십시오."
+    }
   },
   "博士：霜星，如果可以的话，能否考虑一下加入罗德岛": {
     "Translation": "Doctor: Froststar, if possible, could you consider joining Rhodes Island?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "博士：霜星，如果可以的话，能否考虑一下加入罗德岛",
+      "TW": "博士：霜星，如果可以的話，能否考慮一下加入羅德島",
+      "US": "Doctor: Froststar, if possible, could you consider joining Rhodes Island?",
+      "JP": "ドクター:クリームスター、もし可能なら、ロッド島に加わることを考えることができますか?",
+      "KR": "닥터: 크림 스타, 가능하다면 로드 섬에 합류하는 것을 고려할 수 있습니까?"
+    }
   },
   "霜星：……如果下一次见面你们能打赢我的话，那我愿意加入罗德岛": {
     "Translation": "Froststar: ...If you can defeat me next time we meet, then I am willing to join Rhodes Island.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "霜星：……如果下一次见面你们能打赢我的话，那我愿意加入罗德岛",
+      "TW": "霜星：……如果下一次見面你們能打贏我的話，那我願意加入羅德島",
+      "US": "Froststar: ...If you can defeat me next time we meet, then I am willing to join Rhodes Island.",
+      "JP": "もし、次回会う時、あなたがたがわたしを勝ち取るならば、わたしはロッド島に加わる。",
+      "KR": "만약 다음 만남에 여러분이 나를 이길 수 있다면, 나는 로드 섬에 합류할 것이다."
+    }
   },
   "阿米娅：接下来就要靠你了……凯尔希": {
     "Translation": "Amiya: It will be up to you next... Kelsey.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：接下来就要靠你了……凯尔希",
+      "TW": "阿米婭：接下來就要靠你了……凱爾希",
+      "US": "Amiya: It will be up to you next... Kelsey.",
+      "JP": "次は君に頼る・・・ケルシー",
+      "KR": "나중에 그대에게 달려있을 것이다. - 켈시"
+    }
   },
   "凯尔希：但是，你该怎么办？": {
     "Translation": "Kelsey: But what will you do?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "凯尔希：但是，你该怎么办？",
+      "TW": "凱爾希：但是，你該怎麼辦？",
+      "US": "Kelsey: But what will you do?",
+      "JP": "ケルシー:しかし、あなたは何をすべきですか?",
+      "KR": "켈시 : 그러나 당신은 무엇을해야합니까?"
+    }
   },
   "阿米娅：他们会与我一起走下去": {
     "Translation": "Amiya: They will follow me.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：他们会与我一起走下去",
+      "TW": "阿米婭：他們會與我一起走下去",
+      "US": "Amiya: They will follow me.",
+      "JP": "アミア:彼らは私と一緒に歩く",
+      "KR": "아미야 : 그들은 나와 함께 갈 것이다."
+    }
   },
   "阿米娅：那可是……": {
     "Translation": "Amiya: But that is... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：那可是……",
+      "TW": "阿米婭：那可是……",
+      "US": "Amiya: But that is...",
+      "JP": "アミア:それは・・・",
+      "KR": "아미야 : 그건 그렇지만..."
+    }
   },
   "阿米娅：方舟的骑士": {
     "Translation": "Amiya: The Knights of the Ark.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：方舟的骑士",
+      "TW": "阿米婭：方舟的騎士",
+      "US": "Amiya: The Knights of the Ark.",
+      "JP": "アミア:船の騎士",
+      "KR": "아미아 : 배의 기병"
+    }
   },
   "阿米娅：距离下一个门开还剩30s": {
     "Translation": "Amiya: There are 30 seconds left until the next door opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离下一个门开还剩30s",
+      "TW": "阿米婭：距離下一個門開還剩30s",
+      "US": "Amiya: There are 30 seconds left until the next door opens.",
+      "JP": "アミア:次のドアの開けから30秒残る。",
+      "KR": "아미아: 다음 문 열기까지 30 세가 남았습니다."
+    }
   },
   "阿米娅：距离下一个门开还剩40s": {
     "Translation": "Amiya: There are 40 seconds left until the next door opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离下一个门开还剩40s",
+      "TW": "阿米婭：距離下一個門開還剩40s",
+      "US": "Amiya: There are 40 seconds left until the next door opens.",
+      "JP": "アミア:次のドアの開け方から40秒が残る",
+      "KR": "아미야 : 다음 문 열기까지 40 세가 남았습니다."
+    }
   },
   "祖宗发射器将在15s内充能完毕，请远离轰炸区域": {
     "Translation": "The Ancestor Launcher will charge in 15 seconds; please stay away from the bombing area.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祖宗发射器将在15s内充能完毕，请远离轰炸区域",
+      "TW": "祖宗發射器將在15s內充能完畢，請遠離轟炸區域",
+      "US": "The Ancestor Launcher will charge in 15 seconds; please stay away from the bombing area.",
+      "JP": "祖父発射器は15秒以内に完成するので、爆撃区から遠ざかってください。",
+      "KR": "아버지 발사기는 15s 내에 완성 될 것입니다, 폭격 영역에서 멀리하십시오"
+    }
   },
   "即将开启假结局道路": {
     "Translation": "The false ending path will soon be opened.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "即将开启假结局道路",
+      "TW": "即將開啟假結局道路",
+      "US": "The false ending path will soon be opened.",
+      "JP": "偽りの終わりの道が開かれる。",
+      "KR": "가짜 끝의 길이 열려있다."
+    }
   },
   "各位请坚持到龙门增援的到来，下一道门将在15s后开放": {
     "Translation": "Everyone, please hold on until the Lungmen reinforcements arrive; the next door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "各位请坚持到龙门增援的到来，下一道门将在15s后开放",
+      "TW": "各位請堅持到龍門增援的到來，下一道門將在15s後開放",
+      "US": "Everyone, please hold on until the Lungmen reinforcements arrive; the next door will open in 15 seconds.",
+      "JP": "皆様、ロンド・ドアの追加の到着まで、次のドアは15s後に開きます。",
+      "KR": "여러분, 롱문 추가 지원이 도착할 때까지 주장하시기 바랍니다, 다음 문은 15s 후에 열립니다."
+    }
   },
   "龙门黑蓑影卫已经抵达战场，所过之处没有任何感染者幸存，或许那恐怖的雪怪小队在他们面前也是不堪一击吧": {
     "Translation": "The Lungmen Black Cloak Shadow Guard has arrived on the battlefield, leaving no infected survivors in their wake; perhaps that terrifying snow monster squad will be no match for them.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "龙门黑蓑影卫已经抵达战场，所过之处没有任何感染者幸存，或许那恐怖的雪怪小队在他们面前也是不堪一击吧",
+      "TW": "龍門黑蓑影衛已經抵達戰場，所過之處沒有任何感染者倖存，或許那恐怖的雪怪小隊在他們面前也是不堪一擊吧",
+      "US": "The Lungmen Black Cloak Shadow Guard has arrived on the battlefield, leaving no infected survivors in their wake; perhaps that terrifying snow monster squad will be no match for them.",
+      "JP": "ロングマン・ハーテン・フィードウェアが戦場に到着し、そこで感染者はいない、おそらくその恐ろしい雪怪小隊が彼らの前で、またひどい打撃をかけているのかもしれない。",
+      "KR": "롱门 黑 ⁇  영화관이 전장에 도착했고, 지나간 곳에는 감염된 사람은 살아남지 않았고, 아마도 그 무서운 스노우 몬트리트 밴드가 그들 앞에서도 무서운 공격을 받았을 것이다."
+    }
   },
   "霜星已经死亡，我们未能从黑蓑影卫手中救下，达成bad end": {
     "Translation": "Froststar has died; we failed to save her from the Black Cloak Shadow Guard, achieving a bad end.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "霜星已经死亡，我们未能从黑蓑影卫手中救下，达成bad end",
+      "TW": "霜星已經死亡，我們未能從黑蓑影衛手中救下，達成bad end",
+      "US": "Froststar has died; we failed to save her from the Black Cloak Shadow Guard, achieving a bad end.",
+      "JP": "クリームスターは死んで、私たちはブラックホールから救われず、バッドエンドに到達しました。",
+      "KR": "크림 스타가 죽었고, 우리는 흑인 영화관에서 구할 수 없었고, 나쁜 끝에 도달했습니다."
+    }
   },
   "ACE：博士，请尽快破坏通风口，整合运动将在50s后空降": {
     "Translation": "ACE: Doctor, please destroy the vent quickly; the Reunion will drop in 50 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ACE：博士，请尽快破坏通风口，整合运动将在50s后空降",
+      "TW": "ACE：博士，請儘快破壞通風口，整合運動將在50s後空降",
+      "US": "ACE: Doctor, please destroy the vent quickly; the Reunion will drop in 50 seconds.",
+      "JP": "ACE: ドクター、できるだけ早く通風を破壊し、統合運動は50s後空に降りる",
+      "KR": "ACE : 박사, 가능한 한 빨리 환기 포트를 파괴하십시오, 통합 운동은 50s 후에 공기에서 떨어질 것입니다"
+    }
   },
   "阿米娅：博士，请给我20s的时间部署水上平台，不要掉下去了哦": {
     "Translation": "Amiya: Doctor, please give me 20 seconds to deploy the water platform; don't fall off!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，请给我20s的时间部署水上平台，不要掉下去了哦",
+      "TW": "阿米婭：博士，請給我20s的時間部署水上平臺，不要掉下去了哦",
+      "US": "Amiya: Doctor, please give me 20 seconds to deploy the water platform; don't fall off!",
+      "JP": "アミア: ドクター、20s 水上プラットフォームを配布する時間を与えてください、落ちないでください。",
+      "KR": "아미아 : 박사, 물 플랫폼을 배치하는 데 20 세의 시간을 주시기 바랍니다, 떨어지지 마십시오."
+    }
   },
   "阿米娅:博士，旁边的震撼装置如果利用得当，或许可以缓解整合运动的攻势": {
     "Translation": "Amiya: Doctor, if the shock device next to us is used properly, it might alleviate the Reunion's offensive.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅:博士，旁边的震撼装置如果利用得当，或许可以缓解整合运动的攻势",
+      "TW": "阿米婭:博士，旁邊的震撼裝置如果利用得當，或許可以緩解整合運動的攻勢",
+      "US": "Amiya: Doctor, if the shock device next to us is used properly, it might alleviate the Reunion's offensive.",
+      "JP": "アミア:ドクター、隣の衝撃装置が適切に使用された場合、統合運動の攻撃を緩和する可能性があります。",
+      "KR": "아미아: 박사, 옆에있는 충격 장치가 적절하게 사용되면 통합 운동의 공격을 완화 할 수 있습니다."
+    }
   },
   "震撼装置已启动，装置周围八格敌人晕眩10s": {
     "Translation": "The shock device has been activated; enemies in the surrounding eight squares will be stunned for 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "震撼装置已启动，装置周围八格敌人晕眩10s",
+      "TW": "震撼裝置已啟動，裝置周圍八格敵人暈眩10s",
+      "US": "The shock device has been activated; enemies in the surrounding eight squares will be stunned for 10 seconds.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "阿米娅：前方的道路还有15s开放": {
     "Translation": "Amiya: The path ahead will be open for another 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的道路还有15s开放",
+      "TW": "阿米婭：前方的道路還有15s開放",
+      "US": "Amiya: The path ahead will be open for another 15 seconds.",
+      "JP": "アミア:前面の道路はまだ15s開いている",
+      "KR": "아미아: 앞쪽 도로는 15s 더 열려 있습니다."
+    }
   },
   "阿米娅：整合运动还有10s进行空降，前方的震撼装置还需要15s进行爆破": {
     "Translation": "Amiya: The Reunion will drop in 10 seconds; the shock device ahead needs 15 seconds to detonate.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：整合运动还有10s进行空降，前方的震撼装置还需要15s进行爆破",
+      "TW": "阿米婭：整合運動還有10s進行空降，前方的震撼裝置還需要15s進行爆破",
+      "US": "Amiya: The Reunion will drop in 10 seconds; the shock device ahead needs 15 seconds to detonate.",
+      "JP": "アミア:統合運動は空着のための10秒、前方の衝撃装置は爆発のための15秒を必要とします。",
+      "KR": "아미아: 통합 운동은 공기 착륙을 위해 10s가 남아 있으며, 전면 충격 장치는 폭발을 위해 15s가 필요합니다."
+    }
   },
   "阿米娅：请大家再防守15s，前方就是1-7关卡了": {
     "Translation": "Amiya: Please hold the line for another 15 seconds; we're approaching stage 1-7.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：请大家再防守15s，前方就是1-7关卡了",
+      "TW": "阿米婭：請大家再防守15s，前方就是1-7關卡了",
+      "US": "Amiya: Please hold the line for another 15 seconds; we're approaching stage 1-7.",
+      "JP": "アミア:皆さん、もう15sを守ってください、前面は1-7のスケールです。",
+      "KR": "아미야 : 여러분 모두가 15s를 방어하십시오, 앞쪽은 1-7 닫기입니다."
+    }
   },
   "阿米娅：距离任务完成还剩下20s": {
     "Translation": "Amiya: There are 20 seconds left until the mission is complete.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离任务完成还剩下20s",
+      "TW": "阿米婭：距離任務完成還剩下20s",
+      "US": "Amiya: There are 20 seconds left until the mission is complete.",
+      "JP": "アミア:ミッションの完成距離はまだ20秒。",
+      "KR": "아미아: 임무가 완료되기까지 20 세가 남아있다."
+    }
   },
   "阿米娅：罗德岛大门还有20s打开": {
     "Translation": "Amiya: The Rhodes Island gate will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：罗德岛大门还有20s打开",
+      "TW": "阿米婭：羅德島大門還有20s開啟",
+      "US": "Amiya: The Rhodes Island gate will open in 20 seconds.",
+      "JP": "アミア:ロッド島のドアはまだ20sオープン",
+      "KR": "아미아: 로드 섬의 문은 20s 더 열려있다"
+    }
   },
   "前方红灯20s，请遵守龙门交规": {
     "Translation": "Red light ahead for 20 seconds; please obey Lungmen traffic rules.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方红灯20s，请遵守龙门交规",
+      "TW": "前方紅燈20s，請遵守龍門交規",
+      "US": "Red light ahead for 20 seconds; please obey Lungmen traffic rules.",
+      "JP": "前面の赤灯20s、ローガンドアの規則に従ってください。",
+      "KR": "전면 붉은 램프 20s, 라운드 문의 규칙을 준수하십시오."
+    }
   },
   "阿米娅：前方的区域还有20s开放": {
     "Translation": "Amiya: The area ahead will remain open for another 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的区域还有20s开放",
+      "TW": "阿米婭：前方的區域還有20s開放",
+      "US": "Amiya: The area ahead will remain open for another 20 seconds.",
+      "JP": "アミア:前面の領域はまだ20sオープン",
+      "KR": "아미아: 앞면 지역은 20s 더 열려있다"
+    }
   },
   "阿米娅：办公室大门还有20s打开": {
     "Translation": "Amiya: The office door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：办公室大门还有20s打开",
+      "TW": "阿米婭：辦公室大門還有20s開啟",
+      "US": "Amiya: The office door will open in 20 seconds.",
+      "JP": "オフィスのドアは20秒も開いています。",
+      "KR": "아미아: 사무실 문은 20s 더 열려있다"
+    }
   },
   "阿米娅：办公室小门还有20s打开": {
     "Translation": "Amiya: The small office door will open in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：办公室小门还有20s打开",
+      "TW": "阿米婭：辦公室小門還有20s開啟",
+      "US": "Amiya: The small office door will open in 20 seconds.",
+      "JP": "オフィスのドアは20秒もオープン。",
+      "KR": "아미아: 사무실 문은 20s 더 열려있다"
+    }
   },
   "阿米娅：魏警官的办公室门还有30s打开": {
     "Translation": "Amiya: Officer Wei's office door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：魏警官的办公室门还有30s打开",
+      "TW": "阿米婭：魏警官的辦公室門還有30s開啟",
+      "US": "Amiya: Officer Wei's office door will open in 30 seconds.",
+      "JP": "アミア:ワイ警察官のオフィスのドアはまだ30sオープン",
+      "KR": "아미아: 와이 경찰의 사무실 문은 30s 더 열려있다."
+    }
   },
   "阿米娅：前方的区域还有30s开放": {
     "Translation": "Amiya: The area ahead will remain open for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的区域还有30s开放",
+      "TW": "阿米婭：前方的區域還有30s開放",
+      "US": "Amiya: The area ahead will remain open for another 30 seconds.",
+      "JP": "アミア:前面のエリアはまだ30sオープン",
+      "KR": "아미아: 앞쪽 지역은 30s 더 열려 있습니다."
+    }
   },
   "PRTS:任务已完成，将在20s后进入下一作战": {
     "Translation": "PRTS: The mission is complete; we will enter the next operation in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS:任务已完成，将在20s后进入下一作战",
+      "TW": "PRTS:任務已完成，將在20s後進入下一作戰",
+      "US": "PRTS: The mission is complete; we will enter the next operation in 20 seconds.",
+      "JP": "PRTS:ミッションが完了し、20s後に次の戦いに入る",
+      "KR": "PRTS : 임무가 완료되었고 20s 후에 다음 전투에 들어갈 것입니다."
+    }
   },
   "阿米娅：博士，我们已经抵达切尔诺伯格分城区，请小心行动": {
     "Translation": "Amiya: Doctor, we have arrived at the Chernobog sub-district; please act cautiously.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，我们已经抵达切尔诺伯格分城区，请小心行动",
+      "TW": "阿米婭：博士，我們已經抵達切爾諾伯格分城區，請小心行動",
+      "US": "Amiya: Doctor, we have arrived at the Chernobog sub-district; please act cautiously.",
+      "JP": "アミア: ドクター、チェルノベルク市区に到着しましたので、注意してください。",
+      "KR": "아미아 : 박사, 우리는 체르노버그 시내에 도착했습니다, 조심하십시오 행동"
+    }
   },
   "阿米娅：前方道路还有30s开放": {
     "Translation": "Amiya: The path ahead will be open for another 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方道路还有30s开放",
+      "TW": "阿米婭：前方道路還有30s開放",
+      "US": "Amiya: The path ahead will be open for another 30 seconds.",
+      "JP": "アミア:前道はまだ30sオープン",
+      "KR": "아미아: 앞길은 30s 더 열려 있습니다."
+    }
   },
   "阿米娅：距离门开还有20s": {
     "Translation": "Amiya: There are 20 seconds left until the door opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离门开还有20s",
+      "TW": "阿米婭：距離門開還有20s",
+      "US": "Amiya: There are 20 seconds left until the door opens.",
+      "JP": "アミア:ドアの開口から20sが残る",
+      "KR": "아미야 : 문 열기까지 20s"
+    }
   },
   "阿米娅：似乎找到了打开某个门的钥匙": {
     "Translation": "Amiya: It seems I've found the key to open a door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：似乎找到了打开某个门的钥匙",
+      "TW": "阿米婭：似乎找到了開啟某個門的鑰匙",
+      "US": "Amiya: It seems I've found the key to open a door.",
+      "JP": "アミア:あるドアを開ける鍵を見つけたようだ。",
+      "KR": "아미야 : 어떤 문을 열어주는 열쇠를 찾은 것처럼 보입니다."
+    }
   },
   "阿米娅：管道口开放还需要10s,前方的木箱子还需要20s移除": {
     "Translation": "Amiya: The pipe will be open in another 10 seconds; the wooden boxes ahead will need another 20 seconds to remove.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：管道口开放还需要10s,前方的木箱子还需要20s移除",
+      "TW": "阿米婭：管道口開放還需要10s,前方的木箱子還需要20s移除",
+      "US": "Amiya: The pipe will be open in another 10 seconds; the wooden boxes ahead will need another 20 seconds to remove.",
+      "JP": "アミア:パイプドアの開放には10秒もかかりますが、前面の木箱には20秒もかかります。",
+      "KR": "아미아 : 파이프 문을 열기 위해서는 10s가 필요하며, 앞에있는 나무 상자는 20s가 필요합니다."
+    }
   },
   "寒冷效果：范围内人类减速10s": {
     "Translation": "Cold effect: Humans in the area will be slowed for 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒冷效果：范围内人类减速10s",
+      "TW": "寒冷效果：範圍內人類減速10s",
+      "US": "Cold effect: Humans in the area will be slowed for 10 seconds.",
+      "JP": "冷たい効果:範囲内の人間の減速10s",
+      "KR": "추운 효과 : 범위 내에서 인간의 속도 감소 10s"
+    }
   },
   "阿米娅：大家再坚持10s，下一扇门马上就能打开了": {
     "Translation": "Amiya: Everyone, hold on for another 10 seconds; the next door will open soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：大家再坚持10s，下一扇门马上就能打开了",
+      "TW": "阿米婭：大家再堅持10s，下一扇門馬上就能開啟了",
+      "US": "Amiya: Everyone, hold on for another 10 seconds; the next door will open soon.",
+      "JP": "10Sを続けて、次のドアがすぐに開く。",
+      "KR": "아미야 : 모두가 10s를 계속 유지하고 다음 문은 즉시 열릴 수 있습니다."
+    }
   },
   "PRTS:整合运动领袖情报已集齐": {
     "Translation": "PRTS: All information on the leader of the Reunion has been gathered.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS:整合运动领袖情报已集齐",
+      "TW": "PRTS:整合運動領袖情報已集齊",
+      "US": "PRTS: All information on the leader of the Reunion has been gathered.",
+      "JP": "PRTS:統合運動リーダー情報が集まりました",
+      "KR": "PRTS : 통합 운동 리더 정보가 수집되었습니다."
+    }
   },
   "PRTS:即将开启真结局道路": {
     "Translation": "PRTS: The true ending path will soon be opened.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS:即将开启真结局道路",
+      "TW": "PRTS:即將開啟真結局道路",
+      "US": "PRTS: The true ending path will soon be opened.",
+      "JP": "PRTS:真の終わりの道が開かれる。",
+      "KR": "PRTS : 진정한 끝의 길이 다가오고 있습니다."
+    }
   },
   "PRTS:请各位做好准备，下一道门将在15s后打开": {
     "Translation": "PRTS: Please prepare; the next door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS:请各位做好准备，下一道门将在15s后打开",
+      "TW": "PRTS:請各位做好準備，下一道門將在15s後開啟",
+      "US": "PRTS: Please prepare; the next door will open in 15 seconds.",
+      "JP": "PRTS:皆さん、準備をしてください、次のドアは15s後に開きます。",
+      "KR": "PRTS: 여러분 모두 준비하십시오, 다음 문은 15s 후에 열립니다."
+    }
   },
   "PRTS:“灯火将熄” \"Extinguished Flames\"": {
     "Translation": "PRTS: \"Extinguished Flames\"",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS:“灯火将熄” \"Extinguished Flames\"",
+      "TW": "PRTS:“燈火將熄” \"Extinguished Flames\"",
+      "US": "PRTS: \"Extinguished Flames\"",
+      "JP": "PRTS「灯が消える」「Extinguished Flames」",
+      "KR": "PRTS : “빛이 꺼질 것” “Extinguished Flames”"
+    }
   },
   "阿米娅：距离下一个门开还剩15s": {
     "Translation": "Amiya: There are 15 seconds left until the next door opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：距离下一个门开还剩15s",
+      "TW": "阿米婭：距離下一個門開還剩15s",
+      "US": "Amiya: There are 15 seconds left until the next door opens.",
+      "JP": "アミア:次のドアの開け方から15秒残る。",
+      "KR": "아미야 : 다음 문 열기까지 15s 남았습니다."
+    }
   },
   "阿米娅：博士，前方就是切尔诺伯格主城区了": {
     "Translation": "Amiya: Doctor, ahead is the main city of Chernobog.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：博士，前方就是切尔诺伯格主城区了",
+      "TW": "阿米婭：博士，前方就是切爾諾伯格主城區了",
+      "US": "Amiya: Doctor, ahead is the main city of Chernobog.",
+      "JP": "アミア:ドクター、前面はチェルノベルクの主な町です。",
+      "KR": "아미아 : 박사, 앞쪽은 체르노버그 주 도시입니다."
+    }
   },
   "阿米娅：前方的道路还有10s开放": {
     "Translation": "Amiya: The path ahead will be open for another 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的道路还有10s开放",
+      "TW": "阿米婭：前方的道路還有10s開放",
+      "US": "Amiya: The path ahead will be open for another 10 seconds.",
+      "JP": "アミア:前面の道はまだ10s開いています",
+      "KR": "아미아: 앞쪽 도로는 10s 더 열려 있습니다."
+    }
   },
   "阿米娅：请大家再防守10s，前方就是1-7关卡了": {
     "Translation": "Amiya: Please hold the line for another 10 seconds; we're approaching stage 1-7.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：请大家再防守10s，前方就是1-7关卡了",
+      "TW": "阿米婭：請大家再防守10s，前方就是1-7關卡了",
+      "US": "Amiya: Please hold the line for another 10 seconds; we're approaching stage 1-7.",
+      "JP": "アミア:皆さんも10sを守ってください、前面は1〜7スケールです。",
+      "KR": "아미야: 제발 모두 10s를 방어하십시오, 앞쪽은 1 - 7 포인트입니다."
+    }
   },
   "PRTS:前方红灯15s，请遵守龙门交规": {
     "Translation": "PRTS: Red light ahead for 15 seconds; please obey Lungmen traffic rules.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS:前方红灯15s，请遵守龙门交规",
+      "TW": "PRTS:前方紅燈15s，請遵守龍門交規",
+      "US": "PRTS: Red light ahead for 15 seconds; please obey Lungmen traffic rules.",
+      "JP": "PRTS:前面の赤灯15s、ローンドアの規則に従ってください。",
+      "KR": "PRTS : 전면 레드 램프 15s, 라운드 문 조건을 준수하십시오"
+    }
   },
   "距离龙门近卫局大门打开还有15s": {
     "Translation": "15 seconds until the Lungmen Guard Bureau gate opens.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "距离龙门近卫局大门打开还有15s",
+      "TW": "距離龍門近衛局大門開啟還有15s",
+      "US": "15 seconds until the Lungmen Guard Bureau gate opens.",
+      "JP": "ロンドン門近衛局のドアが開かれたところから15sが残る。",
+      "KR": "롱门 근처 경비원 문 열기까지 15s가 있습니다."
+    }
   },
   "阿米娅：前方的区域还有10s开放": {
     "Translation": "Amiya: The area ahead will remain open for another 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的区域还有10s开放",
+      "TW": "阿米婭：前方的區域還有10s開放",
+      "US": "Amiya: The area ahead will remain open for another 10 seconds.",
+      "JP": "アミア:前面のエリアはまだ10sオープン",
+      "KR": "아미아: 앞쪽 지역은 10s 더 열려 있습니다."
+    }
   },
   "阿米娅：这扇门开还需要20s": {
     "Translation": "Amiya: This door will take another 20 seconds to open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：这扇门开还需要20s",
+      "TW": "阿米婭：這扇門開還需要20s",
+      "US": "Amiya: This door will take another 20 seconds to open.",
+      "JP": "ドアを開けるには20秒もかかります。",
+      "KR": "아미야 : 이 문을 열기 위해서는 20 세가 필요합니다."
+    }
   },
   "阿米娅：前方的木箱子还需要20s移除": {
     "Translation": "Amiya: The wooden boxes ahead will need another 20 seconds to remove.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：前方的木箱子还需要20s移除",
+      "TW": "阿米婭：前方的木箱子還需要20s移除",
+      "US": "Amiya: The wooden boxes ahead will need another 20 seconds to remove.",
+      "JP": "アミア:前面の木箱も20s削除が必要です。",
+      "KR": "아미아 : 앞에있는 나무 상자는 20s 제거가 필요합니다."
+    }
   },
   "阿米娅：打开卷帘门还需要20s": {
     "Translation": "Amiya: It will take another 20 seconds to open the rolling door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阿米娅：打开卷帘门还需要20s",
+      "TW": "阿米婭：開啟捲簾門還需要20s",
+      "US": "Amiya: It will take another 20 seconds to open the rolling door.",
+      "JP": "アミア:カーテンドアを開くには20sが必要です。",
+      "KR": "아미아 : 벽돌 문을 열기 위해서는 20s가 필요합니다."
+    }
   }
 }

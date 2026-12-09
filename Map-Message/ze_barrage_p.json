@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ROAD SELECTION : House": {
     "Translation": "ROAD SELECTION : House",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线选择:房子",
+      "TW": "路線選擇:房子",
+      "US": "ROAD SELECTION : House",
+      "JP": "道路選定:ハウス",
+      "KR": "길 선택 : 집"
+    }
   },
   "MAP BY LeGrem": {
     "Translation": "MAP BY LeGrem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：LeGrem",
+      "TW": "地圖作者：LeGrem",
+      "US": "Map by LeGrem",
+      "JP": "マップ制作：LeGrem",
+      "KR": "맵 제작: LeGrem"
+    }
   },
   "ROAD SELECTION : Gas Station": {
     "Translation": "ROAD SELECTION : Gas Station",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线选择:天然气站",
+      "TW": "路線選擇:天然氣站",
+      "US": "ROAD SELECTION : Gas Station",
+      "JP": "ガス駅:ガス駅",
+      "KR": "가스 정류장 : 가스 정류장"
+    }
   },
   "DOOR CLOSING IN 15s": {
     "Translation": "DOOR CLOSING IN 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭15年",
+      "TW": "門關閉15年",
+      "US": "DOOR CLOSING IN 15s",
+      "JP": "ドア閉鎖15年",
+      "KR": "문을 닫고 15세기"
+    }
   },
   "DEFEND THE HOUSE 50s": {
     "Translation": "DEFEND THE HOUSE 50s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守50年代",
+      "TW": "防守50年代",
+      "US": "DEFEND THE HOUSE 50s",
+      "JP": "50年代の家を守る",
+      "KR": "50년대의 집을 지키기"
+    }
   },
   "1ST FLOOR LOST : CLOSING IN 5s": {
     "Translation": "1ST FLOOR LOST : CLOSING IN 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "1ST FLOOR LOST : CLOSING IN 5s",
+      "JP": "1st Floor Lost : 5s で閉鎖",
+      "KR": "잃어버린 1위 : 5세에 닫힌"
+    }
   },
   "5s LEFT": {
     "Translation": "5s LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "ZOMBIES IN THE BEDROOM DEFEND 5s": {
     "Translation": "ZOMBIES IN THE BEDROOM DEFEND 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房间里的僵尸防守5S",
+      "TW": "房間裡的殭屍防守5S",
+      "US": "ZOMBIES IN THE BEDROOM DEFEND 5s",
+      "JP": "ベッドルームのゾンビは5Sを守る",
+      "KR": "침실에 있는 좀비가 5S를 방어합니다."
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "DEFEND THE GAS STATION 50s": {
     "Translation": "DEFEND THE GAS STATION 50s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防御50号天然气站",
+      "TW": "防禦50號天然氣站",
+      "US": "DEFEND THE GAS STATION 50s",
+      "JP": "ガスステーション 50s 防衛",
+      "KR": "가스 스테이션 50s 방어"
+    }
   },
   "ACTIVATE THE GENERATOR IN THE BARN !": {
     "Translation": "ACTIVATE THE GENERATOR IN THE BARN !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把发电机放在酒吧里!",
+      "TW": "把發電機放在酒吧裡!",
+      "US": "ACTIVATE THE GENERATOR IN THE BARN !",
+      "JP": "電源をバーンで動かす!",
+      "KR": "배터리를 켜고 배터리를 켜라!"
+    }
   },
   "DOORS CLOSING IN 15s": {
     "Translation": "DOORS CLOSING IN 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭15年",
+      "TW": "門關閉15年",
+      "US": "DOORS CLOSING IN 15s",
+      "JP": "ドアは15分で閉じます。",
+      "KR": "문이 닫혀 15세기"
+    }
   },
   "DEFEND THE BARN 45s": {
     "Translation": "DEFEND THE BARN 45s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第45章 防守的男人",
+      "TW": "第45章 防守的男人",
+      "US": "DEFEND THE BARN 45s",
+      "JP": "バルン45Sを守る",
+      "KR": "45년대의 바르나를 지키다."
+    }
   },
   "DEFEND 30s": {
     "Translation": "DEFEND 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "DEFEND 30s",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "BLOW UP THE BARRAGE WITH THE COMPUTER": {
     "Translation": "BLOW UP THE BARRAGE WITH THE COMPUTER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "用计算机打破障碍",
+      "TW": "用計算機打破障礙",
+      "US": "BLOW UP THE BARRAGE WITH THE COMPUTER",
+      "JP": "コンピュータで壁をブロック",
+      "KR": "컴퓨터를 통해 장벽을 제거하십시오."
+    }
   },
   "EXPLOSION IN 1 MINUTE": {
     "Translation": "EXPLOSION IN 1 MINUTE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1分钟内爆炸",
+      "TW": "1分鐘內爆炸",
+      "US": "EXPLOSION IN 1 MINUTE",
+      "JP": "1分で爆発",
+      "KR": "1분 안에 폭발"
+    }
   },
   "ROOF OPEN": {
     "Translation": "ROOF OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天花板开放",
+      "TW": "天花板開放",
+      "US": "ROOF OPEN",
+      "JP": "屋根オープン",
+      "KR": "옥상 오픈"
+    }
   },
   "LADDERS ACCESS OPEN": {
     "Translation": "LADDERS ACCESS OPEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LADDERS ACCESS OPEN",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " 20 ": {
     "Translation": " 20 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " 15 ": {
     "Translation": " 15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   " 10 ": {
     "Translation": " 10 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10",
+      "TW": "10",
+      "US": "10",
+      "JP": "10",
+      "KR": "10"
+    }
   },
   " 5 ": {
     "Translation": " 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   " BEAM ": {
     "Translation": " BEAM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "贝姆",
+      "TW": "貝姆",
+      "US": "BEAM",
+      "JP": "ビアム",
+      "KR": "바람"
+    }
   },
   " CONE ": {
     "Translation": " CONE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可恩",
+      "TW": "可恩",
+      "US": "CONE",
+      "JP": "コニー",
+      "KR": "코네"
+    }
   },
   " 25 ": {
     "Translation": " 25 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25",
+      "TW": "25",
+      "US": "25",
+      "JP": "25",
+      "KR": "25"
+    }
   },
   " 30 ": {
     "Translation": " 30 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   },
   " SLOW BALL ": {
     "Translation": " SLOW BALL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "缓慢球",
+      "TW": "緩慢球",
+      "US": "SLOW BALL",
+      "JP": "ゆっくりボール",
+      "KR": "늦은 공"
+    }
   },
   " HEAL ": {
     "Translation": " HEAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "健康",
+      "TW": "健康",
+      "US": "HEAL",
+      "JP": "健康",
+      "KR": "건강한"
+    }
   },
   "| 20 |": {
     "Translation": "| 20 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 20 |",
+      "TW": "| 20 |",
+      "US": "| 20 |",
+      "JP": "| 20 |",
+      "KR": "| 20 |"
+    }
   },
   "| 15 |": {
     "Translation": "| 15 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 15 |",
+      "TW": "| 15 |",
+      "US": "| 15 |",
+      "JP": "| 15 |",
+      "KR": "| 15 |"
+    }
   },
   "| 10 |": {
     "Translation": "| 10 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 10 |",
+      "TW": "| 10 |",
+      "US": "| 10 |",
+      "JP": "| 10 |",
+      "KR": "| 10 |"
+    }
   },
   "| 5 |": {
     "Translation": "| 5 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 5 |",
+      "TW": "| 5 |",
+      "US": "| 5 |",
+      "JP": "| 5 |",
+      "KR": "| 5 |"
+    }
   },
   "| BEAM |": {
     "Translation": "| BEAM |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學",
+      "US": "| BEAM |",
+      "JP": "ビアムビアムビアムビアム",
+      "KR": ""
+    }
   },
   "| SLOW BALL |": {
     "Translation": "| SLOW BALL |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "放松 放松 放松",
+      "TW": "放鬆 放鬆 放鬆",
+      "US": "| SLOW BALL |",
+      "JP": "ゆっくりボール ゆっくり",
+      "KR": "늦은 늦은 늦은 공"
+    }
   }
 }

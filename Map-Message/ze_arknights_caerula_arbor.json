@@ -1,184 +1,457 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "欢迎来到ze地图，明日方舟：深蓝之树": {
     "Translation": "欢迎来到ze地图，明日方舟：深蓝之树",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到ze地图，明日方舟：深蓝之树",
+      "TW": "歡迎來到ze地圖，明日方舟：深藍之樹",
+      "US": "Welcome to the map, Tomorrow's Ark: The Deep Blue Tree",
+      "JP": "地図へようこそ、明日の船:深青の木",
+      "KR": "Z 지도에 오신 것을 환영합니다, 내일의 바다 : 깊은 파란 나무"
+    }
   },
   "现在所处的回合为热身回合": {
     "Translation": "现在所处的回合为热身回合",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在所处的回合为热身回合",
+      "TW": "現在所處的回合為熱身回合",
+      "US": "Now the round is a warm-to-heat round.",
+      "JP": "今の回転は、熱い回転です。",
+      "KR": "지금은 뜨거운 회전으로 움직이고 있습니다."
+    }
   },
   "如果你在这个房间感到无聊，可以试试去喝点热水，可能会有奇妙的事情发生": {
     "Translation": "如果你在这个房间感到无聊，可以试试去喝点热水，可能会有奇妙的事情发生",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你在这个房间感到无聊，可以试试去喝点热水，可能会有奇妙的事情发生",
+      "TW": "如果你在這個房間感到無聊，可以試試去喝點熱水，可能會有奇妙的事情發生",
+      "US": "If you’re tired in this room, try to drink a little hot water, something wonderful may happen.",
+      "JP": "もしあなたがこの部屋で退屈しているなら、少し熱い水を飲むように試してみてください、奇妙なことが起こるかもしれません。",
+      "KR": "당신이이 방에서 지루하다면, 뜨거운 물을 마시려고 시도 할 수 있습니다, 놀라운 일이 일어날 수 있습니다."
+    }
   },
   "如果你处于单机跑图模式，可以在这个提示出现后重启回合来进入第一关": {
     "Translation": "如果你处于单机跑图模式，可以在这个提示出现后重启回合来进入第一关",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你处于单机跑图模式，可以在这个提示出现后重启回合来进入第一关",
+      "TW": "如果你處於單機跑圖模式，可以在這個提示出現後重啟回合來進入第一關",
+      "US": "If you are in the single-machine runmap mode, you can reboot the cycle after this tip appears to enter the first switch.",
+      "JP": "あなたが単一のマシンで走行図モードにいる場合は、このヒントが表示された後、回転を再起動して最初のスイッチに入ることができます。",
+      "KR": "만약 당신이 싱글 스크린 모드에 있다면, 이 팁이 나타나면 회로를 다시 시작하여 첫 번째 스크린으로 이동할 수 있습니다."
+    }
   },
   "最后，希望你能享受这次旅途": {
     "Translation": "最后，希望你能享受这次旅途",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后，希望你能享受这次旅途",
+      "TW": "最後，希望你能享受這次旅途",
+      "US": "I hope you can enjoy this trip.",
+      "JP": "最後に、この旅を楽しむことを願っています。",
+      "KR": "마지막으로, 이 여행을 즐길 수 있기를 바랍니다."
+    }
   },
   "当前源石锭数量:8": {
     "Translation": "当前源石锭数量:8",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前源石锭数量:8",
+      "TW": "當前源石錠數量:8",
+      "US": "Current source of stone number: 8",
+      "JP": "現在の石炭源数:8",
+      "KR": "현재 원산지 석탄 수: 8"
+    }
   },
   "当前目标生命值:6": {
     "Translation": "当前目标生命值:6",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前目标生命值:6",
+      "TW": "當前目標生命值:6",
+      "US": "Current target life value: 6",
+      "JP": "現在の目標 生命価値: 6",
+      "KR": "현재 목표 생명 가치: 6"
+    }
   },
   "当前灯火值:100": {
     "Translation": "当前灯火值:100",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前灯火值:100",
+      "TW": "當前燈火值:100",
+      "US": "Current lighting value: 100",
+      "JP": "現在の照明値:100",
+      "KR": "현재 조명 값 : 100"
+    }
   },
   "当前骰子数:7": {
     "Translation": "当前骰子数:7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前骰子数:7",
+      "TW": "當前骰子數:7",
+      "US": "Current number: 7",
+      "JP": "現在の数: 7",
+      "KR": "현재  ⁇ 치 숫자 : 7"
+    }
   },
   "剩余钥匙数量:5": {
     "Translation": "剩余钥匙数量:5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余钥匙数量:5",
+      "TW": "剩餘鑰匙數量:5",
+      "US": "The remaining number of keys: 5",
+      "JP": "残りのキー数:5",
+      "KR": "나머지 열쇠 수: 5"
+    }
   },
   "源石锭数量+1": {
     "Translation": "源石锭数量+1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "源石锭数量+1",
+      "TW": "源石錠數量+1",
+      "US": "Number of sources + 1",
+      "JP": "石 ⁇ の数 + 1",
+      "KR": "원산지 수 + 1"
+    }
   },
   "已获得新神器:减速，技能期间范围内可对僵尸造成持续减速": {
     "Translation": "已获得新神器:减速，技能期间范围内可对僵尸造成持续减速",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得新神器:减速，技能期间范围内可对僵尸造成持续减速",
+      "TW": "已獲得新神器:減速，技能期間範圍內可對殭屍造成持續減速",
+      "US": "New Device has been obtained: Slow speed, the skill range can cause a continuous slow speed to the zombies",
+      "JP": "新しい神器が得られた:スピードが減り、スキル期間の範囲内でゾンビに継続的なスピードが減る",
+      "KR": "새로운 신기 장치가 도입되었습니다 : 속도 감소, 기술 기간 내에 좀비를 지속적으로 감소시킬 수 있습니다."
+    }
   },
   "已获得反隐神器，使用后范围内僵尸减速，可对僵尸隐匿生效": {
     "Translation": "已获得反隐神器，使用后范围内僵尸减速，可对僵尸隐匿生效",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已获得反隐神器，使用后范围内僵尸减速，可对僵尸隐匿生效",
+      "TW": "已獲得反隱神器，使用後範圍內殭屍減速，可對殭屍隱匿生效",
+      "US": "Available anti-smarting device, using the zombie in the post-range, can be used for the zombie’s hiding.",
+      "JP": "入手された反隠神器、使用後範囲内でゾンビのスピードを減らし、ゾンビの隠しに効力を与える",
+      "KR": "사용 후 범위 내에서 좀비를 가속화하고 좀비를 숨기기 위해 효과가 있습니다."
+    }
   },
   "道路将在20s后开放": {
     "Translation": "道路将在20s后开放",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "道路将在20s后开放",
+      "TW": "道路將在20s後開放",
+      "US": "The road will be open after 20s.",
+      "JP": "道路は20年後に開放される。",
+      "KR": "도로는 20 세 이후에 열릴 것입니다."
+    }
   },
   "挂机僵尸将在30s后传送": {
     "Translation": "挂机僵尸将在30s后传送",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "挂机僵尸将在30s后传送",
+      "TW": "掛機殭屍將在30s後傳送",
+      "US": "The hanging zombies will be transmitted after 30s",
+      "JP": "ハイジャックゾンビは30s後に送信されます。",
+      "KR": "묶여있는 좀비는 30s 후에 전송됩니다."
+    }
   },
   "道路将在30s后开放": {
     "Translation": "道路将在30s后开放",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "道路将在30s后开放",
+      "TW": "道路將在30s後開放",
+      "US": "The road will be open after 30s.",
+      "JP": "道路は30s後で開かれます。",
+      "KR": "도로는 30s 후에 열릴 것입니다."
+    }
   },
   "触发事件:天灾信使": {
     "Translation": "触发事件:天灾信使",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "触发事件:天灾信使",
+      "TW": "觸發事件:天災信使",
+      "US": "Incident of the Earth: Earthquake",
+      "JP": "起動事件:天災信使",
+      "KR": "원래 제목: Nature Disaster"
+    }
   },
   "僵尸将在30s后传送": {
     "Translation": "僵尸将在30s后传送",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在30s后传送",
+      "TW": "殭屍將在30s後傳送",
+      "US": "Zombies will be transmitted after 30s",
+      "JP": "ゾンビは30s後に送信されます。",
+      "KR": "좀비는 30s 후에 전달 될 것입니다."
+    }
   },
   "下一扇门将在20s后开启": {
     "Translation": "下一扇门将在20s后开启",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一扇门将在20s后开启",
+      "TW": "下一扇門將在20s後開啟",
+      "US": "The next door will open after 20s.",
+      "JP": "次のドアは20s後に開きます。",
+      "KR": "다음 문은 20s 후에 열립니다."
+    }
   },
   "源石锭数量+4": {
     "Translation": "源石锭数量+4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "源石锭数量+4",
+      "TW": "源石錠數量+4",
+      "US": "Number of sources +4",
+      "JP": "石 ⁇ の数+4",
+      "KR": ""
+    }
   },
   "源石锭数量+2": {
     "Translation": "源石锭数量+2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "源石锭数量+2",
+      "TW": "源石錠數量+2",
+      "US": "Number of sources + 2",
+      "JP": "石 ⁇ の数+2",
+      "KR": "⁇ 의 숫자 + 2"
+    }
   },
   "源石锭数量+3": {
     "Translation": "源石锭数量+3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "源石锭数量+3",
+      "TW": "源石錠數量+3",
+      "US": "Number of sources +3",
+      "JP": "石 ⁇ の数+3",
+      "KR": ""
+    }
   },
   "电梯将在30s后上升，僵尸传送将在20s后开启": {
     "Translation": "电梯将在30s后上升，僵尸传送将在20s后开启",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在30s后上升，僵尸传送将在20s后开启",
+      "TW": "電梯將在30s後上升，殭屍傳送將在20s後開啟",
+      "US": "The elevator will rise after 30s, the zombie transmission will open after 20s",
+      "JP": "エレベーターは30s後に上昇し、ゾンビの送信は20s後に開きます。",
+      "KR": "엘리베이터는 30s 후에 올라가고, 좀비 전송은 20s 후에 열립니다."
+    }
   },
   "大门将在20s后打开": {
     "Translation": "大门将在20s后打开",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在20s后打开",
+      "TW": "大門將在20s後開啟",
+      "US": "The door will open after 20s.",
+      "JP": "ドアは20年後に開きます。",
+      "KR": "문은 20s 후에 열립니다."
+    }
   },
   "当前源石锭数量:20": {
     "Translation": "当前源石锭数量:20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前源石锭数量:20",
+      "TW": "當前源石錠數量:20",
+      "US": "Current source of stone: 20",
+      "JP": "現在の石 ⁇ の数:20",
+      "KR": "현재 원산지  ⁇  수: 20"
+    }
   },
   "当前灯火值:95": {
     "Translation": "当前灯火值:95",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前灯火值:95",
+      "TW": "當前燈火值:95",
+      "US": "Current lighting value: 95",
+      "JP": "現在の照明値:95",
+      "KR": "현재 조명 값 : 95"
+    }
   },
   "剩余钥匙数量:6": {
     "Translation": "剩余钥匙数量:6",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余钥匙数量:6",
+      "TW": "剩餘鑰匙數量:6",
+      "US": "The remaining number of keys: 6",
+      "JP": "残りの鍵数: 6",
+      "KR": "나머지 열쇠 수: 6"
+    }
   },
   "第一层已通过，额外获得6源石锭": {
     "Translation": "第一层已通过，额外获得6源石锭",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一层已通过，额外获得6源石锭",
+      "TW": "第一層已透過，額外獲得6源石錠",
+      "US": "The first layer has been passed, additional 6 sources of stone have been received.",
+      "JP": "第一層が通過され、追加6源石 ⁇ が取得されました。",
+      "KR": "첫 번째 층은 통과되었고, 추가로 6 개의 원산지 스테인리스를 얻었습니다."
+    }
   },
   "PRTS:旅途中收集到的工具已经整理在左边的房间中，出发前最好先清点一遍": {
     "Translation": "PRTS:旅途中收集到的工具已经整理在左边的房间中，出发前最好先清点一遍",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PRTS:旅途中收集到的工具已经整理在左边的房间中，出发前最好先清点一遍",
+      "TW": "PRTS:旅途中收集到的工具已經整理在左邊的房間中，出發前最好先清點一遍",
+      "US": "PRTS: The tools collected during the journey have been arranged in the room on the left, and it is best to clear the point first before departure.",
+      "JP": "PRTS:旅行中に収集されたツールは、左側の部屋に整理されており、出発前に再度ポイントを整理するのが最善です。",
+      "KR": "PRTS : 여행 중에 수집된 도구는 왼쪽 방에 정리되어 출발하기 전에 다시 정리되어야 합니다."
+    }
   },
   "当前源石锭数量:26": {
     "Translation": "当前源石锭数量:26",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前源石锭数量:26",
+      "TW": "當前源石錠數量:26",
+      "US": "The current source of stone number: 26",
+      "JP": "現在の石 ⁇ の数: 26",
+      "KR": "현재 출처 스테인리스 수 : 26"
+    }
   },
   "当前目标生命值:7": {
     "Translation": "当前目标生命值:7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前目标生命值:7",
+      "TW": "當前目標生命值:7",
+      "US": "Current target life value: 7",
+      "JP": "現在の目標 生命価値: 7",
+      "KR": "현재 목표 생명 가치 : 7"
+    }
   },
   "当前灯火值:90": {
     "Translation": "当前灯火值:90",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前灯火值:90",
+      "TW": "當前燈火值:90",
+      "US": "Current lighting value: 90",
+      "JP": "現在の照明値:90",
+      "KR": "현재 조명 값 : 90"
+    }
   },
   "道路将在20s后开启": {
     "Translation": "道路将在20s后开启",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "道路将在20s后开启",
+      "TW": "道路將在20s後開啟",
+      "US": "The road will open after 20s.",
+      "JP": "道路は20年後に開通する。",
+      "KR": "도로는 20s 후에 열릴 것입니다."
+    }
   },
   "僵尸将在20s后传送": {
     "Translation": "僵尸将在20s后传送",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在20s后传送",
+      "TW": "殭屍將在20s後傳送",
+      "US": "Zombies will be transmitted after 20s",
+      "JP": "ゾンビは20s後に送信されます。",
+      "KR": "좀비는 20s 후에 전달 될 것입니다."
+    }
   },
   "僵尸将在25s后传送": {
     "Translation": "僵尸将在25s后传送",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在25s后传送",
+      "TW": "殭屍將在25s後傳送",
+      "US": "The zombies will be transmitted after 25s.",
+      "JP": "ゾンビは25s後に送信されます。",
+      "KR": "좀비는 25s 후에 전달됩니다."
+    }
   }
 }

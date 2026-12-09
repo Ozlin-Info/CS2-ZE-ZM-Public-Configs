@@ -1,184 +1,457 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map by 熵": {
     "Translation": "Map by Entropy.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：熵",
+      "TW": "地圖作者：熵",
+      "US": "Map by Entropy.",
+      "JP": "マップ制作：熵",
+      "KR": "맵 제작: 熵"
+    }
   },
   "非常感谢exg社区的各位为测试本图所做出的贡献！祝你玩得开心！！！": {
     "Translation": "Thank you very much to everyone in the exg community for their contributions to testing this map! Have fun!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "非常感谢exg社区的各位为测试本图所做出的贡献！祝你玩得开心！！！",
+      "TW": "非常感謝exg社群的各位為測試本圖所做出的貢獻！祝你玩得開心！！！",
+      "US": "Thank you very much to everyone in the exg community for their contributions to testing this map! Have fun!!!",
+      "JP": "exgコミュニティの皆さん、この図をテストすることに貢献してくださった皆様、ありがとうございました!楽しみにしています!!!",
+      "KR": "exg 커뮤니티의 여러분들이 이 그림을 테스트해 주셔서 감사합니다! 즐거운 시간을 보내시길 바랍니다!!!"
+    }
   },
   "20s": {
     "Translation": "20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "40s": {
     "Translation": "40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   "15s tp": {
     "Translation": "15 seconds teleport",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第15章 tp",
+      "TW": "第15章 tp",
+      "US": "15 seconds teleport",
+      "JP": "15位 tp",
+      "KR": "15년대 tp"
+    }
   },
   "boss出现了！我们只有两分钟的时间！！！快击败他！！": {
     "Translation": "The boss has appeared! We only have 120 seconds to defeat him!!! Hurry!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "boss出现了！我们只有两分钟的时间！！！快击败他！！",
+      "TW": "boss出現了！我們只有兩分鐘的時間！！！快擊敗他！！",
+      "US": "The boss has appeared! We only have 120 seconds to defeat him!!! Hurry!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "boss死了！！僵尸出笼！有序撤退！！！！": {
     "Translation": "The boss is dead!! Zombies are emerging! Retreat in an orderly fashion!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "boss死了！！僵尸出笼！有序撤退！！！！",
+      "TW": "boss死了！！殭屍出籠！有序撤退！！！！",
+      "US": "The boss is dead!! Zombies are emerging! Retreat in an orderly fashion!!!!",
+      "JP": "ボスは死んだ! ゾンビは檻から出る! 順序的に撤退!!!",
+      "KR": "보스 죽었다!! 좀비는 감옥에서 나온다! 정기적으로 철수!!"
+    }
   },
   "30s 全体传送！": {
     "Translation": "30 seconds, all teleport!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30s 全体传送！",
+      "TW": "30s 全體傳送！",
+      "US": "30 seconds, all teleport!",
+      "JP": "30s 全送信!",
+      "KR": "30s 전체 전송!"
+    }
   },
   "30s 门开！10s传送！": {
     "Translation": "30 seconds, door opens! 10 seconds teleport!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30s 门开！10s传送！",
+      "TW": "30s 門開！10s傳送！",
+      "US": "30 seconds, door opens! 10 seconds teleport!",
+      "JP": "30s ドアオープン!10s 送信!",
+      "KR": "30s 문 열기! 10s 전송!"
+    }
   },
   "我们在更衣室找到了一张设施员工林燕的工作牌！或许他能带领我们在这个地方畅通无阻！": {
     "Translation": "We found a work badge of facility staff Lin Yan in the changing room! Perhaps he can help us navigate this place smoothly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们在更衣室找到了一张设施员工林燕的工作牌！或许他能带领我们在这个地方畅通无阻！",
+      "TW": "我們在更衣室找到了一張設施員工林燕的工作牌！或許他能帶領我們在這個地方暢通無阻！",
+      "US": "We found a work badge of facility staff Lin Yan in the changing room! Perhaps he can help us navigate this place smoothly!",
+      "JP": "私たちは衣室で施設のスタッフのリンヤンの仕事のカードを見つけました! もしかしたら彼が私たちをこの場所で無制限に導いてくれるかもしれません!",
+      "KR": "우리는 옷실에서 시설 직원 린 얀의 일자리를 발견했습니다!아마도 그는 우리를 이 곳에서 쉬운 방해로 이끌 수 있습니다!"
+    }
   },
   "成功了！门开始移动了！！林燕不愧是权王！！！": {
     "Translation": "Success! The door is starting to move!! Lin Yan truly is the king of power!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "成功了！门开始移动了！！林燕不愧是权王！！！",
+      "TW": "成功了！門開始移動了！！林燕不愧是權王！！！",
+      "US": "Success! The door is starting to move!! Lin Yan truly is the king of power!!!",
+      "JP": "ドアが動き始めました!!リンヤンは権力王です!!!",
+      "KR": "이건 성공!문이 움직이기 시작했습니다! 린 얀은 권위 왕이 되었습니다!!"
+    }
   },
   "灭火器已经被拿到！坚持住！我们需要把通风管道的火焰灭掉才能通过！": {
     "Translation": "The fire extinguisher has been obtained! Hold on! We need to extinguish the flames in the ventilation duct to pass!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灭火器已经被拿到！坚持住！我们需要把通风管道的火焰灭掉才能通过！",
+      "TW": "滅火器已經被拿到！堅持住！我們需要把通風管道的火焰滅掉才能透過！",
+      "US": "The fire extinguisher has been obtained! Hold on! We need to extinguish the flames in the ventilation duct to pass!",
+      "JP": "消火器はすでに得られました! 続けて! 通風管の火を消す必要がある! 通過するために!",
+      "KR": "화재 방지기는 이미 얻어졌습니다!지속하십시오!우리는 통과하기 위해 환기 튜브의 불을 파괴해야합니다!"
+    }
   },
   "灭火器已经使用！火焰已经熄灭！快撤退！": {
     "Translation": "The fire extinguisher has been used! The flames are out! Retreat quickly!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灭火器已经使用！火焰已经熄灭！快撤退！",
+      "TW": "滅火器已經使用！火焰已經熄滅！快撤退！",
+      "US": "The fire extinguisher has been used! The flames are out! Retreat quickly!",
+      "JP": "消火器はすでに使われています! 火は消えています! すぐ撤退!",
+      "KR": "화재는 이미 사용되었습니다! 화재는 꺼졌습니다!"
+    }
   },
   "坚持住！电梯还有30s才能启动！": {
     "Translation": "Hold on! The elevator will start in 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住！电梯还有30s才能启动！",
+      "TW": "堅持住！電梯還有30s才能啟動！",
+      "US": "Hold on! The elevator will start in 30 seconds!",
+      "JP": "エレベーターはまだ30秒しか動かない!",
+      "KR": "엘리베이터가 시작할 때까지 30초가 남아있다!"
+    }
   },
   "坚持住！10秒后电梯上升！": {
     "Translation": "Hold on! The elevator will rise in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住！10秒后电梯上升！",
+      "TW": "堅持住！10秒後電梯上升！",
+      "US": "Hold on! The elevator will rise in 10 seconds!",
+      "JP": "10秒でエレベーターが上昇!",
+      "KR": "10초 후에 엘리베이터가 올라간다!"
+    }
   },
   "火焰已经被灭火器熄灭！": {
     "Translation": "The flames have been extinguished by the fire extinguisher!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火焰已经被灭火器熄灭！",
+      "TW": "火焰已經被滅火器熄滅！",
+      "US": "The flames have been extinguished by the fire extinguisher!",
+      "JP": "火は消火器によって消えました!",
+      "KR": "화재는 이미 화재 방지기에 의해 꺼져있다!"
+    }
   },
   "梯子将在15s后解锁！": {
     "Translation": "The ladder will unlock in 15 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梯子将在15s后解锁！",
+      "TW": "梯子將在15s後解鎖！",
+      "US": "The ladder will unlock in 15 seconds!",
+      "JP": "階段は15s後に開く!",
+      "KR": "계단은 15s 후에 열릴 것입니다!"
+    }
   },
   "梯子将在5s后解锁！": {
     "Translation": "The ladder will unlock in 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梯子将在5s后解锁！",
+      "TW": "梯子將在5s後解鎖！",
+      "US": "The ladder will unlock in 5 seconds!",
+      "JP": "階段は5S後に開く!",
+      "KR": "계단은 5s 후에 열릴 것입니다!"
+    }
   },
   "电梯将在30s后上升！": {
     "Translation": "The elevator will rise in 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在30s后上升！",
+      "TW": "電梯將在30s後上升！",
+      "US": "The elevator will rise in 30 seconds!",
+      "JP": "エレベーターは30s後に上昇します!",
+      "KR": "엘리베이터는 30s 후에 올라갈 것입니다!"
+    }
   },
   "电梯将在5s后上升！": {
     "Translation": "The elevator will rise in 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在5s后上升！",
+      "TW": "電梯將在5s後上升！",
+      "US": "The elevator will rise in 5 seconds!",
+      "JP": "エレベーターは5S後に上昇します!",
+      "KR": "엘리베이터는 5s 후에 올라갈 것입니다!"
+    }
   },
   "消防系统将在30秒后启动！": {
     "Translation": "The fire suppression system will activate in 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "消防系统将在30秒后启动！",
+      "TW": "消防系統將在30秒後啟動！",
+      "US": "The fire suppression system will activate in 30 seconds!",
+      "JP": "消防システムは30秒後に起動します!",
+      "KR": "화재 시스템은 30 초 후에 시작됩니다!"
+    }
   },
   "坚持住！10秒后火焰熄灭！": {
     "Translation": "Hold on! The flames will be extinguished in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住！10秒后火焰熄灭！",
+      "TW": "堅持住！10秒後火焰熄滅！",
+      "US": "Hold on! The flames will be extinguished in 10 seconds!",
+      "JP": "10秒で火が消える!",
+      "KR": "10초 후에 불이 꺼져 버린다!"
+    }
   },
   "奶神器已经被拾取！": {
     "Translation": "The Heal Artifact has been picked up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奶神器已经被拾取！",
+      "TW": "奶神器已經被拾取！",
+      "US": "The Heal Artifact has been picked up!",
+      "JP": "ミルクはすでに取り上げられています!",
+      "KR": "우유 기계는 이미 수집되었습니다!"
+    }
   },
   "奶神器已使用！！冷却时间60s！": {
     "Translation": "Heal Artifact has been used!! Cooldown time 60 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奶神器已使用！！冷却时间60s！",
+      "TW": "奶神器已使用！！冷卻時間60s！",
+      "US": "Heal Artifact has been used!! Cooldown time 60 seconds!!",
+      "JP": "",
+      "KR": "냉각 시간 60s 사용되었습니다!"
+    }
   },
   "奶神器冷却结束！": {
     "Translation": "Heal Artifact cooldown is over!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奶神器冷却结束！",
+      "TW": "奶神器冷卻結束！",
+      "US": "Heal Artifact cooldown is over!!",
+      "JP": "冷蔵庫は終わり!",
+      "KR": "냉각 기계가 끝났다!"
+    }
   },
   "60s": {
     "Translation": "60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒",
+      "TW": "60秒",
+      "US": "60s",
+      "JP": "60秒",
+      "KR": "60초"
+    }
   },
   "我要玩obj！！！！！！！！": {
     "Translation": "I wanna play OBJ!!!!!!!!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我要玩obj！！！！！！！！",
+      "TW": "我要玩obj！！！！！！！！",
+      "US": "I wanna play OBJ!!!!!!!!!!!!",
+      "JP": "オブジーで遊ぶ!!!",
+      "KR": "나는 OBJ를 재생하고 싶다!!!!"
+    }
   },
   "15s": {
     "Translation": "15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
   },
   "5s": {
     "Translation": "5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "秒杀神器已经被拾取！120s冷却！秒杀周围一定范围内的僵尸！": {
     "Translation": "The One-Hit Artifact has been picked up! 120 seconds cooldown! Instantly kills zombies within a certain range!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "秒杀神器已经被拾取！120s冷却！秒杀周围一定范围内的僵尸！",
+      "TW": "秒殺神器已經被拾取！120s冷卻！秒殺周圍一定範圍內的殭屍！",
+      "US": "The One-Hit Artifact has been picked up! 120 seconds cooldown! Instantly kills zombies within a certain range!",
+      "JP": "秒殺人機はすでに取り上げられています!120s冷却!秒殺人周辺の一定範囲内のゾンビ!",
+      "KR": "초 살인 기계는 이미 수집되었습니다! 120s 냉각! 초 살인 주위에 특정 범위 내의 좀비!"
+    }
   },
   "火神器已经被拾取！60s冷却！": {
     "Translation": "The Fire Artifact has been picked up! 60 seconds cooldown!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火神器已经被拾取！60s冷却！",
+      "TW": "火神器已經被拾取！60s冷卻！",
+      "US": "The Fire Artifact has been picked up! 60 seconds cooldown!",
+      "JP": "消防機が取り上げられました!60s冷却!",
+      "KR": "화재 기계는 이미 수집되었습니다!60s 냉각!"
+    }
   },
   "火神器已使用！冷却60s！！！": {
     "Translation": "Fire Artifact has been used! Cooldown 60 seconds!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火神器已使用！冷却60s！！！",
+      "TW": "火神器已使用！冷卻60s！！！",
+      "US": "Fire Artifact has been used! Cooldown 60 seconds!!!",
+      "JP": "消防器は使われています! 冷却60s!!!",
+      "KR": "화재 기계가 사용되었습니다! 60s 냉각!!!"
+    }
   },
   "火神器冷却完成！": {
     "Translation": "Fire Artifact cooldown is complete!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火神器冷却完成！",
+      "TW": "火神器冷卻完成！",
+      "US": "Fire Artifact cooldown is complete!!",
+      "JP": "消防機の冷却が完了!",
+      "KR": "냉각 기계가 완료되었습니다!"
+    }
   },
   "秒杀神器已使用！！冷却时间120s！": {
     "Translation": "One-Hit Artifact has been used!! Cooldown time 120 seconds!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "秒杀神器已使用！！冷却时间120s！",
+      "TW": "秒殺神器已使用！！冷卻時間120s！",
+      "US": "One-Hit Artifact has been used!! Cooldown time 120 seconds!!",
+      "JP": "",
+      "KR": "냉각 시간 120s 사용되었습니다!"
+    }
   },
   "秒杀神器冷却结束！": {
     "Translation": "One-Hit Artifact cooldown is over!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "秒杀神器冷却结束！",
+      "TW": "秒殺神器冷卻結束！",
+      "US": "One-Hit Artifact cooldown is over!!",
+      "JP": "冷蔵庫の冷蔵庫は終わり!",
+      "KR": "냉각기 냉각기 냉각기 냉각기 끝!"
+    }
   }
 }

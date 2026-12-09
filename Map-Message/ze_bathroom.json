@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by Puklica & Cuniczek": {
     "Translation": "Map made by Puklica & Cuniczek",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Puklica & Cuniczek",
+      "TW": "地圖作者：Puklica & Cuniczek",
+      "US": "Map by Puklica & Cuniczek",
+      "JP": "マップ制作：Puklica & Cuniczek",
+      "KR": "맵 제작: Puklica & Cuniczek"
+    }
   },
   " LEVEL 1 ": {
     "Translation": " LEVEL 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   "Mouse trap has been picked up.": {
     "Translation": "Mouse trap has been picked up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "老鼠陷阱已被抓获。",
+      "TW": "老鼠陷阱已被抓獲。",
+      "US": "Mouse trap has been picked up.",
+      "JP": "マウストラップが取り上げられました。",
+      "KR": "마우스 트레일이 꺼져있다."
+    }
   },
   "We'll have to roll down the toilet paper to safely climb down.": {
     "Translation": "We'll have to roll down the toilet paper to safely climb down.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将不得不滚下厕所纸,以便安全地登上。",
+      "TW": "我們將不得不滾下廁所紙,以便安全地登上。",
+      "US": "We'll have to roll down the toilet paper to safely climb down.",
+      "JP": "トイレ紙を下げて安全に登る必要があります。",
+      "KR": "화장실 종이를 굴려서 안전하게 올라갈 수 있어야 합니다."
+    }
   },
   "Toilet paper has been rolled down. Fall back!": {
     "Translation": "Toilet paper has been rolled down. Fall back!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洗手间纸已被滚下!落回!",
+      "TW": "洗手間紙已被滾下!落回!",
+      "US": "Toilet paper has been rolled down. Fall back!",
+      "JP": "トイレの紙が下がった! 戻ってくる!",
+      "KR": "화장실 종이를 롤 하 고 떨어져!"
+    }
   },
   "Hold for 15 seconds.": {
     "Translation": "Hold for 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Hold for 15 seconds.",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "Resist for 30 seconds.": {
     "Translation": "Resist for 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗30秒。",
+      "TW": "抵抗30秒。",
+      "US": "Resist for 30 seconds.",
+      "JP": "30秒間抵抗します。",
+      "KR": "30 초 동안 저항하십시오."
+    }
   },
   "Resist for 25 seconds.": {
     "Translation": "Resist for 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗25秒。",
+      "TW": "抵抗25秒。",
+      "US": "Resist for 25 seconds.",
+      "JP": "25秒間抵抗します。",
+      "KR": "25 초 동안 저항하십시오."
+    }
   },
   "Hold here until the blue sponge drops, then get in the tub!": {
     "Translation": "Hold here until the blue sponge drops, then get in the tub!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Hold here until the blue sponge drops, then get in the tub!",
+      "JP": "青いスパンジが落ちるまでここに留まって、その後、チューブに入ります!",
+      "KR": "파란색 스폰지가 떨어질 때까지 여기에 머무르고, 그 다음에 튜브에 들어가십시오!"
+    }
   },
   "The path is blocked. Fall back!": {
     "Translation": "The path is blocked. Fall back!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路已被封锁,回来吧!",
+      "TW": "路已被封鎖,回來吧!",
+      "US": "The path is blocked. Fall back!",
+      "JP": "道が閉鎖され、戻ってくる!",
+      "KR": "도로가 막혀있어 다시 떨어져서!"
+    }
   },
   "Sponge builder has been picked up.": {
     "Translation": "Sponge builder has been picked up.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "蜘蛛建筑师被收拾了。",
+      "TW": "蜘蛛建築師被收拾了。",
+      "US": "Sponge builder has been picked up.",
+      "JP": "スパンジービルダーが取り上げられました。",
+      "KR": "스폰지 건축가가 납치되었습니다."
+    }
   },
   " |LEVEL 1| ": {
     "Translation": " |LEVEL 1| ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   }
 }

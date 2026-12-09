@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "总感觉...有点熟悉": {
     "Translation": "Somehow...seems familiar",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总感觉...有点熟悉",
+      "TW": "總感覺...有點熟悉",
+      "US": "Somehow...seems familiar",
+      "JP": "よくわかる感じが...少し知り合い。",
+      "KR": ""
+    }
   }
 }

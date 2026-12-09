@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "15min open seconds": {
     "Translation": "15min open seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15分钟开放",
+      "TW": "15分鐘開放",
+      "US": "15min open seconds",
+      "JP": "オープン15分",
+      "KR": "15분 오픈초"
+    }
   },
   "20min open": {
     "Translation": "20min open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20分钟开放",
+      "TW": "20分鐘開放",
+      "US": "20min open",
+      "JP": "20分 オープン",
+      "KR": "20분 오픈"
+    }
   },
   "25min open": {
     "Translation": "25min open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25分钟开放",
+      "TW": "25分鐘開放",
+      "US": "25min open",
+      "JP": "25分 オープン",
+      "KR": "25분 오픈"
+    }
   },
   "10min open": {
     "Translation": "10min open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10分钟开放",
+      "TW": "10分鐘開放",
+      "US": "10min open",
+      "JP": "オープン10分",
+      "KR": "열기 10분"
+    }
   },
   "16min open": {
     "Translation": "16min open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "16分钟开放",
+      "TW": "16分鐘開放",
+      "US": "16min open",
+      "JP": "16分 オープン",
+      "KR": "16분 오픈"
+    }
   },
   "15min open": {
     "Translation": "15min open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15分钟开放",
+      "TW": "15分鐘開放",
+      "US": "15min open",
+      "JP": "15分 オープン",
+      "KR": "15분 오픈"
+    }
   },
   "30min open": {
     "Translation": "30min open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30分钟开放",
+      "TW": "30分鐘開放",
+      "US": "30min open",
+      "JP": "30分 オープン",
+      "KR": "30분 오픈"
+    }
   },
   "40min kill": {
     "Translation": "40min kill",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40分钟杀人",
+      "TW": "40分鐘殺人",
+      "US": "40min kill",
+      "JP": "40分 殺人",
+      "KR": "40분 죽음"
+    }
   }
 }

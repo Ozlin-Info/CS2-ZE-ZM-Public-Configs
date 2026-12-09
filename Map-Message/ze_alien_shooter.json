@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome to ze_Alien Shooter_v7 ": {
     "Translation": " Welcome to ze_Alien Shooter_v7 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到 ze_Alien Shooter_v7",
+      "TW": "歡迎來到 ze_Alien Shooter_v7",
+      "US": "Welcome to ze_Alien Shooter_v7",
+      "JP": "ようこそ ze_Alien Shooter_v7",
+      "KR": "에 오신 것을 환영합니다 ze_Alien Shooter_v7"
+    }
   },
   " Map made DarkRoad ": {
     "Translation": " Map made DarkRoad ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图片来源 DarkRoad",
+      "TW": "圖片來源 DarkRoad",
+      "US": "Map made DarkRoad",
+      "JP": "マップ 作成 DarkRoad",
+      "KR": "DarkRoad에 의해 만들어진 지도"
+    }
   },
   " Special thanks:Moltard & Nostar & Microsoft Edge ": {
     "Translation": " Special thanks:Moltard & Nostar & Microsoft Edge ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢:Moltard & Nostar & Microsoft Edge",
+      "TW": "特別感謝:Moltard & Nostar & Microsoft Edge",
+      "US": "Special thanks:Moltard & Nostar & Microsoft Edge",
+      "JP": "特別感謝:Moltard & Nostar & Microsoft Edge",
+      "KR": "특별 감사:Moltard & Nostar & Microsoft Edge"
+    }
   },
   " Thanks for the test map: Shiz0 & BalG & Pivogay & GaGaGa & Yuudachi & Bandit": {
     "Translation": " Thanks for the test map: Shiz0 & BalG & Pivogay & GaGaGa & Yuudachi & Bandit",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢测试地图:Shiz0 & BalG & Pivogay & GaGaGa & Yuudachi & Bandit",
+      "TW": "感謝測試地圖:Shiz0 & BalG & Pivogay & GaGaGa & Yuudachi & Bandit",
+      "US": "Thanks for the test map: Shiz0 & BalG & Pivogay & GaGaGa & Yuudachi & Bandit",
+      "JP": "テストマップに感謝: Shiz0 & BalG & Pivogay & GaGa & Yuudachi & Bandit",
+      "KR": "시험지도에 감사드립니다: Shiz0 & BalG & Pivogay & GaGa & Yuudachi & Bandit"
+    }
   },
   "C4 will explode in 25 seconds": {
     "Translation": "C4 will explode in 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C4将在25秒内爆炸",
+      "TW": "C4將在25秒內爆炸",
+      "US": "C4 will explode in 25 seconds",
+      "JP": "C4は25秒で爆発する。",
+      "KR": "C4는 25초 안에 폭발할 것이다."
+    }
   }
 }

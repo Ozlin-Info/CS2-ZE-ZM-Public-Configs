@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Welcome to the Aperture Science Center": {
     "Translation": "Welcome to the Aperture Science Center",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到Aperture Science Center",
+      "TW": "歡迎來到Aperture Science Center",
+      "US": "Welcome to the Aperture Science Center",
+      "JP": "Aperture Science Centerへようこそ。",
+      "KR": "Aperture Science Center에 오신 것을 환영합니다."
+    }
   },
   "Map made by Eugenio Motanum Roman": {
     "Translation": "Map made by Eugenio Motanum Roman",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Eugenio Motanum Roman",
+      "TW": "地圖作者：Eugenio Motanum Roman",
+      "US": "Map by Eugenio Motanum Roman",
+      "JP": "マップ制作：Eugenio Motanum Roman",
+      "KR": "맵 제작: Eugenio Motanum Roman"
+    }
   },
   "Sponsored by ]HeLL[ Clan": {
     "Translation": "Sponsored by ]HeLL[ Clan",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 ]HeLL[ Clan 赞助",
+      "TW": "由 ]HeLL[ Clan 贊助",
+      "US": "Sponsored by ]HeLL[ Clan",
+      "JP": "によってスポンサー ]HeLL[ クラン",
+      "KR": ""
+    }
   },
   "--Welcome to the Aperture Science Center--": {
     "Translation": "--Welcome to the Aperture Science Center--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到Aperture Science Center。",
+      "TW": "歡迎來到Aperture Science Center。",
+      "US": "--Welcome to the Aperture Science Center--",
+      "JP": "Aperture Science Centerへようこそ。",
+      "KR": "--Aperture Science Center에 오신 것을 환영합니다--"
+    }
   },
   "--Map made by Eugenio Motanum Roman--": {
     "Translation": "--Map made by Eugenio Motanum Roman--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图片来源:Eugenio Motanum Roman",
+      "TW": "圖片來源:Eugenio Motanum Roman",
+      "US": "--Map made by Eugenio Motanum Roman--",
+      "JP": "",
+      "KR": "--Eugenio Motanum Roman의 지도 -"
+    }
   },
   "--Sponsored by ]HeLL[ Clan--": {
     "Translation": "--Sponsored by ]HeLL[ Clan--",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "-- 由 ]HeLL [ Clan-- 支持",
+      "TW": "-- 由 ]HeLL [ Clan-- 支援",
+      "US": "--Sponsored by ]HeLL[ Clan--",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

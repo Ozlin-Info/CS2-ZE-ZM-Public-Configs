@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "lv1": {
     "Translation": "lv1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "lv1",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Where am I?": {
     "Translation": "Where am I?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我在哪里?",
+      "TW": "我在哪裡?",
+      "US": "Where am I?",
+      "JP": "俺はどこ?",
+      "KR": "내가 어디에 있나?"
+    }
   },
   "Beautiful moon": {
     "Translation": "Beautiful moon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "美丽月亮",
+      "TW": "美麗月亮",
+      "US": "Beautiful moon",
+      "JP": "美しい月",
+      "KR": "아름다운 달"
+    }
   },
   "But the blue moon is not real": {
     "Translation": "But the blue moon is not real",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但是,蓝色月亮不是真实的。",
+      "TW": "但是,藍色月亮不是真實的。",
+      "US": "But the blue moon is not real",
+      "JP": "しかし、青い月は現実ではない。",
+      "KR": "하지만 파란 달은 현실이 아니다."
+    }
   },
   "Anyway, hurry up and go back to find mom and dad.": {
     "Translation": "Anyway, hurry up and go back to find mom and dad.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不管怎样,赶紧起床,回去找妈妈和爸爸。",
+      "TW": "不管怎樣,趕緊起床,回去找媽媽和爸爸。",
+      "US": "Anyway, hurry up and go back to find mom and dad.",
+      "JP": "急いで帰ってきて、お母さんとお父さんを見つける。",
+      "KR": "어쨌든, 서둘러 어머니와 아빠를 찾기 위해 다시 가십시오."
+    }
   }
 }

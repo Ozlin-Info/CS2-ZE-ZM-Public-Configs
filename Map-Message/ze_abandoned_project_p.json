@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " LEVEL: NORMAL ": {
     "Translation": " LEVEL: NORMAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "级别:正常",
+      "TW": "級別:正常",
+      "US": "LEVEL: NORMAL",
+      "JP": "レベル:正常",
+      "KR": "레벨 : 정상"
+    }
   },
   " ORIGINAL MAP BY SOLDIERBEST ": {
     "Translation": " ORIGINAL MAP BY SOLDIERBEST ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉SoldierBest",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉SoldierBest",
+      "US": "ORIGINAL MAP BY SOLDIERBEST",
+      "JP": "オリジナルマップ by ソルディエルベスト",
+      "KR": "원래의 지도: SOLDIERBEST"
+    }
   },
   " MAPPING BY KAGALERA ": {
     "Translation": " MAPPING BY KAGALERA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "卡加利拉地图",
+      "TW": "卡加利拉地圖",
+      "US": "MAPPING BY KAGALERA",
+      "JP": "カガレラによる地図",
+      "KR": "카가레라에 의해 지도"
+    }
   },
   " MODELS IDEAS SOME HELP AND ORIGINALITY BY K.": {
     "Translation": " MODELS IDEAS SOME HELP AND ORIGINALITY BY K.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "模型有助于和原创性由K。",
+      "TW": "模型有助於和原創性由K。",
+      "US": "MODELS IDEAS SOME HELP AND ORIGINALITY BY K.",
+      "JP": "モデルは、Kによる助けとオリジナリティをいくつか考えています。",
+      "KR": "모델은 K에 의해 약간의 도움과 원시성에 대한 아이디어."
+    }
   },
   " THANKS FOR PLAYING ": {
     "Translation": " THANKS FOR PLAYING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你玩",
+      "TW": "謝謝你玩",
+      "US": "THANKS FOR PLAYING",
+      "JP": "遊びに感謝",
+      "KR": "플레이해 주셔서 감사합니다"
+    }
   },
   "COVER HERE 15s": {
     "Translation": "COVER HERE 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖这里15",
+      "TW": "覆蓋這裡15",
+      "US": "COVER HERE 15s",
+      "JP": "こちらをカバーする15",
+      "KR": "여기서 15세기"
+    }
   },
   " PRESS THE BUTTON ": {
     "Translation": " PRESS THE BUTTON ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打印按钮",
+      "TW": "列印按鈕",
+      "US": "PRESS THE BUTTON",
+      "JP": "プレスボタン",
+      "KR": "눌러 버튼"
+    }
   },
   " RESIST 15 SECONDS ": {
     "Translation": " RESIST 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗15秒",
+      "TW": "抵抗15秒",
+      "US": "RESIST 15 SECONDS",
+      "JP": "耐え15秒",
+      "KR": "저항 15초"
+    }
   },
   " GO GO GO ": {
     "Translation": " GO GO GO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去去去去",
+      "TW": "去去去去",
+      "US": "GO GO GO",
+      "JP": "行き行き行き",
+      "KR": "가 가 가 가 가 가 가"
+    }
   }
 }

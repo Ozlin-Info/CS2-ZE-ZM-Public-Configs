@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " BOAT EVACUATION ": {
     "Translation": " BOAT EVACUATION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船排放",
+      "TW": "船排放",
+      "US": "BOAT EVACUATION",
+      "JP": "船の避難",
+      "KR": "배 탈출"
+    }
   },
   " TRUCK EVACUATION ": {
     "Translation": " TRUCK EVACUATION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "漏洞疏散",
+      "TW": "漏洞疏散",
+      "US": "TRUCK EVACUATION",
+      "JP": "トラック避難",
+      "KR": "트릭 탈출"
+    }
   },
   " TRAIN EVACUATION ": {
     "Translation": " TRAIN EVACUATION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车疏散",
+      "TW": "火車疏散",
+      "US": "TRAIN EVACUATION",
+      "JP": "電車避難",
+      "KR": "기차 탈출"
+    }
   },
   " HELICOPTER EVACUATION ": {
     "Translation": " HELICOPTER EVACUATION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机疏散",
+      "TW": "直升機疏散",
+      "US": "HELICOPTER EVACUATION",
+      "JP": "ヘリコプター避難",
+      "KR": "헬리콥터 탈출"
+    }
   }
 }

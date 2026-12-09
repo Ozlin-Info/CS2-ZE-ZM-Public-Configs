@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ZE_BASIC_GEOMETRIC": {
     "Translation": "ZE_BASIC_GEOMETRIC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_BASIC_GEOMETRIC",
+      "TW": "ZE_BASIC_GEOMETRIC",
+      "US": "ZE_BASIC_GEOMETRIC",
+      "JP": "ZE_BASIC_GEOMETRIC",
+      "KR": "ZE_BASIC_GEOMETRIC"
+    }
   },
   "Map by Ex_Up.Tr": {
     "Translation": "Map by Ex_Up.Tr",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Ex_Up.Tr",
+      "TW": "地圖作者：Ex_Up.Tr",
+      "US": "Map by Ex_Up.Tr",
+      "JP": "マップ制作：Ex_Up.Tr",
+      "KR": "맵 제작: Ex_Up.Tr"
+    }
   },
   "Special thanks for Kuroki && xomya": {
     "Translation": "Special thanks for Kuroki && xomya",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 Kuroki && xomya",
+      "TW": "特別感謝 Kuroki && xomya",
+      "US": "Special thanks for Kuroki && xomya",
+      "JP": "Kuroki && xomya に感謝",
+      "KR": "Kuroki && xomya에 대한 특별한 감사"
+    }
   },
   "20 seconds": {
     "Translation": "20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "STAGE I": {
     "Translation": "STAGE I",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 I",
+      "TW": "階段 I",
+      "US": "STAGE I",
+      "JP": "ステージ I",
+      "KR": "단계 I"
+    }
   }
 }
