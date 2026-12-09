@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map by king buzzo": {
     "Translation": "map by king buzzo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：king buzzo",
+      "TW": "地圖作者：king buzzo",
+      "US": "Map by king buzzo",
+      "JP": "マップ制作：king buzzo",
+      "KR": "맵 제작: king buzzo"
+    }
   },
   "opens 20 s": {
     "Translation": "opens 20 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开放20S",
+      "TW": "開放20S",
+      "US": "opens 20 s",
+      "JP": "オープン20S",
+      "KR": "열기 20 S"
+    }
   },
   "5 s": {
     "Translation": "5 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "afk tp 25 s": {
     "Translation": "afk tp 25 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 25 秒后启动！",
+      "TW": "AFK 傳送將在 25 秒後啟動！",
+      "US": "AFK teleport in 25 seconds!",
+      "JP": "25秒後に AFK 転送が作動する！",
+      "KR": "25초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "door opens 20 s": {
     "Translation": "door opens 20 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放20秒",
+      "TW": "門開放20秒",
+      "US": "door opens 20 s",
+      "JP": "ドア開け20秒",
+      "KR": "문이 열려있다 20S"
+    }
   },
   "5 s ": {
     "Translation": "5 s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "afk tp 20 s": {
     "Translation": "afk tp 20 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 20 秒后启动！",
+      "TW": "AFK 傳送將在 20 秒後啟動！",
+      "US": "AFK teleport in 20 seconds!",
+      "JP": "20秒後に AFK 転送が作動する！",
+      "KR": "20초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "opens": {
     "Translation": "opens",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开放",
+      "TW": "開放",
+      "US": "opens",
+      "JP": "オープン",
+      "KR": "오픈"
+    }
   },
   "opens 10 s": {
     "Translation": "opens 10 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开口 10 s",
+      "TW": "開口 10 s",
+      "US": "opens 10 s",
+      "JP": "オープン 10S",
+      "KR": "열기 10 S"
+    }
   },
   "opens 25 s": {
     "Translation": "opens 25 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开放25S",
+      "TW": "開放25S",
+      "US": "opens 25 s",
+      "JP": "オープン 25S",
+      "KR": "열기 25 S"
+    }
   },
   "this is the final door, run!": {
     "Translation": "this is the final door, run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是最后一扇门,跑吧!",
+      "TW": "這是最後一扇門,跑吧!",
+      "US": "this is the final door, run!",
+      "JP": "これが最後のドア、走りましょう!",
+      "KR": "이것이 마지막 문입니다, 달리기!"
+    }
   },
   "nuke in 20 seconds": {
     "Translation": "nuke in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 20 秒后发生！",
+      "TW": "核爆將在 20 秒後發生！",
+      "US": "Nuke in 20 seconds!",
+      "JP": "20秒後に核爆発！",
+      "KR": "20초 후 핵폭발이 발생합니다!"
+    }
   }
 }

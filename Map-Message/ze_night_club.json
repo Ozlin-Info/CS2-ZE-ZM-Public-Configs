@@ -1,219 +1,548 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "3  Assests  3": {
     "Translation": "3  Assests  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 阿斯特 3",
+      "TW": "3 阿斯特 3",
+      "US": "3  Assests  3",
+      "JP": "3 アセスト 3",
+      "KR": "3 아스티스트 3"
+    }
   },
   "3  Grand Theft Auto X Night Club  3": {
     "Translation": "3  Grand Theft Auto X Night Club  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 Grand Theft Auto X Night Club 3 全集",
+      "TW": "3 Grand Theft Auto X Night Club 3 全集",
+      "US": "3  Grand Theft Auto X Night Club  3",
+      "JP": "",
+      "KR": "3 Grand Theft Auto X 나이트 클럽 3"
+    }
   },
   "3  10 Seconds for opening door  3": {
     "Translation": "3  10 Seconds for opening door  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 10 秒 打开门 3",
+      "TW": "3 10 秒 開啟門 3",
+      "US": "3  10 Seconds for opening door  3",
+      "JP": "3 10秒 ドア開け 3",
+      "KR": "3 10 초 문 열기 3"
+    }
   },
   "3  5 Seconds for opening door  3": {
     "Translation": "3  5 Seconds for opening door  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 5 秒 打开门 3",
+      "TW": "3 5 秒 開啟門 3",
+      "US": "3  5 Seconds for opening door  3",
+      "JP": "3 5 ドアの開け方 3",
+      "KR": "3 5 초 문 열기 3"
+    }
   },
   "3  Fall Back  3": {
     "Translation": "3  Fall Back  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 落后 3",
+      "TW": "3 落後 3",
+      "US": "3  Fall Back  3",
+      "JP": "3 落下 3",
+      "KR": "3 뒤로 떨어진 3"
+    }
   },
   "3  Defend the Right and Left rooms.  3": {
     "Translation": "3  Defend the Right and Left rooms.  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  Defend the Right and Left rooms.  3",
+      "JP": "",
+      "KR": ""
+    }
   },
   "3  Last 10 Seconds...  3": {
     "Translation": "3  Last 10 Seconds...  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 过去 10 秒... 3",
+      "TW": "3 過去 10 秒... 3",
+      "US": "3  Last 10 Seconds...  3",
+      "JP": "3 最後の 10 秒... 3",
+      "KR": "3 지난 10 초 ... 3"
+    }
   },
   "3  Zombies Teleported in Night Club!  3": {
     "Translation": "3  Zombies Teleported in Night Club!  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  Zombies Teleported in Night Club!  3",
+      "JP": "",
+      "KR": ""
+    }
   },
   "3  Enter the room with the HARDWIRED Logo.  3": {
     "Translation": "3  Enter the room with the HARDWIRED Logo.  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  Enter the room with the HARDWIRED Logo.  3",
+      "JP": "3 ハードウェアロゴで部屋に入る 3",
+      "KR": ""
+    }
   },
   "3  30 Seconds Defend For (2 Door)  3": {
     "Translation": "3  30 Seconds Defend For (2 Door)  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  30 Seconds Defend For (2 Door)  3",
+      "JP": "3 30 Seconds Defend For (2 ドア) 3",
+      "KR": "3 30 초 방어 (2 문) 3"
+    }
   },
   "3  Zombies Teleported in Hardwired Room!  3": {
     "Translation": "3  Zombies Teleported in Hardwired Room!  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  Zombies Teleported in Hardwired Room!  3",
+      "JP": "",
+      "KR": "3 개의 좀비가 하드웨어 방에 전송되었습니다! 3"
+    }
   },
   "3  30 Seconds Long Defend  3": {
     "Translation": "3  30 Seconds Long Defend  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 30秒长防 3",
+      "TW": "3 30秒長防 3",
+      "US": "3  30 Seconds Long Defend  3",
+      "JP": "3 30秒 長い防衛 3",
+      "KR": "3 30 초 길이 방어 3"
+    }
   },
   "3  Last 10 Seconds, Stay Green Circle Marker  3": {
     "Translation": "3  Last 10 Seconds, Stay Green Circle Marker  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 Last 10 Seconds, Stay Green Circle 标志 3",
+      "TW": "3 Last 10 Seconds, Stay Green Circle 標誌 3",
+      "US": "3  Last 10 Seconds, Stay Green Circle Marker  3",
+      "JP": "3 最後の 10 秒, グリーンサークルマーカー 3",
+      "KR": "3 지난 10 초, 녹색 서클 마커 3"
+    }
   },
   "3  Humans Teleported  3": {
     "Translation": "3  Humans Teleported  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  Humans Teleported  3",
+      "JP": "3 人類 テレポート 3",
+      "KR": "3 인류 전송 3"
+    }
   },
   "3  Zombies Teleported in Green Room!  3": {
     "Translation": "3  Zombies Teleported in Green Room!  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  Zombies Teleported in Green Room!  3",
+      "JP": "",
+      "KR": ""
+    }
   },
   "3  Hard Defense  3": {
     "Translation": "3  Hard Defense  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 硬防 3",
+      "TW": "3 硬防 3",
+      "US": "3  Hard Defense  3",
+      "JP": "3 ハード防衛 3",
+      "KR": "3 단단한 방어 3"
+    }
   },
   "3  40 Seconds Long Defend, For Sexy Girls...  3": {
     "Translation": "3  40 Seconds Long Defend, For Sexy Girls...  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 40 Seconds Long Defend, For 性感 女孩 3",
+      "TW": "3 40 Seconds Long Defend, For 性感 女孩 3",
+      "US": "3  40 Seconds Long Defend, For Sexy Girls...  3",
+      "JP": "",
+      "KR": "3 40 초 긴 방어, 섹시한 소녀를위한 3"
+    }
   },
   "3  Final  3": {
     "Translation": "3  Final  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 结局 3",
+      "TW": "3 結局 3",
+      "US": "3  Final  3",
+      "JP": "3 ファイナル 3",
+      "KR": "3 마지막 3"
+    }
   },
   "3  30 Seconds Defend  3": {
     "Translation": "3  30 Seconds Defend  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 30 秒 防守 3",
+      "TW": "3 30 秒 防守 3",
+      "US": "3  30 Seconds Defend  3",
+      "JP": "3 30秒 防衛 3",
+      "KR": "3 30 초 방어 3"
+    }
   },
   "3  Last 10 Seconds, Stay Finish Line  3": {
     "Translation": "3  Last 10 Seconds, Stay Finish Line  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3  Last 10 Seconds, Stay Finish Line  3",
+      "JP": "3 Last 10 Seconds, Stay Finish ライン3",
+      "KR": "3 지난 10 초, 마무리 라인 3"
+    }
   },
   "3  Map Over!  3": {
     "Translation": "3  Map Over!  3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 地图上! 3",
+      "TW": "3 地圖上! 3",
+      "US": "3  Map Over!  3",
+      "JP": "3 地図上! 3",
+      "KR": "3 개의 카드! 3"
+    }
   },
   "3 | Assests | 3": {
     "Translation": "3 | Assests | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Assests | 3",
+      "JP": "3位 アスティスト アスティスト 3位",
+      "KR": ""
+    }
   },
   "3 | Grand Theft Auto X Night Club | 3": {
     "Translation": "3 | Grand Theft Auto X Night Club | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Grand Theft Auto X Night Club | 3",
+      "JP": "",
+      "KR": "3  ⁇  Grand Theft Auto X 나이트 클럽  ⁇  3"
+    }
   },
   "3 | 10 Seconds for opening door | 3": {
     "Translation": "3 | 10 Seconds for opening door | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | 10 Seconds for opening door | 3",
+      "JP": "3 ドアを開けるための 10 秒 ドアを開けるための 3 秒",
+      "KR": "3  ⁇  10 초 문 열기  ⁇  3"
+    }
   },
   "3 | 5 Seconds for opening door | 3": {
     "Translation": "3 | 5 Seconds for opening door | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | 5 Seconds for opening door | 3",
+      "JP": "3 ドアを開くための 5 秒 ドアを開くための 3",
+      "KR": "3  ⁇  5 초  ⁇  문 열기 3"
+    }
   },
   "3 | Fall Back | 3": {
     "Translation": "3 | Fall Back | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Fall Back | 3",
+      "JP": "3位 落下 落下 落下 3位",
+      "KR": ""
+    }
   },
   "3 | Defend the Right and Left rooms. | 3": {
     "Translation": "3 | Defend the Right and Left rooms. | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Defend the Right and Left rooms. | 3",
+      "JP": "",
+      "KR": "3  ⁇  방어 오른쪽과 왼쪽 방.  ⁇  3"
+    }
   },
   "3 | Last 10 Seconds... | 3": {
     "Translation": "3 | Last 10 Seconds... | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Last 10 Seconds... | 3",
+      "JP": "",
+      "KR": "3  ⁇  마지막 10 초...  ⁇  3"
+    }
   },
   "3 | Zombies Teleported in Night Club! | 3": {
     "Translation": "3 | Zombies Teleported in Night Club! | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Zombies Teleported in Night Club! | 3",
+      "JP": "3 ゾンビ ナイトクラブでテレポート! 3 ゾンビ",
+      "KR": ""
+    }
   },
   "3 | Enter the room with the HARDWIRED Logo. | 3": {
     "Translation": "3 | Enter the room with the HARDWIRED Logo. | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Enter the room with the HARDWIRED Logo. | 3",
+      "JP": "",
+      "KR": ""
+    }
   },
   "3 | 30 Seconds Defend For (2 Door) | 3": {
     "Translation": "3 | 30 Seconds Defend For (2 Door) | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | 30 Seconds Defend For (2 Door) | 3",
+      "JP": "3 ドア 30 Seconds Defend For (2 ドア) ドア 3",
+      "KR": ""
+    }
   },
   "3 | Zombies Teleported in Hardwired Room! | 3": {
     "Translation": "3 | Zombies Teleported in Hardwired Room! | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Zombies Teleported in Hardwired Room! | 3",
+      "JP": "3 ゾンビ ハードウェア ルームでテレポート! 3 ゾンビ",
+      "KR": ""
+    }
   },
   "3 | 30 Seconds Long Defend | 3": {
     "Translation": "3 | 30 Seconds Long Defend | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | 30 Seconds Long Defend | 3",
+      "JP": "3位 30秒 長い防衛 3位",
+      "KR": "3  ⁇  30 초 길게 방어  ⁇  3"
+    }
   },
   "3 | Last 10 Seconds, Stay Green Circle Marker | 3": {
     "Translation": "3 | Last 10 Seconds, Stay Green Circle Marker | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Last 10 Seconds, Stay Green Circle Marker | 3",
+      "JP": "3位 最後の10秒, グリーンサークル マーク グリーンサークル 3位",
+      "KR": ""
+    }
   },
   "3 | Humans Teleported | 3": {
     "Translation": "3 | Humans Teleported | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Humans Teleported | 3",
+      "JP": "3位 人類 テレポート 3位 人類",
+      "KR": ""
+    }
   },
   "3 | Zombies Teleported in Green Room! | 3": {
     "Translation": "3 | Zombies Teleported in Green Room! | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Zombies Teleported in Green Room! | 3",
+      "JP": "",
+      "KR": ""
+    }
   },
   "3 | Hard Defense | 3": {
     "Translation": "3 | Hard Defense | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Hard Defense | 3",
+      "JP": "3 ハード 防御 3",
+      "KR": ""
+    }
   },
   "3 | 40 Seconds Long Defend, For Sexy Girls... | 3": {
     "Translation": "3 | 40 Seconds Long Defend, For Sexy Girls... | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3  ⁇  40 秒 长 防, 性感 女孩  ⁇  3",
+      "TW": "3  ⁇  40 秒 長 防, 性感 女孩  ⁇  3",
+      "US": "3 | 40 Seconds Long Defend, For Sexy Girls... | 3",
+      "JP": "",
+      "KR": "3  ⁇  40 초 긴 방어, 섹시한 소녀를위한 ...  ⁇  3"
+    }
   },
   "3 | Final | 3": {
     "Translation": "3 | Final | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Final | 3",
+      "JP": "",
+      "KR": "3  ⁇   ⁇  마지막  ⁇  3"
+    }
   },
   "3 | 30 Seconds Defend | 3": {
     "Translation": "3 | 30 Seconds Defend | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3  ⁇  30 秒 防守  ⁇  3",
+      "TW": "3  ⁇  30 秒 防守  ⁇  3",
+      "US": "3 | 30 Seconds Defend | 3",
+      "JP": "3位 30秒 防衛 3位",
+      "KR": "3  ⁇  30 초 방어  ⁇  3"
+    }
   },
   "3 | Last 10 Seconds, Stay Finish Line | 3": {
     "Translation": "3 | Last 10 Seconds, Stay Finish Line | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "3 | Last 10 Seconds, Stay Finish Line | 3",
+      "JP": "",
+      "KR": ""
+    }
   },
   "3 | Map Over! | 3": {
     "Translation": "3 | Map Over! | 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3 地图上! 地图上! 3 地图上!",
+      "TW": "3 地圖上! 地圖上! 3 地圖上!",
+      "US": "3 | Map Over! | 3",
+      "JP": "3位 地図上! 3位 地図上!",
+      "KR": "3  ⁇  지도 위!  ⁇  3  ⁇  지도 위!"
+    }
   }
 }

@@ -1,134 +1,327 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "【NPST】…这是什么地方？": {
     "Translation": "【NPST】…这是什么地方？",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】…这是什么地方？",
+      "TW": "【NPST】…這是什麼地方？",
+      "US": "NPST: What is this place?",
+      "JP": "NPST・・・これはどこですか?",
+      "KR": "[NPST] 이 곳은 어디에 있습니까?"
+    }
   },
   "【NPST】这绝对不是XEN星...我们还在地球上!": {
     "Translation": "【NPST】这绝对不是XEN星...我们还在地球上!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】这绝对不是XEN星...我们还在地球上!",
+      "TW": "【NPST】這絕對不是XEN星...我們還在地球上!",
+      "US": "It’s no XEN star, we’re still on Earth!",
+      "JP": "これは絶対にXENスターではない...私たちはまだ地球にいる!",
+      "KR": "이것은 확실히 XEN 별이 아닙니다...우리는 여전히 지구에 있습니다!"
+    }
   },
   "【NPST】..该死的尼赫伦斯，转移了我们的坐标吗…": {
     "Translation": "【NPST】..该死的尼赫伦斯，转移了我们的坐标吗…",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】..该死的尼赫伦斯，转移了我们的坐标吗…",
+      "TW": "【NPST】..該死的尼赫倫斯，轉移了我們的座標嗎…",
+      "US": "The wicked Nihelens, have we transferred our coordinates?",
+      "JP": "悪魔ニーヘルネス、私たちのコーディネートを転送したのか?",
+      "KR": "[NPST] 미친 니헬렌스, 우리의 좌표를 옮겼습니까?"
+    }
   },
   "【NPST】总部,这里是NPST小队,传送受到了尼赫伦斯的干扰,接收到请立即回复.": {
     "Translation": "【NPST】总部,这里是NPST小队,传送受到了尼赫伦斯的干扰,接收到请立即回复.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】总部,这里是NPST小队,传送受到了尼赫伦斯的干扰,接收到请立即回复.",
+      "TW": "【NPST】總部,這裡是NPST小隊,傳送受到了尼赫倫斯的干擾,接收到請立即回覆.",
+      "US": "[NPST] Headquarters, here is the NPST team, transferred to Nihrens interfered, receiving please reply immediately.",
+      "JP": "【NPST】本部、ここはNPST小隊、送信はニーヘルンスによって干渉され、受信はすぐに返信してください。",
+      "KR": "[NPST] 본부, 여기에 NPST 팀, 전송은 니헬렌스에 의해 방해, 수신 즉시 응답하십시오."
+    }
   },
   "【Aurora】这里是Aurora基地,你们为什么会有这个频段?战斗序列中根本没有NPST小队..": {
     "Translation": "【Aurora】这里是Aurora基地,你们为什么会有这个频段?战斗序列中根本没有NPST小队..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】这里是Aurora基地,你们为什么会有这个频段?战斗序列中根本没有NPST小队..",
+      "TW": "【Aurora】這裡是Aurora基地,你們為什麼會有這個頻段?戰鬥序列中根本沒有NPST小隊..",
+      "US": "[Aurora] here is the base of Aurora, why do you have this frequency? there is no NPST squad in the battle series.",
+      "JP": "【Aurora】ここはAurora基地、なぜあなたがたはこの周波数帯を持っているのですか? 戦闘連続にはNPST小隊が全くありません。",
+      "KR": "[Aurora] 이곳은 아우로라 기지, 왜 여러분은 이 빈도를 가지고 있습니까? 전투 시리즈에는 NPST 밴드가 전혀 없습니다.."
+    }
   },
   "【Aurora】根据历史记录识别...不...这不可能,Rescape计划根本没有通过.": {
     "Translation": "【Aurora】根据历史记录识别...不...这不可能,Rescape计划根本没有通过.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】根据历史记录识别...不...这不可能,Rescape计划根本没有通过.",
+      "TW": "【Aurora】根據歷史記錄識別...不...這不可能,Rescape計劃根本沒有透過.",
+      "US": "[Aurora] According to historical record identification...no...it’s impossible, the Rescape plan has not passed at all.",
+      "JP": "【Aurora】歴史記録に基づいて識別...いや...それは不可能だ、Rescapeプログラムは全く通過されていない。",
+      "KR": "[Aurora] 역사 기록에 따라 인식... 아니... 그것은 불가능하다, 구조 계획은 전혀 통과하지 않았다."
+    }
   },
   "【Aurora】Pharos的运行可能引发了引力波混乱,让我们阴差阳错接收到了另一个时间的波段.”": {
     "Translation": "【Aurora】Pharos的运行可能引发了引力波混乱,让我们阴差阳错接收到了另一个时间的波段.”",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】Pharos的运行可能引发了引力波混乱,让我们阴差阳错接收到了另一个时间的波段.”",
+      "TW": "【Aurora】Pharos的執行可能引發了引力波混亂,讓我們陰差陽錯接收到了另一個時間的波段.”",
+      "US": "[Aurora] The operation of Pharos may cause gravity wave confusion, allowing us to receive the error of the shadow to another time range.”",
+      "JP": "【Aurora】Pharosの動作は、重力波の混乱を引き起こし、私達の間違った太陽が別の時間の波範囲に接続する可能性があります。",
+      "KR": "[Aurora] 파로스의 작동은 중력 파도의 혼란을 일으킬 수 있으며, 이로 인해 파도 오류가 다른 시간의 주파수로 전달될 수 있습니다.”"
+    }
   },
   "【Aurora】等会,尼赫伦斯?它不是已经从Aurora逃走三个月了吗.": {
     "Translation": "【Aurora】等会,尼赫伦斯?它不是已经从Aurora逃走三个月了吗.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】等会,尼赫伦斯?它不是已经从Aurora逃走三个月了吗.",
+      "TW": "【Aurora】等會,尼赫倫斯?它不是已經從Aurora逃走三個月了嗎.",
+      "US": "It’s not been running out of Aurora for three months.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "【NPST】三个月?我们刚刚还在追击它!": {
     "Translation": "【NPST】三个月?我们刚刚还在追击它!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】三个月?我们刚刚还在追击它!",
+      "TW": "【NPST】三個月?我們剛剛還在追擊它!",
+      "US": "We are just tracking it!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "【Aurora】我们需要详细谈谈,你们所在的位置附近有叛军活动,我们正计划摧毁那里.": {
     "Translation": "【Aurora】我们需要详细谈谈,你们所在的位置附近有叛军活动,我们正计划摧毁那里.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】我们需要详细谈谈,你们所在的位置附近有叛军活动,我们正计划摧毁那里.",
+      "TW": "【Aurora】我們需要詳細談談,你們所在的位置附近有叛軍活動,我們正計劃摧毀那裡.",
+      "US": "[Aurora] We need to discuss in detail, there is rebellion activity near your location, and we are planning to destroy there.",
+      "JP": "【アウロラ】私たちは詳細に話し合う必要があり、あなた方の場所の近くに反乱活動があり、私たちはそこを破壊する計画を立てています。",
+      "KR": "[아우로라] 우리는 여러분의 위치 근처에 반란 활동이 있었고, 우리는 그곳을 파괴 할 계획입니다."
+    }
   },
   "【Aurora】你们需要穿过基地,我们会在基地外安排支援.": {
     "Translation": "【Aurora】你们需要穿过基地,我们会在基地外安排支援.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】你们需要穿过基地,我们会在基地外安排支援.",
+      "TW": "【Aurora】你們需要穿過基地,我們會在基地外安排支援.",
+      "US": "[Aurora] You need to cross the base, we will arrange support outside the base.",
+      "JP": "基地を渡る必要があるので、基地の外で支援を整理します。",
+      "KR": "[Aurora] 당신은 기지를 통과해야합니다, 우리는 기지 밖에서 지원을 준비 할 것입니다."
+    }
   },
   "【Aurora】让莱恩先生给AOH总部发一封邮件,申请再次派遣OUROBOROS小队.": {
     "Translation": "【Aurora】让莱恩先生给AOH总部发一封邮件,申请再次派遣OUROBOROS小队.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】让莱恩先生给AOH总部发一封邮件,申请再次派遣OUROBOROS小队.",
+      "TW": "【Aurora】讓萊恩先生給AOH總部發一封郵件,申請再次派遣OUROBOROS小隊.",
+      "US": "[Aurora] Let Mr. Ryan send an email to the AOH headquarters, requesting to send the OUROBOROS team again.",
+      "JP": "【Aurora】レイン氏がAOH本部にメールを送り、再びOUROBOROSチームを派遣するよう求める。",
+      "KR": "[Aurora] 라인 씨가 AOH 본부에 메일을 보내서 OUROBOROS 팀을 다시 보내달라고 요청했습니다."
+    }
   },
   "【Aurora】我知道他们执行Pharos计划时已经受到重创,但他们是我们所信任的最可靠的雇佣兵组织…": {
     "Translation": "【Aurora】我知道他们执行Pharos计划时已经受到重创,但他们是我们所信任的最可靠的雇佣兵组织…",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】我知道他们执行Pharos计划时已经受到重创,但他们是我们所信任的最可靠的雇佣兵组织…",
+      "TW": "【Aurora】我知道他們執行Pharos計劃時已經受到重創,但他們是我們所信任的最可靠的僱傭兵組織…",
+      "US": "[Aurora] I know they’ve been seriously injured when they implemented the Pharos plan, but they’re the most reliable mercenary organization we trust.",
+      "JP": "彼らがファロス計画を実行する際に重傷を負っていることを知っているが、彼らは我々が信頼している最も信頼できる傭兵団体だ。",
+      "KR": "[아우로라] 나는 그들이 파로스 계획을 실행하는 동안 심각한 부상을 입었음을 알고 있지만, 그들은 우리가 신뢰할 수있는 가장 신뢰할 수있는 봉사자 조직입니다."
+    }
   },
   "Map release November 2016": {
     "Translation": "Map release November 2016",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Map release November 2016",
+      "JP": "",
+      "KR": ""
+    }
   },
   "This version May 2024": {
     "Translation": "This version May 2024",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此版本 五月 2024",
+      "TW": "此版本 五月 2024",
+      "US": "This version May 2024",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Map is currently choosing ending music album between Darksynth and MetalSynth / Metal and Rock Instrumental": {
     "Translation": "Map is currently choosing ending music album between Darksynth and MetalSynth / Metal and Rock Instrumental",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目前,地图正在选择Darksynth和MetalSynth / Metal and Rock Instrumental之间的终结音乐专辑。",
+      "TW": "目前,地圖正在選擇Darksynth和MetalSynth / Metal and Rock Instrumental之間的終結音樂專輯。",
+      "US": "Map is currently choosing ending music album between Darksynth and MetalSynth / Metal and Rock Instrumental",
+      "JP": "マップは現在、DarksynthとMetalSynth / Metal and Rock Instrumentalの間で終わりのミュージックアルバムを選択しています。",
+      "KR": "지도는 현재 Darksynth와 MetalSynth / Metal and Rock Instrumental 사이의 최종 음악 앨범을 선택하고 있습니다."
+    }
   },
   "【NPST】联系不上总部.......但是为什么这里会变成这样？": {
     "Translation": "【NPST】联系不上总部.......但是为什么这里会变成这样？",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】联系不上总部.......但是为什么这里会变成这样？",
+      "TW": "【NPST】聯絡不上總部.......但是為什麼這裡會變成這樣？",
+      "US": "[NPST] No contact to the headquarters... but why is this happening here?",
+      "JP": "【NPST】本部に連絡が取れない・・・しかし、なぜここでこんなことが起こるのか?",
+      "KR": "[NPST] 연락처는 본부에 없지만 왜 여기서 이런 일이 일어나는가?"
+    }
   },
   "【NPST】我们需要更多的情报,先按他们说的,等待Ouroboros小队的接应吧.": {
     "Translation": "【NPST】我们需要更多的情报,先按他们说的,等待Ouroboros小队的接应吧.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】我们需要更多的情报,先按他们说的,等待Ouroboros小队的接应吧.",
+      "TW": "【NPST】我們需要更多的情報,先按他們說的,等待Ouroboros小隊的接應吧.",
+      "US": "We need more intelligence, first, as they say, wait for the reception of the Euroboros team.",
+      "JP": "【NPST】私たちはより多くの情報が必要で、まず彼らが言ったように、ウロボロスチームの受付を待ってください。",
+      "KR": "[NPST] 우리는 더 많은 정보가 필요합니다, 먼저 그들이 말한 대로, 오로보로스 팀의 수신을 기다리십시오."
+    }
   },
   "Darksynth and MetalSynth album has been selected ": {
     "Translation": "Darksynth and MetalSynth album has been selected ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Darksynth 和 MetalSynth 专辑已被选中",
+      "TW": "Darksynth 和 MetalSynth 專輯已被選中",
+      "US": "Darksynth and MetalSynth album has been selected",
+      "JP": "DarksynthとMetalSynthのアルバムが選ばれました。",
+      "KR": "Darksynth와 MetalSynth 앨범이 선택되었습니다."
+    }
   },
   "【Aurora】时间紧迫,情报显示叛军也发现了你们的存在,正在调集力量前往你们的位置!": {
     "Translation": "【Aurora】时间紧迫,情报显示叛军也发现了你们的存在,正在调集力量前往你们的位置!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】时间紧迫,情报显示叛军也发现了你们的存在,正在调集力量前往你们的位置!",
+      "TW": "【Aurora】時間緊迫,情報顯示叛軍也發現了你們的存在,正在調集力量前往你們的位置!",
+      "US": "The time is urgent, the intelligence shows that the rebels have also discovered your existence and are moving forces to your place!",
+      "JP": "【Aurora】時間は緊急で、情報によると、反乱軍もあなた方の存在を発見し、あなた方の場所に力を集めている!",
+      "KR": "[Aurora] 시간은 긴급하고 정보는 반란군이 여러분의 존재를 발견하고 여러분의 위치로 힘을 옮기고 있다는 것을 보여줍니다!"
+    }
   },
   "【Aurora】基地内部的地图已经发送到你们的终端,总部已经接收到我们的请求.": {
     "Translation": "【Aurora】基地内部的地图已经发送到你们的终端,总部已经接收到我们的请求.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】基地内部的地图已经发送到你们的终端,总部已经接收到我们的请求.",
+      "TW": "【Aurora】基地內部的地圖已經傳送到你們的終端,總部已經接收到我們的請求.",
+      "US": "The map inside the base has been sent to your terminal and the headquarters has received our request.",
+      "JP": "【Aurora】基地内の地図はあなたのターミナルに送られており、本部はすでに私たちの要請を受け取っています。",
+      "KR": "[Aurora] 기지 내부의 지도는 터미널에 전송되었으며 본부는 우리의 요청을 받았습니다."
+    }
   },
   "【Aurora】请你们务必小心,希望在山崖的另一处还能见到你们.": {
     "Translation": "【Aurora】请你们务必小心,希望在山崖的另一处还能见到你们.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】请你们务必小心,希望在山崖的另一处还能见到你们.",
+      "TW": "【Aurora】請你們務必小心,希望在山崖的另一處還能見到你們.",
+      "US": "Please be careful and hope to see you elsewhere on the roof.",
+      "JP": "気をつけて、岩の向こう側にあなたがたを見ることを願ってください。",
+      "KR": "[아우로라] 너희는 조심하라, 바위의 다른 곳에서 너희를 볼 수 있기를 바란다."
+    }
   },
   "【NPST】地图就用不上了,我们有曾经在这战斗过的记忆,经历早已烙印脑中.": {
     "Translation": "【NPST】地图就用不上了,我们有曾经在这战斗过的记忆,经历早已烙印脑中.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【NPST】地图就用不上了,我们有曾经在这战斗过的记忆,经历早已烙印脑中.",
+      "TW": "【NPST】地圖就用不上了,我們有曾經在這戰鬥過的記憶,經歷早已烙印腦中.",
+      "US": "The map is unnecessary, we have the memories that we have once fought in this battle, the experience has long been sealed in the mind.",
+      "JP": "【NPST】地図は使えない、私たちはかつてこの戦いを経験した記憶があり、すでに脳に印刷されている経験があります。",
+      "KR": "[NPST]지도는 필요하지 않습니다, 우리는 한때 이 싸움에서 경험 한 기억, 오래 전에 뇌에 흔들렸다."
+    }
   },
   "【Aurora】那好，整装待发，你们本次行动代号命名为......": {
     "Translation": "【Aurora】那好，整装待发，你们本次行动代号命名为......",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "【Aurora】那好，整装待发，你们本次行动代号命名为......",
+      "TW": "【Aurora】那好，整裝待發，你們本次行動代號命名為......",
+      "US": "Well, you are ready to go, your code is named...",
+      "JP": "【Aurora】 さて、準備が整った、あなたがたのこの行動コード名は・・・",
+      "KR": "[Aurora] 잘, 준비가 기다리고 있습니다, 당신이 이 행동 코드 이름은 ..."
+    }
   },
   "RAMPAGE": {
     "Translation": "RAMPAGE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拉姆帕格",
+      "TW": "拉姆帕格",
+      "US": "RAMPAGE",
+      "JP": "ラマガー",
+      "KR": "램프"
+    }
   }
 }

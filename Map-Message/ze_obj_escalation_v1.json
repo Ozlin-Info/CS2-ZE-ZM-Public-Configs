@@ -1,239 +1,600 @@
 {
-    "25": {
-        "Translation": "25",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "MapTextTranslation": {
-        "MapTextTranslation": {
-            "Translation": "Translated Text",
-            "M-Bool": true,
-            "Value": 0
-        }
-    },
-    "无线电我们的某个基地突然失联了，最后的通信发出来的似乎是求救信号，已经有一组小队前往调查，但不久也失联了......": {
-        "Translation": "Radio: One of our bases has suddenly gone dark; the last communication seemed to be a distress signal. A team has been sent to investigate, but they also went missing shortly after...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "无线电行动代号更改为escalation，我需要你们在降落后调查那里到底发生了什么": {
-        "Translation": "Radio: Codename changed to Escalation. I need you to investigate what happened there after you land.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "无线电杂音......": {
-        "Translation": "Radio: Static...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "指挥部！指挥部！糟了！似乎有什么东西影响了我们的设备！听得到吗？！指挥部！！": {
-        "Translation": "Command! Command! Oh no! It seems something is affecting our equipment! Can you hear me?! Command!!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "全体注意，我们即将到达目的地": {
-        "Translation": "Everyone, pay attention, we are about to reach our destination.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "头等舱似乎有什么动静": {
-        "Translation": "It seems there is some movement in the first-class cabin.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "糟了，那边是阿伟的小队！他们当中有人尸变了！": {
-        "Translation": "Oh no, that's Ah Wei's team over there! Some of them have turned into zombies!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "指挥部！听得到吗？我们这边出现了点状况！驾驶舱似乎被突破了！指挥部！？": {
-        "Translation": "Command! Do you copy? We have a situation here! The cockpit seems to have been breached! Command!?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "林燕：糟了，右侧引擎失去动力，我们必须做好硬着陆准备！": {
-        "Translation": "Lin Yan: Oh no, the right engine has lost power; we must prepare for a hard landing!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "全体注意警戒，似乎有什么东西被坠机的动静吸引过来了......": {
-        "Translation": "Everyone, stay alert; it seems something has been attracted by the crash noise...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "林燕：我不行了，你们一定要把这份文件交给大欧博士......他或许能从中得到关键的信息": {
-        "Translation": "Lin Yan: I can't go on... You must deliver this document to Dr. O... He might be able to find crucial information from it.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坠机地点偏离机场西南1145米，看来我们得从别的地方想办法进入基地": {
-        "Translation": "The crash site is 1145 meters southwest of the airport; it looks like we need to find another way to enter the base.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "已与基地内部撤退出来的员工林逸汇合，基地内部的情况不容乐观，似乎有某个组织潜入其中......": {
-        "Translation": "I have joined Lin Yi, an employee who retreated from inside the base. The situation inside the base is not optimistic; it seems some organization has infiltrated it...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "40s": {
-        "Translation": "40s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "是阔剑地雷......看来接下来我们得小心行事了......": {
-        "Translation": "It's a claymore mine... it seems we need to be careful from here on out...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "电梯正在赶来": {
-        "Translation": "The elevator is on its way",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "50s": {
-        "Translation": "50s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "已成功更改权限！": {
-        "Translation": "Permissions have been successfully changed!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "基地员工的通行证权限不足......我们得先改写员工权限，林燕留下来的权限卡似乎能起作用......给我一点时间": {
-        "Translation": "The base employee's access permissions are insufficient... we need to rewrite the employee permissions; Lin Yan's remaining access card seems to work... give me a moment.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "给我30秒桥撬开这扇门！": {
-        "Translation": "Give me 30 seconds to pry open this door!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "10s": {
-        "Translation": "10s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "60s": {
-        "Translation": "60s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "20s": {
-        "Translation": "20s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "可恶，这扇门卡死了，权限明明够......我们只能走边上的小门了": {
-        "Translation": "Damn it, this door is jammed; the permissions are clearly enough... we can only use the small door next to it.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "电梯赶来中": {
-        "Translation": "The elevator is on its way",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "我们需要下到地下二层，那里是核电机组": {
-        "Translation": "We need to go down to the second underground level, where the nuclear power unit is",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "5s": {
-        "Translation": "5s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "主能源模块不知道为什么失效了，备用能源已经被启动......看来这里确实不只有我们还活着......": {
-        "Translation": "The main energy module has failed for some reason, and the backup power has been activated... it seems there are indeed others alive here...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "这电梯看起来不对劲": {
-        "Translation": " This elevator seems off ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "前方出现塌方，我们只能跳下去碰碰运气了.......": {
-        "Translation": "There's a collapse ahead; we can only jump down and take our chances...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "15s": {
-        "Translation": "15s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "35s": {
-        "Translation": "35s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "墙后面是另一层区域，似乎通往权限等级更高的地方......": {
-        "Translation": "Behind the wall is another area, seemingly leading to a higher security level...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "这里是中转中心......我感觉我们离真相越来越近了......": {
-        "Translation": "This is the transit center... I feel we're getting closer to the truth...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "30s": {
-        "Translation": "30s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "看来这座基地已经基本沦陷......希望大欧博士还活着......": {
-        "Translation": "It seems this base has basically fallen... I hope Dr. O is still alive...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "45s": {
-        "Translation": "45s",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "货物运输区域......很奇怪......似乎所有袭击都像是突然凭空出现，基地内部几乎没发现入侵的迹象......我们得加快动作了......": {
-        "Translation": "The cargo transport area... it's strange... it seems all attacks appeared out of nowhere, and there are almost no signs of intrusion inside the base... we need to move faster...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "隧道两端都被封死了，似乎有保安试图阻止它们的入侵......": {
-        "Translation": "Both ends of the tunnel are sealed off; it seems some security personnel tried to stop their invasion...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "找到了......博士看起来有些神志不清，先带上他，我们得赶紧离开这个鬼地方......它们越来越多了......": {
-        "Translation": "Found him... the doctor seems a bit disoriented. Let's take him with us; we need to get out of this hellhole quickly... there are more of them coming...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "是同盟的飞机，坚持住！": {
-        "Translation": "It's an allied aircraft; hold on!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "直升机将在30秒后离开": {
-        "Translation": "The helicopter will leave in 30 seconds.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "直升机将在10秒后离开": {
-        "Translation": "The helicopter will leave in 10 seconds.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "给我30秒来撬开这扇门！": {
-        "Translation": "Give me 30 seconds to pry open this door!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "感谢巨大撬棍：千音星璃 的赞助！": {
-        "Translation": "Thanks to the giant crowbar: sponsored by 千音星璃!",
-        "M-Bool": true,
-        "Value": 0
+  "25": {
+    "Translation": "25",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25",
+      "TW": "25",
+      "US": "25",
+      "JP": "25",
+      "KR": "25"
     }
+  },
+  "无线电我们的某个基地突然失联了，最后的通信发出来的似乎是求救信号，已经有一组小队前往调查，但不久也失联了......": {
+    "Translation": "Radio: One of our bases has suddenly gone dark; the last communication seemed to be a distress signal. A team has been sent to investigate, but they also went missing shortly after...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电我们的某个基地突然失联了，最后的通信发出来的似乎是求救信号，已经有一组小队前往调查，但不久也失联了......",
+      "TW": "無線電我們的某個基地突然失聯了，最後的通訊發出來的似乎是求救訊號，已經有一組小隊前往調查，但不久也失聯了......",
+      "US": "Radio: One of our bases has suddenly gone dark; the last communication seemed to be a distress signal. A team has been sent to investigate, but they also went missing shortly after...",
+      "JP": "ラジオの私たちの基地の一つが突然、つながりがなくなり、最後の通信が送られたのは救助の信号のように見え、すでに一連の部隊が捜査に行きましたが、すぐにつながりもなくなりました。",
+      "KR": "라디오 우리의 어떤 기지가 갑자기 끊어졌고, 최종 통신은 구원 신호처럼 보였고, 이미 한 팀이 조사에 갔지만, 곧 끊어졌다."
+    }
+  },
+  "无线电行动代号更改为escalation，我需要你们在降落后调查那里到底发生了什么": {
+    "Translation": "Radio: Codename changed to Escalation. I need you to investigate what happened there after you land.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电行动代号更改为escalation，我需要你们在降落后调查那里到底发生了什么",
+      "TW": "無線電行動代號更改為escalation，我需要你們在降落後調查那裡到底發生了什麼",
+      "US": "Radio: Codename changed to Escalation. I need you to investigate what happened there after you land.",
+      "JP": "ラジオの動作コードがエスカレーションに変更され、着陸後何が起こったかを調べる必要があります。",
+      "KR": "라디오 작업 코드가 escalation으로 변경되었고, 착륙 후에 무슨 일이 일어 났는지 조사해야합니다."
+    }
+  },
+  "无线电杂音......": {
+    "Translation": "Radio: Static...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无线电杂音......",
+      "TW": "無線電雜音......",
+      "US": "Radio: Static...",
+      "JP": "ラジオの騒音...",
+      "KR": "라디오 소음 ..."
+    }
+  },
+  "指挥部！指挥部！糟了！似乎有什么东西影响了我们的设备！听得到吗？！指挥部！！": {
+    "Translation": "Command! Command! Oh no! It seems something is affecting our equipment! Can you hear me?! Command!!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部！指挥部！糟了！似乎有什么东西影响了我们的设备！听得到吗？！指挥部！！",
+      "TW": "指揮部！指揮部！糟了！似乎有什麼東西影響了我們的裝置！聽得到嗎？！指揮部！！",
+      "US": "Command! Command! Oh no! It seems something is affecting our equipment! Can you hear me?! Command!!",
+      "JP": "コマンド部!コマンド部! 悪く! 何かが私たちの機器に影響を及ぼしているように見える! 聞こえる?! コマンド部!!",
+      "KR": "지휘부! 지휘부! 나쁘다! 무언가가 우리 장비에 영향을 미치는 것처럼 보인다! 들었습니까?! 지휘부!!"
+    }
+  },
+  "全体注意，我们即将到达目的地": {
+    "Translation": "Everyone, pay attention, we are about to reach our destination.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "全体注意，我们即将到达目的地",
+      "TW": "全體注意，我們即將到達目的地",
+      "US": "Everyone, pay attention, we are about to reach our destination.",
+      "JP": "注目して、目的地に到着する。",
+      "KR": "모두가 주의하십시오, 우리는 목적지에 도달 할 것입니다."
+    }
+  },
+  "头等舱似乎有什么动静": {
+    "Translation": "It seems there is some movement in the first-class cabin.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "头等舱似乎有什么动静",
+      "TW": "頭等艙似乎有什麼動靜",
+      "US": "It seems there is some movement in the first-class cabin.",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "糟了，那边是阿伟的小队！他们当中有人尸变了！": {
+    "Translation": "Oh no, that's Ah Wei's team over there! Some of them have turned into zombies!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "糟了，那边是阿伟的小队！他们当中有人尸变了！",
+      "TW": "糟了，那邊是阿偉的小隊！他們當中有人屍變了！",
+      "US": "Oh no, that's Ah Wei's team over there! Some of them have turned into zombies!",
+      "JP": "こっちはアウィーの小隊!そのうちのひとりが死体を変えた!",
+      "KR": "그곳에 아비의 작은 팀이 있었는데, 그들 중 한 명이 시체를 바꿨다!"
+    }
+  },
+  "指挥部！听得到吗？我们这边出现了点状况！驾驶舱似乎被突破了！指挥部！？": {
+    "Translation": "Command! Do you copy? We have a situation here! The cockpit seems to have been breached! Command!?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部！听得到吗？我们这边出现了点状况！驾驶舱似乎被突破了！指挥部！？",
+      "TW": "指揮部！聽得到嗎？我們這邊出現了點狀況！駕駛艙似乎被突破了！指揮部！？",
+      "US": "Command! Do you copy? We have a situation here! The cockpit seems to have been breached! Command!?",
+      "JP": "コマンド部!聞いたのか?私たちの側に少しの状態が現れました! 乗客室が破壊されたように見えます! コマンド部!?",
+      "KR": "이 쪽에서 조금의 상황이 나타났습니다!대전선이 깨진 것처럼 보입니다!대전선이 들렸습니까?!"
+    }
+  },
+  "林燕：糟了，右侧引擎失去动力，我们必须做好硬着陆准备！": {
+    "Translation": "Lin Yan: Oh no, the right engine has lost power; we must prepare for a hard landing!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "林燕：糟了，右侧引擎失去动力，我们必须做好硬着陆准备！",
+      "TW": "林燕：糟了，右側引擎失去動力，我們必須做好硬著陸準備！",
+      "US": "Lin Yan: Oh no, the right engine has lost power; we must prepare for a hard landing!",
+      "JP": "右側のエンジンがパワーを失い、我々は硬着陸の準備をしなければならない!",
+      "KR": "린 얀: 엉뚱해, 오른쪽 엔진은 힘을 잃고, 우리는 단단한 착륙 준비를해야합니다!"
+    }
+  },
+  "全体注意警戒，似乎有什么东西被坠机的动静吸引过来了......": {
+    "Translation": "Everyone, stay alert; it seems something has been attracted by the crash noise...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "全体注意警戒，似乎有什么东西被坠机的动静吸引过来了......",
+      "TW": "全體注意警戒，似乎有什麼東西被墜機的動靜吸引過來了......",
+      "US": "Everyone, stay alert; it seems something has been attracted by the crash noise...",
+      "JP": "警戒に注意を払って、飛行機の動きに何かが引き寄せられているようだ・・・。",
+      "KR": "모두가 경고를 받았고, 무언가가 비행기 추락의 움직임에 끌려온 것처럼 보였습니다."
+    }
+  },
+  "林燕：我不行了，你们一定要把这份文件交给大欧博士......他或许能从中得到关键的信息": {
+    "Translation": "Lin Yan: I can't go on... You must deliver this document to Dr. O... He might be able to find crucial information from it.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "林燕：我不行了，你们一定要把这份文件交给大欧博士......他或许能从中得到关键的信息",
+      "TW": "林燕：我不行了，你們一定要把這份檔案交給大歐博士......他或許能從中得到關鍵的資訊",
+      "US": "Lin Yan: I can't go on... You must deliver this document to Dr. O... He might be able to find crucial information from it.",
+      "JP": "リン・ヤン:私は、あなたがたは、この文書を大欧博士に渡すべきだ...彼はそれから重要な情報を得ることができるかもしれない。",
+      "KR": "린이언: 나는 할 수 없고, 여러분은 이 문서를 대유로 박사에게 전달해야 한다...그는 아마도 중요한 정보를 얻을 수 있을 것이다."
+    }
+  },
+  "坠机地点偏离机场西南1145米，看来我们得从别的地方想办法进入基地": {
+    "Translation": "The crash site is 1145 meters southwest of the airport; it looks like we need to find another way to enter the base.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坠机地点偏离机场西南1145米，看来我们得从别的地方想办法进入基地",
+      "TW": "墜機地點偏離機場西南1145米，看來我們得從別的地方想辦法進入基地",
+      "US": "The crash site is 1145 meters southwest of the airport; it looks like we need to find another way to enter the base.",
+      "JP": "墜落地点は空港から南西1145メートル離れたところで、我々は別の場所から基地への入り口を探す必要があるようだ。",
+      "KR": "비행기 추락지점은 공항에서 남서쪽으로 1145m 떨어져 있으며, 우리는 다른 곳에서 기지에 들어갈 수있는 방법을 찾아야하는 것처럼 보입니다."
+    }
+  },
+  "已与基地内部撤退出来的员工林逸汇合，基地内部的情况不容乐观，似乎有某个组织潜入其中......": {
+    "Translation": "I have joined Lin Yi, an employee who retreated from inside the base. The situation inside the base is not optimistic; it seems some organization has infiltrated it...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已与基地内部撤退出来的员工林逸汇合，基地内部的情况不容乐观，似乎有某个组织潜入其中......",
+      "TW": "已與基地內部撤退出來的員工林逸匯合，基地內部的情況不容樂觀，似乎有某個組織潛入其中......",
+      "US": "I have joined Lin Yi, an employee who retreated from inside the base. The situation inside the base is not optimistic; it seems some organization has infiltrated it...",
+      "JP": "基地内から撤退した従業員と合併して、基地内の状況は楽観的でなく、ある組織が潜入しているようだ。",
+      "KR": "기지 내부에서 탈퇴한 직원들과 함께 링 런은, 기지 내부 상황은 낙관적이지 않으며, 어떤 조직이 그 안에 침투하는 것처럼 보인다."
+    }
+  },
+  "40s": {
+    "Translation": "40s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
+  },
+  "是阔剑地雷......看来接下来我们得小心行事了......": {
+    "Translation": "It's a claymore mine... it seems we need to be careful from here on out...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是阔剑地雷......看来接下来我们得小心行事了......",
+      "TW": "是闊劍地雷......看來接下來我們得小心行事了......",
+      "US": "It's a claymore mine... it seems we need to be careful from here on out...",
+      "JP": "剣の鉱山...見た目は、次に慎重に行動しなければならない・・・。",
+      "KR": "그건 무기 광산이야...다음에는 조심해야 할 것 같아요..."
+    }
+  },
+  "电梯正在赶来": {
+    "Translation": "The elevator is on its way",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯正在赶来",
+      "TW": "電梯正在趕來",
+      "US": "The elevator is on its way",
+      "JP": "エレベーターがやってくる。",
+      "KR": "엘리베이터가 다가오고 있다."
+    }
+  },
+  "50s": {
+    "Translation": "50s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒",
+      "TW": "50秒",
+      "US": "50s",
+      "JP": "50秒",
+      "KR": "50초"
+    }
+  },
+  "已成功更改权限！": {
+    "Translation": "Permissions have been successfully changed!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已成功更改权限！",
+      "TW": "已成功更改許可權！",
+      "US": "Permissions have been successfully changed!",
+      "JP": "権限変更が成功しました!",
+      "KR": "권한이 변경되었습니다!"
+    }
+  },
+  "基地员工的通行证权限不足......我们得先改写员工权限，林燕留下来的权限卡似乎能起作用......给我一点时间": {
+    "Translation": "The base employee's access permissions are insufficient... we need to rewrite the employee permissions; Lin Yan's remaining access card seems to work... give me a moment.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基地员工的通行证权限不足......我们得先改写员工权限，林燕留下来的权限卡似乎能起作用......给我一点时间",
+      "TW": "基地員工的通行證許可權不足......我們得先改寫員工許可權，林燕留下來的許可權卡似乎能起作用......給我一點時間",
+      "US": "The base employee's access permissions are insufficient... we need to rewrite the employee permissions; Lin Yan's remaining access card seems to work... give me a moment.",
+      "JP": "基地の従業員のパスポート権限は不十分...私たちはまず従業員の権限を書き直す必要があり、リンヤンが残した権限カードは機能するようだ...少し時間を与える。",
+      "KR": "기지 직원들의 여권이 충분하지 않다...우리는 먼저 직원 권한을 다시 쓰고, 린 얀이 남아있는 권한 카드가 작동하는 것처럼 보인다."
+    }
+  },
+  "给我30秒桥撬开这扇门！": {
+    "Translation": "Give me 30 seconds to pry open this door!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我30秒桥撬开这扇门！",
+      "TW": "給我30秒橋撬開這扇門！",
+      "US": "Give me 30 seconds to pry open this door!",
+      "JP": "30秒でこの橋を開けてください!",
+      "KR": "이 문을 열고 30초의 다리를 열어 주세요!"
+    }
+  },
+  "10s": {
+    "Translation": "10s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
+  },
+  "60s": {
+    "Translation": "60s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒",
+      "TW": "60秒",
+      "US": "60s",
+      "JP": "60秒",
+      "KR": "60초"
+    }
+  },
+  "20s": {
+    "Translation": "20s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
+  },
+  "可恶，这扇门卡死了，权限明明够......我们只能走边上的小门了": {
+    "Translation": "Damn it, this door is jammed; the permissions are clearly enough... we can only use the small door next to it.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可恶，这扇门卡死了，权限明明够......我们只能走边上的小门了",
+      "TW": "可惡，這扇門卡死了，許可權明明夠......我們只能走邊上的小門了",
+      "US": "Damn it, this door is jammed; the permissions are clearly enough... we can only use the small door next to it.",
+      "JP": "悪く、このドアカードは死んで、権限は明らかで十分...我々はただ歩くしかない。",
+      "KR": "끔찍한, 이 문 카드가 죽었고, 권한이 충분하다...우리는 단지 옆에 있는 작은 문만 걸을 수 있다."
+    }
+  },
+  "电梯赶来中": {
+    "Translation": "The elevator is on its way",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯赶来中",
+      "TW": "電梯趕來中",
+      "US": "The elevator is on its way",
+      "JP": "エレベーターが来る。",
+      "KR": "엘리베이터가 도착했다."
+    }
+  },
+  "我们需要下到地下二层，那里是核电机组": {
+    "Translation": "We need to go down to the second underground level, where the nuclear power unit is",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要下到地下二层，那里是核电机组",
+      "TW": "我們需要下到地下二層，那裡是核電機組",
+      "US": "We need to go down to the second underground level, where the nuclear power unit is",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "5s": {
+    "Translation": "5s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
+  },
+  "主能源模块不知道为什么失效了，备用能源已经被启动......看来这里确实不只有我们还活着......": {
+    "Translation": "The main energy module has failed for some reason, and the backup power has been activated... it seems there are indeed others alive here...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主能源模块不知道为什么失效了，备用能源已经被启动......看来这里确实不只有我们还活着......",
+      "TW": "主能源模組不知道為什麼失效了，備用能源已經被啟動......看來這裡確實不只有我們還活著......",
+      "US": "The main energy module has failed for some reason, and the backup power has been activated... it seems there are indeed others alive here...",
+      "JP": "主なエネルギーモジュールは、なぜ失敗したのか、代替エネルギーが起動したのか、知らない...ここでは、私たちだけが生きているようだ。",
+      "KR": "주 에너지 모듈은 왜 실패했는지 모르고, 예비 에너지가 시작되었는지...이곳은 정말로 우리만이 살아있는 것처럼 보입니다..."
+    }
+  },
+  "这电梯看起来不对劲": {
+    "Translation": " This elevator seems off ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这电梯看起来不对劲",
+      "TW": "這電梯看起來不對勁",
+      "US": "This elevator seems off",
+      "JP": "エレベーターは見た目が悪い。",
+      "KR": "이 엘리베이터는 잘못 보인다."
+    }
+  },
+  "前方出现塌方，我们只能跳下去碰碰运气了.......": {
+    "Translation": "There's a collapse ahead; we can only jump down and take our chances...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "前方出现塌方，我们只能跳下去碰碰运气了.......",
+      "TW": "前方出現塌方，我們只能跳下去碰碰運氣了.......",
+      "US": "There's a collapse ahead; we can only jump down and take our chances...",
+      "JP": "前方に崩壊が起こり、私たちは運に触れるだけで跳び降りる。",
+      "KR": "앞에서 붕괴가 일어났고, 우리는 운을 만질 수 있습니다."
+    }
+  },
+  "15s": {
+    "Translation": "15s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
+  },
+  "35s": {
+    "Translation": "35s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒",
+      "TW": "35秒",
+      "US": "35s",
+      "JP": "35秒",
+      "KR": "35초"
+    }
+  },
+  "墙后面是另一层区域，似乎通往权限等级更高的地方......": {
+    "Translation": "Behind the wall is another area, seemingly leading to a higher security level...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙后面是另一层区域，似乎通往权限等级更高的地方......",
+      "TW": "牆後面是另一層區域，似乎通往許可權等級更高的地方......",
+      "US": "Behind the wall is another area, seemingly leading to a higher security level...",
+      "JP": "壁の後ろには別の層の領域があり、より高い権限のレベルに導く場所のように見えます。",
+      "KR": "벽 뒤에는 다른 층의 영역이 있으며, 권한 등급이 더 높은 곳으로 가는 것처럼 보입니다."
+    }
+  },
+  "这里是中转中心......我感觉我们离真相越来越近了......": {
+    "Translation": "This is the transit center... I feel we're getting closer to the truth...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里是中转中心......我感觉我们离真相越来越近了......",
+      "TW": "這裡是中轉中心......我感覺我們離真相越來越近了......",
+      "US": "This is the transit center... I feel we're getting closer to the truth...",
+      "JP": "ここは中転の中心...私たちは真実に近づいていると感じる...",
+      "KR": "이곳은 중간 센터 ... 나는 우리가 진실에 점점 더 가까워지고 있다고 느낀다 ..."
+    }
+  },
+  "30s": {
+    "Translation": "30s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
+  },
+  "看来这座基地已经基本沦陷......希望大欧博士还活着......": {
+    "Translation": "It seems this base has basically fallen... I hope Dr. O is still alive...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来这座基地已经基本沦陷......希望大欧博士还活着......",
+      "TW": "看來這座基地已經基本淪陷......希望大歐博士還活著......",
+      "US": "It seems this base has basically fallen... I hope Dr. O is still alive...",
+      "JP": "この基地は基本的に崩壊しているようだ...大欧博士が生き残ることを願っている...",
+      "KR": "이 기지가 근본적으로 붕괴된 것처럼 보인다...대유 박사가 살아있기를 바란다..."
+    }
+  },
+  "45s": {
+    "Translation": "45s",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45秒",
+      "TW": "45秒",
+      "US": "45s",
+      "JP": "45秒",
+      "KR": "45초"
+    }
+  },
+  "货物运输区域......很奇怪......似乎所有袭击都像是突然凭空出现，基地内部几乎没发现入侵的迹象......我们得加快动作了......": {
+    "Translation": "The cargo transport area... it's strange... it seems all attacks appeared out of nowhere, and there are almost no signs of intrusion inside the base... we need to move faster...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "货物运输区域......很奇怪......似乎所有袭击都像是突然凭空出现，基地内部几乎没发现入侵的迹象......我们得加快动作了......",
+      "TW": "貨物運輸區域......很奇怪......似乎所有襲擊都像是突然憑空出現，基地內部幾乎沒發現入侵的跡象......我們得加快動作了......",
+      "US": "The cargo transport area... it's strange... it seems all attacks appeared out of nowhere, and there are almost no signs of intrusion inside the base... we need to move faster...",
+      "JP": "貨物輸送地域...奇妙な...すべての攻撃が突然空中で起こり、基地内では侵略の兆候がほとんど見つからず...我々は動きを加速させなければならない...",
+      "KR": "화물 운송 영역... 이상하게... 모든 공격이 갑자기 공중에서 일어난 것처럼 보였고, 기지 안에서 침입의 징후가 거의 발견되지 않았습니다... 우리는 움직임을 가속화해야합니다..."
+    }
+  },
+  "隧道两端都被封死了，似乎有保安试图阻止它们的入侵......": {
+    "Translation": "Both ends of the tunnel are sealed off; it seems some security personnel tried to stop their invasion...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "隧道两端都被封死了，似乎有保安试图阻止它们的入侵......",
+      "TW": "隧道兩端都被封死了，似乎有保安試圖阻止它們的入侵......",
+      "US": "Both ends of the tunnel are sealed off; it seems some security personnel tried to stop their invasion...",
+      "JP": "トンネルの両端が閉鎖されており、警備員が彼らの侵入を阻止しようとしているようだ。",
+      "KR": "터널의 두 끝이 닫혀 있었고, 경비원이 그들의 침입을 막으려고 시도하는 것처럼 보인다."
+    }
+  },
+  "找到了......博士看起来有些神志不清，先带上他，我们得赶紧离开这个鬼地方......它们越来越多了......": {
+    "Translation": "Found him... the doctor seems a bit disoriented. Let's take him with us; we need to get out of this hellhole quickly... there are more of them coming...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了......博士看起来有些神志不清，先带上他，我们得赶紧离开这个鬼地方......它们越来越多了......",
+      "TW": "找到了......博士看起來有些神志不清，先帶上他，我們得趕緊離開這個鬼地方......它們越來越多了......",
+      "US": "Found him... the doctor seems a bit disoriented. Let's take him with us; we need to get out of this hellhole quickly... there are more of them coming...",
+      "JP": "見つけた...ドクターは、いくつかの神志不明に見える、まず彼を連れて、私たちは急いでこの幽霊の場所を去らなければなりません...それらはますます増えています...",
+      "KR": "발견... 박사는 어떤 신성한 것처럼 보이고, 먼저 그를 데리고 가서, 우리는 빨리 이 귀신의 장소를 떠나야합니다... 그들은 점점 더 많아지고 있습니다..."
+    }
+  },
+  "是同盟的飞机，坚持住！": {
+    "Translation": "It's an allied aircraft; hold on!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是同盟的飞机，坚持住！",
+      "TW": "是同盟的飛機，堅持住！",
+      "US": "It's an allied aircraft; hold on!",
+      "JP": "同盟の飛行機だし、続けて!",
+      "KR": "비행기 연합, 견디기!"
+    }
+  },
+  "直升机将在30秒后离开": {
+    "Translation": "The helicopter will leave in 30 seconds.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机将在30秒后离开",
+      "TW": "直升機將在30秒後離開",
+      "US": "The helicopter will leave in 30 seconds.",
+      "JP": "ヘリコプターは30秒後に出発する。",
+      "KR": "헬리콥터는 30초 후에 출발한다."
+    }
+  },
+  "直升机将在10秒后离开": {
+    "Translation": "The helicopter will leave in 10 seconds.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机将在10秒后离开",
+      "TW": "直升機將在10秒後離開",
+      "US": "The helicopter will leave in 10 seconds.",
+      "JP": "ヘリコプターは10秒で出発する。",
+      "KR": "헬리콥터는 10초 후에 출발한다."
+    }
+  },
+  "给我30秒来撬开这扇门！": {
+    "Translation": "Give me 30 seconds to pry open this door!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给我30秒来撬开这扇门！",
+      "TW": "給我30秒來撬開這扇門！",
+      "US": "Give me 30 seconds to pry open this door!",
+      "JP": "30秒間、このドアを開けてください!",
+      "KR": "이 문을 열고 30초를 주세요!"
+    }
+  },
+  "感谢巨大撬棍：千音星璃 的赞助！": {
+    "Translation": "Thanks to the giant crowbar: sponsored by 千音星璃!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢巨大撬棍：千音星璃 的赞助！",
+      "TW": "感謝巨大撬棍：千音星璃 的贊助！",
+      "US": "Thanks to the giant crowbar: sponsored by 千音星璃!",
+      "JP": "おかげさまで、大ヒット:千音星のスポンサー!",
+      "KR": "훌륭한 스파이더 덕분에: 천성 스크린의 후원!"
+    }
+  }
 }

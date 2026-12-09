@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " PROLOGUE ": {
     "Translation": " PROLOGUE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "宣言",
+      "TW": "宣言",
+      "US": "PROLOGUE",
+      "JP": "プロジェクト",
+      "KR": "찬송"
+    }
   },
   " 10 SECONDS ": {
     "Translation": " 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   " 30 SECONDS ": {
     "Translation": " 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   " 20 SECONDS ": {
     "Translation": " 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "| PROLOGUE |": {
     "Translation": "| PROLOGUE |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "| PROLOGUE |",
+      "JP": "",
+      "KR": ""
+    }
   },
   "| 10 SECONDS |": {
     "Translation": "| 10 SECONDS |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "| 10 SECONDS |",
+      "JP": "10秒間のワイヤー",
+      "KR": "10초  ⁇   ⁇"
+    }
   }
 }

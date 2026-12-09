@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "Map made by xXhamadryadesXx": {
     "Translation": "Map made by xXhamadryadesXx",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：xXhamadryadesXx",
+      "TW": "地圖作者：xXhamadryadesXx",
+      "US": "Map by xXhamadryadesXx",
+      "JP": "マップ制作：xXhamadryadesXx",
+      "KR": "맵 제작: xXhamadryadesXx"
+    }
   },
   "Modified by Reflelia": {
     "Translation": "Modified by Reflelia",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 Reflelia 修改",
+      "TW": "由 Reflelia 修改",
+      "US": "Modified by Reflelia",
+      "JP": "改正 Reflelia",
+      "KR": "Reflelia에 의해 수정"
+    }
   }
 }

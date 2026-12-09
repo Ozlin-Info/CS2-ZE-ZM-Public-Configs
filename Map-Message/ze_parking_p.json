@@ -1,114 +1,275 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "WARMUP ROUND: 120 SECONDS": {
     "Translation": "WARMUP ROUND: 120 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度: 120 秒",
+      "TW": "溫度: 120 秒",
+      "US": "WARMUP ROUND: 120 SECONDS",
+      "JP": "温度:120秒",
+      "KR": "뜨거운 회로 : 120 초"
+    }
   },
   "LEVEL 1 : EVACUATION POINT : ELEVATORS": {
     "Translation": "LEVEL 1 : EVACUATION POINT : ELEVATORS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LEVEL 1 : EVACUATION POINT : ELEVATORS",
+      "JP": "レベル1:エレベーター:エレベーター",
+      "KR": "레벨 1 : 탈출 포인트 : 엘리베이터"
+    }
   },
   "You are the last survivors of the zombie infection": {
     "Translation": "You are the last survivors of the zombie infection",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你是僵尸感染的最后幸存者",
+      "TW": "你是殭屍感染的最後倖存者",
+      "US": "You are the last survivors of the zombie infection",
+      "JP": "あなたはゾンビ感染の最後の生存者です",
+      "KR": "당신은 좀비 감염의 마지막 생존자입니다."
+    }
   },
   "The last messages of the army invite us to evacuate to the parking in the middle of the city": {
     "Translation": "The last messages of the army invite us to evacuate to the parking in the middle of the city",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "军队的最后消息邀请我们逃到市中心的停车场",
+      "TW": "軍隊的最後訊息邀請我們逃到市中心的停車場",
+      "US": "The last messages of the army invite us to evacuate to the parking in the middle of the city",
+      "JP": "軍の最後のメッセージは、街の真ん中の駐車場に避難するよう呼びかけます。",
+      "KR": "군대의 마지막 메시지는 우리를 도시의 중간에있는 주차장으로 탈출하도록 초대합니다."
+    }
   },
   "But they won't wait for long time !": {
     "Translation": "But they won't wait for long time !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但他们不会等很久!",
+      "TW": "但他們不會等很久!",
+      "US": "But they won't wait for long time !",
+      "JP": "しかし、彼らは長く待たないでしょう!",
+      "KR": "그러나 그들은 오래 기다리지 않을 것입니다!"
+    }
   },
   "Let's go ! but be carefull ! there are still some zombies around us": {
     "Translation": "Let's go ! but be carefull ! there are still some zombies around us",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们去吧!但要小心!我们周围仍然有一些僵尸。",
+      "TW": "我們去吧!但要小心!我們周圍仍然有一些殭屍。",
+      "US": "Let's go ! but be carefull ! there are still some zombies around us",
+      "JP": "気をつけよう! 周りにはゾンビがいくつかあります。",
+      "KR": "가자!하지만 조심하십시오!우리 주위에 좀비가 여전히 있습니다."
+    }
   },
   "MAP BY LeGrem": {
     "Translation": "MAP BY LeGrem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：LeGrem",
+      "TW": "地圖作者：LeGrem",
+      "US": "Map by LeGrem",
+      "JP": "マップ制作：LeGrem",
+      "KR": "맵 제작: LeGrem"
+    }
   },
   "Thx to JorisCeoen for help with models": {
     "Translation": "Thx to JorisCeoen for help with models",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Thx 向 JorisCeoen 求助与模型",
+      "TW": "Thx 向 JorisCeoen 求助與模型",
+      "US": "Thx to JorisCeoen for help with models",
+      "JP": "Thx to JorisCeoen for モデルによるサポート",
+      "KR": "Thx to JorisCeoen 모델에 대한 도움을 받기 위해"
+    }
   },
   "WARMUP ROUND: 60 SECONDS": {
     "Translation": "WARMUP ROUND: 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度: 60 秒",
+      "TW": "溫度: 60 秒",
+      "US": "WARMUP ROUND: 60 SECONDS",
+      "JP": "温度回数:60秒",
+      "KR": "뜨거운 회로 : 60 초"
+    }
   },
   "WARMUP ROUND: 30 SECONDS": {
     "Translation": "WARMUP ROUND: 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度: 30 秒",
+      "TW": "溫度: 30 秒",
+      "US": "WARMUP ROUND: 30 SECONDS",
+      "JP": "温度回数:30秒",
+      "KR": "뜨거운 회로 : 30 초"
+    }
   },
   "WARMUP ROUND: 5 SECONDS": {
     "Translation": "WARMUP ROUND: 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度周期:5秒",
+      "TW": "溫度週期:5秒",
+      "US": "WARMUP ROUND: 5 SECONDS",
+      "JP": "温度回数:5秒",
+      "KR": "뜨거움 회전 : 5 초"
+    }
   },
   "WARMUP ROUND: 4 SECONDS": {
     "Translation": "WARMUP ROUND: 4 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度周期:4秒",
+      "TW": "溫度週期:4秒",
+      "US": "WARMUP ROUND: 4 SECONDS",
+      "JP": "温度回数:4秒",
+      "KR": "뜨거운 회전 : 4 초"
+    }
   },
   "WARMUP ROUND: 3 SECONDS": {
     "Translation": "WARMUP ROUND: 3 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WARMUP ROUND: 3 SECONDS",
+      "JP": "温度回数:3秒",
+      "KR": "뜨거운 회로 : 3 초"
+    }
   },
   "WARMUP ROUND: 2 SECONDS": {
     "Translation": "WARMUP ROUND: 2 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度: 2 秒",
+      "TW": "溫度: 2 秒",
+      "US": "WARMUP ROUND: 2 SECONDS",
+      "JP": "温度回数:2秒",
+      "KR": "뜨거운 회전 : 2 초"
+    }
   },
   "WARMUP ROUND: 1 SECOND": {
     "Translation": "WARMUP ROUND: 1 SECOND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度: 1 秒",
+      "TW": "溫度: 1 秒",
+      "US": "WARMUP ROUND: 1 SECOND",
+      "JP": "温度回数:1秒",
+      "KR": "뜨거운 회전 : 1 초"
+    }
   },
   "FLAMETHROWER PICKED UP": {
     "Translation": "FLAMETHROWER PICKED UP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "FLAMETHROWER 被打破",
+      "TW": "FLAMETHROWER 被打破",
+      "US": "FLAMETHROWER PICKED UP",
+      "JP": "FLAMETHROWER アップ",
+      "KR": "플라메트로버가 올라가고 있다"
+    }
   },
   "COVER 30 SECONDS UNTIL C4 EXPLOSION": {
     "Translation": "COVER 30 SECONDS UNTIL C4 EXPLOSION",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖30秒C4爆炸",
+      "TW": "覆蓋30秒C4爆炸",
+      "US": "COVER 30 SECONDS UNTIL C4 EXPLOSION",
+      "JP": "・C4爆発30秒",
+      "KR": "C4 폭발 30초 덮개"
+    }
   },
   " RETURN TO COVER THE DOOR ": {
     "Translation": " RETURN TO COVER THE DOOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回到门口。",
+      "TW": "回到門口。",
+      "US": "RETURN TO COVER THE DOOR",
+      "JP": "ドアを覆うために戻る",
+      "KR": "문을 닫기 위해 다시"
+    }
   },
   "PREPARE TO RUN IN 5 SECONDS": {
     "Translation": "PREPARE TO RUN IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备在5秒内运行",
+      "TW": "準備在5秒內執行",
+      "US": "PREPARE TO RUN IN 5 SECONDS",
+      "JP": "5秒で走る準備",
+      "KR": "5초 만에 실행할 준비가 되어 있습니다."
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "FLOOR UNSTABLE ! TAKE CARE !": {
     "Translation": "FLOOR UNSTABLE ! TAKE CARE !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "多不稳定!要小心!",
+      "TW": "多不穩定!要小心!",
+      "US": "FLOOR UNSTABLE ! TAKE CARE !",
+      "JP": "不安定!気をつけろ!",
+      "KR": "안정적인 빛을  ⁇ 다!더 보기"
+    }
   }
 }

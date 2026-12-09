@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Soft Serve ": {
     "Translation": " Map by Soft Serve ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Soft Serve",
+      "TW": "地圖作者：Soft Serve",
+      "US": "Map by Soft Serve",
+      "JP": "マップ制作：Soft Serve",
+      "KR": "맵 제작: Soft Serve"
+    }
   },
   " 15 ": {
     "Translation": " 15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   " 5 ": {
     "Translation": " 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   " 60 ": {
     "Translation": " 60 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60",
+      "TW": "60",
+      "US": "60",
+      "JP": "60",
+      "KR": "60"
+    }
   },
   " 45 ": {
     "Translation": " 45 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45",
+      "TW": "45",
+      "US": "45",
+      "JP": "45",
+      "KR": "45"
+    }
   },
   " 30 ": {
     "Translation": " 30 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30",
+      "TW": "30",
+      "US": "30",
+      "JP": "30",
+      "KR": "30"
+    }
   }
 }

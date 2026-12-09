@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "The Ocean Base is starting to explode!": {
     "Translation": "The Ocean Base is starting to explode!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海洋基地开始爆炸!",
+      "TW": "海洋基地開始爆炸!",
+      "US": "The Ocean Base is starting to explode!",
+      "JP": "海底が爆発し始める!",
+      "KR": "바다 기지가 폭발하기 시작하고 있습니다!"
+    }
   },
   "Find a place to hide and hold here for 45secs until a path is clear!!": {
     "Translation": "Find a place to hide and hold here for 45secs until a path is clear!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找一个隐藏的地方,并在这里保持45秒,直到一条路线是清晰的!!!",
+      "TW": "找一個隱藏的地方,並在這裡保持45秒,直到一條路線是清晰的!!!",
+      "US": "Find a place to hide and hold here for 45secs until a path is clear!!",
+      "JP": "隠れる場所を見つけ、道が明るくなるまで45秒間ここに留まる!!!",
+      "KR": "숨길 곳을 찾고 경로가 명확해질 때까지 45초 동안 여기에 머무르십시오!!"
+    }
   },
   "Path clear. Make your way to the other end of the base before it's too late!": {
     "Translation": "Path clear. Make your way to the other end of the base before it's too late!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路是清晰的! 走到基地的另一端,直到太晚了!",
+      "TW": "路是清晰的! 走到基地的另一端,直到太晚了!",
+      "US": "Path clear. Make your way to the other end of the base before it's too late!",
+      "JP": "道は明るい! 遅すぎる前にベースの反対端へ向かう!",
+      "KR": "길은 명확합니다. 너무 늦기 전에 기지의 다른 끝으로 가십시오!"
+    }
   },
   "Modern Lab path opening in 5secs. RUN!!": {
     "Translation": "Modern Lab path opening in 5secs. RUN!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现代实验室路线开幕式在5秒钟!RUN!!",
+      "TW": "現代實驗室路線開幕式在5秒鐘!RUN!!",
+      "US": "Modern Lab path opening in 5secs. RUN!!",
+      "JP": "5秒で現代のラボパスオープン!!",
+      "KR": "현대 실험실 경로 개방 5초.RUN!!"
+    }
   },
   "Research path opening in 7secs. RUN!!": {
     "Translation": "Research path opening in 7secs. RUN!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "研究路径在7秒内开启!RUN!!",
+      "TW": "研究路徑在7秒內開啟!RUN!!",
+      "US": "Research path opening in 7secs. RUN!!",
+      "JP": "調査コースの開幕は7秒で行きます!!",
+      "KR": "연구 경로 개방 7secs. RUN!!"
+    }
   },
   "Swim to the wrecked ship. We'll have to go through the hole in the hull.": {
     "Translation": "Swim to the wrecked ship. We'll have to go through the hole in the hull.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游泳到破碎的船上,我们必须穿过洞穴的洞穴。",
+      "TW": "游泳到破碎的船上,我們必須穿過洞穴的洞穴。",
+      "US": "Swim to the wrecked ship. We'll have to go through the hole in the hull.",
+      "JP": "浮かび上がった船に泳いで、穴の中の穴を通り抜けなければならない。",
+      "KR": "수영을 망가진 배에.우리는 구멍을 통해 갈 필요가있을 것입니다."
+    }
   },
   "Old Lab path opening in 5secs. RUN!!": {
     "Translation": "Old Lab path opening in 5secs. RUN!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "老实验室路线开幕5秒钟!RUN!!",
+      "TW": "老實驗室路線開幕5秒鐘!RUN!!",
+      "US": "Old Lab path opening in 5secs. RUN!!",
+      "JP": "5秒でオープンする古いラボパス!!",
+      "KR": "오래된 실험실 경로 개방 5secs. RUN!!"
+    }
   },
   "Use the pipes along the wall to get across the pit of fire!": {
     "Translation": "Use the pipes along the wall to get across the pit of fire!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用沿墙的管道,穿越火箭!",
+      "TW": "使用沿牆的管道,穿越火箭!",
+      "US": "Use the pipes along the wall to get across the pit of fire!",
+      "JP": "壁に沿って管を使用して火の穴を渡る!",
+      "KR": "벽을 따라 튜브를 사용하여 화재의 지붕을 통과하십시오!"
+    }
   },
   "Make your way to the other end of the ballroom! There's a hole in the railing to can use to make it to the second floor!": {
     "Translation": "Make your way to the other end of the ballroom! There's a hole in the railing to can use to make it to the second floor!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到球室的另一端! 铁路里有一个洞可以用来把它带到二楼!",
+      "TW": "走到球室的另一端! 鐵路里有一個洞可以用來把它帶到二樓!",
+      "US": "Make your way to the other end of the ballroom! There's a hole in the railing to can use to make it to the second floor!",
+      "JP": "",
+      "KR": "공실의 다른 끝으로 당신의 길을 만들기!그것을 두 번째 층으로 만들기 위해 사용할 수있는 라일링에 구멍이 있습니다!"
+    }
   },
   "Jump and slide down to use the ladders to get off the ceiling!": {
     "Translation": "Jump and slide down to use the ladders to get off the ceiling!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Jump and slide down to use the ladders to get off the ceiling!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Ocean Base status critical!": {
     "Translation": "Ocean Base status critical!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海洋基地状态关键!",
+      "TW": "海洋基地狀態關鍵!",
+      "US": "Ocean Base status critical!",
+      "JP": "海洋ベースの状態は重要です!",
+      "KR": "바다 기지 상태는 중요합니다!"
+    }
   }
 }

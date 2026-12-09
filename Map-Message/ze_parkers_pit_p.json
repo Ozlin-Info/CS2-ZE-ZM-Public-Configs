@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY JB_GAMBLE ": {
     "Translation": " MAP BY JB_GAMBLE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：JB_GAMBLE",
+      "TW": "地圖作者：JB_GAMBLE",
+      "US": "Map by JB_GAMBLE",
+      "JP": "マップ制作：JB_GAMBLE",
+      "KR": "맵 제작: JB_GAMBLE"
+    }
   },
   " ROUND 1/5 ": {
     "Translation": " ROUND 1/5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "周一 1/5",
+      "TW": "週一 1/5",
+      "US": "ROUND 1/5",
+      "JP": "ラウンド 1/5",
+      "KR": "링 1/5"
+    }
   },
   " LEFT ROUTE  HOLD HERE ": {
     "Translation": " LEFT ROUTE  HOLD HERE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路 留下此处",
+      "TW": "左路 留下此處",
+      "US": "LEFT ROUTE  HOLD HERE",
+      "JP": "左路線はこちら",
+      "KR": "왼쪽 경로는 여기에 있습니다"
+    }
   },
   " LEFT ROUTE  FALL BACK ": {
     "Translation": " LEFT ROUTE  FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路落后",
+      "TW": "左路落後",
+      "US": "LEFT ROUTE  FALL BACK",
+      "JP": "左路が戻ってくる。",
+      "KR": "왼쪽 도로가 뒤로 떨어진다"
+    }
   },
   " RIGHT ROUTE | HOLD HERE ": {
     "Translation": " RIGHT ROUTE | HOLD HERE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右边路线 留下此处",
+      "TW": "右邊路線 留下此處",
+      "US": "RIGHT ROUTE | HOLD HERE",
+      "JP": "正しい道はこちらから",
+      "KR": "오른쪽 도로를 여기서 유지하세요."
+    }
   },
   " RIGHT ROUTE | FALL BACK ": {
     "Translation": " RIGHT ROUTE | FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正道 路 落后",
+      "TW": "正道 路 落後",
+      "US": "RIGHT ROUTE | FALL BACK",
+      "JP": "正しい道が戻ってくる。",
+      "KR": "오른쪽 도로가 뒤로 돌아오고 있습니다."
+    }
   },
   " LEFT ROUTE | HOLD HERE ": {
     "Translation": " LEFT ROUTE | HOLD HERE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路 留下此处",
+      "TW": "左路 留下此處",
+      "US": "LEFT ROUTE | HOLD HERE",
+      "JP": "左路線はこちらから。",
+      "KR": "왼쪽 도로를 여기에 두십시오."
+    }
   },
   " LEFT ROUTE | FALL BACK ": {
     "Translation": " LEFT ROUTE | FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路落后",
+      "TW": "左路落後",
+      "US": "LEFT ROUTE | FALL BACK",
+      "JP": "左の道が戻ってくる。",
+      "KR": "왼쪽으로 가는 길이 다시 가는 길"
+    }
   },
   " DOORS OPEN - 5 SECONDS ": {
     "Translation": " DOORS OPEN - 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门 - 5 秒",
+      "TW": "開門 - 5 秒",
+      "US": "DOORS OPEN - 5 SECONDS",
+      "JP": "オープンドア - 5秒",
+      "KR": "문이 열려있다 - 5초"
+    }
   },
   " HOLD HERE ": {
     "Translation": " HOLD HERE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里",
+      "TW": "留在這裡",
+      "US": "HOLD HERE",
+      "JP": "こっちに保管",
+      "KR": "여기서 유지"
+    }
   },
   " FALL BACK | FALL BACK ": {
     "Translation": " FALL BACK | FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "落后 落后 落后",
+      "TW": "落後 落後 落後",
+      "US": "FALL BACK | FALL BACK",
+      "JP": "",
+      "KR": "다시 떨어지면 다시 떨어지면"
+    }
   },
   " MASS TELEPORT IN 10 SECONDS ": {
     "Translation": " MASS TELEPORT IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "MASS TELEPORT IN 10 SECONDS",
+      "JP": "",
+      "KR": ""
+    }
   },
   " DOOR OPEN - 5 SECONDS ": {
     "Translation": " DOOR OPEN - 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门 - 5 秒",
+      "TW": "開門 - 5 秒",
+      "US": "DOOR OPEN - 5 SECONDS",
+      "JP": "ドアオープン(5秒)",
+      "KR": ""
+    }
   },
   " FALL BACK ": {
     "Translation": " FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " HOLD HERE! ": {
     "Translation": " HOLD HERE! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里!",
+      "TW": "留在這裡!",
+      "US": "HOLD HERE!",
+      "JP": "こっちに留まる!",
+      "KR": "여기에 머무르세요!"
+    }
   }
 }

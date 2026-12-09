@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "DIFFICULTY  NORMAL": {
     "Translation": "DIFFICULTY  NORMAL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正常差异",
+      "TW": "正常差異",
+      "US": "DIFFICULTY  NORMAL",
+      "JP": "異常正常",
+      "KR": "정상적인 차이점"
+    }
   },
   "THE NUKE HAS EXPLODED": {
     "Translation": "THE NUKE HAS EXPLODED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE NUKE HAS EXPLODED",
+      "JP": "ノックが爆発した。",
+      "KR": "노크가 망가졌다."
+    }
   },
   "OH NO! THE NUKE EXPLODED!": {
     "Translation": "OH NO! THE NUKE EXPLODED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,是的,是的,是的,是的,是的!",
+      "TW": "是的,是的,是的,是的,是的,是的!",
+      "US": "OH NO! THE NUKE EXPLODED!",
+      "JP": "やっぱり、ノックが吹き飛ばされた!",
+      "KR": "아니요,  ⁇ 은  ⁇ 을  ⁇ 다!"
+    }
   },
   "INFILTRATE AND DEFEND THE GUERILLA COMPOUND": {
     "Translation": "INFILTRATE AND DEFEND THE GUERILLA COMPOUND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "入侵和捍卫Guerilla组合",
+      "TW": "入侵和捍衛Guerilla組合",
+      "US": "INFILTRATE AND DEFEND THE GUERILLA COMPOUND",
+      "JP": "ギャラリーラ・コンポーネントの侵入と防衛",
+      "KR": "전쟁을 억제하고 방어하라"
+    }
   },
   "HOLD FOR 50 SECONDS": {
     "Translation": "HOLD FOR 50 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 50 秒！",
+      "TW": "守住 50 秒！",
+      "US": "HOLD FOR 50 SECONDS",
+      "JP": "50秒間持ちこたえろ！",
+      "KR": "50초 동안 버텨!"
+    }
   },
   "FALL BACK": {
     "Translation": "FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "5 SECONDS LEFT": {
     "Translation": "5 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "4 SECONDS LEFT": {
     "Translation": "4 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 4 秒！",
+      "TW": "還剩 4 秒！",
+      "US": "4 seconds left!",
+      "JP": "残り4秒！",
+      "KR": "4초 남았습니다!"
+    }
   },
   "3 SECONDS LEFT": {
     "Translation": "3 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 3 秒！",
+      "TW": "還剩 3 秒！",
+      "US": "3 seconds left!",
+      "JP": "残り3秒！",
+      "KR": "3초 남았습니다!"
+    }
   },
   "2 SECONDS LEFT": {
     "Translation": "2 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 2 秒！",
+      "TW": "還剩 2 秒！",
+      "US": "2 seconds left!",
+      "JP": "残り2秒！",
+      "KR": "2초 남았습니다!"
+    }
   },
   "1 SECONDS LEFT": {
     "Translation": "1 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 1 秒！",
+      "TW": "還剩 1 秒！",
+      "US": "1 seconds left!",
+      "JP": "残り1秒！",
+      "KR": "1초 남았습니다!"
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "TELEPORTING EVERYONE TO COMPOUND": {
     "Translation": "TELEPORTING EVERYONE TO COMPOUND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORTING EVERYONE TO COMPOUND",
+      "JP": "",
+      "KR": ""
+    }
   },
   "HOLD THIS AREA FOR 10 SECONDS": {
     "Translation": "HOLD THIS AREA FOR 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个空间10秒",
+      "TW": "保持這個空間10秒",
+      "US": "HOLD THIS AREA FOR 10 SECONDS",
+      "JP": "この領域を10秒間保つ。",
+      "KR": "이 공간을 10초 동안 유지하십시오."
+    }
   },
   "MOVE IT": {
     "Translation": "MOVE IT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快走！",
+      "TW": "快走！",
+      "US": "MOVE IT",
+      "JP": "急げ！",
+      "KR": "서둘러!"
+    }
   },
   "ITS A PREDATOR!": {
     "Translation": "ITS A PREDATOR!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一个骗子!",
+      "TW": "這是一個騙子!",
+      "US": "ITS A PREDATOR!",
+      "JP": "奴隷だよ!",
+      "KR": "이건 사기꾼이야!"
+    }
   },
   "KILL IT": {
     "Translation": "KILL IT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杀了它",
+      "TW": "殺了它",
+      "US": "KILL IT",
+      "JP": "殺す",
+      "KR": "이걸 죽여라"
+    }
   },
   "DODGE THE LASERS": {
     "Translation": "DODGE THE LASERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "DODGE 激光",
+      "TW": "DODGE 鐳射",
+      "US": "DODGE THE LASERS",
+      "JP": "ドッグ・ザ・レーザー",
+      "KR": "레이저를 던져라"
+    }
   },
   "ZOMBIES ARE RELEASED!": {
     "Translation": "ZOMBIES ARE RELEASED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被释放了!",
+      "TW": "殭屍被釋放了!",
+      "US": "ZOMBIES ARE RELEASED!",
+      "JP": "ゾンビが解放!",
+      "KR": "좀비가 풀려났다!"
+    }
   },
   "YOU TOOK TOO LONG!": {
     "Translation": "YOU TOOK TOO LONG!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你打了很长时间!",
+      "TW": "你打了很長時間!",
+      "US": "YOU TOOK TOO LONG!",
+      "JP": "長く触れる!",
+      "KR": "당신은 오랫동안 닿았습니다!"
+    }
   },
   "FIRST AID PICKED UP": {
     "Translation": "FIRST AID PICKED UP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一援助 提交",
+      "TW": "第一援助 提交",
+      "US": "FIRST AID PICKED UP",
+      "JP": "ファーストアシスタントアップ",
+      "KR": "첫 번째 도움을 받았습니다."
+    }
   },
   "DIFFICULTY --- NORMAL": {
     "Translation": "DIFFICULTY --- NORMAL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "差异 - 正常",
+      "TW": "差異 - 正常",
+      "US": "DIFFICULTY --- NORMAL",
+      "JP": "異常 - 正常",
+      "KR": "분류 - 정상"
+    }
   }
 }

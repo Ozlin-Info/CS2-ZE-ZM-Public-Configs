@@ -1,109 +1,262 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Please wait 20 seconds before the door opening": {
     "Translation": "Please wait 20 seconds before the door opening",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请在门开门前等待20秒",
+      "TW": "請在門開門前等待20秒",
+      "US": "Please wait 20 seconds before the door opening",
+      "JP": "ドアが開く前に20秒待ってください。",
+      "KR": "문을 열기 전에 20초를 기다리십시오."
+    }
   },
   "Welcome ! Map made by Valve and zombified by Obscuri": {
     "Translation": "Welcome ! Map made by Valve and zombified by Obscuri",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到! 由 Valve 创建的地图,由 Obscuri 编辑",
+      "TW": "歡迎來到! 由 Valve 建立的地圖,由 Obscuri 編輯",
+      "US": "Welcome ! Map made by Valve and zombified by Obscuri",
+      "JP": "こんにちは! Valve によって作成され、Obscuri によってゾンビ化された地図",
+      "KR": "오신 것을 환영합니다! Valve가 만든 지도와 Obscuri가 좀비화한 지도"
+    }
   },
   "Special thanks to centran and LeGrem": {
     "Translation": "Special thanks to centran and LeGrem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢中心和LeGrem",
+      "TW": "特別感謝中心和LeGrem",
+      "US": "Special thanks to centran and LeGrem",
+      "JP": "特別のおかげでセンターとレグレム",
+      "KR": "센터와 레그림에 대한 특별한 감사"
+    }
   },
   "RESIST 30 SECONDS BEHIND THE BOXES": {
     "Translation": "RESIST 30 SECONDS BEHIND THE BOXES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "盒子背后抵抗30秒",
+      "TW": "盒子背後抵抗30秒",
+      "US": "RESIST 30 SECONDS BEHIND THE BOXES",
+      "JP": "ボックスの後で30秒",
+      "KR": "상자 뒤에 30초의 저항"
+    }
   },
   "5 SECONDS": {
     "Translation": "5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   " ZOMBIE TP ADVANCING IN 15 SECONDS ": {
     "Translation": " ZOMBIE TP ADVANCING IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE TP ADVANCING IN 15 SECONDS",
+      "JP": "ゾンビは15秒で進む",
+      "KR": ""
+    }
   },
   "RESIST 20 SECONDS": {
     "Translation": "RESIST 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗20秒",
+      "TW": "抵抗20秒",
+      "US": "RESIST 20 SECONDS",
+      "JP": "20秒の抵抗",
+      "KR": "저항 20초"
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "10 seconds until the fence break": {
     "Translation": "10 seconds until the fence break",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒,直到洞穴破裂",
+      "TW": "10秒,直到洞穴破裂",
+      "US": "10 seconds until the fence break",
+      "JP": "10秒、穴が壊れるまで。",
+      "KR": "벽돌이 깨질 때까지 10초"
+    }
   },
   "20 SECONDS FOR TELEPORT": {
     "Translation": "20 SECONDS FOR TELEPORT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "20 SECONDS FOR TELEPORT",
+      "JP": "",
+      "KR": ""
+    }
   },
   "5 SECONDS FOR TELEPORT": {
     "Translation": "5 SECONDS FOR TELEPORT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 SECONDS FOR TELEPORT",
+      "JP": "",
+      "KR": ""
+    }
   },
   "ZOMBIES WILL BE TELEPORTED IN 5 SECONDS": {
     "Translation": "ZOMBIES WILL BE TELEPORTED IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "DESTROY THE POWER GENERATORS": {
     "Translation": "DESTROY THE POWER GENERATORS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏电源发电机",
+      "TW": "破壞電源發電機",
+      "US": "DESTROY THE POWER GENERATORS",
+      "JP": "パワージェネレーターを破壊する",
+      "KR": "전력 발전기 파괴"
+    }
   },
   "1 REMAINING": {
     "Translation": "1 REMAINING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1 留下",
+      "TW": "1 留下",
+      "US": "1 REMAINING",
+      "JP": "1 続く",
+      "KR": "1 남아있는"
+    }
   },
   " WELL DONE": {
     "Translation": " WELL DONE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "被授予",
+      "TW": "被授予",
+      "US": "WELL DONE",
+      "JP": "ダンダ",
+      "KR": "주어진 것"
+    }
   },
   "Escape through the tunnel!!": {
     "Translation": "Escape through the tunnel!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走过隧道吧!!!",
+      "TW": "走過隧道吧!!!",
+      "US": "Escape through the tunnel!!",
+      "JP": "トンネルを通して逃げる!!",
+      "KR": "터널을 통해 도망 가라!!"
+    }
   },
   "Warning! Overloading of reactor.": {
     "Translation": "Warning! Overloading of reactor.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!反射器的过充。",
+      "TW": "警告!反射器的過充。",
+      "US": "Warning! Overloading of reactor.",
+      "JP": "警告!反応器の充電",
+      "KR": "경고 : 반응기 충전"
+    }
   },
   "Explosion of the nuclear plant imminent !": {
     "Translation": "Explosion of the nuclear plant imminent !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核电站爆炸即将到来!",
+      "TW": "核電站爆炸即將到來!",
+      "US": "Explosion of the nuclear plant imminent !",
+      "JP": "原子力発電所の爆発が即座!",
+      "KR": "원자력 발전소 폭발이 다가오고 있습니다!"
+    }
   },
   "DEFEND THESE CRATES, FINAL HOLD": {
     "Translation": "DEFEND THESE CRATES, FINAL HOLD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守这些队伍,最终保持",
+      "TW": "防守這些隊伍,最終保持",
+      "US": "DEFEND THESE CRATES, FINAL HOLD",
+      "JP": "最後にこれを守り、最後に守る。",
+      "KR": "그 잔치들을 지키고, 마지막으로"
+    }
   },
   "Contact me at obscuri@obsmail.tk": {
     "Translation": "Contact me at obscuri@obsmail.tk",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "联系我:obscuri@obsmail.tk",
+      "TW": "聯絡我:obscuri@obsmail.tk",
+      "US": "Contact me at obscuri@obsmail.tk",
+      "JP": "連絡先:obscuri@obsmail.tk",
+      "KR": "저에게 연락하시기 바랍니다 obscuri@obsmail.tk"
+    }
   }
 }

@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by qwq": {
     "Translation": "Map by qwq",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：qwq",
+      "TW": "地圖作者：qwq",
+      "US": "Map by qwq",
+      "JP": "マップ制作：qwq",
+      "KR": "맵 제작: qwq"
+    }
   },
   "ban fys using this map": {
     "Translation": "ban fys using this map",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "禁止使用此地图",
+      "TW": "禁止使用此地圖",
+      "US": "ban fys using this map",
+      "JP": "ban fys この地図を使用して",
+      "KR": "이 지도를 사용하여 금지"
+    }
   },
   "ban uploading to fys ": {
     "Translation": "ban uploading to fys ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "禁止上传到物理",
+      "TW": "禁止上傳到物理",
+      "US": "ban uploading to fys",
+      "JP": "フィックスへのアップロード禁止",
+      "KR": "FIS에 업로드하는 금지"
+    }
   },
   "This is an interesting map": {
     "Translation": "This is an interesting map",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一个有趣的地图",
+      "TW": "這是一個有趣的地圖",
+      "US": "This is an interesting map",
+      "JP": "興味深い地図です。",
+      "KR": "이것은 흥미로운 지도"
+    }
   },
   "have fun!": {
     "Translation": "have fun!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有趣吧!",
+      "TW": "有趣吧!",
+      "US": "have fun!",
+      "JP": "楽しんで!",
+      "KR": "재미있게 하세요!"
+    }
   },
   "GOGOGO!": {
     "Translation": "GOGOGO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谷歌!",
+      "TW": "谷歌!",
+      "US": "GOGOGO!",
+      "JP": "ゴゴゴ!",
+      "KR": "그리고 고고고!"
+    }
   }
 }

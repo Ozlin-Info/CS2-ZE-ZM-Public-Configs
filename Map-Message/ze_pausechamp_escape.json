@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "This place has been overrun by zombies!": {
     "Translation": "This place has been overrun by zombies!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方被僵尸打破了!",
+      "TW": "這個地方被殭屍打破了!",
+      "US": "This place has been overrun by zombies!",
+      "JP": "この場所はゾンビに襲われた!",
+      "KR": "이 곳은 좀비들에 의해 덮여있다!"
+    }
   },
   "Head over to the extraction point in 4 minutes before the bombers erase this place!": {
     "Translation": "Head over to the extraction point in 4 minutes before the bombers erase this place!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在爆炸机在消灭这个地方之前,4分钟内到达挖掘点!",
+      "TW": "在爆炸機在消滅這個地方之前,4分鐘內到達挖掘點!",
+      "US": "Head over to the extraction point in 4 minutes before the bombers erase this place!",
+      "JP": "爆撃機がこの場所を破壊する前に4分で抽出点に到着!",
+      "KR": "폭탄 테러리스트들이 이 장소를 파괴하기 전에 4분 안에 추출 지점으로 이동하십시오!"
+    }
   },
   "Break all the PauseChamp walls to proceed to the extraction point!": {
     "Translation": "Break all the PauseChamp walls to proceed to the extraction point!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破所有 PauseChamp 墙壁,继续到提取点!",
+      "TW": "打破所有 PauseChamp 牆壁,繼續到提取點!",
+      "US": "Break all the PauseChamp walls to proceed to the extraction point!",
+      "JP": "すべての PauseChamp ウォールを壊して抽出点に進む!",
+      "KR": "모든 PauseChamp 벽을 깨고 추출 지점으로 이동하십시오!"
+    }
   },
   "Good luck!": {
     "Translation": "Good luck!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运！",
+      "TW": "祝你好運！",
+      "US": "Good luck!",
+      "JP": "幸運を祈る！",
+      "KR": "행운을 빕니다!"
+    }
   },
   ":PauseChamp: . . .": {
     "Translation": ":PauseChamp: . . .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇:PauseChamp",
+      "TW": "此分類上一篇:PauseChamp",
+      "US": ":PauseChamp: . . .",
+      "JP": "パースチャンプ・・・。",
+      "KR": ""
+    }
   },
   "And special thanks to everyone that helped me and sorry for not including some of you with in game texts because me forgor PepeHands": {
     "Translation": "And special thanks to everyone that helped me and sorry for not including some of you with in game texts because me forgor PepeHands",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢所有帮助我的人,对不起,因为我没有把一些人加入游戏文本。",
+      "TW": "特別感謝所有幫助我的人,對不起,因為我沒有把一些人加入遊戲文字。",
+      "US": "And special thanks to everyone that helped me and sorry for not including some of you with in game texts because me forgor PepeHands",
+      "JP": "そして、私を助けてくれたすべての人に特別に感謝し、ゲームテキストにあなたの一部を含まないことに申し訳ありません。",
+      "KR": "그리고 특별히 나를 도와주신 모든 분들께 감사드리며, 게임 텍스트에 여러분 중 일부를 포함하지 못해 죄송합니다."
+    }
   },
   "Extra special thanks to Vauff and Ice for helping me out": {
     "Translation": "Extra special thanks to Vauff and Ice for helping me out",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Vauff和Ice帮助我出去",
+      "TW": "特別感謝Vauff和Ice幫助我出去",
+      "US": "Extra special thanks to Vauff and Ice for helping me out",
+      "JP": "特別に、私を助けてくれたVauffとアイスに感謝します。",
+      "KR": "나를 도와주신 Vauff & Ice에 대한 특별한 감사"
+    }
   },
   "with wall breaking and zm tp stuffs respectively": {
     "Translation": "with wall breaking and zm tp stuffs respectively",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "相应的墙壁破裂和m tp物品",
+      "TW": "相應的牆壁破裂和m tp物品",
+      "US": "with wall breaking and zm tp stuffs respectively",
+      "JP": "壁破りとm tp 物件を相応に",
+      "KR": "벽 붕괴와 M tp 물건에 따라"
+    }
   },
   "WARNING! PINK LANDMINES WILL INSTA KILL YOU! YOU HAVE BEEN WARNED!": {
     "Translation": "WARNING! PINK LANDMINES WILL INSTA KILL YOU! YOU HAVE BEEN WARNED!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!粉红色土壤将开始杀死你!你已经被警告了!",
+      "TW": "警告!粉紅色土壤將開始殺死你!你已經被警告了!",
+      "US": "WARNING! PINK LANDMINES WILL INSTA KILL YOU! YOU HAVE BEEN WARNED!",
+      "JP": "ピンク・ランドミンがあなたを殺す!あなたは警告されました!",
+      "KR": "핑크 랜드민이 당신을 죽일 것입니다!당신은 경고되었습니다!"
+    }
   },
   "60 seconds before nuke!": {
     "Translation": "60 seconds before nuke!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60 秒前的 NUKE!",
+      "TW": "60 秒前的 NUKE!",
+      "US": "60 seconds before nuke!",
+      "JP": "ノックの60秒前!",
+      "KR": "60초가 지나면 니코!"
+    }
   },
   "30 seconds before nuke!": {
     "Translation": "30 seconds before nuke!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒前的诺基亚!",
+      "TW": "30秒前的諾基亞!",
+      "US": "30 seconds before nuke!",
+      "JP": "30秒前 ノック!",
+      "KR": "30초 전에 니코!"
+    }
   },
   "10 SECONDS!": {
     "Translation": "10 SECONDS!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒!",
+      "TW": "10秒!",
+      "US": "10s!",
+      "JP": "10秒!",
+      "KR": "10초!"
+    }
   },
   "5 SECONDS!": {
     "Translation": "5 SECONDS!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒!",
+      "TW": "5秒!",
+      "US": "5s!",
+      "JP": "5秒!",
+      "KR": "5초!"
+    }
   },
   "WARNING! PINK LANDMINES WILL INSTA KILL YOU! YOU HAVE BEEN WARNED": {
     "Translation": "WARNING! PINK LANDMINES WILL INSTA KILL YOU! YOU HAVE BEEN WARNED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告:红色大陆将开始杀死你!你已经被警告了",
+      "TW": "警告:紅色大陸將開始殺死你!你已經被警告了",
+      "US": "WARNING! PINK LANDMINES WILL INSTA KILL YOU! YOU HAVE BEEN WARNED",
+      "JP": "ピンク・ランドミンがあなたを殺す! あなたは警告されました!",
+      "KR": "핑크 랜드민이 당신을 죽일 것입니다!당신은 경고되었습니다!"
+    }
   },
   "The PauseChamp wall will break in 20 seconds! Defend and keep PauseChamping!": {
     "Translation": "The PauseChamp wall will break in 20 seconds! Defend and keep PauseChamping!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PauseChamp 墙将在 20 秒内破裂! 防守并保持 PauseChamping!",
+      "TW": "PauseChamp 牆將在 20 秒內破裂! 防守並保持 PauseChamping!",
+      "US": "The PauseChamp wall will break in 20 seconds! Defend and keep PauseChamping!",
+      "JP": "PauseChampの壁は20秒で壊れます! 防衛し、PauseChampingを維持します!",
+      "KR": "PauseChamp 벽이 20초 안에 붕괴될 것입니다!방어하고 PauseChamping을 유지하십시오!"
+    }
   }
 }

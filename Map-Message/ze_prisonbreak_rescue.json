@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Move upstairs to avoid the flames!": {
     "Translation": "Move upstairs to avoid the flames!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移动楼梯,避免火焰!",
+      "TW": "移動樓梯,避免火焰!",
+      "US": "Move upstairs to avoid the flames!",
+      "JP": "火災を避けるために上に移動する!",
+      "KR": "화재를 피하기 위해 위로 올라가라!"
+    }
   },
   "Activate the emergency power controller!": {
     "Translation": "Activate the emergency power controller!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "启动紧急电源控制器!",
+      "TW": "啟動緊急電源控制器!",
+      "US": "Activate the emergency power controller!",
+      "JP": "緊急エネルギーコントローラを起動!",
+      "KR": "응급 전원 컨트롤러를 활성화하십시오!"
+    }
   },
   "Please hold on for 30 seconds!": {
     "Translation": "Please hold on for 30 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请保持30秒!",
+      "TW": "請保持30秒!",
+      "US": "Please hold on for 30 seconds!",
+      "JP": "30秒間続けてください!",
+      "KR": "30초 동안 계속 주시기 바랍니다!"
+    }
   },
   "Please hold on for 20 seconds!": {
     "Translation": "Please hold on for 20 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请保持20秒!",
+      "TW": "請保持20秒!",
+      "US": "Please hold on for 20 seconds!",
+      "JP": "20秒間続けてください!",
+      "KR": "20초 동안 계속 멈춰 주세요!"
+    }
   },
   "Please hold on for 10 seconds!": {
     "Translation": "Please hold on for 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请坚持10秒!",
+      "TW": "請堅持10秒!",
+      "US": "Please hold on for 10 seconds!",
+      "JP": "10秒間続けてください!",
+      "KR": "10초 동안 계속 멈춰 주세요!"
+    }
   },
   "The elevator is working again!": {
     "Translation": "The elevator is working again!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯再次工作!",
+      "TW": "電梯再次工作!",
+      "US": "The elevator is working again!",
+      "JP": "エレベーターが再び動作!",
+      "KR": "엘리베이터가 다시 작동합니다!"
+    }
   },
   "Warning!Zombie reinforcements have arrived!": {
     "Translation": "Warning!Zombie reinforcements have arrived!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!僵尸强化已经到达了!",
+      "TW": "警告!殭屍強化已經到達了!",
+      "US": "Warning!Zombie reinforcements have arrived!",
+      "JP": "警告!ゾンビの強化が到着しました!",
+      "KR": ""
+    }
   },
   "Activate the firewall controller!": {
     "Translation": "Activate the firewall controller!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "启动防火墙控制器!",
+      "TW": "啟動防火牆控制器!",
+      "US": "Activate the firewall controller!",
+      "JP": "ファイアウォールコントローラを起動!",
+      "KR": "Firewall 컨트롤러를 활성화하십시오!"
+    }
   },
   "Wait until the firewall is open!": {
     "Translation": "Wait until the firewall is open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等到火墙打开!",
+      "TW": "等到火牆開啟!",
+      "US": "Wait until the firewall is open!",
+      "JP": "ファイアウォールが開くまで待つ!",
+      "KR": "화재 벽이 열릴 때까지 기다리십시오!"
+    }
   },
   "The firewall will open in 5 seconds...": {
     "Translation": "The firewall will open in 5 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火墙将在5秒内打开。",
+      "TW": "火牆將在5秒內開啟。",
+      "US": "The firewall will open in 5 seconds...",
+      "JP": "ファイアウォールは5秒で開きます。",
+      "KR": "화재 장벽은 5초 안에 열립니다."
+    }
   },
   "The firewall will open in 4 seconds...": {
     "Translation": "The firewall will open in 4 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火墙将在4秒内打开。",
+      "TW": "火牆將在4秒內開啟。",
+      "US": "The firewall will open in 4 seconds...",
+      "JP": "ファイアウォールは4秒で開きます。",
+      "KR": "화재벽은 4초 안에 열립니다."
+    }
   },
   "The firewall will open in 3 seconds...": {
     "Translation": "The firewall will open in 3 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火墙将在3秒内打开。",
+      "TW": "火牆將在3秒內開啟。",
+      "US": "The firewall will open in 3 seconds...",
+      "JP": "ファイアウォールは3秒で開きます。",
+      "KR": "화재 장벽은 3초 안에 열립니다."
+    }
   },
   "The firewall will open in 2 seconds...": {
     "Translation": "The firewall will open in 2 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火墙将在2秒内打开。",
+      "TW": "火牆將在2秒內開啟。",
+      "US": "The firewall will open in 2 seconds...",
+      "JP": "ファイアウォールは2秒で開きます。",
+      "KR": "화재 장벽은 2초 안에 열립니다."
+    }
   },
   "The firewall will open in 1 second...": {
     "Translation": "The firewall will open in 1 second...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The firewall will open in 1 second...",
+      "JP": "ファイアウォールは1秒で開きます。",
+      "KR": "화재 장벽은 1초 안에 열립니다."
+    }
   },
   "The gate to the next area has opened!": {
     "Translation": "The gate to the next area has opened!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接下来的门已经打开了!",
+      "TW": "接下來的門已經開啟了!",
+      "US": "The gate to the next area has opened!",
+      "JP": "次のエリアへのドアがオープン!",
+      "KR": "다음 지역의 문이 열려 있습니다!"
+    }
   },
   "Pass through the hall and move towards the elevator!": {
     "Translation": "Pass through the hall and move towards the elevator!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "穿过客厅,走向电梯!",
+      "TW": "穿過客廳,走向電梯!",
+      "US": "Pass through the hall and move towards the elevator!",
+      "JP": "ホールを通り過ぎてエレベーターに向かう!",
+      "KR": "홀을 통과하고 엘리베이터로 이동하십시오!"
+    }
   }
 }

@@ -1,269 +1,678 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "接收信号": {
     "Translation": "Signal received",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接收信号",
+      "TW": "接收訊號",
+      "US": "Signal received",
+      "JP": "信号を受け取る",
+      "KR": "신호 받기"
+    }
   },
   "信号连接已恢复": {
     "Translation": "Signal connection restored",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "信号连接已恢复",
+      "TW": "訊號連線已恢復",
+      "US": "Signal connection restored",
+      "JP": "信号接続が復元しました。",
+      "KR": "신호 연결이 회복되었습니다."
+    }
   },
   "指挥部：衔尾蛇小队，收到请回复": {
     "Translation": "Command: Ouroboros squad, signal received, please respond",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：衔尾蛇小队，收到请回复",
+      "TW": "指揮部：銜尾蛇小隊，收到請回復",
+      "US": "Command: Ouroboros squad, signal received, please respond",
+      "JP": "コマンド部:タイトル 蛇小隊、受信お願い回答",
+      "KR": "지휘부 : 꼬마 뱀 팀, 수신 부탁드립니다 응답"
+    }
   },
   "这里是代号-衔尾蛇，正在等待进一步指令": {
     "Translation": "This is codename Ouroboros, awaiting further instructions",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里是代号-衔尾蛇，正在等待进一步指令",
+      "TW": "這裡是代號-銜尾蛇，正在等待進一步指令",
+      "US": "This is codename Ouroboros, awaiting further instructions",
+      "JP": "ここはコード名 - タイトル ヘビ、さらなる指示を待っている",
+      "KR": "여기에 코드 - 타이틀 뱀, 더 많은 지시를 기다리고 있습니다."
+    }
   },
   "指挥部：收到，自上次你们在灯塔的信号断开后，你们究竟经历了什么...": {
     "Translation": "Command: Received. Since your signal was lost at the lighthouse, what exactly have you been through...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：收到，自上次你们在灯塔的信号断开后，你们究竟经历了什么...",
+      "TW": "指揮部：收到，自上次你們在燈塔的訊號斷開後，你們究竟經歷了什麼...",
+      "US": "Command: Received. Since your signal was lost at the lighthouse, what exactly have you been through...",
+      "JP": "指揮部: あなたがたが最後にライトタワーの信号を断った後、何を経験したかを、受け取った。",
+      "KR": "지휘부 : 받았는데, 마지막으로 램프 타워에서 신호를 끊은 후에 여러분이 실제로 무슨 경험을 했습니까?"
+    }
   },
   "我们在灯塔下发现了Asterac指挥官，是他给予了我们最后的帮助...": {
     "Translation": "We found Commander Asterac beneath the lighthouse. He gave us his final assistance...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们在灯塔下发现了Asterac指挥官，是他给予了我们最后的帮助...",
+      "TW": "我們在燈塔下發現了Asterac指揮官，是他給予了我們最後的幫助...",
+      "US": "We found Commander Asterac beneath the lighthouse. He gave us his final assistance...",
+      "JP": "私たちはライトタワーの下でアステラックの指揮官を見つけ、彼は私たちに最後の助けを与えた。",
+      "KR": "우리는 램프 타워 아래에서 아스테라크 지휘관을 발견, 그는 우리에게 마지막 도움을 주었다 ..."
+    }
   },
   "哽咽": {
     "Translation": "Choking up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哽咽",
+      "TW": "哽咽",
+      "US": "Choking up",
+      "JP": "ひきこもり",
+      "KR": ""
+    }
   },
   "但是代价是他的生命...": {
     "Translation": "But the cost was his life...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但是代价是他的生命...",
+      "TW": "但是代價是他的生命...",
+      "US": "But the cost was his life...",
+      "JP": "しかし、その代償は彼の人生です。",
+      "KR": "하지만 그 비용은 그의 삶이다."
+    }
   },
   "指挥部：向赴死者致敬...我们会通知他的队员，尽快给予他们处置...": {
     "Translation": "Command: Honor to the fallen... We will notify his team and arrange necessary measures as soon as possible...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：向赴死者致敬...我们会通知他的队员，尽快给予他们处置...",
+      "TW": "指揮部：向赴死者致敬...我們會通知他的隊員，儘快給予他們處置...",
+      "US": "Command: Honor to the fallen... We will notify his team and arrange necessary measures as soon as possible...",
+      "JP": "指揮部:死者への敬意...我々は彼のチームメンバーに通知し、できるだけ早く彼らに処理を与える...",
+      "KR": "사령부 : 죽은 사람들에게 칭찬을 드리겠습니다...우리는 그의 팀원들에게 그들에게 가능한 한 빨리 대처할 것을 알려 드리겠습니다..."
+    }
   },
   "沉默": {
     "Translation": "Silence",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "沉默",
+      "TW": "沉默",
+      "US": "Silence",
+      "JP": "沈黙",
+      "KR": "침묵"
+    }
   },
   "已继承落雪小队的遗志": {
     "Translation": "Carrying on the legacy of the Snowfall squad",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已继承落雪小队的遗志",
+      "TW": "已繼承落雪小隊的遺志",
+      "US": "Carrying on the legacy of the Snowfall squad",
+      "JP": "降雪チームの遺産を継承。",
+      "KR": "빙하가 떨어진 팀의 유산을 상속받았습니다."
+    }
   },
   "指挥部：经历了重重磨难，你们终于来到了本次行动的终点...": {
     "Translation": "Command: After enduring countless hardships, you have finally reached the end of this operation...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：经历了重重磨难，你们终于来到了本次行动的终点...",
+      "TW": "指揮部：經歷了重重磨難，你們終於來到了本次行動的終點...",
+      "US": "Command: After enduring countless hardships, you have finally reached the end of this operation...",
+      "JP": "コマンド部:重い苦しみを経験して、あなた方はようやくこの作戦の終点に到達しました。",
+      "KR": "지휘부 : 심각한 고통을 겪고, 여러분은 마침내 이 작전의 끝에 도달했습니다."
+    }
   },
   "指挥部：你们本次的最终任务...拯救你们的AURORA基地": {
     "Translation": "Command: Your ultimate mission for this operation... Save your AURORA base",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：你们本次的最终任务...拯救你们的AURORA基地",
+      "TW": "指揮部：你們本次的最終任務...拯救你們的AURORA基地",
+      "US": "Command: Your ultimate mission for this operation... Save your AURORA base",
+      "JP": "コマンド部:あなた方の最後の任務は...あなた方のAURORA基地を救うことです。",
+      "KR": "당신의 마지막 임무는 당신의 아우로라 기지를 구하는 것입니다."
+    }
   },
   "指挥部:在我们失去链接之后不久，我们就收到了来自AURORA基地的求救信号与异常波动...": {
     "Translation": "Command: Shortly after we lost the link, we received distress signals and abnormal fluctuations from the AURORA base...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部:在我们失去链接之后不久，我们就收到了来自AURORA基地的求救信号与异常波动...",
+      "TW": "指揮部:在我們失去連結之後不久，我們就收到了來自AURORA基地的求救訊號與異常波動...",
+      "US": "Command: Shortly after we lost the link, we received distress signals and abnormal fluctuations from the AURORA base...",
+      "JP": "コマンド部: リンクを失った直後に、AURORA基地からの救助信号と異常な波動が発生しました。",
+      "KR": "지휘부 : 우리가 링크를 잃은 직후, 우리는 AURORA 기지에서 구원 요청 신호와 비정상적인 변동을 받았습니다."
+    }
   },
   "指挥部:我们与AURORA的通讯几乎全部断开，猜测那里肯定遭遇了袭击。不过，AURORA基地的军事防守森严，几乎不可能从外界入侵...": {
     "Translation": "Command: Communications with AURORA are almost completely severed; we suspect it has faced an attack. However, AURORA's base defense is impenetrable from external invasion...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部:我们与AURORA的通讯几乎全部断开，猜测那里肯定遭遇了袭击。不过，AURORA基地的军事防守森严，几乎不可能从外界入侵...",
+      "TW": "指揮部:我們與AURORA的通訊幾乎全部斷開，猜測那裡肯定遭遇了襲擊。不過，AURORA基地的軍事防守森嚴，幾乎不可能從外界入侵...",
+      "US": "Command: Communications with AURORA are almost completely severed; we suspect it has faced an attack. However, AURORA's base defense is impenetrable from external invasion...",
+      "JP": "指揮部:我々とAURORAとのコミュニケーションはほぼ全て中断されており、そこで確実に攻撃が起こったと推測しているが、AURORA基地の軍事防衛は厳しく、外部から侵入することはほとんど不可能だ。",
+      "KR": "지휘부 : 우리는 AURORA와의 거의 모든 통신이 끊어졌고, 그곳에서 확실히 공격이 발생했다고 추측합니다.그러나 AURORA 기지의 군사 방어는 엄격하고, 외부에서 침입하는 것은 거의 불가능합니다."
+    }
   },
   "指挥部:我们推断可能是从基地内部的瓦解。衔尾蛇小队，我们会尽力给予你们帮助...": {
     "Translation": "Command: We infer internal collapse within the base. Ouroboros squad, we will do our best to assist you...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部:我们推断可能是从基地内部的瓦解。衔尾蛇小队，我们会尽力给予你们帮助...",
+      "TW": "指揮部:我們推斷可能是從基地內部的瓦解。銜尾蛇小隊，我們會盡力給予你們幫助...",
+      "US": "Command: We infer internal collapse within the base. Ouroboros squad, we will do our best to assist you...",
+      "JP": "コマンド部:我々は基地の内部から崩壊する可能性があると推測します。 タイトル 蛇小隊、我々はあなたに助けを提供するために最善を尽くします。",
+      "KR": "지휘부 : 우리는 기지 내부에서 붕괴 될 가능성이 있다고 추측합니다. 꼬리 뱀 족속, 우리는 당신을 도울 수있는 최선을 다할 것입니다."
+    }
   },
   "指挥部:直升机马上会降落在西部A1入口处，祝你们凯旋而归。机会乘今日，雌雄决此行。": {
     "Translation": "Command: The helicopter will soon land at the western A1 entrance. Wishing you a triumphant return. Seize the day and decide this journey.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部:直升机马上会降落在西部A1入口处，祝你们凯旋而归。机会乘今日，雌雄决此行。",
+      "TW": "指揮部:直升機馬上會降落在西部A1入口處，祝你們凱旋而歸。機會乘今日，雌雄決此行。",
+      "US": "Command: The helicopter will soon land at the western A1 entrance. Wishing you a triumphant return. Seize the day and decide this journey.",
+      "JP": "指揮部:ヘリコプターはすぐに西A1入り口に着陸し、あなたがたに回転を願う。",
+      "KR": "지휘부 : 헬리콥터는 곧 서쪽 A1 입구에 착륙하고 여러분의 회전을 축하합니다."
+    }
   },
   "难以置信": {
     "Translation": "Unbelievable",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难以置信",
+      "TW": "難以置信",
+      "US": "Unbelievable",
+      "JP": "信じられない",
+      "KR": "믿을 수 없는"
+    }
   },
   "AURORA基地竟然会沦陷": {
     "Translation": "That the AURORA base could fall",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AURORA基地竟然会沦陷",
+      "TW": "AURORA基地竟然會淪陷",
+      "US": "That the AURORA base could fall",
+      "JP": "AURORA基地が崩壊する。",
+      "KR": "AURORA 기지가 무너질 것입니다."
+    }
   },
   "希望他们安然无恙": {
     "Translation": "Hope they are safe and sound",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "希望他们安然无恙",
+      "TW": "希望他們安然無恙",
+      "US": "Hope they are safe and sound",
+      "JP": "きっと彼らは元気でいられる。",
+      "KR": "그들이 건강하게 되기를 바랍니다."
+    }
   },
   "我们将会终结这场闹剧": {
     "Translation": "We will put an end to this farce",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们将会终结这场闹剧",
+      "TW": "我們將會終結這場鬧劇",
+      "US": "We will put an end to this farce",
+      "JP": "僕たちはこの悲劇を終わらせる。",
+      "KR": "우리는 이 괴로움을 끝낼 것이다."
+    }
   },
   "呼叫指挥部，通往A1区域的路被障碍物封死，请求在该区域上空的支援": {
     "Translation": "Calling command, the route to the A1 area is blocked by obstacles, requesting aerial support for that area",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "呼叫指挥部，通往A1区域的路被障碍物封死，请求在该区域上空的支援",
+      "TW": "呼叫指揮部，通往A1區域的路被障礙物封死，請求在該區域上空的支援",
+      "US": "Calling command, the route to the A1 area is blocked by obstacles, requesting aerial support for that area",
+      "JP": "呼び出しコマンド部、A1エリアへの道は障害物によって封鎖され、そのエリアの上空に支援を求める。",
+      "KR": "A1 영역으로 가는 도로가 장애물에 의해 폐쇄되었고, 그 영역 위에 지원을 요청했습니다."
+    }
   },
   "指挥部：收到，已将指令下达至该区域的侦测机，不久就会有轰炸机帮你们开路": {
     "Translation": "Command: Acknowledged. Orders have been sent to the reconnaissance aircraft in the area. Bombers will clear the path soon.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：收到，已将指令下达至该区域的侦测机，不久就会有轰炸机帮你们开路",
+      "TW": "指揮部：收到，已將指令下達至該區域的偵測機，不久就會有轟炸機幫你們開路",
+      "US": "Command: Acknowledged. Orders have been sent to the reconnaissance aircraft in the area. Bombers will clear the path soon.",
+      "JP": "コマンド部門:受け取った、指示を下したこの地域への探検機、すぐに爆撃機があなたを助ける",
+      "KR": "지휘부 : 받았고, 지시를 이 지역에 전달한 탐사기, 곧 폭격기가 여러분을 도울 것입니다."
+    }
   },
   "指挥部：坚守阵地，他们很快就来": {
     "Translation": "Command: Hold your ground; they will arrive soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：坚守阵地，他们很快就来",
+      "TW": "指揮部：堅守陣地，他們很快就來",
+      "US": "Command: Hold your ground; they will arrive soon",
+      "JP": "指揮部:立場を維持し、彼らはすぐに来る。",
+      "KR": "지휘부 : 위치를 유지하고, 그들은 곧 올 것입니다."
+    }
   },
   "指挥部：批准执行区域轰炸，衔尾蛇小队，重整旗鼓，AURORA在等着你们": {
     "Translation": "Command: Approval granted for regional bombardment. Ouroboros squad, regroup; AURORA is waiting for you",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：批准执行区域轰炸，衔尾蛇小队，重整旗鼓，AURORA在等着你们",
+      "TW": "指揮部：批准執行區域轟炸，銜尾蛇小隊，重整旗鼓，AURORA在等著你們",
+      "US": "Command: Approval granted for regional bombardment. Ouroboros squad, regroup; AURORA is waiting for you",
+      "JP": "コマンド部門: 地域爆撃の実施を承認し、ヘビの小隊、旗鼓の再編、AURORAはあなたを待っている",
+      "KR": "지휘부 : 지역 폭격을 수행 할 수 있도록 승인, 꼬리 뱀의 작은 팀, 깃발 덤불 재구성, AURORA 당신을 기다리고있다"
+    }
   },
   "指挥部：循此苦旅，直抵群星": {
     "Translation": "Command: Through this arduous journey, reach for the stars",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：循此苦旅，直抵群星",
+      "TW": "指揮部：循此苦旅，直抵群星",
+      "US": "Command: Through this arduous journey, reach for the stars",
+      "JP": "コマンド部:この苦しい旅、直行星群へ",
+      "KR": "지휘부 : 이 길을 따라 고통스러운 여행, 별 그룹에 직접"
+    }
   },
   "紧急播报，3月16号上午，Aurora基地受到不明来源的信号攻击，该信号频率同时对电子设备与生物都将造成无法逆转的损害，受该频率影响的生物大多陷入不明来源的控制": {
     "Translation": "Emergency broadcast: On the morning of March 16, Aurora Base was subjected to an unidentified signal attack. This signal frequency causes irreversible damage to both electronic devices and living organisms. Most affected organisms fall under unknown control",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "紧急播报，3月16号上午，Aurora基地受到不明来源的信号攻击，该信号频率同时对电子设备与生物都将造成无法逆转的损害，受该频率影响的生物大多陷入不明来源的控制",
+      "TW": "緊急播報，3月16號上午，Aurora基地受到不明來源的訊號攻擊，該訊號頻率同時對電子裝置與生物都將造成無法逆轉的損害，受該頻率影響的生物大多陷入不明來源的控制",
+      "US": "Emergency broadcast: On the morning of March 16, Aurora Base was subjected to an unidentified signal attack. This signal frequency causes irreversible damage to both electronic devices and living organisms. Most affected organisms fall under unknown control",
+      "JP": "3月16日の朝、アウロラ基地は未知の情報源からの信号攻撃を受け、その信号周波数は電子機器と生物の両方に不可逆的な損害を引き起こし、その周波数に影響を受けた生物のほとんどが未知の情報源のコントロールに陥っている。",
+      "KR": "긴급 방송 3월 16일 아침, 아우로라 기지가 알려지지 않은 출처의 신호 공격을 받았는데, 신호 주파수는 동시에 전자 장비와 생물 모두에게 돌이킬 수 없는 손상을 초래할 것이며, 이 주파수에 영향을받는 생물들은 대부분 알려지지 않은 출처의 통제에 빠졌다."
+    }
   },
   "其行为大多表现为开始攻击附近的其他生物。如果你发现你身边的人或生物开始出现诸如以上的行为异常，请立刻上报该区域的安防部门，他们会给予有效的帮助…": {
     "Translation": "Their behavior often manifests in attacks on nearby organisms. If you notice such abnormal behavior in people or creatures around you, please report it immediately to the local security department; they will provide effective assistance…",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "其行为大多表现为开始攻击附近的其他生物。如果你发现你身边的人或生物开始出现诸如以上的行为异常，请立刻上报该区域的安防部门，他们会给予有效的帮助…",
+      "TW": "其行為大多表現為開始攻擊附近的其他生物。如果你發現你身邊的人或生物開始出現諸如以上的行為異常，請立刻上報該區域的安防部門，他們會給予有效的幫助…",
+      "US": "Their behavior often manifests in attacks on nearby organisms. If you notice such abnormal behavior in people or creatures around you, please report it immediately to the local security department; they will provide effective assistance…",
+      "JP": "彼らの行動は、ほとんどが近くの他の生き物を攻撃し始めるように表現されます. あなたがあなたの周りの人や生き物が上記のような異常な行動を起こし始めることを発見した場合、すぐにその地域のセキュリティ部門を報告し、彼らは効果的な助けを提供します。",
+      "KR": "그들의 행동은 대부분 근처의 다른 생물에 대한 공격을 시작하는 것으로 나타납니다.당신이 당신 주위의 사람이나 생물이 위의 행동이 비정상적으로 나타나기 시작한다면, 그들은 효과적인 도움을 줄 것입니다 그 지역의 보안 부서에 즉시 신고하십시오."
+    }
   },
   "无论发生什么，请始终坚信黎明终将到来...": {
     "Translation": "No matter what happens, always believe that dawn will come...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "无论发生什么，请始终坚信黎明终将到来...",
+      "TW": "無論發生什麼，請始終堅信黎明終將到來...",
+      "US": "No matter what happens, always believe that dawn will come...",
+      "JP": "何があっても、いつでも夜明けが来ることを確信して下さい。",
+      "KR": "무슨 일이 일어날지라도, 항상 새벽이 다가올 것이라고 확신하십시오."
+    }
   },
   "指挥部：基地设有极其严密的安保措施，你们必须兵分两路，同时解除外部设施与内部设施的安全系统，这样才能开启通往基地深处的大门。": {
     "Translation": "Command: The base has extremely tight security measures. You must split into two groups to simultaneously disable the external and internal security systems to open the gate leading to the core of the base.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：基地设有极其严密的安保措施，你们必须兵分两路，同时解除外部设施与内部设施的安全系统，这样才能开启通往基地深处的大门。",
+      "TW": "指揮部：基地設有極其嚴密的安保措施，你們必須兵分兩路，同時解除外部設施與內部設施的安全系統，這樣才能開啟通往基地深處的大門。",
+      "US": "Command: The base has extremely tight security measures. You must split into two groups to simultaneously disable the external and internal security systems to open the gate leading to the core of the base.",
+      "JP": "コマンド部:基地には非常に厳格なセキュリティ対策があり、軍隊は両道を分け、外部施設と内部施設のセキュリティシステムを解体し、基地の深さへの扉を開く必要があります。",
+      "KR": "지휘부: 기지에는 매우 엄격한 보안 조치가 있으며, 여러분은 외부 시설과 내부 시설의 보안 시스템을 해제하여 기지의 깊은 곳으로 가는 문을 열어야 합니다."
+    }
   },
   "指挥部：同时请务必小心你们必经之路上可能存在的危机。记住，不要让他们拖延你们的脚步。": {
     "Translation": "Command: Also, please be cautious of potential dangers along your route. Remember, do not let them delay your progress.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "指挥部：同时请务必小心你们必经之路上可能存在的危机。记住，不要让他们拖延你们的脚步。",
+      "TW": "指揮部：同時請務必小心你們必經之路上可能存在的危機。記住，不要讓他們拖延你們的腳步。",
+      "US": "Command: Also, please be cautious of potential dangers along your route. Remember, do not let them delay your progress.",
+      "JP": "指揮部:同時に、あなたがたが通り過ぎる危機に気をつけなさい。覚えておいて、彼らがあなたがたの歩みを遅らせないようにしてください。",
+      "KR": "지휘부 : 동시에 여러분이 통과할 길에 있는 위기에 대해 조심하십시오.그들이 여러분의 발걸음을 늦추게 하지 말라고 기억하십시오."
+    }
   },
   "这里的电梯应该可以通往地下基地": {
     "Translation": "The elevator here should lead to the underground base",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这里的电梯应该可以通往地下基地",
+      "TW": "這裡的電梯應該可以通往地下基地",
+      "US": "The elevator here should lead to the underground base",
+      "JP": "エレベーターは地下基地に導かれる。",
+      "KR": "이 엘리베이터는 지하 기지로 이동할 수 있어야 합니다."
+    }
   },
   "打碎那里的煤气罐，这能帮助我们炸碎玻璃。": {
     "Translation": "Smash that gas tank; it can help us shatter the glass.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打碎那里的煤气罐，这能帮助我们炸碎玻璃。",
+      "TW": "打碎那裡的煤氣罐，這能幫助我們炸碎玻璃。",
+      "US": "Smash that gas tank; it can help us shatter the glass.",
+      "JP": "そこにガス容器を壊して、ガラスを壊すのを助ける。",
+      "KR": "거기에 가스 탱크를 찢어, 그것은 우리 유리를 찢어 도울 수 있습니다."
+    }
   },
   "水井门将在5秒后开启，再过10秒后储藏室的大开启": {
     "Translation": "The well gate will open in 5 seconds; the storage room will open 10 seconds after that.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水井门将在5秒后开启，再过10秒后储藏室的大开启",
+      "TW": "水井門將在5秒後開啟，再過10秒後儲藏室的大開啟",
+      "US": "The well gate will open in 5 seconds; the storage room will open 10 seconds after that.",
+      "JP": "水井のドアは5秒後に開き、10秒後に倉庫が大開きます。",
+      "KR": "수족관 문은 5초 후에 열리며, 10초 후에 저장실의 대규모 개방이 열립니다."
+    }
   },
   "15秒后通向地下实验2区的大门开启": {
     "Translation": "The gate to Underground Lab Section 2 will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒后通向地下实验2区的大门开启",
+      "TW": "15秒後通向地下實驗2區的大門開啟",
+      "US": "The gate to Underground Lab Section 2 will open in 15 seconds.",
+      "JP": "15秒後、地下実験区2へのドアが開かれます。",
+      "KR": "15초 후 지하 실험 2구역으로 가는 문이 열립니다."
+    }
   },
   "运输梯将在25秒后启动": {
     "Translation": "The transport lift will start in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "运输梯将在25秒后启动",
+      "TW": "運輸梯將在25秒後啟動",
+      "US": "The transport lift will start in 25 seconds.",
+      "JP": "運送階段は25秒後にスタートします。",
+      "KR": "배송 계단은 25초 후에 시작됩니다."
+    }
   },
   "小心！他们要从后面的办公室涌出了！": {
     "Translation": "Careful! They're rushing out from the rear office!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小心！他们要从后面的办公室涌出了！",
+      "TW": "小心！他們要從後面的辦公室湧出了！",
+      "US": "Careful! They're rushing out from the rear office!",
+      "JP": "後ろのオフィスから出てくる!",
+      "KR": "그들은 뒤쪽 사무실에서 벗어나야합니다!"
+    }
   },
   "10秒后大门开启，注意撤退": {
     "Translation": "The main gate will open in 10 seconds; prepare to retreat.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后大门开启，注意撤退",
+      "TW": "10秒後大門開啟，注意撤退",
+      "US": "The main gate will open in 10 seconds; prepare to retreat.",
+      "JP": "10秒後、ドアが開いて、撤退に注意してください。",
+      "KR": "10초 후에 문이 열리면 퇴근에주의를 기울이십시오."
+    }
   },
   "一楼按钮已解锁": {
     "Translation": "The first-floor button has been unlocked.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一楼按钮已解锁",
+      "TW": "一樓按鈕已解鎖",
+      "US": "The first-floor button has been unlocked.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "快看！是生还...不，他已经没了气息，快捡起那把火焰喷射器，或许还能用...": {
     "Translation": "Look! Is that a survivor? No... he's gone. Quickly, grab that flamethrower; it might still work...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快看！是生还...不，他已经没了气息，快捡起那把火焰喷射器，或许还能用...",
+      "TW": "快看！是生還...不，他已經沒了氣息，快撿起那把火焰噴射器，或許還能用...",
+      "US": "Look! Is that a survivor? No... he's gone. Quickly, grab that flamethrower; it might still work...",
+      "JP": "もう息がなくなって、あの火の噴火器を取り上げて、おそらくまだ使えるのかもしれない。",
+      "KR": "그가 숨을 쉬지 않았고, 그 불꽃 스프레이터를 꺼내서, 어쩌면 아직도 사용할 수 있을지도 모른다."
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "value 1": {
     "Translation": "value 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "价值 1",
+      "TW": "價值 1",
+      "US": "value 1",
+      "JP": "価値 1",
+      "KR": "가치 1"
+    }
   },
   "value 0": {
     "Translation": "value 0",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "值 0",
+      "TW": "值 0",
+      "US": "value 0",
+      "JP": "価値 0",
+      "KR": "가치 0"
+    }
   },
   "切换单路成功": {
     "Translation": "Single-line switch successful",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "切换单路成功",
+      "TW": "切換單路成功",
+      "US": "Single-line switch successful",
+      "JP": "シングル交換が成功。",
+      "KR": "성공적인 교환 도로"
+    }
   },
   "传送点2": {
     "Translation": "Teleport Point 2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送点2",
+      "TW": "傳送點2",
+      "US": "Teleport Point 2",
+      "JP": "送信ポイント2",
+      "KR": "전송 포인트 2"
+    }
   },
   "传送点1": {
     "Translation": "Teleport Point 1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送点1",
+      "TW": "傳送點1",
+      "US": "Teleport Point 1",
+      "JP": "送信ポイント1",
+      "KR": "전송 포인트 1"
+    }
   },
   "大门将在15秒后开启": {
     "Translation": "The main gate will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在15秒后开启",
+      "TW": "大門將在15秒後開啟",
+      "US": "The main gate will open in 15 seconds.",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "문은 15초 후에 열립니다."
+    }
   },
   "门将在20秒后破碎": {
     "Translation": "The door will shatter in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在20秒后破碎",
+      "TW": "門將在20秒後破碎",
+      "US": "The door will shatter in 20 seconds.",
+      "JP": "ドアは20秒後に壊れます。",
+      "KR": "20초 후에 문이 찢어질 것이다."
+    }
   },
   "幸存者？不对，去捡起那把火箭发射器，或许对我们有用...": {
     "Translation": "A survivor? No, grab that rocket launcher; it might be useful for us...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "幸存者？不对，去捡起那把火箭发射器，或许对我们有用...",
+      "TW": "倖存者？不對，去撿起那把火箭發射器，或許對我們有用...",
+      "US": "A survivor? No, grab that rocket launcher; it might be useful for us...",
+      "JP": "ロケット発射機を手に入れたら役に立つのかもしれない。",
+      "KR": "그 로켓 발사기를 꺼내야, 아마도 우리에게 도움이 될 것입니다."
+    }
   },
   "下一个门将在10秒后开启": {
     "Translation": "The next door will open in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一个门将在10秒后开启",
+      "TW": "下一個門將在10秒後開啟",
+      "US": "The next door will open in 10 seconds.",
+      "JP": "次のドアは10秒後に開きます。",
+      "KR": "다음 문은 10초 후에 열립니다."
+    }
   },
   "一楼实验室门已开启": {
     "Translation": "The first-floor laboratory door has opened.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一楼实验室门已开启",
+      "TW": "一樓實驗室門已開啟",
+      "US": "The first-floor laboratory door has opened.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "注意脚下的激光，它们并不能阻止我们前进！": {
     "Translation": "Watch out the lasers, they can't stop us from going forward!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "注意脚下的激光，它们并不能阻止我们前进！",
+      "TW": "注意腳下的鐳射，它們並不能阻止我們前進！",
+      "US": "Watch out the lasers, they can't stop us from going forward!",
+      "JP": "足の下のレーザーに注意し、彼らは私たちを前進させることはできません!",
+      "KR": "발 아래의 레이저에주의를 기울이십시오, 그들은 우리를 앞으로 멈추지 않습니다!"
+    }
   }
 }

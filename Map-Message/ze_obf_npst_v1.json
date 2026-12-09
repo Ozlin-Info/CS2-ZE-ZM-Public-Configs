@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by Trazix": {
     "Translation": "Map by Trazix",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Trazix",
+      "TW": "地圖作者：Trazix",
+      "US": "Map by Trazix",
+      "JP": "マップ制作：Trazix",
+      "KR": "맵 제작: Trazix"
+    }
   },
   "CS2 by Nino": {
     "Translation": "CS2 by Nino",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：Nino",
+      "TW": "CS2 移植：Nino",
+      "US": "CS2 port by Nino",
+      "JP": "CS2移植：Nino",
+      "KR": "CS2 포팅: Nino"
+    }
   },
   "Welcome on Objective NPST": {
     "Translation": "Welcome on Objective NPST",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到 Objective NPST！",
+      "TW": "歡迎來到 Objective NPST！",
+      "US": "Welcome to Objective NPST!",
+      "JP": "Objective NPST へようこそ！",
+      "KR": "Objective NPST에 오신 것을 환영합니다!"
+    }
   },
   "Good Luck !": {
     "Translation": "Good Luck !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "祝你好运！",
+      "TW": "祝你好運！",
+      "US": "Good luck!",
+      "JP": "幸運を祈る！",
+      "KR": "행운을 빕니다!"
+    }
   },
   " THE DOOR HAS OPENED ": {
     "Translation": " THE DOOR HAS OPENED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门已打开",
+      "TW": "門已開啟",
+      "US": "THE DOOR HAS OPENED",
+      "JP": "ドアが開いた",
+      "KR": "문이 열렸다"
+    }
   },
   " The yellow door leading to the HUB will open soon ": {
     "Translation": " The yellow door leading to the HUB will open soon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黄色之门即将开放",
+      "TW": "黃色之門即將開放",
+      "US": "The yellow door leading to the HUB will open soon",
+      "JP": "HUBへの黄色いドアがすぐに開きます。",
+      "KR": "HUB로 가는 노란 문은 곧 열릴 것입니다."
+    }
   },
   " The yellow door Area 9 will open in 10 seconds ": {
     "Translation": " The yellow door Area 9 will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黄门9区将在10秒内打开",
+      "TW": "黃門9區將在10秒內開啟",
+      "US": "The yellow door Area 9 will open in 10 seconds",
+      "JP": "黄色いドアエリア9は10秒で開きます。",
+      "KR": "노란 문 9 구역은 10 초 안에 열립니다."
+    }
   },
   " Get out of here !!! ": {
     "Translation": " Get out of here !!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从这里出来!!!",
+      "TW": "從這裡出來!!!",
+      "US": "Get out of here !!!",
+      "JP": "ここから抜け出せよ!!!",
+      "KR": "여기서 벗어나라!!"
+    }
   },
   " The door is about to open.. ": {
     "Translation": " The door is about to open.. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门即将打开......",
+      "TW": "門即將開啟......",
+      "US": "The door is about to open..",
+      "JP": "ドアが開くようになった・・・。",
+      "KR": "문이 열려있을 것 같아요.."
+    }
   },
   " The door is opening get inside !": {
     "Translation": " The door is opening get inside !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是打开,进去吧!",
+      "TW": "門是開啟,進去吧!",
+      "US": "The door is opening get inside !",
+      "JP": "ドアが開いて入り込む!",
+      "KR": "문이 열려있어 내부로 들어가라!"
+    }
   },
   " The electricity should be cut off in a few seconds ": {
     "Translation": " The electricity should be cut off in a few seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电力在几秒钟内要切断。",
+      "TW": "電力在幾秒鐘內要切斷。",
+      "US": "The electricity should be cut off in a few seconds",
+      "JP": "電気は数秒で切断する。",
+      "KR": "몇 초 안에 전기를 끊어야 합니다."
+    }
   },
   " Electricity is OFF ": {
     "Translation": " Electricity is OFF ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电力关闭",
+      "TW": "電力關閉",
+      "US": "Electricity is OFF",
+      "JP": "電気は消えた。",
+      "KR": "전기가 꺼져있다"
+    }
   },
   "DON'T TOUCH THE LASERS": {
     "Translation": "DON'T TOUCH THE LASERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要触摸激光",
+      "TW": "不要觸控鐳射",
+      "US": "DON'T TOUCH THE LASERS",
+      "JP": "レーザーに触れないで",
+      "KR": "레이저를 터치하지 마십시오."
+    }
   },
   " The vent is going to explode... ": {
     "Translation": " The vent is going to explode... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "风将爆炸......",
+      "TW": "風將爆炸......",
+      "US": "The vent is going to explode...",
+      "JP": "風が爆発する・・・",
+      "KR": "바람이 폭발할 것이다."
+    }
   },
   " The door is going to open in 10 sec ": {
     "Translation": " The door is going to open in 10 sec ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在10秒内打开",
+      "TW": "門將在10秒內開啟",
+      "US": "The door is going to open in 10 sec",
+      "JP": "ドアは10秒で開きます。",
+      "KR": "문은 10초 안에 열릴 예정입니다."
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "The door opened": {
     "Translation": "The door opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门打开了",
+      "TW": "門開啟了",
+      "US": "The door opened",
+      "JP": "ドアが開いた",
+      "KR": "문이 열렸다"
+    }
   }
 }

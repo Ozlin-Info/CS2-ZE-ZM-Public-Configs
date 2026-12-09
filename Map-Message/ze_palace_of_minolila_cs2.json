@@ -1,229 +1,574 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " EASY MODE ": {
     "Translation": " EASY MODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "轻松的时尚",
+      "TW": "輕鬆的時尚",
+      "US": "EASY MODE",
+      "JP": "シンプルモード",
+      "KR": "쉬운 패션"
+    }
   },
   " ZE_PALACE_OF_MINOLILA ": {
     "Translation": " ZE_PALACE_OF_MINOLILA ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_PALACE_OF_MINOLILA",
+      "TW": "ZE_PALACE_OF_MINOLILA",
+      "US": "ZE_PALACE_OF_MINOLILA",
+      "JP": "ZE_PALACE_OF_MINOLILA",
+      "KR": "ZE_PALACE_OF_MINOLILA"
+    }
   },
   " The story after ze_ruin_of_black_stone ": {
     "Translation": " The story after ze_ruin_of_black_stone ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: ze_ruin_of_black_stone",
+      "TW": "此分類上一篇: ze_ruin_of_black_stone",
+      "US": "The story after ze_ruin_of_black_stone",
+      "JP": "ze_ruin_of_black_stone の後のストーリー",
+      "KR": "그 후의 이야기 ze_ruin_of_black_stone"
+    }
   },
   " Map by Misaka ": {
     "Translation": " Map by Misaka ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Misaka",
+      "TW": "地圖作者：Misaka",
+      "US": "Map by Misaka",
+      "JP": "マップ制作：Misaka",
+      "KR": "맵 제작: Misaka"
+    }
   },
   " Map based on ze_sky_fantasy ": {
     "Translation": " Map based on ze_sky_fantasy ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基于 ze_sky_fantasy 的地图",
+      "TW": "基於 ze_sky_fantasy 的地圖",
+      "US": "Map based on ze_sky_fantasy",
+      "JP": "ze_sky_fantasy に基づく地図",
+      "KR": "지도를 바탕으로 ze_sky_fantasy"
+    }
   },
   " Hold for 10 seconds ": {
     "Translation": " Hold for 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "Hold for 10 seconds",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   " A zombie has picked up ice magic ": {
     "Translation": " A zombie has picked up ice magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸抓住了冰魔法",
+      "TW": "一個殭屍抓住了冰魔法",
+      "US": "A zombie has picked up ice magic",
+      "JP": "ゾンビが氷の魔法を手に入れた。",
+      "KR": "좀비가 얼음 마법을 잡았다."
+    }
   },
   " A player has picked up earth magic ": {
     "Translation": " A player has picked up earth magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起地球魔法",
+      "TW": "玩家拿起地球魔法",
+      "US": "A player has picked up earth magic",
+      "JP": "プレイヤーが地球の魔法を取り上げた。",
+      "KR": "플레이어가 지구 마법을 잡았습니다."
+    }
   },
   " A player has picked up snow magic ": {
     "Translation": " A player has picked up snow magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拿起雪魔法",
+      "TW": "一名玩家拿起雪魔法",
+      "US": "A player has picked up snow magic",
+      "JP": "プレイヤーが雪の魔法を手に入れた。",
+      "KR": "플레이어가 스노우 마법을 잡았습니다."
+    }
   },
   " A player has picked up electro magic ": {
     "Translation": " A player has picked up electro magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起电磁魔法",
+      "TW": "玩家拿起電磁魔法",
+      "US": "A player has picked up electro magic",
+      "JP": "プレイヤーがエレクトロマジックを手に入れた",
+      "KR": "플레이어가 전기 마법을 획득했습니다."
+    }
   },
   " Door will open in 20 seconds ": {
     "Translation": " Door will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " A player has picked up wind magic ": {
     "Translation": " A player has picked up wind magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拿起风魔法",
+      "TW": "一名玩家拿起風魔法",
+      "US": "A player has picked up wind magic",
+      "JP": "プレイヤーが風の魔法を手に入れた。",
+      "KR": "플레이어가 바람 마법을 잡았습니다."
+    }
   },
   " Teleporter will enable in 15 seconds ": {
     "Translation": " Teleporter will enable in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电台将在15秒内启用",
+      "TW": "電臺將在15秒內啟用",
+      "US": "Teleporter will enable in 15 seconds",
+      "JP": "テレビは15秒で起動します。",
+      "KR": "텔레포터는 15초 안에 가능할 것입니다."
+    }
   },
   " Door will open in 25 seconds ": {
     "Translation": " Door will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " A player has picked up heal magic ": {
     "Translation": " A player has picked up heal magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家抓住了治愈的魔法",
+      "TW": "一名玩家抓住了治癒的魔法",
+      "US": "A player has picked up heal magic",
+      "JP": "プレイヤーが癒しの魔法を手に入れた。",
+      "KR": "플레이어가 치유 마법을 얻었습니다."
+    }
   },
   " Door will open in 5 seconds ": {
     "Translation": " Door will open in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " Door will Open in 15 seconds ": {
     "Translation": " Door will Open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "### It seems that there is the laboratory of that mayor ###": {
     "Translation": "### It seems that there is the laboratory of that mayor ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看上去是那个市长的实验室。",
+      "TW": "看上去是那個市長的實驗室。",
+      "US": "### It seems that there is the laboratory of that mayor ###",
+      "JP": "「あの市長の実験室があるように見える」",
+      "KR": "###이 시장의 실험실이 있는 것처럼 보인다 ##"
+    }
   },
   "### I think we'd better destroy this laboratory ###": {
     "Translation": "### I think we'd better destroy this laboratory ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我认为我们最好摧毁这个实验室。",
+      "TW": "“我認為我們最好摧毀這個實驗室。",
+      "US": "### I think we'd better destroy this laboratory ###",
+      "JP": "「この実験室を破壊する方が良いと思う」",
+      "KR": "## 나는이 실험실을 파괴하는 것이 더 좋을 것이라고 생각합니다 ##"
+    }
   },
   "### I will plant the bomb! Then we should leave there immediately! ###": {
     "Translation": "### I will plant the bomb! Then we should leave there immediately! ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我会把炸弹放在那里!然后我们应该立即离开那里! ###",
+      "TW": "我會把炸彈放在那裡!然後我們應該立即離開那裡! ###",
+      "US": "### I will plant the bomb! Then we should leave there immediately! ###",
+      "JP": "「爆弾を植えよう!その後、すぐにそこへ行かねばならない!」",
+      "KR": "### 나는 폭탄을 심을 것입니다!그러면 우리는 즉시 그곳을 떠나야합니다! ###"
+    }
   },
   " Wait for 30 seconds  ": {
     "Translation": " Wait for 30 seconds  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 30 秒！",
+      "TW": "等 30 秒！",
+      "US": "Wait for 30 seconds",
+      "JP": "30秒待て！",
+      "KR": "30초 기다려!"
+    }
   },
   " Defend for 35 seconds, I will open the door ": {
     "Translation": " Defend for 35 seconds, I will open the door ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守35秒,我会打开门",
+      "TW": "防守35秒,我會開啟門",
+      "US": "Defend for 35 seconds, I will open the door",
+      "JP": "35秒間防衛し、ドアを開ける。",
+      "KR": "35초 동안 방어하고, 나는 문을 열 것이다."
+    }
   },
   " Door will close in 10 seconds! Do not let zomebies out!!! ": {
     "Translation": " Door will close in 10 seconds! Do not let zomebies out!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内关门!不要让僵尸走出去!!!",
+      "TW": "10秒內關門!不要讓殭屍走出去!!!",
+      "US": "Door will close in 10 seconds! Do not let zomebies out!!!",
+      "JP": "10秒でドアが閉まります! ゾメビを出さないでください!!!",
+      "KR": "10초 안에 문을 닫을 수 있겠지요!!"
+    }
   },
   " EASY Mode Complete ": {
     "Translation": " EASY Mode Complete ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "方便模式完整",
+      "TW": "方便模式完整",
+      "US": "EASY Mode Complete",
+      "JP": "簡単なモード",
+      "KR": "쉬운 모드 완성"
+    }
   },
   " NORMAL MODE ": {
     "Translation": " NORMAL MODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "普通模式",
+      "TW": "普通模式",
+      "US": "Normal mode",
+      "JP": "ノーマルモード",
+      "KR": "일반 모드"
+    }
   },
   " Next door will open in 5 seconds ": {
     "Translation": " Next door will open in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接下来的门将在5秒内打开",
+      "TW": "接下來的門將在5秒內開啟",
+      "US": "Next door will open in 5 seconds",
+      "JP": "次のドアは5秒で開きます。",
+      "KR": "다음 문은 5초 안에 열립니다."
+    }
   },
   " Admin select LUNATIC MODE ": {
     "Translation": " Admin select LUNATIC MODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员选择 LUNATIC MODE",
+      "TW": "管理員選擇 LUNATIC MODE",
+      "US": "Admin select LUNATIC MODE",
+      "JP": "マネージャー:LUNATIC MODE",
+      "KR": "관리자 선택 LUNATIC MODE"
+    }
   },
   "管理员按下重启本回合按钮 5秒后重启": {
     "Translation": "Admin pressed restart round, restart in 5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员按下重启本回合按钮 5秒后重启",
+      "TW": "管理員按下重啟本回合按鈕 5秒後重啟",
+      "US": "Admin pressed restart round, restart in 5s",
+      "JP": "管理者は、このサイクルボタンを再起動してから5秒後に再起動します。",
+      "KR": "관리자는 이 라운드 버튼을 다시 시작하려면 5 초 후에 다시 시작합니다."
+    }
   },
   "管理员按下重启本回合按钮 4秒后重启": {
     "Translation": "Admin pressed restart round, restart in 4s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员按下重启本回合按钮 4秒后重启",
+      "TW": "管理員按下重啟本回合按鈕 4秒後重啟",
+      "US": "Admin pressed restart round, restart in 4s",
+      "JP": "管理者は、このサイクルボタンを再起動し、4秒後に再起動します。",
+      "KR": "관리자는 이 라운드 버튼을 다시 시작하려면 4 초 후에 다시 시작합니다."
+    }
   },
   "管理员按下重启本回合按钮 3秒后重启": {
     "Translation": "Admin pressed restart round, restart in 3s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员按下重启本回合按钮 3秒后重启",
+      "TW": "管理員按下重啟本回合按鈕 3秒後重啟",
+      "US": "Admin pressed restart round, restart in 3s",
+      "JP": "管理者は、このサイクルを再起動するボタンを3秒後に再起動します。",
+      "KR": "관리자는 3초 후에 이 라운드를 다시 시작하는 버튼을 누릅니다."
+    }
   },
   "管理员按下重启本回合按钮 2秒后重启": {
     "Translation": "Admin pressed restart round, restart in 2s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员按下重启本回合按钮 2秒后重启",
+      "TW": "管理員按下重啟本回合按鈕 2秒後重啟",
+      "US": "Admin pressed restart round, restart in 2s",
+      "JP": "管理者は、このサイクルを再起動するボタンを2秒後に再起動します。",
+      "KR": "관리자는 2초 후에 이 라운드를 다시 시작하는 버튼을 누릅니다."
+    }
   },
   "管理员按下重启本回合按钮 1秒后重启": {
     "Translation": "Admin pressed restart round, restart in 1s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "管理员按下重启本回合按钮 1秒后重启",
+      "TW": "管理員按下重啟本回合按鈕 1秒後重啟",
+      "US": "Admin pressed restart round, restart in 1s",
+      "JP": "管理者 1 秒後にこのサイクルを再起動するボタンを押します。",
+      "KR": "관리자는 1초 후에 이 라운드를 다시 시작하는 버튼을 누릅니다."
+    }
   },
   " LUNATIC MODE ": {
     "Translation": " LUNATIC MODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "月亮时尚",
+      "TW": "月亮時尚",
+      "US": "LUNATIC MODE",
+      "JP": "月のファッション",
+      "KR": "달의 패션"
+    }
   },
   " Hold for 15 seconds ": {
     "Translation": " Hold for 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Hold for 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   " A player has picked up gravity magic ": {
     "Translation": " A player has picked up gravity magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起重力魔法",
+      "TW": "玩家拿起重力魔法",
+      "US": "A player has picked up gravity magic",
+      "JP": "プレイヤーが重力の魔法を取り上げた。",
+      "KR": "한 플레이어가 중력 마법을 잡았습니다."
+    }
   },
   "### Welcome to the world of re_creation!!! ###": {
     "Translation": "### Welcome to the world of re_creation!!! ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "###欢迎来到重新创造的世界!!! ###",
+      "TW": "###歡迎來到重新創造的世界!!! ###",
+      "US": "### Welcome to the world of re_creation!!! ###",
+      "JP": "### 再創造の世界へようこそ!!! ###",
+      "KR": "### 재창조의 세계에 오신 것을 환영합니다!!! ###"
+    }
   },
   "### ...... ###": {
     "Translation": "### ...... ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "### ...... ###",
+      "TW": "### ...... ###",
+      "US": "### ...... ###",
+      "JP": "### ...... ###",
+      "KR": "### ...... ###"
+    }
   },
   "### It seems that I am in wrong set...... ###": {
     "Translation": "### It seems that I am in wrong set...... ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "###我似乎在错误的设置......##",
+      "TW": "###我似乎在錯誤的設定......##",
+      "US": "### It seems that I am in wrong set...... ###",
+      "JP": "間違ったセットにいるようだ・・・(笑)",
+      "KR": ""
+    }
   },
   "### I'm sorry and I will get out of there _ ###": {
     "Translation": "### I'm sorry and I will get out of there _ ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "##我很抱歉,我会从那里出来##############################################################",
+      "TW": "##我很抱歉,我會從那裡出來##############################################################",
+      "US": "### I'm sorry and I will get out of there _ ###",
+      "JP": "「すみません、ここから出てくるよ」",
+      "KR": ""
+    }
   },
   " A player has picked up Frostmourn ": {
     "Translation": " A player has picked up Frostmourn ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名球员拿到了Frostmourn。",
+      "TW": "一名球員拿到了Frostmourn。",
+      "US": "A player has picked up Frostmourn",
+      "JP": "プレイヤーがフロストモアンを引き取った。",
+      "KR": "플레이어가 Frostmourn을 획득했습니다."
+    }
   },
   " A zombie has picked up heal magic ": {
     "Translation": " A zombie has picked up heal magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸拿起治愈的魔法",
+      "TW": "一個殭屍拿起治癒的魔法",
+      "US": "A zombie has picked up heal magic",
+      "JP": "ゾンビは癒しの魔法を手に入れた。",
+      "KR": "좀비가 치유 마법을 얻었다."
+    }
   },
   " A zombie has picked up gravity magic ": {
     "Translation": " A zombie has picked up gravity magic ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸抓住了重力魔法",
+      "TW": "一個殭屍抓住了重力魔法",
+      "US": "A zombie has picked up gravity magic",
+      "JP": "ゾンビが重力の魔法を取り上げた。",
+      "KR": "좀비가 중력 마법을 획득했다."
+    }
   },
   " Elevator will move in 15 seconds ": {
     "Translation": " Elevator will move in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 15 秒后移动！",
+      "TW": "電梯將在 15 秒後移動！",
+      "US": "Elevator moves in 15 seconds!",
+      "JP": "15秒後にエレベーターが動く！",
+      "KR": "15초 후 엘리베이터가 움직입니다!"
+    }
   },
   "- EASY MODE -": {
     "Translation": "- EASY MODE -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "轻松的时尚 -",
+      "TW": "輕鬆的時尚 -",
+      "US": "- EASY MODE -",
+      "JP": "簡単なモード -",
+      "KR": "쉬운 패션 -"
+    }
   }
 }

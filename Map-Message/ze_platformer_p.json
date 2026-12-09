@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by Cuniczek": {
     "Translation": "Map made by Cuniczek",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Cuniczek",
+      "TW": "地圖作者：Cuniczek",
+      "US": "Map by Cuniczek",
+      "JP": "マップ制作：Cuniczek",
+      "KR": "맵 제작: Cuniczek"
+    }
   },
   "Thanks to Enviolinador & Darnias": {
     "Translation": "Thanks to Enviolinador & Darnias",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢Enviolinador和Darnias",
+      "TW": "感謝Enviolinador和Darnias",
+      "US": "Thanks to Enviolinador & Darnias",
+      "JP": "Enviolinador & Darnias おかげさまで",
+      "KR": "Enviolinador & Darnias에 대한 감사"
+    }
   },
   "Added extra shininess to the coins.": {
     "Translation": "Added extra shininess to the coins.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加上硬币的额外亮度。",
+      "TW": "加上硬幣的額外亮度。",
+      "US": "Added extra shininess to the coins.",
+      "JP": "コインに追加の輝きを加える。",
+      "KR": "동전에 추가 빛을 추가합니다."
+    }
   }
 }

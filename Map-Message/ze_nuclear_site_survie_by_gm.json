@@ -1,179 +1,444 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map created By GroSSoMineTTo  ": {
     "Translation": " Map created By GroSSoMineTTo  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：GroSSoMineTTo",
+      "TW": "地圖作者：GroSSoMineTTo",
+      "US": "Map by GroSSoMineTTo",
+      "JP": "マップ制作：GroSSoMineTTo",
+      "KR": "맵 제작: GroSSoMineTTo"
+    }
   },
   " Special thanks to BloodyKiller,Icecream & Moltard ": {
     "Translation": " Special thanks to BloodyKiller,Icecream & Moltard ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 BloodyKiller,Icecream & Moltard",
+      "TW": "特別感謝 BloodyKiller,Icecream & Moltard",
+      "US": "Special thanks to BloodyKiller,Icecream & Moltard",
+      "JP": "BloodyKiller、Icecream & Moltard に特別のおかげです。",
+      "KR": "BloodyKiller,Icecream & Moltard에 대한 특별한 감사"
+    }
   },
   " Thanks to ZombieUnlimited community  ": {
     "Translation": " Thanks to ZombieUnlimited community  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢ZombieUnlimited社区",
+      "TW": "感謝ZombieUnlimited社群",
+      "US": "Thanks to ZombieUnlimited community",
+      "JP": "ZombieUnlimitedコミュニティのおかげで",
+      "KR": "ZombieUnlimited 커뮤니티 덕분에"
+    }
   },
   " Music: Inception (2010) Mombasa Suite (Soundtrack OST)   ": {
     "Translation": " Music: Inception (2010) Mombasa Suite (Soundtrack OST)   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:开始(2010年) Mombasa Suite (Soundtrack OST)",
+      "TW": "音樂:開始(2010年) Mombasa Suite (Soundtrack OST)",
+      "US": "Music: Inception (2010) Mombasa Suite (Soundtrack OST)",
+      "JP": "ミュージック:インセッション (2010) Mombasa Suite (Soundtrack OST)",
+      "KR": "음악 : 시작 (2010) Mombasa Suite (Soundtrack OST)"
+    }
   },
   " HOLD FOR 30S ON THE TRUCK ": {
     "Translation": " HOLD FOR 30S ON THE TRUCK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30S在印刷上",
+      "TW": "30S在印刷上",
+      "US": "HOLD FOR 30S ON THE TRUCK",
+      "JP": "トランクで30年ぶり",
+      "KR": "트랙에 30S를  ⁇ 니다."
+    }
   },
   " !!! WARNING !!! 5S LEFT ": {
     "Translation": " !!! WARNING !!! 5S LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!!! 5S 左",
+      "TW": "警告!!! 5S 左",
+      "US": "!!! WARNING !!! 5S LEFT",
+      "JP": "",
+      "KR": "왼쪽으로 가는 것!! 5S 왼쪽으로 가는 것!!"
+    }
   },
   " RUN ": {
     "Translation": " RUN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   " THE SECURITY DOOR WILL OPEN IN 20S ": {
     "Translation": " THE SECURITY DOOR WILL OPEN IN 20S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全之门将在20S开放",
+      "TW": "安全之門將在20S開放",
+      "US": "THE SECURITY DOOR WILL OPEN IN 20S",
+      "JP": "セキュリティドアは20年以内にオープン",
+      "KR": "안전문은 20세기에 열릴 예정입니다."
+    }
   },
   " !!! WARNING !!! SECURITY DOOR WILL CLOSE IN 5S ": {
     "Translation": " !!! WARNING !!! SECURITY DOOR WILL CLOSE IN 5S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!!!安全门将在5S关闭",
+      "TW": "警告!!!安全門將在5S關閉",
+      "US": "!!! WARNING !!! SECURITY DOOR WILL CLOSE IN 5S",
+      "JP": "セキュリティドアは5Sで閉鎖される!!!",
+      "KR": "[중고] 5S 안에 안전 문이 닫혀있을 것입니다!"
+    }
   },
   " THE PRINCIPAL DOOR IS OPENING RIGHT NOW ": {
     "Translation": " THE PRINCIPAL DOOR IS OPENING RIGHT NOW ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首门现在正开放",
+      "TW": "首門現在正開放",
+      "US": "THE PRINCIPAL DOOR IS OPENING RIGHT NOW",
+      "JP": "主なドアが今すぐ開いている。",
+      "KR": "문이 바로 지금 열리고 있다."
+    }
   },
   " ESCAPE ON THE ROOF, GOODLUCK HUMANS ": {
     "Translation": " ESCAPE ON THE ROOF, GOODLUCK HUMANS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天花板上逃跑,善良的人",
+      "TW": "天花板上逃跑,善良的人",
+      "US": "ESCAPE ON THE ROOF, GOODLUCK HUMANS",
+      "JP": "屋根に逃げて、幸せな人々。",
+      "KR": "천장 위에서 도망, 행복한 사람들"
+    }
   },
   "  USE THE FORK TO FORCE THE SECURITY DOOR ": {
     "Translation": "  USE THE FORK TO FORCE THE SECURITY DOOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "用武力强制安全门",
+      "TW": "用武力強制安全門",
+      "US": "USE THE FORK TO FORCE THE SECURITY DOOR",
+      "JP": "セキュリティドアを強制するために力を使う",
+      "KR": "보안 문을 강요하기 위해 힘을 사용하십시오."
+    }
   },
   " Music: The Dark Knight Rises   ": {
     "Translation": " Music: The Dark Knight Rises   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "歌曲:《黑暗骑士升起》",
+      "TW": "歌曲:《黑暗騎士升起》",
+      "US": "Music: The Dark Knight Rises",
+      "JP": "曲名:The Dark Knight Rises",
+      "KR": "음악 : 어두운 기사가 일어난다"
+    }
   },
   " Music: Zack Hemsey    Mind Heist   ": {
     "Translation": " Music: Zack Hemsey    Mind Heist   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:Zack Hemsey Mind Heist",
+      "TW": "音樂:Zack Hemsey Mind Heist",
+      "US": "Music: Zack Hemsey    Mind Heist",
+      "JP": "ミュージカル:Zack Hemsey Mind Heist",
+      "KR": "음악 : Zack Hemsey Mind Heist"
+    }
   },
   " Music: OST Resident Evil_ Extinction  Charlie Clouser  Convoy (Remix)   ": {
     "Translation": " Music: OST Resident Evil_ Extinction  Charlie Clouser  Convoy (Remix)   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉OST Resident Evil_ Extinction Charlie Clouser Convoy(Remix)",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉OST Resident Evil_ Extinction Charlie Clouser Convoy(Remix)",
+      "US": "Music: OST Resident Evil_ Extinction  Charlie Clouser  Convoy (Remix)",
+      "JP": "OST Resident Evil_ Extinction チャーリー・クルーザー・コンボーイ(Remix)",
+      "KR": "음악: OST Resident Evil_ Extinction Charlie Clouser Convoy (Remix)"
+    }
   },
   " Music: Position Music  Dark Walk Album (Epic Action Dramatic Music)   EpicMusicVn)   ": {
     "Translation": " Music: Position Music  Dark Walk Album (Epic Action Dramatic Music)   EpicMusicVn)   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:位置音乐黑暗走路专辑(Epic Action Dramatic Music)",
+      "TW": "音樂:位置音樂黑暗走路專輯(Epic Action Dramatic Music)",
+      "US": "Music: Position Music  Dark Walk Album (Epic Action Dramatic Music)   EpicMusicVn)",
+      "JP": "音楽:ポジション音楽ダークウォーク・アルバム(エピック・アクション・ドラマティック・ミュージック)",
+      "KR": "음악: 위치 음악 어두운 산책 앨범 (Epic Action Dramatic Music) EpicMusicVn)"
+    }
   },
   " !!! SHOOT THE GLASS UPON THE WINDOW !!!  ": {
     "Translation": " !!! SHOOT THE GLASS UPON THE WINDOW !!!  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天花板上开眼镜!!!",
+      "TW": "天花板上開眼鏡!!!",
+      "US": "!!! SHOOT THE GLASS UPON THE WINDOW !!!",
+      "JP": "窓からガラスを投げ上げる!!!",
+      "KR": "창문 위에 유리를 쏘아라!!"
+    }
   },
   " THE SECURITY DOORS WILL BLOW UP IN 30S ": {
     "Translation": " THE SECURITY DOORS WILL BLOW UP IN 30S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全门将在30S下跌",
+      "TW": "安全門將在30S下跌",
+      "US": "THE SECURITY DOORS WILL BLOW UP IN 30S",
+      "JP": "セキュリティドアは30Sで下落する",
+      "KR": "보안 문은 30S에 올라갈 것입니다."
+    }
   },
   " PRINCIPAL DOOR AT SPAWN JUST BLOW UP ": {
     "Translation": " PRINCIPAL DOOR AT SPAWN JUST BLOW UP ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "PRINCIPAL DOOR AT SPAWN JUST BLOW UP",
+      "JP": "スパウンの主なドアは、ただ下がるだけ。",
+      "KR": "스파운의 주요 문은 단지 블루 위에 있습니다."
+    }
   },
   " !!! WARNING !!! 5S ": {
     "Translation": " !!! WARNING !!! 5S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!!! 5S",
+      "TW": "警告!!! 5S",
+      "US": "!!! WARNING !!! 5S",
+      "JP": "気付く!!! 5S",
+      "KR": ""
+    }
   },
   " THE WARHOUSE DOOR WILL OPEN IN 20 SECONDS ": {
     "Translation": " THE WARHOUSE DOOR WILL OPEN IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "房间门将在20秒内打开",
+      "TW": "房間門將在20秒內開啟",
+      "US": "THE WARHOUSE DOOR WILL OPEN IN 20 SECONDS",
+      "JP": "ドアは20秒で開きます。",
+      "KR": "20초 안에 문이 열리다."
+    }
   },
   " THE CONTAINER DOOR WILL OPEN IN 5 S, THE WALL UPON THE WARHOUSE DOOR WILL BREAK UP IN 5S ": {
     "Translation": " THE CONTAINER DOOR WILL OPEN IN 5 S, THE WALL UPON THE WARHOUSE DOOR WILL BREAK UP IN 5S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "容器门将在5S开放,壁在5S打开。",
+      "TW": "容器門將在5S開放,壁在5S開啟。",
+      "US": "THE CONTAINER DOOR WILL OPEN IN 5 S, THE WALL UPON THE WARHOUSE DOOR WILL BREAK UP IN 5S",
+      "JP": "コンテナドアは5Sで開く、壁は5Sで開く。",
+      "KR": "컨테이너 문은 5S에서 열리며 벽은 5S에서 붕괴됩니다."
+    }
   },
   " THE WINDOW AND WALL WILL BLOW UP IN 30S ": {
     "Translation": " THE WINDOW AND WALL WILL BLOW UP IN 30S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "窗户和墙壁将在30s下滑",
+      "TW": "窗戶和牆壁將在30s下滑",
+      "US": "THE WINDOW AND WALL WILL BLOW UP IN 30S",
+      "JP": "ウィンドウ&ウォールが30年代に上昇する",
+      "KR": "윈도우와 벽이 30세에 녹을 것이다."
+    }
   },
   " THE COMMAND ROOM DOOR WILL REOPEN IN 5S ": {
     "Translation": " THE COMMAND ROOM DOOR WILL REOPEN IN 5S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "命令室门将返回5S",
+      "TW": "命令室門將返回5S",
+      "US": "THE COMMAND ROOM DOOR WILL REOPEN IN 5S",
+      "JP": "コマンドルームドアが5Sで復元",
+      "KR": ""
+    }
   },
   " THE MINES WILL BLOW UP IN 30S ": {
     "Translation": " THE MINES WILL BLOW UP IN 30S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇:矿山将在30S下跌",
+      "TW": "上一篇:礦山將在30S下跌",
+      "US": "THE MINES WILL BLOW UP IN 30S",
+      "JP": "ミネラルは30Sで下落する。",
+      "KR": "미네랄은 30세에 내려갈 예정이다."
+    }
   },
   " !!! WARNING !!! THE NUCLEAR ROOM'S VENT HAS BEEN BROKEN ": {
     "Translation": " !!! WARNING !!! THE NUCLEAR ROOM'S VENT HAS BEEN BROKEN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告!!! 核房间的风将被打破",
+      "TW": "警告!!! 核房間的風將被打破",
+      "US": "!!! WARNING !!! THE NUCLEAR ROOM'S VENT HAS BEEN BROKEN",
+      "JP": "",
+      "KR": ""
+    }
   },
   " ZOMBIES HAVE TO WAIT 5S BEFORE THE NUCLEAR ROOM OPENS ": {
     "Translation": " ZOMBIES HAVE TO WAIT 5S BEFORE THE NUCLEAR ROOM OPENS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸必须等待5S之前的核房间开放",
+      "TW": "殭屍必須等待5S之前的核房間開放",
+      "US": "ZOMBIES HAVE TO WAIT 5S BEFORE THE NUCLEAR ROOM OPENS",
+      "JP": "ゾンビは、原子力発電所が開放される前に5Sを待つ必要がある。",
+      "KR": "좀비들은 핵실이 열리기 전에 5S를 기다려야합니다."
+    }
   },
   " THE CONTROL TOWER DOOR WILL OPEN IN 30S ": {
     "Translation": " THE CONTROL TOWER DOOR WILL OPEN IN 30S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "控制塔门将在30S开放",
+      "TW": "控制塔門將在30S開放",
+      "US": "THE CONTROL TOWER DOOR WILL OPEN IN 30S",
+      "JP": "コントロールタワーのドアは30Sで開きます。",
+      "KR": "컨트롤 타워 문은 30 세에 열릴 것입니다."
+    }
   },
   " RUN  ": {
     "Translation": " RUN  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   " THE DOOR TO ACCESS CONTROL TOWER WILL CLOSE IN 5S ": {
     "Translation": " THE DOOR TO ACCESS CONTROL TOWER WILL CLOSE IN 5S ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接入控制塔门将在5S关闭",
+      "TW": "接入控制塔門將在5S關閉",
+      "US": "THE DOOR TO ACCESS CONTROL TOWER WILL CLOSE IN 5S",
+      "JP": "",
+      "KR": "컨트롤 타워에 접근하는 문은 5S에서 닫힐 것입니다."
+    }
   },
   " CONTROL TOWER DOOR IN CORRIDOR WILL OPEN IN 5S, THE WINDOW UPON THE DOOR WILL AUTOMATICALLY BREAK ": {
     "Translation": " CONTROL TOWER DOOR IN CORRIDOR WILL OPEN IN 5S, THE WINDOW UPON THE DOOR WILL AUTOMATICALLY BREAK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通道的控制塔门将在5S中打开,门上窗口将自动破裂",
+      "TW": "通道的控制塔門將在5S中開啟,門上視窗將自動破裂",
+      "US": "CONTROL TOWER DOOR IN CORRIDOR WILL OPEN IN 5S, THE WINDOW UPON THE DOOR WILL AUTOMATICALLY BREAK",
+      "JP": "コントロール 廊下のタワードアは5Sで開く、ドアの窓は自動的に破壊されます。",
+      "KR": "탑 문 컨트롤은 5S에서 열리며 문 위의 창문은 자동으로 붕괴됩니다."
+    }
   },
   " Music: Zack Hemsey  -  Mind Heist   ": {
     "Translation": " Music: Zack Hemsey  -  Mind Heist   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:Zack Hemsey - Mind Heist",
+      "TW": "音樂:Zack Hemsey - Mind Heist",
+      "US": "Music: Zack Hemsey  -  Mind Heist",
+      "JP": "音楽:ザック・ヘムシー - Mind Heist",
+      "KR": "음악 : Zack Hemsey - Mind Heist"
+    }
   },
   " Music: OST Resident Evil_ Extinction  Charlie Clouser - Convoy (Remix)   ": {
     "Translation": " Music: OST Resident Evil_ Extinction  Charlie Clouser - Convoy (Remix)   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉OST Resident Evil_ Extinction Charlie Clouser - Convoy (Remix)",
+      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉OST Resident Evil_ Extinction Charlie Clouser - Convoy (Remix)",
+      "US": "Music: OST Resident Evil_ Extinction  Charlie Clouser - Convoy (Remix)",
+      "JP": "OST Resident Evil_ Extinction チャーリー・クラウザー - コンボーイ (Remix)",
+      "KR": "음악: OST Resident Evil_ Extinction Charlie Clouser - Convoy (Remix)"
+    }
   },
   " Music: Position Music - Dark Walk Album (Epic Action Dramatic Music)  - EpicMusicVn)   ": {
     "Translation": " Music: Position Music - Dark Walk Album (Epic Action Dramatic Music)  - EpicMusicVn)   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:位置音乐 - 黑暗走路专辑(Epic Action Dramatic Music) - EpicMusicVn)",
+      "TW": "音樂:位置音樂 - 黑暗走路專輯(Epic Action Dramatic Music) - EpicMusicVn)",
+      "US": "Music: Position Music - Dark Walk Album (Epic Action Dramatic Music)  - EpicMusicVn)",
+      "JP": "音楽:ポジション音楽 - ダークウォーク・アルバム (Epic Action Dramatic Music) - EpicMusicVn",
+      "KR": "음악: 위치 음악 - 다크 워크 앨범 (Epic Action Dramatic Music) - EpicMusicVn)"
+    }
   }
 }

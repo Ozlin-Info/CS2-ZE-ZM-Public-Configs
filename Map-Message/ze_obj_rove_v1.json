@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "总部：黑山基地的实验失败了，为了防止信息泄露引起不必要的恐慌，现在请各HECU部队前往黑山基地对实验进行“清理”，切记：所有活着的生物都不能放过。": {
     "Translation": "总部：黑山基地的实验失败了，为了防止信息泄露引起不必要的恐慌，现在请各HECU部队前往黑山基地对实验进行“清理”，切记：所有活着的生物都不能放过。",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部：黑山基地的实验失败了，为了防止信息泄露引起不必要的恐慌，现在请各HECU部队前往黑山基地对实验进行“清理”，切记：所有活着的生物都不能放过。",
+      "TW": "總部：黑山基地的實驗失敗了，為了防止資訊洩露引起不必要的恐慌，現在請各HECU部隊前往黑山基地對實驗進行“清理”，切記：所有活著的生物都不能放過。",
+      "US": "Headquarters: The experiment at the Black Mountain Base failed, in order to prevent information leakage from causing unnecessary panic, now ask the HECU forces to go to the Black Mountain Base for the experiment to \"clean\" it, remember: all living creatures cannot be left away.",
+      "JP": "本部:黒山基地の実験は失敗し、情報漏れが不必要なパニックを引き起こすのを防ぐために、今、HECU部隊は黒山基地に「掃除」を行い、すべての生き物が放棄できないことを覚えておいてください。",
+      "KR": "본부 : 흑산 기지의 실험은 실패했고, 정보 유출이 불필요한 패닉을 일으키는 것을 방지하기 위해, 이제 모든 HECU 부대가 흑산 기지에 가서 실험을 \"깨끗하게\"하도록 요청했습니다."
+    }
   },
   "总部：ROVE小队，你们的任务是前往黑山基地的东部区域清理实验痕迹，总部已为你们开放权限，进入基地后——随意开火——。": {
     "Translation": "总部：ROVE小队，你们的任务是前往黑山基地的东部区域清理实验痕迹，总部已为你们开放权限，进入基地后——随意开火——。",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "总部：ROVE小队，你们的任务是前往黑山基地的东部区域清理实验痕迹，总部已为你们开放权限，进入基地后——随意开火——。",
+      "TW": "總部：ROVE小隊，你們的任務是前往黑山基地的東部區域清理實驗痕跡，總部已為你們開放許可權，進入基地後——隨意開火——。",
+      "US": "Headquarters: ROVE, your mission is to go to the eastern area of the Black Mountain Base to clean the experimental traces, the headquarters has opened up for you authorities, after entering the base – to fire – on your own.",
+      "JP": "本部:ROVE小隊、あなた方の任務は、黒山基地の東部地域で実験の痕跡を掃除することです。",
+      "KR": "본부 : ROVE 팀, 여러분의 임무는 흑산 기지의 동부 지역에 가서 실험 흔적을 청소하는 것입니다, 본부는 여러분에게 권한을 열고 기지에 들어가면 - 무의식적으로 화재를 일으키는 것입니다."
+    }
   },
   "ROVE小队：小队收到，正在乘坐电车前往基地东部。": {
     "Translation": "ROVE小队：小队收到，正在乘坐电车前往基地东部。",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ROVE小队：小队收到，正在乘坐电车前往基地东部。",
+      "TW": "ROVE小隊：小隊收到，正在乘坐電車前往基地東部。",
+      "US": "ROVE: The small team received, and is on a train to the east of the Al-Qaeda.",
+      "JP": "ROVE小隊:小隊が受け取って、電車でアルカイズ東部に向かう。",
+      "KR": "ROVE 팀 : 그 팀은 받았고, 기차로 알카에르 동쪽으로 향하고 있습니다."
+    }
   },
   "电车将在10秒后启动，请坐好扶稳": {
     "Translation": "电车将在10秒后启动，请坐好扶稳",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电车将在10秒后启动，请坐好扶稳",
+      "TW": "電車將在10秒後啟動，請坐好扶穩",
+      "US": "The train will start in 10 seconds, please sit down and stay stable.",
+      "JP": "電車は10秒後に起動しますので、座って安定してください。",
+      "KR": "열차는 10초 후에 시작될 예정인데, 앉아서 안심하십시오."
+    }
   },
   "ROVE小队：这么快就泄露了吗...全队做好战斗准备，我们准备进入基地了。": {
     "Translation": "ROVE小队：这么快就泄露了吗...全队做好战斗准备，我们准备进入基地了。",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ROVE小队：这么快就泄露了吗...全队做好战斗准备，我们准备进入基地了。",
+      "TW": "ROVE小隊：這麼快就洩露了嗎...全隊做好戰鬥準備，我們準備進入基地了。",
+      "US": "ROVE: Is it revealed so quickly... The whole team is ready to fight, we are ready to enter the base.",
+      "JP": "ROVE小隊:こんなに早く漏れ...チーム全体が戦闘の準備をし、我々は基地に入る準備ができている。",
+      "KR": "ROVE 팀: 이렇게 빨리 공개되었습니까...모든 팀은 전투 준비를 하고, 우리는 기지에 들어갈 준비가 되어 있습니다."
+    }
   },
   "通往基地大门的道路被堵住了，看来得另想方法进入了。": {
     "Translation": "通往基地大门的道路被堵住了，看来得另想方法进入了。",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往基地大门的道路被堵住了，看来得另想方法进入了。",
+      "TW": "通往基地大門的道路被堵住了，看來得另想方法進入了。",
+      "US": "The road to the base gate was blocked, and it seemed that another way was to enter.",
+      "JP": "基地門への道が閉鎖され、別の方法が入ったように見える。",
+      "KR": "기지 문으로 가는 도로가 막혀 있었고, 다른 생각의 방법이 들어오는 것처럼 보였다."
+    }
   }
 }

@@ -1,114 +1,275 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP MADE BY DARKOGRE AND PATRAO! ": {
     "Translation": " MAP MADE BY DARKOGRE AND PATRAO! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：DARKOGRE AND PATRAO",
+      "TW": "地圖作者：DARKOGRE AND PATRAO",
+      "US": "Map by DARKOGRE AND PATRAO",
+      "JP": "マップ制作：DARKOGRE AND PATRAO",
+      "KR": "맵 제작: DARKOGRE AND PATRAO"
+    }
   },
   " USE THE COMPUTERS TO OPEN THE DOOR ": {
     "Translation": " USE THE COMPUTERS TO OPEN THE DOOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用计算机打开门",
+      "TW": "使用計算機開啟門",
+      "US": "USE THE COMPUTERS TO OPEN THE DOOR",
+      "JP": "パソコンを使ってドアを開ける",
+      "KR": "컴퓨터를 사용하여 문을 열어"
+    }
   },
   " DOOR OPENS IN 20 SECONDS ": {
     "Translation": " DOOR OPENS IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " TURN THE LASERS OFF ": {
     "Translation": " TURN THE LASERS OFF ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "放下激光",
+      "TW": "放下鐳射",
+      "US": "TURN THE LASERS OFF",
+      "JP": "レーザーを消す",
+      "KR": "레이저를 꺼내라"
+    }
   },
   " GO TO THE BATHROOM ": {
     "Translation": " GO TO THE BATHROOM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去电池",
+      "TW": "去電池",
+      "US": "GO TO THE BATHROOM",
+      "JP": "バトロムへ行く",
+      "KR": "배터리로 가라"
+    }
   },
   " BATHROOM DOOR OPENS IN 15 SECONDS ": {
     "Translation": " BATHROOM DOOR OPENS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴特罗姆大门在15秒内打开",
+      "TW": "巴特羅姆大門在15秒內開啟",
+      "US": "BATHROOM DOOR OPENS IN 15 SECONDS",
+      "JP": "バトロムドアが15秒で開きます。",
+      "KR": "배트로움 문은 15초 만에 열립니다."
+    }
   },
   " DOOR IS OPEN ": {
     "Translation": " DOOR IS OPEN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "DOOR IS OPEN",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   " Truck leaving in 15 seconds! ": {
     "Translation": " Truck leaving in 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "卡车在15秒内出发!",
+      "TW": "卡車在15秒內出發!",
+      "US": "Truck leaving in 15 seconds!",
+      "JP": "トラックは15秒で出る!",
+      "KR": "15초 안에 트럭을 떠나보세요!"
+    }
   },
   " The police wants to stop you! ": {
     "Translation": " The police wants to stop you! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警察要阻止你!",
+      "TW": "警察要阻止你!",
+      "US": "The police wants to stop you!",
+      "JP": "警察はあなたを止めたい!",
+      "KR": "경찰은 당신을 막고 싶어합니다!"
+    }
   },
   " Shoot them! ": {
     "Translation": " Shoot them! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击他们!",
+      "TW": "射擊他們!",
+      "US": "Shoot them!",
+      "JP": "撃つ!",
+      "KR": "그들을 쏘아라!"
+    }
   },
   " The Elevator will leave in 10 seconds. Don't miss it! ": {
     "Translation": " The Elevator will leave in 10 seconds. Don't miss it! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在10秒内离开,不要错过!",
+      "TW": "電梯將在10秒內離開,不要錯過!",
+      "US": "The Elevator will leave in 10 seconds. Don't miss it!",
+      "JP": "エレベーターは10秒で離れるので、見逃さないでください!",
+      "KR": "엘리베이터는 10 초 안에 떠날 것입니다.그것을 놓치지 마십시오!"
+    }
   },
   " HOLD 40 SECONDS ": {
     "Translation": " HOLD 40 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "HOLD 40 SECONDS",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   " 5 SECONDS LEFT  ": {
     "Translation": " 5 SECONDS LEFT  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " HOLD THE KITCHEN! DON'T LET ZOMBIES IN! ": {
     "Translation": " HOLD THE KITCHEN! DON'T LET ZOMBIES IN! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不要让僵尸进入!不要让僵尸进入!",
+      "TW": "不要讓殭屍進入!不要讓殭屍進入!",
+      "US": "HOLD THE KITCHEN! DON'T LET ZOMBIES IN!",
+      "JP": "キッチンに!ゾンビを入れないで!",
+      "KR": ""
+    }
   },
   " DOOR IS OPENING ": {
     "Translation": " DOOR IS OPENING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的",
+      "TW": "門是開放的",
+      "US": "DOOR IS OPENING",
+      "JP": "ドアが開いている",
+      "KR": "문이 열려있다"
+    }
   },
   " HOLD THE BEDROOM ": {
     "Translation": " HOLD THE BEDROOM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持卧室",
+      "TW": "保持臥室",
+      "US": "HOLD THE BEDROOM",
+      "JP": "ベッドルームを守る",
+      "KR": "침실을 유지하라"
+    }
   },
   " MAKE YOUR WAY TO THE OFFICE ": {
     "Translation": " MAKE YOUR WAY TO THE OFFICE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把你的路到办公室",
+      "TW": "把你的路到辦公室",
+      "US": "MAKE YOUR WAY TO THE OFFICE",
+      "JP": "オフィスへ向かう道を",
+      "KR": "사무실로 가는 길을 가라."
+    }
   },
   " THE OFFICE SHOULD BE AT YOUR RIGHT SIDE ": {
     "Translation": " THE OFFICE SHOULD BE AT YOUR RIGHT SIDE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "办公室应该是你的右边",
+      "TW": "辦公室應該是你的右邊",
+      "US": "THE OFFICE SHOULD BE AT YOUR RIGHT SIDE",
+      "JP": "オフィスはあなたの右側にあります。",
+      "KR": "사무실은 오른쪽에 있어야 합니다."
+    }
   },
   " USE THE COMPUTER TO OPEN THE DOOR TO THE ROOF!! ": {
     "Translation": " USE THE COMPUTER TO OPEN THE DOOR TO THE ROOF!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用电脑打开门到天花板!!!",
+      "TW": "使用電腦開啟門到天花板!!!",
+      "US": "USE THE COMPUTER TO OPEN THE DOOR TO THE ROOF!!",
+      "JP": "コンピュータを使って屋根のドアを開けます!!!",
+      "KR": "컴퓨터를 사용하여 지붕에 문을 열어주세요!!"
+    }
   },
   " 30 SECONDS TO UNLOCK THE DOOR ": {
     "Translation": " 30 SECONDS TO UNLOCK THE DOOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关门30秒",
+      "TW": "關門30秒",
+      "US": "30 SECONDS TO UNLOCK THE DOOR",
+      "JP": "ドアを閉めるのに30秒",
+      "KR": "문을 열기 위한 30초"
+    }
   },
   " GET IN THE CHOPPA! ": {
     "Translation": " GET IN THE CHOPPA! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走进Choppa!",
+      "TW": "走進Choppa!",
+      "US": "GET IN THE CHOPPA!",
+      "JP": "チャップに入る!",
+      "KR": "⁇ 에 들어가라!"
+    }
   }
 }

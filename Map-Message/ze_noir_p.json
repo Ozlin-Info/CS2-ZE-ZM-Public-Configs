@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " SCENE 1: Depths of Erebus ": {
     "Translation": " SCENE 1: Depths of Erebus ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1场景:埃雷布斯的深处",
+      "TW": "第1場景:埃雷布斯的深處",
+      "US": "SCENE 1: Depths of Erebus",
+      "JP": "シーン1:エレブスの深さ",
+      "KR": "시나리오 1 : 에레부스의 깊이"
+    }
   },
   " ... ": {
     "Translation": " ... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...",
+      "TW": "...",
+      "US": "...",
+      "JP": "...",
+      "KR": "..."
+    }
   },
   " We have managed to sneak into the abandoned basements and sewers of South Metropoli ": {
     "Translation": " We have managed to sneak into the abandoned basements and sewers of South Metropoli ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "We have managed to sneak into the abandoned basements and sewers of South Metropoli",
+      "JP": "",
+      "KR": ""
+    }
   },
   " From here we should be able to reach either the financial district. ": {
     "Translation": " From here we should be able to reach either the financial district. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从这里,我们应该能够到达金融区。",
+      "TW": "從這裡,我們應該能夠到達金融區。",
+      "US": "From here we should be able to reach either the financial district.",
+      "JP": "ここからは、金融区にも到達できるようになる。",
+      "KR": "여기서 우리는 금융 지역에 도달 할 수 있어야합니다."
+    }
   },
   " The distant sound from the underground trains can be heard... ": {
     "Translation": " The distant sound from the underground trains can be heard... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从地下列车的遥远声音可以听到......",
+      "TW": "從地下列車的遙遠聲音可以聽到......",
+      "US": "The distant sound from the underground trains can be heard...",
+      "JP": "地下鉄からの遠い音が聞こえる。",
+      "KR": "지하 열차에서 멀리 떨어진 소리가 들릴 수 있습니다 ..."
+    }
   },
   " RESIST! We need to cross one of the abandoned train lines to reach the power plants... ": {
     "Translation": " RESIST! We need to cross one of the abandoned train lines to reach the power plants... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗!我们需要跨越一个被遗弃的火车线,到达发电厂。",
+      "TW": "抵抗!我們需要跨越一個被遺棄的火車線,到達發電廠。",
+      "US": "RESIST! We need to cross one of the abandoned train lines to reach the power plants...",
+      "JP": "",
+      "KR": "저항!우리는 전력 발전소에 도달하기 위해 버려진 열차 라인 중 하나를 건너야합니다."
+    }
   },
   " Keep it up! I can hear the door's engine moving through the wall! ": {
     "Translation": " Keep it up! I can hear the door's engine moving through the wall! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持它!我能听到门的发动机穿过墙!",
+      "TW": "保持它!我能聽到門的發動機穿過牆!",
+      "US": "Keep it up! I can hear the door's engine moving through the wall!",
+      "JP": "ドアのエンジンが壁を通って動くのを聞く!",
+      "KR": "멈추십시오!나는 문의 엔진이 벽을 통해 움직이는 것을 들을 수 있습니다!"
+    }
   }
 }

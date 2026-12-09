@@ -1,139 +1,340 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "One wheel has been found.": {
     "Translation": "One wheel has been found.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "发现了一轮。",
+      "TW": "發現了一輪。",
+      "US": "One wheel has been found.",
+      "JP": "一つの車輪が見つかりました。",
+      "KR": "한 바퀴가 발견되었습니다."
+    }
   },
   "Our popkart will be ready in 25 seconds.": {
     "Translation": "Our popkart will be ready in 25 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的Popkart将在25秒内准备好。",
+      "TW": "我們的Popkart將在25秒內準備好。",
+      "US": "Our popkart will be ready in 25 seconds.",
+      "JP": "私たちのポップカードは25秒で準備が整っています。",
+      "KR": "우리의 팝카드는 25 초 안에 준비됩니다."
+    }
   },
   "Our popkart is ready!Let's go!": {
     "Translation": "Our popkart is ready!Let's go!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的Popkart已经准备好了!让我们去吧!",
+      "TW": "我們的Popkart已經準備好了!讓我們去吧!",
+      "US": "Our popkart is ready!Let's go!",
+      "JP": "ポップカートは準備が整った! 行こう!",
+      "KR": "우리의 팝 카드 준비가되어 있습니다!우리 가자!"
+    }
   },
   "The door will be open in 30 seconds.": {
     "Translation": "The door will be open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在30秒内打开。",
+      "TW": "門將在30秒內開啟。",
+      "US": "The door will be open in 30 seconds.",
+      "JP": "ドアは30秒で開きます。",
+      "KR": "문은 30초 안에 열릴 것이다."
+    }
   },
   "We can pass here in 30 seconds.": {
     "Translation": "We can pass here in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们可以在30秒内到达这里。",
+      "TW": "我們可以在30秒內到達這裡。",
+      "US": "We can pass here in 30 seconds.",
+      "JP": "30秒でここを渡ることができます。",
+      "KR": "우리는 30 초 안에 이곳을 통과 할 수 있습니다."
+    }
   },
   "The street will be clear in 8 seconds.": {
     "Translation": "The street will be clear in 8 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "街道将在8秒内清晰。",
+      "TW": "街道將在8秒內清晰。",
+      "US": "The street will be clear in 8 seconds.",
+      "JP": "街は8秒で明るくなります。",
+      "KR": "거리가 8초 안에 깨끗해질 것이다."
+    }
   },
   "The popkart will leave in 45 seconds.": {
     "Translation": "The popkart will leave in 45 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "波克卡将在45秒内离开。",
+      "TW": "波克卡將在45秒內離開。",
+      "US": "The popkart will leave in 45 seconds.",
+      "JP": "ポップカードは45秒で出る。",
+      "KR": "팝카드는 45초 안에 떠날 것입니다."
+    }
   },
   "Get in the kart now!": {
     "Translation": "Get in the kart now!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在就进入卡片吧!",
+      "TW": "現在就進入卡片吧!",
+      "US": "Get in the kart now!",
+      "JP": "今すぐカードに入ります!",
+      "KR": "이제 카드에 들어가세요!"
+    }
   },
   "Look out the zombies on the street.": {
     "Translation": "Look out the zombies on the street.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看看街上的僵尸。",
+      "TW": "看看街上的殭屍。",
+      "US": "Look out the zombies on the street.",
+      "JP": "街中のゾンビを見る。",
+      "KR": "거리에서 좀비를 보세요."
+    }
   },
   "Please wait another 25 seconds": {
     "Translation": "Please wait another 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请等待25秒。",
+      "TW": "請等待25秒。",
+      "US": "Please wait another 25 seconds",
+      "JP": "もう25秒待ってください。",
+      "KR": "25초 더 기다려주세요."
+    }
   },
   "NUKE!": {
     "Translation": "NUKE!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚!",
+      "TW": "諾基亞!",
+      "US": "NUKE!",
+      "JP": "ノッキー!",
+      "KR": "니키 니키"
+    }
   },
   "Mission compelet.": {
     "Translation": "Mission compelet.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "任务强制。",
+      "TW": "任務強制。",
+      "US": "Mission compelet.",
+      "JP": "ミッション強制",
+      "KR": "임무를 강요한다."
+    }
   },
   "The door will open in 15 seconds.": {
     "Translation": "The door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "The door will open in 15 seconds.",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "The door will open in 30 seconds.": {
     "Translation": "The door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "The door will open in 30 seconds.",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "Please wait 30 seconds.": {
     "Translation": "Please wait 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请等待30秒。",
+      "TW": "請等待30秒。",
+      "US": "Please wait 30 seconds.",
+      "JP": "30秒待ってください。",
+      "KR": "30초 기다려 주시기 바랍니다."
+    }
   },
   "The box will be broken in 10 seconds.": {
     "Translation": "The box will be broken in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "盒子将在10秒内被打破。",
+      "TW": "盒子將在10秒內被打破。",
+      "US": "The box will be broken in 10 seconds.",
+      "JP": "箱は10秒で壊れます。",
+      "KR": "상자는 10초 안에 깨질 것이다."
+    }
   },
   "The box will be cleared in 20 seconds.": {
     "Translation": "The box will be cleared in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "盒子将在20秒内清理。",
+      "TW": "盒子將在20秒內清理。",
+      "US": "The box will be cleared in 20 seconds.",
+      "JP": "箱は20秒で掃除されます。",
+      "KR": "상자는 20초 안에 청소됩니다."
+    }
   },
   "The airship will come in 40 seconds.": {
     "Translation": "The airship will come in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞机将在40秒内到达。",
+      "TW": "飛機將在40秒內到達。",
+      "US": "The airship will come in 40 seconds.",
+      "JP": "航空機は40秒で到着する。",
+      "KR": "항공기는 40초 안에 도착한다."
+    }
   },
   "Get on the airship now!": {
     "Translation": "Get on the airship now!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在就去飞船吧!",
+      "TW": "現在就去飛船吧!",
+      "US": "Get on the airship now!",
+      "JP": "空港に到着!",
+      "KR": "이제 공항에 가서 가세요!"
+    }
   },
   "We have 45 seconds to find the items in the squre.": {
     "Translation": "We have 45 seconds to find the items in the squre.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们有45秒的时间去找到圆圈中的物品。",
+      "TW": "我們有45秒的時間去找到圓圈中的物品。",
+      "US": "We have 45 seconds to find the items in the squre.",
+      "JP": "45秒で、スケールのアイテムを見つけることができます。",
+      "KR": "우리는 45 초 동안 쿼드에있는 항목을 찾을 수 있습니다."
+    }
   },
   "5": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "GO!": {
     "Translation": "GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走！",
+      "TW": "走！",
+      "US": "GO!",
+      "JP": "行け！",
+      "KR": "가자!"
+    }
   }
 }

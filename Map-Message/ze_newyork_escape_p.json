@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome in New York City Zombie Escape ": {
     "Translation": " Welcome in New York City Zombie Escape ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Welcome in New York City Zombie Escape",
+      "JP": "ニューヨーク・シティ・ゾンビ脱出へようこそ",
+      "KR": ""
+    }
   },
   " Map by ziomekYOYO ": {
     "Translation": " Map by ziomekYOYO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ziomekYOYO",
+      "TW": "地圖作者：ziomekYOYO",
+      "US": "Map by ziomekYOYO",
+      "JP": "マップ制作：ziomekYOYO",
+      "KR": "맵 제작: ziomekYOYO"
+    }
   },
   " It seems that the helicopter is damaged ": {
     "Translation": " It seems that the helicopter is damaged ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机似乎受损。",
+      "TW": "直升機似乎受損。",
+      "US": "It seems that the helicopter is damaged",
+      "JP": "ヘリコプターが壊れてしまったようです。",
+      "KR": "헬리콥터가 손상된 것 같습니다."
+    }
   },
   " You have to go down to the subway ": {
     "Translation": " You have to go down to the subway ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你必须下到地铁。",
+      "TW": "你必須下到地鐵。",
+      "US": "You have to go down to the subway",
+      "JP": "地下鉄に降りて行かなければならない。",
+      "KR": "당신은 지하철으로 내려가야합니다."
+    }
   }
 }

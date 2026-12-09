@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "===ze paycheck===": {
     "Translation": "===ze paycheck===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "===ze paycheck===",
+      "JP": "",
+      "KR": "===에 대한 지불 체크==="
+    }
   },
   "===hold here while guy gets pay check====": {
     "Translation": "===hold here while guy gets pay check====",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "===留在这里,当男孩得到付费检查时====",
+      "TW": "===留在這裡,當男孩得到付費檢查時====",
+      "US": "===hold here while guy gets pay check====",
+      "JP": "===ここに留まる時、男は支払いチェックを得る。",
+      "KR": "===이곳에 머물러있을 때 남자가 지불 체크를 받게됩니다===="
+    }
   },
   "===ok guy got cash===": {
     "Translation": "===ok guy got cash===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金钱 金钱 金钱 金钱",
+      "TW": "金錢 金錢 金錢 金錢",
+      "US": "===ok guy got cash===",
+      "JP": "お金がかかる==",
+      "KR": "=== 괜찮은 사람은 현금을 얻었다==="
+    }
   },
   "===get the cash on table===": {
     "Translation": "===get the cash on table===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "===把现金放在桌子上===",
+      "TW": "===把現金放在桌子上===",
+      "US": "===get the cash on table===",
+      "JP": "テーブルに現金を入れる==",
+      "KR": "=== 테이블에 현금을 넣어==="
+    }
   },
   "===we got cash  jump on table===": {
     "Translation": "===we got cash  jump on table===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "===我们在桌子上有现金跳跃===",
+      "TW": "===我們在桌子上有現金跳躍===",
+      "US": "===we got cash  jump on table===",
+      "JP": "テーブルに現金のジャンプが出来ました。",
+      "KR": "===우리는 테이블에 현금 점프를 받았습니다==="
+    }
   },
   "===defend until big mac ready===": {
     "Translation": "===defend until big mac ready===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "===防守,直到大麦克准备好===",
+      "TW": "===防守,直到大麥克準備好===",
+      "US": "===defend until big mac ready===",
+      "JP": "ビッグマックの準備ができているまで防御します。",
+      "KR": "빅 맥 준비가 되기 전까지는 방어하십시오."
+    }
   },
   "===ok big mac ready grab it===": {
     "Translation": "===ok big mac ready grab it===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "===OK 大麦克准备抓住它===",
+      "TW": "===OK 大麥克準備抓住它===",
+      "US": "===ok big mac ready grab it===",
+      "JP": "",
+      "KR": "===ok big mac 준비가 캡처 하기 ᄒᄒ"
+    }
   }
 }

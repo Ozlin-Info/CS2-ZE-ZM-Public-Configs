@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "HINT: 'Crouch' into the hang gliders and then stand up inside.": {
     "Translation": "HINT: 'Crouch' into the hang gliders and then stand up inside.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:‘Crouch’进入吊滑板,然后站起来。",
+      "TW": "提示:‘Crouch’進入吊滑板,然後站起來。",
+      "US": "HINT: 'Crouch' into the hang gliders and then stand up inside.",
+      "JP": "ヒント:『クロッチ』は、ハンガーのスライダーに入り、その後、内側に立ち上がる。",
+      "KR": "힌트 : '크로치'는 굴곡 슬라이더에 들어가서 내부에 서있다."
+    }
   },
   "HINT: Cut the boat cable!": {
     "Translation": "HINT: Cut the boat cable!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:切断船的电缆!",
+      "TW": "提示:切斷船的電纜!",
+      "US": "HINT: Cut the boat cable!",
+      "JP": "タグ : 船のケーブルを切る!",
+      "KR": "팁: 배 케이블을 끊어!"
+    }
   },
   "HINT: SWIM AROUND THE BUOY TO REACH WILMEKEA PEAK!": {
     "Translation": "HINT: SWIM AROUND THE BUOY TO REACH WILMEKEA PEAK!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Swim Arund The Buoy 获得威尔梅克亚峰!",
+      "TW": "此分類上一篇: Swim Arund The Buoy 獲得威爾梅克亞峰!",
+      "US": "HINT: SWIM AROUND THE BUOY TO REACH WILMEKEA PEAK!",
+      "JP": "ヒント:ウィルメケア・ピークに到達するためにビールアウンド・ザ・ブーイ!",
+      "KR": "원래 제목: SWIM AROUND THE BUOY TO REACH WILMEKEA PEAK!"
+    }
   },
   " V-22 Operator: Extraction complete. Dust off in 10... ": {
     "Translation": " V-22 Operator: Extraction complete. Dust off in 10... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "V-22 操作员: 提取完成. 在 10 个...",
+      "TW": "V-22 操作員: 提取完成. 在 10 個...",
+      "US": "V-22 Operator: Extraction complete. Dust off in 10...",
+      "JP": "V-22 オペレーター: 抽出完了. 10 時間で粉末を除去します。",
+      "KR": "V-22 운영자: 추출 완료. 10 시간에 먼지를 꺼내..."
+    }
   },
   " V-22 Operator: SAM launch detected. Taking evasive maneuvers... ": {
     "Translation": " V-22 Operator: SAM launch detected. Taking evasive maneuvers... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "V-22 运营商: SAM 发射被发现 采取避难式操纵...",
+      "TW": "V-22 運營商: SAM 發射被發現 採取避難式操縱...",
+      "US": "V-22 Operator: SAM launch detected. Taking evasive maneuvers...",
+      "JP": "V-22 オペレーター: SAM 発射が検出され、避難マニュアルを採用...",
+      "KR": "V-22 운영자: SAM 발사 발견. 탈출 매니버를 취하는 ..."
+    }
   },
   "Missile attack!!": {
     "Translation": "Missile attack!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "导弹攻击!!",
+      "TW": "導彈攻擊!!",
+      "US": "Missile attack!!",
+      "JP": "ミサイル攻撃!!",
+      "KR": "미사일 공격!!"
+    }
   },
   "HINT: Ocean currents will impede progress.": {
     "Translation": "HINT: Ocean currents will impede progress.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:海洋潮流将阻止进展。",
+      "TW": "提示:海洋潮流將阻止進展。",
+      "US": "HINT: Ocean currents will impede progress.",
+      "JP": "ヒント:海の流れは進歩を妨げます。",
+      "KR": "힌트: 바다 흐름은 진보를 방해 할 것입니다."
+    }
   },
   "5 seconds": {
     "Translation": "5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   " Zodiac Operator: Jaw's cousin is closing on our six! Shoot her! ": {
     "Translation": " Zodiac Operator: Jaw's cousin is closing on our six! Shoot her! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "动物运营商:Jaw的侄子在我们的六个关闭!射她!",
+      "TW": "動物運營商:Jaw的侄子在我們的六個關閉!射她!",
+      "US": "Zodiac Operator: Jaw's cousin is closing on our six! Shoot her!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Magma chamber charges detonated. Wilmekea Peak has become unstable! ": {
     "Translation": " Magma chamber charges detonated. Wilmekea Peak has become unstable! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "马格玛房间的负担爆炸了,威尔米凯峰已经变得不稳定了!",
+      "TW": "馬格瑪房間的負擔爆炸了,威爾米凱峰已經變得不穩定了!",
+      "US": "Magma chamber charges detonated. Wilmekea Peak has become unstable!",
+      "JP": "マグマ・カメラの負荷が爆発!ウィルメケア・ピークは不安定になった!",
+      "KR": "마그마 카메라 부담이 폭발했습니다. Wilmekea 피크는 불안정해졌습니다!"
+    }
   },
   " Wilmekea has gone critical. 10 seconds until eruption! ": {
     "Translation": " Wilmekea has gone critical. 10 seconds until eruption! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Wilmekea 已被批判 10 秒,直到爆炸!",
+      "TW": "Wilmekea 已被批判 10 秒,直到爆炸!",
+      "US": "Wilmekea has gone critical. 10 seconds until eruption!",
+      "JP": "ウィルメケアは危険にさらされ、爆発まで10秒!",
+      "KR": "Wilmekea는 비판적으로 떠났습니다. 폭발까지 10 초!"
+    }
   }
 }

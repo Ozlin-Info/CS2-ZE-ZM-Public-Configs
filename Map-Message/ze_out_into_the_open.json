@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "We have planted enough TNT to collapse this whole mine": {
     "Translation": "We have planted enough TNT to collapse this whole mine",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们已经种植了足够的TNT来破坏整个矿井。",
+      "TW": "我們已經種植了足夠的TNT來破壞整個礦井。",
+      "US": "We have planted enough TNT to collapse this whole mine",
+      "JP": "この鉱山全体を崩壊させるために十分にTNTを植えました。",
+      "KR": "우리는 TNT를 충분히 심어 이 모든 광산을 붕괴 할 수 있습니다."
+    }
   },
   "Now we have to run from this place and into the extraction point": {
     "Translation": "Now we have to run from this place and into the extraction point",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在我们必须从这个地方跑到抽取点。",
+      "TW": "現在我們必須從這個地方跑到抽取點。",
+      "US": "Now we have to run from this place and into the extraction point",
+      "JP": "今、我々はこの場所から、抽出点へ逃げなければならない。",
+      "KR": "이제 우리는 이 곳에서 그리고 추출 지점으로 달려가야합니다."
+    }
   },
   "We cannot let the zombies reach the outside world or there will be chaos": {
     "Translation": "We cannot let the zombies reach the outside world or there will be chaos",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们不能让僵尸进入外部世界,或者会出现混乱。",
+      "TW": "我們不能讓殭屍進入外部世界,或者會出現混亂。",
+      "US": "We cannot let the zombies reach the outside world or there will be chaos",
+      "JP": "ゾンビが外部世界に到達することを許すことはできず、混沌が起こるだろう。",
+      "KR": "우리는 좀비가 외부 세계에 도달 할 수 없거나 혼란이있을 것입니다."
+    }
   },
   "   D U C K   ": {
     "Translation": "   D U C K   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "D U C K",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Defend for 15 seconds until the wall is destroyed!": {
     "Translation": "Defend for 15 seconds until the wall is destroyed!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守15秒,直到墙被摧毁!",
+      "TW": "防守15秒,直到牆被摧毀!",
+      "US": "Defend for 15 seconds until the wall is destroyed!",
+      "JP": "壁が破壊されるまで15秒間防御します!",
+      "KR": "벽이 파괴 될 때까지 15 초 동안 방어하십시오!"
+    }
   },
   "Special thanks to everyone who helped and supported me making this map!": {
     "Translation": "Special thanks to everyone who helped and supported me making this map!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢所有帮助和支持我制作这个地图的人!",
+      "TW": "特別感謝所有幫助和支援我製作這個地圖的人!",
+      "US": "Special thanks to everyone who helped and supported me making this map!",
+      "JP": "この地図を作るのを助けてくれたすべての人に特別に感謝します!",
+      "KR": "이 지도 만들기 위해 저를 도와주신 모든 분들께 특별히 감사드립니다!"
+    }
   },
   "PauseChamp Ujel2": {
     "Translation": "PauseChamp Ujel2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "休假 休假2",
+      "TW": "休假 休假2",
+      "US": "PauseChamp Ujel2",
+      "JP": "パウスチャンプ Ujel2",
+      "KR": "파우스 챔피언스 2"
+    }
   },
   "Damn, looks like the electricity flow has been disrupted from the explosions occuring from other tunnel systems": {
     "Translation": "Damn, looks like the electricity flow has been disrupted from the explosions occuring from other tunnel systems",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Damn,看起来电流由于其他隧道系统发生的爆炸而受到干扰。",
+      "TW": "Damn,看起來電流由於其他隧道系統發生的爆炸而受到干擾。",
+      "US": "Damn, looks like the electricity flow has been disrupted from the explosions occuring from other tunnel systems",
+      "JP": "Damn、電流が他のトンネルシステムから発生する爆発によって妨げられているようだ。",
+      "KR": "Damn, 전기 흐름이 다른 터널 시스템에서 발생하는 폭발로 인해 방해 된 것처럼 보입니다."
+    }
   },
   "The lights are flickering, not a good sign": {
     "Translation": "The lights are flickering, not a good sign",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灯光闪烁,不是一个好迹象",
+      "TW": "燈光閃爍,不是一個好跡象",
+      "US": "The lights are flickering, not a good sign",
+      "JP": "光が輝く、良い兆候ではない。",
+      "KR": "빛이 빛나고 좋은 신호가 아닙니다."
+    }
   },
   "We'll have to rely on our flashlight more": {
     "Translation": "We'll have to rely on our flashlight more",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "We'll have to rely on our flashlight more",
+      "JP": "もっと私たちのフラッシュライトに頼らなければなりません。",
+      "KR": ""
+    }
   },
   "Damn! Looks like part of the mine's already collapsing": {
     "Translation": "Damn! Looks like part of the mine's already collapsing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Damn!看起来像已经崩溃的矿井的一部分",
+      "TW": "Damn!看起來像已經崩潰的礦井的一部分",
+      "US": "Damn! Looks like part of the mine's already collapsing",
+      "JP": "すでに崩壊している鉱山の一部のように見える。",
+      "KR": "Damn!이것은 이미 붕괴 된 광산의 일부처럼 보입니다."
+    }
   },
   "Get some men to shoot these damn rocks to destroy it!": {
     "Translation": "Get some men to shoot these damn rocks to destroy it!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让一些人射击这些可怜的岩石,摧毁它!",
+      "TW": "讓一些人射擊這些可憐的岩石,摧毀它!",
+      "US": "Get some men to shoot these damn rocks to destroy it!",
+      "JP": "何人かの人々がこれらの呪われた岩を撃ち落とし、それを破壊しよう!",
+      "KR": "몇 명의 남자를 쏘아 그 저주받은 바위를 파괴하십시오!"
+    }
   }
 }

@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Mapper: Nino": {
     "Translation": "Mapper: Nino",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: 尼诺",
+      "TW": "標籤: 尼諾",
+      "US": "Mapper: Nino",
+      "JP": "タグ : ニノ",
+      "KR": "카테고리 : 니노"
+    }
   },
   "CS2 Port by @Seth": {
     "Translation": "CS2 Port by @Seth",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：@Seth",
+      "TW": "CS2 移植：@Seth",
+      "US": "CS2 port by @Seth",
+      "JP": "CS2移植：@Seth",
+      "KR": "CS2 포팅: @Seth"
+    }
   },
   "Script: 7ychu5": {
     "Translation": "Script: 7ychu5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "编辑: 7ychu5",
+      "TW": "編輯: 7ychu5",
+      "US": "Script: 7ychu5",
+      "JP": "編集: 7ychu5",
+      "KR": "작성자 : 7ychu5"
+    }
   },
   "Music: Trazix": {
     "Translation": "Music: Trazix",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "音乐:Trazix",
+      "TW": "音樂:Trazix",
+      "US": "Music: Trazix",
+      "JP": "音楽:トラジックス",
+      "KR": "음악 : Trazix"
+    }
   },
   "Bad things happening in this area...": {
     "Translation": "Bad things happening in this area...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方发生的坏事......",
+      "TW": "這個地方發生的壞事......",
+      "US": "Bad things happening in this area...",
+      "JP": "この分野で起こっている悪事...",
+      "KR": "이 지역에서 일어나고 있는 일들이 ..."
+    }
   },
   "We got the order from the higher level": {
     "Translation": "We got the order from the higher level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们从更高的水平获得了命令。",
+      "TW": "我們從更高的水平獲得了命令。",
+      "US": "We got the order from the higher level",
+      "JP": "高いレベルから命令が届きました。",
+      "KR": "우리는 높은 수준에서 주문을 받았습니다."
+    }
   },
   "move to the X13 facility and wait for the next command": {
     "Translation": "move to the X13 facility and wait for the next command",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "转到 X13 设施,等待下一个命令",
+      "TW": "轉到 X13 設施,等待下一個命令",
+      "US": "move to the X13 facility and wait for the next command",
+      "JP": "X13 に移動し、次のコマンドを待つ",
+      "KR": "X13 시설으로 이동하고 다음 명령을 기다립니다."
+    }
   },
   "find out the train under this tunnel": {
     "Translation": "find out the train under this tunnel",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "查找隧道下方的火车",
+      "TW": "查詢隧道下方的火車",
+      "US": "find out the train under this tunnel",
+      "JP": "このトンネルの下の列車を見つける",
+      "KR": "이 터널 아래에서 열차를 찾으십시오."
+    }
   },
   "goodluck": {
     "Translation": "goodluck",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好运",
+      "TW": "好運",
+      "US": "goodluck",
+      "JP": "こんにちは",
+      "KR": "Goodluck 좋은"
+    }
   },
   "move to the X-13 facility and wait for the next command": {
     "Translation": "move to the X-13 facility and wait for the next command",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "转到 X-13 设施,等待下一个命令",
+      "TW": "轉到 X-13 設施,等待下一個命令",
+      "US": "move to the X-13 facility and wait for the next command",
+      "JP": "X-13 に移動し、次のコマンドを待つ",
+      "KR": "X-13 시설으로 이동하고 다음 명령을 기다립니다."
+    }
   }
 }

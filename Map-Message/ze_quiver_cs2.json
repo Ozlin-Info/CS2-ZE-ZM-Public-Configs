@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Struppi ": {
     "Translation": " Map by Struppi ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Struppi",
+      "TW": "地圖作者：Struppi",
+      "US": "Map by Struppi",
+      "JP": "マップ制作：Struppi",
+      "KR": "맵 제작: Struppi"
+    }
   },
   "||| Map by Struppi |||": {
     "Translation": "||| Map by Struppi |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Struppi",
+      "TW": "地圖作者：Struppi",
+      "US": "Map by Struppi",
+      "JP": "マップ制作：Struppi",
+      "KR": "맵 제작: Struppi"
+    }
   },
   "||| OFFICE gate opens in 20 seconds |||": {
     "Translation": "||| OFFICE gate opens in 20 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| OFFICE gate opens in 20 seconds |||",
+      "JP": "オフィスゲートは20秒でオープン。",
+      "KR": ""
+    }
   },
   "||| OFFICE gate opens in 5 seconds |||": {
     "Translation": "||| OFFICE gate opens in 5 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| OFFICE gate opens in 5 seconds |||",
+      "JP": "オフィスゲートは5秒で開きます。",
+      "KR": ""
+    }
   },
   "||| STORAGE door opens in 20 seconds |||": {
     "Translation": "||| STORAGE door opens in 20 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| STORAGE door opens in 20 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| STORAGE door opens in 5 seconds |||": {
     "Translation": "||| STORAGE door opens in 5 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| STORAGE door opens in 5 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Door opens in 5 seconds |||": {
     "Translation": "||| Door opens in 5 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "||| Door opens in 10 seconds |||": {
     "Translation": "||| Door opens in 10 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "||| Door breaks in 20 seconds ||": {
     "Translation": "||| Door breaks in 20 seconds ||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Door breaks in 20 seconds ||",
+      "JP": "ドアは20秒で断ち切る",
+      "KR": ""
+    }
   },
   "||| Door breaks in 10 seconds ||": {
     "Translation": "||| Door breaks in 10 seconds ||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Door breaks in 10 seconds ||",
+      "JP": "ドアは10秒で断ち切る",
+      "KR": ""
+    }
   },
   "||| Door breaks in 10 ||": {
     "Translation": "||| Door breaks in 10 ||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Door breaks in 10 ||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Door breaks in 5 ||": {
     "Translation": "||| Door breaks in 5 ||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Door breaks in 5 ||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Train leaves in 10 seconds |||": {
     "Translation": "||| Train leaves in 10 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Train leaves in 10 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Generator Powering up |||": {
     "Translation": "||| Generator Powering up |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Generator Powering up |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Elevator is leaving in 15 seconds |||": {
     "Translation": "||| Elevator is leaving in 15 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Elevator is leaving in 15 seconds |||",
+      "JP": "エレベーターは15秒でエレベーターを離れる。",
+      "KR": "엘리베이터는 15초 만에 엘리베이터를 떠난다."
+    }
   },
   "||| right Blastdoor will open in 10 seconds |||": {
     "Translation": "||| right Blastdoor will open in 10 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| right Blastdoor will open in 10 seconds |||",
+      "JP": "右のブレストドアは10秒で開きます。",
+      "KR": ""
+    }
   },
   "||| Blastdoor opens in 20 seconds |||": {
     "Translation": "||| Blastdoor opens in 20 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Blastdoor opens in 20 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Blastdoor opens in 40 seconds |||": {
     "Translation": "||| Blastdoor opens in 40 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Blastdoor opens in 40 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Fencedoor opens in 10 seconds |||": {
     "Translation": "||| Fencedoor opens in 10 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Fencedoor opens in 10 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Fencegate opens in 10 seconds |||": {
     "Translation": "||| Fencegate opens in 10 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Fencegate opens in 10 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Blastdoor opens in 10 seconds |||": {
     "Translation": "||| Blastdoor opens in 10 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Blastdoor opens in 10 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| Fencegate opens in 20 seconds |||": {
     "Translation": "||| Fencegate opens in 20 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| Fencegate opens in 20 seconds |||",
+      "JP": "",
+      "KR": ""
+    }
   },
   "||| left Blastdoor will open in 10 seconds |||": {
     "Translation": "||| left Blastdoor will open in 10 seconds |||",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "||| left Blastdoor will open in 10 seconds |||",
+      "JP": "",
+      "KR": "블라스트도어는 10초 안에 열릴 예정입니다."
+    }
   }
 }

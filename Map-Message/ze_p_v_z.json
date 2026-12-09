@@ -1,1679 +1,4344 @@
 {
-    "MapTextTranslation": {
-        "MapTextTranslation": {
-            "Translation": "Translated Text",
-            "M-Bool": true,
-            "Value": 0
-        }
-    },
-    "连败计数：0": {
-        "Translation": "Loss Streak: 0",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：1": {
-        "Translation": "Loss Streak: 1",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了向日葵": {
-        "Translation": "A player has obtained a Sunflower.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：2": {
-        "Translation": "Loss Streak: 2",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：3": {
-        "Translation": "Loss Streak: 3",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：4": {
-        "Translation": "Loss Streak: 4",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：5": {
-        "Translation": "Loss Streak: 5",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：6": {
-        "Translation": "Loss Streak: 6",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：7": {
-        "Translation": "Loss Streak: 7",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：8": {
-        "Translation": "Loss Streak: 8",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：9": {
-        "Translation": "Loss Streak: 9",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "连败计数：10": {
-        "Translation": "Loss Streak: 10",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "出生区域的传送已启动": {
-        "Translation": "The teleportation to the spawn area has been activated.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡1：菜园": {
-        "Translation": "Level 1: Vegetable Garden",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：前面就是戴夫家的菜园了，好久没见他了今天来看看": {
-        "Translation": "Peashooter: Up ahead is Dave's vegetable garden. I haven't seen him in a while, so I came to check it out today.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "30S": {
-        "Translation": "30S",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "僵尸获得了《毒球》": {
-        "Translation": "The zombie has obtained 'Poison Ball'.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "僵尸获得了《消除》": {
-        "Translation": "The zombie has obtained 'Erasure'.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "学校大门还有40秒打开": {
-        "Translation": "The school gate will open in 40 seconds.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "等待30秒迷宫的栅栏门打开": {
-        "Translation": "Wait 30 seconds for the maze gate to open.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "走廊被东西挡住了，从教室里绕过去吧": {
-        "Translation": "The corridor is blocked; go around from the classroom.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 15 seconds until the door opens ==": {
-        "Translation": "== 15 seconds until the door opens ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 5 seconds until the door opens ==": {
-        "Translation": "== 5 seconds until the door opens ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 20 seconds until the door opens ==": {
-        "Translation": "== 20 seconds until the door opens ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 10 seconds until the door opens ==": {
-        "Translation": "== 10 seconds until the door opens ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 30 seconds until teleportation ==": {
-        "Translation": "== 30 seconds until teleportation ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 10 seconds until teleportation ==": {
-        "Translation": "== 10 seconds until teleportation ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 15 seconds until the first door opens ==": {
-        "Translation": "== 15 seconds until the first door opens ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 15 seconds until the second door opens ==": {
-        "Translation": "== 15 seconds until the second door opens ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 45 seconds until teleportation ==": {
-        "Translation": "== 45 seconds until teleportation ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== 20 seconds until teleportation ==": {
-        "Translation": "== 20 seconds until teleportation ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "== The side path opens in 10 seconds ==": {
-        "Translation": "== The side path opens in 10 seconds ==",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了豌豆射手": {
-        "Translation": " A player has obtained Peashooter ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：这戴夫的院子怎么这么乱": {
-        "Translation": "Sunflower: Why is Dave's yard so messy?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：之后一定要好好拷打下这戴夫，大家现在赶紧去准备下搬开前面那个横在路上的锄头": {
-        "Translation": "Peashooter: We have to teach Dave a lesson later. Everyone, hurry up and prepare to move that hoe blocking the road.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "需要同时在三个不同的部位搬起锄头": {
-        "Translation": " You need to lift the hoe from three different positions at the same time ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：戴夫家的污水我碰都不想碰，那味道闻着就恶心": {
-        "Translation": "Wall-nut: I don't even want to touch the sewage from Dave's house; it smells disgusting.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了寒冰射手": {
-        "Translation": " A player has obtained Ice Shooter ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了坚果墙": {
-        "Translation": " A player has obtained Wall-nut ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙已种植": {
-        "Translation": " Wall-nut has been planted ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "已解锁所有非关卡道中出现的神器": {
-        "Translation": " All non-level artifacts that appear have been unlocked ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了火爆辣椒": {
-        "Translation": " A player has obtained Spicy Pepper ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙已就绪": {
-        "Translation": " Wall-nut is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "锄头头部已经就绪": {
-        "Translation": " The head of the hoe is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "门外玩家即将传送到门内": {
-        "Translation": " Players outside are about to be teleported inside the door ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "锄头柄已经就绪": {
-        "Translation": " The handle of the hoe is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "火爆辣椒已就绪": {
-        "Translation": " Spicy Pepper is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "锄头尾部已经就绪": {
-        "Translation": " The tail of the hoe is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "锄头将会在45秒后被抬走": {
-        "Translation": " The hoe will be lifted in 45 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "还剩15秒": {
-        "Translation": " 15 seconds left ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "还剩5秒": {
-        "Translation": " 5 seconds left ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：锄头已经被挪开了,大家快后撤": {
-        "Translation": "Peashooter: The hoe has been moved! Everyone, fall back quickly!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：还好戴夫永远不会关菜园的栅栏门，不然又要花好多时间来破坏这个门了": {
-        "Translation": "Peashooter: Luckily, Dave never closes the garden gate, or it would take a lot of time to break down this door.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：大家快去敲戴夫的门，他只要把我们接到屋子里就安全了": {
-        "Translation": "Peashooter: Everyone, hurry up and knock on Dave's door; if he lets us into the house, we'll be safe.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "AFK传送已激活": {
-        "Translation": " AFK teleport has been activated ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：戴夫，开门！我是向日葵，有一堆僵尸在追我们！": {
-        "Translation": "Sunflower: Dave, open the door! I'm Sunflower, and a bunch of zombies are chasing us!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：开门啊！我知道你在家里！": {
-        "Translation": "Sunflower: Open the door! I know you're home!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：这戴夫怕不是睡着了，看来得另外找个路进他家了": {
-        "Translation": "Peashooter: I think Dave must be asleep; it looks like we have to find another way into his house.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：戴夫家的下水道是能走的，就在菜园的另一边": {
-        "Translation": "Sunflower: The sewer at Dave's house is passable; it's on the other side of the garden.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：走下水道？口区": {
-        "Translation": "Wall-nut: Go through the sewer? Really?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：没办法了，僵尸追这么紧，不想变成食物的话只能走下水道了": {
-        "Translation": "Peashooter: There's no other choice; the zombies are on our tails. If we don't want to become food, we have to take the sewer.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往下水道口的栅栏将在30秒后消失": {
-        "Translation": " The fence leading to the sewer will disappear in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一只僵尸找到了一扇铁栅门": {
-        "Translation": " A zombie has found an iron gate ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往下水道口的栅栏将在10秒后消失": {
-        "Translation": " The fence leading to the sewer will disappear in 10 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往下水道口的栅栏将在5秒后消失": {
-        "Translation": " The fence leading to the sewer will disappear in 5 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往下水道口的栅栏已经消失": {
-        "Translation": " The fence leading to the sewer has disappeared ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：下水道口怎么还有栅栏的，大家赶紧把这个铁栅栏打烂！": {
-        "Translation": "Peashooter: Why is there still a fence at the sewer entrance? Everyone, hurry up and smash this iron fence!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "僵尸现在可以从穿过栅栏了": {
-        "Translation": " Zombies can now pass through the fence ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：移开这个栅栏需要点时间，大家坚持一会": {
-        "Translation": "Wall-nut: It will take some time to remove this fence; everyone, hold on for a bit.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "栅栏门将在33秒后被打开": {
-        "Translation": " The fence gate will open in 33 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "还剩10秒": {
-        "Translation": " 10 seconds remaining ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：按下这个应该铁门就能打开了吧": {
-        "Translation": "Wall-nut: Pressing this should open the iron gate, right?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：下水道里怎么会有一个铁门？得找到电源开关才能打开这个门": {
-        "Translation": "Peashooter: How can there be an iron door in the sewer? We need to find the power switch to open this door.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "电闸房间的铁栅门打开了": {
-        "Translation": " The iron gate to the power switch room has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：坚果墙你在搞什么幺蛾子，这铁门的声音不对劲啊": {
-        "Translation": "Peashooter: Wall-nut, what are you up to? The sound of this iron door is off.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：我看看……": {
-        "Translation": "Wall-nut: Let me check...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：我超，我不小心把电压调太高了": {
-        "Translation": "Wall-nut: Oh no, I accidentally set the voltage too high.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：大家离这个铁门远点！我感觉这门马上要爆了！": {
-        "Translation": "Peashooter: Everyone, stay away from this iron door! I feel like it's about to explode!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手:这下水道门怎么被水泥堵住了，大家把这个水泥墙打烂！": {
-        "Translation": "Peashooter: Why is this sewer door blocked with cement? Everyone, smash this cement wall!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一只僵尸找到了一张报纸": {
-        "Translation": " A zombie found a newspaper ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "水泥墙被打烂了": {
-        "Translation": " The cement wall has been smashed ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵:前面就是下水道出口了，快去敲戴夫家的门！": {
-        "Translation": "Sunflower: Up ahead is the sewer exit; hurry and knock on Dave's door!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：这里离戴夫的卧室很近，大家敲门吵醒他": {
-        "Translation": "Sunflower: We're very close to Dave's bedroom; everyone knock on the door to wake him up.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "疯狂戴夫：歪比巴卜(大早上的你叫啥啊)": {
-        "Translation": "Crazy Dave: Yippee! What do you want early in the morning?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚持到戴夫前来开门": {
-        "Translation": " Hold on until Dave comes to open the door ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "戴夫：歪比巴卜(我马上来开门)": {
-        "Translation": "Dave: Yippee! I'll be right there to open the door.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "检测到存活人类，开始核爆": {
-        "Translation": " Human presence detected, initiating nuclear explosion ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了土豆雷": {
-        "Translation": " A player has obtained Potato Mine ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷已种植": {
-        "Translation": " Potato Mine has been planted ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡2：草坪": {
-        "Translation": " Level 2: Lawn ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：几天没见这戴夫把他草坪整了这么多树篱": {
-        "Translation": "Sunflower: I haven't seen Dave for days, and now he has so many hedges in his lawn.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：最气的是他的快递还要我们来拿": {
-        "Translation": "Peashooter: The most frustrating part is that we have to pick up his package.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "需要一名玩家携带戴夫的快递，这将是通关的必要条件": {
-        "Translation": " A player must carry Dave's package; this is a necessary condition to clear the level ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一只僵尸策反了一个豌豆射手": {
-        "Translation": " A zombie has corrupted a Peashooter ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大门将在30秒后打开": {
-        "Translation": " The gate will open in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷已就绪": {
-        "Translation": " Potato Mine is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大门打开了": {
-        "Translation": " The gate has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：就不知道这戴夫为什么要把这个草坪修的跟迷宫一样": {
-        "Translation": "Peashooter: I wonder why Dave has made this lawn like a maze.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：等会回去了我一定要跳起来给他两豌豆": {
-        "Translation": "Peashooter: When I go back, I will definitely jump and throw two peas at him.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "30秒后木箱消失": {
-        "Translation": " The wooden box will disappear in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷：受不了辣，修成迷宫就算了，路上还丢一堆垃圾": {
-        "Translation": "Potato Mine: I can't stand the heat; making this a maze is one thing, but leaving a pile of garbage on the way is too much!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷：想爆了!": {
-        "Translation": "Potato Mine: I feel like exploding!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：别急，等会回去再找戴夫说嘛": {
-        "Translation": "Sunflower: Don't rush; we'll talk to Dave when we go back.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "木箱消失了": {
-        "Translation": " The wooden box has disappeared ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "35秒后大门打开": {
-        "Translation": " The gate will open in 35 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "AFK传送已启动": {
-        "Translation": " AFK teleport has been activated ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一只僵尸找到了一个惊喜盒子": {
-        "Translation": " A zombie found a surprise box ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "40秒后木板消失": {
-        "Translation": " The wooden board will disappear in 40 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "木板消失了": {
-        "Translation": " The wooden board has disappeared ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "20秒后大门打开": {
-        "Translation": " The gate will open in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：每次到这我都会想起后院的睡莲兄": {
-        "Translation": "Peashooter: Every time I come here, I think of my brother the Water Lily in the backyard.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：那等会休息一下去后院看下他吧": {
-        "Translation": "Sunflower: Let's take a break later and check on him in the backyard.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "30秒后大门打开": {
-        "Translation": " The gate will open in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：寒冰菇老哥？怎么在这个地方待着": {
-        "Translation": "Wall-nut: Ice Mushroom? What are you doing here?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "寒冰菇：等了好久了终于有人能来接我了，这草坪上就这个冰箱凉快点，差点就要化了": {
-        "Translation": "Ice Mushroom: I've been waiting for a long time for someone to come pick me up. This lawn is just too hot; I was almost melting!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "需要两扇门均有人在才能打开": {
-        "Translation": " Both doors need to have players present to open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了寒冰菇": {
-        "Translation": " A player has obtained Ice Mushroom ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "两扇门将在30秒后同时打开": {
-        "Translation": " Both doors will open simultaneously in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：不得不说这个凉亭修的还是很不错的，要是没事的话我就到这来睡午觉": {
-        "Translation": "Wall-nut: I have to say, this gazebo is quite well built. If I had nothing to do, I would come here for a nap.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大门将在65秒后打开": {
-        "Translation": " The gate will open in 65 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "还剩30秒": {
-        "Translation": " 30 seconds remaining ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：终于要到了，等会得去敲门让戴夫开门": {
-        "Translation": "Peashooter: We're finally getting there; I need to knock on the door and let Dave in.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷：……我已经快忍不住了，快走吧": {
-        "Translation": "Potato Mine: ...I can barely hold on; let's go quickly.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "最终的栅栏门将在50秒后打开": {
-        "Translation": " The final fence gate will open in 50 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "去敲戴夫的门": {
-        "Translation": " Go knock on Dave's door ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：戴夫！你的快递到了，快开门！": {
-        "Translation": "Sunflower: Dave! Your package has arrived; open the door quickly!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "疯狂戴夫：拿到了嘛？让我看看呢": {
-        "Translation": "Crazy Dave: Did you get it? Let me see!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "使用快递包裹": {
-        "Translation": " Use the package ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "疯狂戴夫：umm，确实是这个包裹": {
-        "Translation": "Crazy Dave: Umm, this is indeed the package.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "疯狂戴夫：马上我来给你开门": {
-        "Translation": "Crazy Dave: I'll open the door for you right away.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "检测到人类存活，启用核爆": {
-        "Translation": " Human presence detected, initiating nuclear explosion ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了大嘴花": {
-        "Translation": " A player has obtained Chomper ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡3：泳池": {
-        "Translation": " Level 3: Pool ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：这戴夫什么时候把后院的草坪全铲掉了": {
-        "Translation": "Peashooter: When did Dave remove all the grass from the backyard?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "寒冰菇：一整片全是池塘，都不知道往哪走了": {
-        "Translation": "Ice Mushroom: It's all ponds here; I don't know where to go.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：右边好像就是入口，那有个牌子不知道上面写的啥": {
-        "Translation": "Wall-nut: It seems the entrance is on the right; there's a sign there, but I don't know what it says.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大嘴花吃掉了一只僵尸": {
-        "Translation": " Chomper has eaten a zombie ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "警告：植物不能直接种在水里": {
-        "Translation": " Warning: Plants cannot be directly planted in water ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：大家都看清楚警告了吧，我要按按钮咯": {
-        "Translation": "Peashooter: Everyone see the warning clearly? I'm about to press the button.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往池塘的道路将在20秒后出现": {
-        "Translation": " The path to the pond will appear in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往第二个岛的桥将在20秒后开放": {
-        "Translation": " The bridge to the second island will open in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大嘴花已就绪": {
-        "Translation": " Chomper is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "木桥已开放": {
-        "Translation": " The wooden bridge is open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "左路木桥将在20秒后开放": {
-        "Translation": " The left wooden bridge will open in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "右路木桥将在34秒后开放": {
-        "Translation": " The right wooden bridge will open in 34 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "左路木桥已开放": {
-        "Translation": " The left wooden bridge is now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "右路木桥已开放": {
-        "Translation": " The right wooden bridge is now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷：那是睡莲兄吗？他怎么在这个地方": {
-        "Translation": "Potato Mine: Is that Brother Water Lily? What is he doing here?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：睡莲兄怎么在这个地方玩啊": {
-        "Translation": "Peashooter: What is Brother Water Lily doing here?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了睡莲": {
-        "Translation": " A player has obtained Water Lily ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "睡莲：毁灭菇昨天跑来借我电视看，到现在都不还我，伤心了": {
-        "Translation": "Water Lily: The Doom Mushroom borrowed my TV to watch yesterday and hasn't returned it yet; I'm sad.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "寒冰菇：这毁灭菇还是老样子啊，去看下他在干嘛？": {
-        "Translation": "Ice Mushroom: That Doom Mushroom is still the same; let's go see what he's up to.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "睡莲：他在中间的岛上，那边只能走那个跳水台过去": {
-        "Translation": "Water Lily: He's on the middle island; we can only cross using that diving board.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：行，走吧": {
-        "Translation": "Peashooter: Alright, let's go.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "木桥将在50秒后开放": {
-        "Translation": " The wooden bridge will open in 50 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往岸上的木桥将在40秒后开放": {
-        "Translation": " The wooden bridge to the shore will open in 40 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一只僵尸找到了一辆雪橇车": {
-        "Translation": " A zombie found a sled ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "木桥已经开放": {
-        "Translation": " The wooden bridge is now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：那边应该就是跳水台了，从跳水台跳到中间的岛上吧": {
-        "Translation": "Peashooter: That should be the diving board; let's jump to the middle island from there.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：这跳水台声音不太对啊，怎么跟要垮了一样": {
-        "Translation": "Wall-nut: The diving board doesn't sound right; it sounds like it's about to collapse.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：完了！忘了坚果墙你特别重了，再这样下去这木板要坏掉的": {
-        "Translation": "Peashooter: Oh no! I forgot Wall-nut, you're especially heavy; if this keeps up, the board will break!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：大家赶紧往下面跳，注意别掉水里了！": {
-        "Translation": "Peashooter: Everyone, jump down quickly, and be careful not to fall into the water!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "睡莲：毁灭菇就在前面": {
-        "Translation": "Water Lily: The Doom Mushroom is right ahead.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一层跳水台已开放": {
-        "Translation": " The first level of the diving board is now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：走，去看下他到底在看什么东西这么起劲": {
-        "Translation": "Peashooter: Let's go see what he's so excited about.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "上层跳水台的木板烂掉了": {
-        "Translation": " The board of the upper diving platform has rotted ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：嘿，毁灭菇": {
-        "Translation": "Peashooter: Hey, Doom Mushroom.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：电视看啥看那么久呢，该还给睡莲了吧": {
-        "Translation": "Peashooter: What are you watching on the TV for so long? You should return it to Water Lily.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：毁灭菇？": {
-        "Translation": "Sunflower: Doom Mushroom?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "寒冰菇：他怕不是看上瘾了，把他电视的电闸关了得了": {
-        "Translation": "Ice Mushroom: He must be addicted to watching; just turn off the power to his TV.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往电闸的路已开启": {
-        "Translation": " The path to the power switch is now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：按下这个就可以把他电视的电断了": {
-        "Translation": "Wall-nut: Press this to cut off the power to his TV.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "毁灭菇：NO!我的电视！我的抛瓦！": {
-        "Translation": "Doom Mushroom: NO! My TV! My tiles!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：别占着电视了，睡莲兄想看了": {
-        "Translation": "Peashooter: Don't hog the TV; Brother Water Lily wants to watch it.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：？？！": {
-        "Translation": "Sunflower: ??!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：我超，没人跟我说这个电闸会把天线炸掉啊！": {
-        "Translation": "Wall-nut: Oh no, no one told me that this power switch would blow up the antenna!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "疯狂戴夫：你们在搞什么飞机！我屋顶怎么爆了！": {
-        "Translation": "Crazy Dave: What are you doing? Why did my roof explode!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "传送电箱处人类回到主岛": {
-        "Translation": " Humans are being teleported back to the main island ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：坏了": {
-        "Translation": "Peashooter: Oh no!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：这下都没电视看了，一起去修天线吧": {
-        "Translation": "Peashooter: Now we have no TV to watch; let's go fix the antenna.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "睡莲：走这边，那边上岸快": {
-        "Translation": "Water Lily: This way, it's quicker to get ashore.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷：大家快走了！": {
-        "Translation": "Potato Mine: Everyone, hurry up and go!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "30秒后出现石桥": {
-        "Translation": " The stone bridge will appear in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "石桥从水中升起": {
-        "Translation": " The stone bridge rises from the water ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：唉，这下戴夫要把我们骂惨了": {
-        "Translation": "Peashooter: Sigh, Dave is going to scold us badly now.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：等会回去了和他解释下，立马去屋顶修雷达吧": {
-        "Translation": "Sunflower: When we go back, we'll explain to him, then head to the roof to fix the radar.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "40秒后石路从水里升起": {
-        "Translation": " The stone path will rise from the water in 40 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "石路从水里升起了": {
-        "Translation": " The stone path has risen from the water ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：睡莲！这地方这么远怎么过得去啊！": {
-        "Translation": "Peashooter: Water Lily! How can we get across such a wide space!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "睡莲：别急，这不就到我出马了吗": {
-        "Translation": "Water Lily: Don't worry, it's my turn to step in.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "使用睡莲，在水里搭出一条路": {
-        "Translation": " Use Water Lily to create a path in the water ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "睡莲仅能使用4次": {
-        "Translation": " Water Lily can only be used 4 times ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "睡莲已种植": {
-        "Translation": " Water Lily has been planted ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚持30秒": {
-        "Translation": " Hold on for 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：厉害啊睡莲兄，大家抓紧上岸！": {
-        "Translation": "Peashooter: Awesome job, Brother Water Lily! Everyone, hurry up and get ashore!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "左路第二木桥将在25秒后开放": {
-        "Translation": " The second wooden bridge on the left will open in 25 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "左路第二木桥已开放": {
-        "Translation": " The second wooden bridge on the left is now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡4：烟囱": {
-        "Translation": " Level 4: Chimney ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "抵达烟囱顶部": {
-        "Translation": " Arrived at the top of the chimney ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "20秒后电梯启动": {
-        "Translation": " The elevator will start in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "梯子50秒后开放": {
-        "Translation": " The ladder will open in 50 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "最终的电梯将在60秒后启动": {
-        "Translation": " The final elevator will start in 60 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了三叶草": {
-        "Translation": " A player has obtained Clover ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡5：屋顶": {
-        "Translation": " Level 5: Rooftop ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：这屋顶怎么搞了那么多违章建筑": {
-        "Translation": "Peashooter: Why are there so many illegal structures on this roof?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：别管那么多了，我们是来修天线的": {
-        "Translation": "Sunflower: Don't worry about that; we're here to fix the antenna.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：虽然不知道要往哪走，不过往天线方向走肯定没问题的": {
-        "Translation": "Sunflower: I don't know where to go, but heading towards the antenna should be fine.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "需要左右路同时存在玩家": {
-        "Translation": " Players need to be present on both left and right paths to open the door ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草开始吹风": {
-        "Translation": " Clover starts to blow wind ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "铁丝网将在30秒后消失": {
-        "Translation": " The barbed wire will disappear in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "铁丝网消失了": {
-        "Translation": " The barbed wire has disappeared ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：这门怎么还要钥匙的": {
-        "Translation": "Peashooter: Why does this door still need a key?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：对面的屋子里好像有人，过去问下他呢": {
-        "Translation": "Sunflower: It seems there's someone in the house across; let's go ask him.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：行！带伙们，给这两个铁栅门拆了！": {
-        "Translation": "Peashooter: Alright! Everyone, let's tear down these two iron gates!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "现在可以拆掉铁栅门了": {
-        "Translation": " You can now tear down the iron gates ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：谁这么吵啊！我在睡午觉呢！": {
-        "Translation": "Watermelon Shooter: Who's making all that noise? I'm trying to take a nap!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了西瓜投手": {
-        "Translation": " A player has obtained Watermelon Shooter ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：啊？谁把我门拆了！": {
-        "Translation": "Watermelon Shooter: Huh? Who tore down my door!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：西瓜兄怎么在这睡午觉，我们现在要去修下天线，能帮我们开下门嘛": {
-        "Translation": "Peashooter: Why are you napping here, Watermelon Brother? We need to fix the antenna; can you help us open the door?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：开门是没问题，但是你们等会要给我把门修好": {
-        "Translation": "Watermelon Shooter: Opening the door is no problem, but you need to fix it for me later.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草已就绪": {
-        "Translation": " Clover is ready ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：来吧，我来给你们开门": {
-        "Translation": "Watermelon Shooter: Alright, I'll open the door for you.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "15秒后开门": {
-        "Translation": " The door will open in 15 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "门被西瓜投手打开了": {
-        "Translation": " The door has been opened by Watermelon Shooter ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：这地方是屋顶的建筑材料仓库，右边那个门的钥匙放在我办公室里的": {
-        "Translation": "Watermelon Shooter: This place is a storage room for building materials on the roof, and the key to the door on the right is in my office.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：就在左边走到头，三叶草应该知道位置": {
-        "Translation": "Watermelon Shooter: Just go to the end on the left; Clover should know the location.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：话说这些东西是戴夫让你们建的吗": {
-        "Translation": "Wall-nut: By the way, did Dave ask you to build these?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：那当然咯，我也不知道他咋想的，他就说在他屋顶盖几栋房子": {
-        "Translation": "Watermelon Shooter: Of course! I don't know what he was thinking; he just said to build a few houses on his roof.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草：等下，我来开门": {
-        "Translation": "Clover: Wait, I'll open the door.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "土豆雷：纯纯违章建筑来的……": {
-        "Translation": "Potato Mine: This is purely illegal construction...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "办公室的门打开了": {
-        "Translation": " The office door has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "找到了铁栅门的钥匙": {
-        "Translation": " Found the key to the iron gate ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "铁栅门10秒后打开": {
-        "Translation": " The iron gate will open in 10 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "铁栅门打开了": {
-        "Translation": " The iron gate has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：前面还有个一样的门，也用这个钥匙就能开": {
-        "Translation": "Watermelon Shooter: There's another door like this ahead; it can also be opened with this key.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个铁栅门将在20秒后打开": {
-        "Translation": " The second iron gate will open in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个铁栅门打开了": {
-        "Translation": " The second iron gate has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：我们刚封了前面的路，只能从塔吊上面跳到屋顶上走过去了": {
-        "Translation": "Watermelon Shooter: We just sealed off the front road; we can only jump from the crane to get to the roof.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大嘴花：我恐高……": {
-        "Translation": "Chomper: I'm afraid of heights...",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "向日葵：别怕，摔不死的，走吧": {
-        "Translation": "Sunflower: Don't be afraid; you won't fall to your death. Let's go.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "30秒后塔吊梯子开放": {
-        "Translation": " The crane ladder will open in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "塔吊梯子已开放": {
-        "Translation": " The crane ladder is now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：大家注意别掉下去了！": {
-        "Translation": "Peashooter: Everyone, be careful not to fall!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大嘴花：头好晕……感觉要掉下去了": {
-        "Translation": "Chomper: My head is spinning... I feel like I'm going to fall.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "侧路的铁栅门消失了": {
-        "Translation": " The side iron gate has disappeared ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：看到前面那个大门了吗，我们得从那两个屋子里进去": {
-        "Translation": "Watermelon Shooter: Do you see that big door ahead? We have to go through those two houses.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：天线的控制室需要从第二个房子的四楼过去": {
-        "Translation": "Watermelon Shooter: The antenna control room is on the fourth floor of the second house.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "铁栅门将在60秒后打开": {
-        "Translation": " The iron gate will open in 60 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "需要一楼与三楼均有玩家才能开门": {
-        "Translation": " Players must be present on both the first and third floors to open the door ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一楼的门将在30秒后打开；三楼的窗户将在35秒后打开": {
-        "Translation": " The first floor door will open in 30 seconds; the third floor window will open in 35 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一楼的门打开了": {
-        "Translation": " The first floor door has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三楼的窗户打开了": {
-        "Translation": " The third floor window has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "10秒后四楼的窗户破碎": {
-        "Translation": " The fourth floor window will break in 10 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "二楼的窗户被破坏了": {
-        "Translation": " The second floor window has been destroyed ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "四楼的窗户破碎了": {
-        "Translation": " The fourth floor window has shattered ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个房子的一楼大门将在20秒后打开": {
-        "Translation": " The first floor door of the second house will open in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个房子的二楼玻璃将在20秒后碎掉": {
-        "Translation": " The second floor glass of the second house will shatter in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个房子的一楼大门打开了": {
-        "Translation": " The first floor door of the second house has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个房子的二楼玻璃碎了": {
-        "Translation": " The second floor glass of the second house has shattered ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "四楼的玻璃将在30秒后碎掉": {
-        "Translation": " The fourth floor glass will shatter in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "现在可以从一楼的梯子上到二楼了": {
-        "Translation": " You can now go from the first floor to the second floor using the ladder ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "四楼的玻璃碎掉了": {
-        "Translation": " The fourth floor glass has shattered ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "西瓜投手：前面就是天线控制室了，大家多坚持会": {
-        "Translation": "Watermelon Shooter: The antenna control room is right ahead; everyone hold on a bit longer.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "天线控制室的门将在40秒后打开": {
-        "Translation": " The door to the antenna control room will open in 40 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "现在可以从二楼的楼梯上到四楼了": {
-        "Translation": " You can now go from the second floor to the fourth floor using the stairs ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "天线控制室的门打开了": {
-        "Translation": " The door to the antenna control room has opened ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草：二楼就是天线的控制室，我记得里面有个自动修复的按钮": {
-        "Translation": "Clover: The second floor is the antenna control room; I remember there’s an auto-repair button inside.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草：大家等我会，我找下自动修复的按钮": {
-        "Translation": "Clover: Everyone wait for me; I'll look for the auto-repair button.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草：ok，这下应该天线就没事了": {
-        "Translation": "Clover: Ok, this should fix the antenna.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "天线正在修复中……": {
-        "Translation": " The antenna is being repaired... ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "天线已修复完成": {
-        "Translation": " The antenna has been successfully repaired ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草：这边有个移动平台可以直接到烟囱口的，按边上那个按钮就行": {
-        "Translation": "Clover: There’s a moving platform here that goes directly to the chimney; just press that button on the side.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "按下墙上的红色按钮以打开移动平台的门": {
-        "Translation": " Press the red button on the wall to open the moving platform's door ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "5秒后移动平台大门打开": {
-        "Translation": " The moving platform door will open in 5 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "20秒后移动平台启动": {
-        "Translation": " The moving platform will start in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "跳进烟囱口": {
-        "Translation": " Jump into the chimney ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "毁灭菇将在20秒后解锁": {
-        "Translation": " Doom Mushroom will be unlocked in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了毁灭菇": {
-        "Translation": " A player has obtained Doom Mushroom ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "毁灭菇准备爆炸": {
-        "Translation": " Doom Mushroom is getting ready to explode ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "烟囱的铁丝网被拆掉了": {
-        "Translation": " The barbed wire at the chimney has been removed ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡已设置为：菜园": {
-        "Translation": " Level has been set to: Vegetable Garden ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "坚果墙：听说这个电箱很不稳定，最好还是不要碰的好": {
-        "Translation": "Wall-nut: I heard this power box is very unstable; it's best not to touch it.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "电箱被玩坏了,将在15秒后爆炸": {
-        "Translation": " The power box has been broken; it will explode in 15 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "电箱即将爆炸": {
-        "Translation": " The power box is about to explode ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一个木栅栏被僵尸拆掉了": {
-        "Translation": " A wooden fence has been knocked down by a zombie ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "有人打碎了铁板桥": {
-        "Translation": " Someone has smashed the iron plank bridge ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "已经没有剩余的睡莲了": {
-        "Translation": " There are no remaining Water Lilies ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：怎么还有门啊，这都第几个了": {
-        "Translation": "Peashooter: Why are there still doors? How many is this already?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：嗯？这门好像没法用前面几个门的方法来打开": {
-        "Translation": "Peashooter: Huh? This door seems like it can't be opened the way the previous ones were.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "该门需要按下凉亭中的按钮才能打开": {
-        "Translation": " This door requires pressing the button in the gazebo to open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "通往第二个岛的桥将在35秒后开放": {
-        "Translation": " The bridge to the second island will open in 35 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "左路第二木桥将在15秒后开放": {
-        "Translation": " The second wooden bridge on the left will open in 15 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个铁栅门将在30秒后打开": {
-        "Translation": " The second iron gate will open in 30 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一名玩家获得了玉米投手": {
-        "Translation": " A player has obtained Corn Shooter ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一只僵尸找到了一个旗帜": {
-        "Translation": " A zombie found a flag ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "三叶草：这边有个轨道可以直接到烟囱口的，按边上那个按钮就行": {
-        "Translation": "Clover: There's a track here that goes directly to the chimney; just press that button on the side.",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "按下墙上的红色按钮以打开出口轨道的门": {
-        "Translation": " Press the red button on the wall to open the exit track door ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "20秒后出口轨道门打开": {
-        "Translation": " The exit track door will open in 20 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡6：屋顶(夜晚)": {
-        "Translation": " Level 6: Rooftop (Night) ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：大晚上的什么动静啊，搞装修？": {
-        "Translation": "Peashooter: What's that noise at night? Are they renovating?",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "？？？：可恶的植物们听好了，我来给我的电视弟弟报仇来了！": {
-        "Translation": "??? : Listen up, you damn plants! I'm here to take revenge for my little TV brother!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "？？？：识相的话就乖乖出来挨打，不然我就把这个房子全拆了！": {
-        "Translation": "??? : If you know what's good for you, come out and take your beating; otherwise, I'll tear down this whole house!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：那你得有这个本事，谁打谁还不一定呢！": {
-        "Translation": "Peashooter: Well, you'd better be able to do that; who knows who will win!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "？？？：呵呵，那就让我来让你们知道什么是高科技！": {
-        "Translation": "??? : Hehe, let me show you what high technology is!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "愤怒电视：我是白天被你们炸掉的小电视的哥哥，我现在很生气！": {
-        "Translation": "Angry TV: I'm the older brother of the little TV you blew up during the day, and I'm very angry now!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "愤怒电视：一分钟之内来屋顶，否则没有你们好果汁吃！": {
-        "Translation": "Angry TV: Come to the rooftop in one minute, or you won't have a good time!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "本关仅有击败僵王才可通关": {
-        "Translation": " You can only clear this level by defeating the Zombie King ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "人类不会被僵尸感染，僵尸最大生命值大幅削减": {
-        "Translation": " Humans will not be infected by zombies, and zombies' maximum health has been significantly reduced ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "当僵尸触碰到办公区的红线，人类将会失败": {
-        "Translation": " If a zombie touches the red line in the office area, humans will fail ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "僵尸现在可以传送至平台": {
-        "Translation": " Zombies can now teleport to the platform ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "僵尸进入了屋顶办公区，人类失败": {
-        "Translation": " A zombie entered the rooftop office area; humans have failed ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "愤怒电视：noooo！我的僵王机甲！": {
-        "Translation": "Angry TV: Noooo! My Zombie King mech!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "豌豆射手：这下懂什么是抛瓦了吧，再回去修炼几年吧！": {
-        "Translation": "Peashooter: Now you understand what it means to be blown up; go back and train for a few more years!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "愤怒电视：可恶，你们等着，我会回来的！": {
-        "Translation": "Angry TV: Damn it, wait! I'll be back!",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "你们战胜了愤怒电视！": {
-        "Translation": " You have defeated Angry TV! ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "感谢游玩": {
-        "Translation": " Thank you for playing ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "践踏": {
-        "Translation": " Stomp ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "左侧出拳": {
-        "Translation": " Left punch ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "中场出拳": {
-        "Translation": " Middle punch ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "右侧出拳": {
-        "Translation": " Right punch ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "砸车": {
-        "Translation": " Smash car ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "你找到了戴夫的隐藏房间": {
-        "Translation": " You found Dave's hidden room ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "有人不慎从屋顶上掉了下去": {
-        "Translation": " Someone accidentally fell from the roof ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "一个人类获得了大喷菇": {
-        "Translation": " A human has obtained Big Chomper ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "大喷菇前来支援了": {
-        "Translation": " Big Chomper has come to assist ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "第二个房子的一楼大门将在15秒后打开": {
-        "Translation": " The first floor door of the second house will open in 15 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡已设置为：屋顶(夜晚)": {
-        "Translation": " Level has been set to: Rooftop (Night) ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡已设置为：泳池": {
-        "Translation": " Level has been set to: Pool ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "左路第二木桥将在5秒后开放": {
-        "Translation": " The second wooden bridge on the left will open in 5 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "跳水台的楼梯将在5s后开放": {
-        "Translation": " The diving board stairs will open in 5 seconds ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "跳水台的楼梯已开放": {
-        "Translation": " The diving board stairs are now open ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡已设置为：草坪": {
-        "Translation": " Level has been set to: Lawn ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡已设置为：屋顶": {
-        "Translation": " Level has been set to: Rooftop ",
-        "M-Bool": true,
-        "Value": 0
-    },
-    "关卡已设置为：烟囱": {
-        "Translation": " Level has been set to: Chimney ",
-        "M-Bool": true,
-        "Value": 0
+  "连败计数：0": {
+    "Translation": "Loss Streak: 0",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：0",
+      "TW": "連敗計數：0",
+      "US": "Loss Streak: 0",
+      "JP": "負け数:0",
+      "KR": "패배 숫자 : 0"
     }
+  },
+  "连败计数：1": {
+    "Translation": "Loss Streak: 1",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：1",
+      "TW": "連敗計數：1",
+      "US": "Loss Streak: 1",
+      "JP": "敗戦数:1",
+      "KR": "패배 숫자 : 1"
+    }
+  },
+  "一名玩家获得了向日葵": {
+    "Translation": "A player has obtained a Sunflower.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了向日葵",
+      "TW": "一名玩家獲得了向日葵",
+      "US": "A player has obtained a Sunflower.",
+      "JP": "プレイヤーが太陽に届いた。",
+      "KR": "한 선수가 태양광을 받았다."
+    }
+  },
+  "连败计数：2": {
+    "Translation": "Loss Streak: 2",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：2",
+      "TW": "連敗計數：2",
+      "US": "Loss Streak: 2",
+      "JP": "敗戦数:2",
+      "KR": "패배 숫자 : 2"
+    }
+  },
+  "连败计数：3": {
+    "Translation": "Loss Streak: 3",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：3",
+      "TW": "連敗計數：3",
+      "US": "Loss Streak: 3",
+      "JP": "敗者数:3",
+      "KR": "패배 숫자 : 3"
+    }
+  },
+  "连败计数：4": {
+    "Translation": "Loss Streak: 4",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：4",
+      "TW": "連敗計數：4",
+      "US": "Loss Streak: 4",
+      "JP": "敗戦数:4",
+      "KR": "패배 숫자 : 4"
+    }
+  },
+  "连败计数：5": {
+    "Translation": "Loss Streak: 5",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：5",
+      "TW": "連敗計數：5",
+      "US": "Loss Streak: 5",
+      "JP": "敗者数:5",
+      "KR": "패배 숫자 : 5"
+    }
+  },
+  "连败计数：6": {
+    "Translation": "Loss Streak: 6",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：6",
+      "TW": "連敗計數：6",
+      "US": "Loss Streak: 6",
+      "JP": "負け数:6",
+      "KR": "패배 숫자 : 6"
+    }
+  },
+  "连败计数：7": {
+    "Translation": "Loss Streak: 7",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：7",
+      "TW": "連敗計數：7",
+      "US": "Loss Streak: 7",
+      "JP": "敗戦数:7",
+      "KR": "패배 숫자 : 7"
+    }
+  },
+  "连败计数：8": {
+    "Translation": "Loss Streak: 8",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：8",
+      "TW": "連敗計數：8",
+      "US": "Loss Streak: 8",
+      "JP": "敗者数:8",
+      "KR": "패배 숫자 : 8"
+    }
+  },
+  "连败计数：9": {
+    "Translation": "Loss Streak: 9",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：9",
+      "TW": "連敗計數：9",
+      "US": "Loss Streak: 9",
+      "JP": "敗戦数:9",
+      "KR": "패배 숫자 : 9"
+    }
+  },
+  "连败计数：10": {
+    "Translation": "Loss Streak: 10",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "连败计数：10",
+      "TW": "連敗計數：10",
+      "US": "Loss Streak: 10",
+      "JP": "敗戦数:10",
+      "KR": "패배 숫자 : 10"
+    }
+  },
+  "出生区域的传送已启动": {
+    "Translation": "The teleportation to the spawn area has been activated.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "出生区域的传送已启动",
+      "TW": "出生區域的傳送已啟動",
+      "US": "The teleportation to the spawn area has been activated.",
+      "JP": "出生地帯への送信が開始されました。",
+      "KR": "출생 지역의 전송이 시작되었습니다."
+    }
+  },
+  "关卡1：菜园": {
+    "Translation": "Level 1: Vegetable Garden",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡1：菜园",
+      "TW": "關卡1：菜園",
+      "US": "Level 1: Vegetable Garden",
+      "JP": "第1章:野菜園",
+      "KR": "제 1 장 : 정원"
+    }
+  },
+  "豌豆射手：前面就是戴夫家的菜园了，好久没见他了今天来看看": {
+    "Translation": "Peashooter: Up ahead is Dave's vegetable garden. I haven't seen him in a while, so I came to check it out today.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：前面就是戴夫家的菜园了，好久没见他了今天来看看",
+      "TW": "豌豆射手：前面就是戴夫家的菜園了，好久沒見他了今天來看看",
+      "US": "Peashooter: Up ahead is Dave's vegetable garden. I haven't seen him in a while, so I came to check it out today.",
+      "JP": "⁇ 豆射手:前面はデフの家の庭園だし、久しぶりに見てないし、今日は見に来る。",
+      "KR": "⁇ 豆射手: 앞에는 데이프 집의 잔디밭이었고, 오랫동안 그를 보지 못했고, 오늘도 보자."
+    }
+  },
+  "30S": {
+    "Translation": "30S",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
+  },
+  "僵尸获得了《毒球》": {
+    "Translation": "The zombie has obtained 'Poison Ball'.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸获得了《毒球》",
+      "TW": "殭屍獲得了《毒球》",
+      "US": "The zombie has obtained 'Poison Ball'.",
+      "JP": "ゾンビが毒ボールを獲得",
+      "KR": "좀비는 ‘독소 공’을 획득했다."
+    }
+  },
+  "僵尸获得了《消除》": {
+    "Translation": "The zombie has obtained 'Erasure'.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸获得了《消除》",
+      "TW": "殭屍獲得了《消除》",
+      "US": "The zombie has obtained 'Erasure'.",
+      "JP": "ゾンビは消滅した。",
+      "KR": "좀비는 멸종을 받았다."
+    }
+  },
+  "学校大门还有40秒打开": {
+    "Translation": "The school gate will open in 40 seconds.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "学校大门还有40秒打开",
+      "TW": "學校大門還有40秒開啟",
+      "US": "The school gate will open in 40 seconds.",
+      "JP": "学校の門は40秒も開いています。",
+      "KR": "학교 문은 40초 정도 열려있다."
+    }
+  },
+  "等待30秒迷宫的栅栏门打开": {
+    "Translation": "Wait 30 seconds for the maze gate to open.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待30秒迷宫的栅栏门打开",
+      "TW": "等待30秒迷宮的柵欄門開啟",
+      "US": "Wait 30 seconds for the maze gate to open.",
+      "JP": "30秒待って迷宮の ⁇ 門が開かれる。",
+      "KR": "30초 기다리는 미로의 벽돌 문이 열립니다."
+    }
+  },
+  "走廊被东西挡住了，从教室里绕过去吧": {
+    "Translation": "The corridor is blocked; go around from the classroom.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走廊被东西挡住了，从教室里绕过去吧",
+      "TW": "走廊被東西擋住了，從教室裡繞過去吧",
+      "US": "The corridor is blocked; go around from the classroom.",
+      "JP": "廊下は物に閉じ込められて、教室から周りを回る。",
+      "KR": "거리에는 물건이 막혀 있고, 교실에서 벗어나라."
+    }
+  },
+  "== 15 seconds until the door opens ==": {
+    "Translation": "== 15 seconds until the door opens ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒,直到门打开。",
+      "TW": "15秒,直到門開啟。",
+      "US": "== 15 seconds until the door opens ==",
+      "JP": "ドアが開くまで15秒。",
+      "KR": "문이 열리기 전까지 15초 ="
+    }
+  },
+  "== 5 seconds until the door opens ==": {
+    "Translation": "== 5 seconds until the door opens ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "== 5 seconds until the door opens ==",
+      "JP": "ドアが開くまで5秒。",
+      "KR": "문이 열리기 전까지 5초 ="
+    }
+  },
+  "== 20 seconds until the door opens ==": {
+    "Translation": "== 20 seconds until the door opens ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= = 20 秒,直到门打开 = =",
+      "TW": "= = 20 秒,直到門開啟 = =",
+      "US": "== 20 seconds until the door opens ==",
+      "JP": "ドアが開くまで=20秒",
+      "KR": "문이 열리기 전까지 = 20초"
+    }
+  },
+  "== 10 seconds until the door opens ==": {
+    "Translation": "== 10 seconds until the door opens ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= = 10 秒,直到门打开",
+      "TW": "= = 10 秒,直到門開啟",
+      "US": "== 10 seconds until the door opens ==",
+      "JP": "ドアが開くまで10秒。",
+      "KR": "문이 열리기 전까지 10초 ="
+    }
+  },
+  "== 30 seconds until teleportation ==": {
+    "Translation": "== 30 seconds until teleportation ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "== 30 seconds until teleportation ==",
+      "JP": "テレポートまで30秒",
+      "KR": "텔레포트를 하기 전까지 30초"
+    }
+  },
+  "== 10 seconds until teleportation ==": {
+    "Translation": "== 10 seconds until teleportation ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "== 10 seconds until teleportation ==",
+      "JP": "テレポートまで=10秒",
+      "KR": "텔레포트를 하기 전까지 10초"
+    }
+  },
+  "== 15 seconds until the first door opens ==": {
+    "Translation": "== 15 seconds until the first door opens ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "== 15 seconds until the first door opens ==",
+      "JP": "最初のドアが開くまで15秒。",
+      "KR": "= 15 초 첫 문이 열리기 전까지 ="
+    }
+  },
+  "== 15 seconds until the second door opens ==": {
+    "Translation": "== 15 seconds until the second door opens ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "== 15 seconds until the second door opens ==",
+      "JP": "二番目のドアが開くまで15秒。",
+      "KR": "= = 15 초 두 번째 문이 열리기 전까지 ="
+    }
+  },
+  "== 45 seconds until teleportation ==": {
+    "Translation": "== 45 seconds until teleportation ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "== 45 seconds until teleportation ==",
+      "JP": "テレポートまで45秒",
+      "KR": "텔레포트를 하기 전까지 45초"
+    }
+  },
+  "== 20 seconds until teleportation ==": {
+    "Translation": "== 20 seconds until teleportation ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "== 20 seconds until teleportation ==",
+      "JP": "テレポートまで=20秒",
+      "KR": "텔레포트까지 = = 20 초"
+    }
+  },
+  "== The side path opens in 10 seconds ==": {
+    "Translation": "== The side path opens in 10 seconds ==",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路径在10秒内打开。",
+      "TW": "路徑在10秒內開啟。",
+      "US": "== The side path opens in 10 seconds ==",
+      "JP": "サイドパスは10秒で開きます。",
+      "KR": "= = 10 초 안에 측면 경로가 열립니다 = ="
+    }
+  },
+  "一名玩家获得了豌豆射手": {
+    "Translation": " A player has obtained Peashooter ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了豌豆射手",
+      "TW": "一名玩家獲得了豌豆射手",
+      "US": "A player has obtained Peashooter",
+      "JP": "プレイヤーが ⁇ 豆射手を獲得",
+      "KR": "한 플레이어가 콩나물 총격을 받았습니다."
+    }
+  },
+  "向日葵：这戴夫的院子怎么这么乱": {
+    "Translation": "Sunflower: Why is Dave's yard so messy?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：这戴夫的院子怎么这么乱",
+      "TW": "向日葵：這戴夫的院子怎麼這麼亂",
+      "US": "Sunflower: Why is Dave's yard so messy?",
+      "JP": "デイヴの庭はどうしてこんなに混乱しているのか。",
+      "KR": "햇살이오: 이 데이프의 정원이 왜 이렇게 혼란스러웠는가?"
+    }
+  },
+  "豌豆射手：之后一定要好好拷打下这戴夫，大家现在赶紧去准备下搬开前面那个横在路上的锄头": {
+    "Translation": "Peashooter: We have to teach Dave a lesson later. Everyone, hurry up and prepare to move that hoe blocking the road.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：之后一定要好好拷打下这戴夫，大家现在赶紧去准备下搬开前面那个横在路上的锄头",
+      "TW": "豌豆射手：之後一定要好好拷打下這戴夫，大家現在趕緊去準備下搬開前面那個橫在路上的鋤頭",
+      "US": "Peashooter: We have to teach Dave a lesson later. Everyone, hurry up and prepare to move that hoe blocking the road.",
+      "JP": "⁇ 豆射手:その後、きっとこのデフをきちんと拷問するべきだ、皆は今、急いで、前方に横たわる道の ⁇ 頭を引っ越す準備をしよう。",
+      "KR": "⁇ 豆 射手: 그 후에 꼭 잘 고문해서 이 데프를 치고, 모두가 지금 서둘러 가서 앞에 있는 길에 있는 그  ⁇ 头을 옮기기 위해 준비하라."
+    }
+  },
+  "需要同时在三个不同的部位搬起锄头": {
+    "Translation": " You need to lift the hoe from three different positions at the same time ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "需要同时在三个不同的部位搬起锄头",
+      "TW": "需要同時在三個不同的部位搬起鋤頭",
+      "US": "You need to lift the hoe from three different positions at the same time",
+      "JP": "",
+      "KR": "동시에 세 개의 다른 부분에서  ⁇ 을 옮길 필요가 있습니다."
+    }
+  },
+  "坚果墙：戴夫家的污水我碰都不想碰，那味道闻着就恶心": {
+    "Translation": "Wall-nut: I don't even want to touch the sewage from Dave's house; it smells disgusting.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：戴夫家的污水我碰都不想碰，那味道闻着就恶心",
+      "TW": "堅果牆：戴夫家的汙水我碰都不想碰，那味道聞著就噁心",
+      "US": "Wall-nut: I don't even want to touch the sewage from Dave's house; it smells disgusting.",
+      "JP": "ナッツウォール:デフファミリーの汚水に触れたくない、その匂いが悪くする。",
+      "KR": "옥수수 벽 : 데이프의 가정의 잔수 물 나는 만지고 싶지 않다, 그 냄새가 나서 나쁘다."
+    }
+  },
+  "一名玩家获得了寒冰射手": {
+    "Translation": " A player has obtained Ice Shooter ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了寒冰射手",
+      "TW": "一名玩家獲得了寒冰射手",
+      "US": "A player has obtained Ice Shooter",
+      "JP": "プレイヤーが冷凍射手を獲得",
+      "KR": "한 플레이어가 추운 얼음 총격을 받았습니다."
+    }
+  },
+  "一名玩家获得了坚果墙": {
+    "Translation": " A player has obtained Wall-nut ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了坚果墙",
+      "TW": "一名玩家獲得了堅果牆",
+      "US": "A player has obtained Wall-nut",
+      "JP": "プレイヤーがナッツの壁を獲得",
+      "KR": "한 플레이어가 옥수수 벽을 얻었다."
+    }
+  },
+  "坚果墙已种植": {
+    "Translation": " Wall-nut has been planted ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙已种植",
+      "TW": "堅果牆已種植",
+      "US": "Wall-nut has been planted",
+      "JP": "木の壁が植えられました。",
+      "KR": "옥수수 벽이 심어졌습니다."
+    }
+  },
+  "已解锁所有非关卡道中出现的神器": {
+    "Translation": " All non-level artifacts that appear have been unlocked ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已解锁所有非关卡道中出现的神器",
+      "TW": "已解鎖所有非關卡道中出現的神器",
+      "US": "All non-level artifacts that appear have been unlocked",
+      "JP": "無関心の道に現れたすべての神器を解除した。",
+      "KR": "닫혀 있지 않은 모든 기계에서 나타나는 신기구를 해제했습니다."
+    }
+  },
+  "一名玩家获得了火爆辣椒": {
+    "Translation": " A player has obtained Spicy Pepper ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了火爆辣椒",
+      "TW": "一名玩家獲得了火爆辣椒",
+      "US": "A player has obtained Spicy Pepper",
+      "JP": "プレイヤーがピンバックを発射した。",
+      "KR": "한 플레이어가 화재 파이프를 얻었다."
+    }
+  },
+  "坚果墙已就绪": {
+    "Translation": " Wall-nut is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙已就绪",
+      "TW": "堅果牆已就緒",
+      "US": "Wall-nut is ready",
+      "JP": "⁇ の壁は準備が整った。",
+      "KR": "옥수수 벽이 준비되어 있습니다."
+    }
+  },
+  "锄头头部已经就绪": {
+    "Translation": " The head of the hoe is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "锄头头部已经就绪",
+      "TW": "鋤頭頭部已經就緒",
+      "US": "The head of the hoe is ready",
+      "JP": "頭部はすでに準備が整った。",
+      "KR": "머리가 준비되어 있습니다."
+    }
+  },
+  "门外玩家即将传送到门内": {
+    "Translation": " Players outside are about to be teleported inside the door ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门外玩家即将传送到门内",
+      "TW": "門外玩家即將傳送到門內",
+      "US": "Players outside are about to be teleported inside the door",
+      "JP": "ドア外のプレイヤーがドアに送られる。",
+      "KR": "밖의 플레이어가 문 안으로 전달됩니다."
+    }
+  },
+  "锄头柄已经就绪": {
+    "Translation": " The handle of the hoe is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "锄头柄已经就绪",
+      "TW": "鋤頭柄已經就緒",
+      "US": "The handle of the hoe is ready",
+      "JP": "頭部はすでに準備が整った。",
+      "KR": ""
+    }
+  },
+  "火爆辣椒已就绪": {
+    "Translation": " Spicy Pepper is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火爆辣椒已就绪",
+      "TW": "火爆辣椒已就緒",
+      "US": "Spicy Pepper is ready",
+      "JP": "火のピープルは準備が整った。",
+      "KR": "화재 파이프가 준비되었습니다."
+    }
+  },
+  "锄头尾部已经就绪": {
+    "Translation": " The tail of the hoe is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "锄头尾部已经就绪",
+      "TW": "鋤頭尾部已經就緒",
+      "US": "The tail of the hoe is ready",
+      "JP": "尾はすでに完成。",
+      "KR": "⁇  끝이 준비되어 있습니다."
+    }
+  },
+  "锄头将会在45秒后被抬走": {
+    "Translation": " The hoe will be lifted in 45 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "锄头将会在45秒后被抬走",
+      "TW": "鋤頭將會在45秒後被抬走",
+      "US": "The hoe will be lifted in 45 seconds",
+      "JP": "頭部は45秒後に取り上げられます。",
+      "KR": "머리가 45초 후에 제거됩니다."
+    }
+  },
+  "还剩15秒": {
+    "Translation": " 15 seconds left ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩15秒",
+      "TW": "還剩15秒",
+      "US": "15 seconds left",
+      "JP": "残り15秒。",
+      "KR": "15초 남았습니다."
+    }
+  },
+  "还剩5秒": {
+    "Translation": " 5 seconds left ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩5秒",
+      "TW": "還剩5秒",
+      "US": "5 seconds left",
+      "JP": "残り5秒。",
+      "KR": "5초 남았습니다."
+    }
+  },
+  "豌豆射手：锄头已经被挪开了,大家快后撤": {
+    "Translation": "Peashooter: The hoe has been moved! Everyone, fall back quickly!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：锄头已经被挪开了,大家快后撤",
+      "TW": "豌豆射手：鋤頭已經被挪開了,大家快後撤",
+      "US": "Peashooter: The hoe has been moved! Everyone, fall back quickly!",
+      "JP": "⁇ 豆射手: ⁇ 頭はすでに引きずり出され、みんなすぐに撤退した。",
+      "KR": ""
+    }
+  },
+  "豌豆射手：还好戴夫永远不会关菜园的栅栏门，不然又要花好多时间来破坏这个门了": {
+    "Translation": "Peashooter: Luckily, Dave never closes the garden gate, or it would take a lot of time to break down this door.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：还好戴夫永远不会关菜园的栅栏门，不然又要花好多时间来破坏这个门了",
+      "TW": "豌豆射手：還好戴夫永遠不會關菜園的柵欄門，不然又要花好多時間來破壞這個門了",
+      "US": "Peashooter: Luckily, Dave never closes the garden gate, or it would take a lot of time to break down this door.",
+      "JP": "⁇ 豆射手:うまく、デフは決して野菜園の ⁇ 門を閉じない、そうでなければ、この門を破壊するのに時間がかかる。",
+      "KR": "⁇ 豆 射手: 다이프는 결코 잔디밭의  ⁇  벽돌 문을 닫지 않을 것이며, 그렇지 않으면 이 문을 파괴하는 데 많은 시간이 걸릴 것입니다."
+    }
+  },
+  "豌豆射手：大家快去敲戴夫的门，他只要把我们接到屋子里就安全了": {
+    "Translation": "Peashooter: Everyone, hurry up and knock on Dave's door; if he lets us into the house, we'll be safe.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：大家快去敲戴夫的门，他只要把我们接到屋子里就安全了",
+      "TW": "豌豆射手：大家快去敲戴夫的門，他只要把我們接到屋子裡就安全了",
+      "US": "Peashooter: Everyone, hurry up and knock on Dave's door; if he lets us into the house, we'll be safe.",
+      "JP": "⁇ 豆射手:みんな早くデフのドアを叩き、彼はただ私たちを家に連れて行くだけで安全だ。",
+      "KR": "⁇ 豆 射手: 모두가 다이프의 문을 두드리며, 그는 우리를 집으로 데려가면 안전하다."
+    }
+  },
+  "AFK传送已激活": {
+    "Translation": " AFK teleport has been activated ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK传送已激活",
+      "TW": "AFK傳送已啟用",
+      "US": "AFK teleport has been activated",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "向日葵：戴夫，开门！我是向日葵，有一堆僵尸在追我们！": {
+    "Translation": "Sunflower: Dave, open the door! I'm Sunflower, and a bunch of zombies are chasing us!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：戴夫，开门！我是向日葵，有一堆僵尸在追我们！",
+      "TW": "向日葵：戴夫，開門！我是向日葵，有一堆殭屍在追我們！",
+      "US": "Sunflower: Dave, open the door! I'm Sunflower, and a bunch of zombies are chasing us!",
+      "JP": "太陽に向かって、ゾンビが私たちを追いかける! 太陽に向かって、ゾンビが私たちを追う!",
+      "KR": ""
+    }
+  },
+  "向日葵：开门啊！我知道你在家里！": {
+    "Translation": "Sunflower: Open the door! I know you're home!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：开门啊！我知道你在家里！",
+      "TW": "向日葵：開門啊！我知道你在家裡！",
+      "US": "Sunflower: Open the door! I know you're home!",
+      "JP": "オープンドア!お前が家にいる!",
+      "KR": "문을 열어 주세요!내가 집에 있는 것을 알고 있습니다!"
+    }
+  },
+  "豌豆射手：这戴夫怕不是睡着了，看来得另外找个路进他家了": {
+    "Translation": "Peashooter: I think Dave must be asleep; it looks like we have to find another way into his house.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：这戴夫怕不是睡着了，看来得另外找个路进他家了",
+      "TW": "豌豆射手：這戴夫怕不是睡著了，看來得另外找個路進他家了",
+      "US": "Peashooter: I think Dave must be asleep; it looks like we have to find another way into his house.",
+      "JP": "このデフは眠れないのが怖いので、もう一つの道を家に入るようになる。",
+      "KR": "⁇ 豆 射手: 이 데이프는 잠들지 않으려 두려워하고, 다른 길을 찾는 것처럼 보인다."
+    }
+  },
+  "向日葵：戴夫家的下水道是能走的，就在菜园的另一边": {
+    "Translation": "Sunflower: The sewer at Dave's house is passable; it's on the other side of the garden.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：戴夫家的下水道是能走的，就在菜园的另一边",
+      "TW": "向日葵：戴夫家的下水道是能走的，就在菜園的另一邊",
+      "US": "Sunflower: The sewer at Dave's house is passable; it's on the other side of the garden.",
+      "JP": "太陽の向こうへ:デフの家の下水道は、庭の向こう側にしか行けません。",
+      "KR": "햇빛을 향해: 데이프의 집 아래 물 도로는 바로 잔디밭의 반대편으로 갈 수 있습니다."
+    }
+  },
+  "坚果墙：走下水道？口区": {
+    "Translation": "Wall-nut: Go through the sewer? Really?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：走下水道？口区",
+      "TW": "堅果牆：走下水道？口區",
+      "US": "Wall-nut: Go through the sewer? Really?",
+      "JP": "ナッツウォール:水道を下りる?口区",
+      "KR": "옥수수 벽 : 물로 내려가는 것?"
+    }
+  },
+  "豌豆射手：没办法了，僵尸追这么紧，不想变成食物的话只能走下水道了": {
+    "Translation": "Peashooter: There's no other choice; the zombies are on our tails. If we don't want to become food, we have to take the sewer.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：没办法了，僵尸追这么紧，不想变成食物的话只能走下水道了",
+      "TW": "豌豆射手：沒辦法了，殭屍追這麼緊，不想變成食物的話只能走下水道了",
+      "US": "Peashooter: There's no other choice; the zombies are on our tails. If we don't want to become food, we have to take the sewer.",
+      "JP": "⁇ 豆射手:できない、ゾンビはそんなに緊密に追いかけて、食べ物になりたくないなら水道を下りるだけだ。",
+      "KR": "⁇ 豆 射手: 할 수 없어, 좀비는 그렇게 밀접하게 쫓고, 음식이 되고 싶지 않으면 물로 내려갈 수밖에 없다."
+    }
+  },
+  "通往下水道口的栅栏将在30秒后消失": {
+    "Translation": " The fence leading to the sewer will disappear in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往下水道口的栅栏将在30秒后消失",
+      "TW": "通往下水道口的柵欄將在30秒後消失",
+      "US": "The fence leading to the sewer will disappear in 30 seconds",
+      "JP": "下水道の入り口への壁は30秒後に消え去る。",
+      "KR": "아래로 가는 벽돌은 30초 후에 사라질 것이다."
+    }
+  },
+  "一只僵尸找到了一扇铁栅门": {
+    "Translation": " A zombie has found an iron gate ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一只僵尸找到了一扇铁栅门",
+      "TW": "一隻殭屍找到了一扇鐵柵門",
+      "US": "A zombie has found an iron gate",
+      "JP": "ゾンビが鉄のドアを見つけた。",
+      "KR": "좀비가 철도 문을 발견했다."
+    }
+  },
+  "通往下水道口的栅栏将在10秒后消失": {
+    "Translation": " The fence leading to the sewer will disappear in 10 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往下水道口的栅栏将在10秒后消失",
+      "TW": "通往下水道口的柵欄將在10秒後消失",
+      "US": "The fence leading to the sewer will disappear in 10 seconds",
+      "JP": "下水道の入り口に導く ⁇ は10秒後に消え去る。",
+      "KR": "아래로 가는 벽돌은 10초 후에 사라질 것이다."
+    }
+  },
+  "通往下水道口的栅栏将在5秒后消失": {
+    "Translation": " The fence leading to the sewer will disappear in 5 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往下水道口的栅栏将在5秒后消失",
+      "TW": "通往下水道口的柵欄將在5秒後消失",
+      "US": "The fence leading to the sewer will disappear in 5 seconds",
+      "JP": "下水道の入り口に導く ⁇ は5秒後に消え去る。",
+      "KR": "아래로 가는 벽돌은 5초 후에 사라질 것이다."
+    }
+  },
+  "通往下水道口的栅栏已经消失": {
+    "Translation": " The fence leading to the sewer has disappeared ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往下水道口的栅栏已经消失",
+      "TW": "通往下水道口的柵欄已經消失",
+      "US": "The fence leading to the sewer has disappeared",
+      "JP": "下水道への壁が消えた。",
+      "KR": "밑바닥으로 가는 벽돌이 사라졌다."
+    }
+  },
+  "豌豆射手：下水道口怎么还有栅栏的，大家赶紧把这个铁栅栏打烂！": {
+    "Translation": "Peashooter: Why is there still a fence at the sewer entrance? Everyone, hurry up and smash this iron fence!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：下水道口怎么还有栅栏的，大家赶紧把这个铁栅栏打烂！",
+      "TW": "豌豆射手：下水道口怎麼還有柵欄的，大家趕緊把這個鐵柵欄打爛！",
+      "US": "Peashooter: Why is there still a fence at the sewer entrance? Everyone, hurry up and smash this iron fence!",
+      "JP": "⁇ 豆射手:下水道口にはどうして ⁇ 栏があるのか、みんな急いでこの鉄 ⁇ 栏を壊す!",
+      "KR": "⁇ 豆射手: 아래 물 도로 입에는  ⁇ 栏이 있습니까, 모두가 이  ⁇ 栏을 빨리 파괴하십시오!"
+    }
+  },
+  "僵尸现在可以从穿过栅栏了": {
+    "Translation": " Zombies can now pass through the fence ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸现在可以从穿过栅栏了",
+      "TW": "殭屍現在可以從穿過柵欄了",
+      "US": "Zombies can now pass through the fence",
+      "JP": "ゾンビは今、 ⁇ を渡ることができる。",
+      "KR": "좀비는 이제 벽돌을 통과 할 수 있습니다."
+    }
+  },
+  "坚果墙：移开这个栅栏需要点时间，大家坚持一会": {
+    "Translation": "Wall-nut: It will take some time to remove this fence; everyone, hold on for a bit.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：移开这个栅栏需要点时间，大家坚持一会",
+      "TW": "堅果牆：移開這個柵欄需要點時間，大家堅持一會",
+      "US": "Wall-nut: It will take some time to remove this fence; everyone, hold on for a bit.",
+      "JP": "ナッツウォール:この壁を取り除くには少し時間がかかります、みんながしばらく続ける",
+      "KR": "옥수수 벽 : 이 벽을 제거하는 데 약간의 시간이 걸리며, 모두가 잠시 견디기"
+    }
+  },
+  "栅栏门将在33秒后被打开": {
+    "Translation": " The fence gate will open in 33 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "栅栏门将在33秒后被打开",
+      "TW": "柵欄門將在33秒後被開啟",
+      "US": "The fence gate will open in 33 seconds",
+      "JP": "ドアは33秒後に開きます。",
+      "KR": "벽돌 문은 33초 후에 열립니다."
+    }
+  },
+  "还剩10秒": {
+    "Translation": " 10 seconds remaining ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩10秒",
+      "TW": "還剩10秒",
+      "US": "10 seconds remaining",
+      "JP": "残り10秒。",
+      "KR": "10초 남았습니다."
+    }
+  },
+  "坚果墙：按下这个应该铁门就能打开了吧": {
+    "Translation": "Wall-nut: Pressing this should open the iron gate, right?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：按下这个应该铁门就能打开了吧",
+      "TW": "堅果牆：按下這個應該鐵門就能開啟了吧",
+      "US": "Wall-nut: Pressing this should open the iron gate, right?",
+      "JP": "タグ: 鉄の門を押して開ける",
+      "KR": "벽을 눌러야 이 철 문을 열 수 있어야 합니다."
+    }
+  },
+  "豌豆射手：下水道里怎么会有一个铁门？得找到电源开关才能打开这个门": {
+    "Translation": "Peashooter: How can there be an iron door in the sewer? We need to find the power switch to open this door.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：下水道里怎么会有一个铁门？得找到电源开关才能打开这个门",
+      "TW": "豌豆射手：下水道里怎麼會有一個鐵門？得找到電源開關才能開啟這個門",
+      "US": "Peashooter: How can there be an iron door in the sewer? We need to find the power switch to open this door.",
+      "JP": "⁇ 豆射手:どうして下水道に鉄の門があるのか? 電源のスイッチを見つける必要があるので、この門を開く",
+      "KR": "⁇ 豆射手: 왜 아래 물로 철 문이 있을까?이 문을 열기 위해 전원 스위치를 찾아야 한다."
+    }
+  },
+  "电闸房间的铁栅门打开了": {
+    "Translation": " The iron gate to the power switch room has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电闸房间的铁栅门打开了",
+      "TW": "電閘房間的鐵柵門開啟了",
+      "US": "The iron gate to the power switch room has opened",
+      "JP": "電池室の鉄 ⁇ 門が開いた。",
+      "KR": "방의 철강 문이 열렸다."
+    }
+  },
+  "豌豆射手：坚果墙你在搞什么幺蛾子，这铁门的声音不对劲啊": {
+    "Translation": "Peashooter: Wall-nut, what are you up to? The sound of this iron door is off.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：坚果墙你在搞什么幺蛾子，这铁门的声音不对劲啊",
+      "TW": "豌豆射手：堅果牆你在搞什麼么蛾子，這鐵門的聲音不對勁啊",
+      "US": "Peashooter: Wall-nut, what are you up to? The sound of this iron door is off.",
+      "JP": "⁇ 豆射手: ナッツの壁 あなたは何をやっているか、この鉄門の音はうまくいかない",
+      "KR": "⁇ 豆 射手:  ⁇ 果 벽 당신이 하는  ⁇ 子, 이 철 문의 소리가 잘못되었습니다."
+    }
+  },
+  "坚果墙：我看看……": {
+    "Translation": "Wall-nut: Let me check...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：我看看……",
+      "TW": "堅果牆：我看看……",
+      "US": "Wall-nut: Let me check...",
+      "JP": "木の壁:見て・・・。",
+      "KR": "옥수수 벽 : 나는 보게 될 것입니다 ..."
+    }
+  },
+  "坚果墙：我超，我不小心把电压调太高了": {
+    "Translation": "Wall-nut: Oh no, I accidentally set the voltage too high.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：我超，我不小心把电压调太高了",
+      "TW": "堅果牆：我超，我不小心把電壓調太高了",
+      "US": "Wall-nut: Oh no, I accidentally set the voltage too high.",
+      "JP": "タグ: 電圧が上手く、気をつけていない",
+      "KR": "나무 벽 : 나는 너무, 나는 전압을 너무 높게 조심하지 않습니다."
+    }
+  },
+  "豌豆射手：大家离这个铁门远点！我感觉这门马上要爆了！": {
+    "Translation": "Peashooter: Everyone, stay away from this iron door! I feel like it's about to explode!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：大家离这个铁门远点！我感觉这门马上要爆了！",
+      "TW": "豌豆射手：大家離這個鐵門遠點！我感覺這門馬上要爆了！",
+      "US": "Peashooter: Everyone, stay away from this iron door! I feel like it's about to explode!",
+      "JP": "鉄の門から遠ざかって!この門はすぐに爆発するような気がします!",
+      "KR": "⁇ 豆射手: 이 철 문에서 멀리하십시오!나는 이 문이 곧 폭발 할 것이라고 느낀다!"
+    }
+  },
+  "豌豆射手:这下水道门怎么被水泥堵住了，大家把这个水泥墙打烂！": {
+    "Translation": "Peashooter: Why is this sewer door blocked with cement? Everyone, smash this cement wall!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手:这下水道门怎么被水泥堵住了，大家把这个水泥墙打烂！",
+      "TW": "豌豆射手:這下水道門怎麼被水泥堵住了，大家把這個水泥牆打爛！",
+      "US": "Peashooter: Why is this sewer door blocked with cement? Everyone, smash this cement wall!",
+      "JP": "⁇ 豆射手:この下水道の門はどのように泥によって閉じ込められ、皆がこの泥の壁を壊す!",
+      "KR": "⁇ 豆 射手: 이 아래 물 도로 문은 어떻게 시멘트에 의해 막혀, 모두가 이 시멘트 벽을 파괴!"
+    }
+  },
+  "一只僵尸找到了一张报纸": {
+    "Translation": " A zombie found a newspaper ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一只僵尸找到了一张报纸",
+      "TW": "一隻殭屍找到了一張報紙",
+      "US": "A zombie found a newspaper",
+      "JP": "ゾンビが新聞を見つけた。",
+      "KR": "좀비가 신문을 발견했다."
+    }
+  },
+  "水泥墙被打烂了": {
+    "Translation": " The cement wall has been smashed ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水泥墙被打烂了",
+      "TW": "水泥牆被打爛了",
+      "US": "The cement wall has been smashed",
+      "JP": "水泥の壁が壊れた。",
+      "KR": "시멘트 벽이 파괴되었습니다."
+    }
+  },
+  "向日葵:前面就是下水道出口了，快去敲戴夫家的门！": {
+    "Translation": "Sunflower: Up ahead is the sewer exit; hurry and knock on Dave's door!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵:前面就是下水道出口了，快去敲戴夫家的门！",
+      "TW": "向日葵:前面就是下水道出口了，快去敲戴夫家的門！",
+      "US": "Sunflower: Up ahead is the sewer exit; hurry and knock on Dave's door!",
+      "JP": "太陽の向こう側は下水道の出口だし、デヴィフの家のドアを叩きなさい!",
+      "KR": "햇빛을 향해 : 앞쪽은 물로 내려가는 출구입니다, 빨리 데이비의 집 문을 두드리십시오!"
+    }
+  },
+  "向日葵：这里离戴夫的卧室很近，大家敲门吵醒他": {
+    "Translation": "Sunflower: We're very close to Dave's bedroom; everyone knock on the door to wake him up.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：这里离戴夫的卧室很近，大家敲门吵醒他",
+      "TW": "向日葵：這裡離戴夫的臥室很近，大家敲門吵醒他",
+      "US": "Sunflower: We're very close to Dave's bedroom; everyone knock on the door to wake him up.",
+      "JP": "デイヴのベッドルームに近いところで、みんなドアを叩き、目覚める。",
+      "KR": "다이프의 침실은 다이프의 침실 근처에 있고, 모두가 문을 두드리고 그를 깨우고 있다."
+    }
+  },
+  "疯狂戴夫：歪比巴卜(大早上的你叫啥啊)": {
+    "Translation": "Crazy Dave: Yippee! What do you want early in the morning?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疯狂戴夫：歪比巴卜(大早上的你叫啥啊)",
+      "TW": "瘋狂戴夫：歪比巴卜(大早上的你叫啥啊)",
+      "US": "Crazy Dave: Yippee! What do you want early in the morning?",
+      "JP": "狂ったデイヴ:バブ(大朝のあなたの名前は何ですか)",
+      "KR": "미친 데이프 : 바브보다 더 어리석은 (오늘 아침 당신의 이름은 무엇입니까)"
+    }
+  },
+  "坚持到戴夫前来开门": {
+    "Translation": " Hold on until Dave comes to open the door ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持到戴夫前来开门",
+      "TW": "堅持到戴夫前來開門",
+      "US": "Hold on until Dave comes to open the door",
+      "JP": "デヴィッドがドアを開くまで。",
+      "KR": "데이비가 문을 열고 나갈 때까지."
+    }
+  },
+  "戴夫：歪比巴卜(我马上来开门)": {
+    "Translation": "Dave: Yippee! I'll be right there to open the door.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "戴夫：歪比巴卜(我马上来开门)",
+      "TW": "戴夫：歪比巴卜(我馬上來開門)",
+      "US": "Dave: Yippee! I'll be right there to open the door.",
+      "JP": "ダビデ:バブより歪む(私はすぐにドアを開く)",
+      "KR": "데이프 : 바브보다 더 어리석은 (나는 즉시 문을 열 것입니다)"
+    }
+  },
+  "检测到存活人类，开始核爆": {
+    "Translation": " Human presence detected, initiating nuclear explosion ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到存活人类，开始核爆",
+      "TW": "檢測到存活人類，開始核爆",
+      "US": "Human presence detected, initiating nuclear explosion",
+      "JP": "人間が生き残り、核爆発が始まる。",
+      "KR": "인류가 살아남을 수 있도록 발견하고 핵폭발이 시작되었습니다."
+    }
+  },
+  "一名玩家获得了土豆雷": {
+    "Translation": " A player has obtained Potato Mine ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了土豆雷",
+      "TW": "一名玩家獲得了土豆雷",
+      "US": "A player has obtained Potato Mine",
+      "JP": "プレイヤーがポテトを手に入れた。",
+      "KR": "한 플레이어가 감자 파이를 얻었습니다."
+    }
+  },
+  "土豆雷已种植": {
+    "Translation": " Potato Mine has been planted ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷已种植",
+      "TW": "土豆雷已種植",
+      "US": "Potato Mine has been planted",
+      "JP": "ポテトが栽培されている。",
+      "KR": "콩나물은 이미 재배되었습니다."
+    }
+  },
+  "关卡2：草坪": {
+    "Translation": " Level 2: Lawn ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡2：草坪",
+      "TW": "關卡2：草坪",
+      "US": "Level 2: Lawn",
+      "JP": "第2章:草地",
+      "KR": "제 2 장 : 잔디"
+    }
+  },
+  "向日葵：几天没见这戴夫把他草坪整了这么多树篱": {
+    "Translation": "Sunflower: I haven't seen Dave for days, and now he has so many hedges in his lawn.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：几天没见这戴夫把他草坪整了这么多树篱",
+      "TW": "向日葵：幾天沒見這戴夫把他草坪整了這麼多樹籬",
+      "US": "Sunflower: I haven't seen Dave for days, and now he has so many hedges in his lawn.",
+      "JP": "久しぶりに、このデフが草を整えたのを見たことがない。",
+      "KR": "며칠 동안 이 다이프가 그의 잔디를 그렇게 많은 나무 잔디로 채우는 것을 보지 못했습니다."
+    }
+  },
+  "豌豆射手：最气的是他的快递还要我们来拿": {
+    "Translation": "Peashooter: The most frustrating part is that we have to pick up his package.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：最气的是他的快递还要我们来拿",
+      "TW": "豌豆射手：最氣的是他的快遞還要我們來拿",
+      "US": "Peashooter: The most frustrating part is that we have to pick up his package.",
+      "JP": "⁇ 豆射手:最も怒っているのは、彼のスピードが私たちを連れて来ることを求めている。",
+      "KR": "⁇ 豆 射手: 가장 화가 난 것은 그의  ⁇ 이 우리에게 가져오라고 요구하는 것입니다."
+    }
+  },
+  "需要一名玩家携带戴夫的快递，这将是通关的必要条件": {
+    "Translation": " A player must carry Dave's package; this is a necessary condition to clear the level ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "需要一名玩家携带戴夫的快递，这将是通关的必要条件",
+      "TW": "需要一名玩家攜帶戴夫的快遞，這將是通關的必要條件",
+      "US": "A player must carry Dave's package; this is a necessary condition to clear the level",
+      "JP": "プレイヤーがデフのスピードメッセージを持ち込む必要があり、これは通貨の必要条件となります。",
+      "KR": "데이프의 신속한 배송을 가진 플레이어가 필요합니다, 이것은 통신의 필수 조건이 될 것입니다."
+    }
+  },
+  "一只僵尸策反了一个豌豆射手": {
+    "Translation": " A zombie has corrupted a Peashooter ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一只僵尸策反了一个豌豆射手",
+      "TW": "一隻殭屍策反了一個豌豆射手",
+      "US": "A zombie has corrupted a Peashooter",
+      "JP": "ゾンビが ⁇ 豆射手を襲う。",
+      "KR": "좀비가  ⁇  총격수에 대항했다."
+    }
+  },
+  "大门将在30秒后打开": {
+    "Translation": " The gate will open in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在30秒后打开",
+      "TW": "大門將在30秒後開啟",
+      "US": "The gate will open in 30 seconds",
+      "JP": "ドアは30秒後に開きます。",
+      "KR": "문은 30초 후에 열립니다."
+    }
+  },
+  "土豆雷已就绪": {
+    "Translation": " Potato Mine is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷已就绪",
+      "TW": "土豆雷已就緒",
+      "US": "Potato Mine is ready",
+      "JP": "ジャガイモは準備完了。",
+      "KR": "콩나물이 준비되었습니다."
+    }
+  },
+  "大门打开了": {
+    "Translation": " The gate has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门打开了",
+      "TW": "大門開啟了",
+      "US": "The gate has opened",
+      "JP": "ドアが開いた。",
+      "KR": "문이 열렸다."
+    }
+  },
+  "豌豆射手：就不知道这戴夫为什么要把这个草坪修的跟迷宫一样": {
+    "Translation": "Peashooter: I wonder why Dave has made this lawn like a maze.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：就不知道这戴夫为什么要把这个草坪修的跟迷宫一样",
+      "TW": "豌豆射手：就不知道這戴夫為什麼要把這個草坪修的跟迷宮一樣",
+      "US": "Peashooter: I wonder why Dave has made this lawn like a maze.",
+      "JP": "⁇ 豆射手:なぜこのデフがこの草を迷宮と同じように修理するのか分からない。",
+      "KR": "⁇ 豆射手: 이 데이프가 왜 이 잔디밭을 미술관과 같은 잔디밭으로 정리해야 하는지 모르겠다."
+    }
+  },
+  "豌豆射手：等会回去了我一定要跳起来给他两豌豆": {
+    "Translation": "Peashooter: When I go back, I will definitely jump and throw two peas at him.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：等会回去了我一定要跳起来给他两豌豆",
+      "TW": "豌豆射手：等會回去了我一定要跳起來給他兩豌豆",
+      "US": "Peashooter: When I go back, I will definitely jump and throw two peas at him.",
+      "JP": "⁇ 豆射手:帰って来るとき、私は彼に二 ⁇ 豆をあげるべきだ。",
+      "KR": "⁇ 豆射手: 돌아올 때 나는 그에게 두 개의  ⁇ 豆을 던져야한다."
+    }
+  },
+  "30秒后木箱消失": {
+    "Translation": " The wooden box will disappear in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后木箱消失",
+      "TW": "30秒後木箱消失",
+      "US": "The wooden box will disappear in 30 seconds",
+      "JP": "30秒後、木箱が消えた。",
+      "KR": "30초 후에 나무 상자가 사라진다."
+    }
+  },
+  "土豆雷：受不了辣，修成迷宫就算了，路上还丢一堆垃圾": {
+    "Translation": "Potato Mine: I can't stand the heat; making this a maze is one thing, but leaving a pile of garbage on the way is too much!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷：受不了辣，修成迷宫就算了，路上还丢一堆垃圾",
+      "TW": "土豆雷：受不了辣，修成迷宮就算了，路上還丟一堆垃圾",
+      "US": "Potato Mine: I can't stand the heat; making this a maze is one thing, but leaving a pile of garbage on the way is too much!",
+      "JP": "土豆雷:耐えられない、迷宮を修理しても、道にもゴミがたくさん捨てられました。",
+      "KR": "감자 雷: 견딜 수 없어, 복구 미로까지도, 도로에 쓰레기통도 낭비"
+    }
+  },
+  "土豆雷：想爆了!": {
+    "Translation": "Potato Mine: I feel like exploding!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷：想爆了!",
+      "TW": "土豆雷：想爆了!",
+      "US": "Potato Mine: I feel like exploding!",
+      "JP": "ジャガイモ:爆発したい!",
+      "KR": "콩나물 : 폭발을 원한다!"
+    }
+  },
+  "向日葵：别急，等会回去再找戴夫说嘛": {
+    "Translation": "Sunflower: Don't rush; we'll talk to Dave when we go back.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：别急，等会回去再找戴夫说嘛",
+      "TW": "向日葵：別急，等會回去再找戴夫說嘛",
+      "US": "Sunflower: Don't rush; we'll talk to Dave when we go back.",
+      "JP": "急いでいけ、またデイヴに戻って来て言いなさい。",
+      "KR": "일단 서두르지 말고, 다시 데이프를 찾아보자."
+    }
+  },
+  "木箱消失了": {
+    "Translation": " The wooden box has disappeared ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木箱消失了",
+      "TW": "木箱消失了",
+      "US": "The wooden box has disappeared",
+      "JP": "木箱が消えた。",
+      "KR": "나무 상자가 사라졌다."
+    }
+  },
+  "35秒后大门打开": {
+    "Translation": " The gate will open in 35 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "35秒后大门打开",
+      "TW": "35秒後大門開啟",
+      "US": "The gate will open in 35 seconds",
+      "JP": "35秒でドアが開きます。",
+      "KR": "35초 후에 문이 열립니다."
+    }
+  },
+  "AFK传送已启动": {
+    "Translation": " AFK teleport has been activated ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK传送已启动",
+      "TW": "AFK傳送已啟動",
+      "US": "AFK teleport has been activated",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "一只僵尸找到了一个惊喜盒子": {
+    "Translation": " A zombie found a surprise box ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一只僵尸找到了一个惊喜盒子",
+      "TW": "一隻殭屍找到了一個驚喜盒子",
+      "US": "A zombie found a surprise box",
+      "JP": "ゾンビがサプライズボックスを見つけた。",
+      "KR": "좀비가 깜짝 선물 상자를 발견했습니다."
+    }
+  },
+  "40秒后木板消失": {
+    "Translation": " The wooden board will disappear in 40 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒后木板消失",
+      "TW": "40秒後木板消失",
+      "US": "The wooden board will disappear in 40 seconds",
+      "JP": "40秒後、木板が消えた。",
+      "KR": "40초 후에 나무판이 사라졌다."
+    }
+  },
+  "木板消失了": {
+    "Translation": " The wooden board has disappeared ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木板消失了",
+      "TW": "木板消失了",
+      "US": "The wooden board has disappeared",
+      "JP": "木板が消えた。",
+      "KR": "나무는 사라졌다."
+    }
+  },
+  "20秒后大门打开": {
+    "Translation": " The gate will open in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后大门打开",
+      "TW": "20秒後大門開啟",
+      "US": "The gate will open in 20 seconds",
+      "JP": "20秒後、ドアが開きます。",
+      "KR": "20초 후에 문이 열립니다."
+    }
+  },
+  "豌豆射手：每次到这我都会想起后院的睡莲兄": {
+    "Translation": "Peashooter: Every time I come here, I think of my brother the Water Lily in the backyard.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：每次到这我都会想起后院的睡莲兄",
+      "TW": "豌豆射手：每次到這我都會想起後院的睡蓮兄",
+      "US": "Peashooter: Every time I come here, I think of my brother the Water Lily in the backyard.",
+      "JP": "⁇ 豆射手:ここに来るたびに私は後ろの庭の寝る兄弟を思い出す。",
+      "KR": "⁇ 豆射手: 이곳에 오면 언제나 나는 뒤뜰의 잠든 린 형제를 기억한다."
+    }
+  },
+  "向日葵：那等会休息一下去后院看下他吧": {
+    "Translation": "Sunflower: Let's take a break later and check on him in the backyard.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：那等会休息一下去后院看下他吧",
+      "TW": "向日葵：那等會休息一下去後院看下他吧",
+      "US": "Sunflower: Let's take a break later and check on him in the backyard.",
+      "JP": "後ろの庭で休んで、見てみよう。",
+      "KR": "햇살: 그때는 잠시 휴식을 취하고 뒤쪽에 가서 그를 보라."
+    }
+  },
+  "30秒后大门打开": {
+    "Translation": " The gate will open in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后大门打开",
+      "TW": "30秒後大門開啟",
+      "US": "The gate will open in 30 seconds",
+      "JP": "30秒後、ドアが開きます。",
+      "KR": "30초 후에 문이 열립니다."
+    }
+  },
+  "坚果墙：寒冰菇老哥？怎么在这个地方待着": {
+    "Translation": "Wall-nut: Ice Mushroom? What are you doing here?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：寒冰菇老哥？怎么在这个地方待着",
+      "TW": "堅果牆：寒冰菇老哥？怎麼在這個地方待著",
+      "US": "Wall-nut: Ice Mushroom? What are you doing here?",
+      "JP": "アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム・アイスクリーム",
+      "KR": "옥수수 벽 : 차가운 얼음 형제?이 곳에 어떻게 머물 수 있습니까?"
+    }
+  },
+  "寒冰菇：等了好久了终于有人能来接我了，这草坪上就这个冰箱凉快点，差点就要化了": {
+    "Translation": "Ice Mushroom: I've been waiting for a long time for someone to come pick me up. This lawn is just too hot; I was almost melting!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒冰菇：等了好久了终于有人能来接我了，这草坪上就这个冰箱凉快点，差点就要化了",
+      "TW": "寒冰菇：等了好久了終於有人能來接我了，這草坪上就這個冰箱涼快點，差點就要化了",
+      "US": "Ice Mushroom: I've been waiting for a long time for someone to come pick me up. This lawn is just too hot; I was almost melting!",
+      "JP": "寒いアイスクリーム:久しぶりに、ついに誰かが私を迎えに来て、この草の上に、この冷蔵庫が冷やして、ほぼ変わるだろう。",
+      "KR": "추운 얼음 : 오래 기다렸고, 마침내 누군가가 나를 데리고 와서, 이 잔디 위에 이 냉장고가 차갑게, 거의 변할 것입니다."
+    }
+  },
+  "需要两扇门均有人在才能打开": {
+    "Translation": " Both doors need to have players present to open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "需要两扇门均有人在才能打开",
+      "TW": "需要兩扇門均有人在才能開啟",
+      "US": "Both doors need to have players present to open",
+      "JP": "",
+      "KR": "두 개의 문을 열어야 할 사람은 누구나"
+    }
+  },
+  "一名玩家获得了寒冰菇": {
+    "Translation": " A player has obtained Ice Mushroom ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了寒冰菇",
+      "TW": "一名玩家獲得了寒冰菇",
+      "US": "A player has obtained Ice Mushroom",
+      "JP": "一人のプレイヤーが冷凍アイスクリームを獲得した。",
+      "KR": "한 플레이어가 차가운 얼음을 얻었습니다."
+    }
+  },
+  "两扇门将在30秒后同时打开": {
+    "Translation": " Both doors will open simultaneously in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "两扇门将在30秒后同时打开",
+      "TW": "兩扇門將在30秒後同時開啟",
+      "US": "Both doors will open simultaneously in 30 seconds",
+      "JP": "二つのドアは30秒後に同時に開きます。",
+      "KR": "두 개의 문은 30 초 후에 동시에 열립니다."
+    }
+  },
+  "坚果墙：不得不说这个凉亭修的还是很不错的，要是没事的话我就到这来睡午觉": {
+    "Translation": "Wall-nut: I have to say, this gazebo is quite well built. If I had nothing to do, I would come here for a nap.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：不得不说这个凉亭修的还是很不错的，要是没事的话我就到这来睡午觉",
+      "TW": "堅果牆：不得不說這個涼亭修的還是很不錯的，要是沒事的話我就到這來睡午覺",
+      "US": "Wall-nut: I have to say, this gazebo is quite well built. If I had nothing to do, I would come here for a nap.",
+      "JP": "ナッツウォール:この冷蔵庫修理がいいか、いいか、もし大丈夫ならここに来て昼寝する。",
+      "KR": "옥수수 벽 : 이 냉정한 벽이 괜찮다고 말해야 했는데, 괜찮으면 저녁에 잠자리에 오게 될거에요."
+    }
+  },
+  "大门将在65秒后打开": {
+    "Translation": " The gate will open in 65 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在65秒后打开",
+      "TW": "大門將在65秒後開啟",
+      "US": "The gate will open in 65 seconds",
+      "JP": "ドアは65秒で開きます。",
+      "KR": "문은 65초 후에 열립니다."
+    }
+  },
+  "还剩30秒": {
+    "Translation": " 30 seconds remaining ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩30秒",
+      "TW": "還剩30秒",
+      "US": "30 seconds remaining",
+      "JP": "残り30秒。",
+      "KR": "30초 남았습니다."
+    }
+  },
+  "豌豆射手：终于要到了，等会得去敲门让戴夫开门": {
+    "Translation": "Peashooter: We're finally getting there; I need to knock on the door and let Dave in.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：终于要到了，等会得去敲门让戴夫开门",
+      "TW": "豌豆射手：終於要到了，等會得去敲門讓戴夫開門",
+      "US": "Peashooter: We're finally getting there; I need to knock on the door and let Dave in.",
+      "JP": "⁇ 豆射手:ようやく到着し、ドアを叩き、デフがドアを開くのを待つ。",
+      "KR": "⁇ 豆 射手: 마침내 다가오고, 다이프가 문을 열어야 할 때까지"
+    }
+  },
+  "土豆雷：……我已经快忍不住了，快走吧": {
+    "Translation": "Potato Mine: ...I can barely hold on; let's go quickly.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷：……我已经快忍不住了，快走吧",
+      "TW": "土豆雷：……我已經快忍不住了，快走吧",
+      "US": "Potato Mine: ...I can barely hold on; let's go quickly.",
+      "JP": "トウモロコシ:もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう、もう",
+      "KR": "콩나물 : 나는 견딜 수 없습니다, 빨리 가자."
+    }
+  },
+  "最终的栅栏门将在50秒后打开": {
+    "Translation": " The final fence gate will open in 50 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最终的栅栏门将在50秒后打开",
+      "TW": "最終的柵欄門將在50秒後開啟",
+      "US": "The final fence gate will open in 50 seconds",
+      "JP": "最後の壁のドアは50秒後に開きます。",
+      "KR": "최종 벽돌 문은 50 초 후에 열립니다."
+    }
+  },
+  "去敲戴夫的门": {
+    "Translation": " Go knock on Dave's door ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去敲戴夫的门",
+      "TW": "去敲戴夫的門",
+      "US": "Go knock on Dave's door",
+      "JP": "デイヴのドアを叩く。",
+      "KR": "데이브의 문을 두드리며"
+    }
+  },
+  "向日葵：戴夫！你的快递到了，快开门！": {
+    "Translation": "Sunflower: Dave! Your package has arrived; open the door quickly!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：戴夫！你的快递到了，快开门！",
+      "TW": "向日葵：戴夫！你的快遞到了，快開門！",
+      "US": "Sunflower: Dave! Your package has arrived; open the door quickly!",
+      "JP": "デイヴィッド!お送りが来て、すぐドアを開け!",
+      "KR": ""
+    }
+  },
+  "疯狂戴夫：拿到了嘛？让我看看呢": {
+    "Translation": "Crazy Dave: Did you get it? Let me see!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疯狂戴夫：拿到了嘛？让我看看呢",
+      "TW": "瘋狂戴夫：拿到了嘛？讓我看看呢",
+      "US": "Crazy Dave: Did you get it? Let me see!",
+      "JP": "クレイジー・デイヴ:何を得た?見てあげて",
+      "KR": "미친 데이프 : 무엇을 얻었습니까? 보자"
+    }
+  },
+  "使用快递包裹": {
+    "Translation": " Use the package ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用快递包裹",
+      "TW": "使用快遞包裹",
+      "US": "Use the package",
+      "JP": "スピードパッケージ使用",
+      "KR": "빠른 배송 패키지를 사용합니다."
+    }
+  },
+  "疯狂戴夫：umm，确实是这个包裹": {
+    "Translation": "Crazy Dave: Umm, this is indeed the package.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疯狂戴夫：umm，确实是这个包裹",
+      "TW": "瘋狂戴夫：umm，確實是這個包裹",
+      "US": "Crazy Dave: Umm, this is indeed the package.",
+      "JP": "やっぱり、あのパッケージだよなぁ。",
+      "KR": "미친 데이프 :umm, 정말이 패키지입니다."
+    }
+  },
+  "疯狂戴夫：马上我来给你开门": {
+    "Translation": "Crazy Dave: I'll open the door for you right away.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疯狂戴夫：马上我来给你开门",
+      "TW": "瘋狂戴夫：馬上我來給你開門",
+      "US": "Crazy Dave: I'll open the door for you right away.",
+      "JP": "クレイジー・デイフ:すぐにドアを開ける。",
+      "KR": "미친 데이프 : 나는 곧 당신에게 문을 열 것입니다."
+    }
+  },
+  "检测到人类存活，启用核爆": {
+    "Translation": " Human presence detected, initiating nuclear explosion ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "检测到人类存活，启用核爆",
+      "TW": "檢測到人類存活，啟用核爆",
+      "US": "Human presence detected, initiating nuclear explosion",
+      "JP": "人間の生存を検出し、核爆弾を起動",
+      "KR": "인간이 생존을 발견하고 핵폭발을 활성화합니다."
+    }
+  },
+  "一名玩家获得了大嘴花": {
+    "Translation": " A player has obtained Chomper ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了大嘴花",
+      "TW": "一名玩家獲得了大嘴花",
+      "US": "A player has obtained Chomper",
+      "JP": "プレイヤーが大きな花を手に入れた。",
+      "KR": "한 플레이어가 큰 입 꽃을 얻었다."
+    }
+  },
+  "关卡3：泳池": {
+    "Translation": " Level 3: Pool ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡3：泳池",
+      "TW": "關卡3：泳池",
+      "US": "Level 3: Pool",
+      "JP": "タイトル3:プール",
+      "KR": "제 3 장 : 수영장"
+    }
+  },
+  "豌豆射手：这戴夫什么时候把后院的草坪全铲掉了": {
+    "Translation": "Peashooter: When did Dave remove all the grass from the backyard?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：这戴夫什么时候把后院的草坪全铲掉了",
+      "TW": "豌豆射手：這戴夫什麼時候把後院的草坪全剷掉了",
+      "US": "Peashooter: When did Dave remove all the grass from the backyard?",
+      "JP": "⁇ 豆射手:このデフはいつ後ろの庭の草を全部破壊したのか",
+      "KR": "⁇ 豆 射手: 이 데이프는 언제 뒤뜰의 풀 전체를 찢어 버렸습니까?"
+    }
+  },
+  "寒冰菇：一整片全是池塘，都不知道往哪走了": {
+    "Translation": "Ice Mushroom: It's all ponds here; I don't know where to go.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒冰菇：一整片全是池塘，都不知道往哪走了",
+      "TW": "寒冰菇：一整片全是池塘，都不知道往哪走了",
+      "US": "Ice Mushroom: It's all ponds here; I don't know where to go.",
+      "JP": "寒いアイスクリーム:全片は池で、どこへ行ったかわからない。",
+      "KR": "얼음 냄비 : 전체 부분은 바다, 어디로 가는지 모르겠다."
+    }
+  },
+  "坚果墙：右边好像就是入口，那有个牌子不知道上面写的啥": {
+    "Translation": "Wall-nut: It seems the entrance is on the right; there's a sign there, but I don't know what it says.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：右边好像就是入口，那有个牌子不知道上面写的啥",
+      "TW": "堅果牆：右邊好像就是入口，那有個牌子不知道上面寫的啥",
+      "US": "Wall-nut: It seems the entrance is on the right; there's a sign there, but I don't know what it says.",
+      "JP": "ナッツウォール:右側は入り口のようで、そこには、上に何が書かれているかわからない標識がある。",
+      "KR": "오른쪽에는 입구가 있는 것처럼 보이고, 그 위에 무엇이 기록되어 있는지 모르는 표지판이 있다."
+    }
+  },
+  "大嘴花吃掉了一只僵尸": {
+    "Translation": " Chomper has eaten a zombie ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大嘴花吃掉了一只僵尸",
+      "TW": "大嘴花吃掉了一隻殭屍",
+      "US": "Chomper has eaten a zombie",
+      "JP": "大口花がゾンビを食べた。",
+      "KR": "큰 입의 꽃이 좀비를 먹었다."
+    }
+  },
+  "警告：植物不能直接种在水里": {
+    "Translation": " Warning: Plants cannot be directly planted in water ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告：植物不能直接种在水里",
+      "TW": "警告：植物不能直接種在水裡",
+      "US": "Warning: Plants cannot be directly planted in water",
+      "JP": "警告:植物は水に直接植えられない。",
+      "KR": "경고: 식물은 물에 직접 심지 않습니다."
+    }
+  },
+  "豌豆射手：大家都看清楚警告了吧，我要按按钮咯": {
+    "Translation": "Peashooter: Everyone see the warning clearly? I'm about to press the button.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：大家都看清楚警告了吧，我要按按钮咯",
+      "TW": "豌豆射手：大家都看清楚警告了吧，我要按按鈕咯",
+      "US": "Peashooter: Everyone see the warning clearly? I'm about to press the button.",
+      "JP": "誰もが警告している、ボタンを押す。",
+      "KR": "⁇ 豆射手: 모두가 명확하게 경고를 보았습니다, 나는 버튼을 눌러야합니다."
+    }
+  },
+  "通往池塘的道路将在20秒后出现": {
+    "Translation": " The path to the pond will appear in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往池塘的道路将在20秒后出现",
+      "TW": "通往池塘的道路將在20秒後出現",
+      "US": "The path to the pond will appear in 20 seconds",
+      "JP": "池への道は20秒後に現れる。",
+      "KR": "바다로 가는 길은 20초 후에 나타날 것이다."
+    }
+  },
+  "通往第二个岛的桥将在20秒后开放": {
+    "Translation": " The bridge to the second island will open in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往第二个岛的桥将在20秒后开放",
+      "TW": "通往第二個島的橋將在20秒後開放",
+      "US": "The bridge to the second island will open in 20 seconds",
+      "JP": "",
+      "KR": "두 번째 섬으로 가는 다리가 20초 후에 열립니다."
+    }
+  },
+  "大嘴花已就绪": {
+    "Translation": " Chomper is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大嘴花已就绪",
+      "TW": "大嘴花已就緒",
+      "US": "Chomper is ready",
+      "JP": "口の花は準備が整った。",
+      "KR": "넓은 입의 꽃이 준비되었습니다."
+    }
+  },
+  "木桥已开放": {
+    "Translation": " The wooden bridge is open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木桥已开放",
+      "TW": "木橋已開放",
+      "US": "The wooden bridge is open",
+      "JP": "木橋が開かれている。",
+      "KR": "나무 다리가 열렸다."
+    }
+  },
+  "左路木桥将在20秒后开放": {
+    "Translation": " The left wooden bridge will open in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路木桥将在20秒后开放",
+      "TW": "左路木橋將在20秒後開放",
+      "US": "The left wooden bridge will open in 20 seconds",
+      "JP": "左路木橋は20秒で開かれる。",
+      "KR": "왼쪽 도로 다리가 20초 후에 열립니다."
+    }
+  },
+  "右路木桥将在34秒后开放": {
+    "Translation": " The right wooden bridge will open in 34 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右路木桥将在34秒后开放",
+      "TW": "右路木橋將在34秒後開放",
+      "US": "The right wooden bridge will open in 34 seconds",
+      "JP": "右路木橋は34秒で開かれる。",
+      "KR": "오른쪽 도로 나무 다리가 34초 후에 열립니다."
+    }
+  },
+  "左路木桥已开放": {
+    "Translation": " The left wooden bridge is now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路木桥已开放",
+      "TW": "左路木橋已開放",
+      "US": "The left wooden bridge is now open",
+      "JP": "左の橋が開かれている。",
+      "KR": "왼쪽 다리가 열렸다."
+    }
+  },
+  "右路木桥已开放": {
+    "Translation": " The right wooden bridge is now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右路木桥已开放",
+      "TW": "右路木橋已開放",
+      "US": "The right wooden bridge is now open",
+      "JP": "右の橋が開かれている。",
+      "KR": "오른쪽 다리가 열려 있습니다."
+    }
+  },
+  "土豆雷：那是睡莲兄吗？他怎么在这个地方": {
+    "Translation": "Potato Mine: Is that Brother Water Lily? What is he doing here?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷：那是睡莲兄吗？他怎么在这个地方",
+      "TW": "土豆雷：那是睡蓮兄嗎？他怎麼在這個地方",
+      "US": "Potato Mine: Is that Brother Water Lily? What is he doing here?",
+      "JP": "トーティー・レイ:それは寝るライン兄弟ですか? 彼はどうしてこの場所にいるのか?",
+      "KR": ""
+    }
+  },
+  "豌豆射手：睡莲兄怎么在这个地方玩啊": {
+    "Translation": "Peashooter: What is Brother Water Lily doing here?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：睡莲兄怎么在这个地方玩啊",
+      "TW": "豌豆射手：睡蓮兄怎麼在這個地方玩啊",
+      "US": "Peashooter: What is Brother Water Lily doing here?",
+      "JP": "⁇ 豆射手:寝るリオン兄弟はどうやってこの場所で遊ぶの?",
+      "KR": "⁇ 豆射手: 잠든 린 형제는 이 곳에서 어떻게 놀 수 있습니까?"
+    }
+  },
+  "一名玩家获得了睡莲": {
+    "Translation": " A player has obtained Water Lily ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了睡莲",
+      "TW": "一名玩家獲得了睡蓮",
+      "US": "A player has obtained Water Lily",
+      "JP": "プレイヤーが眠りについた。",
+      "KR": "한 명의 선수가 잠자리를 잡았다."
+    }
+  },
+  "睡莲：毁灭菇昨天跑来借我电视看，到现在都不还我，伤心了": {
+    "Translation": "Water Lily: The Doom Mushroom borrowed my TV to watch yesterday and hasn't returned it yet; I'm sad.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "睡莲：毁灭菇昨天跑来借我电视看，到现在都不还我，伤心了",
+      "TW": "睡蓮：毀滅菇昨天跑來借我電視看，到現在都不還我，傷心了",
+      "US": "Water Lily: The Doom Mushroom borrowed my TV to watch yesterday and hasn't returned it yet; I'm sad.",
+      "JP": "寝林:破壊のミルク昨日走って私にテレビを見るために借りて、今まで返さない、悲しい",
+      "KR": "졸린: 파괴 곰팡이 어제 달려 내게 텔레비전을 빌려보고, 지금까지 나를 돌려주지 않았다, 슬프다"
+    }
+  },
+  "寒冰菇：这毁灭菇还是老样子啊，去看下他在干嘛？": {
+    "Translation": "Ice Mushroom: That Doom Mushroom is still the same; let's go see what he's up to.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒冰菇：这毁灭菇还是老样子啊，去看下他在干嘛？",
+      "TW": "寒冰菇：這毀滅菇還是老樣子啊，去看下他在幹嘛？",
+      "US": "Ice Mushroom: That Doom Mushroom is still the same; let's go see what he's up to.",
+      "JP": "冷凍アイスクリーム:この破壊ミルクは古いか、見て何をしているのか?",
+      "KR": "냉미미 : 이 파괴미미는 오래된 것처럼 보인다, 그가 무엇을 하고 있는지 보라?"
+    }
+  },
+  "睡莲：他在中间的岛上，那边只能走那个跳水台过去": {
+    "Translation": "Water Lily: He's on the middle island; we can only cross using that diving board.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "睡莲：他在中间的岛上，那边只能走那个跳水台过去",
+      "TW": "睡蓮：他在中間的島上，那邊只能走那個跳水臺過去",
+      "US": "Water Lily: He's on the middle island; we can only cross using that diving board.",
+      "JP": "寝林:彼は中間の島にいるが、そこから飛び降り道を通るしかない。",
+      "KR": "⁇ 린: 그는 중간 섬에, 그 옆에만 그 점프 수족관을 통과 할 수 있습니다."
+    }
+  },
+  "豌豆射手：行，走吧": {
+    "Translation": "Peashooter: Alright, let's go.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：行，走吧",
+      "TW": "豌豆射手：行，走吧",
+      "US": "Peashooter: Alright, let's go.",
+      "JP": "⁇ 豆射手:はい、行こう。",
+      "KR": ""
+    }
+  },
+  "木桥将在50秒后开放": {
+    "Translation": " The wooden bridge will open in 50 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木桥将在50秒后开放",
+      "TW": "木橋將在50秒後開放",
+      "US": "The wooden bridge will open in 50 seconds",
+      "JP": "木橋は50秒で開かれます。",
+      "KR": "다리가 50초 후에 열릴 예정입니다."
+    }
+  },
+  "通往岸上的木桥将在40秒后开放": {
+    "Translation": " The wooden bridge to the shore will open in 40 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往岸上的木桥将在40秒后开放",
+      "TW": "通往岸上的木橋將在40秒後開放",
+      "US": "The wooden bridge to the shore will open in 40 seconds",
+      "JP": "海岸への木橋は40秒後に開放される。",
+      "KR": "해안에 도달하는 나무 다리가 40초 후에 열립니다."
+    }
+  },
+  "一只僵尸找到了一辆雪橇车": {
+    "Translation": " A zombie found a sled ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一只僵尸找到了一辆雪橇车",
+      "TW": "一隻殭屍找到了一輛雪橇車",
+      "US": "A zombie found a sled",
+      "JP": "ゾンビが雪の車を見つけた。",
+      "KR": "좀비가 차를 발견했다."
+    }
+  },
+  "木桥已经开放": {
+    "Translation": " The wooden bridge is now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木桥已经开放",
+      "TW": "木橋已經開放",
+      "US": "The wooden bridge is now open",
+      "JP": "木の橋が開かれている。",
+      "KR": "나무 다리가 열렸다."
+    }
+  },
+  "豌豆射手：那边应该就是跳水台了，从跳水台跳到中间的岛上吧": {
+    "Translation": "Peashooter: That should be the diving board; let's jump to the middle island from there.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：那边应该就是跳水台了，从跳水台跳到中间的岛上吧",
+      "TW": "豌豆射手：那邊應該就是跳水臺了，從跳水臺跳到中間的島上吧",
+      "US": "Peashooter: That should be the diving board; let's jump to the middle island from there.",
+      "JP": "⁇ 豆射手:そこ側は水道を飛び降り、水道から水道を飛び降り、中間の島に飛び降りる。",
+      "KR": "⁇ 豆射手: 그 쪽은 물판에서 점프하여 중간에 있는 섬으로 점프해야 한다."
+    }
+  },
+  "坚果墙：这跳水台声音不太对啊，怎么跟要垮了一样": {
+    "Translation": "Wall-nut: The diving board doesn't sound right; it sounds like it's about to collapse.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：这跳水台声音不太对啊，怎么跟要垮了一样",
+      "TW": "堅果牆：這跳水臺聲音不太對啊，怎麼跟要垮了一樣",
+      "US": "Wall-nut: The diving board doesn't sound right; it sounds like it's about to collapse.",
+      "JP": "ナッツウォール:このジャンプ・ウォーターの音はあまり正しくない、どうして崩壊するのか",
+      "KR": "옥수수 벽: 이 점프 수족관 소리가 잘못되었는데, 어떻게 붕괴해야 하는가?"
+    }
+  },
+  "豌豆射手：完了！忘了坚果墙你特别重了，再这样下去这木板要坏掉的": {
+    "Translation": "Peashooter: Oh no! I forgot Wall-nut, you're especially heavy; if this keeps up, the board will break!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：完了！忘了坚果墙你特别重了，再这样下去这木板要坏掉的",
+      "TW": "豌豆射手：完了！忘了堅果牆你特別重了，再這樣下去這木板要壞掉的",
+      "US": "Peashooter: Oh no! I forgot Wall-nut, you're especially heavy; if this keeps up, the board will break!",
+      "JP": "⁇ 豆射手:終わった! 忘れ ナッツの壁 あなたは特に重い、次にこの木板が壊れる",
+      "KR": "⁇ 豆 射手: 끝났다! 잊어 버린 견과 벽 당신은 특히 무거워, 다시 이렇게 내려가 이 나무 플레이트는 파괴 될 것입니다"
+    }
+  },
+  "豌豆射手：大家赶紧往下面跳，注意别掉水里了！": {
+    "Translation": "Peashooter: Everyone, jump down quickly, and be careful not to fall into the water!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：大家赶紧往下面跳，注意别掉水里了！",
+      "TW": "豌豆射手：大家趕緊往下面跳，注意別掉水裡了！",
+      "US": "Peashooter: Everyone, jump down quickly, and be careful not to fall into the water!",
+      "JP": "⁇ 豆射手:みんな急いで下に飛び降りて、水に落ちないように注意!",
+      "KR": "⁇ 豆射手: 모두 빨리 아래로 뛰어 내려 물에 빠지지 마십시오!"
+    }
+  },
+  "睡莲：毁灭菇就在前面": {
+    "Translation": "Water Lily: The Doom Mushroom is right ahead.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "睡莲：毁灭菇就在前面",
+      "TW": "睡蓮：毀滅菇就在前面",
+      "US": "Water Lily: The Doom Mushroom is right ahead.",
+      "JP": "",
+      "KR": "잠들기 : 파괴 곰팡이가 앞에 있습니다."
+    }
+  },
+  "一层跳水台已开放": {
+    "Translation": " The first level of the diving board is now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一层跳水台已开放",
+      "TW": "一層跳水臺已開放",
+      "US": "The first level of the diving board is now open",
+      "JP": "",
+      "KR": "한 층의 빙하가 열려있다."
+    }
+  },
+  "豌豆射手：走，去看下他到底在看什么东西这么起劲": {
+    "Translation": "Peashooter: Let's go see what he's so excited about.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：走，去看下他到底在看什么东西这么起劲",
+      "TW": "豌豆射手：走，去看下他到底在看什麼東西這麼起勁",
+      "US": "Peashooter: Let's go see what he's so excited about.",
+      "JP": "⁇ 豆射手:行って、彼が実際に何を見ているのか見てみよう。",
+      "KR": "⁇ 豆 총격수 : 가서 그가 정말로 무엇을 보고 있는지 보자."
+    }
+  },
+  "上层跳水台的木板烂掉了": {
+    "Translation": " The board of the upper diving platform has rotted ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上层跳水台的木板烂掉了",
+      "TW": "上層跳水臺的木板爛掉了",
+      "US": "The board of the upper diving platform has rotted",
+      "JP": "上階の水道の木板が壊れてしまいました。",
+      "KR": "위층에 있는 물판의 나무판이 무너졌다."
+    }
+  },
+  "豌豆射手：嘿，毁灭菇": {
+    "Translation": "Peashooter: Hey, Doom Mushroom.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：嘿，毁灭菇",
+      "TW": "豌豆射手：嘿，毀滅菇",
+      "US": "Peashooter: Hey, Doom Mushroom.",
+      "JP": "⁇ 豆射手:ああ、クジラを破壊する",
+      "KR": "⁇   ⁇  총격수 : Hey, 파괴  ⁇"
+    }
+  },
+  "豌豆射手：电视看啥看那么久呢，该还给睡莲了吧": {
+    "Translation": "Peashooter: What are you watching on the TV for so long? You should return it to Water Lily.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：电视看啥看那么久呢，该还给睡莲了吧",
+      "TW": "豌豆射手：電視看啥看那麼久呢，該還給睡蓮了吧",
+      "US": "Peashooter: What are you watching on the TV for so long? You should return it to Water Lily.",
+      "JP": "タイトル: テレビを見るのに、久しぶりに寝る。",
+      "KR": "⁇ 豆射手: TV를 보는 데 너무 오래 걸리니, 다시 잠들어야 한다."
+    }
+  },
+  "向日葵：毁灭菇？": {
+    "Translation": "Sunflower: Doom Mushroom?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：毁灭菇？",
+      "TW": "向日葵：毀滅菇？",
+      "US": "Sunflower: Doom Mushroom?",
+      "JP": "太陽を滅ぼすか?",
+      "KR": "태양을 멸망시키는 것?"
+    }
+  },
+  "寒冰菇：他怕不是看上瘾了，把他电视的电闸关了得了": {
+    "Translation": "Ice Mushroom: He must be addicted to watching; just turn off the power to his TV.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寒冰菇：他怕不是看上瘾了，把他电视的电闸关了得了",
+      "TW": "寒冰菇：他怕不是看上癮了，把他電視的電閘關了得了",
+      "US": "Ice Mushroom: He must be addicted to watching; just turn off the power to his TV.",
+      "JP": "冷凍アイスクリーム:彼は依存症を見ないことを恐れ、彼のテレビの電波を閉じた。",
+      "KR": "차가운 아이스크림 : 그는 중독을 보지 못하고, 그의 텔레비전의 전기 문을 끄는 것을 두려워했다."
+    }
+  },
+  "通往电闸的路已开启": {
+    "Translation": " The path to the power switch is now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往电闸的路已开启",
+      "TW": "通往電閘的路已開啟",
+      "US": "The path to the power switch is now open",
+      "JP": "電波への道が開かれている。",
+      "KR": "전기선으로 가는 길이 열려있다."
+    }
+  },
+  "坚果墙：按下这个就可以把他电视的电断了": {
+    "Translation": "Wall-nut: Press this to cut off the power to his TV.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：按下这个就可以把他电视的电断了",
+      "TW": "堅果牆：按下這個就可以把他電視的電斷了",
+      "US": "Wall-nut: Press this to cut off the power to his TV.",
+      "JP": "ナッツウォール:これを押すと、彼のテレビを電断する",
+      "KR": "나무 벽 : 이를 눌러서 그의 TV를 전기를 끊을 수 있습니다."
+    }
+  },
+  "毁灭菇：NO!我的电视！我的抛瓦！": {
+    "Translation": "Doom Mushroom: NO! My TV! My tiles!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毁灭菇：NO!我的电视！我的抛瓦！",
+      "TW": "毀滅菇：NO!我的電視！我的拋瓦！",
+      "US": "Doom Mushroom: NO! My TV! My tiles!",
+      "JP": "タイトル:ノー!私のテレビ!私のゴミ!",
+      "KR": "나의 텔레비전! 나의 망가진! 나의 망가진"
+    }
+  },
+  "豌豆射手：别占着电视了，睡莲兄想看了": {
+    "Translation": "Peashooter: Don't hog the TV; Brother Water Lily wants to watch it.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：别占着电视了，睡莲兄想看了",
+      "TW": "豌豆射手：別佔著電視了，睡蓮兄想看了",
+      "US": "Peashooter: Don't hog the TV; Brother Water Lily wants to watch it.",
+      "JP": "タイトル: テレビを占めないで、寝るリンド・ブラザーが見たい",
+      "KR": "⁇ 豆射手: TV를 차지하지 마세요, 잠든 린 형제가 보고 싶어합니다."
+    }
+  },
+  "向日葵：？？！": {
+    "Translation": "Sunflower: ??!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：？？！",
+      "TW": "向日葵：？？！",
+      "US": "Sunflower: ??!",
+      "JP": "太陽に・・・!?",
+      "KR": "햇빛이 햇빛이 햇빛이 햇빛이?"
+    }
+  },
+  "坚果墙：我超，没人跟我说这个电闸会把天线炸掉啊！": {
+    "Translation": "Wall-nut: Oh no, no one told me that this power switch would blow up the antenna!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：我超，没人跟我说这个电闸会把天线炸掉啊！",
+      "TW": "堅果牆：我超，沒人跟我說這個電閘會把天線炸掉啊！",
+      "US": "Wall-nut: Oh no, no one told me that this power switch would blow up the antenna!",
+      "JP": "ナッツウォール:私は超、誰も私にこの電波がアンテナを爆発させるなんて言ってくれません!",
+      "KR": "나무 벽 : 나는 슈퍼, 아무도 나에게 이 전기 벽이 안테나를 폭발시킬 것이라고 말하지 않았다!"
+    }
+  },
+  "疯狂戴夫：你们在搞什么飞机！我屋顶怎么爆了！": {
+    "Translation": "Crazy Dave: What are you doing? Why did my roof explode!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疯狂戴夫：你们在搞什么飞机！我屋顶怎么爆了！",
+      "TW": "瘋狂戴夫：你們在搞什麼飛機！我屋頂怎麼爆了！",
+      "US": "Crazy Dave: What are you doing? Why did my roof explode!",
+      "JP": "飛行機はどうやって飛んでるの?屋根はどうやって飛んでるの?",
+      "KR": "미친 데이프 : 당신은 어떤 비행기를 만들고 있습니까?내 지붕이 어떻게 폭발했습니까?"
+    }
+  },
+  "传送电箱处人类回到主岛": {
+    "Translation": " Humans are being teleported back to the main island ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "传送电箱处人类回到主岛",
+      "TW": "傳送電箱處人類回到主島",
+      "US": "Humans are being teleported back to the main island",
+      "JP": "電池を送り、人類が主島に戻る。",
+      "KR": "전기 탱크를 인류에게 돌려주기"
+    }
+  },
+  "豌豆射手：坏了": {
+    "Translation": "Peashooter: Oh no!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：坏了",
+      "TW": "豌豆射手：壞了",
+      "US": "Peashooter: Oh no!",
+      "JP": "⁇ 豆射手:壊れた",
+      "KR": "⁇   ⁇  총격수 : 깨진"
+    }
+  },
+  "豌豆射手：这下都没电视看了，一起去修天线吧": {
+    "Translation": "Peashooter: Now we have no TV to watch; let's go fix the antenna.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：这下都没电视看了，一起去修天线吧",
+      "TW": "豌豆射手：這下都沒電視看了，一起去修天線吧",
+      "US": "Peashooter: Now we have no TV to watch; let's go fix the antenna.",
+      "JP": "テレビは見てないし、アンテナを修理しよう。",
+      "KR": "⁇ 豆射手: 지금은 TV를 보지 못하고, 안테나를 고치자."
+    }
+  },
+  "睡莲：走这边，那边上岸快": {
+    "Translation": "Water Lily: This way, it's quicker to get ashore.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "睡莲：走这边，那边上岸快",
+      "TW": "睡蓮：走這邊，那邊上岸快",
+      "US": "Water Lily: This way, it's quicker to get ashore.",
+      "JP": "こっちへ行って、あっちへ行って。",
+      "KR": "이 쪽으로 가서, 그 쪽으로 가서, 그 쪽으로 가서"
+    }
+  },
+  "土豆雷：大家快走了！": {
+    "Translation": "Potato Mine: Everyone, hurry up and go!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷：大家快走了！",
+      "TW": "土豆雷：大家快走了！",
+      "US": "Potato Mine: Everyone, hurry up and go!",
+      "JP": "トウモロコシ:みんな行こう!",
+      "KR": "콩나물 : 모두가 곧 떠나야합니다!"
+    }
+  },
+  "30秒后出现石桥": {
+    "Translation": " The stone bridge will appear in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后出现石桥",
+      "TW": "30秒後出現石橋",
+      "US": "The stone bridge will appear in 30 seconds",
+      "JP": "30秒後に石橋が現れる。",
+      "KR": "30초 후에 다리가 나타났다."
+    }
+  },
+  "石桥从水中升起": {
+    "Translation": " The stone bridge rises from the water ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "石桥从水中升起",
+      "TW": "石橋從水中升起",
+      "US": "The stone bridge rises from the water",
+      "JP": "石橋は水から上昇する。",
+      "KR": "바위는 물에서 솟아오른다."
+    }
+  },
+  "豌豆射手：唉，这下戴夫要把我们骂惨了": {
+    "Translation": "Peashooter: Sigh, Dave is going to scold us badly now.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：唉，这下戴夫要把我们骂惨了",
+      "TW": "豌豆射手：唉，這下戴夫要把我們罵慘了",
+      "US": "Peashooter: Sigh, Dave is going to scold us badly now.",
+      "JP": "ダビデ:ダビデは私たちをひどくする。",
+      "KR": "⁇ 豆 射手: 아, 이 다이프는 우리를 괴롭히고 싶어."
+    }
+  },
+  "向日葵：等会回去了和他解释下，立马去屋顶修雷达吧": {
+    "Translation": "Sunflower: When we go back, we'll explain to him, then head to the roof to fix the radar.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：等会回去了和他解释下，立马去屋顶修雷达吧",
+      "TW": "向日葵：等會回去了和他解釋下，立馬去屋頂修雷達吧",
+      "US": "Sunflower: When we go back, we'll explain to him, then head to the roof to fix the radar.",
+      "JP": "太陽:帰って来て、彼に説明して、リマを屋根修理ラダへ。",
+      "KR": "햇빛을 향해 : 그가 돌아와서 그에게 설명해 주면, 리마가 지붕을 수리하는 레이더로 가라."
+    }
+  },
+  "40秒后石路从水里升起": {
+    "Translation": " The stone path will rise from the water in 40 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒后石路从水里升起",
+      "TW": "40秒後石路從水裡升起",
+      "US": "The stone path will rise from the water in 40 seconds",
+      "JP": "40秒後、石は水から上昇する。",
+      "KR": "40초 후에 바위가 물에서 솟아오른다."
+    }
+  },
+  "石路从水里升起了": {
+    "Translation": " The stone path has risen from the water ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "石路从水里升起了",
+      "TW": "石路從水裡升起了",
+      "US": "The stone path has risen from the water",
+      "JP": "石は水から上昇した。",
+      "KR": "바위가 물 속에서 일어났다."
+    }
+  },
+  "豌豆射手：睡莲！这地方这么远怎么过得去啊！": {
+    "Translation": "Peashooter: Water Lily! How can we get across such a wide space!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：睡莲！这地方这么远怎么过得去啊！",
+      "TW": "豌豆射手：睡蓮！這地方這麼遠怎麼過得去啊！",
+      "US": "Peashooter: Water Lily! How can we get across such a wide space!",
+      "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
+      "KR": "⁇ 豆射手: 잠들린 린!이 곳이 얼마나 멀리 갈 수 있습니까!"
+    }
+  },
+  "睡莲：别急，这不就到我出马了吗": {
+    "Translation": "Water Lily: Don't worry, it's my turn to step in.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "睡莲：别急，这不就到我出马了吗",
+      "TW": "睡蓮：別急，這不就到我出馬了嗎",
+      "US": "Water Lily: Don't worry, it's my turn to step in.",
+      "JP": "急いでいないで、俺はあっという間に出るのかな?",
+      "KR": "니가 서두르지 말고, 이게 나를 떠날 때가 아닌가?"
+    }
+  },
+  "使用睡莲，在水里搭出一条路": {
+    "Translation": " Use Water Lily to create a path in the water ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "使用睡莲，在水里搭出一条路",
+      "TW": "使用睡蓮，在水裡搭出一條路",
+      "US": "Use Water Lily to create a path in the water",
+      "JP": "睡眠レンズを使用して、水の中の道を開く。",
+      "KR": "잠자리 렌즈를 사용하여 물 속에서 길을 걷다."
+    }
+  },
+  "睡莲仅能使用4次": {
+    "Translation": " Water Lily can only be used 4 times ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "睡莲仅能使用4次",
+      "TW": "睡蓮僅能使用4次",
+      "US": "Water Lily can only be used 4 times",
+      "JP": "睡眠は4回しか使えません。",
+      "KR": "잠자리 렌즈는 4 번만 사용할 수 있습니다."
+    }
+  },
+  "睡莲已种植": {
+    "Translation": " Water Lily has been planted ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "睡莲已种植",
+      "TW": "睡蓮已種植",
+      "US": "Water Lily has been planted",
+      "JP": "眠りは植えました。",
+      "KR": "잠자는 잎이 뿌려진다."
+    }
+  },
+  "坚持30秒": {
+    "Translation": " Hold on for 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持30秒",
+      "TW": "堅持30秒",
+      "US": "Hold on for 30 seconds",
+      "JP": "30秒続ける。",
+      "KR": "30초 동안 견디기"
+    }
+  },
+  "豌豆射手：厉害啊睡莲兄，大家抓紧上岸！": {
+    "Translation": "Peashooter: Awesome job, Brother Water Lily! Everyone, hurry up and get ashore!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：厉害啊睡莲兄，大家抓紧上岸！",
+      "TW": "豌豆射手：厲害啊睡蓮兄，大家抓緊上岸！",
+      "US": "Peashooter: Awesome job, Brother Water Lily! Everyone, hurry up and get ashore!",
+      "JP": "⁇ 豆射手:いいよ、寝るよ、みんなで海岸に捕まえろ!",
+      "KR": "⁇ 豆 射手: 훌륭한 잠들어 린 형, 모두가 해변에 빠져!"
+    }
+  },
+  "左路第二木桥将在25秒后开放": {
+    "Translation": " The second wooden bridge on the left will open in 25 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路第二木桥将在25秒后开放",
+      "TW": "左路第二木橋將在25秒後開放",
+      "US": "The second wooden bridge on the left will open in 25 seconds",
+      "JP": "",
+      "KR": "왼쪽의 두 번째 나무 다리가 25초 후에 열립니다."
+    }
+  },
+  "左路第二木桥已开放": {
+    "Translation": " The second wooden bridge on the left is now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路第二木桥已开放",
+      "TW": "左路第二木橋已開放",
+      "US": "The second wooden bridge on the left is now open",
+      "JP": "",
+      "KR": "왼쪽의 두 번째 다리가 열렸다."
+    }
+  },
+  "关卡4：烟囱": {
+    "Translation": " Level 4: Chimney ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡4：烟囱",
+      "TW": "關卡4：煙囪",
+      "US": "Level 4: Chimney",
+      "JP": "タグ4:タバコ",
+      "KR": "제 4 장 : 흡연"
+    }
+  },
+  "抵达烟囱顶部": {
+    "Translation": " Arrived at the top of the chimney ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵达烟囱顶部",
+      "TW": "抵達煙囪頂部",
+      "US": "Arrived at the top of the chimney",
+      "JP": "タバコの頂点に到着。",
+      "KR": "흡연의 꼭대기에 도착"
+    }
+  },
+  "20秒后电梯启动": {
+    "Translation": " The elevator will start in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后电梯启动",
+      "TW": "20秒後電梯啟動",
+      "US": "The elevator will start in 20 seconds",
+      "JP": "エレベーターは20秒で起動します。",
+      "KR": "20초 후에 엘리베이터가 시작됩니다."
+    }
+  },
+  "梯子50秒后开放": {
+    "Translation": " The ladder will open in 50 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "梯子50秒后开放",
+      "TW": "梯子50秒後開放",
+      "US": "The ladder will open in 50 seconds",
+      "JP": "階段は50秒で開きます。",
+      "KR": "계단은 50초 후에 열립니다."
+    }
+  },
+  "最终的电梯将在60秒后启动": {
+    "Translation": " The final elevator will start in 60 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最终的电梯将在60秒后启动",
+      "TW": "最終的電梯將在60秒後啟動",
+      "US": "The final elevator will start in 60 seconds",
+      "JP": "最終エレベーターは60秒後に起動します。",
+      "KR": "최종 엘리베이터는 60초 후에 시작됩니다."
+    }
+  },
+  "一名玩家获得了三叶草": {
+    "Translation": " A player has obtained Clover ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了三叶草",
+      "TW": "一名玩家獲得了三葉草",
+      "US": "A player has obtained Clover",
+      "JP": "",
+      "KR": "한 플레이어가 세 개의 잔디를 얻었습니다."
+    }
+  },
+  "关卡5：屋顶": {
+    "Translation": " Level 5: Rooftop ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡5：屋顶",
+      "TW": "關卡5：屋頂",
+      "US": "Level 5: Rooftop",
+      "JP": "第5章:屋根",
+      "KR": "제 5 장 : 지붕"
+    }
+  },
+  "豌豆射手：这屋顶怎么搞了那么多违章建筑": {
+    "Translation": "Peashooter: Why are there so many illegal structures on this roof?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：这屋顶怎么搞了那么多违章建筑",
+      "TW": "豌豆射手：這屋頂怎麼搞了那麼多違章建築",
+      "US": "Peashooter: Why are there so many illegal structures on this roof?",
+      "JP": "⁇ 豆射手:どうしてこの屋根がこんなに違法な建物を作ったのか",
+      "KR": "⁇ 豆射手: 이 지붕이 왜 그렇게 많은 불법 건물을 만들었는지"
+    }
+  },
+  "向日葵：别管那么多了，我们是来修天线的": {
+    "Translation": "Sunflower: Don't worry about that; we're here to fix the antenna.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：别管那么多了，我们是来修天线的",
+      "TW": "向日葵：別管那麼多了，我們是來修天線的",
+      "US": "Sunflower: Don't worry about that; we're here to fix the antenna.",
+      "JP": "太陽:そんなに気にしないで、我々はアンテナを修理するために来た。",
+      "KR": "햇빛이 너무 많이 걱정하지 마세요, 우리는 안테나를 수리 할 것입니다."
+    }
+  },
+  "向日葵：虽然不知道要往哪走，不过往天线方向走肯定没问题的": {
+    "Translation": "Sunflower: I don't know where to go, but heading towards the antenna should be fine.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：虽然不知道要往哪走，不过往天线方向走肯定没问题的",
+      "TW": "向日葵：雖然不知道要往哪走，不過往天線方向走肯定沒問題的",
+      "US": "Sunflower: I don't know where to go, but heading towards the antenna should be fine.",
+      "JP": "太陽:どこへ行くかわからないが、アンテナの方向に進むことは間違いない。",
+      "KR": "안테나를 향해 가는 길을 알지 못하지만 안테나를 향해 가는 길은 확실히 문제가 없습니다."
+    }
+  },
+  "需要左右路同时存在玩家": {
+    "Translation": " Players need to be present on both left and right paths to open the door ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "需要左右路同时存在玩家",
+      "TW": "需要左右路同時存在玩家",
+      "US": "Players need to be present on both left and right paths to open the door",
+      "JP": "右の道は、同時にプレイヤーが必要です。",
+      "KR": "동시에 오른쪽 경로가 필요합니다."
+    }
+  },
+  "三叶草开始吹风": {
+    "Translation": " Clover starts to blow wind ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草开始吹风",
+      "TW": "三葉草開始吹風",
+      "US": "Clover starts to blow wind",
+      "JP": "三葉草が吹き始める。",
+      "KR": "세 개의 잔디가 바람이 흐르기 시작했습니다."
+    }
+  },
+  "铁丝网将在30秒后消失": {
+    "Translation": " The barbed wire will disappear in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁丝网将在30秒后消失",
+      "TW": "鐵絲網將在30秒後消失",
+      "US": "The barbed wire will disappear in 30 seconds",
+      "JP": "鉄線は30秒後に消える。",
+      "KR": "30초 후에 철줄이 사라질 것이다."
+    }
+  },
+  "铁丝网消失了": {
+    "Translation": " The barbed wire has disappeared ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁丝网消失了",
+      "TW": "鐵絲網消失了",
+      "US": "The barbed wire has disappeared",
+      "JP": "鉄網が消えた。",
+      "KR": "철도 네트워크가 사라졌다."
+    }
+  },
+  "豌豆射手：这门怎么还要钥匙的": {
+    "Translation": "Peashooter: Why does this door still need a key?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：这门怎么还要钥匙的",
+      "TW": "豌豆射手：這門怎麼還要鑰匙的",
+      "US": "Peashooter: Why does this door still need a key?",
+      "JP": "⁇ 豆射手:どうしてこのドアに鍵があるのか",
+      "KR": "⁇   ⁇  총격수 : 이 문은 어떻게 열쇠를 필요로 하는가?"
+    }
+  },
+  "向日葵：对面的屋子里好像有人，过去问下他呢": {
+    "Translation": "Sunflower: It seems there's someone in the house across; let's go ask him.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：对面的屋子里好像有人，过去问下他呢",
+      "TW": "向日葵：對面的屋子裡好像有人，過去問下他呢",
+      "US": "Sunflower: It seems there's someone in the house across; let's go ask him.",
+      "JP": "太陽の向こうの家にいる人がいるように、先に彼に尋ねた。",
+      "KR": "햇살이  ⁇ 다: 앞쪽에 있는 사람처럼, 과거에 그에게 물어보는 사람이 있습니까?"
+    }
+  },
+  "豌豆射手：行！带伙们，给这两个铁栅门拆了！": {
+    "Translation": "Peashooter: Alright! Everyone, let's tear down these two iron gates!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：行！带伙们，给这两个铁栅门拆了！",
+      "TW": "豌豆射手：行！帶夥們，給這兩個鐵柵門拆了！",
+      "US": "Peashooter: Alright! Everyone, let's tear down these two iron gates!",
+      "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
+      "KR": "⁇ 豆 射手: 괜찮아, 친구들, 이 두 개의 철강 문을 찢어 버리십시오!"
+    }
+  },
+  "现在可以拆掉铁栅门了": {
+    "Translation": " You can now tear down the iron gates ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在可以拆掉铁栅门了",
+      "TW": "現在可以拆掉鐵柵門了",
+      "US": "You can now tear down the iron gates",
+      "JP": "鉄のドアを解体できる。",
+      "KR": "이제 철도 문을 끊을 수 있습니다."
+    }
+  },
+  "西瓜投手：谁这么吵啊！我在睡午觉呢！": {
+    "Translation": "Watermelon Shooter: Who's making all that noise? I'm trying to take a nap!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：谁这么吵啊！我在睡午觉呢！",
+      "TW": "西瓜投手：誰這麼吵啊！我在睡午覺呢！",
+      "US": "Watermelon Shooter: Who's making all that noise? I'm trying to take a nap!",
+      "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
+      "KR": ""
+    }
+  },
+  "一名玩家获得了西瓜投手": {
+    "Translation": " A player has obtained Watermelon Shooter ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了西瓜投手",
+      "TW": "一名玩家獲得了西瓜投手",
+      "US": "A player has obtained Watermelon Shooter",
+      "JP": "一人のプレイヤーがシグナを撃ち落とした。",
+      "KR": "한 선수가  ⁇ 을 쏘았다."
+    }
+  },
+  "西瓜投手：啊？谁把我门拆了！": {
+    "Translation": "Watermelon Shooter: Huh? Who tore down my door!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：啊？谁把我门拆了！",
+      "TW": "西瓜投手：啊？誰把我門拆了！",
+      "US": "Watermelon Shooter: Huh? Who tore down my door!",
+      "JP": "誰が私のドアを打ち破った!",
+      "KR": "누가 나의 문을 찢어 버렸는가!"
+    }
+  },
+  "豌豆射手：西瓜兄怎么在这睡午觉，我们现在要去修下天线，能帮我们开下门嘛": {
+    "Translation": "Peashooter: Why are you napping here, Watermelon Brother? We need to fix the antenna; can you help us open the door?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：西瓜兄怎么在这睡午觉，我们现在要去修下天线，能帮我们开下门嘛",
+      "TW": "豌豆射手：西瓜兄怎麼在這睡午覺，我們現在要去修下天線，能幫我們開下門嘛",
+      "US": "Peashooter: Why are you napping here, Watermelon Brother? We need to fix the antenna; can you help us open the door?",
+      "JP": "⁇ 豆射手: シグア兄弟はどうしてこの寝昼寝で、今はアンテナを修理し、私たちにドアを開けるのを手伝ってくれます。",
+      "KR": "⁇ 豆 射手: 西瓜 형제는 왜 이 잠에서 점심을 먹었는지, 우리는 지금 안테나를 고치고, 우리에게 문을 열 수 있도록 할 것입니다."
+    }
+  },
+  "西瓜投手：开门是没问题，但是你们等会要给我把门修好": {
+    "Translation": "Watermelon Shooter: Opening the door is no problem, but you need to fix it for me later.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：开门是没问题，但是你们等会要给我把门修好",
+      "TW": "西瓜投手：開門是沒問題，但是你們等會要給我把門修好",
+      "US": "Watermelon Shooter: Opening the door is no problem, but you need to fix it for me later.",
+      "JP": "ドアを開けるのは問題ありませんが、あなた方は私にドアを修理するのを待つでしょう。",
+      "KR": "문을 열면 문제가 없지만, 당신은 나에게 문을 정리 할 것입니다."
+    }
+  },
+  "三叶草已就绪": {
+    "Translation": " Clover is ready ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草已就绪",
+      "TW": "三葉草已就緒",
+      "US": "Clover is ready",
+      "JP": "",
+      "KR": "세 개의 잔디가 준비되어 있습니다."
+    }
+  },
+  "西瓜投手：来吧，我来给你们开门": {
+    "Translation": "Watermelon Shooter: Alright, I'll open the door for you.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：来吧，我来给你们开门",
+      "TW": "西瓜投手：來吧，我來給你們開門",
+      "US": "Watermelon Shooter: Alright, I'll open the door for you.",
+      "JP": "タイトル:来て、あなたにドアを開ける。",
+      "KR": ""
+    }
+  },
+  "15秒后开门": {
+    "Translation": " The door will open in 15 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒后开门",
+      "TW": "15秒後開門",
+      "US": "The door will open in 15 seconds",
+      "JP": "15秒でドアを開ける。",
+      "KR": "15초 후에 문이 열립니다."
+    }
+  },
+  "门被西瓜投手打开了": {
+    "Translation": " The door has been opened by Watermelon Shooter ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门被西瓜投手打开了",
+      "TW": "門被西瓜投手開啟了",
+      "US": "The door has been opened by Watermelon Shooter",
+      "JP": "ドアはシカゴで開けました。",
+      "KR": "문은  ⁇ 에 던져서 열렸다."
+    }
+  },
+  "西瓜投手：这地方是屋顶的建筑材料仓库，右边那个门的钥匙放在我办公室里的": {
+    "Translation": "Watermelon Shooter: This place is a storage room for building materials on the roof, and the key to the door on the right is in my office.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：这地方是屋顶的建筑材料仓库，右边那个门的钥匙放在我办公室里的",
+      "TW": "西瓜投手：這地方是屋頂的建築材料倉庫，右邊那個門的鑰匙放在我辦公室裡的",
+      "US": "Watermelon Shooter: This place is a storage room for building materials on the roof, and the key to the door on the right is in my office.",
+      "JP": "この場所は屋根の建物の倉庫で、右側のドアの鍵が私のオフィスに置かれている。",
+      "KR": "이 곳은 지붕의 건축물 창고, 오른쪽에 있는 문 열쇠가 내 사무실에 놓여있다."
+    }
+  },
+  "西瓜投手：就在左边走到头，三叶草应该知道位置": {
+    "Translation": "Watermelon Shooter: Just go to the end on the left; Clover should know the location.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：就在左边走到头，三叶草应该知道位置",
+      "TW": "西瓜投手：就在左邊走到頭，三葉草應該知道位置",
+      "US": "Watermelon Shooter: Just go to the end on the left; Clover should know the location.",
+      "JP": "シグア・ショット:左側に頭に進む、三葉草は位置を知るべき",
+      "KR": ""
+    }
+  },
+  "坚果墙：话说这些东西是戴夫让你们建的吗": {
+    "Translation": "Wall-nut: By the way, did Dave ask you to build these?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：话说这些东西是戴夫让你们建的吗",
+      "TW": "堅果牆：話說這些東西是戴夫讓你們建的嗎",
+      "US": "Wall-nut: By the way, did Dave ask you to build these?",
+      "JP": "ナッツウォール:これらの物はデフがあなたがたに建てたと言ったのだろうか。",
+      "KR": "옥수수 벽 : 이 것들이 데이브가 너희에게 건설하도록 허락한 것이라고 말하는가?"
+    }
+  },
+  "西瓜投手：那当然咯，我也不知道他咋想的，他就说在他屋顶盖几栋房子": {
+    "Translation": "Watermelon Shooter: Of course! I don't know what he was thinking; he just said to build a few houses on his roof.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：那当然咯，我也不知道他咋想的，他就说在他屋顶盖几栋房子",
+      "TW": "西瓜投手：那當然咯，我也不知道他咋想的，他就說在他屋頂蓋幾棟房子",
+      "US": "Watermelon Shooter: Of course! I don't know what he was thinking; he just said to build a few houses on his roof.",
+      "JP": "シグア:もちろん、私は彼が何を考えているのかも知りませんでしたが、彼は彼の屋根にいくつかの家を建てると言いました。",
+      "KR": "그가 어떻게 생각하는지 모르겠지만, 그는 그의 지붕에 몇 개의 집을 건설했다고 말했다."
+    }
+  },
+  "三叶草：等下，我来开门": {
+    "Translation": "Clover: Wait, I'll open the door.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草：等下，我来开门",
+      "TW": "三葉草：等下，我來開門",
+      "US": "Clover: Wait, I'll open the door.",
+      "JP": "タイトル:待って、ドアを開ける。",
+      "KR": ""
+    }
+  },
+  "土豆雷：纯纯违章建筑来的……": {
+    "Translation": "Potato Mine: This is purely illegal construction...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "土豆雷：纯纯违章建筑来的……",
+      "TW": "土豆雷：純純違章建築來的……",
+      "US": "Potato Mine: This is purely illegal construction...",
+      "JP": "土豆雷:純粋に違法な建物から来た...",
+      "KR": "토마토 雷: 순수한 불법 건물에서 온 ..."
+    }
+  },
+  "办公室的门打开了": {
+    "Translation": " The office door has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "办公室的门打开了",
+      "TW": "辦公室的門開啟了",
+      "US": "The office door has opened",
+      "JP": "オフィスのドアが開いた。",
+      "KR": "사무실 문이 열렸다."
+    }
+  },
+  "找到了铁栅门的钥匙": {
+    "Translation": " Found the key to the iron gate ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了铁栅门的钥匙",
+      "TW": "找到了鐵柵門的鑰匙",
+      "US": "Found the key to the iron gate",
+      "JP": "鉄の門の鍵を見つけました。",
+      "KR": "철강 문 열쇠를 찾았습니다."
+    }
+  },
+  "铁栅门10秒后打开": {
+    "Translation": " The iron gate will open in 10 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁栅门10秒后打开",
+      "TW": "鐵柵門10秒後開啟",
+      "US": "The iron gate will open in 10 seconds",
+      "JP": "鉄のドアは10秒後に開きます。",
+      "KR": "10초 후에 열려 있는 문."
+    }
+  },
+  "铁栅门打开了": {
+    "Translation": " The iron gate has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁栅门打开了",
+      "TW": "鐵柵門開啟了",
+      "US": "The iron gate has opened",
+      "JP": "鉄の門が開いた。",
+      "KR": "철도 문이 열렸다."
+    }
+  },
+  "西瓜投手：前面还有个一样的门，也用这个钥匙就能开": {
+    "Translation": "Watermelon Shooter: There's another door like this ahead; it can also be opened with this key.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：前面还有个一样的门，也用这个钥匙就能开",
+      "TW": "西瓜投手：前面還有個一樣的門，也用這個鑰匙就能開",
+      "US": "Watermelon Shooter: There's another door like this ahead; it can also be opened with this key.",
+      "JP": "シグア・ショット:前には同じドアがあり、この鍵で開くこともできます。",
+      "KR": "이 문 앞에는 같은 문이 있고, 이 열쇠를 사용하여 열 수 있습니다."
+    }
+  },
+  "第二个铁栅门将在20秒后打开": {
+    "Translation": " The second iron gate will open in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个铁栅门将在20秒后打开",
+      "TW": "第二個鐵柵門將在20秒後開啟",
+      "US": "The second iron gate will open in 20 seconds",
+      "JP": "二番目の鉄の門は20秒後に開きます。",
+      "KR": "두 번째 철도 문은 20 초 후에 열립니다."
+    }
+  },
+  "第二个铁栅门打开了": {
+    "Translation": " The second iron gate has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个铁栅门打开了",
+      "TW": "第二個鐵柵門開啟了",
+      "US": "The second iron gate has opened",
+      "JP": "二番目の鉄道門が開かれた。",
+      "KR": "두 번째 철도 문이 열렸다."
+    }
+  },
+  "西瓜投手：我们刚封了前面的路，只能从塔吊上面跳到屋顶上走过去了": {
+    "Translation": "Watermelon Shooter: We just sealed off the front road; we can only jump from the crane to get to the roof.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：我们刚封了前面的路，只能从塔吊上面跳到屋顶上走过去了",
+      "TW": "西瓜投手：我們剛封了前面的路，只能從塔吊上面跳到屋頂上走過去了",
+      "US": "Watermelon Shooter: We just sealed off the front road; we can only jump from the crane to get to the roof.",
+      "JP": "シグア・ショット:我々は前方の道を閉じたばかりで、タワーの上から吊り上げて屋根に飛び込むしかない。",
+      "KR": "우리는 방금 앞의 길을 닫았고, 타워 위에서 굴러서 지붕 위로 뛰어 넘을 수밖에 없었다."
+    }
+  },
+  "大嘴花：我恐高……": {
+    "Translation": "Chomper: I'm afraid of heights...",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大嘴花：我恐高……",
+      "TW": "大嘴花：我恐高……",
+      "US": "Chomper: I'm afraid of heights...",
+      "JP": "大口花:私は怖い・・・。",
+      "KR": "큰 입 꽃 : 나는 두려워 ..."
+    }
+  },
+  "向日葵：别怕，摔不死的，走吧": {
+    "Translation": "Sunflower: Don't be afraid; you won't fall to your death. Let's go.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向日葵：别怕，摔不死的，走吧",
+      "TW": "向日葵：別怕，摔不死的，走吧",
+      "US": "Sunflower: Don't be afraid; you won't fall to your death. Let's go.",
+      "JP": "太陽を恐れず、死ぬことはない。",
+      "KR": "태양을 두려워하지 말고 죽지 말고 가라."
+    }
+  },
+  "30秒后塔吊梯子开放": {
+    "Translation": " The crane ladder will open in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒后塔吊梯子开放",
+      "TW": "30秒後塔吊梯子開放",
+      "US": "The crane ladder will open in 30 seconds",
+      "JP": "30秒後、階段が開かれる。",
+      "KR": "30초 후에 계단이 열립니다."
+    }
+  },
+  "塔吊梯子已开放": {
+    "Translation": " The crane ladder is now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "塔吊梯子已开放",
+      "TW": "塔吊梯子已開放",
+      "US": "The crane ladder is now open",
+      "JP": "階段の塔が開かれている。",
+      "KR": "계단 탑이 열렸다."
+    }
+  },
+  "豌豆射手：大家注意别掉下去了！": {
+    "Translation": "Peashooter: Everyone, be careful not to fall!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：大家注意别掉下去了！",
+      "TW": "豌豆射手：大家注意別掉下去了！",
+      "US": "Peashooter: Everyone, be careful not to fall!",
+      "JP": "⁇ 豆射手:みな注意して落ちないで!",
+      "KR": ""
+    }
+  },
+  "大嘴花：头好晕……感觉要掉下去了": {
+    "Translation": "Chomper: My head is spinning... I feel like I'm going to fall.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大嘴花：头好晕……感觉要掉下去了",
+      "TW": "大嘴花：頭好暈……感覺要掉下去了",
+      "US": "Chomper: My head is spinning... I feel like I'm going to fall.",
+      "JP": "頭がひっくり返って・・・落ちるような気がする。",
+      "KR": "머리가 흔들리기 시작했는데, 떨어지는 느낌이 들었다."
+    }
+  },
+  "侧路的铁栅门消失了": {
+    "Translation": " The side iron gate has disappeared ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "侧路的铁栅门消失了",
+      "TW": "側路的鐵柵門消失了",
+      "US": "The side iron gate has disappeared",
+      "JP": "道の向こう側の鉄道門が消えた。",
+      "KR": "길의 철도 문이 사라졌다."
+    }
+  },
+  "西瓜投手：看到前面那个大门了吗，我们得从那两个屋子里进去": {
+    "Translation": "Watermelon Shooter: Do you see that big door ahead? We have to go through those two houses.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：看到前面那个大门了吗，我们得从那两个屋子里进去",
+      "TW": "西瓜投手：看到前面那個大門了嗎，我們得從那兩個屋子裡進去",
+      "US": "Watermelon Shooter: Do you see that big door ahead? We have to go through those two houses.",
+      "JP": "「あのドアが前方にあるのを見て、あの二つの部屋から入るべきだ。",
+      "KR": "그 문을 보니, 우리는 그 두 개의 집에서 들어가야 한다."
+    }
+  },
+  "西瓜投手：天线的控制室需要从第二个房子的四楼过去": {
+    "Translation": "Watermelon Shooter: The antenna control room is on the fourth floor of the second house.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：天线的控制室需要从第二个房子的四楼过去",
+      "TW": "西瓜投手：天線的控制室需要從第二個房子的四樓過去",
+      "US": "Watermelon Shooter: The antenna control room is on the fourth floor of the second house.",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "铁栅门将在60秒后打开": {
+    "Translation": " The iron gate will open in 60 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "铁栅门将在60秒后打开",
+      "TW": "鐵柵門將在60秒後開啟",
+      "US": "The iron gate will open in 60 seconds",
+      "JP": "鉄のドアは60秒後に開きます。",
+      "KR": "철강 문은 60초 후에 열립니다."
+    }
+  },
+  "需要一楼与三楼均有玩家才能开门": {
+    "Translation": " Players must be present on both the first and third floors to open the door ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "需要一楼与三楼均有玩家才能开门",
+      "TW": "需要一樓與三樓均有玩家才能開門",
+      "US": "Players must be present on both the first and third floors to open the door",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "一楼的门将在30秒后打开；三楼的窗户将在35秒后打开": {
+    "Translation": " The first floor door will open in 30 seconds; the third floor window will open in 35 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一楼的门将在30秒后打开；三楼的窗户将在35秒后打开",
+      "TW": "一樓的門將在30秒後開啟；三樓的窗戶將在35秒後開啟",
+      "US": "The first floor door will open in 30 seconds; the third floor window will open in 35 seconds",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "一楼的门打开了": {
+    "Translation": " The first floor door has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一楼的门打开了",
+      "TW": "一樓的門開啟了",
+      "US": "The first floor door has opened",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "三楼的窗户打开了": {
+    "Translation": " The third floor window has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三楼的窗户打开了",
+      "TW": "三樓的窗戶開啟了",
+      "US": "The third floor window has opened",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "10秒后四楼的窗户破碎": {
+    "Translation": " The fourth floor window will break in 10 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒后四楼的窗户破碎",
+      "TW": "10秒後四樓的窗戶破碎",
+      "US": "The fourth floor window will break in 10 seconds",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "二楼的窗户被破坏了": {
+    "Translation": " The second floor window has been destroyed ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "二楼的窗户被破坏了",
+      "TW": "二樓的窗戶被破壞了",
+      "US": "The second floor window has been destroyed",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "四楼的窗户破碎了": {
+    "Translation": " The fourth floor window has shattered ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "四楼的窗户破碎了",
+      "TW": "四樓的窗戶破碎了",
+      "US": "The fourth floor window has shattered",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "第二个房子的一楼大门将在20秒后打开": {
+    "Translation": " The first floor door of the second house will open in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个房子的一楼大门将在20秒后打开",
+      "TW": "第二個房子的一樓大門將在20秒後開啟",
+      "US": "The first floor door of the second house will open in 20 seconds",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "第二个房子的二楼玻璃将在20秒后碎掉": {
+    "Translation": " The second floor glass of the second house will shatter in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个房子的二楼玻璃将在20秒后碎掉",
+      "TW": "第二個房子的二樓玻璃將在20秒後碎掉",
+      "US": "The second floor glass of the second house will shatter in 20 seconds",
+      "JP": "二階のガラスは20秒後に壊れる。",
+      "KR": "두 번째 집의 두 번째 층의 유리가 20 초 후에 파괴됩니다."
+    }
+  },
+  "第二个房子的一楼大门打开了": {
+    "Translation": " The first floor door of the second house has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个房子的一楼大门打开了",
+      "TW": "第二個房子的一樓大門開啟了",
+      "US": "The first floor door of the second house has opened",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "第二个房子的二楼玻璃碎了": {
+    "Translation": " The second floor glass of the second house has shattered ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个房子的二楼玻璃碎了",
+      "TW": "第二個房子的二樓玻璃碎了",
+      "US": "The second floor glass of the second house has shattered",
+      "JP": "二階のガラスが壊れてしまいました。",
+      "KR": "두 번째 집의 두 번째 층이 찢어졌습니다."
+    }
+  },
+  "四楼的玻璃将在30秒后碎掉": {
+    "Translation": " The fourth floor glass will shatter in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "四楼的玻璃将在30秒后碎掉",
+      "TW": "四樓的玻璃將在30秒後碎掉",
+      "US": "The fourth floor glass will shatter in 30 seconds",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "现在可以从一楼的梯子上到二楼了": {
+    "Translation": " You can now go from the first floor to the second floor using the ladder ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在可以从一楼的梯子上到二楼了",
+      "TW": "現在可以從一樓的梯子上到二樓了",
+      "US": "You can now go from the first floor to the second floor using the ladder",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "四楼的玻璃碎掉了": {
+    "Translation": " The fourth floor glass has shattered ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "四楼的玻璃碎掉了",
+      "TW": "四樓的玻璃碎掉了",
+      "US": "The fourth floor glass has shattered",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "西瓜投手：前面就是天线控制室了，大家多坚持会": {
+    "Translation": "Watermelon Shooter: The antenna control room is right ahead; everyone hold on a bit longer.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西瓜投手：前面就是天线控制室了，大家多坚持会",
+      "TW": "西瓜投手：前面就是天線控制室了，大家多堅持會",
+      "US": "Watermelon Shooter: The antenna control room is right ahead; everyone hold on a bit longer.",
+      "JP": "前面はアンテナコントロールルームだし、誰もが頑張ってくれる。",
+      "KR": "시구아 총격 : 앞에는 안테나 컨트롤룸이 있고, 모두가 더 열심히 견딜 수 있습니다."
+    }
+  },
+  "天线控制室的门将在40秒后打开": {
+    "Translation": " The door to the antenna control room will open in 40 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天线控制室的门将在40秒后打开",
+      "TW": "天線控制室的門將在40秒後開啟",
+      "US": "The door to the antenna control room will open in 40 seconds",
+      "JP": "アンテナコントロール室のドアは40秒後に開きます。",
+      "KR": "안테나 컨트롤 룸의 문은 40 초 후에 열립니다."
+    }
+  },
+  "现在可以从二楼的楼梯上到四楼了": {
+    "Translation": " You can now go from the second floor to the fourth floor using the stairs ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在可以从二楼的楼梯上到四楼了",
+      "TW": "現在可以從二樓的樓梯上到四樓了",
+      "US": "You can now go from the second floor to the fourth floor using the stairs",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "天线控制室的门打开了": {
+    "Translation": " The door to the antenna control room has opened ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天线控制室的门打开了",
+      "TW": "天線控制室的門開啟了",
+      "US": "The door to the antenna control room has opened",
+      "JP": "アンテナコントロール室のドアが開いています。",
+      "KR": "안테나 컨트롤 룸의 문이 열렸다."
+    }
+  },
+  "三叶草：二楼就是天线的控制室，我记得里面有个自动修复的按钮": {
+    "Translation": "Clover: The second floor is the antenna control room; I remember there’s an auto-repair button inside.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草：二楼就是天线的控制室，我记得里面有个自动修复的按钮",
+      "TW": "三葉草：二樓就是天線的控制室，我記得裡面有個自動修復的按鈕",
+      "US": "Clover: The second floor is the antenna control room; I remember there’s an auto-repair button inside.",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "三叶草：大家等我会，我找下自动修复的按钮": {
+    "Translation": "Clover: Everyone wait for me; I'll look for the auto-repair button.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草：大家等我会，我找下自动修复的按钮",
+      "TW": "三葉草：大家等我會，我找下自動修復的按鈕",
+      "US": "Clover: Everyone wait for me; I'll look for the auto-repair button.",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "三叶草：ok，这下应该天线就没事了": {
+    "Translation": "Clover: Ok, this should fix the antenna.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草：ok，这下应该天线就没事了",
+      "TW": "三葉草：ok，這下應該天線就沒事了",
+      "US": "Clover: Ok, this should fix the antenna.",
+      "JP": "やっぱり、アンテナは大丈夫ですよ。",
+      "KR": "안테나 : 안테나가 괜찮아야 할 것 같아요."
+    }
+  },
+  "天线正在修复中……": {
+    "Translation": " The antenna is being repaired... ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天线正在修复中……",
+      "TW": "天線正在修復中……",
+      "US": "The antenna is being repaired...",
+      "JP": "アンテナは修理中・・・",
+      "KR": "안테나가 복구 중인 ..."
+    }
+  },
+  "天线已修复完成": {
+    "Translation": " The antenna has been successfully repaired ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天线已修复完成",
+      "TW": "天線已修復完成",
+      "US": "The antenna has been successfully repaired",
+      "JP": "アンテナは修理完了。",
+      "KR": "안테나가 완성되었습니다."
+    }
+  },
+  "三叶草：这边有个移动平台可以直接到烟囱口的，按边上那个按钮就行": {
+    "Translation": "Clover: There’s a moving platform here that goes directly to the chimney; just press that button on the side.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草：这边有个移动平台可以直接到烟囱口的，按边上那个按钮就行",
+      "TW": "三葉草：這邊有個移動平臺可以直接到煙囪口的，按邊上那個按鈕就行",
+      "US": "Clover: There’s a moving platform here that goes directly to the chimney; just press that button on the side.",
+      "JP": "三葉草:この側にはモバイルプラットフォームが直接タバコの口に到達できるので、そのボタンを押すだけで",
+      "KR": ""
+    }
+  },
+  "按下墙上的红色按钮以打开移动平台的门": {
+    "Translation": " Press the red button on the wall to open the moving platform's door ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下墙上的红色按钮以打开移动平台的门",
+      "TW": "按下牆上的紅色按鈕以開啟移動平臺的門",
+      "US": "Press the red button on the wall to open the moving platform's door",
+      "JP": "壁の赤いボタンを押して、モバイルプラットフォームのドアを開きます。",
+      "KR": "벽에있는 빨간색 버튼을 누르면 모바일 플랫폼의 문을 열 수 있습니다."
+    }
+  },
+  "5秒后移动平台大门打开": {
+    "Translation": " The moving platform door will open in 5 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后移动平台大门打开",
+      "TW": "5秒後移動平臺大門開啟",
+      "US": "The moving platform door will open in 5 seconds",
+      "JP": "5秒後、モバイルプラットフォームのドアが開きます。",
+      "KR": "5초 후에 모바일 플랫폼 문이 열립니다."
+    }
+  },
+  "20秒后移动平台启动": {
+    "Translation": " The moving platform will start in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后移动平台启动",
+      "TW": "20秒後移動平臺啟動",
+      "US": "The moving platform will start in 20 seconds",
+      "JP": "20秒でモバイルプラットフォームがスタート",
+      "KR": "20초 후에 모바일 플랫폼이 시작됩니다."
+    }
+  },
+  "跳进烟囱口": {
+    "Translation": " Jump into the chimney ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳进烟囱口",
+      "TW": "跳進煙囪口",
+      "US": "Jump into the chimney",
+      "JP": "タバコの口に飛び込む。",
+      "KR": "담배  ⁇  입으로 뛰어다니며"
+    }
+  },
+  "毁灭菇将在20秒后解锁": {
+    "Translation": " Doom Mushroom will be unlocked in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毁灭菇将在20秒后解锁",
+      "TW": "毀滅菇將在20秒後解鎖",
+      "US": "Doom Mushroom will be unlocked in 20 seconds",
+      "JP": "破壊のミルクは20秒後に開閉します。",
+      "KR": "파괴 곰팡이는 20 초 후에 열릴 것입니다."
+    }
+  },
+  "一名玩家获得了毁灭菇": {
+    "Translation": " A player has obtained Doom Mushroom ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了毁灭菇",
+      "TW": "一名玩家獲得了毀滅菇",
+      "US": "A player has obtained Doom Mushroom",
+      "JP": "プレイヤーが破壊された。",
+      "KR": "한 플레이어가 파괴 된 곰팡이를 얻었습니다."
+    }
+  },
+  "毁灭菇准备爆炸": {
+    "Translation": " Doom Mushroom is getting ready to explode ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毁灭菇准备爆炸",
+      "TW": "毀滅菇準備爆炸",
+      "US": "Doom Mushroom is getting ready to explode",
+      "JP": "爆発の準備が整った ⁇",
+      "KR": "폭발을 준비하고 있는 곰팡이"
+    }
+  },
+  "烟囱的铁丝网被拆掉了": {
+    "Translation": " The barbed wire at the chimney has been removed ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "烟囱的铁丝网被拆掉了",
+      "TW": "煙囪的鐵絲網被拆掉了",
+      "US": "The barbed wire at the chimney has been removed",
+      "JP": "タバコの鉄線網が解体された。",
+      "KR": "담배의 철 끈이 끊어졌다."
+    }
+  },
+  "关卡已设置为：菜园": {
+    "Translation": " Level has been set to: Vegetable Garden ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡已设置为：菜园",
+      "TW": "關卡已設定為：菜園",
+      "US": "Level has been set to: Vegetable Garden",
+      "JP": "カテゴリー: ガーデン",
+      "KR": "카드가 설정되어 있습니다 : 야채 정원"
+    }
+  },
+  "坚果墙：听说这个电箱很不稳定，最好还是不要碰的好": {
+    "Translation": "Wall-nut: I heard this power box is very unstable; it's best not to touch it.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚果墙：听说这个电箱很不稳定，最好还是不要碰的好",
+      "TW": "堅果牆：聽說這個電箱很不穩定，最好還是不要碰的好",
+      "US": "Wall-nut: I heard this power box is very unstable; it's best not to touch it.",
+      "JP": "ナッツウォール:この電池が非常に不安定であることを聞いたことがありますが、触れないほうが良いです。",
+      "KR": "옥수수 벽 : 이 전기 탱크가 매우 불안정하다고 들었는데, 만지지 않는 것이 좋습니다."
+    }
+  },
+  "电箱被玩坏了,将在15秒后爆炸": {
+    "Translation": " The power box has been broken; it will explode in 15 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电箱被玩坏了,将在15秒后爆炸",
+      "TW": "電箱被玩壞了,將在15秒後爆炸",
+      "US": "The power box has been broken; it will explode in 15 seconds",
+      "JP": "電池が壊れて15秒後に爆発する。",
+      "KR": "전기 탱크가 망가졌고 15초 후에 폭발할 것입니다."
+    }
+  },
+  "电箱即将爆炸": {
+    "Translation": " The power box is about to explode ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电箱即将爆炸",
+      "TW": "電箱即將爆炸",
+      "US": "The power box is about to explode",
+      "JP": "電池が爆発する。",
+      "KR": "전기 탱크가 폭발할 예정이다."
+    }
+  },
+  "一个木栅栏被僵尸拆掉了": {
+    "Translation": " A wooden fence has been knocked down by a zombie ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个木栅栏被僵尸拆掉了",
+      "TW": "一個木柵欄被殭屍拆掉了",
+      "US": "A wooden fence has been knocked down by a zombie",
+      "JP": "ゾンビによって破壊された木の壁。",
+      "KR": "한 개의 벽돌이 좀비에 의해 파괴되었습니다."
+    }
+  },
+  "有人打碎了铁板桥": {
+    "Translation": " Someone has smashed the iron plank bridge ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人打碎了铁板桥",
+      "TW": "有人打碎了鐵板橋",
+      "US": "Someone has smashed the iron plank bridge",
+      "JP": "誰かが鉄板橋を壊した。",
+      "KR": "누군가가 철강 다리를 찢어 버렸습니다."
+    }
+  },
+  "已经没有剩余的睡莲了": {
+    "Translation": " There are no remaining Water Lilies ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已经没有剩余的睡莲了",
+      "TW": "已經沒有剩餘的睡蓮了",
+      "US": "There are no remaining Water Lilies",
+      "JP": "もはや残りは眠れなくなった。",
+      "KR": "더이상 남은 침대가 없습니다."
+    }
+  },
+  "豌豆射手：怎么还有门啊，这都第几个了": {
+    "Translation": "Peashooter: Why are there still doors? How many is this already?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：怎么还有门啊，这都第几个了",
+      "TW": "豌豆射手：怎麼還有門啊，這都第幾個了",
+      "US": "Peashooter: Why are there still doors? How many is this already?",
+      "JP": "",
+      "KR": "⁇ 豆射手: 왜 여전히 문이 있습니까, 이것은 모두 첫 번째입니다."
+    }
+  },
+  "豌豆射手：嗯？这门好像没法用前面几个门的方法来打开": {
+    "Translation": "Peashooter: Huh? This door seems like it can't be opened the way the previous ones were.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：嗯？这门好像没法用前面几个门的方法来打开",
+      "TW": "豌豆射手：嗯？這門好像沒法用前面幾個門的方法來開啟",
+      "US": "Peashooter: Huh? This door seems like it can't be opened the way the previous ones were.",
+      "JP": "このドアは、前面のいくつかの方法で開くことができないように見える。",
+      "KR": "이 문은 앞에 있는 몇 가지 방법으로 열 수 없었던 것 같다."
+    }
+  },
+  "该门需要按下凉亭中的按钮才能打开": {
+    "Translation": " This door requires pressing the button in the gazebo to open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "该门需要按下凉亭中的按钮才能打开",
+      "TW": "該門需要按下涼亭中的按鈕才能開啟",
+      "US": "This door requires pressing the button in the gazebo to open",
+      "JP": "ドアを開くには、冷蔵庫のボタンを押す必要があります。",
+      "KR": "문을 열기 위해 냉장고에 있는 버튼을 누르면 됩니다."
+    }
+  },
+  "通往第二个岛的桥将在35秒后开放": {
+    "Translation": " The bridge to the second island will open in 35 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通往第二个岛的桥将在35秒后开放",
+      "TW": "通往第二個島的橋將在35秒後開放",
+      "US": "The bridge to the second island will open in 35 seconds",
+      "JP": "第二島への橋は35秒後に開かれる。",
+      "KR": "두 번째 섬으로 가는 다리가 35초 후에 열립니다."
+    }
+  },
+  "左路第二木桥将在15秒后开放": {
+    "Translation": " The second wooden bridge on the left will open in 15 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路第二木桥将在15秒后开放",
+      "TW": "左路第二木橋將在15秒後開放",
+      "US": "The second wooden bridge on the left will open in 15 seconds",
+      "JP": "",
+      "KR": "왼쪽의 두 번째 나무 다리가 15초 후에 열립니다."
+    }
+  },
+  "第二个铁栅门将在30秒后打开": {
+    "Translation": " The second iron gate will open in 30 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个铁栅门将在30秒后打开",
+      "TW": "第二個鐵柵門將在30秒後開啟",
+      "US": "The second iron gate will open in 30 seconds",
+      "JP": "二番目の鉄のドアは30秒後に開きます。",
+      "KR": "두 번째 철도 문은 30 초 후에 열립니다."
+    }
+  },
+  "一名玩家获得了玉米投手": {
+    "Translation": " A player has obtained Corn Shooter ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家获得了玉米投手",
+      "TW": "一名玩家獲得了玉米投手",
+      "US": "A player has obtained Corn Shooter",
+      "JP": "プレイヤーが玉ねぎを投げた。",
+      "KR": "한 선수가 옥수수를 던졌다."
+    }
+  },
+  "一只僵尸找到了一个旗帜": {
+    "Translation": " A zombie found a flag ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一只僵尸找到了一个旗帜",
+      "TW": "一隻殭屍找到了一個旗幟",
+      "US": "A zombie found a flag",
+      "JP": "ゾンビが旗を見つけた。",
+      "KR": "좀비가 깃발을 발견했다."
+    }
+  },
+  "三叶草：这边有个轨道可以直接到烟囱口的，按边上那个按钮就行": {
+    "Translation": "Clover: There's a track here that goes directly to the chimney; just press that button on the side.",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三叶草：这边有个轨道可以直接到烟囱口的，按边上那个按钮就行",
+      "TW": "三葉草：這邊有個軌道可以直接到煙囪口的，按邊上那個按鈕就行",
+      "US": "Clover: There's a track here that goes directly to the chimney; just press that button on the side.",
+      "JP": "三葉草:この側には、煙の口に直接通る軌道があり、そのボタンを押すだけで行きます。",
+      "KR": ""
+    }
+  },
+  "按下墙上的红色按钮以打开出口轨道的门": {
+    "Translation": " Press the red button on the wall to open the exit track door ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按下墙上的红色按钮以打开出口轨道的门",
+      "TW": "按下牆上的紅色按鈕以開啟出口軌道的門",
+      "US": "Press the red button on the wall to open the exit track door",
+      "JP": "壁の赤いボタンを押して、出口軌道のドアを開きます。",
+      "KR": "벽에 붉은 버튼을 누르면 출구 경로의 문을 열 수 있습니다."
+    }
+  },
+  "20秒后出口轨道门打开": {
+    "Translation": " The exit track door will open in 20 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒后出口轨道门打开",
+      "TW": "20秒後出口軌道門開啟",
+      "US": "The exit track door will open in 20 seconds",
+      "JP": "20秒後、出口軌道のドアが開きます。",
+      "KR": "20초 후에 출구 도로 문이 열립니다."
+    }
+  },
+  "关卡6：屋顶(夜晚)": {
+    "Translation": " Level 6: Rooftop (Night) ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡6：屋顶(夜晚)",
+      "TW": "關卡6：屋頂(夜晚)",
+      "US": "Level 6: Rooftop (Night)",
+      "JP": "図6:屋根(夜)",
+      "KR": "지점 6 : 지붕 (밤)"
+    }
+  },
+  "豌豆射手：大晚上的什么动静啊，搞装修？": {
+    "Translation": "Peashooter: What's that noise at night? Are they renovating?",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：大晚上的什么动静啊，搞装修？",
+      "TW": "豌豆射手：大晚上的什麼動靜啊，搞裝修？",
+      "US": "Peashooter: What's that noise at night? Are they renovating?",
+      "JP": "⁇ 豆射手:大夜の動きは何ですか? 修理する?",
+      "KR": "⁇ 豆射手: 큰 밤에 어떤 움직임이 있습니까, 수리?"
+    }
+  },
+  "？？？：可恶的植物们听好了，我来给我的电视弟弟报仇来了！": {
+    "Translation": "??? : Listen up, you damn plants! I'm here to take revenge for my little TV brother!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "？？？：可恶的植物们听好了，我来给我的电视弟弟报仇来了！",
+      "TW": "？？？：可惡的植物們聽好了，我來給我的電視弟弟報仇來了！",
+      "US": "??? : Listen up, you damn plants! I'm here to take revenge for my little TV brother!",
+      "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
+      "KR": "악한 식물들이 듣고, 나는 내 TV 형제에게 복수하러 왔습니다!"
+    }
+  },
+  "？？？：识相的话就乖乖出来挨打，不然我就把这个房子全拆了！": {
+    "Translation": "??? : If you know what's good for you, come out and take your beating; otherwise, I'll tear down this whole house!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "？？？：识相的话就乖乖出来挨打，不然我就把这个房子全拆了！",
+      "TW": "？？？：識相的話就乖乖出來捱打，不然我就把這個房子全拆了！",
+      "US": "??? : If you know what's good for you, come out and take your beating; otherwise, I'll tear down this whole house!",
+      "JP": "知り合うなら、きっと外に出て打つ、そうでなければ私はこの家を全部解体する!",
+      "KR": "이건 잘 알게 되면 밖으로 나가서 공격을 받게 되면 이 집을 다 찢어 버릴게요!"
+    }
+  },
+  "豌豆射手：那你得有这个本事，谁打谁还不一定呢！": {
+    "Translation": "Peashooter: Well, you'd better be able to do that; who knows who will win!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：那你得有这个本事，谁打谁还不一定呢！",
+      "TW": "豌豆射手：那你得有這個本事，誰打誰還不一定呢！",
+      "US": "Peashooter: Well, you'd better be able to do that; who knows who will win!",
+      "JP": "⁇ 豆射手:それであなたはこの事実を持っている、誰を打る必要はない!",
+      "KR": "⁇ 豆 射手: 그럼 당신은 그것을 가지고 있어야, 누가 누구를 때릴 필요가 없습니다!"
+    }
+  },
+  "？？？：呵呵，那就让我来让你们知道什么是高科技！": {
+    "Translation": "??? : Hehe, let me show you what high technology is!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "？？？：呵呵，那就让我来让你们知道什么是高科技！",
+      "TW": "？？？：呵呵，那就讓我來讓你們知道什麼是高科技！",
+      "US": "??? : Hehe, let me show you what high technology is!",
+      "JP": "では、何がテクノロジーなのかを教えてください!",
+      "KR": "“그럼, 내가 너희에게 고급 기술이 무엇인지 알게 하리라!”"
+    }
+  },
+  "愤怒电视：我是白天被你们炸掉的小电视的哥哥，我现在很生气！": {
+    "Translation": "Angry TV: I'm the older brother of the little TV you blew up during the day, and I'm very angry now!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "愤怒电视：我是白天被你们炸掉的小电视的哥哥，我现在很生气！",
+      "TW": "憤怒電視：我是白天被你們炸掉的小電視的哥哥，我現在很生氣！",
+      "US": "Angry TV: I'm the older brother of the little TV you blew up during the day, and I'm very angry now!",
+      "JP": "怒りのテレビ:私はあなたがたが昼間に爆発した小さなテレビの兄弟であり、今は怒っている。",
+      "KR": "분노 TV : 나는 하루에 당신이 폭발 한 작은 TV의 형제이고, 나는 지금 분노!"
+    }
+  },
+  "愤怒电视：一分钟之内来屋顶，否则没有你们好果汁吃！": {
+    "Translation": "Angry TV: Come to the rooftop in one minute, or you won't have a good time!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "愤怒电视：一分钟之内来屋顶，否则没有你们好果汁吃！",
+      "TW": "憤怒電視：一分鐘之內來屋頂，否則沒有你們好果汁吃！",
+      "US": "Angry TV: Come to the rooftop in one minute, or you won't have a good time!",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "本关仅有击败僵王才可通关": {
+    "Translation": " You can only clear this level by defeating the Zombie King ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "本关仅有击败僵王才可通关",
+      "TW": "本關僅有擊敗僵王才可通關",
+      "US": "You can only clear this level by defeating the Zombie King",
+      "JP": "結びつくのは、王様を打ち負かすだけです。",
+      "KR": "이건 오직 황제를 이길 수밖에 없어."
+    }
+  },
+  "人类不会被僵尸感染，僵尸最大生命值大幅削减": {
+    "Translation": " Humans will not be infected by zombies, and zombies' maximum health has been significantly reduced ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类不会被僵尸感染，僵尸最大生命值大幅削减",
+      "TW": "人類不會被殭屍感染，殭屍最大生命值大幅削減",
+      "US": "Humans will not be infected by zombies, and zombies' maximum health has been significantly reduced",
+      "JP": "人間はゾンビに感染しない、ゾンビの最大生命価値が大幅に減少",
+      "KR": "인간은 좀비에 감염되지 않으며, 좀비의 최대 생명 가치가 크게 감소합니다."
+    }
+  },
+  "当僵尸触碰到办公区的红线，人类将会失败": {
+    "Translation": " If a zombie touches the red line in the office area, humans will fail ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当僵尸触碰到办公区的红线，人类将会失败",
+      "TW": "當殭屍觸碰到辦公區的紅線，人類將會失敗",
+      "US": "If a zombie touches the red line in the office area, humans will fail",
+      "JP": "ゾンビがオフィスエリアの赤い線に触れたら、人間は失敗する。",
+      "KR": "좀비가 사무실 지역의 빨간색 라인에 도달하면 인류가 실패합니다."
+    }
+  },
+  "僵尸现在可以传送至平台": {
+    "Translation": " Zombies can now teleport to the platform ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸现在可以传送至平台",
+      "TW": "殭屍現在可以傳送至平臺",
+      "US": "Zombies can now teleport to the platform",
+      "JP": "ゾンビは現在、プラットフォームに送信できます。",
+      "KR": "좀비는 이제 플랫폼으로 전송될 수 있습니다."
+    }
+  },
+  "僵尸进入了屋顶办公区，人类失败": {
+    "Translation": " A zombie entered the rooftop office area; humans have failed ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸进入了屋顶办公区，人类失败",
+      "TW": "殭屍進入了屋頂辦公區，人類失敗",
+      "US": "A zombie entered the rooftop office area; humans have failed",
+      "JP": "ゾンビが屋根のオフィスエリアに入り、人類が失敗",
+      "KR": "좀비가 지붕 사무실 구역에 들어갔고 인류는 실패했습니다."
+    }
+  },
+  "愤怒电视：noooo！我的僵王机甲！": {
+    "Translation": "Angry TV: Noooo! My Zombie King mech!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "愤怒电视：noooo！我的僵王机甲！",
+      "TW": "憤怒電視：noooo！我的僵王機甲！",
+      "US": "Angry TV: Noooo! My Zombie King mech!",
+      "JP": "怒りのテレビ:noooo!私のゾンビマシン!",
+      "KR": "분노 TV : noooo! 나의 엉덩이 기계!"
+    }
+  },
+  "豌豆射手：这下懂什么是抛瓦了吧，再回去修炼几年吧！": {
+    "Translation": "Peashooter: Now you understand what it means to be blown up; go back and train for a few more years!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "豌豆射手：这下懂什么是抛瓦了吧，再回去修炼几年吧！",
+      "TW": "豌豆射手：這下懂什麼是拋瓦了吧，再回去修煉幾年吧！",
+      "US": "Peashooter: Now you understand what it means to be blown up; go back and train for a few more years!",
+      "JP": "⁇ 豆射手:これから何を投げ捨てて、もう数年練習しなさい!",
+      "KR": "⁇ 豆射手: 이거 무슨 던져야, 몇 년 더 훈련으로 돌아 가라!"
+    }
+  },
+  "愤怒电视：可恶，你们等着，我会回来的！": {
+    "Translation": "Angry TV: Damn it, wait! I'll be back!",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "愤怒电视：可恶，你们等着，我会回来的！",
+      "TW": "憤怒電視：可惡，你們等著，我會回來的！",
+      "US": "Angry TV: Damn it, wait! I'll be back!",
+      "JP": "怒りのテレビ:悪く、あなたがたは待って、わたしは戻ってくる!",
+      "KR": "분노 TV : 나쁜, 너희는 기다리고, 나는 돌아올 것이다!"
+    }
+  },
+  "你们战胜了愤怒电视！": {
+    "Translation": " You have defeated Angry TV! ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你们战胜了愤怒电视！",
+      "TW": "你們戰勝了憤怒電視！",
+      "US": "You have defeated Angry TV!",
+      "JP": "怒りのテレビを打ち負かす!",
+      "KR": "당신은 분노 TV를 이겼다!"
+    }
+  },
+  "感谢游玩": {
+    "Translation": " Thank you for playing ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢游玩",
+      "TW": "感謝遊玩",
+      "US": "Thank you for playing",
+      "JP": "おかげさまで遊び",
+      "KR": "놀이에 감사드립니다."
+    }
+  },
+  "践踏": {
+    "Translation": " Stomp ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "践踏",
+      "TW": "踐踏",
+      "US": "Stomp",
+      "JP": "折りたたみ",
+      "KR": "침입하는 것"
+    }
+  },
+  "左侧出拳": {
+    "Translation": " Left punch ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左侧出拳",
+      "TW": "左側出拳",
+      "US": "Left punch",
+      "JP": "左側の拳",
+      "KR": "왼쪽으로  ⁇"
+    }
+  },
+  "中场出拳": {
+    "Translation": " Middle punch ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中场出拳",
+      "TW": "中場出拳",
+      "US": "Middle punch",
+      "JP": "中場 打ち上げ",
+      "KR": "중간에 격추"
+    }
+  },
+  "右侧出拳": {
+    "Translation": " Right punch ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右侧出拳",
+      "TW": "右側出拳",
+      "US": "Right punch",
+      "JP": "右側の拳",
+      "KR": "오른쪽으로  ⁇"
+    }
+  },
+  "砸车": {
+    "Translation": " Smash car ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "砸车",
+      "TW": "砸車",
+      "US": "Smash car",
+      "JP": "クルマ打ち",
+      "KR": "차를 타고"
+    }
+  },
+  "你找到了戴夫的隐藏房间": {
+    "Translation": " You found Dave's hidden room ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你找到了戴夫的隐藏房间",
+      "TW": "你找到了戴夫的隱藏房間",
+      "US": "You found Dave's hidden room",
+      "JP": "デイヴの隠れた部屋を見つけました。",
+      "KR": "데이프의 숨겨진 방을 찾았습니다."
+    }
+  },
+  "有人不慎从屋顶上掉了下去": {
+    "Translation": " Someone accidentally fell from the roof ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人不慎从屋顶上掉了下去",
+      "TW": "有人不慎從屋頂上掉了下去",
+      "US": "Someone accidentally fell from the roof",
+      "JP": "誰かが無関心で屋根から落ちた。",
+      "KR": "누군가가 지붕 위에서 무의식적으로 떨어졌다."
+    }
+  },
+  "一个人类获得了大喷菇": {
+    "Translation": " A human has obtained Big Chomper ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个人类获得了大喷菇",
+      "TW": "一個人類獲得了大噴菇",
+      "US": "A human has obtained Big Chomper",
+      "JP": "人間が大きな ⁇ を手に入れた。",
+      "KR": "한 인간이 큰 싹을 얻었다."
+    }
+  },
+  "大喷菇前来支援了": {
+    "Translation": " Big Chomper has come to assist ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大喷菇前来支援了",
+      "TW": "大噴菇前來支援了",
+      "US": "Big Chomper has come to assist",
+      "JP": "サラリーマンが来てサポート。",
+      "KR": "큰 잔디가 도움을 받았다."
+    }
+  },
+  "第二个房子的一楼大门将在15秒后打开": {
+    "Translation": " The first floor door of the second house will open in 15 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个房子的一楼大门将在15秒后打开",
+      "TW": "第二個房子的一樓大門將在15秒後開啟",
+      "US": "The first floor door of the second house will open in 15 seconds",
+      "JP": "",
+      "KR": ""
+    }
+  },
+  "关卡已设置为：屋顶(夜晚)": {
+    "Translation": " Level has been set to: Rooftop (Night) ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡已设置为：屋顶(夜晚)",
+      "TW": "關卡已設定為：屋頂(夜晚)",
+      "US": "Level has been set to: Rooftop (Night)",
+      "JP": "タグ: 屋根(夜)",
+      "KR": "닫기 카드는 다음과 같이 설정되었습니다 : 지붕 (밤)"
+    }
+  },
+  "关卡已设置为：泳池": {
+    "Translation": " Level has been set to: Pool ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡已设置为：泳池",
+      "TW": "關卡已設定為：泳池",
+      "US": "Level has been set to: Pool",
+      "JP": "カテゴリー: プール",
+      "KR": "카드가 설정되어 있습니다 : 수영장"
+    }
+  },
+  "左路第二木桥将在5秒后开放": {
+    "Translation": " The second wooden bridge on the left will open in 5 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "左路第二木桥将在5秒后开放",
+      "TW": "左路第二木橋將在5秒後開放",
+      "US": "The second wooden bridge on the left will open in 5 seconds",
+      "JP": "",
+      "KR": "왼쪽의 두 번째 나무 다리가 5초 후에 열립니다."
+    }
+  },
+  "跳水台的楼梯将在5s后开放": {
+    "Translation": " The diving board stairs will open in 5 seconds ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳水台的楼梯将在5s后开放",
+      "TW": "跳水臺的樓梯將在5s後開放",
+      "US": "The diving board stairs will open in 5 seconds",
+      "JP": "水道の階段は5s後に開きます。",
+      "KR": "점프 수족관의 계단은 5s 후에 열릴 것입니다."
+    }
+  },
+  "跳水台的楼梯已开放": {
+    "Translation": " The diving board stairs are now open ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳水台的楼梯已开放",
+      "TW": "跳水臺的樓梯已開放",
+      "US": "The diving board stairs are now open",
+      "JP": "水道の階段が開いています。",
+      "KR": "빙하의 계단이 열려있다."
+    }
+  },
+  "关卡已设置为：草坪": {
+    "Translation": " Level has been set to: Lawn ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡已设置为：草坪",
+      "TW": "關卡已設定為：草坪",
+      "US": "Level has been set to: Lawn",
+      "JP": "カテゴリー: 草地",
+      "KR": "카드가 설정되어 있습니다 : 잔디"
+    }
+  },
+  "关卡已设置为：屋顶": {
+    "Translation": " Level has been set to: Rooftop ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡已设置为：屋顶",
+      "TW": "關卡已設定為：屋頂",
+      "US": "Level has been set to: Rooftop",
+      "JP": "タイトルは:屋根",
+      "KR": "닫기 설정: 지붕"
+    }
+  },
+  "关卡已设置为：烟囱": {
+    "Translation": " Level has been set to: Chimney ",
+    "M-Bool": true,
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关卡已设置为：烟囱",
+      "TW": "關卡已設定為：煙囪",
+      "US": "Level has been set to: Chimney",
+      "JP": "タグ: タバコ タバコ タバコ タバコ",
+      "KR": "카드가 설정되어 있습니다 : 담배  ⁇"
+    }
+  }
 }

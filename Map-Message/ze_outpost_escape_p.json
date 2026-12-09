@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY MK!NG & KING BUZZO ": {
     "Translation": " MAP BY MK!NG & KING BUZZO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：MK!NG & KING BUZZO",
+      "TW": "地圖作者：MK!NG & KING BUZZO",
+      "US": "Map by MK!NG & KING BUZZO",
+      "JP": "マップ制作：MK!NG & KING BUZZO",
+      "KR": "맵 제작: MK!NG & KING BUZZO"
+    }
   },
   " CHARGES ARE SET, EXPLODING IN 15 SECONDS ": {
     "Translation": " CHARGES ARE SET, EXPLODING IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "收费,在15秒内爆发",
+      "TW": "收費,在15秒內爆發",
+      "US": "CHARGES ARE SET, EXPLODING IN 15 SECONDS",
+      "JP": "負荷が設定され、15秒以内に発生します。",
+      "KR": "짐은 15초 만에 쏟아져 나온다."
+    }
   },
   " CHARGES ARE SET, EXPLODING IN 45 SECONDS ": {
     "Translation": " CHARGES ARE SET, EXPLODING IN 45 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "负载已设置,在45秒内爆发",
+      "TW": "負載已設定,在45秒內爆發",
+      "US": "CHARGES ARE SET, EXPLODING IN 45 SECONDS",
+      "JP": "負荷が設定され、45秒以内に発生します。",
+      "KR": "짐이 쌓여 45초 안에 팽창"
+    }
   },
   " OR FIND ANOTHER WAY TO OPEN IT FASTER! ": {
     "Translation": " OR FIND ANOTHER WAY TO OPEN IT FASTER! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "或者找出更快的方式来打开它!",
+      "TW": "或者找出更快的方式來開啟它!",
+      "US": "OR FIND ANOTHER WAY TO OPEN IT FASTER!",
+      "JP": "もっと早く開ける方法を見つけてください!",
+      "KR": "아니면 더 빨리 열 수 있는 방법을 찾아보세요!"
+    }
   },
   " ELEVATOR LEAVES IN 15 SECONDS ": {
     "Translation": " ELEVATOR LEAVES IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 15 秒后离开！",
+      "TW": "電梯將在 15 秒後離開！",
+      "US": "ELEVATOR LEAVES IN 15 SECONDS",
+      "JP": "15秒後にエレベーターが出発する！",
+      "KR": "15초 후 엘리베이터가 출발합니다!"
+    }
   },
   "keep covering": {
     "Translation": "keep covering",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持覆盖",
+      "TW": "保持覆蓋",
+      "US": "keep covering",
+      "JP": "覆い続ける",
+      "KR": "덮개를 유지"
+    }
   },
   " CHARGES ARE SET, EXPLODING IN 20 SECONDS ": {
     "Translation": " CHARGES ARE SET, EXPLODING IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "负载已安装,在20秒内爆发",
+      "TW": "負載已安裝,在20秒內爆發",
+      "US": "CHARGES ARE SET, EXPLODING IN 20 SECONDS",
+      "JP": "負荷が設定され、20秒以内に発生します。",
+      "KR": "짐은 20초 만에 쏟아져 나온다."
+    }
   },
   " THE HELICOPTER NEEDS TO BE COMPLETELY FUELED! ": {
     "Translation": " THE HELICOPTER NEEDS TO BE COMPLETELY FUELED! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机必须完全被击落!",
+      "TW": "直升機必須完全被擊落!",
+      "US": "THE HELICOPTER NEEDS TO BE COMPLETELY FUELED!",
+      "JP": "ヘリコプターは完全に打ち上げられなければならない。",
+      "KR": "헬리콥터는 완전히 격리되어야합니다!"
+    }
   },
   " WAIT FOR 60 SECONDS UNTIL IT'S DONE ": {
     "Translation": " WAIT FOR 60 SECONDS UNTIL IT'S DONE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待 60 秒,而不需要",
+      "TW": "等待 60 秒,而不需要",
+      "US": "WAIT FOR 60 SECONDS UNTIL IT'S DONE",
+      "JP": "60秒間待つと、",
+      "KR": "60초까지 기다리면 안되네요."
+    }
   }
 }

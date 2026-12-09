@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map created by FreeZe": {
     "Translation": "Map created by FreeZe",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：FreeZe",
+      "TW": "地圖作者：FreeZe",
+      "US": "Map by FreeZe",
+      "JP": "マップ制作：FreeZe",
+      "KR": "맵 제작: FreeZe"
+    }
   },
   "MAKE YOUR WAY TO THE BLACK PEARL!": {
     "Translation": "MAKE YOUR WAY TO THE BLACK PEARL!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走向黑色珍珠!",
+      "TW": "走向黑色珍珠!",
+      "US": "MAKE YOUR WAY TO THE BLACK PEARL!",
+      "JP": "ブラックペアへ向かう!",
+      "KR": "블랙 페어로 가는 길을 가라!"
+    }
   },
   "Thanks to Belafarinrod Fuu and Kaemon!": {
     "Translation": "Thanks to Belafarinrod Fuu and Kaemon!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢Belafarinrod Fuu和Kaemon!",
+      "TW": "感謝Belafarinrod Fuu和Kaemon!",
+      "US": "Thanks to Belafarinrod Fuu and Kaemon!",
+      "JP": "Belafarinrod Fuu と Kaemon に感謝!",
+      "KR": "Belafarinrod Fuu와 Kaemon에 감사드립니다!"
+    }
   },
   "Defend 30 seconds": {
     "Translation": "Defend 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Defend 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "5 seconds left": {
     "Translation": "5 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "RUUUUUN": {
     "Translation": "RUUUUUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "RUUUUUN",
+      "JP": "ラウナン",
+      "KR": ""
+    }
   },
   "10 seconds until 1st hold zone gets teleported": {
     "Translation": "10 seconds until 1st hold zone gets teleported",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "10 seconds until 1st hold zone gets teleported",
+      "JP": "1位 テレポートされるまで10秒",
+      "KR": ""
+    }
   },
   " HOLD THE MILL 30 SECONDS ": {
     "Translation": " HOLD THE MILL 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持千里30秒",
+      "TW": "保持千里30秒",
+      "US": "HOLD THE MILL 30 SECONDS",
+      "JP": "千万を30秒",
+      "KR": "수백만 달러 30초"
+    }
   },
   " 5 SECONDS LEFT ": {
     "Translation": " 5 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " JUMP ONTO THE WHEEL ": {
     "Translation": " JUMP ONTO THE WHEEL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳在山上",
+      "TW": "跳在山上",
+      "US": "JUMP ONTO THE WHEEL",
+      "JP": "",
+      "KR": "바퀴 위에 뛰어들어"
+    }
   },
   "GET ONTO THE BLACK PEARL": {
     "Translation": "GET ONTO THE BLACK PEARL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到黑色珍珠",
+      "TW": "走到黑色珍珠",
+      "US": "GET ONTO THE BLACK PEARL",
+      "JP": "ブラックペアに戻る",
+      "KR": "블랙 퍼즐에 가서"
+    }
   },
   "Jungle gettting teleported in 10 seconds": {
     "Translation": "Jungle gettting teleported in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "丛林被10秒内传输",
+      "TW": "叢林被10秒內傳輸",
+      "US": "Jungle gettting teleported in 10 seconds",
+      "JP": "ジャングルが10秒でテレポート",
+      "KR": "10초 만에 텔레포트된 정글"
+    }
   },
   "Pearl has been reached": {
     "Translation": "Pearl has been reached",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "珍珠已到达",
+      "TW": "珍珠已到達",
+      "US": "Pearl has been reached",
+      "JP": "ペルーが達成されました。",
+      "KR": "페르시아가 도달했다."
+    }
   },
   "Cannons charging. 60 seconds left": {
     "Translation": "Cannons charging. 60 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Cannons 充电 60 秒 留下",
+      "TW": "Cannons 充電 60 秒 留下",
+      "US": "Cannons charging. 60 seconds left",
+      "JP": "チャンネル 充電 60秒 残り",
+      "KR": "카운터 충전. 60 초 남아있다"
+    }
   },
   "15 seconds left": {
     "Translation": "15 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 15 秒！",
+      "TW": "還剩 15 秒！",
+      "US": "15 seconds left!",
+      "JP": "残り15秒！",
+      "KR": "15초 남았습니다!"
+    }
   },
   "CANNONS SHOOTING": {
     "Translation": "CANNONS SHOOTING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Cannons 射击",
+      "TW": "Cannons 射擊",
+      "US": "CANNONS SHOOTING",
+      "JP": "カノンショット",
+      "KR": "캐나다 촬영"
+    }
   }
 }
