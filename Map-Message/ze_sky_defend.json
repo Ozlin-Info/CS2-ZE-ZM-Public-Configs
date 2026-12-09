@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_sky_defend": {
     "Translation": "ze_sky_defend",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_sky_defend",
+      "TW": "ze_sky_defend",
+      "US": "ze_sky_defend",
+      "JP": "ze_sky_defend",
+      "KR": "ze_sky_defend"
+    }
   },
   "Map by Smurf": {
     "Translation": "Map by Smurf",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Smurf",
+      "TW": "地圖作者：Smurf",
+      "US": "Map by Smurf",
+      "JP": "マップ制作：Smurf",
+      "KR": "맵 제작: Smurf"
+    }
   },
   "rot zakroj": {
     "Translation": "rot zakroj",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "罗特·扎克罗",
+      "TW": "羅特·扎克羅",
+      "US": "rot zakroj",
+      "JP": "ロト・ザクロ",
+      "KR": "로트  ⁇"
+    }
   },
   "DEFEND 30 SECONDS": {
     "Translation": "DEFEND 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "DEFEND 30 SECONDS",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "BACK BACK BACK": {
     "Translation": "BACK BACK BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回归回归",
+      "TW": "迴歸迴歸",
+      "US": "BACK BACK BACK",
+      "JP": "バックバック",
+      "KR": "다시 돌아와서"
+    }
   },
   "ZM TELEPORT 10 SEC": {
     "Translation": "ZM TELEPORT 10 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZM TELEPORT 10 SEC",
+      "JP": "ZM テレポート 10 SEC",
+      "KR": "ZM 텔레포트 10 SEC"
+    }
   }
 }

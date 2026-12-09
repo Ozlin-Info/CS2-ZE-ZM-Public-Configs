@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " last update:20241129 ": {
     "Translation": " last update:20241129 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最新更新:20241129",
+      "TW": "最新更新:20241129",
+      "US": "last update:20241129",
+      "JP": "最後の更新:20241129",
+      "KR": "마지막 업데이트:20241129"
+    }
   },
   " 20 seconds ": {
     "Translation": " 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   " 5 seconds left ": {
     "Translation": " 5 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " ze_Stardust - Ver.a03_f4 ": {
     "Translation": " ze_Stardust - Ver.a03_f4 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ze_Stardust - Ver.a03_f4",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 40 seconds ": {
     "Translation": " 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   " falltp location has been updated ": {
     "Translation": " falltp location has been updated ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Falltp 位置已更新",
+      "TW": "Falltp 位置已更新",
+      "US": "falltp location has been updated",
+      "JP": "falltp の位置が更新されました。",
+      "KR": "Falltp 위치 업데이트되었습니다."
+    }
   },
   " ze_Stardust - Ver.a03_f5 ": {
     "Translation": " ze_Stardust - Ver.a03_f5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ze_Stardust - Ver.a03_f5",
+      "JP": "",
+      "KR": ""
+    }
   },
   " ze_Stardust - Ver.a03_f6 ": {
     "Translation": " ze_Stardust - Ver.a03_f6 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ze_Stardust - Ver.a03_f6",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

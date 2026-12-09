@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Stage1 ": {
     "Translation": " Stage1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " Map made by Moray ": {
     "Translation": " Map made by Moray ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Moray",
+      "TW": "地圖作者：Moray",
+      "US": "Map by Moray",
+      "JP": "マップ制作：Moray",
+      "KR": "맵 제작: Moray"
+    }
   },
   " port by ws ": {
     "Translation": " port by ws ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：ws",
+      "TW": "移植者：ws",
+      "US": "Port by ws",
+      "JP": "移植：ws",
+      "KR": "포팅: ws"
+    }
   },
   " Hold for 25 seconds ": {
     "Translation": " Hold for 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "Hold for 25 seconds",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   }
 }

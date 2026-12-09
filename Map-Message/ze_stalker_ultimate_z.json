@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Level 1 ": {
     "Translation": " Level 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   "This is a map based on the game STALKER": {
     "Translation": "This is a map based on the game STALKER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "本地图以游戏《STALKER》为原型。",
+      "TW": "本地圖以遊戲《STALKER》為原型。",
+      "US": "This map is based on the game STALKER.",
+      "JP": "このマップはゲーム「STALKER」が題材です。",
+      "KR": "이 맵은 게임 STALKER를 바탕으로 제작되었습니다."
+    }
   },
   "The map isn't eazy. It needs good ZE skills and good teamplay": {
     "Translation": "The map isn't eazy. It needs good ZE skills and good teamplay",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图不太可爱,需要良好的ZE技能和良好的团队游戏",
+      "TW": "地圖不太可愛,需要良好的ZE技能和良好的團隊遊戲",
+      "US": "The map isn't eazy. It needs good ZE skills and good teamplay",
+      "JP": "地図はエアジではありません.それは良いZEスキルと良いチームプレイが必要です。",
+      "KR": "지도는 흥미롭지 않습니다.그것은 좋은 ZE 기술과 좋은 팀 플레이가 필요합니다."
+    }
   },
   "Gate 3 will open in 8 seconds": {
     "Translation": "Gate 3 will open in 8 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门3将在8秒内打开",
+      "TW": "門3將在8秒內開啟",
+      "US": "Gate 3 will open in 8 seconds",
+      "JP": "ゲート3は8秒で開きます。",
+      "KR": "문 3은 8초 안에 열립니다."
+    }
   },
   "A player picked up meatchunk": {
     "Translation": "A player picked up meatchunk",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "A player picked up meatchunk",
+      "JP": "プレーヤーがメイチンクを引き上げた",
+      "KR": "플레이어가 Meatchunk을 뽑았다."
+    }
   },
   "Gate 2 will open in 8 seconds": {
     "Translation": "Gate 2 will open in 8 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门2将在8秒内打开",
+      "TW": "門2將在8秒內開啟",
+      "US": "Gate 2 will open in 8 seconds",
+      "JP": "ゲート2は8秒で開きます。",
+      "KR": "문 2은 8초 안에 열립니다."
+    }
   },
   "Gate 1 will open in 8 seconds": {
     "Translation": "Gate 1 will open in 8 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1门将在8秒内打开",
+      "TW": "第1門將在8秒內開啟",
+      "US": "Gate 1 will open in 8 seconds",
+      "JP": "ゲート1は8秒で開きます。",
+      "KR": "문 1은 8초 안에 열립니다."
+    }
   },
   "Lab door 2 will open in 13 seconds": {
     "Translation": "Lab door 2 will open in 13 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "实验室门2将在13秒内打开",
+      "TW": "實驗室門2將在13秒內開啟",
+      "US": "Lab door 2 will open in 13 seconds",
+      "JP": "研究室2のドアは13秒で開きます。",
+      "KR": "실험실 문 2은 13초 안에 열립니다."
+    }
   },
   "Lab door 1 will open in 11 seconds": {
     "Translation": "Lab door 1 will open in 11 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "实验室门1将在11秒内打开",
+      "TW": "實驗室門1將在11秒內開啟",
+      "US": "Lab door 1 will open in 11 seconds",
+      "JP": "",
+      "KR": "실험실 문 1은 11초 안에 열립니다."
+    }
   },
   "Lab door 1 will open for zombies in 18 seconds": {
     "Translation": "Lab door 1 will open for zombies in 18 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "实验室1门将在18秒内向僵尸开放",
+      "TW": "實驗室1門將在18秒內向殭屍開放",
+      "US": "Lab door 1 will open for zombies in 18 seconds",
+      "JP": "研究室1のドアが18秒でゾンビに開かれる",
+      "KR": "실험실 문 1은 18초 만에 좀비에 열릴 예정입니다."
+    }
   },
   "Lab door 2 will open for zombies in 18 seconds": {
     "Translation": "Lab door 2 will open for zombies in 18 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "实验室门2将在18秒内向僵尸开放",
+      "TW": "實驗室門2將在18秒內向殭屍開放",
+      "US": "Lab door 2 will open for zombies in 18 seconds",
+      "JP": "ラボドア2は18秒でゾンビに開かれる。",
+      "KR": "실험실 문 2은 18초 만에 좀비에 열릴 예정입니다."
+    }
   },
   "A player picked up a piece of flesh": {
     "Translation": "A player picked up a piece of flesh",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起一块肉",
+      "TW": "玩家拿起一塊肉",
+      "US": "A player picked up a piece of flesh",
+      "JP": "プレイヤーが肉の一部を取り出した。",
+      "KR": "한 선수가 고기 한 조각을 잡았다."
+    }
   },
   "A player picked up spikeball": {
     "Translation": "A player picked up spikeball",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起Spikeball",
+      "TW": "玩家拿起Spikeball",
+      "US": "A player picked up spikeball",
+      "JP": "プレイヤーがスピックボールを獲得",
+      "KR": "플레이어가 스파이볼을 잡았다."
+    }
   },
   "The electricity in on. You can push the panels to open the gates": {
     "Translation": "The electricity in on. You can push the panels to open the gates",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电力在上,你可以推板打开门",
+      "TW": "電力在上,你可以推板開啟門",
+      "US": "The electricity in on. You can push the panels to open the gates",
+      "JP": "電気入り:パネルを押してドアを開ける",
+      "KR": "전기가 켜져 있습니다.당신은 문을 열기 위해 패널을 밀어"
+    }
   },
   "The gate 1 will open in 30 seconds": {
     "Translation": "The gate 1 will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门1将在30秒内打开",
+      "TW": "門1將在30秒內開啟",
+      "US": "The gate 1 will open in 30 seconds",
+      "JP": "ゲート1は30秒で開きます。",
+      "KR": "문 1은 30초 안에 열립니다."
+    }
   },
   "Hold this position for 5 seconds": {
     "Translation": "Hold this position for 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置5秒",
+      "TW": "保持這個位置5秒",
+      "US": "Hold this position for 5 seconds",
+      "JP": "このポジションを5秒間保つ。",
+      "KR": "이 위치를 5 초 동안 유지하십시오."
+    }
   },
   "AFK players will teleport to the grass in ten seconds": {
     "Translation": "AFK players will teleport to the grass in ten seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK players will teleport to the grass in ten seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Hold for 10 seconds before the gates open": {
     "Translation": "Hold for 10 seconds before the gates open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关门开门前保持10秒",
+      "TW": "關門開門前保持10秒",
+      "US": "Hold for 10 seconds before the gates open",
+      "JP": "ドアが開く前に10秒間保管する。",
+      "KR": "문이 열리기 전에 10초 동안 유지하세요."
+    }
   },
   "Let's go. The zombie will be blocked for ten seconds": {
     "Translation": "Let's go. The zombie will be blocked for ten seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Let's go. The zombie will be blocked for ten seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Gate 4 will open in 8 seconds": {
     "Translation": "Gate 4 will open in 8 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门4将在8秒内打开",
+      "TW": "門4將在8秒內開啟",
+      "US": "Gate 4 will open in 8 seconds",
+      "JP": "ゲート4は8秒で開きます。",
+      "KR": "문 4은 8초 안에 열립니다."
+    }
   },
   "地图授权来自Ruby": {
     "Translation": "Map port authorised by Ruby",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图授权来自Ruby",
+      "TW": "地圖授權來自Ruby",
+      "US": "Map port authorised by Ruby",
+      "JP": "地図はRubyから許可されています",
+      "KR": "지도에서 허가 Ruby"
+    }
   },
   "地图更改意见出自Ruby": {
     "Translation": "Map update suggestions from Ruby",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图更改意见出自Ruby",
+      "TW": "地圖更改意見出自Ruby",
+      "US": "Map update suggestions from Ruby",
+      "JP": "地図の変更はRubyから",
+      "KR": "지도 변경 의견에서 Ruby"
+    }
   }
 }

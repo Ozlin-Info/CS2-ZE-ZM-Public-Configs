@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " A zombie has learned [ Impact ] magic, ": {
     "Translation": " A zombie has learned [ Impact ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "A zombie has learned [ Impact ] magic,",
+      "JP": "",
+      "KR": ""
+    }
   },
   "AraneaHighwind  Night falls, ": {
     "Translation": "AraneaHighwind  Night falls, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天下之夜,天下之夜,",
+      "TW": "天下之夜,天下之夜,",
+      "US": "AraneaHighwind  Night falls,",
+      "JP": "夜の安息日が降り、",
+      "KR": "밤이 흐르고, 밤이 흐르고,"
+    }
   },
   "AraneaHighwind  Wait quietly for the maze gate to open. ": {
     "Translation": "AraneaHighwind  Wait quietly for the maze gate to open. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AraneaHighwind 静静地等待露台门打开。",
+      "TW": "AraneaHighwind 靜靜地等待露臺門開啟。",
+      "US": "AraneaHighwind  Wait quietly for the maze gate to open.",
+      "JP": "アランヤハイウィンド 静かに、マジの門が開くのを待つ。",
+      "KR": ""
+    }
   },
   " A player has learned [ Cure ] magic, ": {
     "Translation": " A player has learned [ Cure ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔术师(魔术师)的教导,",
+      "TW": "魔術師(魔術師)的教導,",
+      "US": "A player has learned [ Cure ] magic,",
+      "JP": "魔法を学び、",
+      "KR": "마법을 배우는 사람은 마법을 배우는 사람이다."
+    }
   },
   " A player has learned [ Fire ] magic, ": {
     "Translation": " A player has learned [ Fire ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔术师(魔术师)是魔术师(魔术师)。",
+      "TW": "魔術師(魔術師)是魔術師(魔術師)。",
+      "US": "A player has learned [ Fire ] magic,",
+      "JP": "魔法を学び、魔法を学び、",
+      "KR": "마법을 배운 사람은 마법을 배운 사람이다."
+    }
   },
   " A player has learned [ HolySword ] magic, ": {
     "Translation": " A player has learned [ HolySword ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔术师(魔术师)的教训,",
+      "TW": "魔術師(魔術師)的教訓,",
+      "US": "A player has learned [ HolySword ] magic,",
+      "JP": "魔法を学び、",
+      "KR": "마법을 배우는 사람은 마법을 배우는 사람이다."
+    }
   },
   " A player has learned [ Dia ] magic, ": {
     "Translation": " A player has learned [ Dia ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔术师(魔术师)是魔术师(魔术师)。",
+      "TW": "魔術師(魔術師)是魔術師(魔術師)。",
+      "US": "A player has learned [ Dia ] magic,",
+      "JP": "魔法を学び、",
+      "KR": "마법을 배우는 사람은 마법을 배우는 사람이다."
+    }
   },
   " Switch has been triggered, ": {
     "Translation": " Switch has been triggered, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Switch 已启动",
+      "TW": "Switch 已啟動",
+      "US": "Switch has been triggered,",
+      "JP": "スイッチがリリースされ、",
+      "KR": "스위치가 시작되었고,"
+    }
   },
   " Defend until the gates open. ": {
     "Translation": " Defend until the gates open. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直到门打开。",
+      "TW": "直到門開啟。",
+      "US": "Defend until the gates open.",
+      "JP": "ドアが開くまで守ってください。",
+      "KR": "문이 열릴 때까지 방어하십시오."
+    }
   },
   " A player has learned [ Water ] magic, ": {
     "Translation": " A player has learned [ Water ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔术师(魔术师)的魔术师。",
+      "TW": "魔術師(魔術師)的魔術師。",
+      "US": "A player has learned [ Water ] magic,",
+      "JP": "魔法を学び、",
+      "KR": "마법을 배운 사람은 마법을 배운 사람이다."
+    }
   },
   " The door will open in 10 seconds. ": {
     "Translation": " The door will open in 10 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "The door will open in 10 seconds.",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   " A player has learned [ Avant ] magic, ": {
     "Translation": " A player has learned [ Avant ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔术师(魔术师)先知(魔术师)",
+      "TW": "魔術師(魔術師)先知(魔術師)",
+      "US": "A player has learned [ Avant ] magic,",
+      "JP": "魔法を学び、魔法を学び、",
+      "KR": "마법을 배우기 전에 한 선수가 마법을 배웠다."
+    }
   },
   " The door will open in 15 seconds. ": {
     "Translation": " The door will open in 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "The door will open in 15 seconds.",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   " A player has learned [ Elusive ] magic, ": {
     "Translation": " A player has learned [ Elusive ] magic, ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "魔术师(魔术师)的教训,",
+      "TW": "魔術師(魔術師)的教訓,",
+      "US": "A player has learned [ Elusive ] magic,",
+      "JP": "魔法を学び、",
+      "KR": "마법을 배운 사람은 마법을 배운 사람이다."
+    }
   }
 }

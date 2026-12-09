@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ROCK WALL WILL BREAK IN 15 SECONDS": {
     "Translation": "ROCK WALL WILL BREAK IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "罗克沃尔将在15秒内崩溃",
+      "TW": "羅克沃爾將在15秒內崩潰",
+      "US": "ROCK WALL WILL BREAK IN 15 SECONDS",
+      "JP": "ロック・ウォールが15秒で崩壊",
+      "KR": "록 월은 15초 안에 붕괴할 것이다."
+    }
   },
   "ROCK WALL WILL BREAK IN 5 SECONDS": {
     "Translation": "ROCK WALL WILL BREAK IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "罗克沃尔将在5秒内崩溃",
+      "TW": "羅克沃爾將在5秒內崩潰",
+      "US": "ROCK WALL WILL BREAK IN 5 SECONDS",
+      "JP": "ロック・ウォールが5秒で崩壊",
+      "KR": "로크 월은 5초 안에 붕괴할 예정이다."
+    }
   },
   "FALL BACK": {
     "Translation": "FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "^This fella is a sillywilly that everyone should point and laugh at!": {
     "Translation": "^This fella is a sillywilly that everyone should point and laugh at!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "^This fella is a sillywilly that everyone should point and laugh at!",
+      "JP": "このフェラは、誰もが指摘し、笑うべきシルヴィリーです!",
+      "KR": "^이 펠라는 모두가 지적하고 웃어야하는 어리석은 것입니다!"
+    }
   },
   "...": {
     "Translation": "...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...",
+      "TW": "...",
+      "US": "...",
+      "JP": "...",
+      "KR": "..."
+    }
   },
   "PLAYER PICKED UP ITEM  SPEEDER": {
     "Translation": "PLAYER PICKED UP ITEM  SPEEDER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家提名 提名 速度",
+      "TW": "玩家提名 提名 速度",
+      "US": "PLAYER PICKED UP ITEM  SPEEDER",
+      "JP": "プレイヤーがスピードアップ",
+      "KR": "플레이어가 스파이더를 타고 갔다."
+    }
   },
   "Everyone should really consider sending Luffaren some nudes": {
     "Translation": "Everyone should really consider sending Luffaren some nudes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "每个人都应该真正考虑发送卢法伦一些裸体",
+      "TW": "每個人都應該真正考慮傳送盧法倫一些裸體",
+      "US": "Everyone should really consider sending Luffaren some nudes",
+      "JP": "誰もが本当にルファーレンにいくつかのノードを送ることを考えるべきです。",
+      "KR": "누구나 정말로 루파렌에게 노드를 보내는 것을 고려해야합니다."
+    }
   }
 }

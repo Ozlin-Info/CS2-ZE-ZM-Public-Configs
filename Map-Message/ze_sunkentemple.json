@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " LFG SUNKENTEMPLE ": {
     "Translation": " LFG SUNKENTEMPLE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "LFG 索引",
+      "TW": "LFG 索引",
+      "US": "LFG SUNKENTEMPLE",
+      "JP": "LFG サンケンテンプル",
+      "KR": "LFG 사운드"
+    }
   },
   " Zombies will teleport in 10 seconds ": {
     "Translation": " Zombies will teleport in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " Push has been picked ": {
     "Translation": " Push has been picked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Push 已被取消",
+      "TW": "Push 已被取消",
+      "US": "Push has been picked",
+      "JP": "Push が選ばれた。",
+      "KR": "푸시가 선택되었습니다."
+    }
   },
   " Fall pit will break in 20 seconds ": {
     "Translation": " Fall pit will break in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下跌皮特将在20秒内破裂",
+      "TW": "下跌皮特將在20秒內破裂",
+      "US": "Fall pit will break in 20 seconds",
+      "JP": "ダウンピットは20秒で壊れる",
+      "KR": "Fall pit은 20초 안에 깨질 것이다."
+    }
   },
   " Fall pit will break in 5 seconds ": {
     "Translation": " Fall pit will break in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下跌皮特将在5秒内破裂",
+      "TW": "下跌皮特將在5秒內破裂",
+      "US": "Fall pit will break in 5 seconds",
+      "JP": "落下ピットが5秒で壊れる",
+      "KR": "Fall pit은 5초 안에 깨질 것이다."
+    }
   },
   " Gate is opening ": {
     "Translation": " Gate is opening ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门已开放",
+      "TW": "門已開放",
+      "US": "Gate is opening",
+      "JP": "門が開かれている",
+      "KR": "문이 열려있다"
+    }
   },
   " Wall has been picked ": {
     "Translation": " Wall has been picked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙被抓获",
+      "TW": "牆被抓獲",
+      "US": "Wall has been picked",
+      "JP": "壁が選ばれました。",
+      "KR": "벽이 뽑혀있다"
+    }
   },
   " Zombies will teleport in 20 seconds ": {
     "Translation": " Zombies will teleport in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 20 秒后传送！",
+      "TW": "殭屍將在 20 秒後傳送！",
+      "US": "Zombies teleport in 20 seconds!",
+      "JP": "20秒後にゾンビが転送される！",
+      "KR": "20초 후 좀비가 순간이동합니다!"
+    }
   },
   " DEFEND ": {
     "Translation": " DEFEND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守！",
+      "TW": "防守！",
+      "US": "DEFEND",
+      "JP": "守れ！",
+      "KR": "막아!"
+    }
   },
   " Gate will open in 10 seconds ": {
     "Translation": " Gate will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   " Zombies teleport in 15 seconds ": {
     "Translation": " Zombies teleport in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
+      "US": "Zombies teleport in 15 seconds!",
+      "JP": "15秒後にゾンビが転送される！",
+      "KR": "15초 후 좀비가 순간이동합니다!"
+    }
   },
   " Gate will open in 20 seconds ": {
     "Translation": " Gate will open in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 20 秒后打开！",
+      "TW": "大門將在 20 秒後開啟！",
+      "US": "Gate opens in 20 seconds!",
+      "JP": "20秒後にゲートが開く！",
+      "KR": "20초 후 정문이 열립니다!"
+    }
   },
   " Gate will open in 5 seconds ": {
     "Translation": " Gate will open in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 5 秒后打开！",
+      "TW": "大門將在 5 秒後開啟！",
+      "US": "Gate opens in 5 seconds!",
+      "JP": "5秒後にゲートが開く！",
+      "KR": "5초 후 정문이 열립니다!"
+    }
   },
   " Gate will open in 15 seconds ": {
     "Translation": " Gate will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   " Split up and keep defending ": {
     "Translation": " Split up and keep defending ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "分手,继续捍卫",
+      "TW": "分手,繼續捍衛",
+      "US": "Split up and keep defending",
+      "JP": "分裂して守り続ける。",
+      "KR": "분리하고 계속 방어하라"
+    }
   },
   " Lower gate will open in 40 seconds ": {
     "Translation": " Lower gate will open in 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下门将在40秒内打开",
+      "TW": "下門將在40秒內開啟",
+      "US": "Lower gate will open in 40 seconds",
+      "JP": "下門は40秒で開きます。",
+      "KR": "아래 문은 40초 안에 열립니다."
+    }
   },
   " Lower gate will open in 10 seconds ": {
     "Translation": " Lower gate will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下门将在10秒内打开",
+      "TW": "下門將在10秒內開啟",
+      "US": "Lower gate will open in 10 seconds",
+      "JP": "下門は10秒で開きます。",
+      "KR": "아래 문은 10초 안에 열립니다."
+    }
   },
   " Heal has been picked ": {
     "Translation": " Heal has been picked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "治愈已被选中",
+      "TW": "治癒已被選中",
+      "US": "Heal has been picked",
+      "JP": "癒しが選ばれました。",
+      "KR": "치유가 선택되었습니다."
+    }
   },
   " Upper gate will open in 25 seconds ": {
     "Translation": " Upper gate will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上门将在25秒内开放",
+      "TW": "上門將在25秒內開放",
+      "US": "Upper gate will open in 25 seconds",
+      "JP": "上門は25秒で開きます。",
+      "KR": "상단 문은 25초 안에 열립니다."
+    }
   },
   " Keep defending untill the gate closes ": {
     "Translation": " Keep defending untill the gate closes ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防守,直到门关闭",
+      "TW": "保持防守,直到門關閉",
+      "US": "Keep defending untill the gate closes",
+      "JP": "門が閉まるまで守り続ける。",
+      "KR": "문이 닫을 때까지 계속 방어하십시오."
+    }
   },
   " FIND ANOTHER WAY  FAST ": {
     "Translation": " FIND ANOTHER WAY  FAST ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寻找快速之路",
+      "TW": "尋找快速之路",
+      "US": "FIND ANOTHER WAY  FAST",
+      "JP": "速い道を探す",
+      "KR": "빠른 길을 찾아라"
+    }
   },
   " Try shooting the walls ": {
     "Translation": " Try shooting the walls ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "试着射击墙",
+      "TW": "試著射擊牆",
+      "US": "Try shooting the walls",
+      "JP": "壁を撃つように。",
+      "KR": "벽을 촬영하려고 합니다."
+    }
   }
 }

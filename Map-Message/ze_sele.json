@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_sele": {
     "Translation": "ze_sele",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_sele",
+      "TW": "ze_sele",
+      "US": "ze_sele",
+      "JP": "ze_sele",
+      "KR": "ze_sele"
+    }
   },
   "Special thanks to Koen": {
     "Translation": "Special thanks to Koen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢科恩",
+      "TW": "特別感謝科恩",
+      "US": "Special thanks to Koen",
+      "JP": "特別のおかげでコイン",
+      "KR": "특별한 감사 Koen"
+    }
   },
   "Map by Maqu": {
     "Translation": "Map by Maqu",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Maqu",
+      "TW": "地圖作者：Maqu",
+      "US": "Map by Maqu",
+      "JP": "マップ制作：Maqu",
+      "KR": "맵 제작: Maqu"
+    }
   }
 }

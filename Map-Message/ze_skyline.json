@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map ported and fix by Stella": {
     "Translation": "Map ported and fix by Stella",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 Stella 关闭和修复",
+      "TW": "地圖 由 Stella 關閉和修復",
+      "US": "Map ported and fix by Stella",
+      "JP": "地図 ポルトと修正 によって Stella",
+      "KR": "지도 포트 및 Stella에 의해 고정"
+    }
   },
   "Original map by Nexon CSO": {
     "Translation": "Original map by Nexon CSO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原创地图 由 Nexon CSO",
+      "TW": "原創地圖 由 Nexon CSO",
+      "US": "Original map by Nexon CSO",
+      "JP": "オリジナルの地図 によって Nexon CSO",
+      "KR": "Nexon CSO의 원본 지도"
+    }
   }
 }

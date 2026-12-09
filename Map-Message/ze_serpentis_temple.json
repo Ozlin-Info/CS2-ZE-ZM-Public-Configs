@@ -1,134 +1,327 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " WARMUP ROUND (60 sec) ": {
     "Translation": " WARMUP ROUND (60 sec) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度周围(60秒)",
+      "TW": "溫度周圍(60秒)",
+      "US": "WARMUP ROUND (60 sec)",
+      "JP": "温泉(60秒)",
+      "KR": "뜨거운 회로 (60 초)"
+    }
   },
   " Map By Nostar & Moltard ": {
     "Translation": " Map By Nostar & Moltard ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Nostar & Moltard",
+      "TW": "地圖作者：Nostar & Moltard",
+      "US": "Map by Nostar & Moltard",
+      "JP": "マップ制作：Nostar & Moltard",
+      "KR": "맵 제작: Nostar & Moltard"
+    }
   },
   " This map is based on mg_Serpentis_Temple by Kaemon and Luffaren ": {
     "Translation": " This map is based on mg_Serpentis_Temple by Kaemon and Luffaren ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此地图是基于 mg_Serpentis_Temple 由 Kaemon 和 Luffaren",
+      "TW": "此地圖是基於 mg_Serpentis_Temple 由 Kaemon 和 Luffaren",
+      "US": "This map is based on mg_Serpentis_Temple by Kaemon and Luffaren",
+      "JP": "この地図は mg_Serpentis_Temple by Kaemon and Luffaren に基づいています。",
+      "KR": "이 지도는 mg_Serpentis_Temple by Kaemon and Luffaren을 기반으로 합니다."
+    }
   },
   " Many assets from the original map were used ": {
     "Translation": " Many assets from the original map were used ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原始地图中的许多资产被使用",
+      "TW": "原始地圖中的許多資產被使用",
+      "US": "Many assets from the original map were used",
+      "JP": "オリジナルの地図から多くの資産が使用されました。",
+      "KR": "원래 지도에서 많은 자산이 사용되었습니다."
+    }
   },
   " WARMUP ROUND (50 sec) ": {
     "Translation": " WARMUP ROUND (50 sec) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖周围(50秒)",
+      "TW": "溫暖周圍(50秒)",
+      "US": "WARMUP ROUND (50 sec)",
+      "JP": "ホットラウンド(50秒)",
+      "KR": "뜨거운 회로 (50 초)"
+    }
   },
   " WARMUP ROUND (40 sec) ": {
     "Translation": " WARMUP ROUND (40 sec) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度周围(40秒)",
+      "TW": "溫度周圍(40秒)",
+      "US": "WARMUP ROUND (40 sec)",
+      "JP": "温泉(40秒)",
+      "KR": "뜨거운 회로 (40 초)"
+    }
   },
   " WARMUP ROUND (30 sec) ": {
     "Translation": " WARMUP ROUND (30 sec) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖周围(30秒)",
+      "TW": "溫暖周圍(30秒)",
+      "US": "WARMUP ROUND (30 sec)",
+      "JP": "温泉(30秒)",
+      "KR": "뜨거운 회로 (30 초)"
+    }
   },
   " WARMUP ROUND (20 sec) ": {
     "Translation": " WARMUP ROUND (20 sec) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖周围(20秒)",
+      "TW": "溫暖周圍(20秒)",
+      "US": "WARMUP ROUND (20 sec)",
+      "JP": "温泉(20秒)",
+      "KR": "뜨거운 회로 (20 초)"
+    }
   },
   " WARMUP ROUND (10 sec) ": {
     "Translation": " WARMUP ROUND (10 sec) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖圈(10秒)",
+      "TW": "溫暖圈(10秒)",
+      "US": "WARMUP ROUND (10 sec)",
+      "JP": "温泉(10秒)",
+      "KR": "뜨거운 회로 (10 초)"
+    }
   },
   " Stage 1 loaded ": {
     "Translation": " Stage 1 loaded ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Stage 1 loaded",
+      "JP": "ステージ1 充電",
+      "KR": "1단계 충전"
+    }
   },
   " STAGE 1 ": {
     "Translation": " STAGE 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " Find a way to reach the temple ": {
     "Translation": " Find a way to reach the temple ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到了到达寺庙的方式",
+      "TW": "找到了到達寺廟的方式",
+      "US": "Find a way to reach the temple",
+      "JP": "神殿に到達する方法を見つける",
+      "KR": "성전에 도달하는 방법을 찾으십시오."
+    }
   },
   " Poison Snake has been picked ": {
     "Translation": " Poison Snake has been picked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毒蛇被抓获",
+      "TW": "毒蛇被抓獲",
+      "US": "Poison Snake has been picked",
+      "JP": "毒の蛇が捕まえた。",
+      "KR": "독성 뱀이 빼앗겨졌다."
+    }
   },
   " DOOR OPEN IN 25 SECONDS ": {
     "Translation": " DOOR OPEN IN 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " DOOR OPEN IN 20 SECONDS ": {
     "Translation": " DOOR OPEN IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " AFK TELEPORT IN 5 SECONDS ": {
     "Translation": " AFK TELEPORT IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 5 秒后启动！",
+      "TW": "AFK 傳送將在 5 秒後啟動！",
+      "US": "AFK teleport in 5 seconds!",
+      "JP": "5秒後に AFK 転送が作動する！",
+      "KR": "5초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   " Fire Snake has been picked ": {
     "Translation": " Fire Snake has been picked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火蛇被抓获",
+      "TW": "火蛇被抓獲",
+      "US": "Fire Snake has been picked",
+      "JP": "火の蛇が捕らえられた。",
+      "KR": "화재 뱀이 빼앗겨졌다."
+    }
   },
   " AFK TELEPORT IN 15 SECONDS ": {
     "Translation": " AFK TELEPORT IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 15 秒后启动！",
+      "TW": "AFK 傳送將在 15 秒後啟動！",
+      "US": "AFK teleport in 15 seconds!",
+      "JP": "15秒後に AFK 転送が作動する！",
+      "KR": "15초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   " Heal/Ammo Snake has been picked ": {
     "Translation": " Heal/Ammo Snake has been picked ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Heal/Ammo Snake 已被提交",
+      "TW": "Heal/Ammo Snake 已被提交",
+      "US": "Heal/Ammo Snake has been picked",
+      "JP": "Heal/Ammo Snake が選ばれた。",
+      "KR": "Heal/Ammo Snake 는 선택되었습니다."
+    }
   },
   " DOORS OPEN IN 30 SECONDS ": {
     "Translation": " DOORS OPEN IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内开放",
+      "TW": "門在30秒內開放",
+      "US": "DOORS OPEN IN 30 SECONDS",
+      "JP": "30秒でドアを開く",
+      "KR": "30초 안에 문을 열어보세요."
+    }
   },
   " TELEPORT IN 30 SECONDS ": {
     "Translation": " TELEPORT IN 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30 秒后传送！",
+      "TW": "30 秒後傳送！",
+      "US": "Teleport in 30 seconds!",
+      "JP": "30秒後に転送される！",
+      "KR": "30초 후 순간이동합니다!"
+    }
   },
   " ZM TELEPORT IN 10 SECONDS ": {
     "Translation": " ZM TELEPORT IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZM TELEPORT IN 10 SECONDS",
+      "JP": "",
+      "KR": "10초 만에 텔레포트"
+    }
   },
   " A sacrifice is necessary to open this passage ": {
     "Translation": " A sacrifice is necessary to open this passage ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要开启这个通道,就需要牺牲。",
+      "TW": "要開啟這個通道,就需要犧牲。",
+      "US": "A sacrifice is necessary to open this passage",
+      "JP": "この段落を開くために、犠牲は必要です。",
+      "KR": "이 단계를 열기 위해서는 희생이 필요하다."
+    }
   },
   " The passage will be open in 10 seconds ": {
     "Translation": " The passage will be open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通道将在10秒内开放",
+      "TW": "通道將在10秒內開放",
+      "US": "The passage will be open in 10 seconds",
+      "JP": "通路は10秒で開きます。",
+      "KR": "10초 안에 개방될 예정입니다."
+    }
   },
   " ZM TELEPORT IN 5 SECONDS ": {
     "Translation": " ZM TELEPORT IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZM TELEPORT IN 5 SECONDS",
+      "JP": "",
+      "KR": "5초 만에 텔레포트"
+    }
   }
 }

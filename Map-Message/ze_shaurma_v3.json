@@ -1,194 +1,483 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "=== Game Mode : Harmonious Mode ===": {
     "Translation": "=== Game Mode : Harmonious Mode ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游戏模式:和谐模式",
+      "TW": "遊戲模式:和諧模式",
+      "US": "=== Game Mode : Harmonious Mode ===",
+      "JP": "ゲームモード:ハーモニウスモード",
+      "KR": "=== 게임 모드 : 조화로운 모드 ==="
+    }
   },
   "=== The map defult mode is Harmonious mode ===": {
     "Translation": "=== The map defult mode is Harmonious mode ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 地图故障模式是 Harmonious 模式 ===",
+      "TW": "=== 地圖故障模式是 Harmonious 模式 ===",
+      "US": "=== The map defult mode is Harmonious mode ===",
+      "JP": "=== 地図デフルトモードはハーモニーモード===",
+      "KR": "=== 지도의 변동 모드는 Harmonious 모드 ==="
+    }
   },
   "=== If you want to play Original Mode,you can Find Choose area and stand there ===": {
     "Translation": "=== If you want to play Original Mode,you can Find Choose area and stand there ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 如果你想播放原始模式,你可以找到选择区域并站在那里 ===",
+      "TW": "=== 如果你想播放原始模式,你可以找到選擇區域並站在那裡 ===",
+      "US": "=== If you want to play Original Mode,you can Find Choose area and stand there ===",
+      "JP": "=== オリジナルモードをプレイしたい場合は、エリアを選択してそこに立つことができます ===",
+      "KR": "=== 원본 모드를 재생하고 싶다면 선택 영역을 찾고 거기에 서있을 수 있습니다 ==="
+    }
   },
   "=== If the number of players choosing Original Mode more than Harmonious mode.The Game will start with Choose Original Mode ===": {
     "Translation": "=== If the number of players choosing Original Mode more than Harmonious mode.The Game will start with Choose Original Mode ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 如果玩家选择原始模式的数量超过 Harmonious 模式,游戏将以选择原始模式开始 ===",
+      "TW": "=== 如果玩家選擇原始模式的數量超過 Harmonious 模式,遊戲將以選擇原始模式開始 ===",
+      "US": "=== If the number of players choosing Original Mode more than Harmonious mode.The Game will start with Choose Original Mode ===",
+      "JP": "=== オリジナルモードを選択するプレイヤーの数がハーモニウスモードよりも多い場合、ゲームはオリジナルモードを選択して始まります。",
+      "KR": "=== 원본 모드를 선택하는 플레이어의 수가 Harmonious 모드보다 더 많은 경우.게임은 원본 모드를 선택하여 시작됩니다 ==="
+    }
   },
   "=== WARMUP ROUND COMRADE! ===": {
     "Translation": "=== WARMUP ROUND COMRADE! ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖的周围友人!",
+      "TW": "溫暖的周圍友人!",
+      "US": "=== WARMUP ROUND COMRADE! ===",
+      "JP": "温かい友だち!",
+      "KR": "=== 뜨거운 둥근 동료! ==="
+    }
   },
   " Map By [CygaPb] RoadRunner ": {
     "Translation": " Map By [CygaPb] RoadRunner ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：[CygaPb] RoadRunner",
+      "TW": "地圖作者：[CygaPb] RoadRunner",
+      "US": "Map by [CygaPb] RoadRunner",
+      "JP": "マップ制作：[CygaPb] RoadRunner",
+      "KR": "맵 제작: [CygaPb] RoadRunner"
+    }
   },
   " CS2 Version Port By Shana ": {
     "Translation": " CS2 Version Port By Shana ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 版本 Port By Shana",
+      "TW": "CS2 版本 Port By Shana",
+      "US": "CS2 Version Port By Shana",
+      "JP": "CS2 バージョン Port By Shana",
+      "KR": "CS2 버전 포트 By Shana"
+    }
   },
   " NO WESTERN SPIES ALLOWED ON THIS MAP! ": {
     "Translation": " NO WESTERN SPIES ALLOWED ON THIS MAP! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有西方食物在地图上放弃!",
+      "TW": "沒有西方食物在地圖上放棄!",
+      "US": "NO WESTERN SPIES ALLOWED ON THIS MAP!",
+      "JP": "この地図に西洋のスパイが残っていない!",
+      "KR": "이 지도에 서양 돼지가 허용되지 않습니다!"
+    }
   },
   "=== You have 5 seconds to choosing to stand if you want to choose Mode ===": {
     "Translation": "=== You have 5 seconds to choosing to stand if you want to choose Mode ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 您有 5 秒才能选择站立,如果您想选择模式 ===",
+      "TW": "=== 您有 5 秒才能選擇站立,如果您想選擇模式 ===",
+      "US": "=== You have 5 seconds to choosing to stand if you want to choose Mode ===",
+      "JP": "=== あなたは5秒で立ち止まることを選択する場合、モードを選択します ===",
+      "KR": "=== 당신은 모드를 선택하고 싶다면 서있는 것을 선택할 5 초가 있습니다 ==="
+    }
   },
   "The Game Mode will become Harmonious Mode": {
     "Translation": "The Game Mode will become Harmonious Mode",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游戏模式将成为和谐模式",
+      "TW": "遊戲模式將成為和諧模式",
+      "US": "The Game Mode will become Harmonious Mode",
+      "JP": "ゲームモードが調和モードになる。",
+      "KR": "게임 모드는 조화로운 모드가 될 것입니다."
+    }
   },
   " WARNING! This map is in Beta so there might be bugs and other issues! ": {
     "Translation": " WARNING! This map is in Beta so there might be bugs and other issues! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告! 此地图在Beta中,所以可能有错误和其他问题!",
+      "TW": "警告! 此地圖在Beta中,所以可能有錯誤和其他問題!",
+      "US": "WARNING! This map is in Beta so there might be bugs and other issues!",
+      "JP": "この地図はベータにありますので、バグや他の問題が発生する可能性があります!",
+      "KR": "이 지도는 베타에 있으므로 오류와 다른 문제가 발생할 수 있습니다!"
+    }
   },
   " Alright bois its time! ": {
     "Translation": " Alright bois its time! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正好把时间拿走!",
+      "TW": "正好把時間拿走!",
+      "US": "Alright bois its time!",
+      "JP": "正直、時間の流れ!",
+      "KR": "오른쪽은 시간을  ⁇ 니다!"
+    }
   },
   "=== LEVEL 1: Sewers and Bridge ===": {
     "Translation": "=== LEVEL 1: Sewers and Bridge ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "=== LEVEL 1: Sewers and Bridge ===",
+      "JP": "",
+      "KR": ""
+    }
   },
   " They're waiting for us at the door. Get out through the windows at the top! ": {
     "Translation": " They're waiting for us at the door. Get out through the windows at the top! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他们在门口等着我们,走出顶部的窗户!",
+      "TW": "他們在門口等著我們,走出頂部的窗戶!",
+      "US": "They're waiting for us at the door. Get out through the windows at the top!",
+      "JP": "彼らはドアで私たちを待っている! トップの窓を通り抜け!",
+      "KR": "그들은 우리를 기다리고 있습니다 문에서. 위의 창문을 통해 나가십시오!"
+    }
   },
   " Follow Vanya. He will lead us to safety ": {
     "Translation": " Follow Vanya. He will lead us to safety ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随Vanya,他会引导我们到安全。",
+      "TW": "跟隨Vanya,他會引導我們到安全。",
+      "US": "Follow Vanya. He will lead us to safety",
+      "JP": "ヴァンヤに従って、彼は私たちを安全に導くでしょう。",
+      "KR": "그가 우리를 안전하게 이끌어 주실 것이다."
+    }
   },
   " Defend in the sewers for 40 seconds ": {
     "Translation": " Defend in the sewers for 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Defend in the sewers for 40 seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 5 SECONDS!!! ": {
     "Translation": " 5 SECONDS!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒!!!",
+      "TW": "5秒!!!",
+      "US": "5s!!!",
+      "JP": "5秒!!!",
+      "KR": "5초!!!"
+    }
   },
   " Meet Vanya outside ": {
     "Translation": " Meet Vanya outside ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外面遇见Vanya",
+      "TW": "外面遇見Vanya",
+      "US": "Meet Vanya outside",
+      "JP": "外でバンコクに出会う",
+      "KR": "바나나 밖에서 만난다"
+    }
   },
   " Defend near the garage for 25 seconds! ": {
     "Translation": " Defend near the garage for 25 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保守25秒的车库附近!",
+      "TW": "保守25秒的車庫附近!",
+      "US": "Defend near the garage for 25 seconds!",
+      "JP": "ガレージの近くで25秒間防御!",
+      "KR": "차고 근처에서 25초 동안 방어하십시오!"
+    }
   },
   " 5 Seconds left! ": {
     "Translation": " 5 Seconds left! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " Fall back! Get to the parking lot. ": {
     "Translation": " Fall back! Get to the parking lot. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "停车场! 停车场! 停车场",
+      "TW": "停車場! 停車場! 停車場",
+      "US": "Fall back! Get to the parking lot.",
+      "JP": "駐車場に戻る! 駐車場に戻る!",
+      "KR": "주차장에 가서 다시 가서 주차장에 가서"
+    }
   },
   " Teleporting everyone to the parking lot in 15 seconds! ": {
     "Translation": " Teleporting everyone to the parking lot in 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting everyone to the parking lot in 15 seconds!",
+      "JP": "",
+      "KR": "모든 사람을 15초 안에 주차장으로 전송합니다!"
+    }
   },
   " Hold for 30 seconds ! ": {
     "Translation": " Hold for 30 seconds ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds !",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " Run! Get to the warehouse! ": {
     "Translation": " Run! Get to the warehouse! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!走到仓库吧!",
+      "TW": "走吧!走到倉庫吧!",
+      "US": "Run! Get to the warehouse!",
+      "JP": "走り!倉庫へ!",
+      "KR": "가서 가서 가서 가서 가서 가서 가서!"
+    }
   },
   " Teleporting everyone to the warehouse in 15 seconds! ": {
     "Translation": " Teleporting everyone to the warehouse in 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting everyone to the warehouse in 15 seconds!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Defend the warehouse for 10 seconds! ": {
     "Translation": " Defend the warehouse for 10 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保守仓库10秒!",
+      "TW": "保守倉庫10秒!",
+      "US": "Defend the warehouse for 10 seconds!",
+      "JP": "倉庫を10秒間守ってください!",
+      "KR": "10초 동안 창고를 지키십시오!"
+    }
   },
   " Fall back! ": {
     "Translation": " Fall back! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "Fall back!",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " We have to keep defending here while train is coming through ": {
     "Translation": " We have to keep defending here while train is coming through ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须在火车走过时继续防守。",
+      "TW": "我們必須在火車走過時繼續防守。",
+      "US": "We have to keep defending here while train is coming through",
+      "JP": "列車が通り過ぎる間、ここで防御を続けなければならない。",
+      "KR": "우리는 기차가 지나갈 때까지 여기에 계속 방어해야합니다."
+    }
   },
   " 5 more seconds! ": {
     "Translation": " 5 more seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 5 秒！",
+      "TW": "再等 5 秒！",
+      "US": "5 more seconds!",
+      "JP": "あと5秒！",
+      "KR": "5초만 더!"
+    }
   },
   " Shoot the APC ! ": {
     "Translation": " Shoot the APC ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击APC!",
+      "TW": "射擊APC!",
+      "US": "Shoot the APC !",
+      "JP": "APCを撃つ!",
+      "KR": "APC를 쏘아라!"
+    }
   },
   " Dodge its shots! ": {
     "Translation": " Dodge its shots! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "放下他的射击!",
+      "TW": "放下他的射擊!",
+      "US": "Dodge its shots!",
+      "JP": "ショットを投げる!",
+      "KR": "그들의 샷을 던져라!"
+    }
   },
   "TIP: Nades do NOT do extra damage on this boss! ": {
     "Translation": "TIP: Nades do NOT do extra damage on this boss! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TIP: Nades do NOT do extra damage on this boss!",
+      "JP": "ヒント: ナードはこのボスに追加の損害を与えない!",
+      "KR": "팁: Nades는이 보스에 추가 손상을하지 않습니다!"
+    }
   },
   " It's dead! Run across the bridge to safety! ": {
     "Translation": " It's dead! Run across the bridge to safety! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是死了!走在桥上安全!",
+      "TW": "是死了!走在橋上安全!",
+      "US": "It's dead! Run across the bridge to safety!",
+      "JP": "橋を渡って安全に走る!",
+      "KR": "그것은 죽었다!안전을 위해 다리를 건너 달리십시오!"
+    }
   },
   " Bridge will be destroyed in 25 seconds ": {
     "Translation": " Bridge will be destroyed in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁将在25秒内被摧毁",
+      "TW": "橋樑將在25秒內被摧毀",
+      "US": "Bridge will be destroyed in 25 seconds",
+      "JP": "橋は25秒で破壊される。",
+      "KR": "25초 안에 다리가 파괴될 예정이다."
+    }
   },
   " Break the railing on the sides for easier defence! ": {
     "Translation": " Break the railing on the sides for easier defence! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破边缘的线路,以便更轻松的防御!",
+      "TW": "打破邊緣的線路,以便更輕鬆的防禦!",
+      "US": "Break the railing on the sides for easier defence!",
+      "JP": "防御を容易にするために、側面の線路を破る!",
+      "KR": "더 쉬운 방어를 위해 측면의 끈을 찢어!"
+    }
   },
   " 5 Seconds left! Get back! ": {
     "Translation": " 5 Seconds left! Get back! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒后!回来吧!",
+      "TW": "5秒後!回來吧!",
+      "US": "5 Seconds left! Get back!",
+      "JP": "5分後!戻ってくる!",
+      "KR": ""
+    }
   },
   " Shoot off remaining zombies! ": {
     "Translation": " Shoot off remaining zombies! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击剩余的僵尸!",
+      "TW": "射擊剩餘的殭屍!",
+      "US": "Shoot off remaining zombies!",
+      "JP": "残りのゾンビを撃ち落とす!",
+      "KR": "남아있는 좀비를 쏘아라!"
+    }
   }
 }

@@ -1,249 +1,626 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP REMADE BY CEO OF ZOMBIE ESCAPE AKA CAMPER ": {
     "Translation": "MAP REMADE BY CEO OF ZOMBIE ESCAPE AKA CAMPER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "MAP REMADE BY CEO OF ZOMBIE ESCAPE AKA CAMPER",
+      "JP": "",
+      "KR": ""
+    }
   },
   "welcome to this hot shit map I call beach escape": {
     "Translation": "welcome to this hot shit map I call beach escape",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到这个热屁股地图我称之为海滩逃避",
+      "TW": "歡迎來到這個熱屁股地圖我稱之為海灘逃避",
+      "US": "welcome to this hot shit map I call beach escape",
+      "JP": "こんにちは、このホット クソ 地図 I call beach escape",
+      "KR": "이 뜨거운 엉덩이 지도에 오신 것을 환영합니다 나는 해변 탈출이라고합니다"
+    }
   },
   "MAP MADE BY SENOR PABLO": {
     "Translation": "MAP MADE BY SENOR PABLO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：SENOR PABLO",
+      "TW": "地圖作者：SENOR PABLO",
+      "US": "Map by SENOR PABLO",
+      "JP": "マップ制作：SENOR PABLO",
+      "KR": "맵 제작: SENOR PABLO"
+    }
   },
   "DOOR OPENS IN 20 SECONDS": {
     "Translation": "DOOR OPENS IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "THANKS Moonlitnight FOR CUSTOM TEXTURES": {
     "Translation": "THANKS Moonlitnight FOR CUSTOM TEXTURES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢月亮夜晚的客人文本",
+      "TW": "謝謝月亮夜晚的客人文字",
+      "US": "THANKS Moonlitnight FOR CUSTOM TEXTURES",
+      "JP": "おかげさまで、MONLITNIGHT FOR CUSTOM TEXTURES",
+      "KR": "고객 텍스트에 대한 Moonlitnight 감사합니다."
+    }
   },
   "THANK YOU TO KAEMON FOR HELPING": {
     "Translation": "THANK YOU TO KAEMON FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你帮忙的卡梅隆",
+      "TW": "謝謝你幫忙的卡梅隆",
+      "US": "THANK YOU TO KAEMON FOR HELPING",
+      "JP": "助けを求めてカエモンに感謝",
+      "KR": "도움을 주신 카이몬에게 감사드립니다."
+    }
   },
   "THANK YOU TO HANNIBAL FOR HELPING": {
     "Translation": "THANK YOU TO HANNIBAL FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你帮忙。",
+      "TW": "謝謝你幫忙。",
+      "US": "THANK YOU TO HANNIBAL FOR HELPING",
+      "JP": "助けてくれてありがとう。",
+      "KR": "도움을 주셔서 감사합니다."
+    }
   },
   "DOOR OPENS IN 20 SECONDS YOU BETTER DEFEND": {
     "Translation": "DOOR OPENS IN 20 SECONDS YOU BETTER DEFEND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门,你更好地防守",
+      "TW": "20秒內開啟門,你更好地防守",
+      "US": "DOOR OPENS IN 20 SECONDS YOU BETTER DEFEND",
+      "JP": "20秒でドアが開く あなたはより良い防衛",
+      "KR": "20초 안에 문을 열면 더 잘 방어할 수 있습니다."
+    }
   },
   "THANK YOU TO LUFFAREN FOR HELPING": {
     "Translation": "THANK YOU TO LUFFAREN FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你为帮助而奋斗",
+      "TW": "謝謝你為幫助而奮鬥",
+      "US": "THANK YOU TO LUFFAREN FOR HELPING",
+      "JP": "助けてくれてありがとう。",
+      "KR": "도움을 주셔서 감사합니다."
+    }
   },
   "THANK YOU TO AURORA FOR HELPING": {
     "Translation": "THANK YOU TO AURORA FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你,谢谢你,谢谢你,谢谢你。",
+      "TW": "謝謝你,謝謝你,謝謝你,謝謝你。",
+      "US": "THANK YOU TO AURORA FOR HELPING",
+      "JP": "おかげさまでアウロラの助けを",
+      "KR": "도움을 주신 Aura에 감사드립니다."
+    }
   },
   "THANK YOU TO REMLEADER FOR HELPING": {
     "Translation": "THANK YOU TO REMLEADER FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢您回复帮助",
+      "TW": "感謝您回覆幫助",
+      "US": "THANK YOU TO REMLEADER FOR HELPING",
+      "JP": "助けてくれてありがとう。",
+      "KR": "도움을 주셔서 감사드립니다."
+    }
   },
   "DOOR OPENS IN 30 SECONDS HOLD A LIL BIT": {
     "Translation": "DOOR OPENS IN 30 SECONDS HOLD A LIL BIT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在30秒内打开,保持一点点",
+      "TW": "門在30秒內開啟,保持一點點",
+      "US": "DOOR OPENS IN 30 SECONDS HOLD A LIL BIT",
+      "JP": "30秒でドアを開け、少しずつ閉じる。",
+      "KR": "30초 안에 문을 열고 작은 조각을 유지합니다."
+    }
   },
   "THANK YOU TO VAUFF FOR NOT HELPING": {
     "Translation": "THANK YOU TO VAUFF FOR NOT HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你不要帮忙",
+      "TW": "謝謝你不要幫忙",
+      "US": "THANK YOU TO VAUFF FOR NOT HELPING",
+      "JP": "助けてくれないように感謝",
+      "KR": "도움을 주지 않으신 분들께 감사드립니다."
+    }
   },
   "THANK YOU TO KOALA FOR HELPING": {
     "Translation": "THANK YOU TO KOALA FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你帮忙的科亚拉",
+      "TW": "謝謝你幫忙的科亞拉",
+      "US": "THANK YOU TO KOALA FOR HELPING",
+      "JP": "助けを求めてコアラに感謝",
+      "KR": "도움을 주셔서 고마워요."
+    }
   },
   "THANK YOU TO ROY FOR HELPING": {
     "Translation": "THANK YOU TO ROY FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢王为帮助。",
+      "TW": "謝謝王為幫助。",
+      "US": "THANK YOU TO ROY FOR HELPING",
+      "JP": "助けをしてくれたロイに感謝。",
+      "KR": "도움을 주신 로이에게 감사드립니다."
+    }
   },
   "THANK YOU TO MAKO FOR HELPING": {
     "Translation": "THANK YOU TO MAKO FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你帮忙。",
+      "TW": "謝謝你幫忙。",
+      "US": "THANK YOU TO MAKO FOR HELPING",
+      "JP": "おかげさまで助けてくれてありがとう",
+      "KR": "도움을 주셔서 감사합니다."
+    }
   },
   "DOOR OPENS IN ANOTHER 30 SECONDS HOLD YOUR ASS BOY": {
     "Translation": "DOOR OPENS IN ANOTHER 30 SECONDS HOLD YOUR ASS BOY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 30秒内打开门,保持你的屁股",
+      "TW": "下一篇: 30秒內開啟門,保持你的屁股",
+      "US": "DOOR OPENS IN ANOTHER 30 SECONDS HOLD YOUR ASS BOY",
+      "JP": "ドアが開く30秒で、お尻を保つ。",
+      "KR": "30초 안에 문을 열어 주세요."
+    }
   },
   "THANK YOU M4DARA FOR MAKING GRIS CLONES": {
     "Translation": "THANK YOU M4DARA FOR MAKING GRIS CLONES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你M4DARA为制作灰色克隆",
+      "TW": "謝謝你M4DARA為製作灰色克隆",
+      "US": "THANK YOU M4DARA FOR MAKING GRIS CLONES",
+      "JP": "M4DARA グリーンクローンを作ってくれてありがとう。",
+      "KR": "녹색 클론을 만드는 M4DARA에 감사드립니다."
+    }
   },
   "THANK YOU TO MERCY'S BROTHER FOR HELPING": {
     "Translation": "THANK YOU TO MERCY'S BROTHER FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你帮助梅西的兄弟。",
+      "TW": "謝謝你幫助梅西的兄弟。",
+      "US": "THANK YOU TO MERCY'S BROTHER FOR HELPING",
+      "JP": "助けてくれたメルシーの兄弟に感謝。",
+      "KR": "도움을 주신 메르시의 형제에게 감사드립니다."
+    }
   },
   "THANK YOU YUNG GRAVY FOR GETTING ME THROUGH THIS SHIT": {
     "Translation": "THANK YOU YUNG GRAVY FOR GETTING ME THROUGH THIS SHIT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你,Yung Gray,你让我穿上这条衣服。",
+      "TW": "謝謝你,Yung Gray,你讓我穿上這條衣服。",
+      "US": "THANK YOU YUNG GRAVY FOR GETTING ME THROUGH THIS SHIT",
+      "JP": "このシートを通して私を手に入れてくれてありがとう。",
+      "KR": "이 셔츠를 통해 나를 잡아 주셔서 감사합니다."
+    }
   },
   "THANK YOU LOGIC FOR BEING BIRACIAL": {
     "Translation": "THANK YOU LOGIC FOR BEING BIRACIAL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你有逻辑的比拉西亚",
+      "TW": "謝謝你有邏輯的比拉西亞",
+      "US": "THANK YOU LOGIC FOR BEING BIRACIAL",
+      "JP": "論理的であることに感謝",
+      "KR": "바이러스가 되기 위해 논리적이 되셔서 감사합니다."
+    }
   },
   "THANK YOU KOEN FOR ACTUALLY HELPING": {
     "Translation": "THANK YOU KOEN FOR ACTUALLY HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你现在的帮助",
+      "TW": "謝謝你現在的幫助",
+      "US": "THANK YOU KOEN FOR ACTUALLY HELPING",
+      "JP": "今のサポートに感謝です。",
+      "KR": "현재 도움을 주셔서 감사합니다."
+    }
   },
   "THANK YOU LORD DEATH FOR SHUTTING THE FUCK UP": {
     "Translation": "THANK YOU LORD DEATH FOR SHUTTING THE FUCK UP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你死了,你开枪了。",
+      "TW": "謝謝你死了,你開槍了。",
+      "US": "THANK YOU LORD DEATH FOR SHUTTING THE FUCK UP",
+      "JP": "おかげさまで、おかげさまで、おかげさまで。",
+      "KR": "죽음의 주님께 감사드리며,  ⁇ 을 쏘아 주셨습니다."
+    }
   },
   "THANK YOU YEE FOR HELPING": {
     "Translation": "THANK YOU YEE FOR HELPING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你帮忙",
+      "TW": "謝謝你幫忙",
+      "US": "THANK YOU YEE FOR HELPING",
+      "JP": "助けてくれてありがとう。",
+      "KR": "도움을 주셔서 감사합니다."
+    }
   },
   "NO REALLY THANK YOU YEE FOR MAKING YEEZYS": {
     "Translation": "NO REALLY THANK YOU YEE FOR MAKING YEEZYS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "真的不感谢你吃叶子",
+      "TW": "真的不感謝你吃葉子",
+      "US": "NO REALLY THANK YOU YEE FOR MAKING YEEZYS",
+      "JP": "イエズを作ってくれて本当にありがとう。",
+      "KR": "진짜 덕분에 요즈를 만들지 않으셨습니다."
+    }
   },
   "THANK YOU CHADEVERCLEAR FOR BEING A DRUNKEN BOOMER 3": {
     "Translation": "THANK YOU CHADEVERCLEAR FOR BEING A DRUNKEN BOOMER 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你成为一个醉酒的博默3",
+      "TW": "謝謝你成為一個醉酒的博默3",
+      "US": "THANK YOU CHADEVERCLEAR FOR BEING A DRUNKEN BOOMER 3",
+      "JP": "酔っ払いのボーマー3になるためにチャドバルクルーに感謝します。",
+      "KR": ""
+    }
   },
   "DOOR OPENS IN 45 SECONDS HOLD YOUR HORSES AND DEFEND!!!": {
     "Translation": "DOOR OPENS IN 45 SECONDS HOLD YOUR HORSES AND DEFEND!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "DOOR OPENS IN 45 SECONDS HOLD YOUR HORSES AND DEFEND!!!",
+      "JP": "45秒でドアを開け、馬を守って守ってください!!!",
+      "KR": "45초 안에 문을 열고 말을 지키고 방어하라!!!"
+    }
   },
   "THANK YOU DRUNK FLOW FOR ENTERTAINING ME WHEN FIXING THE MAP": {
     "Translation": "THANK YOU DRUNK FLOW FOR ENTERTAINING ME WHEN FIXING THE MAP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你喝醉了,当你修正地图时,我会感动",
+      "TW": "謝謝你喝醉了,當你修正地圖時,我會感動",
+      "US": "THANK YOU DRUNK FLOW FOR ENTERTAINING ME WHEN FIXING THE MAP",
+      "JP": "おかげさまで、地図を整理したときに私を浸透させるために流れを飲み込んだ。",
+      "KR": "술에 취해 지도를 정리할 때 나를 억제해 주셔서 감사합니다."
+    }
   },
   "ACTUAL HUGE THANKS TO GXP FOR FIXING THIS HOT GARBAGE MAP": {
     "Translation": "ACTUAL HUGE THANKS TO GXP FOR FIXING THIS HOT GARBAGE MAP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "非常感谢GXP,为此修复了热带地图。",
+      "TW": "非常感謝GXP,為此修復了熱帶地圖。",
+      "US": "ACTUAL HUGE THANKS TO GXP FOR FIXING THIS HOT GARBAGE MAP",
+      "JP": "GXPがこのホットガーバージャマップを修正してくれてありがとう。",
+      "KR": "GXP가 이 뜨거운 가르바지지도를 고정해 주셔서 감사합니다."
+    }
   },
   "AND LAST BUT NOT LEAST THANK YOU TO ABSOLUTELY FUCKING NOBODY": {
     "Translation": "AND LAST BUT NOT LEAST THANK YOU TO ABSOLUTELY FUCKING NOBODY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后,但不要再感谢你,绝对失败的诺贝尔",
+      "TW": "最後,但不要再感謝你,絕對失敗的諾貝爾",
+      "US": "AND LAST BUT NOT LEAST THANK YOU TO ABSOLUTELY FUCKING NOBODY",
+      "JP": "最後に、絶対にノボディを逃げることに感謝します。",
+      "KR": "그리고 마지막으로, 그러나 절대적으로 노보디를 망치게 해주셔서 감사합니다."
+    }
   },
   "FUCK YOU CROBAT": {
     "Translation": "FUCK YOU CROBAT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "FUCK YOU CROBAT",
+      "JP": "クロバット クロバット",
+      "KR": "당신은 크로바트"
+    }
   },
   " AFK TELEPORT IN 20 SECONDS": {
     "Translation": " AFK TELEPORT IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 20 秒后启动！",
+      "TW": "AFK 傳送將在 20 秒後啟動！",
+      "US": "AFK teleport in 20 seconds!",
+      "JP": "20秒後に AFK 転送が作動する！",
+      "KR": "20초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "SHOOT THE BOX TO OPEN THE PATHWAY": {
     "Translation": "SHOOT THE BOX TO OPEN THE PATHWAY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击盒子开启路径",
+      "TW": "射擊盒子開啟路徑",
+      "US": "SHOOT THE BOX TO OPEN THE PATHWAY",
+      "JP": "パスワードを開くために箱を撃つ",
+      "KR": "상자를 쏘아 길을 열어라"
+    }
   },
   "MAKE SURE TO GIVE NEKO A KISS WHEN YOU SEE HIM": {
     "Translation": "MAKE SURE TO GIVE NEKO A KISS WHEN YOU SEE HIM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当你看见她时,请确保给Neko一个吻",
+      "TW": "當你看見她時,請確保給Neko一個吻",
+      "US": "MAKE SURE TO GIVE NEKO A KISS WHEN YOU SEE HIM",
+      "JP": "ネコにキスを与えるときに気をつけましょう。",
+      "KR": "당신이 그를 볼 때 니코에게 키스를 주는 것이 좋습니다."
+    }
   },
   "MAYBE IF YOU GIVE THE HANDICAP GUY DONUTS IT WILL CALM DOWN": {
     "Translation": "MAYBE IF YOU GIVE THE HANDICAP GUY DONUTS IT WILL CALM DOWN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你把我的手套交给我,它会安静下来。",
+      "TW": "如果你把我的手套交給我,它會安靜下來。",
+      "US": "MAYBE IF YOU GIVE THE HANDICAP GUY DONUTS IT WILL CALM DOWN",
+      "JP": "手袋を渡すと落ち着くかもしれない。",
+      "KR": "만약 당신이 내려오는 손잡이를 주면 그것은 침착하게 떨어질 것입니다."
+    }
   },
   "THEY BROKE BIG BOX! WHY HE WAS MY ONLY FRIEND!": {
     "Translation": "THEY BROKE BIG BOX! WHY HE WAS MY ONLY FRIEND!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他们是大盒子!因为他是我的唯一朋友!",
+      "TW": "他們是大盒子!因為他是我的唯一朋友!",
+      "US": "THEY BROKE BIG BOX! WHY HE WAS MY ONLY FRIEND!",
+      "JP": "ブロック・ビッグ・ボックス! 彼が私の唯一の友人だったから!",
+      "KR": "그들은 큰 상자! 왜냐하면 그는 나의 유일한 친구였기 때문입니다!"
+    }
   },
   "DOOR OPENS IN 20 SECONDS  SHOOT THEM INTO THE CRIPPLE": {
     "Translation": "DOOR OPENS IN 20 SECONDS  SHOOT THEM INTO THE CRIPPLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门,射进火柴",
+      "TW": "20秒內開啟門,射進火柴",
+      "US": "DOOR OPENS IN 20 SECONDS  SHOOT THEM INTO THE CRIPPLE",
+      "JP": "20秒でドアを開け、クリップルに投げ込む。",
+      "KR": "20초 안에 문을 열어 그 덩어리에 총을 쏘다."
+    }
   },
   "SHIT DID I SAY 20 SECONDS? I MEANT 30 DEFEND FOR ANOTHER 10 SECONDS": {
     "Translation": "SHIT DID I SAY 20 SECONDS? I MEANT 30 DEFEND FOR ANOTHER 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我说20秒吗?我认为30秒的防守10秒",
+      "TW": "我說20秒嗎?我認為30秒的防守10秒",
+      "US": "SHIT DID I SAY 20 SECONDS? I MEANT 30 DEFEND FOR ANOTHER 10 SECONDS",
+      "JP": "",
+      "KR": "나는 20초를 말한다고 말하는 것이 어떨까? 10초를 위해 30초를 말한다고 생각한다."
+    }
   },
   "AHHH ITS A TERROIST... maybe try to scare him?": {
     "Translation": "AHHH ITS A TERROIST... maybe try to scare him?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈哈,他是个恐怖分子......也许试着吓坏他?",
+      "TW": "哈哈,他是個恐怖分子......也許試著嚇壞他?",
+      "US": "AHHH ITS A TERROIST... maybe try to scare him?",
+      "JP": "恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐ろしい...恐",
+      "KR": "아하, 이건 테러리스트...어쩌면 그를 두려워하려고 시도하겠습니까?"
+    }
   },
   "IT WORKED! DOOR OPENS IN 45 SECONDS": {
     "Translation": "IT WORKED! DOOR OPENS IN 45 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 45 秒内开门",
+      "TW": "此分類上一篇: 45 秒內開門",
+      "US": "IT WORKED! DOOR OPENS IN 45 SECONDS",
+      "JP": "ドアは45秒で開きます!",
+      "KR": "뜨거운 문을 열고 45초 안에 열립니다."
+    }
   },
   "GO UPSTAIRS TO MY BEDROOM YOU'LL BE SAFE THERE!": {
     "Translation": "GO UPSTAIRS TO MY BEDROOM YOU'LL BE SAFE THERE!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去我的房间,你会安全的!",
+      "TW": "去我的房間,你會安全的!",
+      "US": "GO UPSTAIRS TO MY BEDROOM YOU'LL BE SAFE THERE!",
+      "JP": "ベッドルームへ行って、そこで安全に!",
+      "KR": "내 방에 가서 당신은 안전하게 될 것입니다!"
+    }
   },
   " IS THIS MaRS eSCAPe??? ": {
     "Translation": " IS THIS MaRS eSCAPe??? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是马斯·埃斯卡普???",
+      "TW": "這是馬斯·埃斯卡普???",
+      "US": "IS THIS MaRS eSCAPe???",
+      "JP": "マラス・エスカペーですか???",
+      "KR": "이게 마르스 에스카페인가요???"
+    }
   },
   "CUMMING IN 60 SECONDS": {
     "Translation": "CUMMING IN 60 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "CUMMING IN 60 SECONDS",
+      "JP": "60秒で上昇",
+      "KR": "60초 만에  ⁇ 다"
+    }
   },
   "HI VANYA": {
     "Translation": "HI VANYA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你好,瓦尼亚",
+      "TW": "你好,瓦尼亞",
+      "US": "HI VANYA",
+      "JP": "こんにちはヴァニア",
+      "KR": "와이 바나나"
+    }
   },
   "IM GONNA CUUUUUM": {
     "Translation": "IM GONNA CUUUUUM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "IM GONNA CUUUUUM",
+      "JP": "ゴンナ・クヌウム",
+      "KR": ""
+    }
   },
   "THANKS FOR PLAYING MAP BY PABLO AND CAMPER (ZE OWNER)": {
     "Translation": "THANKS FOR PLAYING MAP BY PABLO AND CAMPER (ZE OWNER)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢PABLO和CAMPER的地图(ZE OWNER)",
+      "TW": "感謝PABLO和CAMPER的地圖(ZE OWNER)",
+      "US": "THANKS FOR PLAYING MAP BY PABLO AND CAMPER (ZE OWNER)",
+      "JP": "パブロとキャンペーンの地図をプレイすることに感謝します(ZE OWNER)",
+      "KR": "PABLO AND CAMPER (ZE OWNER)의 지도에 대한 감사"
+    }
   },
   "A tribute to willy wilson": {
     "Translation": "A tribute to willy wilson",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向威利·威尔逊致敬",
+      "TW": "向威利·威爾遜致敬",
+      "US": "A tribute to willy wilson",
+      "JP": "ヴィリー・ウィルソンへの敬意",
+      "KR": "윌리 윌슨에 대한 칭찬"
+    }
   },
   "DOOR OPENS IN 20 SECONDS -- SHOOT THEM INTO THE CRIPPLE": {
     "Translation": "DOOR OPENS IN 20 SECONDS -- SHOOT THEM INTO THE CRIPPLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门 - 射进火柴",
+      "TW": "20秒內開啟門 - 射進火柴",
+      "US": "DOOR OPENS IN 20 SECONDS -- SHOOT THEM INTO THE CRIPPLE",
+      "JP": "20秒でドアが開く - クリップルにショット",
+      "KR": "20초 안에 문을 열어 - 그 덩어리에 총을 쏘아라"
+    }
   }
 }

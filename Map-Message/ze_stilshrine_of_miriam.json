@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Thanks to Moltard and Kurimu for help": {
     "Translation": "Thanks to Moltard and Kurimu for help",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢Moltard和Kurimu为您的帮助",
+      "TW": "感謝Moltard和Kurimu為您的幫助",
+      "US": "Thanks to Moltard and Kurimu for help",
+      "JP": "助けを求めてMoltardとKurimuに感謝",
+      "KR": "도움을 주신 Moltard와 Kurimu에게 감사드립니다."
+    }
   },
   "Map Status: No Stripper!": {
     "Translation": "Map Status: No Stripper!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图状态: 没有 Stripper!",
+      "TW": "地圖狀態: 沒有 Stripper!",
+      "US": "Map Status: No Stripper!",
+      "JP": "地図状態: ストリップなし!",
+      "KR": "카드 상태 : 스트리퍼 없음!"
+    }
   },
   "ze_stilshrine_of_the_miriam": {
     "Translation": "ze_stilshrine_of_the_miriam",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_stilshrine_of_the_miriam",
+      "TW": "ze_stilshrine_of_the_miriam",
+      "US": "ze_stilshrine_of_the_miriam",
+      "JP": "ze_stilshrine_of_the_miriam",
+      "KR": "ze_stilshrine_of_the_miriam"
+    }
   },
   "Map by Ma/l/go": {
     "Translation": "Map by Ma/l/go",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Ma/l/go",
+      "TW": "地圖作者：Ma/l/go",
+      "US": "Map by Ma/l/go",
+      "JP": "マップ制作：Ma/l/go",
+      "KR": "맵 제작: Ma/l/go"
+    }
   },
   "Special thanks to Vueru for textures": {
     "Translation": "Special thanks to Vueru for textures",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Vueru为文本",
+      "TW": "特別感謝Vueru為文字",
+      "US": "Special thanks to Vueru for textures",
+      "JP": "テキストに感謝の気持ち",
+      "KR": "텍스트에 대한 Vueru에 대한 특별한 감사"
+    }
   },
   "An ancient shrine deep within the Jagd Ramooda": {
     "Translation": "An ancient shrine deep within the Jagd Ramooda",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个古老的寺庙深处的猎人拉莫达",
+      "TW": "一個古老的寺廟深處的獵人拉莫達",
+      "US": "An ancient shrine deep within the Jagd Ramooda",
+      "JP": "ヤグド・ラモーダの深い古代の寺院",
+      "KR": "사냥 라모다 속 깊은 고대 성전"
+    }
   },
   "Like Raithwall?s tomb this too was constructed in the time of the Galtean Alliance": {
     "Translation": "Like Raithwall?s tomb this too was constructed in the time of the Galtean Alliance",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "就像雷斯瓦尔的坟墓一样,这也是加利特联盟时期建造的。",
+      "TW": "就像雷斯瓦爾的墳墓一樣,這也是加利特聯盟時期建造的。",
+      "US": "Like Raithwall?s tomb this too was constructed in the time of the Galtean Alliance",
+      "JP": "ライトウォールの墓と同様に、この墓もガルテアン同盟の時代に建てられた。",
+      "KR": "Raithwall의 무덤과 마찬가지로 이것도 갈티안 동맹 시대에 건설되었습니다."
+    }
   },
   "Originally to honor the ancient god of swords and martial": {
     "Translation": "Originally to honor the ancient god of swords and martial",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原来是为了纪念刀剑和战斗的古老神。",
+      "TW": "原來是為了紀念刀劍和戰鬥的古老神。",
+      "US": "Originally to honor the ancient god of swords and martial",
+      "JP": "元々剣と戦闘の神を敬うために",
+      "KR": "원래는 검과 전투의 고대 신을 칭찬하기 위해"
+    }
   },
   "It is said that a Gran Kiltias of long ago selected the Stilshrine to house the relics of DynastKing Raithwall!": {
     "Translation": "It is said that a Gran Kiltias of long ago selected the Stilshrine to house the relics of DynastKing Raithwall!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人说,一个古老的格兰基尔蒂亚斯选择了风格,以便住在DynastKing Raithwall的遗迹!",
+      "TW": "有人說,一個古老的格蘭基爾蒂亞斯選擇了風格,以便住在DynastKing Raithwall的遺蹟!",
+      "US": "It is said that a Gran Kiltias of long ago selected the Stilshrine to house the relics of DynastKing Raithwall!",
+      "JP": "長い間のグランキルティアが、ダイナストキング・レイトウォールの遺跡を収容するためにスタイルシュリーンを選んだと言われています!",
+      "KR": "그것은 오래 전의 그란 키르티아가 DynastKing Raithwall의 유물을 수용하기 위해 Stilshrine을 선택했다고 말한다!"
+    }
   },
   "It is said that a Gran Kiltias of long ago selected the Stilshrine to house the relics of Dynast-King Raithwall!": {
     "Translation": "It is said that a Gran Kiltias of long ago selected the Stilshrine to house the relics of Dynast-King Raithwall!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人说,一个古老的格兰基尔蒂亚斯选择了风格,以便住在Dynast-King Raithwall的遗迹!",
+      "TW": "有人說,一個古老的格蘭基爾蒂亞斯選擇了風格,以便住在Dynast-King Raithwall的遺蹟!",
+      "US": "It is said that a Gran Kiltias of long ago selected the Stilshrine to house the relics of Dynast-King Raithwall!",
+      "JP": "長い間のグラン・キルティアが、ダイナスト・キング・レイトウォールの遺跡を収容するためにスタイルシュリーンを選んだと言われています!",
+      "KR": "그것은 오래 전의 그랜드 키르티아가 왕 왕 벽의 릴리스를 수용하기 위해 스틸슬린을 선택했다고 말한다!"
+    }
   }
 }

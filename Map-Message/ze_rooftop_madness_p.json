@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Soft Serve ": {
     "Translation": " Map by Soft Serve ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Soft Serve",
+      "TW": "地圖作者：Soft Serve",
+      "US": "Map by Soft Serve",
+      "JP": "マップ制作：Soft Serve",
+      "KR": "맵 제작: Soft Serve"
+    }
   },
   " Human items can be found in blue containers ": {
     "Translation": " Human items can be found in blue containers ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类物品可以在蓝色容器中找到",
+      "TW": "人類物品可以在藍色容器中找到",
+      "US": "Human items can be found in blue containers",
+      "JP": "人間のアイテムは、青いコンテナで見つけることができます。",
+      "KR": "인간 물건은 파란색 컨테이너에서 찾을 수 있습니다."
+    }
   },
   " Zombie items unlocking in 5 seconds ": {
     "Translation": " Zombie items unlocking in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸物品在5秒内解锁",
+      "TW": "殭屍物品在5秒內解鎖",
+      "US": "Zombie items unlocking in 5 seconds",
+      "JP": "ゾンビのアイテムが5秒で解除",
+      "KR": ""
+    }
   },
   " Boosters unlocking in 60 seconds ": {
     "Translation": " Boosters unlocking in 60 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "增强器在60秒内解锁",
+      "TW": "增強器在60秒內解鎖",
+      "US": "Boosters unlocking in 60 seconds",
+      "JP": "ブースターが60秒で解除",
+      "KR": "60초 만에 잠금을 해제하는 보스터"
+    }
   },
   " Boosters unlocking in 30 seconds ": {
     "Translation": " Boosters unlocking in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "增强器在30秒内解锁",
+      "TW": "增強器在30秒內解鎖",
+      "US": "Boosters unlocking in 30 seconds",
+      "JP": "ブースターが30秒で解除",
+      "KR": "30초 만에 잠금을 꺼내는 부스터"
+    }
   },
   " Boosters unlocking in 10 seconds ": {
     "Translation": " Boosters unlocking in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "增强器在10秒内解锁",
+      "TW": "增強器在10秒內解鎖",
+      "US": "Boosters unlocking in 10 seconds",
+      "JP": "10秒でブロックするブースター",
+      "KR": "10초 만에 잠금을 해제하는 보스터"
+    }
   },
   " UFO leaving in 5 seconds ": {
     "Translation": " UFO leaving in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "UFO在5秒内离开",
+      "TW": "UFO在5秒內離開",
+      "US": "UFO leaving in 5 seconds",
+      "JP": "UFOが5秒で出る",
+      "KR": "UFO가 5초 만에 출발한다."
+    }
   },
   " Pool leaving in 5 seconds ": {
     "Translation": " Pool leaving in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游泳池在5秒内离开",
+      "TW": "游泳池在5秒內離開",
+      "US": "Pool leaving in 5 seconds",
+      "JP": "5秒でプールを離れる",
+      "KR": "수영장은 5초 만에 떠나고 있다."
+    }
   },
   " Cabin leaving in 5 seconds ": {
     "Translation": " Cabin leaving in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内离开客舱",
+      "TW": "5秒內離開客艙",
+      "US": "Cabin leaving in 5 seconds",
+      "JP": "5秒でキャビン出発",
+      "KR": "5초 만에 탑승을 떠나다"
+    }
   },
   " Porch leaving in 5 seconds ": {
     "Translation": " Porch leaving in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "波奇在5秒内离开",
+      "TW": "波奇在5秒內離開",
+      "US": "Porch leaving in 5 seconds",
+      "JP": "ポルシェは5秒で離れる。",
+      "KR": "포치가 5초 만에 떠나다."
+    }
   },
   " Lawn leaving in 5 seconds ": {
     "Translation": " Lawn leaving in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Lawn leaving in 5 seconds",
+      "JP": "5秒で離脱",
+      "KR": "5초 만에 퇴근하는 법"
+    }
   }
 }

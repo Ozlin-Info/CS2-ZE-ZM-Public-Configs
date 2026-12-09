@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_SCP_Containment_Breach": {
     "Translation": "ze_SCP_Containment_Breach",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_SCP_Containment_Breach",
+      "TW": "ze_SCP_Containment_Breach",
+      "US": "ze_SCP_Containment_Breach",
+      "JP": "ze_SCP_Containment_Breach",
+      "KR": "ze_SCP_Containment_Breach"
+    }
   },
   "This map is based on SCP Contaiment Breach": {
     "Translation": "This map is based on SCP Contaiment Breach",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此地图基于 SCP Contaiment Breach",
+      "TW": "此地圖基於 SCP Contaiment Breach",
+      "US": "This map is based on SCP Contaiment Breach",
+      "JP": "この地図は、SCP Contaiment Breach に基づいています。",
+      "KR": "이 지도는 SCP 컨테이먼트 위반을 기반으로 합니다."
+    }
   },
   "map by Mochi/Pohmian": {
     "Translation": "map by Mochi/Pohmian",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Mochi/Pohmian",
+      "TW": "地圖作者：Mochi/Pohmian",
+      "US": "Map by Mochi/Pohmian",
+      "JP": "マップ制作：Mochi/Pohmian",
+      "KR": "맵 제작: Mochi/Pohmian"
+    }
   },
   "The door will open soon": {
     "Translation": "The door will open soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门就要开了！",
+      "TW": "門就要開了！",
+      "US": "The door will open soon!",
+      "JP": "まもなく扉が開く！",
+      "KR": "곧 문이 열립니다!"
+    }
   },
   "The next door will open in 15 seconds": {
     "Translation": "The next door will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接下来的门将在15秒内打开",
+      "TW": "接下來的門將在15秒內開啟",
+      "US": "The next door will open in 15 seconds",
+      "JP": "次のドアは15秒で開きます。",
+      "KR": "다음 문은 15초 안에 열립니다."
+    }
   },
   "The next door will open in 25 seconds": {
     "Translation": "The next door will open in 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接下来的门将在25秒内打开",
+      "TW": "接下來的門將在25秒內開啟",
+      "US": "The next door will open in 25 seconds",
+      "JP": "次のドアは25秒で開きます。",
+      "KR": "다음 문은 25초 안에 열립니다."
+    }
   },
   "The tesla will be disabled in 20 seconds": {
     "Translation": "The tesla will be disabled in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特斯拉将在20秒内被关闭",
+      "TW": "特斯拉將在20秒內被關閉",
+      "US": "The tesla will be disabled in 20 seconds",
+      "JP": "テスラは20秒で無効になる。",
+      "KR": "테슬라가 20초 안에 실행될 예정입니다."
+    }
   },
   "The next door will open in 30 seconds": {
     "Translation": "The next door will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一门将在30秒内打开",
+      "TW": "下一門將在30秒內開啟",
+      "US": "The next door will open in 30 seconds",
+      "JP": "次のドアは30秒で開きます。",
+      "KR": "다음 문은 30초 안에 열립니다."
+    }
   }
 }

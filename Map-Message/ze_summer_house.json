@@ -1,129 +1,314 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map:ze_summer_house": {
     "Translation": "map:ze_summer_house",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图:ze_summer_house",
+      "TW": "地圖:ze_summer_house",
+      "US": "map:ze_summer_house",
+      "JP": "地図:ze_summer_house",
+      "KR": "지도:ze_summer_house"
+    }
   },
   "Thanks to Darivan、 Geraral、打酱油的企鹅 ": {
     "Translation": "Thanks to Darivan、 Geraral、打酱油的企鹅 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Thanks to Darivan、 Geraral、打酱油的企鹅",
+      "TW": "Thanks to Darivan、 Geraral、打醬油的企鵝",
+      "US": "Thanks to Darivan, Geraral, the Pinguins of Salt",
+      "JP": "Thanks to Darivan, Geraral, ソースのペンギン",
+      "KR": "덕분에 다리반, 제라랄, 소스 핑크"
+    }
   },
   "Wait here for 35 seconds": {
     "Translation": "Wait here for 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 35 秒！",
+      "TW": "等 35 秒！",
+      "US": "Wait here for 35 seconds",
+      "JP": "35秒待て！",
+      "KR": "35초 기다려!"
+    }
   },
   "welcome to the summer house，enjoy yourself！": {
     "Translation": "welcome to the summer house，enjoy yourself！",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到夏季,享受自己!",
+      "TW": "歡迎來到夏季,享受自己!",
+      "US": "welcome to the summer house，enjoy yourself！",
+      "JP": "夏の家へようこそ、お楽しみください!",
+      "KR": "여름 집에 오신 것을 환영합니다, 자신을 즐기십시오!"
+    }
   },
   "The road will open in 30 seconds": {
     "Translation": "The road will open in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在30秒内开通",
+      "TW": "路線將在30秒內開通",
+      "US": "The road will open in 30 seconds",
+      "JP": "30秒で道路が開きます。",
+      "KR": "도로는 30초 안에 열립니다."
+    }
   },
   "soon randomly select a road": {
     "Translation": "soon randomly select a road",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "随机选择一条路",
+      "TW": "隨機選擇一條路",
+      "US": "soon randomly select a road",
+      "JP": "間もなく道を選ぶ。",
+      "KR": "곧 우연히 길을 선택합니다."
+    }
   },
   "AFK players has been teleported": {
     "Translation": "AFK players has been teleported",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK players has been teleported",
+      "JP": "",
+      "KR": "AFK 플레이어가 텔레포트되었습니다."
+    }
   },
   "The road will open in 25 seconds": {
     "Translation": "The road will open in 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在25秒内开通",
+      "TW": "路線將在25秒內開通",
+      "US": "The road will open in 25 seconds",
+      "JP": "道路は25秒で開きます。",
+      "KR": "도로는 25초 안에 열립니다."
+    }
   },
   "Another road has been opened": {
     "Translation": "Another road has been opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "又开启了另一条路",
+      "TW": "又開啟了另一條路",
+      "US": "Another road has been opened",
+      "JP": "もう一つの道が開かれました。",
+      "KR": "또 다른 길이 열렸다."
+    }
   },
   "AFK player will teleport in 5 seconds": {
     "Translation": "AFK player will teleport in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK player will teleport in 5 seconds",
+      "JP": "",
+      "KR": "AFK 플레이어는 5초 만에 텔레포트를 할 것입니다."
+    }
   },
   "The road will open in 15 seconds": {
     "Translation": "The road will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在15秒内开通",
+      "TW": "路線將在15秒內開通",
+      "US": "The road will open in 15 seconds",
+      "JP": "道路は15秒で開きます。",
+      "KR": "도로는 15초 안에 열립니다."
+    }
   },
   "break these glasses!": {
     "Translation": "break these glasses!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破这些眼镜!",
+      "TW": "打破這些眼鏡!",
+      "US": "break these glasses!",
+      "JP": "これらのガラスを壊す!",
+      "KR": "이 안경을 찢어 버리세요!"
+    }
   },
   "Oh, I forgot to retrieve my storybook. Can you help me retrieve it？": {
     "Translation": "Oh, I forgot to retrieve my storybook. Can you help me retrieve it？",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哦,我忘了拿回我的小说书,你能帮我拿回吗?",
+      "TW": "哦,我忘了拿回我的小說書,你能幫我拿回嗎?",
+      "US": "Oh, I forgot to retrieve my storybook. Can you help me retrieve it？",
+      "JP": "忘れてしまいましたが、手伝ってくれますか?手伝ってくれますか?",
+      "KR": "오, 나는 내 스토리브록을 복구하는 것을 잊어 버렸다.그것을 복구하는 데 도움을 줄 수 있습니까?"
+    }
   },
   "AFK players will teleport in 5 seconds": {
     "Translation": "AFK players will teleport in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK players will teleport in 5 seconds",
+      "JP": "",
+      "KR": "AFK 플레이어는 5초 만에 텔레포트를 할 것입니다."
+    }
   },
   "Please pass through that glowing door": {
     "Translation": "Please pass through that glowing door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请通过那个光明的门",
+      "TW": "請透過那個光明的門",
+      "US": "Please pass through that glowing door",
+      "JP": "この輝く扉を通り抜けてください。",
+      "KR": "그 빛나는 문을 통과하시기 바랍니다."
+    }
   },
   "AFK players will teleport in 7 seconds": {
     "Translation": "AFK players will teleport in 7 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "AFK players will teleport in 7 seconds",
+      "JP": "",
+      "KR": "AFK 플레이어는 7초 만에 텔레포트를 할 것입니다."
+    }
   },
   "Please here for 35 seconds": {
     "Translation": "Please here for 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请点击此处35秒",
+      "TW": "請點選此處35秒",
+      "US": "Please here for 35 seconds",
+      "JP": "35秒間、ここに来てください。",
+      "KR": "35초 동안 여기에 오세요."
+    }
   },
   "The wall that blocks the spirit will be lifted in 8 seconds": {
     "Translation": "The wall that blocks the spirit will be lifted in 8 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阻止灵魂的墙将在8秒内升起",
+      "TW": "阻止靈魂的牆將在8秒內升起",
+      "US": "The wall that blocks the spirit will be lifted in 8 seconds",
+      "JP": "精神を封鎖する壁は8秒で取り上げられる。",
+      "KR": "영혼을 막는 벽은 8초 안에 올려질 것이다."
+    }
   },
   "You have found my book, and now I can tell you stories！": {
     "Translation": "You have found my book, and now I can tell you stories！",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你找到了我的书,现在我可以告诉你故事!",
+      "TW": "你找到了我的書,現在我可以告訴你故事!",
+      "US": "You have found my book, and now I can tell you stories！",
+      "JP": "あなたは私の本を見つけ、今、私はあなたに物語を伝えることができます!",
+      "KR": "당신은 내 책을 찾았고, 이제 나는 당신에게 이야기를 할 수 있습니다!"
+    }
   },
   "Please wait for 5 seconds and return to the house through the front illuminated door": {
     "Translation": "Please wait for 5 seconds and return to the house through the front illuminated door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请等待5秒,然后通过前方照明门返回家。",
+      "TW": "請等待5秒,然後透過前方照明門返回家。",
+      "US": "Please wait for 5 seconds and return to the house through the front illuminated door",
+      "JP": "5秒待って、前面照明のドアを通して家に戻ってください。",
+      "KR": "5 초를 기다리고 전면 조명 문을 통해 집으로 돌아갑니다."
+    }
   },
   "Soon, a random road will open": {
     "Translation": "Soon, a random road will open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "很快,一条随机的道路将开启。",
+      "TW": "很快,一條隨機的道路將開啟。",
+      "US": "Soon, a random road will open",
+      "JP": "まもなく、偶然の道が開かれる。",
+      "KR": "곧 우연한 도로가 열릴 것이다."
+    }
   },
   "Please defend here for 40 seconds": {
     "Translation": "Please defend here for 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请在这里防守40秒",
+      "TW": "請在這裡防守40秒",
+      "US": "Please defend here for 40 seconds",
+      "JP": "40秒間ここで守ってください。",
+      "KR": "40초 동안 여기서 방어해 주시기 바랍니다."
+    }
   },
   "now,Please listen to the first story...": {
     "Translation": "now,Please listen to the first story...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在,请听第一个故事......",
+      "TW": "現在,請聽第一個故事......",
+      "US": "now,Please listen to the first story...",
+      "JP": "まずは、最初のストーリーを聴いてください。",
+      "KR": "첫번째 이야기를 들으시기 바랍니다."
+    }
   },
   "Thank you for playing": {
     "Translation": "Thank you for playing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你玩",
+      "TW": "謝謝你玩",
+      "US": "Thank you for playing",
+      "JP": "遊んでくれてありがとう。",
+      "KR": "게임을 해주셔서 감사합니다."
+    }
   }
 }

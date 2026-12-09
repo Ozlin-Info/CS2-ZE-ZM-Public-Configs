@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " spwanpoint door break in 10s ??? ": {
     "Translation": " spwanpoint door break in 10s ??? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "spwanpoint door break in 10s ???",
+      "JP": "",
+      "KR": "스파이 포인트 문 붕괴 10s ???"
+    }
   },
   "Version 24.9.30 01": {
     "Translation": "Version 24.9.30 01",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本 24.9.30 01",
+      "TW": "版本 24.9.30 01",
+      "US": "Version 24.9.30 01",
+      "JP": "バージョン 24.9.30 01",
+      "KR": "버전 24.9.30 01"
+    }
   },
   " level1 ": {
     "Translation": " level1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " why door still here ? hold zombie! ": {
     "Translation": " why door still here ? hold zombie! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "why door still here ? hold zombie!",
+      "JP": "",
+      "KR": "왜 여전히 여기에 문을 두고 있습니까? 좀비를 잡으십시오!"
+    }
   },
   " spawnpoint push close in 5s ": {
     "Translation": " spawnpoint push close in 5s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "spawnpoint push 接近 5s",
+      "TW": "spawnpoint push 接近 5s",
+      "US": "spawnpoint push close in 5s",
+      "JP": "スパウノポイント 押しつつ 5s",
+      "KR": "스파이 포인트 5S에서 가까이 눌러"
+    }
   },
   " Top E and SAWDL could make more damage ": {
     "Translation": " Top E and SAWDL could make more damage ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "顶 E 和 SAWDL 可能造成更多损害",
+      "TW": "頂 E 和 SAWDL 可能造成更多損害",
+      "US": "Top E and SAWDL could make more damage",
+      "JP": "トップ E と SAWDL は、より多くの損害を引き起こす可能性があります。",
+      "KR": "Top E 및 SAWDL은 더 많은 손상을 초래할 수 있습니다."
+    }
   },
   " knight has strong strength and powerful skill ": {
     "Translation": " knight has strong strength and powerful skill ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "骑士有强大的力量和强大的技能",
+      "TW": "騎士有強大的力量和強大的技能",
+      "US": "knight has strong strength and powerful skill",
+      "JP": "騎士は強力な力と強力なスキルを持っています。",
+      "KR": "기사에는 강한 힘과 강력한 기술이 있습니다."
+    }
   },
   "knight": {
     "Translation": "knight",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "骑士",
+      "TW": "騎士",
+      "US": "knight",
+      "JP": "騎士",
+      "KR": ""
+    }
   },
   " Rclike and S+Lclike will make zombie remove more speed  ": {
     "Translation": " Rclike and S+Lclike will make zombie remove more speed  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Rclike 和 S+Lclike 将使僵尸移除更快的速度",
+      "TW": "Rclike 和 S+Lclike 將使殭屍移除更快的速度",
+      "US": "Rclike and S+Lclike will make zombie remove more speed",
+      "JP": "RclikeとS+Lclikeはゾンビをより速く取り除く",
+      "KR": "Rclike와 S+Lclike는 좀비를 더 빨리 제거 할 것입니다."
+    }
   },
   " blademaster good at stop muti zombie ": {
     "Translation": " blademaster good at stop muti zombie ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "上一篇: 好玩的停留 僵尸",
+      "TW": "上一篇: 好玩的停留 殭屍",
+      "US": "blademaster good at stop muti zombie",
+      "JP": "ミュティ・ゾンビを止めるための良いブレイク",
+      "KR": ""
+    }
   },
   "Blademaster": {
     "Translation": "Blademaster",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "布莱德马斯特",
+      "TW": "布萊德馬斯特",
+      "US": "Blademaster",
+      "JP": "ブラッドマスター",
+      "KR": "블라드마스터"
+    }
   },
   " surround wind ": {
     "Translation": " surround wind ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "周围风",
+      "TW": "周圍風",
+      "US": "surround wind",
+      "JP": "周囲風",
+      "KR": "주변 바람"
+    }
   },
   " 25s后处死还在出生点的人类": {
     "Translation": "25s slaying humans at the spawnpoint",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25s后处死还在出生点的人类",
+      "TW": "25s後處死還在出生點的人類",
+      "US": "25s slaying humans at the spawnpoint",
+      "JP": "25年後の死はまだ生まれた場所の人間。",
+      "KR": "25세 이후의 죽음은 아직 태어난 인간이다."
+    }
   },
   " 你待的太久了 ": {
     "Translation": "You stayed for too long",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你待的太久了",
+      "TW": "你待的太久了",
+      "US": "You stayed for too long",
+      "JP": "久しぶりに滞在。",
+      "KR": "당신은 너무 오래 머물렀다."
+    }
   },
   " gravity ": {
     "Translation": " gravity ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "重力",
+      "TW": "重力",
+      "US": "gravity",
+      "JP": "重力",
+      "KR": "중력"
+    }
   }
 }

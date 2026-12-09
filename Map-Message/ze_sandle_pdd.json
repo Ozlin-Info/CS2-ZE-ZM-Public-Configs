@@ -1,589 +1,1510 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "WANNA SKIP TO EXTREME MODE?  STEP ON THE PLATFORM": {
     "Translation": "WANNA SKIP TO EXTREME MODE?  STEP ON THE PLATFORM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "希望飞船到极端时尚?步骤在平台上",
+      "TW": "希望飛船到極端時尚?步驟在平臺上",
+      "US": "WANNA SKIP TO EXTREME MODE?  STEP ON THE PLATFORM",
+      "JP": "ステップ・プラットフォームにステップ・ステップ・ステップ・プラットフォームにステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ・ステップ",
+      "KR": "배를 극단적 인 모드로 만들고 싶습니까? 플랫폼에 단계"
+    }
   },
   "90% OF THE HUMANS NEED TO VOTE IN ORDER FOR IT TO PASS": {
     "Translation": "90% OF THE HUMANS NEED TO VOTE IN ORDER FOR IT TO PASS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "90% OF THE HUMANS NEED TO VOTE IN ORDER FOR IT TO PASS",
+      "JP": "人口の90%が投票する必要があり、それを通過するための命令に投票する必要があります。",
+      "KR": "인구의 90%가 그것을 통과하기 위해 명령에 투표해야합니다."
+    }
   },
   "TRUMP IS PROUD OF YOU": {
     "Translation": "TRUMP IS PROUD OF YOU",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特朗普对你很高兴",
+      "TW": "特朗普對你很高興",
+      "US": "TRUMP IS PROUD OF YOU",
+      "JP": "トランプ氏は、あなたに",
+      "KR": "트럼프는 당신을 싫어합니다."
+    }
   },
   "FAKE VOTE!!!!": {
     "Translation": "FAKE VOTE!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "假投票!!!",
+      "TW": "假投票!!!",
+      "US": "FAKE VOTE!!!!",
+      "JP": "偽投票!!!",
+      "KR": "거짓 투표!!"
+    }
   },
   "====YOU HAVE GATHERED ALL THE DIDDLE COINS====": {
     "Translation": "====YOU HAVE GATHERED ALL THE DIDDLE COINS====",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万万",
+      "TW": "萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬萬",
+      "US": "====YOU HAVE GATHERED ALL THE DIDDLE COINS====",
+      "JP": "",
+      "KR": ""
+    }
   },
   "====YOU ARE RICH AND PROUD, AND SHALL THEREFORE REACH GREATER HEIGHTS====": {
     "Translation": "====YOU ARE RICH AND PROUD, AND SHALL THEREFORE REACH GREATER HEIGHTS====",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你是富有和富有,你必须先达到更高的高度。",
+      "TW": "你是富有和富有,你必須先達到更高的高度。",
+      "US": "====YOU ARE RICH AND PROUD, AND SHALL THEREFORE REACH GREATER HEIGHTS====",
+      "JP": "====あなたは豊かで豊かで、もっと高く到達するべきです。",
+      "KR": "====당신은 부유하고 강하고 더 큰 높이에 도달해야합니다."
+    }
   },
   "====PREPARE FOR THE ULTIMATE DIDDLING====": {
     "Translation": "====PREPARE FOR THE ULTIMATE DIDDLING====",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "==== 为最后的延迟做好准备",
+      "TW": "==== 為最後的延遲做好準備",
+      "US": "====PREPARE FOR THE ULTIMATE DIDDLING====",
+      "JP": "最終回の準備ができてしまいました。",
+      "KR": "최종 퇴근을 위한 준비가 되었습니다."
+    }
   },
   "PURCHASED  小弟可": {
     "Translation": "PURCHASED  小弟可",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PURCHASED  小弟可",
+      "TW": "PURCHASED  小弟可",
+      "US": "PURCHASED little brother",
+      "JP": "PURCHASED 小さなお兄ちゃん",
+      "KR": "PURCHASED 꼬마 꼬마"
+    }
   },
   "230": {
     "Translation": "230",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "230",
+      "TW": "230",
+      "US": "230",
+      "JP": "230",
+      "KR": "230"
+    }
   },
   "I'M RICK HARRISON, AND THIS IS MY PAWN SHOP": {
     "Translation": "I'M RICK HARRISON, AND THIS IS MY PAWN SHOP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我是Rick Harrison,这就是我的Pawn商店。",
+      "TW": "我是Rick Harrison,這就是我的Pawn商店。",
+      "US": "I'M RICK HARRISON, AND THIS IS MY PAWN SHOP",
+      "JP": "私はリック・ハリソン、そしてこれは私のパウンショップです。",
+      "KR": "나는 리크 해리슨이고 이것은 나의 파운드 가게입니다."
+    }
   },
   "DUE TO HUGE ITEM DEMAND WE CAN ONLY LET ONE PERSON IN AT A TIME": {
     "Translation": "DUE TO HUGE ITEM DEMAND WE CAN ONLY LET ONE PERSON IN AT A TIME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请求,我们只能在某个时候留下一个人",
+      "TW": "請求,我們只能在某個時候留下一個人",
+      "US": "DUE TO HUGE ITEM DEMAND WE CAN ONLY LET ONE PERSON IN AT A TIME",
+      "JP": "",
+      "KR": "우리는 단지 한 시간에 한 사람을 떠날 수 있습니다."
+    }
   },
   "LINE UP AND KEEP HUGGING THE DOOR FOR A CHANCE TO GET INSIDE": {
     "Translation": "LINE UP AND KEEP HUGGING THE DOOR FOR A CHANCE TO GET INSIDE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "LINE UP AND KEEP HUGGING THE DOOR FOR A CHANCE TO GET INSIDE",
+      "JP": "ドアを閉め、入るチャンスを得る。",
+      "KR": "위로 올라가서 문을 두드리며 들어갈 기회를 얻으십시오."
+    }
   },
   "IF/WHEN YOU GET INSIDE YOU'LL HAVE 10 SECONDS TO BUY SOMETHING": {
     "Translation": "IF/WHEN YOU GET INSIDE YOU'LL HAVE 10 SECONDS TO BUY SOMETHING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你在里面,你有10秒的时间买东西。",
+      "TW": "如果你在裡面,你有10秒的時間買東西。",
+      "US": "IF/WHEN YOU GET INSIDE YOU'LL HAVE 10 SECONDS TO BUY SOMETHING",
+      "JP": "もしあなたが入ったら、いつか買うのに10秒かかります。",
+      "KR": "만약 당신이 들어가면, 당신은 뭔가를 구입할 수있는 10 초가 있습니다."
+    }
   },
   "DEFEND FOR 20 SECONDS": {
     "Translation": "DEFEND FOR 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "DEFEND FOR 20 SECONDS",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "5 SECONDS LEFT": {
     "Translation": "5 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "FALL BACK": {
     "Translation": "FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "SHOOT AT THE BASE OF THE ARMS": {
     "Translation": "SHOOT AT THE BASE OF THE ARMS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击在武器的基础上",
+      "TW": "射擊在武器的基礎上",
+      "US": "SHOOT AT THE BASE OF THE ARMS",
+      "JP": "銃のベースで射撃",
+      "KR": "무기의 기초에 총을 쏘다"
+    }
   },
   "THIS ELEVATOR WILL LEAVE ONCE THE OTHER PATH HAS BEEN FINISHED": {
     "Translation": "THIS ELEVATOR WILL LEAVE ONCE THE OTHER PATH HAS BEEN FINISHED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THIS ELEVATOR WILL LEAVE ONCE THE OTHER PATH HAS BEEN FINISHED",
+      "JP": "このエレベーターは、もう一つ終わった道を踏み出す。",
+      "KR": "이 엘리베이터는 한 번에 끝난 다른 길을 가게 될 것이다."
+    }
   },
   "STAND YOUR GROUND UNTIL THEN": {
     "Translation": "STAND YOUR GROUND UNTIL THEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把你的土地放在那边",
+      "TW": "把你的土地放在那邊",
+      "US": "STAND YOUR GROUND UNTIL THEN",
+      "JP": "あなたの土地をその上に置く",
+      "KR": "당신의 땅을 그 위에 두십시오."
+    }
   },
   "BE STRONG FOR DADDY": {
     "Translation": "BE STRONG FOR DADDY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "对祖父坚强",
+      "TW": "對祖父堅強",
+      "US": "BE STRONG FOR DADDY",
+      "JP": "おじいちゃんに強く",
+      "KR": "할아버지에게 강해져라."
+    }
   },
   "DEFEND FOR 40 SECONDS": {
     "Translation": "DEFEND FOR 40 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "DEFEND FOR 40 SECONDS",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   "ELEVATOR LEAVES IN 10 SECONDS": {
     "Translation": "ELEVATOR LEAVES IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 10 秒后离开！",
+      "TW": "電梯將在 10 秒後離開！",
+      "US": "ELEVATOR LEAVES IN 10 SECONDS",
+      "JP": "10秒後にエレベーターが出発する！",
+      "KR": "10초 후 엘리베이터가 출발합니다!"
+    }
   },
   "ELEVATOR LEAVES IN 5 SECONDS": {
     "Translation": "ELEVATOR LEAVES IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 5 秒后离开！",
+      "TW": "電梯將在 5 秒後離開！",
+      "US": "ELEVATOR LEAVES IN 5 SECONDS",
+      "JP": "5秒後にエレベーターが出発する！",
+      "KR": "5초 후 엘리베이터가 출발합니다!"
+    }
   },
   "ZOMBIES TELEPORT IN 15 SECONDS": {
     "Translation": "ZOMBIES TELEPORT IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 15 秒后传送！",
+      "TW": "殭屍將在 15 秒後傳送！",
+      "US": "Zombies teleport in 15 seconds!",
+      "JP": "15秒後にゾンビが転送される！",
+      "KR": "15초 후 좀비가 순간이동합니다!"
+    }
   },
   "ELEVATOR IS LEAVING": {
     "Translation": "ELEVATOR IS LEAVING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "升降者正在下楼",
+      "TW": "升降者正在下樓",
+      "US": "ELEVATOR IS LEAVING",
+      "JP": "エレベーターが上昇",
+      "KR": "엘리베이터가 움직인다"
+    }
   },
   "ZOMBIES TELEPORT IN 10 SECONDS": {
     "Translation": "ZOMBIES TELEPORT IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "ZOMBIES TELEPORT IN 5 SECONDS": {
     "Translation": "ZOMBIES TELEPORT IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "ZOMBIES TELEPORTING": {
     "Translation": "ZOMBIES TELEPORTING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES TELEPORTING",
+      "JP": "",
+      "KR": ""
+    }
   },
   "DEFEND FOR 50 SECONDS": {
     "Translation": "DEFEND FOR 50 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 50 秒！",
+      "TW": "守住 50 秒！",
+      "US": "DEFEND FOR 50 SECONDS",
+      "JP": "50秒間持ちこたえろ！",
+      "KR": "50초 동안 버텨!"
+    }
   },
   "30 SECONDS LEFT": {
     "Translation": "30 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   "15 SECONDS LEFT": {
     "Translation": "15 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 15 秒！",
+      "TW": "還剩 15 秒！",
+      "US": "15 seconds left!",
+      "JP": "残り15秒！",
+      "KR": "15초 남았습니다!"
+    }
   },
   "10 SECONDS LEFT": {
     "Translation": "10 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "JUMP INSIDE THE DOODLE DOODY": {
     "Translation": "JUMP INSIDE THE DOODLE DOODY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "沉默的道德之内",
+      "TW": "沉默的道德之內",
+      "US": "JUMP INSIDE THE DOODLE DOODY",
+      "JP": "ダウドル・ドーディーの中のジャンプ",
+      "KR": "도울의 내부에 앉아있다."
+    }
   },
   "THE BOOBLE JOOBLE": {
     "Translation": "THE BOOBLE JOOBLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "博布尔·乔布尔",
+      "TW": "博布林·喬布林",
+      "US": "THE BOOBLE JOOBLE",
+      "JP": "ボブ・ジョブズ",
+      "KR": "바블리 조블리"
+    }
   },
   "THE BABY MACHINE": {
     "Translation": "THE BABY MACHINE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "婴儿机",
+      "TW": "嬰兒機",
+      "US": "THE BABY MACHINE",
+      "JP": "ベビーマシン",
+      "KR": "아기 기계"
+    }
   },
   "WELCOME TO THE VAGINA": {
     "Translation": "WELCOME TO THE VAGINA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到Vagina",
+      "TW": "歡迎來到Vagina",
+      "US": "WELCOME TO THE VAGINA",
+      "JP": "バジナへようこそ",
+      "KR": "VAGINA에 오신 것을 환영합니다."
+    }
   },
   "子宫欢迎你的到来": {
     "Translation": "子宫欢迎你的到来",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "子宫欢迎你的到来",
+      "TW": "子宮歡迎你的到來",
+      "US": "Your uterus welcomes you.",
+      "JP": "子宮はあなたを歓迎します。",
+      "KR": "자궁은 당신의 도착을 환영합니다."
+    }
   },
   "open the door!": {
     "Translation": "open the door!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打开门!",
+      "TW": "開啟門!",
+      "US": "open the door!",
+      "JP": "ドアを開ける!",
+      "KR": "문을 열어 주세요!"
+    }
   },
   "GET DIDDLING": {
     "Translation": "GET DIDDLING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "想想想",
+      "TW": "想想想",
+      "US": "GET DIDDLING",
+      "JP": "ディドリング",
+      "KR": "딜레마가 되기"
+    }
   },
   "YA DOODLERS": {
     "Translation": "YA DOODLERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "多德勒",
+      "TW": "多德勒",
+      "US": "YA DOODLERS",
+      "JP": "ドーダーズ",
+      "KR": "듀드러스"
+    }
   },
   "RIP MY POODLE APART": {
     "Translation": "RIP MY POODLE APART",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "RIP MY POODLE 公寓",
+      "TW": "RIP MY POODLE 公寓",
+      "US": "RIP MY POODLE APART",
+      "JP": "RIP MY POODLE アパート",
+      "KR": "나의 냄비를 뿌리다"
+    }
   },
   "THIS GATE SHALL OPEN IN 40 HUMAN SECONDS": {
     "Translation": "THIS GATE SHALL OPEN IN 40 HUMAN SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个门将在40秒内打开",
+      "TW": "這個門將在40秒內開啟",
+      "US": "THIS GATE SHALL OPEN IN 40 HUMAN SECONDS",
+      "JP": "このドアは40秒で開きます。",
+      "KR": "이 문은 40초 만에 열릴 것입니다."
+    }
   },
   "THIS GATE SHALL OPEN IN 5 HUMAN SECONDS": {
     "Translation": "THIS GATE SHALL OPEN IN 5 HUMAN SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这扇门将在5秒内打开。",
+      "TW": "這扇門將在5秒內開啟。",
+      "US": "THIS GATE SHALL OPEN IN 5 HUMAN SECONDS",
+      "JP": "このドアは5秒以内に開きます。",
+      "KR": "이 문은 5초 만에 열릴 것입니다."
+    }
   },
   "THIS GATE SHALL BE OPENING RIGHT NOW": {
     "Translation": "THIS GATE SHALL BE OPENING RIGHT NOW",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个门应该现在开放。",
+      "TW": "這個門應該現在開放。",
+      "US": "THIS GATE SHALL BE OPENING RIGHT NOW",
+      "JP": "この扉は、今すぐ開かれます。",
+      "KR": "이 문은 지금 바로 열려 있어야 합니다."
+    }
   },
   "FALL BACK, FELLOW HUMANS": {
     "Translation": "FALL BACK, FELLOW HUMANS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "失败,失败的人",
+      "TW": "失敗,失敗的人",
+      "US": "FALL BACK, FELLOW HUMANS",
+      "JP": "落とし戻って、人類が",
+      "KR": "잃어버린 사람들, 잃어버린 사람들"
+    }
   },
   "YEE BETTER GET INSIDE, FELLAS": {
     "Translation": "YEE BETTER GET INSIDE, FELLAS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧,好吧,好吧,好吧。",
+      "TW": "好吧,好吧,好吧,好吧。",
+      "US": "YEE BETTER GET INSIDE, FELLAS",
+      "JP": "こっちに入るのがいいよ、フェラス。",
+      "KR": "더 나은 안으로 들어가라,  ⁇"
+    }
   },
   "IF YOU ENJOY THE FEELING OF BEING LEFT OUT...": {
     "Translation": "IF YOU ENJOY THE FEELING OF BEING LEFT OUT...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你喜欢在外面的感觉......",
+      "TW": "如果你喜歡在外面的感覺......",
+      "US": "IF YOU ENJOY THE FEELING OF BEING LEFT OUT...",
+      "JP": "もし、あなたが外に出るという感覚が楽しめたら、",
+      "KR": "만약 당신이 밖으로 나가는 느낌을 즐기고 있다면 ..."
+    }
   },
   "..THEN DON'T GET INSIDE": {
     "Translation": "..THEN DON'T GET INSIDE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那不进去的",
+      "TW": "那不進去的",
+      "US": "..THEN DON'T GET INSIDE",
+      "JP": "・・・入ることはない",
+      "KR": "안으로 들어오지 못하는 곳"
+    }
   },
   "JUST STAY THERE AND CRY": {
     "Translation": "JUST STAY THERE AND CRY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在那里,哭泣",
+      "TW": "留在那裡,哭泣",
+      "US": "JUST STAY THERE AND CRY",
+      "JP": "こっちにいて泣いて",
+      "KR": "그냥 거기에 머물고 울어라."
+    }
   },
   "1 LIKE = ONE PRAYER FOR JEBUS": {
     "Translation": "1 LIKE = ONE PRAYER FOR JEBUS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1 Like = One Prayer for JEBUS 爱情",
+      "TW": "1 Like = One Prayer for JEBUS 愛情",
+      "US": "1 LIKE = ONE PRAYER FOR JEBUS",
+      "JP": "1 LIKE = ジェブスのための祈り",
+      "KR": "1 LIKE = JEBUS에 대한 하나의 기도"
+    }
   },
   "THE FETUS WANTS YOU": {
     "Translation": "THE FETUS WANTS YOU",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "脂肪等着你",
+      "TW": "脂肪等著你",
+      "US": "THE FETUS WANTS YOU",
+      "JP": "脂肪があなたを待っています。",
+      "KR": "태아는 당신을 기다리고 있습니다."
+    }
   },
   "THE FETUS NEEDS NUTRITION": {
     "Translation": "THE FETUS NEEDS NUTRITION",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "脂肪需要营养",
+      "TW": "脂肪需要營養",
+      "US": "THE FETUS NEEDS NUTRITION",
+      "JP": "脂肪は栄養を必要とする",
+      "KR": "지방은 영양이 필요합니다."
+    }
   },
   "THE FETUS NEEDS YOU": {
     "Translation": "THE FETUS NEEDS YOU",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "脂肪需要你",
+      "TW": "脂肪需要你",
+      "US": "THE FETUS NEEDS YOU",
+      "JP": "脂肪はあなたを必要とします。",
+      "KR": "태아는 당신을 필요로합니다."
+    }
   },
   "Now presenting...": {
     "Translation": "Now presenting...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在介绍...",
+      "TW": "現在介紹...",
+      "US": "Now presenting...",
+      "JP": "今、紹介...",
+      "KR": "지금 소개해드리겠습니다..."
+    }
   },
   "RtvOneMore  Written and performed by MrSaxo and Kakarot": {
     "Translation": "RtvOneMore  Written and performed by MrSaxo and Kakarot",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "RtvOneMore 由 MrSaxo 和 Kakarot 撰写和表演",
+      "TW": "RtvOneMore 由 MrSaxo 和 Kakarot 撰寫和表演",
+      "US": "RtvOneMore  Written and performed by MrSaxo and Kakarot",
+      "JP": "RtvOneMore Written and performed by MrSaxo and Kakarot 編集・編集",
+      "KR": "RtvOneMore 작성 및 MrSaxo 및 Kakarot에 의해 연주"
+    }
   },
   "WATCH OUT FOR SINKING PLATFORMS": {
     "Translation": "WATCH OUT FOR SINKING PLATFORMS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "点击查看蓝色平台",
+      "TW": "點選檢視藍色平臺",
+      "US": "WATCH OUT FOR SINKING PLATFORMS",
+      "JP": "青いプラットフォームを見る",
+      "KR": "빛나는 플랫폼을 보세요."
+    }
   },
   "aKa  TheLegendarySuperSaiyanGodmode": {
     "Translation": "aKa  TheLegendarySuperSaiyanGodmode",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉西洋文学 〉TheLegendarySuperSaiyanGodmode",
+      "TW": "首頁 〉外文書 〉西洋文學 〉TheLegendarySuperSaiyanGodmode",
+      "US": "aKa  TheLegendarySuperSaiyanGodmode",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Every round zombies pushing": {
     "Translation": "Every round zombies pushing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "每周的僵尸都跳动",
+      "TW": "每週的殭屍都跳動",
+      "US": "Every round zombies pushing",
+      "JP": "毎回のゾンビが押しつける",
+      "KR": "모든 주간 좀비를 눌러"
+    }
   },
   "Noobs doorhugging, no defending": {
     "Translation": "Noobs doorhugging, no defending",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺布斯门,没有防守",
+      "TW": "諾布斯門,沒有防守",
+      "US": "Noobs doorhugging, no defending",
+      "JP": "ドアを押し、防御しない。",
+      "KR": "문을 열고, 방어하지 않는다"
+    }
   },
   "That is how we always get rekt...": {
     "Translation": "That is how we always get rekt...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这样,我们总是得到了正确的...",
+      "TW": "這樣,我們總是得到了正確的...",
+      "US": "That is how we always get rekt...",
+      "JP": "それが、いつも正直に進んでいると・・・。",
+      "KR": "그래서 우리는 언제나 똑바로 움직일 수 있습니다 ..."
+    }
   },
   "HOLD THEM OFF FOR A LONG TIME": {
     "Translation": "HOLD THEM OFF FOR A LONG TIME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把它放在外面很长一段时间",
+      "TW": "把它放在外面很長一段時間",
+      "US": "HOLD THEM OFF FOR A LONG TIME",
+      "JP": "長い時間にわたって止めてください。",
+      "KR": "오랫동안 그들을 멈추게 하라."
+    }
   },
   "I don't think we can win, so rtv just one more..": {
     "Translation": "I don't think we can win, so rtv just one more..",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "I don't think we can win, so rtv just one more..",
+      "JP": "",
+      "KR": ""
+    }
   },
   "..And please stop having sex with the door": {
     "Translation": "..And please stop having sex with the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请停止与门口做爱",
+      "TW": "請停止與門口做愛",
+      "US": "..And please stop having sex with the door",
+      "JP": "セックスをやめて、ドアでセックスをやめてください。",
+      "KR": "그리고 문으로 섹스를 멈추십시오."
+    }
   },
   "TRYHARD YOU FUCKING RETARDS": {
     "Translation": "TRYHARD YOU FUCKING RETARDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "放弃失败的延迟",
+      "TW": "放棄失敗的延遲",
+      "US": "TRYHARD YOU FUCKING RETARDS",
+      "JP": "遅延を逃げる",
+      "KR": "실패한 늦은 시간을 잊어버린다."
+    }
   },
   "ADMINS PLEASE SAVE US FROM THIS ABOOSE": {
     "Translation": "ADMINS PLEASE SAVE US FROM THIS ABOOSE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爱德华,请保护我们脱离这个问题。",
+      "TW": "愛德華,請保護我們脫離這個問題。",
+      "US": "ADMINS PLEASE SAVE US FROM THIS ABOOSE",
+      "JP": "アドミンスは、この問題から私たちを救ってください。",
+      "KR": "이 문제에 대해 저를 구해 주시기 바랍니다."
+    }
   },
   "NOW HOLD AND ACTIVATE THE FUCKING GATE": {
     "Translation": "NOW HOLD AND ACTIVATE THE FUCKING GATE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在保持和启动逃跑门",
+      "TW": "現在保持和啟動逃跑門",
+      "US": "NOW HOLD AND ACTIVATE THE FUCKING GATE",
+      "JP": "ハンドゲートを保持して活性化する",
+      "KR": "이제 도망치는 문을 유지하고 활성화하십시오."
+    }
   },
   "EZPZ LEMON SQUEEZY, WE'RE FINALLY FROSTDRAKE READY...": {
     "Translation": "EZPZ LEMON SQUEEZY, WE'RE FINALLY FROSTDRAKE READY...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "EZPZ LEMON SQUEEZY,我们终于准备好了。",
+      "TW": "EZPZ LEMON SQUEEZY,我們終於準備好了。",
+      "US": "EZPZ LEMON SQUEEZY, WE'RE FINALLY FROSTDRAKE READY...",
+      "JP": "エズプズ・レモン・スケイジー、ようやく冷凍する準備ができている。",
+      "KR": "에즈프즈 레몬 스퀘이즈, 우리는 마침내 냉동 준비가되어 있습니다 ..."
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "DIDDLE THEM OFF FOR 20 SECONDS": {
     "Translation": "DIDDLE THEM OFF FOR 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把它放下20秒。",
+      "TW": "把它放下20秒。",
+      "US": "DIDDLE THEM OFF FOR 20 SECONDS",
+      "JP": "20秒間放置する",
+      "KR": "20초만에 꺼내 버리세요."
+    }
   },
   "GO": {
     "Translation": "GO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走！",
+      "TW": "走！",
+      "US": "GO",
+      "JP": "行け！",
+      "KR": "가자!"
+    }
   },
   "EARN YOUR DIDDLERY": {
     "Translation": "EARN YOUR DIDDLERY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把你的屁股",
+      "TW": "把你的屁股",
+      "US": "EARN YOUR DIDDLERY",
+      "JP": "あなたのディズニーを",
+      "KR": "귀하의 귀여움을 잊어버리십시오"
+    }
   },
   "THIS MIGHT BE YOUR FINAL STAND": {
     "Translation": "THIS MIGHT BE YOUR FINAL STAND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它可能是你的最终位置",
+      "TW": "它可能是你的最終位置",
+      "US": "THIS MIGHT BE YOUR FINAL STAND",
+      "JP": "あなたの最終ステージになるかもしれません。",
+      "KR": "그것이 당신의 최종 상태가 될 수 있습니다."
+    }
   },
   "HOLD THE LINE": {
     "Translation": "HOLD THE LINE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持线路",
+      "TW": "保持線路",
+      "US": "HOLD THE LINE",
+      "JP": "ラインを守る",
+      "KR": "라인을 유지하라"
+    }
   },
   "LOVE ISN'T ALWAYS ON TIME": {
     "Translation": "LOVE ISN'T ALWAYS ON TIME",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爱情并不总是及时",
+      "TW": "愛情並不總是及時",
+      "US": "LOVE ISN'T ALWAYS ON TIME",
+      "JP": "愛はいつも時間にない",
+      "KR": "사랑은 언제나 시간에 있지 않습니다."
+    }
   },
   "OH NO": {
     "Translation": "OH NO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哦不",
+      "TW": "哦不",
+      "US": "OH NO",
+      "JP": "",
+      "KR": "아니오 아니오"
+    }
   },
   "A POWERFUL MAGICAL SEAL IS BLOCKING YOUR PATH TO VICTORY": {
     "Translation": "A POWERFUL MAGICAL SEAL IS BLOCKING YOUR PATH TO VICTORY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "强大的魔法封印阻止了你走向胜利的道路",
+      "TW": "強大的魔法封印阻止了你走向勝利的道路",
+      "US": "A POWERFUL MAGICAL SEAL IS BLOCKING YOUR PATH TO VICTORY",
+      "JP": "強力な魔法の封印が、あなたが勝利への道をブロックしている。",
+      "KR": "강력한 마법의 상징은 당신의 승리로의 길을 차단합니다."
+    }
   },
   "HOW WILL YOU EVER GET PAST THIS CHALLENGE?": {
     "Translation": "HOW WILL YOU EVER GET PAST THIS CHALLENGE?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那么,你会怎样应对这个挑战呢?",
+      "TW": "那麼,你會怎樣應對這個挑戰呢?",
+      "US": "HOW WILL YOU EVER GET PAST THIS CHALLENGE?",
+      "JP": "この挑戦はいつかどうやって実現するの?",
+      "KR": "이 도전을 어떻게 해결할 수 있을까?"
+    }
   },
   "YOU MUST FIND A WAY TO BREAK THE POWERFUL SEAL": {
     "Translation": "YOU MUST FIND A WAY TO BREAK THE POWERFUL SEAL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你必须找到打破强大的封锁的方式",
+      "TW": "你必須找到打破強大的封鎖的方式",
+      "US": "YOU MUST FIND A WAY TO BREAK THE POWERFUL SEAL",
+      "JP": "強力なシールを破る方法を見つける必要がある。",
+      "KR": "당신은 강력한 상자를 파괴하는 방법을 찾아야합니다."
+    }
   },
   "QUICKLY": {
     "Translation": "QUICKLY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "清洁",
+      "TW": "清潔",
+      "US": "QUICKLY",
+      "JP": "クイク",
+      "KR": "자전거"
+    }
   },
   "OH NO, THE SEAL IS TOO POWERFUL": {
     "Translation": "OH NO, THE SEAL IS TOO POWERFUL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,不,信号是全能的。",
+      "TW": "是的,不,訊號是全能的。",
+      "US": "OH NO, THE SEAL IS TOO POWERFUL",
+      "JP": "シールは全力だ。",
+      "KR": "오 아니요, 좌석은 모든 힘입니다."
+    }
   },
   "WE NEED TO SHOOT IT WITH ALL OUR MIGHT": {
     "Translation": "WE NEED TO SHOOT IT WITH ALL OUR MIGHT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须用我们所有的力量射击它。",
+      "TW": "我們必須用我們所有的力量射擊它。",
+      "US": "WE NEED TO SHOOT IT WITH ALL OUR MIGHT",
+      "JP": "全力で撃ち落とすべきだ。",
+      "KR": "우리는 우리의 모든 힘으로 그것을 쏘아야합니다."
+    }
   },
   "YOU DID IT!": {
     "Translation": "YOU DID IT!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你说了!",
+      "TW": "你說了!",
+      "US": "YOU DID IT!",
+      "JP": "あなたは言った!",
+      "KR": "당신은 그것을 말했습니다!"
+    }
   },
   "THE POWERFUL SEAL HAS BEEN BROKEN": {
     "Translation": "THE POWERFUL SEAL HAS BEEN BROKEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "强烈的封面被打破",
+      "TW": "強烈的封面被打破",
+      "US": "THE POWERFUL SEAL HAS BEEN BROKEN",
+      "JP": "パワーシールがブロック",
+      "KR": "강력한 좌석이 막혀있다."
+    }
   },
   "PEACE SHALL REMAIN IN THE PEACEFUL LAND OF ANTARCTICA": {
     "Translation": "PEACE SHALL REMAIN IN THE PEACEFUL LAND OF ANTARCTICA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安塔克蒂卡和平之地",
+      "TW": "安塔克蒂卡和平之地",
+      "US": "PEACE SHALL REMAIN IN THE PEACEFUL LAND OF ANTARCTICA",
+      "JP": "平和は安塔ルティカの平和の国に残るべきだ。",
+      "KR": "평화는 안타르티카의 평화로운 나라에서 계속 될 것입니다."
+    }
   },
   "GRILLS ARE ACTUALLY NOT REAL THEY ONLY EXIST IN OUR MINDS": {
     "Translation": "GRILLS ARE ACTUALLY NOT REAL THEY ONLY EXIST IN OUR MINDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "格里尔目前不真实,它们只存在于我们的心中。",
+      "TW": "格里爾目前不真實,它們只存在於我們的心中。",
+      "US": "GRILLS ARE ACTUALLY NOT REAL THEY ONLY EXIST IN OUR MINDS",
+      "JP": "グリルは現実ではない、私たちの心の中にしか存在しない。",
+      "KR": "그릴은 현재 현실이 아니며 우리의 마음 속에만 존재한다."
+    }
   },
   "THE CHAPEL DOOR WILL OPEN IN 15 SECONDS": {
     "Translation": "THE CHAPEL DOOR WILL OPEN IN 15 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门将在15秒内开门",
+      "TW": "開門將在15秒內開門",
+      "US": "THE CHAPEL DOOR WILL OPEN IN 15 SECONDS",
+      "JP": "ドアは15秒で開きます。",
+      "KR": "문은 15초 안에 열립니다."
+    }
   },
   "THE MIDDLE GATE WILL OPEN IN 25 SECONDS": {
     "Translation": "THE MIDDLE GATE WILL OPEN IN 25 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇:中间门将在25秒内开放",
+      "TW": "下一篇:中間門將在25秒內開放",
+      "US": "THE MIDDLE GATE WILL OPEN IN 25 SECONDS",
+      "JP": "ミッドル・ゲートは25秒で開きます。",
+      "KR": "중간 문은 25초 안에 열립니다."
+    }
   },
   "THE MIDDLE GATE WILL OPEN IN 5 SECONDS": {
     "Translation": "THE MIDDLE GATE WILL OPEN IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇:中间门将在5秒内打开",
+      "TW": "下一篇:中間門將在5秒內開啟",
+      "US": "THE MIDDLE GATE WILL OPEN IN 5 SECONDS",
+      "JP": "ミッドル・ゲートが5秒で開きます。",
+      "KR": "중간 문은 5초 안에 열립니다."
+    }
   },
   "THE MIDDLE GATE IS DIDDLED": {
     "Translation": "THE MIDDLE GATE IS DIDDLED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中间门被打破",
+      "TW": "中間門被打破",
+      "US": "THE MIDDLE GATE IS DIDDLED",
+      "JP": "真ん中の門が閉じ込められている。",
+      "KR": "중간 문이 닫혀있다."
+    }
   },
   "THE END IS NEAR": {
     "Translation": "THE END IS NEAR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "结局近了",
+      "TW": "結局近了",
+      "US": "THE END IS NEAR",
+      "JP": "終わりは近い",
+      "KR": "끝은 가까운"
+    }
   },
   "HOLD OUT FOR 30 SECONDS": {
     "Translation": "HOLD OUT FOR 30 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持 30 秒",
+      "TW": "保持 30 秒",
+      "US": "HOLD OUT FOR 30 SECONDS",
+      "JP": "30秒間外に出る",
+      "KR": "30초 동안 밖으로 나갔다."
+    }
   },
   "STAY STRONG FOR DADDY": {
     "Translation": "STAY STRONG FOR DADDY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "对祖父保持强大",
+      "TW": "對祖父保持強大",
+      "US": "STAY STRONG FOR DADDY",
+      "JP": "おじいちゃんに強く",
+      "KR": "할아버지에게 강하게 지내세요."
+    }
   },
   "THE END IS COMING IN 20 SECONDS": {
     "Translation": "THE END IS COMING IN 20 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内结束",
+      "TW": "20秒內結束",
+      "US": "THE END IS COMING IN 20 SECONDS",
+      "JP": "20秒で終わりです。",
+      "KR": "20초 후에 끝이 나옵니다."
+    }
   },
   "THE END IS COMING IN 10 SECONDS": {
     "Translation": "THE END IS COMING IN 10 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内结束",
+      "TW": "10秒內結束",
+      "US": "THE END IS COMING IN 10 SECONDS",
+      "JP": "10秒で終わりです。",
+      "KR": "끝은 10초 안에 나온다."
+    }
   },
   "THE END IS COMING IN 5 SECONDS": {
     "Translation": "THE END IS COMING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内结束了",
+      "TW": "5秒內結束了",
+      "US": "THE END IS COMING IN 5 SECONDS",
+      "JP": "5秒で終わりです。",
+      "KR": "끝은 5초 안에 나온다."
+    }
   },
   "THE END IS COMING IN 4 SECONDS": {
     "Translation": "THE END IS COMING IN 4 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4秒内结束了",
+      "TW": "4秒內結束了",
+      "US": "THE END IS COMING IN 4 SECONDS",
+      "JP": "4秒で終わりです。",
+      "KR": "끝은 4초 안에 나온다."
+    }
   },
   "THE END IS COMING IN 3 SECONDS": {
     "Translation": "THE END IS COMING IN 3 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3秒内结束",
+      "TW": "3秒內結束",
+      "US": "THE END IS COMING IN 3 SECONDS",
+      "JP": "3秒で終わりです。",
+      "KR": "끝은 3초 안에 나온다."
+    }
   },
   "THE END IS COMING IN 2 SECONDS": {
     "Translation": "THE END IS COMING IN 2 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE END IS COMING IN 2 SECONDS",
+      "JP": "2秒で終わりです。",
+      "KR": "끝은 2초 안에 나온다."
+    }
   },
   "THE END IS COMING IN 1 SECOND": {
     "Translation": "THE END IS COMING IN 1 SECOND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE END IS COMING IN 1 SECOND",
+      "JP": "1秒で終わりです。",
+      "KR": "끝은 1초 안에 온다."
+    }
   },
   "THE END IS NIGH": {
     "Translation": "THE END IS NIGH",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "终点很低",
+      "TW": "終點很低",
+      "US": "THE END IS NIGH",
+      "JP": "終わりは低い",
+      "KR": "끝은 낮은"
+    }
   },
   "OH NO, IT'S THE DIDDLE DICK": {
     "Translation": "OH NO, IT'S THE DIDDLE DICK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,是的,是的,是的,是的。",
+      "TW": "是的,是的,是的,是的,是的。",
+      "US": "OH NO, IT'S THE DIDDLE DICK",
+      "JP": "あああああああああああああ",
+      "KR": "아니 아니요, 이게 멍청한 디크입니다."
+    }
   },
   "PREPARE YER ARSEHOLES": {
     "Translation": "PREPARE YER ARSEHOLES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备地面武器",
+      "TW": "準備地面武器",
+      "US": "PREPARE YER ARSEHOLES",
+      "JP": "土地の準備",
+      "KR": "아르세유를 준비하라"
+    }
   },
   "THE DIDDLERY IS COMING": {
     "Translation": "THE DIDDLERY IS COMING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "迪德里即将到来",
+      "TW": "迪德里即將到來",
+      "US": "THE DIDDLERY IS COMING",
+      "JP": "ディズニーが来る",
+      "KR": "딜레마가 다가오고 있습니다."
+    }
   },
   "DIDDLEFRIEND IS COMING FOR THE SINNERS": {
     "Translation": "DIDDLEFRIEND IS COMING FOR THE SINNERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "DIDDLEFRIEND 为睡眠者而来",
+      "TW": "DIDDLEFRIEND 為睡眠者而來",
+      "US": "DIDDLEFRIEND IS COMING FOR THE SINNERS",
+      "JP": "ディドリーフレンドが夢を見るために来る",
+      "KR": "DIDDLEFRIEND는 꿈꾸는 사람들을 위해 온다"
+    }
   },
   "ZOMBIE TP TO BOSS": {
     "Translation": "ZOMBIE TP TO BOSS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE TP TO BOSS",
+      "JP": "",
+      "KR": ""
+    }
   },
   "THE DIDDLE DICK HAS BEEN DEFEATED": {
     "Translation": "THE DIDDLE DICK HAS BEEN DEFEATED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可爱的迪克被打死了",
+      "TW": "可愛的迪克被打死了",
+      "US": "THE DIDDLE DICK HAS BEEN DEFEATED",
+      "JP": "ゴキブリが壊れてしまいました。",
+      "KR": "멍청한 딜크가 사망했다."
+    }
   },
   "TAKE A LEAP OF FAITH": {
     "Translation": "TAKE A LEAP OF FAITH",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走出事实",
+      "TW": "走出事實",
+      "US": "TAKE A LEAP OF FAITH",
+      "JP": "事実を逃げる",
+      "KR": "사실을 벗어나라"
+    }
   },
   "YOU ARE THE ULTIMATE DIDDLERS": {
     "Translation": "YOU ARE THE ULTIMATE DIDDLERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "YOU ARE THE ULTIMATE DIDDLERS",
+      "JP": "あなたがたは最後のダイドラーである。",
+      "KR": "너희는 최후의 딜러이다."
+    }
   },
   "MAY THE DOODLING BE WITH YOU": {
     "Translation": "MAY THE DOODLING BE WITH YOU",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可惜,你会和你在一起。",
+      "TW": "可惜,你會和你在一起。",
+      "US": "MAY THE DOODLING BE WITH YOU",
+      "JP": "ドーディングはあなたと共に",
+      "KR": "어쩌면 당신과 함께 할 수 있습니다."
+    }
   },
   "THIS IS A COLLABORATIVE MAP MADE BY:": {
     "Translation": "THIS IS A COLLABORATIVE MAP MADE BY:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一个由:制作的合作地图:",
+      "TW": "這是一個由:製作的合作地圖:",
+      "US": "THIS IS A COLLABORATIVE MAP MADE BY:",
+      "JP": "これは、以下によって作成されたコラボレーションマップです。",
+      "KR": "이것은 다음에 의해 만들어진 협력적인 지도입니다 :"
+    }
   },
   " LUFFAREN": {
     "Translation": " LUFFAREN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奢侈品",
+      "TW": "奢侈品",
+      "US": "LUFFAREN",
+      "JP": "贅沢",
+      "KR": "럭셔리"
+    }
   },
   " HICHATU": {
     "Translation": " HICHATU",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "希哈图",
+      "TW": "希哈圖",
+      "US": "HICHATU",
+      "JP": "ヒカト",
+      "KR": "히치아토"
+    }
   },
   " TURTLE REACTIONS": {
     "Translation": " TURTLE REACTIONS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "塔尔的反应",
+      "TW": "塔爾的反應",
+      "US": "TURTLE REACTIONS",
+      "JP": "タンクの反応",
+      "KR": "터틀 반응"
+    }
   },
   " QAZLLL456": {
     "Translation": " QAZLLL456",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第456章",
+      "TW": "第456章",
+      "US": "QAZLLL456",
+      "JP": "クジラ456",
+      "KR": "카이브리드456"
+    }
   },
   " THE ORDIAXER": {
     "Translation": " THE ORDIAXER",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "命令者",
+      "TW": "命令者",
+      "US": "THE ORDIAXER",
+      "JP": "オーダー",
+      "KR": "명령자"
+    }
   },
   "THANK YOU FOR PLAYING": {
     "Translation": "THANK YOU FOR PLAYING",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢你玩",
+      "TW": "謝謝你玩",
+      "US": "THANK YOU FOR PLAYING",
+      "JP": "おかげさまで遊び",
+      "KR": "게임을 해주셔서 감사합니다"
+    }
   }
 }

@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by R1cko27": {
     "Translation": "Map by R1cko27",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：R1cko27",
+      "TW": "地圖作者：R1cko27",
+      "US": "Map by R1cko27",
+      "JP": "マップ制作：R1cko27",
+      "KR": "맵 제작: R1cko27"
+    }
   },
   "Zombie tp at 15 seconds": {
     "Translation": "Zombie tp at 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie tp at 15 seconds",
+      "JP": "ゾンビは15秒で",
+      "KR": ""
+    }
   },
   "Hold 45 seconds": {
     "Translation": "Hold 45 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 45 秒！",
+      "TW": "守住 45 秒！",
+      "US": "Hold 45 seconds",
+      "JP": "45秒間持ちこたえろ！",
+      "KR": "45초 동안 버텨!"
+    }
   },
   "Zombie tp at 30 seconds": {
     "Translation": "Zombie tp at 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie tp at 30 seconds",
+      "JP": "ゾンビは30秒で",
+      "KR": "30초 만에 좀비 tp"
+    }
   },
   "Defend 30 seconds": {
     "Translation": "Defend 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Defend 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "Hold 30 seconds": {
     "Translation": "Hold 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "All zm tp at 30 seconds": {
     "Translation": "All zm tp at 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "全 全 全 全 全 全 全 30 秒",
+      "TW": "全 全 全 全 全 全 全 30 秒",
+      "US": "All zm tp at 30 seconds",
+      "JP": "すべてのMTPは30秒で",
+      "KR": "30초 만에 모든 MTP"
+    }
   },
   "Defend the doors": {
     "Translation": "Defend the doors",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守门",
+      "TW": "防守門",
+      "US": "Defend the doors",
+      "JP": "ドアを守る",
+      "KR": "문을 방어하라"
+    }
   },
   "Go down": {
     "Translation": "Go down",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走下",
+      "TW": "走下",
+      "US": "Go down",
+      "JP": "ダウン",
+      "KR": "아래로 가라"
+    }
   },
   "Defend 35 seconds": {
     "Translation": "Defend 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 35 秒！",
+      "TW": "守住 35 秒！",
+      "US": "Defend 35 seconds",
+      "JP": "35秒間持ちこたえろ！",
+      "KR": "35초 동안 버텨!"
+    }
   },
   "Defend bridge 35 seconds": {
     "Translation": "Defend bridge 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守桥 35 秒",
+      "TW": "防守橋 35 秒",
+      "US": "Defend bridge 35 seconds",
+      "JP": "橋を守る35秒",
+      "KR": "다리 방어 35초"
+    }
   },
   "Zombie tp at 20 seconds": {
     "Translation": "Zombie tp at 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie tp at 20 seconds",
+      "JP": "20秒でゾンビを",
+      "KR": "20초 만에 좀비 tp"
+    }
   },
   "Shoot The Boss!!!": {
     "Translation": "Shoot The Boss!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "攻击 Boss！",
+      "TW": "攻擊 Boss！",
+      "US": "Shoot The Boss!!!",
+      "JP": "ボスを撃て！",
+      "KR": "보스를 쏴!"
+    }
   },
   "Mini Robot Attack!": {
     "Translation": "Mini Robot Attack!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "微型机器人攻击!",
+      "TW": "微型機器人攻擊!",
+      "US": "Mini Robot Attack!",
+      "JP": "ミニロボット攻撃!",
+      "KR": "미니 로봇 공격!"
+    }
   },
   "Push!": {
     "Translation": "Push!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按摩!",
+      "TW": "按摩!",
+      "US": "Push!",
+      "JP": "ポッシュ!",
+      "KR": "펄스 해!"
+    }
   },
   "Boss Attack!": {
     "Translation": "Boss Attack!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss Attack!",
+      "JP": "ボス攻撃!",
+      "KR": "보스 공격!"
+    }
   },
   "Zombie Attack!": {
     "Translation": "Zombie Attack!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸攻击!",
+      "TW": "殭屍攻擊!",
+      "US": "Zombie Attack!",
+      "JP": "ゾンビ攻撃!",
+      "KR": "좀비 공격!"
+    }
   },
   "Lasers in 5 seconds": {
     "Translation": "Lasers in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内激光",
+      "TW": "5秒內鐳射",
+      "US": "Lasers in 5 seconds",
+      "JP": "5秒でレーザー",
+      "KR": "5초 만에 레이저"
+    }
   },
   "Hold 20 seconds": {
     "Translation": "Hold 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Hold 20 seconds",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   }
 }

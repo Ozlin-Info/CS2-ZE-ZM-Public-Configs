@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "暂时禁用RTV关与真结局": {
     "Translation": "暂时禁用RTV关与真结局",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "暂时禁用 RTV 关卡与真结局。",
+      "TW": "暫時禁用 RTV 關卡與真結局。",
+      "US": "The RTV stage and true ending are temporarily disabled.",
+      "JP": "RTV ステージと真エンディングは一時的に無効です。",
+      "KR": "RTV 스테이지와 진엔딩은 일시적으로 비활성화되었습니다."
+    }
   },
   "STAGE:Prologue": {
     "Translation": "STAGE:Prologue",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: 预言",
+      "TW": "標籤: 預言",
+      "US": "STAGE:Prologue",
+      "JP": "ステージ:プロロゴ",
+      "KR": "원제 : Prologue"
+    }
   },
   "30sec": {
     "Translation": "30sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒",
+      "TW": "30秒",
+      "US": "30s",
+      "JP": "30秒",
+      "KR": "30초"
+    }
   },
   "45sec": {
     "Translation": "45sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "45秒",
+      "TW": "45秒",
+      "US": "45s",
+      "JP": "45秒",
+      "KR": "45초"
+    }
   }
 }

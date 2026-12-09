@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "~# Escape doors open #~": {
     "Translation": "~# Escape doors open #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "# 逃避门开放 #",
+      "TW": "# 逃避門開放 #",
+      "US": "~# Escape doors open #~",
+      "JP": "",
+      "KR": "# 탈출 문 열려 #"
+    }
   },
   "~# Prop Removers Activated #~": {
     "Translation": "~# Prop Removers Activated #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Prop Removers Activated",
+      "TW": "此分類上一篇: Prop Removers Activated",
+      "US": "~# Prop Removers Activated #~",
+      "JP": "♪# Prop Removers アクティベート",
+      "KR": "~# Prop Removers 활성화 #~"
+    }
   },
   "~# Hold this position #~": {
     "Translation": "~# Hold this position #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 保持这个位置",
+      "TW": "此分類上一篇: 保持這個位置",
+      "US": "~# Hold this position #~",
+      "JP": "「このポジションを守りなさい」",
+      "KR": "*이 위치를 유지하십시오 *"
+    }
   },
   "~# 5 SECONDS! #~": {
     "Translation": "~# 5 SECONDS! #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "~# 5 SECONDS! #~",
+      "JP": "",
+      "KR": ""
+    }
   },
   "~# GO! #~": {
     "Translation": "~# GO! #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“去吧!”",
+      "TW": "“去吧!”",
+      "US": "~# GO! #~",
+      "JP": "「行って!」",
+      "KR": "# 가서 가서 가서 가서"
+    }
   },
   "~# Nuke Has Been Launched #~": {
     "Translation": "~# Nuke Has Been Launched #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Nuke Has Been Launched",
+      "TW": "此分類上一篇: Nuke Has Been Launched",
+      "US": "~# Nuke Has Been Launched #~",
+      "JP": "",
+      "KR": ""
+    }
   },
   "~# 15 Seconds To Impact #~": {
     "Translation": "~# 15 Seconds To Impact #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#15秒以影响 #",
+      "TW": "#15秒以影響 #",
+      "US": "~# 15 Seconds To Impact #~",
+      "JP": "～#15秒 影響する～",
+      "KR": "~# 15 초 영향을 미치는 #~"
+    }
   },
   "~# 5 Seconds To Impact #~": {
     "Translation": "~# 5 Seconds To Impact #~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "#5秒以影响",
+      "TW": "#5秒以影響",
+      "US": "~# 5 Seconds To Impact #~",
+      "JP": "#5 影響するための秒",
+      "KR": "~# 5 초 영향을 미치는 #~"
+    }
   }
 }

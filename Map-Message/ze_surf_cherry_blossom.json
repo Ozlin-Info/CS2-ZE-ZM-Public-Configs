@@ -1,249 +1,626 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze surf cherry blossom": {
     "Translation": "ze surf cherry blossom",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "雪花雪花雪花",
+      "TW": "雪花雪花雪花",
+      "US": "ze surf cherry blossom",
+      "JP": "シェリー・ブラッソム(Cherry Blossom)",
+      "KR": "케이리 블로소마 케이리 블로소마"
+    }
   },
   "Map by Chartapilus": {
     "Translation": "Map by Chartapilus",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Chartapilus",
+      "TW": "地圖作者：Chartapilus",
+      "US": "Map by Chartapilus",
+      "JP": "マップ制作：Chartapilus",
+      "KR": "맵 제작: Chartapilus"
+    }
   },
   "Port by 三百度幸运12121": {
     "Translation": "Port by 三百度幸运12121",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移植者：三百度幸运12121",
+      "TW": "移植者：三百度幸運12121",
+      "US": "Port by 三百度幸运12121",
+      "JP": "移植：三百度幸运12121",
+      "KR": "포팅: 三百度幸运12121"
+    }
   },
   "~ Start in 15sec ~": {
     "Translation": "~ Start in 15sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开始于15秒",
+      "TW": "開始於15秒",
+      "US": "~ Start in 15sec ~",
+      "JP": "～15秒で始まる～",
+      "KR": "~ 15sec에서 시작 ~"
+    }
   },
   "~ Zombies come in 20sec ~": {
     "Translation": "~ Zombies come in 20sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "《僵尸在20秒内来了》",
+      "TW": "《殭屍在20秒內來了》",
+      "US": "~ Zombies come in 20sec ~",
+      "JP": "ゾンビは20秒で来る",
+      "KR": "좀비가 20초 안에 올 것~"
+    }
   },
   "~ Resist ~": {
     "Translation": "~ Resist ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“抵抗”",
+      "TW": "“抵抗”",
+      "US": "~ Resist ~",
+      "JP": "■ 抵抗♪",
+      "KR": "~ 저항 ~"
+    }
   },
   "~ AFK tele enable in 15sec ~": {
     "Translation": "~ AFK tele enable in 15sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可在15秒内启用 AFK 电信",
+      "TW": "可在15秒內啟用 AFK 電信",
+      "US": "~ AFK tele enable in 15sec ~",
+      "JP": "～ AFK テレビ 15sec で有効～",
+      "KR": "~ AFK 텔레비전 15sec에서 가능 ~"
+    }
   },
   "~ Glass break in 5sec ~": {
     "Translation": "~ Glass break in 5sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玻璃碎片在5秒",
+      "TW": "玻璃碎片在5秒",
+      "US": "~ Glass break in 5sec ~",
+      "JP": "ガラス・ブレイク 5秒",
+      "KR": "~ 5sec에서 유리 붕괴 ~"
+    }
   },
   "~ Emergency TP enabled ~": {
     "Translation": "~ Emergency TP enabled ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "紧急情况 TP 启用",
+      "TW": "緊急情況 TP 啟用",
+      "US": "~ Emergency TP enabled ~",
+      "JP": "緊急事態のTPが有効",
+      "KR": "~ 응급 TP 허용 ~"
+    }
   },
   "~ Resist 40sec ~": {
     "Translation": "~ Resist 40sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗40秒",
+      "TW": "抵抗40秒",
+      "US": "~ Resist 40sec ~",
+      "JP": "レジスタンス 40sec",
+      "KR": "~ 저항 40sec ~"
+    }
   },
   "~ Firework has been picked up ~": {
     "Translation": "~ Firework has been picked up ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "◎ 消防工作已被收集",
+      "TW": "◎ 消防工作已被收集",
+      "US": "~ Firework has been picked up ~",
+      "JP": "「消防士が取り上げられた」",
+      "KR": "* 화재가 꺼져 나왔습니다~"
+    }
   },
   "~ 5sec ~": {
     "Translation": "~ 5sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒～",
+      "TW": "5秒～",
+      "US": "~ 5sec ~",
+      "JP": "～5秒～",
+      "KR": "~ 5초 ~"
+    }
   },
   "~ Zombies come in 15sec ~": {
     "Translation": "~ Zombies come in 15sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在15秒内到来",
+      "TW": "殭屍在15秒內到來",
+      "US": "~ Zombies come in 15sec ~",
+      "JP": "ゾンビは15秒で来る",
+      "KR": ""
+    }
   },
   "~ Glass blocking the way ~": {
     "Translation": "~ Glass blocking the way ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玻璃阻止路",
+      "TW": "玻璃阻止路",
+      "US": "~ Glass blocking the way ~",
+      "JP": "ガラスが道をブロックする",
+      "KR": "~ 유리 도로를 차단 ~"
+    }
   },
   "~ Wait a sec ~": {
     "Translation": "~ Wait a sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“等一秒钟”",
+      "TW": "“等一秒鐘”",
+      "US": "~ Wait a sec ~",
+      "JP": "",
+      "KR": "~ 한 세크를 기다리세요~"
+    }
   },
   "~ Afk tele enable in 10sec ~": {
     "Translation": "~ Afk tele enable in 10sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "~ Afk tele 可在 10sec ~",
+      "TW": "~ Afk tele 可在 10sec ~",
+      "US": "~ Afk tele enable in 10sec ~",
+      "JP": "～ Afk tele 10sec で有効",
+      "KR": "~ AFK 텔레 10sec에서 사용할 수 있습니다 ~"
+    }
   },
   "~ Glass is now moving!! ~": {
     "Translation": "~ Glass is now moving!! ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玻璃现在正在移动!!!",
+      "TW": "玻璃現在正在移動!!!",
+      "US": "~ Glass is now moving!! ~",
+      "JP": "ガラスが動き出している!!",
+      "KR": "* 유리가 지금 움직이고 있습니다!!"
+    }
   },
   "~ Watch your step!! ~": {
     "Translation": "~ Watch your step!! ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“看你的步骤!”",
+      "TW": "“看你的步驟!”",
+      "US": "~ Watch your step!! ~",
+      "JP": "「あなたのステップを見てください!」",
+      "KR": "“당신의 발걸음을 지켜보세요!”"
+    }
   },
   "~ Zombie barrier enable ~": {
     "Translation": "~ Zombie barrier enable ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "~ Zombie barrier enable ~",
+      "JP": "",
+      "KR": "~ 좀비 장벽을 가능하게 ~"
+    }
   },
   "~ 15sec until tele ~": {
     "Translation": "~ 15sec until tele ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒到电视",
+      "TW": "15秒到電視",
+      "US": "~ 15sec until tele ~",
+      "JP": "～15秒～テレビ～",
+      "KR": "~ 15초 텔레까지 ~"
+    }
   },
   "~ Zombie barrier disabled ~": {
     "Translation": "~ Zombie barrier disabled ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "《僵尸障碍》",
+      "TW": "《殭屍障礙》",
+      "US": "~ Zombie barrier disabled ~",
+      "JP": "ゾンビ障壁障害",
+      "KR": "~ 좀비 장벽 장애물 ~"
+    }
   },
   "~ Push has been picked up ~": {
     "Translation": "~ Push has been picked up ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“Push 已被提取”",
+      "TW": "“Push 已被提取”",
+      "US": "~ Push has been picked up ~",
+      "JP": "「PUSH」が取り上げられました。",
+      "KR": "~ Push는 끌려 갔다 ~"
+    }
   },
   "~ Only 2 uses ~": {
     "Translation": "~ Only 2 uses ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只使用2个",
+      "TW": "只使用2個",
+      "US": "~ Only 2 uses ~",
+      "JP": "～2 利用のみ～",
+      "KR": "~ 단지 2 사용 ~"
+    }
   },
   "!!!": {
     "Translation": "!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "!!!",
+      "TW": "!!!",
+      "US": "!!!",
+      "JP": "!!!",
+      "KR": "!!!"
+    }
   },
   "where is this?": {
     "Translation": "where is this?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个在哪里?",
+      "TW": "這個在哪裡?",
+      "US": "where is this?",
+      "JP": "これがどこにあるのか。",
+      "KR": "이게 어디에요?"
+    }
   },
   "~ Survive 50sec ~": {
     "Translation": "~ Survive 50sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存50秒",
+      "TW": "生存50秒",
+      "US": "~ Survive 50sec ~",
+      "JP": "生き残る 50秒",
+      "KR": "~ 생존 50sec ~"
+    }
   },
   "~ Survive 30sec ~": {
     "Translation": "~ Survive 30sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存30秒",
+      "TW": "生存30秒",
+      "US": "~ Survive 30sec ~",
+      "JP": "・30秒生き残る",
+      "KR": "~ 생존 30sec ~"
+    }
   },
   "~ Survive 10sec ~": {
     "Translation": "~ Survive 10sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存10秒",
+      "TW": "生存10秒",
+      "US": "~ Survive 10sec ~",
+      "JP": "生き残る 10秒",
+      "KR": "~ 살아남기 10sec ~"
+    }
   },
   "WHAT IS THAT": {
     "Translation": "WHAT IS THAT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是什么",
+      "TW": "這是什麼",
+      "US": "WHAT IS THAT",
+      "JP": "何がこれ",
+      "KR": "이게 뭐냐"
+    }
   },
   "OH SHIT!!": {
     "Translation": "OH SHIT!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哈哈哈哈哈!!",
+      "TW": "哈哈哈哈哈!!",
+      "US": "OH SHIT!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "~ Zombies come in 30 ~": {
     "Translation": "~ Zombies come in 30 ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "~ Zombies come in 30 ~",
+      "JP": "ゾンビは30で来る",
+      "KR": "좀비가 30대에 올 것~"
+    }
   },
   "~ Emergency TP enable ~": {
     "Translation": "~ Emergency TP enable ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "紧急情况 TP 允许",
+      "TW": "緊急情況 TP 允許",
+      "US": "~ Emergency TP enable ~",
+      "JP": "緊急事態のTPが可能",
+      "KR": "~ 응급 TP 가능 ~"
+    }
   },
   "~ AFK tele enable in 25sec ~": {
     "Translation": "~ AFK tele enable in 25sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 电信可在 25 秒内启用",
+      "TW": "AFK 電信可在 25 秒內啟用",
+      "US": "~ AFK tele enable in 25sec ~",
+      "JP": "●25秒で有効な AFK テレ",
+      "KR": "~ AFK 텔레는 25sec에서 사용할 수 있습니다 ~"
+    }
   },
   "~ AFK tele enable in 5sec ~": {
     "Translation": "~ AFK tele enable in 5sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 电信可在 5 秒内启用",
+      "TW": "AFK 電信可在 5 秒內啟用",
+      "US": "~ AFK tele enable in 5sec ~",
+      "JP": "～ AFK テレが 5sec で有効",
+      "KR": "~ AFK 텔레 5sec에서 가능 ~"
+    }
   },
   "~ Portal open in 15sec ~": {
     "Translation": "~ Portal open in 15sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门户在15秒内开放",
+      "TW": "門戶在15秒內開放",
+      "US": "~ Portal open in 15sec ~",
+      "JP": "ポータルは15秒でオープン",
+      "KR": "~ 포털 열기 15sec ~"
+    }
   },
   "~ Portal are now open ~": {
     "Translation": "~ Portal are now open ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“门户现在开放了”",
+      "TW": "“門戶現在開放了”",
+      "US": "~ Portal are now open ~",
+      "JP": "■ポータルがオープン♪",
+      "KR": "* 포털은 이제 열려 있습니다~"
+    }
   },
   "~ Middle top portal open in 35sec ~": {
     "Translation": "~ Middle top portal open in 35sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "~ 中间顶端门户在35秒内开放 ~",
+      "TW": "~ 中間頂端門戶在35秒內開放 ~",
+      "US": "~ Middle top portal open in 35sec ~",
+      "JP": "トップポータルは35秒でオープン",
+      "KR": "~ 중간 상단 포털은 35sec에서 열립니다 ~"
+    }
   },
   "~ Upper portal open in 35sec ~": {
     "Translation": "~ Upper portal open in 35sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "~ Upper portal open in 35sec ~",
+      "JP": "トップポータル 35秒でオープン",
+      "KR": "~ 위 포털은 35sec에서 열립니다 ~"
+    }
   },
   "~ Last tele enable in 25sec ~": {
     "Translation": "~ Last tele enable in 25sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的电视在25秒内启用",
+      "TW": "最後的電視在25秒內啟用",
+      "US": "~ Last tele enable in 25sec ~",
+      "JP": "●25秒で最後のテレビが可能",
+      "KR": "~ 최신 TV는 25sec에서 사용할 수 있습니다 ~"
+    }
   },
   "~ Last tele enable ~": {
     "Translation": "~ Last tele enable ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的电视允许",
+      "TW": "最後的電視允許",
+      "US": "~ Last tele enable ~",
+      "JP": "最後のテレビが可能",
+      "KR": "~ 마지막 TV 가능 ~"
+    }
   },
   "~ Last AFK tele enable in 5sec ~": {
     "Translation": "~ Last AFK tele enable in 5sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "~ 最后 AFK 电信可在 5sec 内启用 ~",
+      "TW": "~ 最後 AFK 電信可在 5sec 內啟用 ~",
+      "US": "~ Last AFK tele enable in 5sec ~",
+      "JP": "最後の AFK テレは 5sec で有効",
+      "KR": "~ 최신 AFK 텔레 5sec에서 활성화 ~"
+    }
   },
   "~ Portal will open in 15sec ~": {
     "Translation": "~ Portal will open in 15sec ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门户将在15秒内开放",
+      "TW": "門戶將在15秒內開放",
+      "US": "~ Portal will open in 15sec ~",
+      "JP": "ポータルは15秒で開きます。",
+      "KR": "~ 포털은 15sec 내에 열립니다 ~"
+    }
   },
   "~ Portal are open now ~": {
     "Translation": "~ Portal are open now ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“门户现在开放了”",
+      "TW": "“門戶現在開放了”",
+      "US": "~ Portal are open now ~",
+      "JP": "■ポータルがオープン♪",
+      "KR": "* 포털은 지금 열려 있습니다~"
+    }
   },
   "~ 50sec until ending ~": {
     "Translation": "~ 50sec until ending ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒到结束",
+      "TW": "50秒到結束",
+      "US": "~ 50sec until ending ~",
+      "JP": "～50秒～終わりまで～",
+      "KR": "~ 끝까지 50초 ~"
+    }
   },
   "~ 30sec until ending ~": {
     "Translation": "~ 30sec until ending ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒到结束",
+      "TW": "30秒到結束",
+      "US": "~ 30sec until ending ~",
+      "JP": "",
+      "KR": "~ 끝까지 30초 ~"
+    }
   },
   "~ 20sec until ending ~": {
     "Translation": "~ 20sec until ending ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒到结束",
+      "TW": "20秒到結束",
+      "US": "~ 20sec until ending ~",
+      "JP": "～20秒～終わりまで～",
+      "KR": "~ 끝까지 20초 ~"
+    }
   },
   "~ 10sec until ending ~": {
     "Translation": "~ 10sec until ending ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒到结束",
+      "TW": "10秒到結束",
+      "US": "~ 10sec until ending ~",
+      "JP": "",
+      "KR": "~ 끝까지 10초 ~"
+    }
   },
   "~ WIN ~": {
     "Translation": "~ WIN ~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“赢”",
+      "TW": "“贏”",
+      "US": "~ WIN ~",
+      "JP": "",
+      "KR": "~ 승리 ~"
+    }
   }
 }

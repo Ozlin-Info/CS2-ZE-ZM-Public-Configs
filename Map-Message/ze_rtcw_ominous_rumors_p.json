@@ -1,84 +1,197 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "# RETURN TO CASTLE WOLFENSTEIN #": {
     "Translation": "# RETURN TO CASTLE WOLFENSTEIN #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回到沃尔芬斯坦城堡",
+      "TW": "回到沃爾芬斯坦城堡",
+      "US": "# RETURN TO CASTLE WOLFENSTEIN #",
+      "JP": "ウォルフェンシュタイン城に戻る",
+      "KR": "폴펜슈타인 성으로 돌아오다"
+    }
   },
   "# MAP BY JB_GAMBLE #": {
     "Translation": "# MAP BY JB_GAMBLE #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：JB_GAMBLE",
+      "TW": "地圖作者：JB_GAMBLE",
+      "US": "Map by JB_GAMBLE",
+      "JP": "マップ制作：JB_GAMBLE",
+      "KR": "맵 제작: JB_GAMBLE"
+    }
   },
   "# MISSION 1  OMINOUS RUMORS #": {
     "Translation": "# MISSION 1  OMINOUS RUMORS #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉MISSION 1 OMINOUS RUMORS",
+      "TW": "首頁 〉外文書 〉文學 〉MISSION 1 OMINOUS RUMORS",
+      "US": "# MISSION 1  OMINOUS RUMORS #",
+      "JP": "ミッション1 オミノス・ルモーズ",
+      "KR": "미션 1 오미노스 루모르스"
+    }
   },
   "# PART 1  ESCAPE! #": {
     "Translation": "# PART 1  ESCAPE! #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 逃跑了!",
+      "TW": "第1章 逃跑了!",
+      "US": "# PART 1  ESCAPE! #",
+      "JP": "第1話「逃げる!」",
+      "KR": "# Part 1 탈출! #"
+    }
   },
   "!!! HOLD THIS POSITION !!!": {
     "Translation": "!!! HOLD THIS POSITION !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置!!!",
+      "TW": "保持這個位置!!!",
+      "US": "!!! HOLD THIS POSITION !!!",
+      "JP": "こっちのポジションを守ってください!!!",
+      "KR": "이 위치를 유지하십시오!!"
+    }
   },
   "!!! GATE OPEN !!!": {
     "Translation": "!!! GATE OPEN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的!!!",
+      "TW": "門是開放的!!!",
+      "US": "!!! GATE OPEN !!!",
+      "JP": "オープンドア!!!",
+      "KR": "문이 열려있어!!"
+    }
   },
   "!!! FALL BACK !!!": {
     "Translation": "!!! FALL BACK !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "!!! FALL BACK !!!",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   "!!! DOOR OPEN !!!": {
     "Translation": "!!! DOOR OPEN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开了！",
+      "TW": "門開了！",
+      "US": "!!! DOOR OPEN !!!",
+      "JP": "扉が開いた！",
+      "KR": "문이 열렸습니다!"
+    }
   },
   "!!! HOLD HERE !!!": {
     "Translation": "!!! HOLD HERE !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请留在这里!!!",
+      "TW": "請留在這裡!!!",
+      "US": "!!! HOLD HERE !!!",
+      "JP": "こっちにこっちに!!!",
+      "KR": "여기에 머무르세요!!"
+    }
   },
   "# SANDBAG WALL #": {
     "Translation": "# SANDBAG WALL #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "圣诞山谷 #",
+      "TW": "聖誕山谷 #",
+      "US": "# SANDBAG WALL #",
+      "JP": "サンドバッグウォール(Sandbag Wall)",
+      "KR": "샌드바그 밸"
+    }
   },
   "!!! FINAL DOOR CLOSING IN !!!": {
     "Translation": "!!! FINAL DOOR CLOSING IN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后的门关闭!!!",
+      "TW": "最後的門關閉!!!",
+      "US": "!!! FINAL DOOR CLOSING IN !!!",
+      "JP": "最後のドアが閉じる!!!",
+      "KR": "마지막 문이 닫혀있다!!"
+    }
   },
   "!!! 40 SECONDS !!!": {
     "Translation": "!!! 40 SECONDS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "!!! 40 SECONDS !!!",
+      "JP": "「40秒!!!」",
+      "KR": "40초가 되었어요!!"
+    }
   },
   "!!! 30 SECONDS !!!": {
     "Translation": "!!! 30 SECONDS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "!!! 30 SECONDS !!!",
+      "JP": "「30秒!!!」",
+      "KR": "30초가 되었어요!!"
+    }
   },
   "# MISSION 1 - OMINOUS RUMORS #": {
     "Translation": "# MISSION 1 - OMINOUS RUMORS #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "首页 〉外文书 〉文学 〉MISSION 1 - OMINOUS RUMORS",
+      "TW": "首頁 〉外文書 〉文學 〉MISSION 1 - OMINOUS RUMORS",
+      "US": "# MISSION 1 - OMINOUS RUMORS #",
+      "JP": "ミッション1 - オミノス・ルモーズ",
+      "KR": "# 미션 1 - 오미노스 루머스 #"
+    }
   },
   "# PART 1 - ESCAPE! #": {
     "Translation": "# PART 1 - ESCAPE! #",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1集:逃跑!",
+      "TW": "第1集:逃跑!",
+      "US": "# PART 1 - ESCAPE! #",
+      "JP": "第1話「逃げる!」",
+      "KR": "# Part 1 - 탈출! #"
+    }
   }
 }

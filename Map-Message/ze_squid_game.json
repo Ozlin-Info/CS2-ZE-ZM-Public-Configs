@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY =LIROY= ": {
     "Translation": " MAP BY =LIROY= ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：=LIROY",
+      "TW": "地圖作者：=LIROY",
+      "US": "Map by =LIROY",
+      "JP": "マップ制作：=LIROY",
+      "KR": "맵 제작: =LIROY"
+    }
   },
   "DOOR OPENING IN 40 SEC": {
     "Translation": "DOOR OPENING IN 40 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 40 秒后打开！",
+      "TW": "門將在 40 秒後開啟！",
+      "US": "Door opens in 40 seconds!",
+      "JP": "40秒後に扉が開く！",
+      "KR": "40초 후 문이 열립니다!"
+    }
   },
   "ZOMBIES ARE GONE ! GO TO THE DOOR !": {
     "Translation": "ZOMBIES ARE GONE ! GO TO THE DOOR !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES ARE GONE ! GO TO THE DOOR !",
+      "JP": "",
+      "KR": ""
+    }
   },
   "DOOR OPENING IN 30 SEC": {
     "Translation": "DOOR OPENING IN 30 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "DEFEND ZOMBIES FOR 40 SEC": {
     "Translation": "DEFEND ZOMBIES FOR 40 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守僵尸40秒",
+      "TW": "防守殭屍40秒",
+      "US": "DEFEND ZOMBIES FOR 40 SEC",
+      "JP": "ゾンビを守る40セクシー",
+      "KR": ""
+    }
   },
   "DOOR OPENING IN 60 SEC": {
     "Translation": "DOOR OPENING IN 60 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 60 秒后打开！",
+      "TW": "門將在 60 秒後開啟！",
+      "US": "Door opens in 60 seconds!",
+      "JP": "60秒後に扉が開く！",
+      "KR": "60초 후 문이 열립니다!"
+    }
   },
   "SURVIVE 70 SEC": {
     "Translation": "SURVIVE 70 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "生存 70 SEC",
+      "TW": "生存 70 SEC",
+      "US": "SURVIVE 70 SEC",
+      "JP": "70セクシー",
+      "KR": "70 세크"
+    }
   },
   "DOOR OPENING IN 20 SEC": {
     "Translation": "DOOR OPENING IN 20 SEC",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   }
 }

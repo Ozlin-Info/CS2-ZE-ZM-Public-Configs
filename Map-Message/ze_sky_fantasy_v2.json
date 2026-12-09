@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " STAGE I  EASY MODE ": {
     "Translation": " STAGE I  EASY MODE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快捷时尚的步骤",
+      "TW": "快捷時尚的步驟",
+      "US": "STAGE I  EASY MODE",
+      "JP": "シンプルなモダン",
+      "KR": "쉬운 패션 쉬운 패션"
+    }
   },
   " 15 ": {
     "Translation": " 15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   " ze_sky_fantasy_v2 ": {
     "Translation": " ze_sky_fantasy_v2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_sky_fantasy_v2",
+      "TW": "ze_sky_fantasy_v2",
+      "US": "ze_sky_fantasy_v2",
+      "JP": "ze_sky_fantasy_v2",
+      "KR": "ze_sky_fantasy_v2"
+    }
   },
   " Map by Misaka ": {
     "Translation": " Map by Misaka ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Misaka",
+      "TW": "地圖作者：Misaka",
+      "US": "Map by Misaka",
+      "JP": "マップ制作：Misaka",
+      "KR": "맵 제작: Misaka"
+    }
   },
   " Rework by K.KID ": {
     "Translation": " Rework by K.KID ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 K.KID 重新编辑",
+      "TW": "由 K.KID 重新編輯",
+      "US": "Rework by K.KID",
+      "JP": "K.KID による再編",
+      "KR": "K.KID에 의해 재구성"
+    }
   },
   " 20 ": {
     "Translation": " 20 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   "-- STAGE I - EASY MODE --": {
     "Translation": "-- STAGE I - EASY MODE --",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第一阶段 - 轻松时尚 -",
+      "TW": "第一階段 - 輕鬆時尚 -",
+      "US": "-- STAGE I - EASY MODE --",
+      "JP": "",
+      "KR": "- 단계 I - 쉬운 모드 -"
+    }
   }
 }

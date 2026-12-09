@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "!!! MAP BY JB_GAMBLE !!!": {
     "Translation": "!!! MAP BY JB_GAMBLE !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：JB_GAMBLE",
+      "TW": "地圖作者：JB_GAMBLE",
+      "US": "Map by JB_GAMBLE",
+      "JP": "マップ制作：JB_GAMBLE",
+      "KR": "맵 제작: JB_GAMBLE"
+    }
   },
   "!!! HOLD HERE !!!": {
     "Translation": "!!! HOLD HERE !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请留在这里!!!",
+      "TW": "請留在這裡!!!",
+      "US": "!!! HOLD HERE !!!",
+      "JP": "こっちにこっちに!!!",
+      "KR": "여기에 머무르세요!!"
+    }
   },
   "!!! 5 SECONDS !!!": {
     "Translation": "!!! 5 SECONDS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "!!! 5 SECONDS !!!",
+      "JP": "5秒!!!",
+      "KR": ""
+    }
   },
   "!!! FALL BACK! GO! GO! !!!": {
     "Translation": "!!! FALL BACK! GO! GO! !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回来吧!回来吧!回来吧!!!",
+      "TW": "回來吧!回來吧!回來吧!!!",
+      "US": "!!! FALL BACK! GO! GO! !!!",
+      "JP": "帰って来る!帰って来る!!!",
+      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+    }
   }
 }

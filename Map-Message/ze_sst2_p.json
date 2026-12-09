@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map Created By: Bill Smauz": {
     "Translation": "Map Created By: Bill Smauz",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Bill Smauz",
+      "TW": "地圖作者：Bill Smauz",
+      "US": "Map by Bill Smauz",
+      "JP": "マップ制作：Bill Smauz",
+      "KR": "맵 제작: Bill Smauz"
+    }
   },
   "Thanks: Kaemon and Struki and Jazzman": {
     "Translation": "Thanks: Kaemon and Struki and Jazzman",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢:卡门和斯特鲁基和爵士人",
+      "TW": "謝謝:卡門和斯特魯基和爵士人",
+      "US": "Thanks: Kaemon and Struki and Jazzman",
+      "JP": "ありがとう:カエモンとストルキとジャズマン",
+      "KR": "감사: 카몬과 스트루키와 재즈맨"
+    }
   },
   "Thanks To: The SteamGamers Community": {
     "Translation": "Thanks To: The SteamGamers Community",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢: SteamGamers 社区",
+      "TW": "感謝: SteamGamers 社群",
+      "US": "Thanks To: The SteamGamers Community",
+      "JP": "ありがとう: SteamGamers コミュニティ",
+      "KR": "감사합니다: SteamGamers 커뮤니티"
+    }
   },
   "Lift Returning Across Canyon": {
     "Translation": "Lift Returning Across Canyon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Lift Returning Across Canyon",
+      "JP": "エレベーター・リターン クロス・カニオン",
+      "KR": "엘리베이터는 칸이온을 통해 돌아온다."
+    }
   },
   "Lift Departing in 5 Seconds": {
     "Translation": "Lift Departing in 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内升降",
+      "TW": "5秒內升降",
+      "US": "Lift Departing in 5 Seconds",
+      "JP": "エレベーターが5秒で離れる",
+      "KR": "엘리베이터가 5초 만에 출발합니다."
+    }
   },
   "Second Cave Wall Will Collapse in 20 Seconds": {
     "Translation": "Second Cave Wall Will Collapse in 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二洞穴墙将在20秒内崩溃",
+      "TW": "第二洞穴牆將在20秒內崩潰",
+      "US": "Second Cave Wall Will Collapse in 20 Seconds",
+      "JP": "",
+      "KR": "두 번째 동굴 벽은 20 초 안에 붕괴 될 것입니다."
+    }
   },
   "Defend This Location": {
     "Translation": "Defend This Location",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保护这个位置",
+      "TW": "保護這個位置",
+      "US": "Defend This Location",
+      "JP": "この場所を守る",
+      "KR": "이 위치를 지키십시오."
+    }
   },
   "APC Starting in 5 Seconds": {
     "Translation": "APC Starting in 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "APC在5秒内启动",
+      "TW": "APC在5秒內啟動",
+      "US": "APC Starting in 5 Seconds",
+      "JP": "APCは5秒で始まる。",
+      "KR": "APC 5초 만에 시작"
+    }
   },
   "Stay Within the APC's Interior": {
     "Translation": "Stay Within the APC's Interior",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在APC的内部",
+      "TW": "留在APC的內部",
+      "US": "Stay Within the APC's Interior",
+      "JP": "APCの内部に留まる",
+      "KR": "APC의 내부에 머무르십시오."
+    }
   },
   "12 Seconds to Enter the Outpost": {
     "Translation": "12 Seconds to Enter the Outpost",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "12秒进入外部",
+      "TW": "12秒進入外部",
+      "US": "12 Seconds to Enter the Outpost",
+      "JP": "12秒間入り出し",
+      "KR": "12초가 밖으로 들어가기"
+    }
   }
 }

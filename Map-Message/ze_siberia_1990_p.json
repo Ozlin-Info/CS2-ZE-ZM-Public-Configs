@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Warping all players to Siberia in 15 seconds.": {
     "Translation": "Warping all players to Siberia in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在15秒内将所有球员转向西伯利亚。",
+      "TW": "在15秒內將所有球員轉向西伯利亞。",
+      "US": "Warping all players to Siberia in 15 seconds.",
+      "JP": "15秒でシベリアにすべての選手を打ち上げる。",
+      "KR": "15초 만에 시베리아에 있는 모든 선수들을 격리한다."
+    }
   },
   "Objective. Find and destroy the source of the outbreak.": {
     "Translation": "Objective. Find and destroy the source of the outbreak.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目标:寻找和摧毁爆发的来源。",
+      "TW": "目標:尋找和摧毀爆發的來源。",
+      "US": "Objective. Find and destroy the source of the outbreak.",
+      "JP": "目的:発見と爆発の源を破壊する。",
+      "KR": "목표 : 폭발의 원인을 찾고 파괴합니다."
+    }
   },
   "Proximity mine obtained!": {
     "Translation": "Proximity mine obtained!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "接近的矿产!",
+      "TW": "接近的礦產!",
+      "US": "Proximity mine obtained!",
+      "JP": "近くのミネが得られた!",
+      "KR": "근접성 미네가 얻은!"
+    }
   },
   "The promixity mine can be used every 24 seconds.": {
     "Translation": "The promixity mine can be used every 24 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可每24秒使用的可靠性矿。",
+      "TW": "可每24秒使用的可靠性礦。",
+      "US": "The promixity mine can be used every 24 seconds.",
+      "JP": "約束力鉱は24秒ごとに使用できます。",
+      "KR": "Promixity 광산은 24 초마다 사용할 수 있습니다."
+    }
   },
   "Overriding security breach 30 seconds": {
     "Translation": "Overriding security breach 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "超级安全漏洞30秒",
+      "TW": "超級安全漏洞30秒",
+      "US": "Overriding security breach 30 seconds",
+      "JP": "セキュリティ・クライアント 30秒",
+      "KR": "보안 위반 30초"
+    }
   },
   "10 seconds left": {
     "Translation": "10 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "Door is now open. Get inside the dam!": {
     "Translation": "Door is now open. Get inside the dam!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门已经开了,进去吧!",
+      "TW": "門已經開了,進去吧!",
+      "US": "Door is now open. Get inside the dam!",
+      "JP": "ドアがオープン!入り口へ!",
+      "KR": "이제 문이 열려 있습니다.내부에 들어가라!"
+    }
   },
   "Dam door closing in 10 seconds": {
     "Translation": "Dam door closing in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内关门",
+      "TW": "10秒內關門",
+      "US": "Dam door closing in 10 seconds",
+      "JP": "10秒でドアを閉じる",
+      "KR": "10초 만에 문을 닫습니다."
+    }
   },
   "Zombie spawns are advancing in 20 seconds": {
     "Translation": "Zombie spawns are advancing in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸蜘蛛在20秒内进展",
+      "TW": "殭屍蜘蛛在20秒內進展",
+      "US": "Zombie spawns are advancing in 20 seconds",
+      "JP": "ゾンビスパウンが20秒で進む",
+      "KR": "좀비 스파이는 20초 만에 진전한다."
+    }
   },
   "Reducing steam pressure 10 seconds": {
     "Translation": "Reducing steam pressure 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "蒸汽压力下降10秒",
+      "TW": "蒸汽壓力下降10秒",
+      "US": "Reducing steam pressure 10 seconds",
+      "JP": "蒸気圧を減らす10秒",
+      "KR": "흡연 압력 감소 10초"
+    }
   },
   "Steam pressure at 66%": {
     "Translation": "Steam pressure at 66%",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "66% 的 Steam 压力",
+      "TW": "66% 的 Steam 壓力",
+      "US": "Steam pressure at 66%",
+      "JP": "スティーブ圧力 66%",
+      "KR": "스테임 압력 66%"
+    }
   },
   "Steam pressure at 33%": {
     "Translation": "Steam pressure at 33%",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "33% 的 Steam 压力",
+      "TW": "33% 的 Steam 壓力",
+      "US": "Steam pressure at 33%",
+      "JP": "ステーム圧力 33%",
+      "KR": "스테임 압력 33%"
+    }
   },
   "Steam pressure at 0%": {
     "Translation": "Steam pressure at 0%",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "压力率为0%",
+      "TW": "壓力率為0%",
+      "US": "Steam pressure at 0%",
+      "JP": "ステイム圧力 0%",
+      "KR": "스테임 압력 0 %"
+    }
   },
   "Zombie spawns advancing in 15 seconds": {
     "Translation": "Zombie spawns advancing in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在15秒内进展",
+      "TW": "殭屍在15秒內進展",
+      "US": "Zombie spawns advancing in 15 seconds",
+      "JP": "ゾンビは15秒で前進する。",
+      "KR": "좀비 스파이 15초 만에 진전한다."
+    }
   },
   "Dam door opening in 20 seconds": {
     "Translation": "Dam door opening in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门",
+      "TW": "20秒內開啟門",
+      "US": "Dam door opening in 20 seconds",
+      "JP": "20秒でドアを開ける",
+      "KR": "20초 만에 문을 열어보세요."
+    }
   },
   "Dam door closing in 5 seconds": {
     "Translation": "Dam door closing in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内关门",
+      "TW": "5秒內關門",
+      "US": "Dam door closing in 5 seconds",
+      "JP": "5秒でドアを閉じる",
+      "KR": "5초 만에 문을 닫습니다."
+    }
   }
 }

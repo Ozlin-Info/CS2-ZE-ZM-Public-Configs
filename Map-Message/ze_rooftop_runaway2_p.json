@@ -1,24 +1,41 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP MADE BY GARGANTUA": {
     "Translation": "MAP MADE BY GARGANTUA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：GARGANTUA",
+      "TW": "地圖作者：GARGANTUA",
+      "US": "Map by GARGANTUA",
+      "JP": "マップ制作：GARGANTUA",
+      "KR": "맵 제작: GARGANTUA"
+    }
   },
   "DOOR WILL OPEN IN 120 SECONDS.": {
     "Translation": "DOOR WILL OPEN IN 120 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 120 秒后打开！",
+      "TW": "門將在 120 秒後開啟！",
+      "US": "DOOR WILL OPEN IN 120 SECONDS.",
+      "JP": "120秒後に扉が開く！",
+      "KR": "120초 후 문이 열립니다!"
+    }
   },
   "DOOR WILL OPEN IN 90 SECONDS.": {
     "Translation": "DOOR WILL OPEN IN 90 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 90 秒后打开！",
+      "TW": "門將在 90 秒後開啟！",
+      "US": "DOOR WILL OPEN IN 90 SECONDS.",
+      "JP": "90秒後に扉が開く！",
+      "KR": "90초 후 문이 열립니다!"
+    }
   }
 }

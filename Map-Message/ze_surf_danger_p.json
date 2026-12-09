@@ -1,144 +1,353 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Respawn wall break in 20 sec": {
     "Translation": "Respawn wall break in 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "修复墙壁破裂20秒",
+      "TW": "修復牆壁破裂20秒",
+      "US": "Respawn wall break in 20 sec",
+      "JP": "20秒で壁を壊す",
+      "KR": "벽이 20초 만에 붕괴되었습니다."
+    }
   },
   "Map by Explay": {
     "Translation": "Map by Explay",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Explay",
+      "TW": "地圖作者：Explay",
+      "US": "Map by Explay",
+      "JP": "マップ制作：Explay",
+      "KR": "맵 제작: Explay"
+    }
   },
   "Visit www.nextwin.ru": {
     "Translation": "Visit www.nextwin.ru",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "参观 www.nextwin.ru",
+      "TW": "參觀 www.nextwin.ru",
+      "US": "Visit www.nextwin.ru",
+      "JP": "参照 www.nextwin.ru",
+      "KR": "방문 www.nextwin.ru"
+    }
   },
   "Defend this place 1 min 15 sec": {
     "Translation": "Defend this place 1 min 15 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保卫这个地方 1 分钟 15 秒",
+      "TW": "保衛這個地方 1 分鐘 15 秒",
+      "US": "Defend this place 1 min 15 sec",
+      "JP": "この場所を守る 1 min 15 sec",
+      "KR": "이 장소를 방어하십시오 1 min 15 sec"
+    }
   },
   "This song is Immediate Music Imperativa": {
     "Translation": "This song is Immediate Music Imperativa",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此歌曲名称:Immediate Music Imperativa",
+      "TW": "此歌曲名稱:Immediate Music Imperativa",
+      "US": "This song is Immediate Music Imperativa",
+      "JP": "曲名:Immediate Music Imperativa",
+      "KR": "이 노래는 Immediate Music Imperativa입니다."
+    }
   },
   "Teleporting all humans to ZM defend...": {
     "Translation": "Teleporting all humans to ZM defend...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting all humans to ZM defend...",
+      "JP": "",
+      "KR": "모든 사람을 ZM 방어에 전송 ..."
+    }
   },
   "Teleporting all Zombies": {
     "Translation": "Teleporting all Zombies",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在传送所有僵尸！",
+      "TW": "正在傳送所有殭屍！",
+      "US": "Teleporting all zombies!",
+      "JP": "すべてのゾンビを転送中！",
+      "KR": "모든 좀비가 순간이동 중입니다!"
+    }
   },
   "Teleporting everyone in 30 sec": {
     "Translation": "Teleporting everyone in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting everyone in 30 sec",
+      "JP": "30秒で全員をテレポートする",
+      "KR": "모든 사람을 30초 안에 전송합니다."
+    }
   },
   "Teleporting everyone in 5 sec": {
     "Translation": "Teleporting everyone in 5 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting everyone in 5 sec",
+      "JP": "5秒で全員をテレポートする",
+      "KR": "모든 사람을 5초 안에 전송"
+    }
   },
   "If you cant pass SURF try to pass XC level": {
     "Translation": "If you cant pass SURF try to pass XC level",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你可以通过SURF,试着通过XC水平。",
+      "TW": "如果你可以透過SURF,試著透過XC水平。",
+      "US": "If you cant pass SURF try to pass XC level",
+      "JP": "もしあなたがSURFを通過するなら、XCレベルを通過してみてください。",
+      "KR": "만약 당신이 산트를 통과한다면, XC 레벨을 통과하십시오."
+    }
   },
   "TIP: If you will pass XC level You receive 5 frags": {
     "Translation": "TIP: If you will pass XC level You receive 5 frags",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:如果您将通过XC级别,您将获得5个问题",
+      "TW": "提示:如果您將透過XC級別,您將獲得5個問題",
+      "US": "TIP: If you will pass XC level You receive 5 frags",
+      "JP": "ヒント: XC レベルを通過すると、5 つの質問が得られます。",
+      "KR": "팁: XC 레벨을 통과하면 5 질문을 받게됩니다."
+    }
   },
   "TIP: If you will pass SURF level You receive 10 frags": {
     "Translation": "TIP: If you will pass SURF level You receive 10 frags",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:如果您将通过SURF水平,您将获得10个请求",
+      "TW": "提示:如果您將透過SURF水平,您將獲得10個請求",
+      "US": "TIP: If you will pass SURF level You receive 10 frags",
+      "JP": "アドバイス:SURFレベルを通過すると、10の質問を受け取ります。",
+      "KR": "팁: 당신이 SURF 레벨을 통과한다면 당신은 10 개의 질문을 받게됩니다."
+    }
   },
   "Door will open in 30 sec": {
     "Translation": "Door will open in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "Teleporting all humans...": {
     "Translation": "Teleporting all humans...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting all humans...",
+      "JP": "すべての人間をテレポートする...",
+      "KR": "모든 인간을 전송하는 ..."
+    }
   },
   "Teleporting all Zombies...": {
     "Translation": "Teleporting all Zombies...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting all Zombies...",
+      "JP": "",
+      "KR": "모든 좀비를 전송하는 ..."
+    }
   },
   "Door will Open in 3 sec. PREPARE TO RUN": {
     "Translation": "Door will Open in 3 sec. PREPARE TO RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在3秒内打开,准备开车",
+      "TW": "門將在3秒內開啟,準備開車",
+      "US": "Door will Open in 3 sec. PREPARE TO RUN",
+      "JP": "ドアは3秒で開きますので、走る準備が整います。",
+      "KR": "3초 안에 문이 열리며 움직일 준비가 되어 있습니다."
+    }
   },
   "This song is Two step from hell Dragon Rider": {
     "Translation": "This song is Two step from hell Dragon Rider",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此歌曲《Double Step From Hell Dragon Rider》",
+      "TW": "此歌曲《Double Step From Hell Dragon Rider》",
+      "US": "This song is Two step from hell Dragon Rider",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Teleport enable in 20 sec": {
     "Translation": "Teleport enable in 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport enable in 20 sec",
+      "JP": "",
+      "KR": "텔레포트는 20초 안에 가능하다."
+    }
   },
   "If you can pass final SURF level you receive 10 of frags": {
     "Translation": "If you can pass final SURF level you receive 10 of frags",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你可以通过最终的SURF水平,你会得到10个问题。",
+      "TW": "如果你可以透過最終的SURF水平,你會得到10個問題。",
+      "US": "If you can pass final SURF level you receive 10 of frags",
+      "JP": "最終SURFレベルを通過できるなら、10の質問を受ける。",
+      "KR": "최종 SURF 레벨을 통과할 수 있다면 10개의 질문을 받게 됩니다."
+    }
   },
   "Final Door open in 20 sec": {
     "Translation": "Final Door open in 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后一扇门在20秒内打开",
+      "TW": "最後一扇門在20秒內開啟",
+      "US": "Final Door open in 20 sec",
+      "JP": "最終ドアは20秒で開きます。",
+      "KR": "마지막 문은 20초 만에 열립니다."
+    }
   },
   "OK Final door is open : 1 player must go to control room and launch nuke ": {
     "Translation": "OK Final door is open : 1 player must go to control room and launch nuke ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "OK 最终门开放: 1 名玩家必须进入控制室并启动 nuke",
+      "TW": "OK 最終門開放: 1 名玩家必須進入控制室並啟動 nuke",
+      "US": "OK Final door is open : 1 player must go to control room and launch nuke",
+      "JP": "OK 最終ドアが開いている: 1 プレイヤーはコントロールルームに行き、ノックを打ち上げる必要があります。",
+      "KR": "OK 최종 문이 열려있다 : 1 플레이어는 컨트롤 룸에 가서 노크를 시작해야합니다."
+    }
   },
   "Self Destruction Actived": {
     "Translation": "Self Destruction Actived",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "自我破坏活动",
+      "TW": "自我破壞活動",
+      "US": "Self Destruction Actived",
+      "JP": "自己破壊活動",
+      "KR": "자기 파괴 활동"
+    }
   },
   "Helidoor is opening": {
     "Translation": "Helidoor is opening",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机开启",
+      "TW": "直升機開啟",
+      "US": "Helidoor is opening",
+      "JP": "ヘリドアが開かれる。",
+      "KR": "헬리콥터가 열립니다."
+    }
   },
   "TIP:Cargo is open : you can defend in the helicopter": {
     "Translation": "TIP:Cargo is open : you can defend in the helicopter",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:货物开放:你可以在直升机上防御",
+      "TW": "提示:貨物開放:你可以在直升機上防禦",
+      "US": "TIP:Cargo is open : you can defend in the helicopter",
+      "JP": "タイトル:トラックがオープン:ヘリコプターで防御できます",
+      "KR": "팁 : 트럭이 열려있다 : 헬리콥터에서 방어 할 수 있습니다."
+    }
   },
   "Heli Leaving in 12 sec. Hurry!!!": {
     "Translation": "Heli Leaving in 12 sec. Hurry!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "12秒内离开,快点!!!",
+      "TW": "12秒內離開,快點!!!",
+      "US": "Heli Leaving in 12 sec. Hurry!!!",
+      "JP": "12秒で出るハリ!!!",
+      "KR": "12세기 후에 출발하라 빨리!!"
+    }
   },
   "Oh NO! Barrels with explosive is BURN! Its Will blow up it is Some seconds!": {
     "Translation": "Oh NO! Barrels with explosive is BURN! Its Will blow up it is Some seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哦,不! 爆炸物的泡沫是燃烧的! 它的意愿爆炸它是几秒钟!",
+      "TW": "哦,不! 爆炸物的泡沫是燃燒的! 它的意願爆炸它是幾秒鐘!",
+      "US": "Oh NO! Barrels with explosive is BURN! Its Will blow up it is Some seconds!",
+      "JP": "爆発物のバレルは燃え尽きる!その意志が吹き飛ばす!それは数秒!",
+      "KR": "오 아니오! 폭발물이있는 벽돌이 불타고있다!그것의 뜻이 폭발하는 것은 몇 초입니다!"
+    }
   },
   "Door open in 5 sec": {
     "Translation": "Door open in 5 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   }
 }

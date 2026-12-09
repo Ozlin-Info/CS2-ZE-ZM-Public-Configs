@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP MADE BY GARGANTUA": {
     "Translation": "MAP MADE BY GARGANTUA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：GARGANTUA",
+      "TW": "地圖作者：GARGANTUA",
+      "US": "Map by GARGANTUA",
+      "JP": "マップ制作：GARGANTUA",
+      "KR": "맵 제작: GARGANTUA"
+    }
   },
   "DOOR WILL OPEN IN 80 SECONDS.": {
     "Translation": "DOOR WILL OPEN IN 80 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 80 秒后打开！",
+      "TW": "門將在 80 秒後開啟！",
+      "US": "DOOR WILL OPEN IN 80 SECONDS.",
+      "JP": "80秒後に扉が開く！",
+      "KR": "80초 후 문이 열립니다!"
+    }
   },
   "DOOR WILL OPEN IN 60 SECONDS.": {
     "Translation": "DOOR WILL OPEN IN 60 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 60 秒后打开！",
+      "TW": "門將在 60 秒後開啟！",
+      "US": "DOOR WILL OPEN IN 60 SECONDS.",
+      "JP": "60秒後に扉が開く！",
+      "KR": "60초 후 문이 열립니다!"
+    }
   },
   "DOOR WILL OPEN IN 30 SECONDS.": {
     "Translation": "DOOR WILL OPEN IN 30 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "DOOR WILL OPEN IN 30 SECONDS.",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   "DOOR WILL OPEN IN 15 SECONDS.": {
     "Translation": "DOOR WILL OPEN IN 15 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "DOOR WILL OPEN IN 15 SECONDS.",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "DOOR WILL OPEN IN 10 SECONDS.": {
     "Translation": "DOOR WILL OPEN IN 10 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "DOOR WILL OPEN IN 10 SECONDS.",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "DOOR IS NOW OPEN!!": {
     "Translation": "DOOR IS NOW OPEN!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在门已经开放了!!!",
+      "TW": "現在門已經開放了!!!",
+      "US": "DOOR IS NOW OPEN!!",
+      "JP": "ドアが開いています!!",
+      "KR": "이제 문이 열려 있습니다!!"
+    }
   },
   "TRAIN IS LEAVING IN 15 SECONDS.": {
     "Translation": "TRAIN IS LEAVING IN 15 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在15秒内开车。",
+      "TW": "火車在15秒內開車。",
+      "US": "TRAIN IS LEAVING IN 15 SECONDS.",
+      "JP": "電車は15秒で走る。",
+      "KR": "열차는 15초 안에 운행됩니다."
+    }
   },
   "TRAIN IS LEAVING IN 10 SECONDS.": {
     "Translation": "TRAIN IS LEAVING IN 10 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在10秒内开车。",
+      "TW": "火車在10秒內開車。",
+      "US": "TRAIN IS LEAVING IN 10 SECONDS.",
+      "JP": "電車は10秒で走る。",
+      "KR": "열차는 10초 안에 운행됩니다."
+    }
   },
   "TRAIN IS LEAVING IN 5 SECONDS.": {
     "Translation": "TRAIN IS LEAVING IN 5 SECONDS.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在5秒内开车。",
+      "TW": "火車在5秒內開車。",
+      "US": "TRAIN IS LEAVING IN 5 SECONDS.",
+      "JP": "電車は5秒で走る。",
+      "KR": "기차는 5초 안에 운행됩니다."
+    }
   },
   "TRAIN IS LEAVING NOW!!": {
     "Translation": "TRAIN IS LEAVING NOW!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车正在运行!!!",
+      "TW": "火車正在執行!!!",
+      "US": "TRAIN IS LEAVING NOW!!",
+      "JP": "電車は今すぐ運転!!",
+      "KR": "기차는 지금 움직이고 있습니다!!"
+    }
   },
   "INCOMING AIRSTRIKE!!": {
     "Translation": "INCOMING AIRSTRIKE!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞行员的收入!!!",
+      "TW": "飛行員的收入!!!",
+      "US": "INCOMING AIRSTRIKE!!",
+      "JP": "飛行機の入り口!!",
+      "KR": "수입 항공기!!"
+    }
   }
 }

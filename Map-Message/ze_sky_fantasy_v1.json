@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Easy Mode ": {
     "Translation": " Easy Mode ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "轻松模式",
+      "TW": "輕鬆模式",
+      "US": "Easy Mode",
+      "JP": "シンプルモード",
+      "KR": "쉬운 모드"
+    }
   },
   " Teleport will be ready in 15 seconds ": {
     "Translation": " Teleport will be ready in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport will be ready in 15 seconds",
+      "JP": "テレポートは15秒で準備が整います。",
+      "KR": "텔레포트는 15초 안에 준비될 예정입니다."
+    }
   },
   " Map by Misaka ": {
     "Translation": " Map by Misaka ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Misaka",
+      "TW": "地圖作者：Misaka",
+      "US": "Map by Misaka",
+      "JP": "マップ制作：Misaka",
+      "KR": "맵 제작: Misaka"
+    }
   },
   " Special Thanks to Excarliber & Koyomaple ": {
     "Translation": " Special Thanks to Excarliber & Koyomaple ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Excarliber & Koyomaple",
+      "TW": "特別感謝Excarliber & Koyomaple",
+      "US": "Special Thanks to Excarliber & Koyomaple",
+      "JP": "Excarliber & Koyomaple のおかげです。",
+      "KR": "Excarliber & Koyomaple에 대한 특별한 감사"
+    }
   },
   " 25 more seconds ": {
     "Translation": " 25 more seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 25 秒！",
+      "TW": "再等 25 秒！",
+      "US": "25 more seconds!",
+      "JP": "あと25秒！",
+      "KR": "25초만 더!"
+    }
   },
   " 10 more seconds ": {
     "Translation": " 10 more seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 10 秒！",
+      "TW": "再等 10 秒！",
+      "US": "10 more seconds!",
+      "JP": "あと10秒！",
+      "KR": "10초만 더!"
+    }
   },
   "- Easy Mode -": {
     "Translation": "- Easy Mode -",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "轻松模式 -",
+      "TW": "輕鬆模式 -",
+      "US": "- Easy Mode -",
+      "JP": "シンプルなモード -",
+      "KR": "쉬운 모드 -"
+    }
   }
 }

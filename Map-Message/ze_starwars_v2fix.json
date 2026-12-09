@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY MAKVI_ANKOM": {
     "Translation": "MAP BY MAKVI_ANKOM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：MAKVI_ANKOM",
+      "TW": "地圖作者：MAKVI_ANKOM",
+      "US": "Map by MAKVI_ANKOM",
+      "JP": "マップ制作：MAKVI_ANKOM",
+      "KR": "맵 제작: MAKVI_ANKOM"
+    }
   },
   "Ze_Star_wars": {
     "Translation": "Ze_Star_wars",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Ze_Star_wars",
+      "TW": "Ze_Star_wars",
+      "US": "Ze_Star_wars",
+      "JP": "Ze_Star_wars",
+      "KR": "Ze_Star_wars"
+    }
   },
   "The bridge will open in 15 seconds": {
     "Translation": "The bridge will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁将在15秒内开放",
+      "TW": "橋樑將在15秒內開放",
+      "US": "The bridge will open in 15 seconds",
+      "JP": "橋は15秒で開きます。",
+      "KR": "다리가 15초 안에 열릴 예정입니다."
+    }
   },
   "The bridge will open in 5 seconds": {
     "Translation": "The bridge will open in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "桥梁将在5秒内开放",
+      "TW": "橋樑將在5秒內開放",
+      "US": "The bridge will open in 5 seconds",
+      "JP": "橋は5秒で開きます。",
+      "KR": "다리가 5초 안에 열리게 됩니다."
+    }
   },
   "Fall back! The bridge open": {
     "Translation": "Fall back! The bridge open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 桥梁开放",
+      "TW": "下一篇: 橋樑開放",
+      "US": "Fall back! The bridge open",
+      "JP": "橋が開かれる! 橋が開かれる!",
+      "KR": "다시 돌아와서 다리가 열려있다!"
+    }
   },
   "A player picked up Force Push": {
     "Translation": "A player picked up Force Push",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拿起 Force Push",
+      "TW": "一名玩家拿起 Force Push",
+      "US": "A player picked up Force Push",
+      "JP": "プレーヤーがフォースプッシュを獲得",
+      "KR": "플레이어가 포스 푸시를 잡았다."
+    }
   },
   "A player picked up Force Grip": {
     "Translation": "A player picked up Force Grip",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名球员获取了强烈流感",
+      "TW": "一名球員獲取了強烈流感",
+      "US": "A player picked up Force Grip",
+      "JP": "プレイヤーがフォースグリップを獲得",
+      "KR": "플레이어가 포스 그립을 잡았다."
+    }
   },
   "The doors will open in 15 seconds": {
     "Translation": "The doors will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在15秒内打开",
+      "TW": "門將在15秒內開啟",
+      "US": "The doors will open in 15 seconds",
+      "JP": "ドアは15秒で開きます。",
+      "KR": "문은 15초 안에 열립니다."
+    }
   },
   "The doors will open in 5 seconds": {
     "Translation": "The doors will open in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在5秒内打开。",
+      "TW": "門在5秒內開啟。",
+      "US": "The doors will open in 5 seconds",
+      "JP": "ドアは5秒で開きます。",
+      "KR": "문은 5초 안에 열립니다."
+    }
   },
   "Fall back! The doors are open": {
     "Translation": "Fall back! The doors are open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回归!门打开了!",
+      "TW": "迴歸!門開啟了!",
+      "US": "Fall back! The doors are open",
+      "JP": "オープン!ドアがオープン!",
+      "KR": "다시 가져오세요~ 문이 열려 있습니다~"
+    }
   },
   "The barricade will explode in 10 seconds": {
     "Translation": "The barricade will explode in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴里卡德将在10秒内爆炸",
+      "TW": "巴里卡德將在10秒內爆炸",
+      "US": "The barricade will explode in 10 seconds",
+      "JP": "バリカドが10秒で爆発",
+      "KR": "바리케이드는 10초 안에 폭발할 것이다."
+    }
   },
   "barricade exploded": {
     "Translation": "barricade exploded",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴里卡德爆炸",
+      "TW": "巴里卡德爆炸",
+      "US": "barricade exploded",
+      "JP": "バリケード爆発",
+      "KR": "바리케이드 폭발"
+    }
   }
 }

@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "光明是虚假的": {
     "Translation": "The light is fake.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是虚假的",
+      "TW": "光明是虛假的",
+      "US": "The light is fake.",
+      "JP": "光は偽りです。",
+      "KR": "빛은 거짓이다."
+    }
   },
   "光明是真实的": {
     "Translation": "The light is real.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是真实的",
+      "TW": "光明是真實的",
+      "US": "The light is real.",
+      "JP": "光は本物です。",
+      "KR": "빛은 진짜입니다."
+    }
   },
   "光明是虚幻的": {
     "Translation": "The light is illusory.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是虚幻的",
+      "TW": "光明是虛幻的",
+      "US": "The light is illusory.",
+      "JP": "光は幻想です。",
+      "KR": "빛은 환상적이다."
+    }
   },
   "光明是虚伪的": {
     "Translation": "The light is hypocritical.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是虚伪的",
+      "TW": "光明是虛偽的",
+      "US": "The light is hypocritical.",
+      "JP": "光は偽物です。",
+      "KR": "빛은 거짓이다."
+    }
   },
   "光明是虚无缥缈的": {
     "Translation": "The light is ethereal.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是虚无缥缈的",
+      "TW": "光明是虛無縹緲的",
+      "US": "The light is ethereal.",
+      "JP": "光は無限です。",
+      "KR": "빛은 무한하다."
+    }
   },
-    "光明是虚无的": {
+  "光明是虚无的": {
     "Translation": "The light is void",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是虚无的",
+      "TW": "光明是虛無的",
+      "US": "The light is void",
+      "JP": "光は無駄です。",
+      "KR": "빛은 헛된 것이다."
+    }
   },
   "光明是如梦似幻的": {
     "Translation": "The light is dreamlike",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是如梦似幻的",
+      "TW": "光明是如夢似幻的",
+      "US": "The light is dreamlike",
+      "JP": "光は夢のように幻想的である。",
+      "KR": "빛은 꿈처럼 환상적이다."
+    }
   },
   "光明是遥不可及的": {
     "Translation": "The light is unreachable",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是遥不可及的",
+      "TW": "光明是遙不可及的",
+      "US": "The light is unreachable",
+      "JP": "光は遠くにアクセスできない。",
+      "KR": "빛은 멀리 접근 할 수 없습니다."
+    }
   },
   "光明是璀璨的": {
     "Translation": "The light is brilliant",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是璀璨的",
+      "TW": "光明是璀璨的",
+      "US": "The light is brilliant",
+      "JP": "光は素晴らしい。",
+      "KR": "빛은 훌륭하다."
+    }
   },
   "光明是彷徨的": {
     "Translation": "The light is wandering",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是彷徨的",
+      "TW": "光明是彷徨的",
+      "US": "The light is wandering",
+      "JP": "光が流れていく。",
+      "KR": "빛이 흐르고 있다."
+    }
   },
   "光明是不存在的": {
     "Translation": "The light doesn't exist",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是不存在的",
+      "TW": "光明是不存在的",
+      "US": "The light doesn't exist",
+      "JP": "光は存在しない。",
+      "KR": "빛은 존재하지 않는다."
+    }
   },
   "光明是妙不可言的": {
     "Translation": "The light is indescribably wonderful",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是妙不可言的",
+      "TW": "光明是妙不可言的",
+      "US": "The light is indescribably wonderful",
+      "JP": "光は言えない。",
+      "KR": "빛은 말할 수 없는 빛이다."
+    }
   },
   "光明是奇异的": {
     "Translation": "The light is bizarre",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是奇异的",
+      "TW": "光明是奇異的",
+      "US": "The light is bizarre",
+      "JP": "光は奇妙です。",
+      "KR": "빛은 이상하다."
+    }
   },
   "光明是不可能的": {
     "Translation": "The light is impossible",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是不可能的",
+      "TW": "光明是不可能的",
+      "US": "The light is impossible",
+      "JP": "光は不可能。",
+      "KR": "빛은 불가능하다."
+    }
   },
   "光明是存在的": {
     "Translation": "The light exists",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是存在的",
+      "TW": "光明是存在的",
+      "US": "The light exists",
+      "JP": "光は存在する。",
+      "KR": "빛은 존재한다."
+    }
   },
   "光明是缥缈的": {
     "Translation": "The light is elusive",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是缥缈的",
+      "TW": "光明是縹緲的",
+      "US": "The light is elusive",
+      "JP": "光は ⁇ 。",
+      "KR": "빛은  ⁇"
+    }
   },
   "光明是一无所有的": {
     "Translation": "The light is nothingness",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是一无所有的",
+      "TW": "光明是一無所有的",
+      "US": "The light is nothingness",
+      "JP": "光は何もない。",
+      "KR": "빛은 아무것도 없다."
+    }
   },
   "光明是疯狂的": {
     "Translation": "The light is mad",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是疯狂的",
+      "TW": "光明是瘋狂的",
+      "US": "The light is mad",
+      "JP": "光は狂っている。",
+      "KR": "빛은 미친 짓이다."
+    }
   },
   "光明是难以置信的": {
     "Translation": "The light is unbelievable",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是难以置信的",
+      "TW": "光明是難以置信的",
+      "US": "The light is unbelievable",
+      "JP": "光は信じられない。",
+      "KR": "빛은 믿을 수 없음."
+    }
   },
   "光明是不可描述的": {
     "Translation": "The light is indescribable",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "光明是不可描述的",
+      "TW": "光明是不可描述的",
+      "US": "The light is indescribable",
+      "JP": "光は説明できない。",
+      "KR": "빛은 설명할 수 없는 것이다."
+    }
   },
   " 10s后迎接天坠 ": {
     "Translation": " Prepare for the skyfall in 10s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10s后迎接天坠",
+      "TW": "10s後迎接天墜",
+      "US": "Prepare for the skyfall in 10s",
+      "JP": "10S後、天下降落。",
+      "KR": "10S 후에 하늘이 떨어진다."
+    }
   },
   " Next map:Ze_Arcanum ": {
     "Translation": " Next map:Ze_Arcanum ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图:Ze_Arcanum",
+      "TW": "地圖:Ze_Arcanum",
+      "US": "Next map:Ze_Arcanum",
+      "JP": "次の地図:Ze_Arcanum",
+      "KR": "다음 지도:Ze_Arcanum"
+    }
   },
   " 你征服了这张地图!!! ": {
     "Translation": " You've conquered this map!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你征服了这张地图!!!",
+      "TW": "你征服了這張地圖!!!",
+      "US": "You've conquered this map!!!",
+      "JP": "この地図を征服しました!!!",
+      "KR": "당신은 이 지도를 정복했습니다!!"
+    }
   }
 }

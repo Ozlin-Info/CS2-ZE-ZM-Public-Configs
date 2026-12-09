@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by R1cko27": {
     "Translation": "Map by R1cko27",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：R1cko27",
+      "TW": "地圖作者：R1cko27",
+      "US": "Map by R1cko27",
+      "JP": "マップ制作：R1cko27",
+      "KR": "맵 제작: R1cko27"
+    }
   },
   "Hold 15 seconds": {
     "Translation": "Hold 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Hold 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "You didn't have time to pass the laser": {
     "Translation": "You didn't have time to pass the laser",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你没有时间通过激光。",
+      "TW": "你沒有時間透過鐳射。",
+      "US": "You didn't have time to pass the laser",
+      "JP": "レーザーを渡す時間がなかった。",
+      "KR": "당신은 레이저를 통과 할 시간이 없었습니다."
+    }
   },
   "Lasers are disabled": {
     "Translation": "Lasers are disabled",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光受障碍",
+      "TW": "鐳射受障礙",
+      "US": "Lasers are disabled",
+      "JP": "レーザーが無効",
+      "KR": "레이저가 장애가 있습니다."
+    }
   },
   "Zombie tp at 20 seconds": {
     "Translation": "Zombie tp at 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie tp at 20 seconds",
+      "JP": "20秒でゾンビを",
+      "KR": "20초 만에 좀비 tp"
+    }
   },
   "Hold 25 seconds": {
     "Translation": "Hold 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "Hold 25 seconds",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   "Defend 15 seconds": {
     "Translation": "Defend 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Defend 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "Hold 30 seconds": {
     "Translation": "Hold 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "Look around!!!": {
     "Translation": "Look around!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "周围看!!!",
+      "TW": "周圍看!!!",
+      "US": "Look around!!!",
+      "JP": "周りを見る!!!",
+      "KR": "주위를 둘러보세요!!"
+    }
   }
 }

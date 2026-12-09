@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Ze_Re_Creation ": {
     "Translation": " Ze_Re_Creation ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Ze_Re_Creation",
+      "TW": "Ze_Re_Creation",
+      "US": "Ze_Re_Creation",
+      "JP": "Ze_Re_Creation",
+      "KR": "Ze_Re_Creation"
+    }
   },
   " Author : Zenow ": {
     "Translation": " Author : Zenow ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "作者:Zenow",
+      "TW": "作者:Zenow",
+      "US": "Author : Zenow",
+      "JP": "著者:ZENOW",
+      "KR": "작성자 : Zenow"
+    }
   },
   " CS2 Porter: Shana ": {
     "Translation": " CS2 Porter: Shana ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 端口:Shana",
+      "TW": "CS2 埠:Shana",
+      "US": "CS2 Porter: Shana",
+      "JP": "CS2 ポータル:シャナ",
+      "KR": "CS2 포터 : 샤나"
+    }
   },
   " Stage 1 ": {
     "Translation": " Stage 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " Button Active! ": {
     "Translation": " Button Active! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按钮活跃!",
+      "TW": "按鈕活躍!",
+      "US": "Button Active!",
+      "JP": "ボタンアクティブ!",
+      "KR": "버튼이 활성화됩니다!"
+    }
   },
   " 10 SecLeft ": {
     "Translation": " 10 SecLeft ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " A player has pick up PushGun ": {
     "Translation": " A player has pick up PushGun ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家拿起PushGun",
+      "TW": "玩家拿起PushGun",
+      "US": "A player has pick up PushGun",
+      "JP": "プレイヤーがPushGunをアップしました",
+      "KR": "플레이어가 PushGun을 끌어 올렸습니다."
+    }
   },
   " A player has pick up LowHGun ": {
     "Translation": " A player has pick up LowHGun ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家拿起LowHGun",
+      "TW": "一名玩家拿起LowHGun",
+      "US": "A player has pick up LowHGun",
+      "JP": "プレイヤーがLowHGunを獲得",
+      "KR": "플레이어가 LowHGun을 뽑았습니다."
+    }
   },
   " 20 SecLeft ": {
     "Translation": " 20 SecLeft ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   }
 }

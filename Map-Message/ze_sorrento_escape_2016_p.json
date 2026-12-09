@@ -1,99 +1,236 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "++ CURRENT DIFFICULTY ++": {
     "Translation": "++ CURRENT DIFFICULTY ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "++ CURRENT DIFFICULTY ++",
+      "JP": "",
+      "KR": "+ 현재 차이점 + +"
+    }
   },
   "++ EASY ++": {
     "Translation": "++ EASY ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "++ EASY ++",
+      "JP": "シンプル ++",
+      "KR": "쉬운 + + +"
+    }
   },
   "MAP MADE BY MR.MUESLI AND GARGANTUA": {
     "Translation": "MAP MADE BY MR.MUESLI AND GARGANTUA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：MR.MUESLI AND GARGANTUA",
+      "TW": "地圖作者：MR.MUESLI AND GARGANTUA",
+      "US": "Map by MR.MUESLI AND GARGANTUA",
+      "JP": "マップ制作：MR.MUESLI AND GARGANTUA",
+      "KR": "맵 제작: MR.MUESLI AND GARGANTUA"
+    }
   },
   "++ GATE 1 WILL OPEN IN 35 SECONDS ++": {
     "Translation": "++ GATE 1 WILL OPEN IN 35 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 门 1 将在 35 秒内打开 +",
+      "TW": "+ 門 1 將在 35 秒內開啟 +",
+      "US": "++ GATE 1 WILL OPEN IN 35 SECONDS ++",
+      "JP": "ゲート1は35秒で開きます。",
+      "KR": "+ 1 문은 35 초 안에 열립니다 +"
+    }
   },
   "++ SPAWN TELEPORT ENABLED ++": {
     "Translation": "++ SPAWN TELEPORT ENABLED ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "++ SPAWN TELEPORT ENABLED ++",
+      "JP": "+ スパウン テレポート エナブレード +",
+      "KR": "+ 스파운 텔레포트 ENABLED +"
+    }
   },
   "++ GATE 1 WILL OPEN IN 20 SECONDS ++": {
     "Translation": "++ GATE 1 WILL OPEN IN 20 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 门 1 将在 20 秒内打开 +",
+      "TW": "+ 門 1 將在 20 秒內開啟 +",
+      "US": "++ GATE 1 WILL OPEN IN 20 SECONDS ++",
+      "JP": "ゲート1は20秒で開きます。",
+      "KR": "+ 1 문은 20 초 안에 열립니다 +"
+    }
   },
   "++ GATE 1 WILL OPEN IN 10 SECONDS ++": {
     "Translation": "++ GATE 1 WILL OPEN IN 10 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 门 1 将在 10 秒内打开 +",
+      "TW": "+ 門 1 將在 10 秒內開啟 +",
+      "US": "++ GATE 1 WILL OPEN IN 10 SECONDS ++",
+      "JP": "+ ゲート1は10秒で開きます +",
+      "KR": "+ 문 1은 10 초 안에 열립니다 + +"
+    }
   },
   "++ GATE 1 WILL OPEN IN 5 SECONDS ++": {
     "Translation": "++ GATE 1 WILL OPEN IN 5 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 门 1 将在 5 秒内打开 +",
+      "TW": "+ 門 1 將在 5 秒內開啟 +",
+      "US": "++ GATE 1 WILL OPEN IN 5 SECONDS ++",
+      "JP": "+ ゲート1は5秒で開きます +",
+      "KR": "+ 1 문은 5 초 안에 열립니다 +"
+    }
   },
   "++ GATE 1 IS NOW OPEN!! ++": {
     "Translation": "++ GATE 1 IS NOW OPEN!! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 门 1 现在开放了!!! +",
+      "TW": "+ 門 1 現在開放了!!! +",
+      "US": "++ GATE 1 IS NOW OPEN!! ++",
+      "JP": "+ ゲート1は今すぐオープン!! +",
+      "KR": "+ 1 문은 이제 열려 있습니다!! +"
+    }
   },
   "++ GATE 2 WILL OPEN IN 5 SECONDS ++": {
     "Translation": "++ GATE 2 WILL OPEN IN 5 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 门2将在5秒内打开 +",
+      "TW": "+ 門2將在5秒內開啟 +",
+      "US": "++ GATE 2 WILL OPEN IN 5 SECONDS ++",
+      "JP": "ゲート2は5秒で開きます。",
+      "KR": "+ 2 문은 5 초 안에 열릴 것입니다 +"
+    }
   },
   "++ GATE 2 IS NOW OPEN!! ++": {
     "Translation": "++ GATE 2 IS NOW OPEN!! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 门2 现在开放了!!! +",
+      "TW": "+ 門2 現在開放了!!! +",
+      "US": "++ GATE 2 IS NOW OPEN!! ++",
+      "JP": "+ ゲート2は今すぐオープン!! +",
+      "KR": ""
+    }
   },
   "++ BOATS ARE LEAVING IN 30 SECONDS ++": {
     "Translation": "++ BOATS ARE LEAVING IN 30 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 船只在30秒内飞行 +",
+      "TW": "+ 船隻在30秒內飛行 +",
+      "US": "++ BOATS ARE LEAVING IN 30 SECONDS ++",
+      "JP": "ボートは30秒で飛ぶ。",
+      "KR": "+ 배는 30 초 안에 운행됩니다 ++"
+    }
   },
   "++ BOATS ARE LEAVING IN 15 SECONDS ++": {
     "Translation": "++ BOATS ARE LEAVING IN 15 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 船只在15秒内飞行 +",
+      "TW": "+ 船隻在15秒內飛行 +",
+      "US": "++ BOATS ARE LEAVING IN 15 SECONDS ++",
+      "JP": "ボートは15秒で飛び出す。",
+      "KR": "+ 배는 15 초 안에 운행됩니다 ++"
+    }
   },
   "++ BOATS ARE LEAVING IN 10 SECONDS ++": {
     "Translation": "++ BOATS ARE LEAVING IN 10 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 船只在10秒内飞行 +",
+      "TW": "+ 船隻在10秒內飛行 +",
+      "US": "++ BOATS ARE LEAVING IN 10 SECONDS ++",
+      "JP": "ボートは10秒で飛びます ++",
+      "KR": "+ 배는 10 초 안에 운행됩니다 ++"
+    }
   },
   "++ BOATS ARE LEAVING!! ++": {
     "Translation": "++ BOATS ARE LEAVING!! ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 船只正在飞行!!! +",
+      "TW": "+ 船隻正在飛行!!! +",
+      "US": "++ BOATS ARE LEAVING!! ++",
+      "JP": "ボートが飛んでる!!+",
+      "KR": "+ 배가 흐르고 있습니다!! +"
+    }
   },
   "++ NUKE IN 10 SECONDS ++": {
     "Translation": "++ NUKE IN 10 SECONDS ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 10 秒后发生！",
+      "TW": "核爆將在 10 秒後發生！",
+      "US": "Nuke in 10 seconds!",
+      "JP": "10秒後に核爆発！",
+      "KR": "10초 후 핵폭발이 발생합니다!"
+    }
   },
   "++ YOU ADVANCED TO THE NEXT LEVEL ++": {
     "Translation": "++ YOU ADVANCED TO THE NEXT LEVEL ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ 你向下一级前进 + +",
+      "TW": "+ 你向下一級前進 + +",
+      "US": "++ YOU ADVANCED TO THE NEXT LEVEL ++",
+      "JP": "+ 次のレベルに進む +",
+      "KR": "+ 당신은 다음 수준으로 진보 + +"
+    }
   },
   "++ MEDIUM ++": {
     "Translation": "++ MEDIUM ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ + 平均值 +",
+      "TW": "+ + 平均值 +",
+      "US": "++ MEDIUM ++",
+      "JP": "",
+      "KR": "+ 중간 + 중간 +"
+    }
   }
 }

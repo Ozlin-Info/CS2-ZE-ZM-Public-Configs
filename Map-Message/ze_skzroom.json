@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "=== 15s后开门 ===": {
     "Translation": "=== The door opens in 15s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 15s后开门 ===",
+      "TW": "=== 15s後開門 ===",
+      "US": "=== The door opens in 15s ===",
+      "JP": "=== 15s 後にドアを開く ===",
+      "KR": "=== 15s 후에 문을 열어 ==="
+    }
   },
   "=== 5s后开门 ===": {
     "Translation": "=== The door opens in 5s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 5s后开门 ===",
+      "TW": "=== 5s後開門 ===",
+      "US": "=== The door opens in 5s ===",
+      "JP": "=== 5s 後にドアを開く ===",
+      "KR": "=== 5s 후에 문을 열어 ==="
+    }
   },
   "=== 20s后开门 ===": {
     "Translation": "=== The door opens in 20s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 20s后开门 ===",
+      "TW": "=== 20s後開門 ===",
+      "US": "=== The door opens in 20s ===",
+      "JP": "=== 20s 後にドアを開く ===",
+      "KR": "=== 20s 후에 문을 열어 ==="
+    }
   },
   "=== 10s后开门 ===": {
     "Translation": "=== The door opens in 10s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 10s后开门 ===",
+      "TW": "=== 10s後開門 ===",
+      "US": "=== The door opens in 10s ===",
+      "JP": "=== 10s 後にドアを開く ===",
+      "KR": "=== 10s 후에 문을 열어 ==="
+    }
   },
   " 3 ": {
     "Translation": " 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   " 2 ": {
     "Translation": " 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "=== 30s后传送 ===": {
     "Translation": "=== Teleport in 30s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 30s后传送 ===",
+      "TW": "=== 30s後傳送 ===",
+      "US": "=== Teleport in 30s ===",
+      "JP": "=== 30s 後に送信 ===",
+      "KR": "=== 30s 후 전송 ==="
+    }
   },
   "=== 10s后传送 ===": {
     "Translation": "=== Teleport in 10s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 10s后传送 ===",
+      "TW": "=== 10s後傳送 ===",
+      "US": "=== Teleport in 10s ===",
+      "JP": "=== 10s 後に送信 ===",
+      "KR": "=== 10s 후 전송 ==="
+    }
   },
   "=== 15s后第一扇门开启 ===": {
     "Translation": "=== The first door opens in 15s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 15s后第一扇门开启 ===",
+      "TW": "=== 15s後第一扇門開啟 ===",
+      "US": "=== The first door opens in 15s ===",
+      "JP": "=== 15s後、最初のドアが開きます ===",
+      "KR": "=== 15s 후에 첫 번째 문이 열립니다 ==="
+    }
   },
   "=== 15s后第二扇门开启 ===": {
     "Translation": "=== The second door opens in 15s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 15s后第二扇门开启 ===",
+      "TW": "=== 15s後第二扇門開啟 ===",
+      "US": "=== The second door opens in 15s ===",
+      "JP": "",
+      "KR": "=== 15s 후에 두 번째 문이 열립니다 ==="
+    }
   },
   "=== 45s后传送 ===": {
     "Translation": "=== Teleport in 45s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 45s后传送 ===",
+      "TW": "=== 45s後傳送 ===",
+      "US": "=== Teleport in 45s ===",
+      "JP": "=== 45s 後に送信 ===",
+      "KR": "=== 45s 후 전송 ==="
+    }
   },
   "=== 20s后传送 ===": {
     "Translation": "=== Teleport in 20s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 20s后传送 ===",
+      "TW": "=== 20s後傳送 ===",
+      "US": "=== Teleport in 20s ===",
+      "JP": "=== 20s 後に送信 ===",
+      "KR": "=== 20s 후 전송 ==="
+    }
   },
   "=== 侧路10s后开启 ===": {
     "Translation": "=== The side path opens in 10s ===",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "=== 侧路10s后开启 ===",
+      "TW": "=== 側路10s後開啟 ===",
+      "US": "=== The side path opens in 10s ===",
+      "JP": "=== サイドルート 10s 後に開く ===",
+      "KR": "=== 측면 경로 10s 후에 열기 ==="
+    }
   },
   "--- 3 ---": {
     "Translation": "--- 3 ---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--- 3 ---",
+      "TW": "--- 3 ---",
+      "US": "--- 3 ---",
+      "JP": "--- 3 ---",
+      "KR": "--- 3 ---"
+    }
   },
   "--- 2 ---": {
     "Translation": "--- 2 ---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--- 2 ---",
+      "TW": "--- 2 ---",
+      "US": "--- 2 ---",
+      "JP": "--- 2 ---",
+      "KR": "--- 2 ---"
+    }
   },
   "--- 1 ---": {
     "Translation": "--- 1 ---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--- 1 ---",
+      "TW": "--- 1 ---",
+      "US": "--- 1 ---",
+      "JP": "--- 1 ---",
+      "KR": "--- 1 ---"
+    }
   }
 }

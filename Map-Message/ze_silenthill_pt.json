@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map by oVo": {
     "Translation": "Map by oVo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：oVo",
+      "TW": "地圖作者：oVo",
+      "US": "Map by oVo",
+      "JP": "マップ制作：oVo",
+      "KR": "맵 제작: oVo"
+    }
   },
   "This is my first map": {
     "Translation": "This is my first map",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图",
+      "TW": "這是我的第一張地圖",
+      "US": "This is my first map",
+      "JP": "これが私の最初の地図です。",
+      "KR": "이것이 제 첫 번째 지도입니다."
+    }
   },
   "It is not good enough": {
     "Translation": "It is not good enough",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不够好",
+      "TW": "不夠好",
+      "US": "It is not good enough",
+      "JP": "十分に良いわけではない。",
+      "KR": "그것은 충분히 좋지 않다"
+    }
   },
   "20s": {
     "Translation": "20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒",
+      "TW": "20秒",
+      "US": "20s",
+      "JP": "20秒",
+      "KR": "20초"
+    }
   },
   "10s": {
     "Translation": "10s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   },
   "5s": {
     "Translation": "5s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   "It's locked": {
     "Translation": "It's locked",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它被锁定",
+      "TW": "它被鎖定",
+      "US": "It's locked",
+      "JP": "閉鎖されている",
+      "KR": "잠겨있다"
+    }
   },
   "I should go back": {
     "Translation": "I should go back",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我应该回来",
+      "TW": "我應該回來",
+      "US": "I should go back",
+      "JP": "戻るべき",
+      "KR": "나는 다시 가야한다"
+    }
   },
   "The toilet is open": {
     "Translation": "The toilet is open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "厕所开放",
+      "TW": "廁所開放",
+      "US": "The toilet is open",
+      "JP": "トイレが開いています。",
+      "KR": "화장실은 열려있다"
+    }
   },
   "-Map by oVo-": {
     "Translation": "-Map by oVo-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图 由 OVo-",
+      "TW": "地圖 由 OVo-",
+      "US": "-Map by oVo-",
+      "JP": "地図は、OVo-",
+      "KR": "- 지도에 의해 OVo-"
+    }
   },
   "-This is my first map-": {
     "Translation": "-This is my first map-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图......",
+      "TW": "這是我的第一張地圖......",
+      "US": "-This is my first map-",
+      "JP": "これが私の最初の地図・・・。",
+      "KR": "이것이 제 첫 카드입니다-"
+    }
   },
   "-It is not good enough-": {
     "Translation": "-It is not good enough-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它不够好......",
+      "TW": "它不夠好......",
+      "US": "-It is not good enough-",
+      "JP": "うまくいかない・・・",
+      "KR": "그것은 충분히 좋지 않다-"
+    }
   }
 }
