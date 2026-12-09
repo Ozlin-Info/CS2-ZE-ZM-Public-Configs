@@ -80,23 +80,38 @@ Order of cvar execution: prefixes -> MapName -> forced folder.
 
 Everything in the `forced` folder are executed on every time the round starts. Only use this part if the map keeps overriding cvar.
 
-## Map-Message 
-Private plugin.
+## Map-Message (ChatHUD)
 
-Regarding the map text translations in CS2, currently it can be done via stripper config (![example here](https://github.com/gflze/CS2-ZE-Configs/blob/main/stripper/ze_minecraft_sakura/default_ents.jsonc)). 
+ChatHUD reads a per-map JSON or JSONC dictionary. Keep the original map message
+exactly as the dictionary key, including punctuation. If no dictionary exists,
+ChatHUD creates an empty JSON file. It does not overwrite existing dictionaries.
 
-However, not everyone knows how to mess with stripper configs. So here we have ChatHud approaches back in CS:GO era. Once the map texts are generated in .json file, it can be edited and overridden the "default" field to display the English translation.
+| Field | Meaning |
+| --- | --- |
+| `M-Bool` | Controls whether this message is shown in chat. `true` or omitted shows it; `false` hides it. This does not disable its countdown. |
+| `Timer` | Seconds. `-1` or omitted keeps automatic detection; `0` suppresses the countdown; a positive integer overrides its duration, subject to the renderer's limits and the remaining round time. Changing the on-screen countdown requires a compatible CountdownCompat deployment. |
+| `MultiLang` | Per-client translations: `CN` (Simplified Chinese), `TW` (Traditional Chinese), `US` (English), `JP` (Japanese), and `KR` (Korean). Other client languages use English. If the selected translation is missing, the original message is shown. |
 
-You may see this approach in Chinese CS2 zombie escape communities where they override English text to Chinese. And we are doing the opposite here.
+Some dictionaries in this repository still use the legacy `Translation` and
+`Value` fields. The SwiftlyS2 version reads localized text from `MultiLang`;
+move a legacy English translation to `MultiLang.US` to use it with that version.
+`Value` is not a countdown setting.
 
-**Example Structure**
 ```json
-  "（僵尸10秒后传送 快跑(▽)）": { // Original text. Do not modify this line.
-    "Translation": "(Zombies will teleport in 10 seconds, run! (▽))", // Overridden text to be displayed in game
-    "M-Bool": false, // Reserved field for future implementation
-    "Value": 0 // Reserved field for future implementation
-  },
+{
+  "（僵尸10秒后传送 快跑(▽)）": {
+    "MultiLang": {
+      "US": "(Zombies will teleport in 10 seconds. Run!)"
+    },
+    "M-Bool": true,
+    "Timer": -1
+  }
+}
 ```
+
+Translation override defaults to enabled. Set `"Override": false` in ChatHUD's
+plugin configuration to turn it off. An optional `@ m:ss` in chat is the
+projected round time remaining when the countdown ends, not its duration.
 
 ## RockTheVote 
 Plugin modified by @oz-lin, from https://github.com/Oz-Lin/cs2-rockthevote 
