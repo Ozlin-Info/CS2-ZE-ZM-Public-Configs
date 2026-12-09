@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Enter the lost land in 20 seconds": {
     "Translation": "Enter the lost land in 20 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "zombieTP 20": {
     "Translation": "zombieTP 20",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "We need to defend for 20 seconds": {
     "Translation": "We need to defend for 20 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "zombieTP 30": {
     "Translation": "zombieTP 30",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

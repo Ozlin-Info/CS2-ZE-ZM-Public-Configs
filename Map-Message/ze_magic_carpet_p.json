@@ -2,18 +2,18 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " Map by Soft Serve ": {
     "Translation": " Map by Soft Serve ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Carpet is leaving in 10 seconds ": {
     "Translation": " Carpet is leaving in 10 seconds ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

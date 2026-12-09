@@ -2,53 +2,53 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "= = = WARNING HUMANS 1/2 : You can't go never by water.  = = =": {
     "Translation": "= = = WARNING HUMANS 1/2 : You can't go never by water.  = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = WARNING HUMANS 2/2 : Only zombies can enter.  = = =": {
     "Translation": "= = = WARNING HUMANS 2/2 : Only zombies can enter.  = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = CURRENT ARENA 1 / 8  = = =": {
     "Translation": "= = = CURRENT ARENA 1 / 8  = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = 10 Second Doors Opening = = =": {
     "Translation": "= = = 10 Second Doors Opening = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = Doors Open = = =": {
     "Translation": "= = = Doors Open = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = CURRENT ARENA 2 / 8  = = =": {
     "Translation": "= = = CURRENT ARENA 2 / 8  = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = Jump Down  = = =": {
     "Translation": "= = = Jump Down  = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = 5 Second Zombie TP Activating = = =": {
     "Translation": "= = = 5 Second Zombie TP Activating = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "= = = Zombie TP Activate = = =": {
     "Translation": "= = = Zombie TP Activate = = =",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

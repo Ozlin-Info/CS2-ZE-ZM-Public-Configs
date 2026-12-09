@@ -2,43 +2,43 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " STAGE 1 : GARDEN MODE": {
     "Translation": " STAGE 1 : GARDEN MODE",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Map made by Moray ": {
     "Translation": " Map made by Moray ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Special thanks to hobbit ": {
     "Translation": " Special thanks to hobbit ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " HOLD 20 SECONDS ": {
     "Translation": " HOLD 20 SECONDS ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " PLAYER HAS PICKED UP ZOMBIE GRAVITY ": {
     "Translation": " PLAYER HAS PICKED UP ZOMBIE GRAVITY ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " PLAYER HAS PICKED UP ZOMBIE HEAL ": {
     "Translation": " PLAYER HAS PICKED UP ZOMBIE HEAL ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " ROUTE1 : HOLD 20 SECONDS ": {
     "Translation": " ROUTE1 : HOLD 20 SECONDS ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

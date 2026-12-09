@@ -2,103 +2,103 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "warmup": {
     "Translation": "warmup",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "warmup 50s": {
     "Translation": "warmup 50s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "warmup 40s": {
     "Translation": "warmup 40s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "warmup 30s": {
     "Translation": "warmup 30s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "warmup 10s": {
     "Translation": "warmup 10s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "warmup done": {
     "Translation": "warmup done",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "OPENING IN 25s": {
     "Translation": "OPENING IN 25s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "OPENING": {
     "Translation": "OPENING",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "OPENING IN 20s": {
     "Translation": "OPENING IN 20s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "OPENING IN 5s": {
     "Translation": "OPENING IN 5s",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "looks like these tubes can be broken": {
     "Translation": "looks like these tubes can be broken",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "ok we broke all the tubes": {
     "Translation": "ok we broke all the tubes",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Erm looks like its flooding": {
     "Translation": "Erm looks like its flooding",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "uh oh the doors are opening again": {
     "Translation": "uh oh the doors are opening again",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Pillar ascending in 60s ": {
     "Translation": " Pillar ascending in 60s ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Pillar ascending in 45s ": {
     "Translation": " Pillar ascending in 45s ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Pillar ascending in 30s ": {
     "Translation": " Pillar ascending in 30s ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Pillar ascending in 15s ": {
     "Translation": " Pillar ascending in 15s ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Pillar ascending in 5s ": {
     "Translation": " Pillar ascending in 5s ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
