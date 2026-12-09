@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Map created by Bart": {
     "Translation": "Map created by Bart",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Door will open in 15 seconds": {
     "Translation": "Door will open in 15 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Spawn teleport will activate in 15 seconds": {
     "Translation": "Spawn teleport will activate in 15 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Hold for 30 seconds": {
     "Translation": "Hold for 30 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

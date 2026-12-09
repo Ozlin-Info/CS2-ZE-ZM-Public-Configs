@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Welcome to EORZEA": {
     "Translation": "Welcome to EORZEA",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "LEVEL 1 - THE COIL OF BAHAMUT": {
     "Translation": "LEVEL 1 - THE COIL OF BAHAMUT",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Reached Allagan Door. Defend for 30 seconds": {
     "Translation": "Reached Allagan Door. Defend for 30 seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Allagan Door opened. Lets Mosey!": {
     "Translation": "Allagan Door opened. Lets Mosey!",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

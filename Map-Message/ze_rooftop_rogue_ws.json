@@ -2,28 +2,28 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " Stage1 ": {
     "Translation": " Stage1 ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Map made by Moray ": {
     "Translation": " Map made by Moray ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " port by ws ": {
     "Translation": " port by ws ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Hold for 25 seconds ": {
     "Translation": " Hold for 25 seconds ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

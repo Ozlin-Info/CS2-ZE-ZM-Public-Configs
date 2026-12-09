@@ -2,23 +2,23 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " Door opening in 15 sec ": {
     "Translation": " Door opening in 15 sec ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Second door opening in 10 seconds ": {
     "Translation": " Second door opening in 10 seconds ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Boat leaving in 20 sec ": {
     "Translation": " Boat leaving in 20 sec ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
