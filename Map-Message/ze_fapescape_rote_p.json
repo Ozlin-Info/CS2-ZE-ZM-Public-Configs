@@ -2,38 +2,38 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " Level 1 ": {
     "Translation": " Level 1 ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Turning music on ": {
     "Translation": " Turning music on ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Player has picked up Lego Maker ": {
     "Translation": " Player has picked up Lego Maker ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " It has 10 uses ": {
     "Translation": " It has 10 uses ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Player has picked up Pushgun ": {
     "Translation": " Player has picked up Pushgun ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " It has unlimited uses ": {
     "Translation": " It has unlimited uses ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

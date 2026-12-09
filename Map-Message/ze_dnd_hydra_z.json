@@ -2,13 +2,13 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "20 seconds until rocks are cleared": {
     "Translation": "20 seconds until rocks are cleared",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
