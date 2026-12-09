@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By Dege151": {
     "Translation": "Map By Dege151",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Dege151",
+      "TW": "地圖作者：Dege151",
+      "US": "Map by Dege151",
+      "JP": "マップ制作：Dege151",
+      "KR": "맵 제작: Dege151"
+    }
   },
   "Playing clockworkphilippklein": {
     "Translation": "Playing clockworkphilippklein",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩手表菲利普克莱恩",
+      "TW": "玩手錶菲利普克萊恩",
+      "US": "Playing clockworkphilippklein",
+      "JP": "時計フィリップクレーン",
+      "KR": "시계 플레이 필립프클린"
+    }
   },
   "Will be opened in 30 sec": {
     "Translation": "Will be opened in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒内开放",
+      "TW": "30秒內開放",
+      "US": "Will be opened in 30 sec",
+      "JP": "30秒で開きます。",
+      "KR": "30초 안에 열릴 예정입니다."
+    }
   },
   "Will be opened in 25 sec": {
     "Translation": "Will be opened in 25 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25秒内开放",
+      "TW": "25秒內開放",
+      "US": "Will be opened in 25 sec",
+      "JP": "25秒で開きます。",
+      "KR": "25초 안에 열릴 예정입니다."
+    }
   },
   "Teleport will be useable in 20 sec": {
     "Translation": "Teleport will be useable in 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport will be useable in 20 sec",
+      "JP": "テレポートは20秒で利用可能になります。",
+      "KR": "텔레포트는 20초 안에 사용할 수 있습니다."
+    }
   },
   "Playing  As The Cycle Goes On": {
     "Translation": "Playing  As The Cycle Goes On",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按循环走进游戏",
+      "TW": "按迴圈走進遊戲",
+      "US": "Playing  As The Cycle Goes On",
+      "JP": "サイクルが続くように遊ぶ。",
+      "KR": "사이클이 진행되는 동안 플레이"
+    }
   },
   "Will be opened in 45 sec": {
     "Translation": "Will be opened in 45 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在45秒内开放",
+      "TW": "在45秒內開放",
+      "US": "Will be opened in 45 sec",
+      "JP": "45秒で開きます。",
+      "KR": "45초 안에 열릴 예정입니다."
+    }
   },
   "Teleport will be useable in 30 sec": {
     "Translation": "Teleport will be useable in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport will be useable in 30 sec",
+      "JP": "テレポートは30秒で利用可能になります。",
+      "KR": "텔레포트는 30초 안에 사용할 수 있습니다."
+    }
   },
   "Zombie ladder!!! 10 sec": {
     "Translation": "Zombie ladder!!! 10 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie ladder!!! 10 sec",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Playing Time Will Catch Me First": {
     "Translation": "Playing Time Will Catch Me First",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩时间会先抓我",
+      "TW": "玩時間會先抓我",
+      "US": "Playing Time Will Catch Me First",
+      "JP": "ゲームタイムが最初に私を捕まえる",
+      "KR": "게임 시간은 먼저 나를 잡을 것이다"
+    }
   },
   "Will be opened in 50 sec": {
     "Translation": "Will be opened in 50 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50秒内开放",
+      "TW": "50秒內開放",
+      "US": "Will be opened in 50 sec",
+      "JP": "50秒で開きます。",
+      "KR": "50초 안에 열릴 예정입니다."
+    }
   },
   "TP will be useable in 30 sec": {
     "Translation": "TP will be useable in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "TP 可在 30 秒内使用",
+      "TW": "TP 可在 30 秒內使用",
+      "US": "TP will be useable in 30 sec",
+      "JP": "TPは30秒で利用できます。",
+      "KR": "TP는 30초 이내에 사용할 수 있습니다."
+    }
   },
   "Elevator will be ready in 30 sec": {
     "Translation": "Elevator will be ready in 30 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在30秒内完成",
+      "TW": "電梯將在30秒內完成",
+      "US": "Elevator will be ready in 30 sec",
+      "JP": "エレベーターは30秒で準備が整います。",
+      "KR": "엘리베이터는 30초 안에 준비될 예정입니다."
+    }
   },
   "Follow the chat": {
     "Translation": "Follow the chat",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随聊天",
+      "TW": "跟隨聊天",
+      "US": "Follow the chat",
+      "JP": "チャットに従う",
+      "KR": "채팅을 따르세요"
+    }
   },
   "=North=": {
     "Translation": "=North=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= 北=",
+      "TW": "= 北=",
+      "US": "=North=",
+      "JP": "= 北=",
+      "KR": "= 북쪽 ="
+    }
   },
   "=South=": {
     "Translation": "=South=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "南方=",
+      "TW": "南方=",
+      "US": "=South=",
+      "JP": "= 南=",
+      "KR": "남쪽 = 남쪽"
+    }
   },
   "=West=": {
     "Translation": "=West=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西 = 西 =",
+      "TW": "西 = 西 =",
+      "US": "=West=",
+      "JP": "西=西=",
+      "KR": "서쪽 = 서쪽"
+    }
   },
   "=East=": {
     "Translation": "=East=",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "东方=",
+      "TW": "東方=",
+      "US": "=East=",
+      "JP": "東=",
+      "KR": "동쪽 ="
+    }
   },
   "Playing clockwork-philipp-klein": {
     "Translation": "Playing clockwork-philipp-klein",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩手表工作 - 菲利普 - 轻",
+      "TW": "玩手錶工作 - 菲利普 - 輕",
+      "US": "Playing clockwork-philipp-klein",
+      "JP": "時計・フィリップ・クレーン",
+      "KR": "시계 작업 - 필립 클레인"
+    }
   },
   "-=North=-": {
     "Translation": "-=North=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "北方 = -",
+      "TW": "北方 = -",
+      "US": "-=North=-",
+      "JP": "北=北=",
+      "KR": "- = 북쪽 = -"
+    }
   },
   "-=West=-": {
     "Translation": "-=West=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西方=西方=",
+      "TW": "西方=西方=",
+      "US": "-=West=-",
+      "JP": "西=西=西=西",
+      "KR": "서쪽 = 서쪽 = 서쪽 = 서쪽"
+    }
   },
   "-=South=-": {
     "Translation": "-=South=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "南方=南方=",
+      "TW": "南方=南方=",
+      "US": "-=South=-",
+      "JP": "南=南=",
+      "KR": "남쪽 = 남쪽 ="
+    }
   },
   "-=East=-": {
     "Translation": "-=East=-",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "东方 = -",
+      "TW": "東方 = -",
+      "US": "-=East=-",
+      "JP": "東=東=",
+      "KR": "- = 동쪽 = -"
+    }
   }
 }

@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map made by martijn (GhostDog)": {
     "Translation": "Map made by martijn (GhostDog)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：martijn (GhostDog)",
+      "TW": "地圖作者：martijn (GhostDog)",
+      "US": "Map by martijn (GhostDog)",
+      "JP": "マップ制作：martijn (GhostDog)",
+      "KR": "맵 제작: martijn (GhostDog)"
+    }
   },
   "Special thanks to MAPEADORES mapping community": {
     "Translation": "Special thanks to MAPEADORES mapping community",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢MAPEADORES地图社区",
+      "TW": "特別感謝MAPEADORES地圖社群",
+      "US": "Special thanks to MAPEADORES mapping community",
+      "JP": "MAPEADORES マッピングコミュニティのおかげです。",
+      "KR": "MAPEADORES 지도 커뮤니티에 대한 특별한 감사"
+    }
   },
   "Door will open in 20 sec": {
     "Translation": "Door will open in 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "Find the correct doors": {
     "Translation": "Find the correct doors",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找到正确的门",
+      "TW": "找到正確的門",
+      "US": "Find the correct doors",
+      "JP": "正しいドアを見つける",
+      "KR": "올바른 문을 찾아라."
+    }
   },
   "Watch out for the doors and the trap doors hahaha": {
     "Translation": "Watch out for the doors and the trap doors hahaha",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看着门和陷阱门,哈哈哈",
+      "TW": "看著門和陷阱門,哈哈哈",
+      "US": "Watch out for the doors and the trap doors hahaha",
+      "JP": "ドアと穴のドアを眺めるハッハー",
+      "KR": "문을 쳐다보며, 함정 문을 쳐다보며,"
+    }
   },
   "Way will open in 20sec": {
     "Translation": "Way will open in 20sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内开通",
+      "TW": "20秒內開通",
+      "US": "Way will open in 20sec",
+      "JP": "20秒以内に開く。",
+      "KR": "20초 안에 길이 열립니다."
+    }
   },
   "Defend for 20 sec": {
     "Translation": "Defend for 20 sec",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Defend for 20 sec",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "Back quick !!!!!!!": {
     "Translation": "Back quick !!!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快速回来!!!",
+      "TW": "快速回來!!!",
+      "US": "Back quick !!!!!!!",
+      "JP": "早く戻ってきます!!!",
+      "KR": "빠르게 돌아오세요!!"
+    }
   },
   "Jump off": {
     "Translation": "Jump off",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳出",
+      "TW": "跳出",
+      "US": "Jump off",
+      "JP": "ジャンプ",
+      "KR": "뛰어내리"
+    }
   }
 }

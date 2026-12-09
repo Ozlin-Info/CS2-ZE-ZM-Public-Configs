@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Hey there! Welcome to ze_colors ": {
     "Translation": " Hey there! Welcome to ze_colors ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到 ze_colors",
+      "TW": "歡迎來到 ze_colors",
+      "US": "Hey there! Welcome to ze_colors",
+      "JP": "",
+      "KR": "오신 것을 환영합니다 ze_colors"
+    }
   },
   " Believe it or not this map was once a tutorial and twice a duck! ": {
     "Translation": " Believe it or not this map was once a tutorial and twice a duck! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "相信还是不相信,这张地图曾经是教程,两次是教练!",
+      "TW": "相信還是不相信,這張地圖曾經是教程,兩次是教練!",
+      "US": "Believe it or not this map was once a tutorial and twice a duck!",
+      "JP": "",
+      "KR": "믿거나 믿지 마십시오 이 지도는 한 번 튜토리얼이었고 두 번 듀크였습니다!"
+    }
   },
   " Level: Lemon ": {
     "Translation": " Level: Lemon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "分类:Lemon",
+      "TW": "分類:Lemon",
+      "US": "Level: Lemon",
+      "JP": "レベル:レモン",
+      "KR": "레몬 : 레몬"
+    }
   },
   " This level looks like good old Louisiana: lines and squares all along the little lonely land ": {
     "Translation": " This level looks like good old Louisiana: lines and squares all along the little lonely land ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个层次看起来很古老的路易斯安那:沿着小孤独的土地沿着线路和广场",
+      "TW": "這個層次看起來很古老的路易斯安那:沿著小孤獨的土地沿著線路和廣場",
+      "US": "This level looks like good old Louisiana: lines and squares all along the little lonely land",
+      "JP": "このレベルは古いルイジアナのように見えます:小さな孤独な土地に沿ってラインと広場",
+      "KR": "이 레벨은 좋은 오래된 루이지애나처럼 보입니다 : 작은 외로운 땅을 따라 라인과 광장"
+    }
   },
   " GET GOING! Tension has been built in the spawn area! ": {
     "Translation": " GET GOING! Tension has been built in the spawn area! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "GET GOING! 紧张已经建立在喷泉区!",
+      "TW": "GET GOING! 緊張已經建立在噴泉區!",
+      "US": "GET GOING! Tension has been built in the spawn area!",
+      "JP": "こんにちは! ストレッチはスパウンエリアで作られました!",
+      "KR": "가져 가라!전압은 스파우나 지역에 건설되었습니다!"
+    }
   }
 }

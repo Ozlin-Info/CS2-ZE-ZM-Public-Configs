@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD": {
     "Translation": "MAP BY BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "TW": "地圖作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "US": "Map by BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "JP": "マップ制作：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "KR": "맵 제작: BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD"
+    }
   },
   " There's something strange with this place... ": {
     "Translation": " There's something strange with this place... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方有什么奇怪的......",
+      "TW": "這個地方有什麼奇怪的......",
+      "US": "There's something strange with this place...",
+      "JP": "この場所に何か不思議なものがある...",
+      "KR": "이 곳에 이상한 것이 있다."
+    }
   },
   " Why is everything so... blue ?": {
     "Translation": " Why is everything so... blue ?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "为什么一切都如此......蓝色?",
+      "TW": "為什麼一切都如此......藍色?",
+      "US": "Why is everything so... blue ?",
+      "JP": "なんでこんなに・・・青い?",
+      "KR": "왜 모든 것이 그렇게 ... 파란색?"
+    }
   },
   " The door is open and the block is gone ! ": {
     "Translation": " The door is open and the block is gone ! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门已经打开了,块已经消失了。",
+      "TW": "門已經開啟了,塊已經消失了。",
+      "US": "The door is open and the block is gone !",
+      "JP": "ドアが開いて、ブロックが消えた!",
+      "KR": "문이 열리고 블록이 사라졌다!"
+    }
   },
   " Zombies TP in 10 seconds ": {
     "Translation": " Zombies TP in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   " DOOR OPENS IN 10 SECONDS ": {
     "Translation": " DOOR OPENS IN 10 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   " DOOR OPENS IN 20 SECONDS ": {
     "Translation": " DOOR OPENS IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " DEFEND 20 SECONDS FOR THE DOOR TO CLOSE ": {
     "Translation": " DEFEND 20 SECONDS FOR THE DOOR TO CLOSE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守20秒,门关闭",
+      "TW": "防守20秒,門關閉",
+      "US": "DEFEND 20 SECONDS FOR THE DOOR TO CLOSE",
+      "JP": "20秒間、ドアを閉じる",
+      "KR": "문을 닫기 위해 20초를 방어한다."
+    }
   }
 }

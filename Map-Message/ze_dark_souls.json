@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE_DARK_SOULS ": {
     "Translation": " ZE_DARK_SOULS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_DARK_SOULS",
+      "TW": "ZE_DARK_SOULS",
+      "US": "ZE_DARK_SOULS",
+      "JP": "ZE_DARK_SOULS",
+      "KR": "ZE_DARK_SOULS"
+    }
   },
   " Version 1.0.1.3 ": {
     "Translation": " Version 1.0.1.3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本 1.0.1.3",
+      "TW": "版本 1.0.1.3",
+      "US": "Version 1.0.1.3",
+      "JP": "バージョン 1.0.1.3",
+      "KR": "버전 1.0.1.3"
+    }
   },
   " Map by HaRyDe. Microsoft. Kotya ": {
     "Translation": " Map by HaRyDe. Microsoft. Kotya ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：HaRyDe. Microsoft. Kotya",
+      "TW": "地圖作者：HaRyDe. Microsoft. Kotya",
+      "US": "Map by HaRyDe. Microsoft. Kotya",
+      "JP": "マップ制作：HaRyDe. Microsoft. Kotya",
+      "KR": "맵 제작: HaRyDe. Microsoft. Kotya"
+    }
   },
   " Special thanks to Brunelazo343 for custom skins ": {
     "Translation": " Special thanks to Brunelazo343 for custom skins ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 Brunelazo343 为自定义皮肤",
+      "TW": "特別感謝 Brunelazo343 為自定義皮膚",
+      "US": "Special thanks to Brunelazo343 for custom skins",
+      "JP": "特別のおかげで Brunelazo343 カスタマイズされた皮膚",
+      "KR": "특별한 덕분에 Brunelazo343 사용자 지정 피부"
+    }
   },
   " The Lower Asylum gates will open in 15 seconds ": {
     "Translation": " The Lower Asylum gates will open in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下级难民门将在15秒内开放",
+      "TW": "下級難民門將在15秒內開放",
+      "US": "The Lower Asylum gates will open in 15 seconds",
+      "JP": "下のアシルム門が15秒で開かれる。",
+      "KR": "낮은 난민 문은 15초 안에 열립니다."
+    }
   },
   " The Asylum Main gates will open will open in 25 seconds ": {
     "Translation": " The Asylum Main gates will open will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难民大门将在25秒内开放",
+      "TW": "難民大門將在25秒內開放",
+      "US": "The Asylum Main gates will open will open in 25 seconds",
+      "JP": "アシルム・メイン・ゲートが開かれる25秒で開かれる。",
+      "KR": "난민의 주요 문은 25초 안에 열릴 예정입니다."
+    }
   },
   " Version 1.0.2.0 ": {
     "Translation": " Version 1.0.2.0 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Version 1.0.2.0",
+      "JP": "",
+      "KR": ""
+    }
   },
   " The Lower Asylum gates will open in 5 seconds ": {
     "Translation": " The Lower Asylum gates will open in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下级难民门将在5秒内开放",
+      "TW": "下級難民門將在5秒內開放",
+      "US": "The Lower Asylum gates will open in 5 seconds",
+      "JP": "5秒以内にアシルムのドアが開かれる。",
+      "KR": "5초 안에 아실 문이 열릴 예정입니다."
+    }
   },
   " Zombies got there before humans! You lost! ": {
     "Translation": " Zombies got there before humans! You lost! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸在人类面前!你失去了!",
+      "TW": "殭屍在人類面前!你失去了!",
+      "US": "Zombies got there before humans! You lost!",
+      "JP": "ゾンビは人間の前にやってきた! あなたは失われた!",
+      "KR": "좀비가 인간 앞에 왔습니다!당신은 잃어 버렸습니다!"
+    }
   },
   " The Asylum Main gates will open in 25 seconds ": {
     "Translation": " The Asylum Main gates will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "难民大门将在25秒内开放",
+      "TW": "難民大門將在25秒內開放",
+      "US": "The Asylum Main gates will open in 25 seconds",
+      "JP": "アシュリウム・メイン・ゲートが25秒でオープン",
+      "KR": "25초 안에 아시민의 주요 문이 열릴 예정입니다."
+    }
   },
   " Version 1.0.2.1 ": {
     "Translation": " Version 1.0.2.1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本 1.0.2.1",
+      "TW": "版本 1.0.2.1",
+      "US": "Version 1.0.2.1",
+      "JP": "バージョン 1.0.2.1",
+      "KR": ""
+    }
   },
   " Map by HaRyDe. Microrost. Kotya. Friend ": {
     "Translation": " Map by HaRyDe. Microrost. Kotya. Friend ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：HaRyDe. Microrost. Kotya. Friend",
+      "TW": "地圖作者：HaRyDe. Microrost. Kotya. Friend",
+      "US": "Map by HaRyDe. Microrost. Kotya. Friend",
+      "JP": "マップ制作：HaRyDe. Microrost. Kotya. Friend",
+      "KR": "맵 제작: HaRyDe. Microrost. Kotya. Friend"
+    }
   },
   " Version 1.0.2.3 ": {
     "Translation": " Version 1.0.2.3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本 1.0.2.3",
+      "TW": "版本 1.0.2.3",
+      "US": "Version 1.0.2.3",
+      "JP": "バージョン 1.0.2.3",
+      "KR": ""
+    }
   },
   " Version 1.0.2.4 ": {
     "Translation": " Version 1.0.2.4 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "版本 1.0.2.4",
+      "TW": "版本 1.0.2.4",
+      "US": "Version 1.0.2.4",
+      "JP": "バージョン 1.0.2.4",
+      "KR": "버전 1.0.2.4"
+    }
   }
 }

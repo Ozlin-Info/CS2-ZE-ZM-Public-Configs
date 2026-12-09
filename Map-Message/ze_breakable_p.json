@@ -1,79 +1,184 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "BREAK CRATES AND GET ON IT TO ESCAPE FROM MOTHER ZOMBIE": {
     "Translation": "BREAK CRATES AND GET ON IT TO ESCAPE FROM MOTHER ZOMBIE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破裂缝,逃离母亲僵尸",
+      "TW": "打破裂縫,逃離母親殭屍",
+      "US": "BREAK CRATES AND GET ON IT TO ESCAPE FROM MOTHER ZOMBIE",
+      "JP": "マザー・ゾンビから逃げるために、クローゼットを破壊し、それを取る。",
+      "KR": "어머니 좀비에서 벗어나기 위해 붕괴하고 그것을 얻습니다."
+    }
   },
   "MAP BY LeGrem": {
     "Translation": "MAP BY LeGrem",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：LeGrem",
+      "TW": "地圖作者：LeGrem",
+      "US": "Map by LeGrem",
+      "JP": "マップ制作：LeGrem",
+      "KR": "맵 제작: LeGrem"
+    }
   },
   "RUN": {
     "Translation": "RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "COVER 30s": {
     "Translation": "COVER 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖30s",
+      "TW": "覆蓋30s",
+      "US": "COVER 30s",
+      "JP": "カバー 30s",
+      "KR": "덮개 30"
+    }
   },
   "PREPARE TO RUN - TAKE THE RIGHT DOOR": {
     "Translation": "PREPARE TO RUN - TAKE THE RIGHT DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "准备好跑步 - 拿走右门",
+      "TW": "準備好跑步 - 拿走右門",
+      "US": "PREPARE TO RUN - TAKE THE RIGHT DOOR",
+      "JP": "走る準備 - 右のドアを取る",
+      "KR": "오른쪽 문을 가져오라 - 곧바로 가라"
+    }
   },
   "COVER 35s": {
     "Translation": "COVER 35s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "覆盖 35s",
+      "TW": "覆蓋 35s",
+      "US": "COVER 35s",
+      "JP": "カバー 35s",
+      "KR": "덮개 35S"
+    }
   },
   "FIND GREEN LIGHT DOOR": {
     "Translation": "FIND GREEN LIGHT DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "寻找绿灯门",
+      "TW": "尋找綠燈門",
+      "US": "FIND GREEN LIGHT DOOR",
+      "JP": "グリーンライトドア",
+      "KR": ""
+    }
   },
   "BREAK THE CORRECT WALLS": {
     "Translation": "BREAK THE CORRECT WALLS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破正确的墙壁",
+      "TW": "打破正確的牆壁",
+      "US": "BREAK THE CORRECT WALLS",
+      "JP": "正しい壁を破る",
+      "KR": "올바른 벽을 뚫고"
+    }
   },
   "ZOMBIES PROTECTION ACTIVATED ! HURRY UP": {
     "Translation": "ZOMBIES PROTECTION ACTIVATED ! HURRY UP",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES PROTECTION ACTIVATED ! HURRY UP",
+      "JP": "ゾンビ保護活動! 動き出し!",
+      "KR": ""
+    }
   },
   "BREAK THE BLOCKING PILLAR OR COVER 1 MINUTE": {
     "Translation": "BREAK THE BLOCKING PILLAR OR COVER 1 MINUTE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破封锁电池或覆盖1分钟",
+      "TW": "打破封鎖電池或覆蓋1分鐘",
+      "US": "BREAK THE BLOCKING PILLAR OR COVER 1 MINUTE",
+      "JP": "ブロックパイラルを破壊または1分間カバーする",
+      "KR": "블록 킬러를 깨거나 1 분 동안 커버하십시오."
+    }
   },
   "RUN TO THE OTHER SIDE OF THE BRIDGE": {
     "Translation": "RUN TO THE OTHER SIDE OF THE BRIDGE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到桥的另一边",
+      "TW": "走到橋的另一邊",
+      "US": "RUN TO THE OTHER SIDE OF THE BRIDGE",
+      "JP": "橋の向こう側へ向かう。",
+      "KR": "다리의 다른 측면으로 가기"
+    }
   },
   "SHOOT THE BRIDGE": {
     "Translation": "SHOOT THE BRIDGE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射击桥梁",
+      "TW": "射擊橋樑",
+      "US": "SHOOT THE BRIDGE",
+      "JP": "橋を撃つ",
+      "KR": "다리를 쏘다"
+    }
   },
   "OR COVER 1 MINUTE": {
     "Translation": "OR COVER 1 MINUTE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "或覆盖1分钟",
+      "TW": "或覆蓋1分鐘",
+      "US": "OR COVER 1 MINUTE",
+      "JP": "1分をカバーする",
+      "KR": "덮개 1분"
+    }
   },
   "30s LEFT": {
     "Translation": "30s LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   }
 }

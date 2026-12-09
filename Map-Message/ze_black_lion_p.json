@@ -1,169 +1,418 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZOMBIES SEEN AT BLACK LION SWIMMING POOLS ": {
     "Translation": " ZOMBIES SEEN AT BLACK LION SWIMMING POOLS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑狮子游泳的僵尸",
+      "TW": "黑獅子游泳的殭屍",
+      "US": "ZOMBIES SEEN AT BLACK LION SWIMMING POOLS",
+      "JP": "ゾンビが黒ライオンに泳いでいるのを見る",
+      "KR": ""
+    }
   },
   " ZOMBIES ARE INFECTING THE AIR ": {
     "Translation": " ZOMBIES ARE INFECTING THE AIR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸正在污染空气",
+      "TW": "殭屍正在汙染空氣",
+      "US": "ZOMBIES ARE INFECTING THE AIR",
+      "JP": "ゾンビが空気を汚す",
+      "KR": "좀비가 공기를 감염시킨다"
+    }
   },
   " HUMANS MUST SURVIVE FOR 1.5 MINUTES ": {
     "Translation": " HUMANS MUST SURVIVE FOR 1.5 MINUTES ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类必须生存 1.5 分钟",
+      "TW": "人類必須生存 1.5 分鐘",
+      "US": "HUMANS MUST SURVIVE FOR 1.5 MINUTES",
+      "JP": "",
+      "KR": "인간은 1.5분 동안 살아남아야 한다."
+    }
   },
   " 45 SECONDS UNTIL AIR BECOMES TOXIC ": {
     "Translation": " 45 SECONDS UNTIL AIR BECOMES TOXIC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空气中毒45秒",
+      "TW": "空氣中毒45秒",
+      "US": "45 SECONDS UNTIL AIR BECOMES TOXIC",
+      "JP": "45秒間、空気中毒",
+      "KR": "45초간 공기가 독성이 없어지기"
+    }
   },
   " 10 SECONDS UNTIL AIR BECOMES FULLY TOXIC ": {
     "Translation": " 10 SECONDS UNTIL AIR BECOMES FULLY TOXIC ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒钟的空气充满毒性",
+      "TW": "10秒鐘的空氣充滿毒性",
+      "US": "10 SECONDS UNTIL AIR BECOMES FULLY TOXIC",
+      "JP": "10秒間、空気は毒性に満ちています。",
+      "KR": "10초 동안 공기가 독성으로 가득 차있다."
+    }
   },
   " GET INSIDE THE BUILDING ": {
     "Translation": " GET INSIDE THE BUILDING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入建筑物",
+      "TW": "進入建築物",
+      "US": "GET INSIDE THE BUILDING",
+      "JP": "建物の中に入る",
+      "KR": "건물 안으로 들어가서"
+    }
   },
   " 3 ": {
     "Translation": " 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   " 2 ": {
     "Translation": " 2 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   " 1 ": {
     "Translation": " 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   " BLACK LION SWIMMING POOLS CONTAMINATED ": {
     "Translation": " BLACK LION SWIMMING POOLS CONTAMINATED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "黑狮子游泳 波尔斯污染",
+      "TW": "黑獅子游泳 波爾斯汙染",
+      "US": "BLACK LION SWIMMING POOLS CONTAMINATED",
+      "JP": "ブラックライオン 水泳ポール 汚染",
+      "KR": "블랙 레온 수영 폴스 감염"
+    }
   },
   " DRAINING PUMPS ACTIVATED ": {
     "Translation": " DRAINING PUMPS ACTIVATED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激活的吸尘器",
+      "TW": "啟用的吸塵器",
+      "US": "DRAINING PUMPS ACTIVATED",
+      "JP": "アクティベート ドライニング ポンプ",
+      "KR": "펌프 활성화"
+    }
   },
   " PUMP FAILURE IMMINENT ": {
     "Translation": " PUMP FAILURE IMMINENT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "PUMP 即时失败",
+      "TW": "PUMP 即時失敗",
+      "US": "PUMP FAILURE IMMINENT",
+      "JP": "ポンポンポンポンポン",
+      "KR": "펌프 실패 즉시"
+    }
   },
   " PUMPS DAMAGED ": {
     "Translation": " PUMPS DAMAGED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "吸尘器 打破",
+      "TW": "吸塵器 打破",
+      "US": "PUMPS DAMAGED",
+      "JP": "ポンプダマグ",
+      "KR": "펌프 망가진"
+    }
   },
   " WARNING - INCOMING FLOODS ": {
     "Translation": " WARNING - INCOMING FLOODS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "警告 - 降水",
+      "TW": "警告 - 降水",
+      "US": "WARNING - INCOMING FLOODS",
+      "JP": "注:入流量",
+      "KR": "경고 - 수입 물"
+    }
   },
   " DOORS ARE ABOUT TO LOCK..... ": {
     "Translation": " DOORS ARE ABOUT TO LOCK..... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是关闭的......",
+      "TW": "門是關閉的......",
+      "US": "DOORS ARE ABOUT TO LOCK.....",
+      "JP": "ドアは閉じること・・・。",
+      "KR": "문을 닫는 것에 대해서는 ..."
+    }
   },
   " ALL DOORS LOCKED ": {
     "Translation": " ALL DOORS LOCKED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有门都关闭",
+      "TW": "所有門都關閉",
+      "US": "ALL DOORS LOCKED",
+      "JP": "すべてのドア閉鎖",
+      "KR": "모든 문이 닫혀 있습니다."
+    }
   },
   " TOXIC AIR LEVELS RETURNING TO NORMAL ": {
     "Translation": " TOXIC AIR LEVELS RETURNING TO NORMAL ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毒性空气水平恢复正常",
+      "TW": "毒性空氣水平恢復正常",
+      "US": "TOXIC AIR LEVELS RETURNING TO NORMAL",
+      "JP": "毒性空気レベルが正常に戻る",
+      "KR": "독성 공기 수준이 정상으로 돌아온다."
+    }
   },
   " 10 SECONDS BEFORE ESCAPE DOORS OPEN ": {
     "Translation": " 10 SECONDS BEFORE ESCAPE DOORS OPEN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒前,门开了。",
+      "TW": "10秒前,門開了。",
+      "US": "10 SECONDS BEFORE ESCAPE DOORS OPEN",
+      "JP": "10秒前 ドアが開く",
+      "KR": "도망치기 10초 전에 문이 열렸다."
+    }
   },
   " ESCAPE DOORS S1 & S2 OPENING ": {
     "Translation": " ESCAPE DOORS S1 & S2 OPENING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ESCAPE DOORS S1 & S2 OPENING",
+      "JP": "S1&S2 ドアオープン",
+      "KR": "S1 & S2 문을 열어보세요"
+    }
   },
   " ESCAPE DOORS C1 OPENING ": {
     "Translation": " ESCAPE DOORS C1 OPENING ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "C1 开门",
+      "TW": "C1 開門",
+      "US": "ESCAPE DOORS C1 OPENING",
+      "JP": "C1 ドア開放",
+      "KR": "C1 문을 열기"
+    }
   },
   " ESCAPE DOORS E1 & E3 OPENED ": {
     "Translation": " ESCAPE DOORS E1 & E3 OPENED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ESCAPE DOORS E1 & E3 OPENED",
+      "JP": "E1とE3のドアがオープン",
+      "KR": ""
+    }
   },
   " ANTI TOXINS BEING RELEASED ": {
     "Translation": " ANTI TOXINS BEING RELEASED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抗毒素被释放",
+      "TW": "抗毒素被釋放",
+      "US": "ANTI TOXINS BEING RELEASED",
+      "JP": "解放された抗毒剤",
+      "KR": "독소 방지 방지 방지"
+    }
   },
   " 40 SECONDS UNTIL EFFECT ": {
     "Translation": " 40 SECONDS UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒无效",
+      "TW": "40秒無效",
+      "US": "40 SECONDS UNTIL EFFECT",
+      "JP": "40秒間の効果",
+      "KR": "40초 효과가 없음"
+    }
   },
   " GET TO THE SAFETY ROOM ON THE ROOF ": {
     "Translation": " GET TO THE SAFETY ROOM ON THE ROOF ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走到屋顶上的安全房间",
+      "TW": "走到屋頂上的安全房間",
+      "US": "GET TO THE SAFETY ROOM ON THE ROOF",
+      "JP": "屋根の安全な部屋へ",
+      "KR": "지붕 위의 안전한 방으로 가세요."
+    }
   },
   " 30 SECONDS UNTIL EFFECT ": {
     "Translation": " 30 SECONDS UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30秒无效",
+      "TW": "30秒無效",
+      "US": "30 SECONDS UNTIL EFFECT",
+      "JP": "30秒 無効",
+      "KR": "30초 효과가 없음"
+    }
   },
   " 10 SECONDS UNTIL EFFECT ": {
     "Translation": " 10 SECONDS UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒无效",
+      "TW": "10秒無效",
+      "US": "10 SECONDS UNTIL EFFECT",
+      "JP": "10秒間の効果",
+      "KR": "효과가 없는 10초"
+    }
   },
   " 5 SECONDS UNTIL EFFECT ": {
     "Translation": " 5 SECONDS UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒无效",
+      "TW": "5秒無效",
+      "US": "5 SECONDS UNTIL EFFECT",
+      "JP": "5秒間効果無し",
+      "KR": "효과가 없는 5초"
+    }
   },
   " 4 SECONDS UNTIL EFFECT ": {
     "Translation": " 4 SECONDS UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4秒无效",
+      "TW": "4秒無效",
+      "US": "4 SECONDS UNTIL EFFECT",
+      "JP": "4秒間の効果",
+      "KR": "4초 효과가 없음"
+    }
   },
   " 3 SECONDS UNTIL EFFECT ": {
     "Translation": " 3 SECONDS UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3秒无效",
+      "TW": "3秒無效",
+      "US": "3 SECONDS UNTIL EFFECT",
+      "JP": "3秒間の効果",
+      "KR": "3초 효과가 없음"
+    }
   },
   " 2 SECONDS UNTIL EFFECT ": {
     "Translation": " 2 SECONDS UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2秒无效",
+      "TW": "2秒無效",
+      "US": "2 SECONDS UNTIL EFFECT",
+      "JP": "2秒間の効果",
+      "KR": "2초 효과가 없음"
+    }
   },
   " 1 SECOND UNTIL EFFECT ": {
     "Translation": " 1 SECOND UNTIL EFFECT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1 二重效应",
+      "TW": "1 二重效應",
+      "US": "1 SECOND UNTIL EFFECT",
+      "JP": "1 二次元効果",
+      "KR": "1 초기 유니얼 효과"
+    }
   },
   " ANTI TOXIN'S EFFECTIVE": {
     "Translation": " ANTI TOXIN'S EFFECTIVE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抗毒素有效性",
+      "TW": "抗毒素有效性",
+      "US": "ANTI TOXIN'S EFFECTIVE",
+      "JP": "抗毒素効果",
+      "KR": "독소에 대한 효과"
+    }
   }
 }

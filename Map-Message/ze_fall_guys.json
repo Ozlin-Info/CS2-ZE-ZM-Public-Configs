@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map By R1cko27": {
     "Translation": "Map By R1cko27",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：R1cko27",
+      "TW": "地圖作者：R1cko27",
+      "US": "Map by R1cko27",
+      "JP": "マップ制作：R1cko27",
+      "KR": "맵 제작: R1cko27"
+    }
   },
   "Crazy Rock": {
     "Translation": "Crazy Rock",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "疯狂的摇滚",
+      "TW": "瘋狂的搖滾",
+      "US": "Crazy Rock",
+      "JP": "クレイジーロック",
+      "KR": "미친 록"
+    }
   },
   "Skipping Rope": {
     "Translation": "Skipping Rope",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "滑雪石油",
+      "TW": "滑雪石油",
+      "US": "Skipping Rope",
+      "JP": "スカイプ ゴミ",
+      "KR": "스키핑 랩"
+    }
   },
   "KZ": {
     "Translation": "KZ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "KZ",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Revolving Platforms": {
     "Translation": "Revolving Platforms",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "革命平台",
+      "TW": "革命平臺",
+      "US": "Revolving Platforms",
+      "JP": "革命プラットフォーム",
+      "KR": "혁명 플랫폼"
+    }
   },
   "Moving Walls": {
     "Translation": "Moving Walls",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "移动墙壁",
+      "TW": "移動牆壁",
+      "US": "Moving Walls",
+      "JP": "動く壁",
+      "KR": "움직이는 벽"
+    }
   },
   "King of the Mountain": {
     "Translation": "King of the Mountain",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "山之王",
+      "TW": "山之王",
+      "US": "King of the Mountain",
+      "JP": "山の王様",
+      "KR": "산의 왕"
+    }
   },
   "Fragile floor": {
     "Translation": "Fragile floor",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "脆弱的地板",
+      "TW": "脆弱的地板",
+      "US": "Fragile floor",
+      "JP": "脆弱な床",
+      "KR": "잔인한 바닥"
+    }
   }
 }

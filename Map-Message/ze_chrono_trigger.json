@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_Chrono_Trigger. ": {
     "Translation": " ze_Chrono_Trigger. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ze_Chrono_Trigger.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Teleporter activating in 25 seconds. ": {
     "Translation": " Teleporter activating in 25 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电信在25秒内启动。",
+      "TW": "電信在25秒內啟動。",
+      "US": "Teleporter activating in 25 seconds.",
+      "JP": "テレビは25秒で動作します。",
+      "KR": "25초 만에 TV를 활성화합니다."
+    }
   },
   " Teleporter activating in 15 seconds. ": {
     "Translation": " Teleporter activating in 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电信在15秒内启动。",
+      "TW": "電信在15秒內啟動。",
+      "US": "Teleporter activating in 15 seconds.",
+      "JP": "テレビは15秒で起動します。",
+      "KR": "텔레포터는 15초 만에 활성화됩니다."
+    }
   },
   " Teleporter activating in 5 seconds. ": {
     "Translation": " Teleporter activating in 5 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内启动电源。",
+      "TW": "5秒內啟動電源。",
+      "US": "Teleporter activating in 5 seconds.",
+      "JP": "5秒でテレビを起動する。",
+      "KR": "텔레포터는 5초 만에 활성화됩니다."
+    }
   },
   " Teleporter active! ": {
     "Translation": " Teleporter active! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电视台活跃!",
+      "TW": "電視臺活躍!",
+      "US": "Teleporter active!",
+      "JP": "テレビ活動!",
+      "KR": "텔레비전은 활성화!"
+    }
   },
   " Requesting access from Zeal Palace. ": {
     "Translation": " Requesting access from Zeal Palace. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请求从 Zeal Palace 访问。",
+      "TW": "請求從 Zeal Palace 訪問。",
+      "US": "Requesting access from Zeal Palace.",
+      "JP": "Zeal Palace からアクセスをお願いします。",
+      "KR": "Zeal Palace에서 접근을 요청합니다."
+    }
   },
   " Access granted. ": {
     "Translation": " Access granted. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "获取的。",
+      "TW": "獲取的。",
+      "US": "Access granted.",
+      "JP": "アクセスが与えられています。",
+      "KR": "접근이 허용되었습니다."
+    }
   }
 }

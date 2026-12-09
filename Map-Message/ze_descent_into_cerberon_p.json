@@ -1,94 +1,223 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP BY TORMACOY": {
     "Translation": "MAP BY TORMACOY",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：TORMACOY",
+      "TW": "地圖作者：TORMACOY",
+      "US": "Map by TORMACOY",
+      "JP": "マップ制作：TORMACOY",
+      "KR": "맵 제작: TORMACOY"
+    }
   },
   "THIS THE LOCATION OUR AGENTS REPORTED. THERE SHOULD BE AN ENEMY FACILITY SOMEWHERE INSIDE THIS TEMPLE": {
     "Translation": "THIS THE LOCATION OUR AGENTS REPORTED. THERE SHOULD BE AN ENEMY FACILITY SOMEWHERE INSIDE THIS TEMPLE",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们的代理人所报告的这个位置,在那里,在这个寺院内的某个地方,应该是一个敌人的便利。",
+      "TW": "我們的代理人所報告的這個位置,在那裡,在這個寺院內的某個地方,應該是一個敵人的便利。",
+      "US": "THIS THE LOCATION OUR AGENTS REPORTED. THERE SHOULD BE AN ENEMY FACILITY SOMEWHERE INSIDE THIS TEMPLE",
+      "JP": "この場所は私たちのエージェントに報告され、そこはこの神殿のどこかで敵の便利さになるべきです。",
+      "KR": "이 장소는 우리의 에이전트에 의해 보고되었습니다.이 곳은이 성전 내부의 어딘가에 적의 편안함이 될 것입니다."
+    }
   },
   " WE MUST FIND AND DESTROY IT. WATCH OUT FOR ZOMBIES, THIS PLACE IS INFESTED WITH THEM": {
     "Translation": " WE MUST FIND AND DESTROY IT. WATCH OUT FOR ZOMBIES, THIS PLACE IS INFESTED WITH THEM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须找到和摧毁它,看看僵尸,这个地方是由它包围的。",
+      "TW": "我們必須找到和摧毀它,看看殭屍,這個地方是由它包圍的。",
+      "US": "WE MUST FIND AND DESTROY IT. WATCH OUT FOR ZOMBIES, THIS PLACE IS INFESTED WITH THEM",
+      "JP": "ゾンビを見出して、この場所は彼らと共に埋め込まれています。",
+      "KR": "우리는 그것을 발견하고 파괴해야합니다. 좀비를 위해 밖으로 나가서,이 장소는 그것으로 덮여 있습니다."
+    }
   },
   "NOW LET'S MOVE ON": {
     "Translation": "NOW LET'S MOVE ON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在,让我们移动",
+      "TW": "現在,讓我們移動",
+      "US": "NOW LET'S MOVE ON",
+      "JP": "動いてみよう",
+      "KR": "이제 움직이자"
+    }
   },
   "THIS PLATFORM SEEM LIKE AN ELEVATOR...": {
     "Translation": "THIS PLATFORM SEEM LIKE AN ELEVATOR...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个平台看起来像一个升降器。",
+      "TW": "這個平臺看起來像一個升降器。",
+      "US": "THIS PLATFORM SEEM LIKE AN ELEVATOR...",
+      "JP": "このプラットフォームはエレベーターのように見えます。",
+      "KR": ""
+    }
   },
   "UNLOCKING THE FRONT DOOR...": {
     "Translation": "UNLOCKING THE FRONT DOOR...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打开前门......",
+      "TW": "開啟前門......",
+      "US": "UNLOCKING THE FRONT DOOR...",
+      "JP": "フロントドアを閉じる...",
+      "KR": "앞 문을 닫고 ..."
+    }
   },
   " THIS IS THE ENTRANCE TO THE TEMPLE...": {
     "Translation": " THIS IS THE ENTRANCE TO THE TEMPLE...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这就是进入寺庙的目的地......",
+      "TW": "這就是進入寺廟的目的地......",
+      "US": "THIS IS THE ENTRANCE TO THE TEMPLE...",
+      "JP": "これが神殿への入り口です。",
+      "KR": "이것이 성전에 들어가는 길입니다."
+    }
   },
   "HOLD THEM OFF WHILE WE FIGURE OUT HOW TO OPEN IT": {
     "Translation": "HOLD THEM OFF WHILE WE FIGURE OUT HOW TO OPEN IT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把它关掉,当我们发现如何打开它",
+      "TW": "把它關掉,當我們發現如何開啟它",
+      "US": "HOLD THEM OFF WHILE WE FIGURE OUT HOW TO OPEN IT",
+      "JP": "オープンする方法を調べるときにそれを止めてください。",
+      "KR": "우리가 그것을 열 수있는 방법에 대해 설명 할 때 그것을 끄십시오."
+    }
   },
   "ALMOST THERE...": {
     "Translation": "ALMOST THERE...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "通常在那里......",
+      "TW": "通常在那裡......",
+      "US": "ALMOST THERE...",
+      "JP": "いつもそこで...",
+      "KR": "보통 거기..."
+    }
   },
   " DONE. ITS OPENING. RUN ": {
     "Translation": " DONE. ITS OPENING. RUN ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开启,开启,开启。",
+      "TW": "開啟,開啟,開啟。",
+      "US": "DONE. ITS OPENING. RUN",
+      "JP": "オープン・オープン・ラウン",
+      "KR": "열려있다 - 링크"
+    }
   },
   "HOLD THE LINE WHILE THE OTHERS INVESTIGATE THE AREA": {
     "Translation": "HOLD THE LINE WHILE THE OTHERS INVESTIGATE THE AREA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持线路,当其他人探索该地区时",
+      "TW": "保持線路,當其他人探索該地區時",
+      "US": "HOLD THE LINE WHILE THE OTHERS INVESTIGATE THE AREA",
+      "JP": "他の人が地域を調査するまで、ラインを保持する。",
+      "KR": "다른 사람들이 지역을 연구 할 때까지 라인을 유지하십시오."
+    }
   },
   "UNLOCKING SIDE DOOR...": {
     "Translation": "UNLOCKING SIDE DOOR...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "关上门......",
+      "TW": "關上門......",
+      "US": "UNLOCKING SIDE DOOR...",
+      "JP": "ドアの向こう側に...",
+      "KR": "문 옆에 닫힌 ..."
+    }
   },
   "THAT BUTTON ON THE FLOOR SHOULD OPEN THE DOOR": {
     "Translation": "THAT BUTTON ON THE FLOOR SHOULD OPEN THE DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "楼上的按钮可以打开门",
+      "TW": "樓上的按鈕可以開啟門",
+      "US": "THAT BUTTON ON THE FLOOR SHOULD OPEN THE DOOR",
+      "JP": "屋根のボタンがドアを開ける",
+      "KR": "지붕에 있는 그 버튼이 문을 열어야 한다."
+    }
   },
   " WELL DONE. THAT SHOULD OPEN THE DOOR": {
     "Translation": " WELL DONE. THAT SHOULD OPEN THE DOOR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是的,可以打开门。",
+      "TW": "是的,可以開啟門。",
+      "US": "WELL DONE. THAT SHOULD OPEN THE DOOR",
+      "JP": "ドアを開けるべきこと",
+      "KR": "문을 열어야 하는 것, 문을 열어야 하는 것"
+    }
   },
   " WATCH OUT THE BUTTON OPENED ALL THE DOORS IN THE AREA": {
     "Translation": " WATCH OUT THE BUTTON OPENED ALL THE DOORS IN THE AREA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按钮外观,全域门都开放",
+      "TW": "按鈕外觀,全域門都開放",
+      "US": "WATCH OUT THE BUTTON OPENED ALL THE DOORS IN THE AREA",
+      "JP": "ボタンから見て、地元のすべてのドアが開いた。",
+      "KR": "버튼을 밖으로 보니 모든 문이 열렸다."
+    }
   },
   "5 SECONDS LEFT. PREPARE TO RUN": {
     "Translation": "5 SECONDS LEFT. PREPARE TO RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 SECONDS LEFT. PREPARE TO RUN",
+      "JP": "5秒、走る準備。",
+      "KR": "5초가 되면 훈련을 준비한다."
+    }
   },
   " THE DOOR IS OPENING. RUN": {
     "Translation": " THE DOOR IS OPENING. RUN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的,跑步",
+      "TW": "門是開放的,跑步",
+      "US": "THE DOOR IS OPENING. RUN",
+      "JP": "ドアが開いています ラウン",
+      "KR": "문이 열려있다 - 런"
+    }
   }
 }

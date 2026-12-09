@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ZE_Deathinvain_Palace": {
     "Translation": "ZE_Deathinvain_Palace",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_Deathinvain_Palace",
+      "TW": "ZE_Deathinvain_Palace",
+      "US": "ZE_Deathinvain_Palace",
+      "JP": "ZE_Deathinvain_Palace",
+      "KR": "ZE_Deathinvain_Palace"
+    }
   },
   "Map by vueru": {
     "Translation": "Map by vueru",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：vueru",
+      "TW": "地圖作者：vueru",
+      "US": "Map by vueru",
+      "JP": "マップ制作：vueru",
+      "KR": "맵 제작: vueru"
+    }
   },
   "Thank memories for telling me about some bugs": {
     "Translation": "Thank memories for telling me about some bugs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢记忆告诉我一些错误",
+      "TW": "感謝記憶告訴我一些錯誤",
+      "US": "Thank memories for telling me about some bugs",
+      "JP": "いくつかのバグについて教えてくれてありがとう。",
+      "KR": "몇 가지 버그에 대해 나에게 말해 주셔서 감사합니다."
+    }
   },
   "WARM-UP PERIOD": {
     "Translation": "WARM-UP PERIOD",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖期限",
+      "TW": "溫暖期限",
+      "US": "WARM-UP PERIOD",
+      "JP": "温暖化期間",
+      "KR": "뜨거운 기간"
+    }
   },
   "ZE_Deathinvain_PalacenMap by vueru": {
     "Translation": "ZE_Deathinvain_PalacenMap by vueru",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_Deathinvain_PalacenMap 由 vueru",
+      "TW": "ZE_Deathinvain_PalacenMap 由 vueru",
+      "US": "ZE_Deathinvain_PalacenMap by vueru",
+      "JP": "ZE_Deathinvain_PalacenMap by vueru によって",
+      "KR": "ZE_Deathinvain_PalacenMap 에 의해 vueru"
+    }
   },
   "CHAPTER - THE FORGOTTEN": {
     "Translation": "CHAPTER - THE FORGOTTEN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主条目 - The Forgotten",
+      "TW": "主條目 - The Forgotten",
+      "US": "CHAPTER - THE FORGOTTEN",
+      "JP": "",
+      "KR": "원제 : The Forgotten"
+    }
   },
   "The barrier will disappear in 20 seconds": {
     "Translation": "The barrier will disappear in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在20秒内消失",
+      "TW": "障礙將在20秒內消失",
+      "US": "The barrier will disappear in 20 seconds",
+      "JP": "障壁は20秒で消える。",
+      "KR": "장벽은 20초 안에 사라질 것이다."
+    }
   },
   "A zombie has picked up ZMFire": {
     "Translation": "A zombie has picked up ZMFire",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个僵尸抓住了ZMFire",
+      "TW": "一個殭屍抓住了ZMFire",
+      "US": "A zombie has picked up ZMFire",
+      "JP": "ゾンビがZMFireを捕まえた。",
+      "KR": "좀비가 ZMFire를 잡았습니다."
+    }
   },
   "A player has picked up Disaster Scroll": {
     "Translation": "A player has picked up Disaster Scroll",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了灾难冲击",
+      "TW": "一名玩家收集了災難衝擊",
+      "US": "A player has picked up Disaster Scroll",
+      "JP": "プレイヤーがキャサス・スクロールをアップしました。",
+      "KR": "한 플레이어가 재앙 스크롤을 획득했습니다."
+    }
   },
   "A player has picked up Thunder Scroll": {
     "Translation": "A player has picked up Thunder Scroll",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了Thunder Scroll",
+      "TW": "一名玩家收集了Thunder Scroll",
+      "US": "A player has picked up Thunder Scroll",
+      "JP": "プレイヤーがThunder Scrollをアップしました。",
+      "KR": "한 플레이어가 Thunder Scroll을 획득했습니다."
+    }
   },
   "LYCAN:The road on the left is opennyan.": {
     "Translation": "LYCAN:The road on the left is opennyan.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "LYCAN:左边的道路是开放的。",
+      "TW": "LYCAN:左邊的道路是開放的。",
+      "US": "LYCAN:The road on the left is opennyan.",
+      "JP": "LYCAN:左側の道は開いています。",
+      "KR": "LYCAN : 왼쪽의 도로는 열려 있습니다."
+    }
   },
   "Let's go on the rightnyan!": {
     "Translation": "Let's go on the rightnyan!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们走向右边吧!",
+      "TW": "讓我們走向右邊吧!",
+      "US": "Let's go on the rightnyan!",
+      "JP": "右側に進みましょう!",
+      "KR": "우리는 오른쪽으로 가자!"
+    }
   },
   "The barrier will disappear in 30 seconds": {
     "Translation": "The barrier will disappear in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "障碍将在30秒内消失",
+      "TW": "障礙將在30秒內消失",
+      "US": "The barrier will disappear in 30 seconds",
+      "JP": "障壁は30秒で消えていく。",
+      "KR": "장벽은 30초 안에 사라질 것이다."
+    }
   },
   "A player has picked up Hurricane Scroll": {
     "Translation": "A player has picked up Hurricane Scroll",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家收集了飓风斯克罗尔",
+      "TW": "一名玩家收集了颶風斯克羅爾",
+      "US": "A player has picked up Hurricane Scroll",
+      "JP": "プレイヤーがハリケーンスクロールを手に入れた",
+      "KR": "플레이어가 Hurricane Scroll을 획득했습니다."
+    }
   },
   "The gate is closed": {
     "Translation": "The gate is closed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门关闭了",
+      "TW": "門關閉了",
+      "US": "The gate is closed",
+      "JP": "門が閉まっている。",
+      "KR": "문이 닫혀있다"
+    }
   },
   "The stone tablets on both sides seem to have a clue": {
     "Translation": "The stone tablets on both sides seem to have a clue",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "两侧的石板似乎有一个提示。",
+      "TW": "兩側的石板似乎有一個提示。",
+      "US": "The stone tablets on both sides seem to have a clue",
+      "JP": "両側の石のタブレットは、ヒントを持っているように見える。",
+      "KR": "양쪽에있는 돌 태블릿은 힌트가있는 것처럼 보입니다."
+    }
   },
   "A player has picked up Saint Diana's shelter": {
     "Translation": "A player has picked up Saint Diana's shelter",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一名玩家抓住了圣戴安娜的避难所",
+      "TW": "一名玩家抓住了聖戴安娜的避難所",
+      "US": "A player has picked up Saint Diana's shelter",
+      "JP": "プレイヤーがサン・ダイアナの避難所を奪い取った。",
+      "KR": "플레이어가 세인트 다이애나의 피난처를 잡았다."
+    }
   },
   "A player has picked up Frost Scroll": {
     "Translation": "A player has picked up Frost Scroll",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收集了Frost Scroll",
+      "TW": "玩家收集了Frost Scroll",
+      "US": "A player has picked up Frost Scroll",
+      "JP": "プレイヤーがFrost Scrollをアップしました。",
+      "KR": "플레이어가 Frost Scroll을 획득했습니다."
+    }
   },
   "A player has picked up Cure Scroll": {
     "Translation": "A player has picked up Cure Scroll",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家收集了Cure Scroll",
+      "TW": "玩家收集了Cure Scroll",
+      "US": "A player has picked up Cure Scroll",
+      "JP": "プレイヤーがCure Scrollを取得",
+      "KR": "한 플레이어가 Cure Scroll을 획득했습니다."
+    }
   }
 }

@@ -1,334 +1,847 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "我们到达了他的城堡": {
     "Translation": "We have arrived at his castle.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们到达了他的城堡",
+      "TW": "我們到達了他的城堡",
+      "US": "We have arrived at his castle.",
+      "JP": "私たちは彼の城に到着しました。",
+      "KR": "우리는 그의 성에 도착했습니다."
+    }
   },
   "门将会在15秒后开启": {
     "Translation": "The door will open in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将会在15秒后开启",
+      "TW": "門將會在15秒後開啟",
+      "US": "The door will open in 15 seconds.",
+      "JP": "ドアは15秒後に開きます。",
+      "KR": "문은 15초 후에 열립니다."
+    }
   },
   "他不在这里": {
     "Translation": "He is not here.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他不在这里",
+      "TW": "他不在這裡",
+      "US": "He is not here.",
+      "JP": "彼はここにいない。",
+      "KR": "그는 여기 있지 않다."
+    }
   },
   "门将会在30秒后开启": {
     "Translation": "The door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将会在30秒后开启",
+      "TW": "門將會在30秒後開啟",
+      "US": "The door will open in 30 seconds.",
+      "JP": "ドアは30秒後に開きます。",
+      "KR": "문은 30초 후에 열립니다."
+    }
   },
   "去寻找他": {
     "Translation": "Go find him.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去寻找他",
+      "TW": "去尋找他",
+      "US": "Go find him.",
+      "JP": "彼を探す。",
+      "KR": "그를 찾아 가라."
+    }
   },
   "一位玩家成为了勇者": {
     "Translation": "A player has become the hero.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家成为了勇者",
+      "TW": "一位玩家成為了勇者",
+      "US": "A player has become the hero.",
+      "JP": "プレイヤーが勇者になった。",
+      "KR": "한 선수가 용감한 선수가 되었다."
+    }
   },
   "技能（front E）：向前发射刀光击退僵尸，cd5秒": {
     "Translation": "Skill (front E): Shoot a blade forward to repel zombies, cooldown: 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "技能（front E）：向前发射刀光击退僵尸，cd5秒",
+      "TW": "技能（front E）：向前發射刀光擊退殭屍，cd5秒",
+      "US": "Skill (front E): Shoot a blade forward to repel zombies, cooldown: 5 seconds.",
+      "JP": "",
+      "KR": "기술 (전면 E): 전면 발사 칼 빛 좀비, cd5 초"
+    }
   },
   "技能（top E）：延迟3秒生成激光，击退僵尸5秒，仅一次【未解锁】": {
     "Translation": "Skill (top E): Delay 3 seconds to generate a laser, repel zombies for 5 seconds, one-time use [Unlocked].",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "技能（top E）：延迟3秒生成激光，击退僵尸5秒，仅一次【未解锁】",
+      "TW": "技能（top E）：延遲3秒生成鐳射，擊退殭屍5秒，僅一次【未解鎖】",
+      "US": "Skill (top E): Delay 3 seconds to generate a laser, repel zombies for 5 seconds, one-time use [Unlocked].",
+      "JP": "",
+      "KR": "기술 (top E): 3 초 늦게 레이저 생성, 5 초 좀비를 타격, 단 한 번 [열리지 않음]"
+    }
   },
   "这是他的残影": {
     "Translation": "This is his shadow",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是他的残影",
+      "TW": "這是他的殘影",
+      "US": "This is his shadow",
+      "JP": "これが彼の影。",
+      "KR": "이것이 그의 그림자입니다."
+    }
   },
   "他一定就在附近": {
     "Translation": "He must be nearby",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他一定就在附近",
+      "TW": "他一定就在附近",
+      "US": "He must be nearby",
+      "JP": "きっと彼は近くにいるはず。",
+      "KR": "그는 가까이에 있어야 한다."
+    }
   },
   "去找到他": {
     "Translation": "Go find him",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "去找到他",
+      "TW": "去找到他",
+      "US": "Go find him",
+      "JP": "彼を見つける。",
+      "KR": "그를 찾으러 가라."
+    }
   },
   "低门将会在30秒后开启": {
     "Translation": "The lower door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "低门将会在30秒后开启",
+      "TW": "低門將會在30秒後開啟",
+      "US": "The lower door will open in 30 seconds.",
+      "JP": "ドアは30秒後に開きます。",
+      "KR": "아래 문은 30초 후에 열립니다."
+    }
   },
   "中门将会在30秒后开启": {
     "Translation": "The middle door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "中门将会在30秒后开启",
+      "TW": "中門將會在30秒後開啟",
+      "US": "The middle door will open in 30 seconds.",
+      "JP": "中門は30秒後に開きます。",
+      "KR": "중간 문은 30초 후에 열립니다."
+    }
   },
   "僵尸将于10秒后传送": {
     "Translation": "Zombies will teleport in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将于10秒后传送",
+      "TW": "殭屍將於10秒後傳送",
+      "US": "Zombies will teleport in 10 seconds.",
+      "JP": "ゾンビは10秒後に送られる。",
+      "KR": "좀비는 10초 후에 전달될 예정입니다."
+    }
   },
   "所以，你们到达了这里": {
     "Translation": "So, you have arrived here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所以，你们到达了这里",
+      "TW": "所以，你們到達了這裡",
+      "US": "So, you have arrived here",
+      "JP": "だから、あなたがたはここに到着した。",
+      "KR": "그래서 여러분은 여기까지 왔습니다."
+    }
   },
   "你们想要击败我，是吗": {
     "Translation": "You want to defeat me, don't you",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你们想要击败我，是吗",
+      "TW": "你們想要擊敗我，是嗎",
+      "US": "You want to defeat me, don't you",
+      "JP": "俺を打ち負かしたいんだよね?",
+      "KR": "너희는 나를 이기고 싶어, 그렇지?"
+    }
   },
   "很好": {
     "Translation": "Very well",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "很好",
+      "TW": "很好",
+      "US": "Very well",
+      "JP": "うまく",
+      "KR": "좋은"
+    }
   },
   "向我证明你们的能力": {
     "Translation": "Prove your abilities to me",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "向我证明你们的能力",
+      "TW": "向我證明你們的能力",
+      "US": "Prove your abilities to me",
+      "JP": "あなたの能力を証明する",
+      "KR": "당신의 능력을 증명해 주세요."
+    }
   },
   "我会在塔的顶端等你": {
     "Translation": "I will wait for you at the top of the tower",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我会在塔的顶端等你",
+      "TW": "我會在塔的頂端等你",
+      "US": "I will wait for you at the top of the tower",
+      "JP": "タワーの頂点で待ってます。",
+      "KR": "나는 타워 꼭대기에 당신을 기다릴 것이다."
+    }
   },
   "电梯将于20秒后启动": {
     "Translation": "The elevator will start in 20 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将于20秒后启动",
+      "TW": "電梯將於20秒後啟動",
+      "US": "The elevator will start in 20 seconds.",
+      "JP": "エレベーターは20秒後に起動します。",
+      "KR": "엘리베이터는 20초 후에 시작됩니다."
+    }
   },
   "僵尸将于5秒后传送": {
     "Translation": "Zombies will teleport in 5 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将于5秒后传送",
+      "TW": "殭屍將於5秒後傳送",
+      "US": "Zombies will teleport in 5 seconds.",
+      "JP": "ゾンビは5秒後に送られる。",
+      "KR": "좀비는 5초 후에 전달될 예정입니다."
+    }
   },
   "这是一间只有轮回之人才能进入的房间": {
     "Translation": "This is a room only accessible to those who have reincarnated.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是一间只有轮回之人才能进入的房间",
+      "TW": "這是一間只有輪迴之人才能進入的房間",
+      "US": "This is a room only accessible to those who have reincarnated.",
+      "JP": "回転する人だけが入ることができる部屋です。",
+      "KR": "이 방은 돌아오는 사람만 들어갈 수 있는 방이다."
+    }
   },
   "一位玩家拾取了异能宝珠": {
     "Translation": "A player has picked up a psychic orb.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一位玩家拾取了异能宝珠",
+      "TW": "一位玩家拾取了異能寶珠",
+      "US": "A player has picked up a psychic orb.",
+      "JP": "プレイヤーが奇妙な宝石を手に入れた。",
+      "KR": "한 플레이어가 낯선 보석을 잡았습니다."
+    }
   },
   "可能会派上用场": {
     "Translation": "It might come in handy.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可能会派上用场",
+      "TW": "可能會派上用場",
+      "US": "It might come in handy.",
+      "JP": "利用可能な場所",
+      "KR": "이용할 수 있는 곳이 될 수 있습니다."
+    }
   },
   "方块察觉到了异常，变得更加强大": {
     "Translation": "The cube sensed an anomaly and became stronger.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "方块察觉到了异常，变得更加强大",
+      "TW": "方塊察覺到了異常，變得更加強大",
+      "US": "The cube sensed an anomaly and became stronger.",
+      "JP": "異常に感じて、もっと強くなった。",
+      "KR": "⁇ 은 이상하게 느껴졌고, 더욱 강해졌다."
+    }
   },
   "门将于30秒后开启": {
     "Translation": "The door will open in 30 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将于30秒后开启",
+      "TW": "門將於30秒後開啟",
+      "US": "The door will open in 30 seconds.",
+      "JP": "ドアは30秒後に開きます。",
+      "KR": "문은 30초 후에 열립니다."
+    }
   },
   "电梯将于10秒后离开": {
     "Translation": "The elevator will leave in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将于10秒后离开",
+      "TW": "電梯將於10秒後離開",
+      "US": "The elevator will leave in 10 seconds.",
+      "JP": "エレベーターは10秒後に離れる。",
+      "KR": "엘리베이터는 10초 후에 떠날 것입니다."
+    }
   },
   "电梯将于15秒后启动": {
     "Translation": "The elevator will start in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将于15秒后启动",
+      "TW": "電梯將於15秒後啟動",
+      "US": "The elevator will start in 15 seconds.",
+      "JP": "エレベーターは15秒後に起動します。",
+      "KR": "엘리베이터는 15초 후에 시작됩니다."
+    }
   },
   "现在 该去面对他了": {
     "Translation": "Now it’s time to face him.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在 该去面对他了",
+      "TW": "現在 該去面對他了",
+      "US": "Now it’s time to face him.",
+      "JP": "今は彼に直面しなければならない。",
+      "KR": "이제 그를 대면해야 한다."
+    }
   },
   "没想到你会到达这里": {
     "Translation": "I didn't expect you to make it here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没想到你会到达这里",
+      "TW": "沒想到你會到達這裡",
+      "US": "I didn't expect you to make it here",
+      "JP": "ここに到着するなんて思わなかった。",
+      "KR": "당신이 이곳에 도착할 것이라고 생각하지 않았다."
+    }
   },
   "但是，到此为止了": {
     "Translation": "But this is where it ends",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但是，到此为止了",
+      "TW": "但是，到此為止了",
+      "US": "But this is where it ends",
+      "JP": "しかし、これまで終わった。",
+      "KR": "그러나 지금까지 끝났다."
+    }
   },
   "因为我会在这里": {
     "Translation": "Because I will be here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "因为我会在这里",
+      "TW": "因為我會在這裡",
+      "US": "Because I will be here",
+      "JP": "なぜなら、私はここにいるからです。",
+      "KR": "왜냐하면 내가 여기 있기 때문이다."
+    }
   },
   "彻底消灭你": {
     "Translation": "To completely annihilate you",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "彻底消灭你",
+      "TW": "徹底消滅你",
+      "US": "To completely annihilate you",
+      "JP": "完全に消滅する。",
+      "KR": "너를 완전히 멸망시켜"
+    }
   },
   "天空坠落": {
     "Translation": "The sky falls",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "天空坠落",
+      "TW": "天空墜落",
+      "US": "The sky falls",
+      "JP": "天が落ちる。",
+      "KR": "하늘이 떨어진다."
+    }
   },
   "引力掌控": {
     "Translation": "Gravity control",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "引力掌控",
+      "TW": "引力掌控",
+      "US": "Gravity control",
+      "JP": "重力コントロール",
+      "KR": "중력 통제"
+    }
   },
   "怎么 可能": {
     "Translation": "How is that possible",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "怎么 可能",
+      "TW": "怎麼 可能",
+      "US": "How is that possible",
+      "JP": "どうして可能",
+      "KR": "어떻게 가능하다."
+    }
   },
   "我怎么会在这里倒下": {
     "Translation": "How could I fall here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我怎么会在这里倒下",
+      "TW": "我怎麼會在這裡倒下",
+      "US": "How could I fall here",
+      "JP": "どうしてここに落ちるのか。",
+      "KR": "나는 어떻게 여기서 떨어질 수 있을까."
+    }
   },
   "既然这样 那你也别想活着": {
     "Translation": "In that case, you won't live either",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "既然这样 那你也别想活着",
+      "TW": "既然這樣 那你也別想活著",
+      "US": "In that case, you won't live either",
+      "JP": "もしそうなら、あなたも生きたくない。",
+      "KR": "그러면 너도 살고 싶지 않아."
+    }
   },
   "跟着这个世界一起毁灭吧": {
     "Translation": "Let yourself be destroyed along with this world",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟着这个世界一起毁灭吧",
+      "TW": "跟著這個世界一起毀滅吧",
+      "US": "Let yourself be destroyed along with this world",
+      "JP": "この世界を破壊しなさい",
+      "KR": "이 세상을 함께 파괴하라."
+    }
   },
   "现在使用异能宝珠": {
     "Translation": "Use the psychic orb now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在使用异能宝珠",
+      "TW": "現在使用異能寶珠",
+      "US": "Use the psychic orb now.",
+      "JP": "今は珍珠の使い方",
+      "KR": "지금은 낯선  ⁇ 을 사용합니다."
+    }
   },
   "一切还来得及": {
     "Translation": "Everything is still possible",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一切还来得及",
+      "TW": "一切還來得及",
+      "US": "Everything is still possible",
+      "JP": "すべてが得られる。",
+      "KR": "모든 것이 여전히 얻을 수 있습니다."
+    }
   },
   "回到过去阻止他": {
     "Translation": "Go back in time to stop him",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回到过去阻止他",
+      "TW": "回到過去阻止他",
+      "US": "Go back in time to stop him",
+      "JP": "過去に戻って止める。",
+      "KR": "과거로 돌아가서 그를 막는다."
+    }
   },
   "永恒恐惧": {
     "Translation": "Eternal fear",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "永恒恐惧",
+      "TW": "永恆恐懼",
+      "US": "Eternal fear",
+      "JP": "永遠の恐怖",
+      "KR": "영원한 두려움"
+    }
   },
   "四面楚歌": {
     "Translation": "Surrounded on all sides",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "四面楚歌",
+      "TW": "四面楚歌",
+      "US": "Surrounded on all sides",
+      "JP": "四面チョン歌",
+      "KR": "네쪽  ⁇ 곡"
+    }
   },
   "暗影之枪": {
     "Translation": "Shadow gun",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "暗影之枪",
+      "TW": "暗影之槍",
+      "US": "Shadow gun",
+      "JP": "暗闇の銃",
+      "KR": "어두운 총"
+    }
   },
   "诅咒光幕": {
     "Translation": "Cursed barrier",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诅咒光幕",
+      "TW": "詛咒光幕",
+      "US": "Cursed barrier",
+      "JP": "呪いの光",
+      "KR": "저주받은 빛"
+    }
   },
   "坚持住 我们马上就成功了": {
     "Translation": "Hold on, we are almost there",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "坚持住 我们马上就成功了",
+      "TW": "堅持住 我們馬上就成功了",
+      "US": "Hold on, we are almost there",
+      "JP": "続けて、すぐに成功する。",
+      "KR": ""
+    }
   },
   "等等，小心！": {
     "Translation": "Wait, be careful!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等等，小心！",
+      "TW": "等等，小心！",
+      "US": "Wait, be careful!",
+      "JP": "待って、気をつけろ!",
+      "KR": "기다려 주세요 조심하세요!"
+    }
   },
   "看头顶！": {
     "Translation": "Look up!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看头顶！",
+      "TW": "看頭頂！",
+      "US": "Look up!",
+      "JP": "頭を見る!",
+      "KR": "꼭대기에 보세요!"
+    }
   },
   "我们回来了？": {
     "Translation": "Are we back?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们回来了？",
+      "TW": "我們回來了？",
+      "US": "Are we back?",
+      "JP": "戻ってきた?",
+      "KR": "우리는 돌아왔습니까?"
+    }
   },
   "所以，你们到了这里": {
     "Translation": "So, you have made it here",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所以，你们到了这里",
+      "TW": "所以，你們到了這裡",
+      "US": "So, you have made it here",
+      "JP": "だから、あなたがたはここに",
+      "KR": "그래서 너희는 여기에 왔다."
+    }
   },
   "你怎么会有这个东西": {
     "Translation": "How do you have this thing",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你怎么会有这个东西",
+      "TW": "你怎麼會有這個東西",
+      "US": "How do you have this thing",
+      "JP": "どうしてこんなものがあるのか。",
+      "KR": "어떻게 이런 것을 얻을 수 있을까."
+    }
   },
   "既然这样": {
     "Translation": "In that case",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "既然这样",
+      "TW": "既然這樣",
+      "US": "In that case",
+      "JP": "なぜなら、こんな",
+      "KR": "그러므로 이렇게"
+    }
   },
   "那你就和我一起埋葬在这座城堡里吧！": {
     "Translation": "Then you'll be buried with me in this castle!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那你就和我一起埋葬在这座城堡里吧！",
+      "TW": "那你就和我一起埋葬在這座城堡裡吧！",
+      "US": "Then you'll be buried with me in this castle!",
+      "JP": "この城に埋め込まれておいてください。",
+      "KR": "이 성에 묻히고 나와 함께 묻으라."
+    }
   },
   "激光炮已被解锁": {
     "Translation": "Laser cannon has been unlocked.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光炮已被解锁",
+      "TW": "鐳射炮已被解鎖",
+      "US": "Laser cannon has been unlocked.",
+      "JP": "レーザー砲が解除された。",
+      "KR": "레이저 탄약이 닫혀있다."
+    }
   },
   "他打算摧毁这座塔": {
     "Translation": "He plans to destroy this tower",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "他打算摧毁这座塔",
+      "TW": "他打算摧毀這座塔",
+      "US": "He plans to destroy this tower",
+      "JP": "彼はこの塔を破壊する。",
+      "KR": "그는 이 탑을 파괴하려고 한다."
+    }
   },
   "在塔被摧毁前离开这里": {
     "Translation": "Leave here before the tower is destroyed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在塔被摧毁前离开这里",
+      "TW": "在塔被摧毀前離開這裡",
+      "US": "Leave here before the tower is destroyed",
+      "JP": "タワーが破壊される前にここを去る。",
+      "KR": "타워가 파괴되기 전에 이곳을 떠나십시오."
+    }
   },
   "挂机僵尸将于10秒后传送": {
     "Translation": "Hanging zombies will teleport in 10 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "挂机僵尸将于10秒后传送",
+      "TW": "掛機殭屍將於10秒後傳送",
+      "US": "Hanging zombies will teleport in 10 seconds.",
+      "JP": "10秒以内に送信されるゾンビ。",
+      "KR": "10초 후에 배송될 수 있는 짐승."
+    }
   },
   "门将会在35秒后开启": {
     "Translation": "The door will open in 35 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将会在35秒后开启",
+      "TW": "門將會在35秒後開啟",
+      "US": "The door will open in 35 seconds.",
+      "JP": "ドアは35秒で開きます。",
+      "KR": "문은 35초 후에 열립니다."
+    }
   },
   "怎么可能让你逃出去": {
     "Translation": "How can I let you escape",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "怎么可能让你逃出去",
+      "TW": "怎麼可能讓你逃出去",
+      "US": "How can I let you escape",
+      "JP": "どうやって逃げ出せばいいのか。",
+      "KR": "어떻게 탈출할 수 있을까."
+    }
   },
   "燃尽我最后的力量": {
     "Translation": "I will burn my last strength",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "燃尽我最后的力量",
+      "TW": "燃盡我最後的力量",
+      "US": "I will burn my last strength",
+      "JP": "最後の力を燃やして",
+      "KR": "나의 마지막 힘을 불태우라."
+    }
   },
   "我...失败了...": {
     "Translation": "I... have failed...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我...失败了...",
+      "TW": "我...失敗了...",
+      "US": "I... have failed...",
+      "JP": "私は...失敗した...",
+      "KR": "나는 ... 실패했다 ..."
+    }
   },
   "最终的门将会在15秒后关闭": {
     "Translation": "The final door will close in 15 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最终的门将会在15秒后关闭",
+      "TW": "最終的門將會在15秒後關閉",
+      "US": "The final door will close in 15 seconds.",
+      "JP": "最後のドアは15秒後に閉まります。",
+      "KR": "마지막 문은 15 초 후에 닫혀있을 것입니다."
+    }
   },
   "地图作者:Hephasfos": {
     "Translation": "Map author: Hephasfos",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Hephasfos",
+      "TW": "地圖作者：Hephasfos",
+      "US": "Map author: Hephasfos",
+      "JP": "マップ制作：Hephasfos",
+      "KR": "맵 제작: Hephasfos"
+    }
   },
   "感谢你的游玩": {
     "Translation": "Thank you for playing. EN Translation: Allenw @ Ozlin Server",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "感谢你的游玩",
+      "TW": "感謝你的遊玩",
+      "US": "Thank you for playing. EN Translation: Allenw @ Ozlin Server",
+      "JP": "おかげさまで遊びました。",
+      "KR": "게임을 해주셔서 감사합니다."
+    }
   }
 }

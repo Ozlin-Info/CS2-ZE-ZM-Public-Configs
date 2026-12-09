@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "蔷薇双枪,右键使用破魔红蔷薇向前冲刺,左键使用必灭黄蔷薇进行横扫，被命中的敌人无法进行恢复": {
     "Translation": "蔷薇双枪,右键使用破魔红蔷薇向前冲刺,左键使用必灭黄蔷薇进行横扫，被命中的敌人无法进行恢复",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "蔷薇双枪,右键使用破魔红蔷薇向前冲刺,左键使用必灭黄蔷薇进行横扫，被命中的敌人无法进行恢复",
+      "TW": "薔薇雙槍,右鍵使用破魔紅薔薇向前衝刺,左鍵使用必滅黃薔薇進行橫掃，被命中的敵人無法進行恢復",
+      "US": "Roses double gun, the right key using the broken red roses to the front, the left key using the must destroy the yellow roses to cross, the fate of the enemy cannot make a recovery.",
+      "JP": "ピンバック ピンバック ピンバック ピンバック ピンバック ピンバック ピンバック ピンバック",
+      "KR": "핑크 쌍 총, 오른쪽 키를 사용하여 핑크 핑크를 찢어 앞으로 흔들고, 왼쪽 키를 사용하여 필수 핑크를  ⁇ 고, 죽은 적은 회복 할 수 없습니다."
+    }
   }
 }

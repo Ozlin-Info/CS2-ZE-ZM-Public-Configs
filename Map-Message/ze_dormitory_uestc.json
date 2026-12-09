@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Defense for 15 seconds": {
     "Translation": "Defense for 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守15秒",
+      "TW": "防守15秒",
+      "US": "Defense for 15 seconds",
+      "JP": "防衛15秒",
+      "KR": "방어 15초"
+    }
   },
   "Defense for 20 seconds": {
     "Translation": "Defense for 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守20秒",
+      "TW": "防守20秒",
+      "US": "Defense for 20 seconds",
+      "JP": "防御20秒",
+      "KR": "방어 20초"
+    }
   },
   "go!!!go!!!": {
     "Translation": "go!!!go!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!!!",
+      "TW": "走吧!!!",
+      "US": "go!!!go!!!",
+      "JP": "こっちへ!!!",
+      "KR": ""
+    }
   },
   "Defense for 25 seconds": {
     "Translation": "Defense for 25 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守25秒",
+      "TW": "防守25秒",
+      "US": "Defense for 25 seconds",
+      "JP": "25秒間の防御",
+      "KR": "방어 25초"
+    }
   },
   "Hurry up and break the window!": {
     "Translation": "Hurry up and break the window!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快点,打破窗户!",
+      "TW": "快點,打破窗戶!",
+      "US": "Hurry up and break the window!",
+      "JP": "急いで窓を開け!",
+      "KR": "서둘러 일어나 창문을 깨라!"
+    }
   }
 }

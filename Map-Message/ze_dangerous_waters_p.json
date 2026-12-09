@@ -1,179 +1,444 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[Map made by AttenseFX]": {
     "Translation": "[Map made by AttenseFX]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(图片来自 AttenseFX)",
+      "TW": "(圖片來自 AttenseFX)",
+      "US": "[Map made by AttenseFX]",
+      "JP": "[マップ によって作成された AttenseFX]",
+      "KR": "[AttenseFX에 의해 만들어진 지도]"
+    }
   },
   "Special Thanks to Sleepy and Neuro Toxin": {
     "Translation": "Special Thanks to Sleepy and Neuro Toxin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢睡眠和神经毒素",
+      "TW": "特別感謝睡眠和神經毒素",
+      "US": "Special Thanks to Sleepy and Neuro Toxin",
+      "JP": "睡眠と神経毒素のおかげです。",
+      "KR": "Sleepy와 Neuro Toxin에 대한 특별한 감사"
+    }
   },
   "The boat must reach the walls in order to continue": {
     "Translation": "The boat must reach the walls in order to continue",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船必须到达墙壁,以便继续",
+      "TW": "船必須到達牆壁,以便繼續",
+      "US": "The boat must reach the walls in order to continue",
+      "JP": "船は壁に到達し続ける。",
+      "KR": "배는 벽에 도달해야 합니다."
+    }
   },
   "Main Boat has left": {
     "Translation": "Main Boat has left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主要船已离开",
+      "TW": "主要船已離開",
+      "US": "Main Boat has left",
+      "JP": "主な船が去った。",
+      "KR": "주요 보트가 떠났다."
+    }
   },
   "Wall has collapsed": {
     "Translation": "Wall has collapsed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙倒塌了",
+      "TW": "牆倒塌了",
+      "US": "Wall has collapsed",
+      "JP": "壁が崩壊",
+      "KR": "벽이 무너졌다."
+    }
   },
   "Zombies are blocked for 7 seconds": {
     "Translation": "Zombies are blocked for 7 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被封锁7秒",
+      "TW": "殭屍被封鎖7秒",
+      "US": "Zombies are blocked for 7 seconds",
+      "JP": "ゾンビは7秒間ブロック",
+      "KR": "좀비는 7초 동안 막혀있다."
+    }
   },
   "Boat is almost here begin to FALL BACK": {
     "Translation": "Boat is almost here begin to FALL BACK",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船几乎在这里开始落后",
+      "TW": "船幾乎在這裡開始落後",
+      "US": "Boat is almost here begin to FALL BACK",
+      "JP": "ボートはここで、ほぼ倒れ始める。",
+      "KR": "배는 거의 여기서 다시 떨어지기 시작합니다."
+    }
   },
   "Water after waterfall is very hazardous Instantdeath": {
     "Translation": "Water after waterfall is very hazardous Instantdeath",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洪水后水是非常危险的即时死亡",
+      "TW": "洪水後水是非常危險的即時死亡",
+      "US": "Water after waterfall is very hazardous Instantdeath",
+      "JP": "水の流れは非常に危険です。",
+      "KR": "물 후 물이 매우 위험한 즉각적인 죽음"
+    }
   },
   " Oh god, get out. GET OUT OF THE BOAT NOW!": {
     "Translation": " Oh god, get out. GET OUT OF THE BOAT NOW!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神啊!你走出去吧!现在就走出去吧!",
+      "TW": "神啊!你走出去吧!現在就走出去吧!",
+      "US": "Oh god, get out. GET OUT OF THE BOAT NOW!",
+      "JP": "ボートから出る! ボートから出る!",
+      "KR": "이제 배를 벗어나라!"
+    }
   },
   "Second wall has collapsed": {
     "Translation": "Second wall has collapsed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第二个墙倒塌了",
+      "TW": "第二個牆倒塌了",
+      "US": "Second wall has collapsed",
+      "JP": "",
+      "KR": "두 번째 벽이 무너졌다."
+    }
   },
   "Zombies are held for 10 seconds": {
     "Translation": "Zombies are held for 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被拘留10秒",
+      "TW": "殭屍被拘留10秒",
+      "US": "Zombies are held for 10 seconds",
+      "JP": "ゾンビは10秒間拘束される。",
+      "KR": "좀비는 10초 동안 갇혀있다."
+    }
   },
   "Shoot at the tree or we will crash!": {
     "Translation": "Shoot at the tree or we will crash!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "射到树上,或者我们会崩溃!",
+      "TW": "射到樹上,或者我們會崩潰!",
+      "US": "Shoot at the tree or we will crash!",
+      "JP": "木に撃つか、崩壊するか!",
+      "KR": "나무에 총을 쏘거나 우리는 무너질 것입니다!"
+    }
   },
   "Washtub 3 will leave in 5 seconds": {
     "Translation": "Washtub 3 will leave in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Washtub 3 将在 5 秒内推出",
+      "TW": "Washtub 3 將在 5 秒內推出",
+      "US": "Washtub 3 will leave in 5 seconds",
+      "JP": "ワシュトゥブ3は5秒で出る。",
+      "KR": "Washtub 3은 5초 만에 출시될 예정입니다."
+    }
   },
   "Main Lift is leaving in 15 seconds": {
     "Translation": "Main Lift is leaving in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主要电梯在15秒内离开",
+      "TW": "主要電梯在15秒內離開",
+      "US": "Main Lift is leaving in 15 seconds",
+      "JP": "メインエレベーターは15秒で離れる。",
+      "KR": "주요 엘리베이터는 15 초 안에 떠나고 있습니다."
+    }
   },
   "Main Lift has left": {
     "Translation": "Main Lift has left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "主要电梯已离开",
+      "TW": "主要電梯已離開",
+      "US": "Main Lift has left",
+      "JP": "主なエレベーターが残った。",
+      "KR": "주요 엘리베이터가 떠났습니다."
+    }
   },
   "Second Main Lift is leaving in 10 seconds": {
     "Translation": "Second Main Lift is leaving in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Second Main Lift is leaving in 10 seconds",
+      "JP": "",
+      "KR": "두 번째 주요 엘리베이터는 10 초 만에 떠납니다."
+    }
   },
   "Second Main Lift has left": {
     "Translation": "Second Main Lift has left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Second Main Lift has left",
+      "JP": "二番目のエレベーターが残った。",
+      "KR": "두 번째 주요 엘리베이터가 떠났습니다."
+    }
   },
   "Teleport to other island available in 20 seconds": {
     "Translation": "Teleport to other island available in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport to other island available in 20 seconds",
+      "JP": "",
+      "KR": "다른 섬으로 전송 20초 만에 이용 가능"
+    }
   },
   "Teleport to other island is now available": {
     "Translation": "Teleport to other island is now available",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleport to other island is now available",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Hold here for 35 seconds while the boats refuel": {
     "Translation": "Hold here for 35 seconds while the boats refuel",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里35秒,船只燃烧",
+      "TW": "留在這裡35秒,船隻燃燒",
+      "US": "Hold here for 35 seconds while the boats refuel",
+      "JP": "ボートが燃え尽きる間、ここに35秒間置いてください。",
+      "KR": "35초 동안 여기에 머무르고 배가 켜져있을 때까지"
+    }
   },
   "Zombies are blocked for 10 seconds. get on the boats!": {
     "Translation": "Zombies are blocked for 10 seconds. get on the boats!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被阻止10秒,进入船上!",
+      "TW": "殭屍被阻止10秒,進入船上!",
+      "US": "Zombies are blocked for 10 seconds. get on the boats!",
+      "JP": "ゾンビは10秒間ブロックされ、ボートに乗り込む!",
+      "KR": "좀비는 10 초 동안 차단됩니다.보트에 도착!"
+    }
   },
   "Speed Boats are leaving in 8 seconds": {
     "Translation": "Speed Boats are leaving in 8 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快速船在8秒内离开",
+      "TW": "快速船在8秒內離開",
+      "US": "Speed Boats are leaving in 8 seconds",
+      "JP": "スピードボートが8秒で出発",
+      "KR": "속도 보트는 8초 만에 떠나고 있다."
+    }
   },
   "Speed Boats have left": {
     "Translation": "Speed Boats have left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "速度船已离开",
+      "TW": "速度船已離開",
+      "US": "Speed Boats have left",
+      "JP": "スピードボートが離れました。",
+      "KR": "빠른 보트가 떠났다."
+    }
   },
   "Hold here for 45 seconds": {
     "Translation": "Hold here for 45 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 45 秒！",
+      "TW": "守住 45 秒！",
+      "US": "Hold here for 45 seconds",
+      "JP": "45秒間持ちこたえろ！",
+      "KR": "45초 동안 버텨!"
+    }
   },
   "Drawbridge is down": {
     "Translation": "Drawbridge is down",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Drawbridge 落下",
+      "TW": "Drawbridge 落下",
+      "US": "Drawbridge is down",
+      "JP": "ダラブリッジ下落",
+      "KR": "Drawbridge는 아래로 떨어져 있습니다."
+    }
   },
   "Wait for the exterior doors to open, 20 seconds": {
     "Translation": "Wait for the exterior doors to open, 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待外门打开,20秒",
+      "TW": "等待外門開啟,20秒",
+      "US": "Wait for the exterior doors to open, 20 seconds",
+      "JP": "外のドアが開くのを待つ20秒",
+      "KR": "외부 문이 열릴 때까지 기다리십시오, 20 초"
+    }
   },
   "Exterior doors are opening, 8 seconds till bunker door opens": {
     "Translation": "Exterior doors are opening, 8 seconds till bunker door opens",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "外门开放,8秒钟,直到公园门开放。",
+      "TW": "外門開放,8秒鐘,直到公園門開放。",
+      "US": "Exterior doors are opening, 8 seconds till bunker door opens",
+      "JP": "外のドアが開くまで、バンカードアが開くまで8秒。",
+      "KR": "외부 문이 열리고, 8 초까지 벤커 문이 열립니다."
+    }
   },
   "Bunker doors are opening": {
     "Translation": "Bunker doors are opening",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "布克门开放",
+      "TW": "布克門開放",
+      "US": "Bunker doors are opening",
+      "JP": "バンカーのドアがオープン",
+      "KR": "Bunker 문이 열려 있습니다."
+    }
   },
   "Nuclear bomb on it's way doors closing in 20 seconds": {
     "Translation": "Nuclear bomb on it's way doors closing in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原子弹在它的道路门关闭20秒",
+      "TW": "原子彈在它的道路門關閉20秒",
+      "US": "Nuclear bomb on it's way doors closing in 20 seconds",
+      "JP": "原子力爆弾が20秒でドアを閉じる",
+      "KR": "핵폭탄은 20초 만에 문을 닫는 길이다."
+    }
   },
   "Nuclear bomb has been sent": {
     "Translation": "Nuclear bomb has been sent",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "原子弹被发送",
+      "TW": "原子彈被髮送",
+      "US": "Nuclear bomb has been sent",
+      "JP": "原子爆弾が送られた。",
+      "KR": "핵폭탄이 발사되었습니다."
+    }
   },
   "Detonation in 3": {
     "Translation": "Detonation in 3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "爆炸3",
+      "TW": "爆炸3",
+      "US": "Detonation in 3",
+      "JP": "爆発3",
+      "KR": "폭발 3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "Water after waterfall is very hazardous Instant-death": {
     "Translation": "Water after waterfall is very hazardous Instant-death",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洪水后的水是非常危险的即时死亡",
+      "TW": "洪水後的水是非常危險的即時死亡",
+      "US": "Water after waterfall is very hazardous Instant-death",
+      "JP": "水下水は非常に危険な即時死",
+      "KR": "물이 떨어진 후 물은 매우 위험한 즉각적인 죽음"
+    }
   }
 }

@@ -1,154 +1,379 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map created by BlueGlue": {
     "Translation": "Map created by BlueGlue",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：BlueGlue",
+      "TW": "地圖作者：BlueGlue",
+      "US": "Map by BlueGlue",
+      "JP": "マップ制作：BlueGlue",
+      "KR": "맵 제작: BlueGlue"
+    }
   },
   "This is my first map, there'll be bugs": {
     "Translation": "This is my first map, there'll be bugs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图,会有错误。",
+      "TW": "這是我的第一張地圖,會有錯誤。",
+      "US": "This is my first map, there'll be bugs",
+      "JP": "これが私の最初の地図で、バグが発生します。",
+      "KR": "이것은 내 첫 번째 지도입니다, 버그가있을 것입니다"
+    }
   },
   "Special thanks to Keon, Lowmeng and Naraka for advices": {
     "Translation": "Special thanks to Keon, Lowmeng and Naraka for advices",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 Keon、Lowmeng 和 Naraka 的建议",
+      "TW": "特別感謝 Keon、Lowmeng 和 Naraka 的建議",
+      "US": "Special thanks to Keon, Lowmeng and Naraka for advices",
+      "JP": "特別に、アドバイスにキオン、Lowmeng、Naracaに感謝します。",
+      "KR": "특별한 감사 Keon, Lowmeng 및 Naraka 조언"
+    }
   },
   "This map is still incomplete": {
     "Translation": "This map is still incomplete",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地图仍然不完整。",
+      "TW": "這個地圖仍然不完整。",
+      "US": "This map is still incomplete",
+      "JP": "この地図はまだ不完全。",
+      "KR": "이 지도는 여전히 불완전하다."
+    }
   },
   "Opening the door": {
     "Translation": "Opening the door",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打开门",
+      "TW": "開啟門",
+      "US": "Opening the door",
+      "JP": "ドアを開ける",
+      "KR": "문을 열어"
+    }
   },
   "Ah shit, it's stuck": {
     "Translation": "Ah shit, it's stuck",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "TW": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "US": "Ah shit, it's stuck",
+      "JP": "あああああああああああ",
+      "KR": ""
+    }
   },
   "Door open in 25s": {
     "Translation": "Door open in 25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "Defend for 25s": {
     "Translation": "Defend for 25s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "Defend for 25s",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   "Keep defend 40s": {
     "Translation": "Keep defend 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防守40年代",
+      "TW": "保持防守40年代",
+      "US": "Keep defend 40s",
+      "JP": "40年代を守る",
+      "KR": "40년대 방어를 계속하라"
+    }
   },
   "Gate open in 40s": {
     "Translation": "Gate open in 40s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 40 秒后打开！",
+      "TW": "大門將在 40 秒後開啟！",
+      "US": "Gate opens in 40 seconds!",
+      "JP": "40秒後にゲートが開く！",
+      "KR": "40초 후 정문이 열립니다!"
+    }
   },
   "Breaking the vent 15s": {
     "Translation": "Breaking the vent 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破Vent 15s",
+      "TW": "打破Vent 15s",
+      "US": "Breaking the vent 15s",
+      "JP": "ブレイク・ヴェント 15s",
+      "KR": "벤트 15s를 파괴"
+    }
   },
   "ZM shortcut in 4 seconds": {
     "Translation": "ZM shortcut in 4 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM短短4秒",
+      "TW": "ZM短短4秒",
+      "US": "ZM shortcut in 4 seconds",
+      "JP": "ZM 4秒で短縮",
+      "KR": "ZM 4초 만에 짧은 시간"
+    }
   },
   "Keep hold 15s": {
     "Translation": "Keep hold 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持 15s",
+      "TW": "保持 15s",
+      "US": "Keep hold 15s",
+      "JP": "続けて15",
+      "KR": "15S를 유지하십시오"
+    }
   },
   "Breaking the door 15s": {
     "Translation": "Breaking the door 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破门15",
+      "TW": "打破門15",
+      "US": "Breaking the door 15s",
+      "JP": "ドアを打ち破る15",
+      "KR": "문을 뚫고 15"
+    }
   },
   "Hold the defense 30s": {
     "Translation": "Hold the defense 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防御30s",
+      "TW": "保持防禦30s",
+      "US": "Hold the defense 30s",
+      "JP": "防衛30年",
+      "KR": "방어를 유지하십시오 30s"
+    }
   },
   "ZM shortcut in 5 seconds": {
     "Translation": "ZM shortcut in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM短短5秒",
+      "TW": "ZM短短5秒",
+      "US": "ZM shortcut in 5 seconds",
+      "JP": "ZM 5秒で短縮",
+      "KR": "ZM 5초 만에 짧은 시간"
+    }
   },
   "Defend 20s": {
     "Translation": "Defend 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Defend 20s",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "ZM shortcut in 6 seconds": {
     "Translation": "ZM shortcut in 6 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM短短6秒",
+      "TW": "ZM短短6秒",
+      "US": "ZM shortcut in 6 seconds",
+      "JP": "ZM 6秒で短縮",
+      "KR": "ZM 짧은 6초"
+    }
   },
   "Door open in 20s": {
     "Translation": "Door open in 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "Keep hold 45s": {
     "Translation": "Keep hold 45s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持45s",
+      "TW": "保持45s",
+      "US": "Keep hold 45s",
+      "JP": "続けて45",
+      "KR": "45년을 지켜라"
+    }
   },
   "ZM shortcut  in 5 seconds": {
     "Translation": "ZM shortcut  in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZM短短5秒",
+      "TW": "ZM短短5秒",
+      "US": "ZM shortcut  in 5 seconds",
+      "JP": "ZM 5秒で短縮",
+      "KR": "ZM 5초 만에 짧은 시간"
+    }
   },
   "Door open 30s": {
     "Translation": "Door open 30s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开放30",
+      "TW": "門開放30",
+      "US": "Door open 30s",
+      "JP": "ドアオープン30",
+      "KR": "문 열기 30"
+    }
   },
   "Watch out for the zm in the windows and stairs!": {
     "Translation": "Watch out for the zm in the windows and stairs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看看在窗户和楼梯上的Z!",
+      "TW": "看看在窗戶和樓梯上的Z!",
+      "US": "Watch out for the zm in the windows and stairs!",
+      "JP": "窓や階段でZMを見てください!",
+      "KR": "창문과 계단에 있는 Z를 보세요!"
+    }
   },
   "30s untill door open": {
     "Translation": "30s untill door open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "30年代,门开放",
+      "TW": "30年代,門開放",
+      "US": "30s untill door open",
+      "JP": "30 ドアが開かれる",
+      "KR": "30년생 문이 열려있다"
+    }
   },
   "ZM tp in 5 seconds": {
     "Translation": "ZM tp in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "Defend for 15 seconds": {
     "Translation": "Defend for 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 15 秒！",
+      "TW": "守住 15 秒！",
+      "US": "Defend for 15 seconds",
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
+    }
   },
   "ZM tp in 4 seconds": {
     "Translation": "ZM tp in 4 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 4 秒后传送！",
+      "TW": "殭屍將在 4 秒後傳送！",
+      "US": "Zombies teleport in 4 seconds!",
+      "JP": "4秒後にゾンビが転送される！",
+      "KR": "4초 후 좀비가 순간이동합니다!"
+    }
   },
   "Door open in 15s": {
     "Translation": "Door open in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "Breaking the door 20s": {
     "Translation": "Breaking the door 20s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破20年代之门",
+      "TW": "打破20年代之門",
+      "US": "Breaking the door 20s",
+      "JP": "ドアを壊す20年代",
+      "KR": "20대 문을 뚫고"
+    }
   }
 }

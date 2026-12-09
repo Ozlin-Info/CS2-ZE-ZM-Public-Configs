@@ -1,34 +1,67 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Warmup round": {
     "Translation": "Warmup round",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   "Map starts in 30 seconds": {
     "Translation": "Map starts in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图在30秒内开始",
+      "TW": "地圖在30秒內開始",
+      "US": "Map starts in 30 seconds",
+      "JP": "地図は30秒で始まる。",
+      "KR": "지도는 30초 만에 시작됩니다."
+    }
   },
   "Map is starting": {
     "Translation": "Map is starting",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图开始了",
+      "TW": "地圖開始了",
+      "US": "Map is starting",
+      "JP": "地図が始まる",
+      "KR": "지도 시작"
+    }
   },
   "Stage 1  Awakening": {
     "Translation": "Stage 1  Awakening",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 醒来",
+      "TW": "第1章 醒來",
+      "US": "Stage 1  Awakening",
+      "JP": "ステージ1 目覚め",
+      "KR": "1단계 : 깨어있는"
+    }
   },
   "Stage 1 - Awakening": {
     "Translation": "Stage 1 - Awakening",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Stage 1 - Awakening",
+      "JP": "ステージ1 - 目覚め",
+      "KR": "단계 1 - 깨어있는"
+    }
   }
 }

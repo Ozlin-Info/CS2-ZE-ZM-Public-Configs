@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " NUCLEAR CORE UNSTABLE ": {
     "Translation": " NUCLEAR CORE UNSTABLE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核核不稳定",
+      "TW": "核核不穩定",
+      "US": "NUCLEAR CORE UNSTABLE",
+      "JP": "原子力不安定",
+      "KR": "핵무기 불안정성"
+    }
   },
   " MAP BY JB_GAMBLE ": {
     "Translation": " MAP BY JB_GAMBLE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：JB_GAMBLE",
+      "TW": "地圖作者：JB_GAMBLE",
+      "US": "Map by JB_GAMBLE",
+      "JP": "マップ制作：JB_GAMBLE",
+      "KR": "맵 제작: JB_GAMBLE"
+    }
   },
   " HOLD HERE! ": {
     "Translation": " HOLD HERE! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "留在这里!",
+      "TW": "留在這裡!",
+      "US": "HOLD HERE!",
+      "JP": "こっちに留まる!",
+      "KR": "여기에 머무르세요!"
+    }
   },
   " 5 SECONDS ": {
     "Translation": " 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒",
+      "TW": "5秒",
+      "US": "5s",
+      "JP": "5秒",
+      "KR": "5초"
+    }
   },
   " FALL BACK ": {
     "Translation": " FALL BACK ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "撤退！",
+      "TW": "撤退！",
+      "US": "FALL BACK",
+      "JP": "後退しろ！",
+      "KR": "후퇴해!"
+    }
   },
   " WATER CART LEAVING IN 5 SECONDS": {
     "Translation": " WATER CART LEAVING IN 5 SECONDS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "水卡在5秒内下载",
+      "TW": "水卡在5秒內下載",
+      "US": "WATER CART LEAVING IN 5 SECONDS",
+      "JP": "5秒で水の流れ",
+      "KR": "5초 안에 물이 떨어지는 카드"
+    }
   }
 }

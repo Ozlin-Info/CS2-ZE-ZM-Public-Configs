@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "map by Captain": {
     "Translation": "map by Captain",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Captain",
+      "TW": "地圖作者：Captain",
+      "US": "Map by Captain",
+      "JP": "マップ制作：Captain",
+      "KR": "맵 제작: Captain"
+    }
   },
   "This is my first map,hope you like it.": {
     "Translation": "This is my first map,hope you like it.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我的第一张地图,希望你喜欢。",
+      "TW": "這是我的第一張地圖,希望你喜歡。",
+      "US": "This is my first map,hope you like it.",
+      "JP": "これが私の最初の地図で、お気に入りです。",
+      "KR": "이것이 제 첫 번째 카드입니다, 당신이 그것을 좋아할 수 있기를 바랍니다."
+    }
   },
   "CS2 Port by gan and lingdu": {
     "Translation": "CS2 Port by gan and lingdu",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：gan and lingdu",
+      "TW": "CS2 移植：gan and lingdu",
+      "US": "CS2 port by gan and lingdu",
+      "JP": "CS2移植：gan and lingdu",
+      "KR": "CS2 포팅: gan and lingdu"
+    }
   },
   "CS2 port by gan and lingdu": {
     "Translation": "CS2 port by gan and lingdu",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "CS2 移植：gan and lingdu",
+      "TW": "CS2 移植：gan and lingdu",
+      "US": "CS2 port by gan and lingdu",
+      "JP": "CS2移植：gan and lingdu",
+      "KR": "CS2 포팅: gan and lingdu"
+    }
   },
   "If you find the background music very noisy": {
     "Translation": "If you find the background music very noisy",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你发现背景音乐非常噪音",
+      "TW": "如果你發現背景音樂非常噪音",
+      "US": "If you find the background music very noisy",
+      "JP": "もし、背景音楽が非常に騒がしいとしたら",
+      "KR": "배경 음악이 매우 소음이 있다면"
+    }
   },
   "Please enter snd_musicvolume 0~1 on the console to adjust": {
     "Translation": "Please enter snd_musicvolume 0~1 on the console to adjust",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请在控制台上输入 snd_musicvolume 0~1 以调整",
+      "TW": "請在控制檯上輸入 snd_musicvolume 0~1 以調整",
+      "US": "Please enter snd_musicvolume 0~1 on the console to adjust",
+      "JP": "コンソールに snd_musicvolume 0~1 を入力して調整してください。",
+      "KR": "콘솔에 snd_musicvolume 0~1을 입력하여 조정하시기 바랍니다."
+    }
   },
   " Door Opens in 30 seconds ": {
     "Translation": " Door Opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " Contain leaves in 20 seconds ": {
     "Translation": " Contain leaves in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "包含20秒内的叶子",
+      "TW": "包含20秒內的葉子",
+      "US": "Contain leaves in 20 seconds",
+      "JP": "20秒で葉を含む",
+      "KR": "20초 안에 잎을 녹여라"
+    }
   },
   " Contain leaves in 15 seconds ": {
     "Translation": " Contain leaves in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内包含叶子",
+      "TW": "15秒內包含葉子",
+      "US": "Contain leaves in 15 seconds",
+      "JP": "15秒で葉を含む",
+      "KR": "15초 안에 잎을 녹여라"
+    }
   }
 }

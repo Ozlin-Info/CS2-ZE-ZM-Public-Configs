@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Ladder blockade breaking in 7 seconds...": {
     "Translation": "Ladder blockade breaking in 7 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Ladder blockade breaking in 7 seconds...",
+      "JP": "",
+      "KR": ""
+    }
   },
   "The other ladder blockade will break in 15 seconds...": {
     "Translation": "The other ladder blockade will break in 15 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "其他楼梯封锁将在15秒内破裂",
+      "TW": "其他樓梯封鎖將在15秒內破裂",
+      "US": "The other ladder blockade will break in 15 seconds...",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Teleporting bottom area in 10 seconds!": {
     "Translation": "Teleporting bottom area in 10 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting bottom area in 10 seconds!",
+      "JP": "10秒で下部をテレポートする!",
+      "KR": "10초 안에 밑바닥을 텔레포트!"
+    }
   },
   "Teleporting bottom area!": {
     "Translation": "Teleporting bottom area!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Teleporting bottom area!",
+      "JP": "",
+      "KR": "텔레포트 하단 지역!"
+    }
   },
   "Teleporter activating in 7 seconds...": {
     "Translation": "Teleporter activating in 7 seconds...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "7秒内启动电视",
+      "TW": "7秒內啟動電視",
+      "US": "Teleporter activating in 7 seconds...",
+      "JP": "7秒でテレビを起動する。",
+      "KR": "7초 만에 텔레포터를 활성화하는 ..."
+    }
   },
   "The quarantine platform will begin its ascent in 40 seconds!": {
     "Translation": "The quarantine platform will begin its ascent in 40 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "四角形平台将在40秒内开始升级!",
+      "TW": "四角形平臺將在40秒內開始升級!",
+      "US": "The quarantine platform will begin its ascent in 40 seconds!",
+      "JP": "四角形プラットフォームは40秒で上昇を開始する!",
+      "KR": "카란틴 플랫폼은 40 초 안에 상승을 시작할 것입니다!"
+    }
   },
   "The quarantine platform will begin to rise in 5 seconds!": {
     "Translation": "The quarantine platform will begin to rise in 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "四角形平台将在5秒内开始上升!",
+      "TW": "四角形平臺將在5秒內開始上升!",
+      "US": "The quarantine platform will begin to rise in 5 seconds!",
+      "JP": "四角形のプラットフォームは5秒で上昇し始めます!",
+      "KR": "쿼렌트 플랫폼은 5 초 안에 상승하기 시작합니다!"
+    }
   },
   "Nuke has been launched!! 10 seconds until explosion": {
     "Translation": "Nuke has been launched!! 10 seconds until explosion",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Nuke 已推出!! 10 秒前爆炸",
+      "TW": "Nuke 已推出!! 10 秒前爆炸",
+      "US": "Nuke has been launched!! 10 seconds until explosion",
+      "JP": "Nuke が発売されました!! 爆発まで 10 秒",
+      "KR": "Nuke는 발사되었습니다!! 10 초 폭발 전까지"
+    }
   }
 }

@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome! Ze_Diamond_Cube ": {
     "Translation": " Welcome! Ze_Diamond_Cube ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Welcome! Ze_Diamond_Cube",
+      "JP": "",
+      "KR": "오신 것을 환영합니다! Ze_Diamond_Cube"
+    }
   },
   " Map By Rio ": {
     "Translation": " Map By Rio ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Rio",
+      "TW": "地圖作者：Rio",
+      "US": "Map by Rio",
+      "JP": "マップ制作：Rio",
+      "KR": "맵 제작: Rio"
+    }
   },
   " Map ported by Kuroki ": {
     "Translation": " Map ported by Kuroki ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "图片来源:Kuroki",
+      "TW": "圖片來源:Kuroki",
+      "US": "Map ported by Kuroki",
+      "JP": "マップ: クルーキー",
+      "KR": "Kuroki에 의해 지정된 지도"
+    }
   },
   " Special Thank Miceadf , Reflelia , Kizan ": {
     "Translation": " Special Thank Miceadf , Reflelia , Kizan ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢 Miceadf , Reflelia , Kizan",
+      "TW": "特別感謝 Miceadf , Reflelia , Kizan",
+      "US": "Special Thank Miceadf , Reflelia , Kizan",
+      "JP": "特別感謝 Miceadf , Reflelia , Kizan",
+      "KR": "특별 감사 Miceadf , Reflelia , Kizan"
+    }
   },
   " wall picked up (Cool Time : 35 ) ": {
     "Translation": " wall picked up (Cool Time : 35 ) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "墙上拿起(冷时间: 35 )",
+      "TW": "牆上拿起(冷時間: 35 )",
+      "US": "wall picked up (Cool Time : 35 )",
+      "JP": "壁を引き上げた(冷たい時間 : 35 )",
+      "KR": "벽을 끌어 올린 (Cool Time : 35 )"
+    }
   },
   " door opening in 30 seconds ": {
     "Translation": " door opening in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " portal opening in 20 seconds ": {
     "Translation": " portal opening in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门户在20秒内开放",
+      "TW": "門戶在20秒內開放",
+      "US": "portal opening in 20 seconds",
+      "JP": "20秒でオープンポータル",
+      "KR": "20초 만에 포털 열기"
+    }
   },
   " door opening in 25 seconds ": {
     "Translation": " door opening in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   }
 }

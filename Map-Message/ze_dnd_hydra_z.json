@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "20 seconds until rocks are cleared": {
     "Translation": "20 seconds until rocks are cleared",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒,直到岩石清除",
+      "TW": "20秒,直到岩石清除",
+      "US": "20 seconds until rocks are cleared",
+      "JP": "岩が掃除されるまで20秒。",
+      "KR": "20초가 지나면 바위가 깨끗해진다."
+    }
   }
 }

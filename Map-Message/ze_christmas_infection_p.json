@@ -1,159 +1,392 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ZE_CHRISTMAS_INFECTION ": {
     "Translation": " ZE_CHRISTMAS_INFECTION ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE_CHRISTMAS_INFECTION",
+      "TW": "ZE_CHRISTMAS_INFECTION",
+      "US": "ZE_CHRISTMAS_INFECTION",
+      "JP": "ZE_CHRISTMAS_INFECTION",
+      "KR": "ZE_CHRISTMAS_INFECTION"
+    }
   },
   " CURRENT LEVEL: EASY ": {
     "Translation": " CURRENT LEVEL: EASY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现行级别:EASY",
+      "TW": "現行級別:EASY",
+      "US": "CURRENT LEVEL: EASY",
+      "JP": "レベル:EASY",
+      "KR": "현재 레벨: 쉬운"
+    }
   },
   " TIP: You can pick up special items from the spinning presents randomly placed in the map. ": {
     "Translation": " TIP: You can pick up special items from the spinning presents randomly placed in the map. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:您可以从地图上随机放置的旋转礼物中获取特殊物品。",
+      "TW": "提示:您可以從地圖上隨機放置的旋轉禮物中獲取特殊物品。",
+      "US": "TIP: You can pick up special items from the spinning presents randomly placed in the map.",
+      "JP": "ヒント: あなたは、地図にランダムに置かれたスピンプレゼントから特別なアイテムを取り出すことができます。",
+      "KR": "팁: 당신은 지도에 우연히 배치 된 스핀 선물에서 특수 항목을 수집 할 수 있습니다."
+    }
   },
   " Red and blue presents will contain zombie and human items respectively. ": {
     "Translation": " Red and blue presents will contain zombie and human items respectively. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "红色和蓝色礼物将包含僵尸和人类物品。",
+      "TW": "紅色和藍色禮物將包含殭屍和人類物品。",
+      "US": "Red and blue presents will contain zombie and human items respectively.",
+      "JP": "赤と青のプレゼントには、それぞれゾンビと人間のアイテムが含まれます。",
+      "KR": "빨간색과 파란색 선물에는 각각 좀비와 인간 항목이 포함됩니다."
+    }
   },
   " Zombie present placer has been picked up. Press +USE (E) to place a present. ": {
     "Translation": " Zombie present placer has been picked up. Press +USE (E) to place a present. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie present placer has been picked up. Press +USE (E) to place a present.",
+      "JP": "ゾンビのプレゼントポジションが取り上げられました. プレゼントを置くためにプレッシャー +USE (E) を押します。",
+      "KR": ""
+    }
   },
   " The door opens in 30 seconds ": {
     "Translation": " The door opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " The door opens in 10 seconds. Hold! ": {
     "Translation": " The door opens in 10 seconds. Hold! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在10秒内打开,保持!",
+      "TW": "門在10秒內開啟,保持!",
+      "US": "The door opens in 10 seconds. Hold!",
+      "JP": "10秒でドアが開きます!",
+      "KR": "문이 열리면 10초 안에 열립니다!"
+    }
   },
   " The door opens in 5 seconds. RESIST!!! ": {
     "Translation": " The door opens in 5 seconds. RESIST!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内打开门,抵抗!!!",
+      "TW": "5秒內開啟門,抵抗!!!",
+      "US": "The door opens in 5 seconds. RESIST!!!",
+      "JP": "5秒でドアが開きます!!!",
+      "KR": "5초 안에 문이 열리는데 저항하라!!"
+    }
   },
   " Hold the bridge! The door opens in 20 seconds! ": {
     "Translation": " Hold the bridge! The door opens in 20 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持桥梁!门在20秒内打开!",
+      "TW": "保持橋樑!門在20秒內開啟!",
+      "US": "Hold the bridge! The door opens in 20 seconds!",
+      "JP": "ブリッジを止め!20秒でドアが開きます!",
+      "KR": "20초 안에 문을 열어 주세요!"
+    }
   },
   " Activate one of the control pannels! ": {
     "Translation": " Activate one of the control pannels! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "启动一个控制面板!",
+      "TW": "啟動一個控制面板!",
+      "US": "Activate one of the control pannels!",
+      "JP": "コントロールパネルの一つを起動!",
+      "KR": "컨트롤 패널 중 하나를 활성화하십시오!"
+    }
   },
   " Tree placer has been picked up. Press +USE (E) to place a tree. ": {
     "Translation": " Tree placer has been picked up. Press +USE (E) to place a tree. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "树的位置已被收取。 按 +USE (E) 放置一个树。",
+      "TW": "樹的位置已被收取。 按 +USE (E) 放置一個樹。",
+      "US": "Tree placer has been picked up. Press +USE (E) to place a tree.",
+      "JP": "木の位置が取り上げられました. 木の位置を押すために +USE (E) を押します。",
+      "KR": "나무 위치는 수집되었습니다. +USE (E)를 눌러 나무를 배치합니다."
+    }
   },
   " Napalm candle has been picked up. Press +USE (E) to activate ": {
     "Translation": " Napalm candle has been picked up. Press +USE (E) to activate ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Napalm 蜡烛已被收集. 按 +USE (E) 激活",
+      "TW": "Napalm 蠟燭已被收集. 按 +USE (E) 啟用",
+      "US": "Napalm candle has been picked up. Press +USE (E) to activate",
+      "JP": "Napalm ろうそくが取り上げられました. 押す +USE (E) を有効にする",
+      "KR": "Napalm 촛불이 꺼졌습니다. +USE (E)를 눌러 활성화"
+    }
   },
   " Well done! The door opens in 20 seconds. RESIST!!! ": {
     "Translation": " Well done! The door opens in 20 seconds. RESIST!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内打开门,抵抗!!!",
+      "TW": "20秒內開啟門,抵抗!!!",
+      "US": "Well done! The door opens in 20 seconds. RESIST!!!",
+      "JP": "20秒でドアが開きます!!!",
+      "KR": "20초 안에 문이 열리니 저항하라!!"
+    }
   },
   " Hold! The door will open in 25 seconds! ": {
     "Translation": " Hold! The door will open in 25 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持!门将在25秒内打开!",
+      "TW": "保持!門將在25秒內開啟!",
+      "US": "Hold! The door will open in 25 seconds!",
+      "JP": "ドアは25秒で開きます!",
+      "KR": "문은 25초 안에 열릴 것!"
+    }
   },
   " Only 5 seconds left! RESIST! ": {
     "Translation": " Only 5 seconds left! RESIST! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下5秒!抵抗!",
+      "TW": "只剩下5秒!抵抗!",
+      "US": "Only 5 seconds left! RESIST!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " We have to hold this area for 40 seconds until the doors open! ": {
     "Translation": " We have to hold this area for 40 seconds until the doors open! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们必须保持这个区域40秒,直到门开放!",
+      "TW": "我們必須保持這個區域40秒,直到門開放!",
+      "US": "We have to hold this area for 40 seconds until the doors open!",
+      "JP": "ドアが開くまで、このエリアを40秒間保つ必要があります!",
+      "KR": "우리는 문이 열릴 때까지 40 초 동안이 영역을 유지해야합니다!"
+    }
   },
   " Keep defending! 15 seconds left! ": {
     "Translation": " Keep defending! 15 seconds left! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防守!剩下15秒!",
+      "TW": "保持防守!剩下15秒!",
+      "US": "Keep defending! 15 seconds left!",
+      "JP": "続けて!15秒も残ります!",
+      "KR": ""
+    }
   },
   " 5 seconds! RESIST!!! ": {
     "Translation": " 5 seconds! RESIST!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "5 seconds! RESIST!!!",
+      "JP": "5分! 抵抗!!!",
+      "KR": ""
+    }
   },
   " Storage area door opening in 15 seconds. HOLD! ": {
     "Translation": " Storage area door opening in 15 seconds. HOLD! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "存储区门在15秒内打开!保持!",
+      "TW": "儲存區門在15秒內開啟!保持!",
+      "US": "Storage area door opening in 15 seconds. HOLD!",
+      "JP": "15秒でドアを開く! 保管!",
+      "KR": "15초 안에 문을 열어 보관하십시오!"
+    }
   },
   " Hold a bit! The door will open in 15 seconds! ": {
     "Translation": " Hold a bit! The door will open in 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持一点!门将在15秒内打开!",
+      "TW": "保持一點!門將在15秒內開啟!",
+      "US": "Hold a bit! The door will open in 15 seconds!",
+      "JP": "オープン! ドアは15秒で開きます!",
+      "KR": "문이 열리면 15초 안에 열리게 됩니다!"
+    }
   },
   " Hold 10 more seconds! The second doors will open soon!": {
     "Translation": " Hold 10 more seconds! The second doors will open soon!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持10秒!第二扇门很快就打开了!",
+      "TW": "保持10秒!第二扇門很快就開啟了!",
+      "US": "Hold 10 more seconds! The second doors will open soon!",
+      "JP": "",
+      "KR": "10 초 더 유지하십시오!두 번째 문은 곧 열립니다!"
+    }
   },
   " THIS IS OUR LAST STAND! ": {
     "Translation": " THIS IS OUR LAST STAND! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是我们的最后一站!",
+      "TW": "這是我們的最後一站!",
+      "US": "THIS IS OUR LAST STAND!",
+      "JP": "これが最後のステージです!",
+      "KR": "이것이 우리의 마지막 상태입니다!"
+    }
   },
   " DEFEND THE CHRISTMAS AIRBOAT FOR 50 SECONDS!!! ": {
     "Translation": " DEFEND THE CHRISTMAS AIRBOAT FOR 50 SECONDS!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守圣诞飞机50秒!!!",
+      "TW": "防守聖誕飛機50秒!!!",
+      "US": "DEFEND THE CHRISTMAS AIRBOAT FOR 50 SECONDS!!!",
+      "JP": "クリスマス・エアボートを50秒で守る!!!",
+      "KR": "크리스마스 항공기 방어 50 초 동안!!!"
+    }
   },
   " RESIST! 30 SECONDS LEFT!!! ": {
     "Translation": " RESIST! 30 SECONDS LEFT!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "放松!30秒后!!!",
+      "TW": "放鬆!30秒後!!!",
+      "US": "RESIST! 30 SECONDS LEFT!!!",
+      "JP": "30秒間のリラックス!!!",
+      "KR": "30초 쉬운 시간을 보내세요!!"
+    }
   },
   " 15 SECONDS! KEEP IT UP!!! ": {
     "Translation": " 15 SECONDS! KEEP IT UP!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒!点击此处!!!",
+      "TW": "15秒!點選此處!!!",
+      "US": "15 SECONDS! KEEP IT UP!!!",
+      "JP": "15秒! 気をつけてください!!!",
+      "KR": ""
+    }
   },
   " LAST 5 SECONDS! RESIST!!! ": {
     "Translation": " LAST 5 SECONDS! RESIST!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后5秒!抵抗!!!",
+      "TW": "最後5秒!抵抗!!!",
+      "US": "LAST 5 SECONDS! RESIST!!!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " You have beaten easy mode... Let's see now how you do in MEDIUM! ": {
     "Translation": " You have beaten easy mode... Let's see now how you do in MEDIUM! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你打了轻松模式......现在让我们看看你在中间做什么!",
+      "TW": "你打了輕鬆模式......現在讓我們看看你在中間做什麼!",
+      "US": "You have beaten easy mode... Let's see now how you do in MEDIUM!",
+      "JP": "あなたは簡単なモードを打ち負かしました...今、あなたがMEDIUMでどのようにしているかを見てみましょう!",
+      "KR": "당신은 쉬운 모드를 쳤습니다... 이제 당신이 MEDIUM에서 어떻게하는지 보자!"
+    }
   },
   " Ice boomerang has been picked up. Press +USE (E) to throw it. ": {
     "Translation": " Ice boomerang has been picked up. Press +USE (E) to throw it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "冰泡已被收集。 按 +USE (E) 投下它。",
+      "TW": "冰泡已被收集。 按 +USE (E) 投下它。",
+      "US": "Ice boomerang has been picked up. Press +USE (E) to throw it.",
+      "JP": "アイスブーメランが取り上げられました. プレッシャー +USE (E) を投げ捨てます。",
+      "KR": "얼음 부메란은 끌려 갔습니다. +USE (E)를 눌러 던져 줍니다."
+    }
   },
   " Well done! The door will open in 15 seconds! ": {
     "Translation": " Well done! The door will open in 15 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧!门在15秒内打开!",
+      "TW": "好吧!門在15秒內開啟!",
+      "US": "Well done! The door will open in 15 seconds!",
+      "JP": "ドアは15秒で開きます!",
+      "KR": "15초 안에 문이 열리네요!"
+    }
   },
   " Zombie fog has been picked up. Press +USE (E) to activate ": {
     "Translation": " Zombie fog has been picked up. Press +USE (E) to activate ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombie fog has been picked up. Press +USE (E) to activate",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

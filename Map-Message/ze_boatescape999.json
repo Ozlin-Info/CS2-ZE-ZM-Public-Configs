@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_Boatescape999": {
     "Translation": "ze_Boatescape999",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_Boatescape999",
+      "TW": "ze_Boatescape999",
+      "US": "ze_Boatescape999",
+      "JP": "ze_Boatescape999",
+      "KR": "ze_Boatescape999"
+    }
   },
   "Ver:5.0.6": {
     "Translation": "Ver:5.0.6",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "参见:5.0.6",
+      "TW": "參見:5.0.6",
+      "US": "Ver:5.0.6",
+      "JP": "参照:5.0.6",
+      "KR": ""
+    }
   },
   "Map by Tsumugi": {
     "Translation": "Map by Tsumugi",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Tsumugi",
+      "TW": "地圖作者：Tsumugi",
+      "US": "Map by Tsumugi",
+      "JP": "マップ制作：Tsumugi",
+      "KR": "맵 제작: Tsumugi"
+    }
   },
   "Wait 10 seconds": {
     "Translation": "Wait 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 10 秒！",
+      "TW": "等 10 秒！",
+      "US": "Wait 10 seconds",
+      "JP": "10秒待て！",
+      "KR": "10초 기다려!"
+    }
   },
   "Scooter will leave in 5 seconds": {
     "Translation": "Scooter will leave in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "斯科特将在5秒内离开",
+      "TW": "斯科特將在5秒內離開",
+      "US": "Scooter will leave in 5 seconds",
+      "JP": "スコーターは5秒で出る。",
+      "KR": "스쿠터는 5초 안에 떠날 것이다."
+    }
   },
   "Door will close in 15 seconds": {
     "Translation": "Door will close in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内关门",
+      "TW": "15秒內關門",
+      "US": "Door will close in 15 seconds",
+      "JP": "ドアは15秒で閉まります。",
+      "KR": "15초 안에 문을 닫습니다."
+    }
   },
   "Boat leave in 30 seconds": {
     "Translation": "Boat leave in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在30秒内出发",
+      "TW": "船在30秒內出發",
+      "US": "Boat leave in 30 seconds",
+      "JP": "船は30秒で出発。",
+      "KR": "30초 만에 배를 떠난다."
+    }
   },
   "Airboat leave in 32 seconds": {
     "Translation": "Airboat leave in 32 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞机在32秒内离开",
+      "TW": "飛機在32秒內離開",
+      "US": "Airboat leave in 32 seconds",
+      "JP": "32秒で飛行機を離れる。",
+      "KR": "32초 만에 항공기 출발"
+    }
   },
   "Door will close in 10 seconds": {
     "Translation": "Door will close in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在10秒内关闭",
+      "TW": "門在10秒內關閉",
+      "US": "Door will close in 10 seconds",
+      "JP": "ドアは10秒で閉まります。",
+      "KR": "10초 안에 문을 닫습니다."
+    }
   },
   "Boat will leave in 30 seconds": {
     "Translation": "Boat will leave in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船将在30秒内离开",
+      "TW": "船將在30秒內離開",
+      "US": "Boat will leave in 30 seconds",
+      "JP": "船は30秒で出発する。",
+      "KR": "배는 30초 안에 떠나야 한다."
+    }
   },
   "Airboat will leave in 30 seconds": {
     "Translation": "Airboat will leave in 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "飞机将在30秒内离开",
+      "TW": "飛機將在30秒內離開",
+      "US": "Airboat will leave in 30 seconds",
+      "JP": "航空機は30秒で出発する。",
+      "KR": "비행기는 30초 안에 출발한다."
+    }
   },
   "Nuke in 10 seconds": {
     "Translation": "Nuke in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "核爆将在 10 秒后发生！",
+      "TW": "核爆將在 10 秒後發生！",
+      "US": "Nuke in 10 seconds!",
+      "JP": "10秒後に核爆発！",
+      "KR": "10초 후 핵폭발이 발생합니다!"
+    }
   },
   "Baka!!!": {
     "Translation": "Baka!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴卡!!!",
+      "TW": "巴卡!!!",
+      "US": "Baka!!!",
+      "JP": "バカ!!!",
+      "KR": "바카라 님!!"
+    }
   },
   "Laser Mode : On": {
     "Translation": "Laser Mode : On",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光模式:在",
+      "TW": "鐳射模式:在",
+      "US": "Laser Mode : On",
+      "JP": "レーザーモード:オン",
+      "KR": "레이저 모드 : ON"
+    }
   },
   "Laser Mode has turned on": {
     "Translation": "Laser Mode has turned on",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光模式已启动",
+      "TW": "鐳射模式已啟動",
+      "US": "Laser Mode has turned on",
+      "JP": "レーザーモードが起動しました。",
+      "KR": "레이저 모드가 시작되었습니다."
+    }
   },
   "Mode : Final Laser and Laser": {
     "Translation": "Mode : Final Laser and Laser",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "模式:终端激光和激光",
+      "TW": "模式:終端鐳射和鐳射",
+      "US": "Mode : Final Laser and Laser",
+      "JP": "モード:ファイナルレーザーとレーザー",
+      "KR": "모드 : 최종 레이저 및 레이저"
+    }
   },
   "All grenades will kill in 20 seconds": {
     "Translation": "All grenades will kill in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有火箭将在20秒内被杀",
+      "TW": "所有火箭將在20秒內被殺",
+      "US": "All grenades will kill in 20 seconds",
+      "JP": "グラナダは20秒で全て殺される。",
+      "KR": "20초 안에 모든 그라나드가 죽을 것이다."
+    }
   },
   "Final Laser coming in 5 seconds": {
     "Translation": "Final Laser coming in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最终激光在5秒内到达",
+      "TW": "最終鐳射在5秒內到達",
+      "US": "Final Laser coming in 5 seconds",
+      "JP": "最終レーザーが5秒で到着",
+      "KR": "최종 레이저가 5초 안에 도착합니다."
+    }
   },
   "Bahamut Casted Ultima": {
     "Translation": "Bahamut Casted Ultima",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "巴哈穆特 最后一刻",
+      "TW": "巴哈穆特 最後一刻",
+      "US": "Bahamut Casted Ultima",
+      "JP": "バハムト キャスト 最後",
+      "KR": "바하마트 최후의 발매"
+    }
   },
   "Mode : Final Laser": {
     "Translation": "Mode : Final Laser",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "模式:终端激光",
+      "TW": "模式:終端鐳射",
+      "US": "Mode : Final Laser",
+      "JP": "モード:ファイナルレーザー",
+      "KR": "모델 번호:Final Laser"
+    }
   },
   "Mode : Laser or Beam": {
     "Translation": "Mode : Laser or Beam",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "型号:Laser 或 Beam",
+      "TW": "型號:Laser 或 Beam",
+      "US": "Mode : Laser or Beam",
+      "JP": "モード:レーザーまたはビーム",
+      "KR": "모드 : 레이저 또는 비임"
+    }
   },
   "Ver:5.0.7": {
     "Translation": "Ver:5.0.7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "参见:5.0.7",
+      "TW": "參見:5.0.7",
+      "US": "Ver:5.0.7",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Mode : Rainbow Laser": {
     "Translation": "Mode : Rainbow Laser",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "标签: Rainbow Laser",
+      "TW": "標籤: Rainbow Laser",
+      "US": "Mode : Rainbow Laser",
+      "JP": "レーベル:Rainbow Laser",
+      "KR": "모델 번호:Rainbow Laser"
+    }
   }
 }

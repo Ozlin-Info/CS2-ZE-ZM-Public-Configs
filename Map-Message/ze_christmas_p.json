@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Taskuvaras / Fixed with Moltard ": {
     "Translation": " Map by Taskuvaras / Fixed with Moltard ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Taskuvaras / Fixed with Moltard",
+      "TW": "地圖作者：Taskuvaras / Fixed with Moltard",
+      "US": "Map by Taskuvaras / Fixed with Moltard",
+      "JP": "マップ制作：Taskuvaras / Fixed with Moltard",
+      "KR": "맵 제작: Taskuvaras / Fixed with Moltard"
+    }
   },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " 40 SECONDS LEFT ": {
     "Translation": " 40 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   },
   " 30 SECONDS LEFT ": {
     "Translation": " 30 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   " 20 SECONDS LEFT ": {
     "Translation": " 20 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   " 10 SECONDS LEFT ": {
     "Translation": " 10 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   " WARMUP ROUND END ": {
     "Translation": " WARMUP ROUND END ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身结束！",
+      "TW": "熱身結束！",
+      "US": "Warmup over!",
+      "JP": "ウォームアップ終了！",
+      "KR": "워밍업 종료!"
+    }
   },
   " LEVEL: 1 ": {
     "Translation": " LEVEL: 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "级别: 1",
+      "TW": "級別: 1",
+      "US": "LEVEL: 1",
+      "JP": "レベル: 1",
+      "KR": "레벨 : 1"
+    }
   },
   "Door opening in 20 seconds": {
     "Translation": "Door opening in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "Hold here until we find a way to blow the bridge": {
     "Translation": "Hold here until we find a way to blow the bridge",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持此处,直到我们找到打破桥梁的途径",
+      "TW": "保持此處,直到我們找到打破橋樑的途徑",
+      "US": "Hold here until we find a way to blow the bridge",
+      "JP": "橋を吹き飛ばす方法を見つけるまでここに留まる。",
+      "KR": "우리가 다리를 파괴 할 수있는 방법을 찾을 때까지 여기에 머물러 있습니다."
+    }
   },
   "The train is stuck and wont start": {
     "Translation": "The train is stuck and wont start",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车停了下来,不开车。",
+      "TW": "火車停了下來,不開車。",
+      "US": "The train is stuck and wont start",
+      "JP": "電車が止まって、始まる。",
+      "KR": "기차가 멈추고 시작하지 않는다."
+    }
   },
   "Take the left path": {
     "Translation": "Take the left path",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走左路",
+      "TW": "走左路",
+      "US": "Take the left path",
+      "JP": "左の道を取る",
+      "KR": "왼쪽 길을 가라"
+    }
   },
   "Defend until we open the gate": {
     "Translation": "Defend until we open the gate",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直到我们打开门",
+      "TW": "直到我們開啟門",
+      "US": "Defend until we open the gate",
+      "JP": "ドアを開けるまで守る。",
+      "KR": "우리가 문을 열 때까지 방어하십시오."
+    }
   },
   "The door is open": {
     "Translation": "The door is open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的",
+      "TW": "門是開放的",
+      "US": "The door is open",
+      "JP": "ドアが開いている",
+      "KR": "문이 열려있다"
+    }
   },
   "THE GATES ARE CLOSED": {
     "Translation": "THE GATES ARE CLOSED",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门被关闭",
+      "TW": "門被關閉",
+      "US": "THE GATES ARE CLOSED",
+      "JP": "門が閉まっている。",
+      "KR": "문은 닫혀있다"
+    }
   },
   "1 PLAYER HAS TO GO TO PRESS THE BUTTON": {
     "Translation": "1 PLAYER HAS TO GO TO PRESS THE BUTTON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1 玩家必须按下按钮",
+      "TW": "1 玩家必須按下按鈕",
+      "US": "1 PLAYER HAS TO GO TO PRESS THE BUTTON",
+      "JP": "1 プレーヤーがボタンを押す",
+      "KR": "1 플레이어가 버튼을 눌러야합니다."
+    }
   },
   "Exit Door will open in 20 seconds": {
     "Translation": "Exit Door will open in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "出口门将在20秒内打开",
+      "TW": "出口門將在20秒內開啟",
+      "US": "Exit Door will open in 20 seconds",
+      "JP": "",
+      "KR": "출구 문은 20초 안에 열립니다."
+    }
   },
   "Station doors are closing!!": {
     "Translation": "Station doors are closing!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车站门关闭了!!!",
+      "TW": "火車站門關閉了!!!",
+      "US": "Station doors are closing!!",
+      "JP": "駅のドアが閉まっている!!",
+      "KR": "역 문이 닫혀있다!!"
+    }
   },
   "Exit Door will open in 10 seconds": {
     "Translation": "Exit Door will open in 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "出口门将在10秒内打开",
+      "TW": "出口門將在10秒內開啟",
+      "US": "Exit Door will open in 10 seconds",
+      "JP": "10秒で開く出口ドア。",
+      "KR": "출구 문은 10초 안에 열립니다."
+    }
   },
   "Exit Door is open": {
     "Translation": "Exit Door is open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "出口门开放",
+      "TW": "出口門開放",
+      "US": "Exit Door is open",
+      "JP": "出口ドアが開いています。",
+      "KR": "출구 문이 열려 있습니다."
+    }
   },
   "Defend for 10 seconds": {
     "Translation": "Defend for 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 10 秒！",
+      "TW": "守住 10 秒！",
+      "US": "Defend for 10 seconds",
+      "JP": "10秒間持ちこたえろ！",
+      "KR": "10초 동안 버텨!"
+    }
   },
   "Plant the C4 to blow the way": {
     "Translation": "Plant the C4 to blow the way",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安装C4打破路径",
+      "TW": "安裝C4打破路徑",
+      "US": "Plant the C4 to blow the way",
+      "JP": "C4を植え、道を吹き飛ばす",
+      "KR": "C4를 설치하여 길을 뚫어 놓습니다."
+    }
   },
   " PLAYER HAS PICKED UP GRAVITY ": {
     "Translation": " PLAYER HAS PICKED UP GRAVITY ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家重量上升",
+      "TW": "玩家重量上升",
+      "US": "PLAYER HAS PICKED UP GRAVITY",
+      "JP": "プレーヤーが重度を上げた。",
+      "KR": "플레이어는 심각성을 끌어 올렸다."
+    }
   }
 }

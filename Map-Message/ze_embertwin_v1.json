@@ -1,134 +1,327 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "此区域内传送暂时关闭": {
     "Translation": "Teleportation in this area is temporarily disabled",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此区域内传送暂时关闭",
+      "TW": "此區域內傳送暫時關閉",
+      "US": "Teleportation in this area is temporarily disabled",
+      "JP": "この地域での送信は一時的に閉鎖されます。",
+      "KR": "이 지역 내의 전송은 일시적으로 폐쇄됩니다."
+    }
   },
   "挪麦宇航服已失效": {
     "Translation": "The Nomai spacesuit has malfunctioned",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "挪麦宇航服已失效",
+      "TW": "挪麥宇航服已失效",
+      "US": "The Nomai spacesuit has malfunctioned",
+      "JP": "ノルウェーの宇宙飛行士が無効",
+      "KR": "노르웨이 우주선은 실패했다."
+    }
   },
   "当前难度：幻梦": {
     "Translation": "Current Difficulty: Dreamland",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "当前难度：幻梦",
+      "TW": "當前難度：幻夢",
+      "US": "Current Difficulty: Dreamland",
+      "JP": "現在の困難:幻想",
+      "KR": "현재의 어려움 : 환상"
+    }
   },
   "机关不造成伤害 机关通过十六人后关闭": {
     "Translation": "The mechanism does not cause damage; it closes after sixteen people pass through.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "机关不造成伤害 机关通过十六人后关闭",
+      "TW": "機關不造成傷害 機關透過十六人後關閉",
+      "US": "The mechanism does not cause damage; it closes after sixteen people pass through.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第一区域": {
     "Translation": "Entered Area One",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第一区域",
+      "TW": "已進入第一區域",
+      "US": "Entered Area One",
+      "JP": "最初の領域に入りました。",
+      "KR": "첫번째 지역에 들어갔다."
+    }
   },
   "已进入第二区域": {
     "Translation": "Entered Area Two",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第二区域",
+      "TW": "已進入第二區域",
+      "US": "Entered Area Two",
+      "JP": "",
+      "KR": "두 번째 지역에 들어갔다."
+    }
   },
   "已进入第三区域": {
     "Translation": "Entered Area Three",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第三区域",
+      "TW": "已進入第三區域",
+      "US": "Entered Area Three",
+      "JP": "",
+      "KR": "세 번째 지역에 들어갔다."
+    }
   },
   "已进入第四区域": {
     "Translation": "Entered Area Four",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第四区域",
+      "TW": "已進入第四區域",
+      "US": "Entered Area Four",
+      "JP": "",
+      "KR": "네 번째 지역에 들어갔다."
+    }
   },
   "已进入第五区域": {
     "Translation": "Entered Area Five",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第五区域",
+      "TW": "已進入第五區域",
+      "US": "Entered Area Five",
+      "JP": "",
+      "KR": "다섯 번째 지역에 들어갔다."
+    }
   },
   "已进入第六区域": {
     "Translation": "Entered Area Six",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第六区域",
+      "TW": "已進入第六區域",
+      "US": "Entered Area Six",
+      "JP": "",
+      "KR": "여섯 번째 지역에 들어갔다."
+    }
   },
   "已进入第七区域": {
     "Translation": "Entered Area Seven",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第七区域",
+      "TW": "已進入第七區域",
+      "US": "Entered Area Seven",
+      "JP": "",
+      "KR": "일곱 번째 지역에 들어갔다."
+    }
   },
   "已进入第八区域": {
     "Translation": "Entered Area Eight",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第八区域",
+      "TW": "已進入第八區域",
+      "US": "Entered Area Eight",
+      "JP": "",
+      "KR": "여덟 번째 지역에 들어갔다."
+    }
   },
   "已进入第九区域": {
     "Translation": "Entered Area Nine",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第九区域",
+      "TW": "已進入第九區域",
+      "US": "Entered Area Nine",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十区域": {
     "Translation": "Entered Area Ten",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十区域",
+      "TW": "已進入第十區域",
+      "US": "Entered Area Ten",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十一区域": {
     "Translation": "Entered Area Eleven",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十一区域",
+      "TW": "已進入第十一區域",
+      "US": "Entered Area Eleven",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十二区域": {
     "Translation": "Entered Area Twelve",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十二区域",
+      "TW": "已進入第十二區域",
+      "US": "Entered Area Twelve",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十三区域": {
     "Translation": "Entered Area Thirteen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十三区域",
+      "TW": "已進入第十三區域",
+      "US": "Entered Area Thirteen",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十四区域": {
     "Translation": "Entered Area Fourteen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十四区域",
+      "TW": "已進入第十四區域",
+      "US": "Entered Area Fourteen",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十五区域": {
     "Translation": "Entered Area Fifteen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十五区域",
+      "TW": "已進入第十五區域",
+      "US": "Entered Area Fifteen",
+      "JP": "",
+      "KR": "다섯 번째 지역에 들어갔다."
+    }
   },
   "已进入第十六区域": {
     "Translation": "Entered Area Sixteen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十六区域",
+      "TW": "已進入第十六區域",
+      "US": "Entered Area Sixteen",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十七区域": {
     "Translation": "Entered Area Seventeen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十七区域",
+      "TW": "已進入第十七區域",
+      "US": "Entered Area Seventeen",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十八区域": {
     "Translation": "Entered Area Eighteen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十八区域",
+      "TW": "已進入第十八區域",
+      "US": "Entered Area Eighteen",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第十九区域": {
     "Translation": "Entered Area Nineteen",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第十九区域",
+      "TW": "已進入第十九區域",
+      "US": "Entered Area Nineteen",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第二十区域": {
     "Translation": "Entered Area Twenty",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第二十区域",
+      "TW": "已進入第二十區域",
+      "US": "Entered Area Twenty",
+      "JP": "",
+      "KR": ""
+    }
   },
   "已进入第二十一区域": {
     "Translation": "Entered Area TwentyOne",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "已进入第二十一区域",
+      "TW": "已進入第二十一區域",
+      "US": "Entered Area TwentyOne",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

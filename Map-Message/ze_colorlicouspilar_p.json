@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Wait some more secs": {
     "Translation": "Wait some more secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待更多的干燥",
+      "TW": "等待更多的乾燥",
+      "US": "Wait some more secs",
+      "JP": "もう一つ、サッカーを待つ。",
+      "KR": "더 많은 세크를 기다리세요."
+    }
   },
   "Btw. Unlimited ammo time :3": {
     "Translation": "Btw. Unlimited ammo time :3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Btw. 无限的弹药时间:3",
+      "TW": "Btw. 無限的彈藥時間:3",
+      "US": "Btw. Unlimited ammo time :3",
+      "JP": "無制限の弾薬時間:3",
+      "KR": "Btw 무제한 탄약 시간 : 3"
+    }
   },
   "Defend for 20secs": {
     "Translation": "Defend for 20secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "Defend for 20secs",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "Prefinal Hold 50secs": {
     "Translation": "Prefinal Hold 50secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Prefinal Hold 50secs",
+      "JP": "プレファイナル 50secs",
+      "KR": ""
+    }
   },
   "Zombies teleporting in 15 secs. Get ready.": {
     "Translation": "Zombies teleporting in 15 secs. Get ready.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies teleporting in 15 secs. Get ready.",
+      "JP": "ゾンビは15秒でテレポートする。",
+      "KR": "15초에 텔레포트하는 좀비, 준비하세요."
+    }
   },
   "Zombies teleporting in 10 secs!": {
     "Translation": "Zombies teleporting in 10 secs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "Zombies teleporting in 5 secs!!!": {
     "Translation": "Zombies teleporting in 5 secs!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 5 秒后传送！",
+      "TW": "殭屍將在 5 秒後傳送！",
+      "US": "Zombies teleport in 5 seconds!",
+      "JP": "5秒後にゾンビが転送される！",
+      "KR": "5초 후 좀비가 순간이동합니다!"
+    }
   },
   "ZOMBIES TELEPORTED! COVER ALL THREE SIDES!": {
     "Translation": "ZOMBIES TELEPORTED! COVER ALL THREE SIDES!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES TELEPORTED! COVER ALL THREE SIDES!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "RUUUUUUUUUN!!!": {
     "Translation": "RUUUUUUUUUN!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "RUUUUUUUUUN!!!",
+      "JP": "こんにちは!!!",
+      "KR": "망설임을  ⁇ 니다!!"
+    }
   },
   "RUN INTO THE HOLE!": {
     "Translation": "RUN INTO THE HOLE!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走进洞穴吧!",
+      "TW": "走進洞穴吧!",
+      "US": "RUN INTO THE HOLE!",
+      "JP": "穴に入る!",
+      "KR": "구멍에 들어가라!"
+    }
   }
 }

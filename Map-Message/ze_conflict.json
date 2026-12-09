@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "::: Map By Rio :::": {
     "Translation": "::: Map By Rio :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "●: 地图 里约热内卢:",
+      "TW": "●: 地圖 里約熱內盧:",
+      "US": "::: Map By Rio :::",
+      "JP": "リオの地図:",
+      "KR": ":: : 지도에서 리오 :: :"
+    }
   },
   "::: Special Thanks : Hweyeon , Yessi , miceadf :::": {
     "Translation": "::: Special Thanks : Hweyeon , Yessi , miceadf :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "::: 特别感谢 : Hweyeon , Yessi , miceadf :::",
+      "TW": "::: 特別感謝 : Hweyeon , Yessi , miceadf :::",
+      "US": "::: Special Thanks : Hweyeon , Yessi , miceadf :::",
+      "JP": "●: 特別感謝 : Hweyeon , Yessi , miceadf :::",
+      "KR": ":: : 특별 감사 : Hweyeon , Yessi , miceadf :: :"
+    }
   },
   "::: Hold 30 Seconds :::": {
     "Translation": "::: Hold 30 Seconds :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "::: Hold 30 Seconds :::",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "::: 10 seconds left :::": {
     "Translation": "::: 10 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 10 seconds left :::",
+      "TW": "此分類上一篇: 10 seconds left :::",
+      "US": "::: 10 seconds left :::",
+      "JP": "残り10分:",
+      "KR": ":: : 10 초 남아있다 :: :"
+    }
   },
   "::: Hold 20 Seconds :::": {
     "Translation": "::: Hold 20 Seconds :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 20 秒！",
+      "TW": "守住 20 秒！",
+      "US": "::: Hold 20 Seconds :::",
+      "JP": "20秒間持ちこたえろ！",
+      "KR": "20초 동안 버텨!"
+    }
   },
   "::: 5 Seconds left :::": {
     "Translation": "::: 5 Seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 5 seconds left :::",
+      "TW": "此分類上一篇: 5 seconds left :::",
+      "US": "::: 5 Seconds left :::",
+      "JP": "残り5秒:",
+      "KR": "● : : 5 초 남아있다 :: :"
+    }
   },
   "::: Hold 40 Seconds :::": {
     "Translation": "::: Hold 40 Seconds :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 40 秒！",
+      "TW": "守住 40 秒！",
+      "US": "::: Hold 40 Seconds :::",
+      "JP": "40秒間持ちこたえろ！",
+      "KR": "40초 동안 버텨!"
+    }
   },
   "::: 20 Seconds left :::": {
     "Translation": "::: 20 Seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 20 seconds left :::",
+      "TW": "此分類上一篇: 20 seconds left :::",
+      "US": "::: 20 Seconds left :::",
+      "JP": "残り20秒:",
+      "KR": ":: : 20 초 남아있다 :: :"
+    }
   },
   "::: Hold 25 Seconds :::": {
     "Translation": "::: Hold 25 Seconds :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "::: Hold 25 Seconds :::",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   "::: Hold 50 Seconds :::": {
     "Translation": "::: Hold 50 Seconds :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 50 秒！",
+      "TW": "守住 50 秒！",
+      "US": "::: Hold 50 Seconds :::",
+      "JP": "50秒間持ちこたえろ！",
+      "KR": "50초 동안 버텨!"
+    }
   },
   "::: Hold 45 Seconds :::": {
     "Translation": "::: Hold 45 Seconds :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 45 秒！",
+      "TW": "守住 45 秒！",
+      "US": "::: Hold 45 Seconds :::",
+      "JP": "45秒間持ちこたえろ！",
+      "KR": "45초 동안 버텨!"
+    }
   },
   "::: 140 seconds left :::": {
     "Translation": "::: 140 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 140 秒留下 :::",
+      "TW": "此分類上一篇: 140 秒留下 :::",
+      "US": "::: 140 seconds left :::",
+      "JP": "残り140秒:",
+      "KR": ":: : 140 초 남아있다 :: :"
+    }
   },
   "::: 130 seconds left :::": {
     "Translation": "::: 130 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 130 秒留下 :::",
+      "TW": "此分類上一篇: 130 秒留下 :::",
+      "US": "::: 130 seconds left :::",
+      "JP": "●: 残り 130 秒 :::",
+      "KR": ":: : 130 초 남아있다 :: :"
+    }
   },
   "::: 120 seconds left :::": {
     "Translation": "::: 120 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 120 秒留下:",
+      "TW": "此分類上一篇: 120 秒留下:",
+      "US": "::: 120 seconds left :::",
+      "JP": "残り120秒:",
+      "KR": ":: : 120 초 남아있다 :: :"
+    }
   },
   "::: 110 seconds left :::": {
     "Translation": "::: 110 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 110 秒留下 :::",
+      "TW": "此分類上一篇: 110 秒留下 :::",
+      "US": "::: 110 seconds left :::",
+      "JP": "",
+      "KR": ":: : 110 초 남아있다 :: :"
+    }
   },
   "::: 100 seconds left :::": {
     "Translation": "::: 100 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 100 seconds left :::",
+      "TW": "此分類上一篇: 100 seconds left :::",
+      "US": "::: 100 seconds left :::",
+      "JP": "残り100秒:",
+      "KR": ":: : 100 초 남아있다 :: :"
+    }
   },
   "::: 90 seconds left :::": {
     "Translation": "::: 90 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 90 秒留下:",
+      "TW": "此分類上一篇: 90 秒留下:",
+      "US": "::: 90 seconds left :::",
+      "JP": "残り90秒:",
+      "KR": ":: : 90 초 남아있다 :: :"
+    }
   },
   "::: 80 seconds left :::": {
     "Translation": "::: 80 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 80 秒留下:",
+      "TW": "此分類上一篇: 80 秒留下:",
+      "US": "::: 80 seconds left :::",
+      "JP": "残り80秒:",
+      "KR": ":: : 80 초 남아있다 :: :"
+    }
   },
   "::: 70 seconds left :::": {
     "Translation": "::: 70 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 70 秒留下:",
+      "TW": "此分類上一篇: 70 秒留下:",
+      "US": "::: 70 seconds left :::",
+      "JP": "残り70秒:",
+      "KR": ":: : 70 초 남아있다 :: :"
+    }
   },
   "::: 60 seconds left :::": {
     "Translation": "::: 60 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 60 秒留下:",
+      "TW": "此分類上一篇: 60 秒留下:",
+      "US": "::: 60 seconds left :::",
+      "JP": "残り60秒:",
+      "KR": ":: : 60 초 남아있다 :: :"
+    }
   },
   "::: 50 seconds left :::": {
     "Translation": "::: 50 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 50 seconds left :::",
+      "TW": "此分類上一篇: 50 seconds left :::",
+      "US": "::: 50 seconds left :::",
+      "JP": "残り50分:",
+      "KR": "● : : 50 초 남아있다 :: :"
+    }
   },
   "::: 40 seconds left :::": {
     "Translation": "::: 40 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "●: 40 秒留下 :::",
+      "TW": "●: 40 秒留下 :::",
+      "US": "::: 40 seconds left :::",
+      "JP": "残り40秒:",
+      "KR": ":: : 40 초 남아있다 :: :"
+    }
   },
   "::: 30 seconds left :::": {
     "Translation": "::: 30 seconds left :::",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 30 seconds left :::",
+      "TW": "此分類上一篇: 30 seconds left :::",
+      "US": "::: 30 seconds left :::",
+      "JP": "残り30分:",
+      "KR": ":: : 30 초 남아있다 :: :"
+    }
   }
 }

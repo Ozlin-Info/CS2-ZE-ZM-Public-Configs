@@ -1,129 +1,314 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[Grab a gun from the armory! We need to move.]": {
     "Translation": "[Grab a gun from the armory! We need to move.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(拿起一把武器,我们需要移动。",
+      "TW": "(拿起一把武器,我們需要移動。",
+      "US": "[Grab a gun from the armory! We need to move.]",
+      "JP": "(銃を銃から取り出し、動かす必要がある。",
+      "KR": "[무기에서 총을 빼앗아 가야합니다!]"
+    }
   },
   "[Remember! No man gets left behind.]": {
     "Translation": "[Remember! No man gets left behind.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(记住!没有人会留下。",
+      "TW": "(記住!沒有人會留下。",
+      "US": "[Remember! No man gets left behind.]",
+      "JP": "(誰も後ろに留まることはない。",
+      "KR": "[기억하십시오 : 남자는 남기지 않습니다.]"
+    }
   },
   "[Don't let them through! Get into the freezer ASAP.]": {
     "Translation": "[Don't let them through! Get into the freezer ASAP.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(不要让他们穿过!进入冰箱ASAP。",
+      "TW": "(不要讓他們穿過!進入冰箱ASAP。",
+      "US": "[Don't let them through! Get into the freezer ASAP.]",
+      "JP": "(冷凍庫に入る! 冷凍庫に入る! 冷凍庫に入る!)",
+      "KR": "[그들을 통과하지 마십시오! 냉장고 ASAP에 들어가십시오.]"
+    }
   },
   "[And make sure you close it!]": {
     "Translation": "[And make sure you close it!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(你们应当确保你们关闭它们。",
+      "TW": "(你們應當確保你們關閉它們。",
+      "US": "[And make sure you close it!]",
+      "JP": "あなたがたはそれを閉じることを確信する。",
+      "KR": "[그리고 당신이 그것을 닫는 것을 확신하십시오!]"
+    }
   },
   "[Somebody get through that hole and let the rest of us through.]": {
     "Translation": "[Somebody get through that hole and let the rest of us through.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(有人走过这个洞,让其他人走过。",
+      "TW": "(有人走過這個洞,讓其他人走過。",
+      "US": "[Somebody get through that hole and let the rest of us through.]",
+      "JP": "(誰かがその穴を通り抜け、他の人を通り抜ける。",
+      "KR": "[누군가가 그 구멍을 통과하고 나머지는 우리를 통과하십시오.]"
+    }
   },
   "[Freezer's Closed!]": {
     "Translation": "[Freezer's Closed!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(FreeZer的封闭)",
+      "TW": "(FreeZer的封閉)",
+      "US": "[Freezer's Closed!]",
+      "JP": "(フリーザーの閉鎖)",
+      "KR": "[냉장고 닫기 닫기]"
+    }
   },
   "[Freezer's Open!]": {
     "Translation": "[Freezer's Open!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(FreeZer的开幕式)",
+      "TW": "(FreeZer的開幕式)",
+      "US": "[Freezer's Open!]",
+      "JP": "(フリーザーのオープン)",
+      "KR": "[Freezer의 오픈을 통해서]"
+    }
   },
   "[Open them crazy cells and get us out of here!]": {
     "Translation": "[Open them crazy cells and get us out of here!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[打开他们疯狂的细胞,把我们从这里拿出来!]",
+      "TW": "[開啟他們瘋狂的細胞,把我們從這裡拿出來!]",
+      "US": "[Open them crazy cells and get us out of here!]",
+      "JP": "(おかしな細胞を開けて、ここから私たちを連れて行ってください!)",
+      "KR": "[그들에게 미친 세포를 열고 우리를 여기에서 벗어나십시오!]"
+    }
   },
   "[Spare rifles on that wall for anybody unarmed.]": {
     "Translation": "[Spare rifles on that wall for anybody unarmed.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(把枪放在那堵墙上,为无人武装的人。",
+      "TW": "(把槍放在那堵牆上,為無人武裝的人。",
+      "US": "[Spare rifles on that wall for anybody unarmed.]",
+      "JP": "(この壁に銃を保存して、無武装の誰かのために。",
+      "KR": "[무장하지 않은 사람을 위해 그 벽에 총을 저장하십시오.]"
+    }
   },
   "[Keep them back while I open this door.]": {
     "Translation": "[Keep them back while I open this door.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(把它留在我打开这扇门时。",
+      "TW": "(把它留在我開啟這扇門時。",
+      "US": "[Keep them back while I open this door.]",
+      "JP": "(このドアを開けるときに戻ってください。",
+      "KR": "[이 문을 열 때 그들을 다시 붙잡으십시오.]"
+    }
   },
   "[Don't touch those lasers!]": {
     "Translation": "[Don't touch those lasers!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(不要触摸这些激光! )",
+      "TW": "(不要觸控這些鐳射! )",
+      "US": "[Don't touch those lasers!]",
+      "JP": "(これらのレーザーに触れないでください!)",
+      "KR": "[이 레이저를 만지지 마십시오!]"
+    }
   },
   "[There's fumes going through the vents! Get out of there!]": {
     "Translation": "[There's fumes going through the vents! Get out of there!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(有烟雾穿越风!从那里出来! )",
+      "TW": "(有煙霧穿越風!從那裡出來! )",
+      "US": "[There's fumes going through the vents! Get out of there!]",
+      "JP": "(風を吹き飛ばす煙がある!そこから出て行け!)",
+      "KR": "[바람을 통과하는 흡연이 있습니다!이곳에서 나가라!]"
+    }
   },
   "[Shit! This is going to take some time. Hold them off!]": {
     "Translation": "[Shit! This is going to take some time. Hold them off!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧!这会花一点时间!把它们放下吧!",
+      "TW": "好吧!這會花一點時間!把它們放下吧!",
+      "US": "[Shit! This is going to take some time. Hold them off!]",
+      "JP": "しばらくの時間がかかるので、やめてください!!",
+      "KR": "[시트!이것은 약간의 시간이 걸릴 것입니다.그것을 멈추십시오!]"
+    }
   },
   "[Somebody turn right and get us an airstrike!]": {
     "Translation": "[Somebody turn right and get us an airstrike!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(有人转向右,给我们一个空袭! )",
+      "TW": "(有人轉向右,給我們一個空襲! )",
+      "US": "[Somebody turn right and get us an airstrike!]",
+      "JP": "(誰かが正しく振り向いて、私たちに空爆を手に入れましょう!)",
+      "KR": "[누군가가 오른쪽으로 돌아가서 우리에게 공격을 주십시오!]"
+    }
   },
   "[Get through that gate up ahead and don't let them in.]": {
     "Translation": "[Get through that gate up ahead and don't let them in.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(走过那扇门前进,不要让他们进去。",
+      "TW": "(走過那扇門前進,不要讓他們進去。",
+      "US": "[Get through that gate up ahead and don't let them in.]",
+      "JP": "(その門を通り抜け、入ってはならない。",
+      "KR": "[이 문을 통해 앞으로 올라가서 그들을 들어가지 마십시오.]"
+    }
   },
   "[Airstrike Inbound: ETA 1 minute.]": {
     "Translation": "[Airstrike Inbound: ETA 1 minute.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[空中入口: ETA 1 分钟]",
+      "TW": "[空中入口: ETA 1 分鐘]",
+      "US": "[Airstrike Inbound: ETA 1 minute.]",
+      "JP": "[エアストライキインボンド:ETA 1分]",
+      "KR": "[항공 출발 시간 : 1 분 이다]"
+    }
   },
   "[Grab some 'nades and blow the limbs off 'em.]": {
     "Translation": "[Grab some 'nades and blow the limbs off 'em.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[Grab some 'nades and blow the limbs off 'em.]",
+      "JP": "(いくつかの「ナード」を掘り出し、エムから肢体を吹き出します。",
+      "KR": "[일부 '나드'를 녹이고 멤버를 꺼내 버리십시오.]"
+    }
   },
   "[And we need to find a way out of here before that airstrike comes! Hold them off until the door closes.]": {
     "Translation": "[And we need to find a way out of here before that airstrike comes! Hold them off until the door closes.]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(我们必须在这场飞机攻击之前找到出路,直到门关闭。",
+      "TW": "(我們必須在這場飛機攻擊之前找到出路,直到門關閉。",
+      "US": "[And we need to find a way out of here before that airstrike comes! Hold them off until the door closes.]",
+      "JP": "(この空爆が来る前に、ここから出る道を見つける必要があります! ドアが閉まるまで、それらを止めてください。",
+      "KR": "[그리고 우리는 그 공격이 오기 전에 여기에서 출구를 찾아야합니다!문이 닫을 때까지 그들을 멈추십시오.]"
+    }
   },
   "[Get in that hole behind the boxes!]": {
     "Translation": "[Get in that hole behind the boxes!]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(在盒子后面的那个洞里走吧!)",
+      "TW": "(在盒子後面的那個洞裡走吧!)",
+      "US": "[Get in that hole behind the boxes!]",
+      "JP": "(この箱の後ろの穴に入ってください!)",
+      "KR": "[이 상자 뒤에 있는 그 구멍에 들어가라!]"
+    }
   },
   "[5]": {
     "Translation": "[5]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[5]",
+      "TW": "[5]",
+      "US": "[5]",
+      "JP": "[5]",
+      "KR": "[5]"
+    }
   },
   "[4]": {
     "Translation": "[4]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[4]",
+      "TW": "[4]",
+      "US": "[4]",
+      "JP": "[4]",
+      "KR": "[4]"
+    }
   },
   "[3]": {
     "Translation": "[3]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[3]",
+      "TW": "[3]",
+      "US": "[3]",
+      "JP": "[3]",
+      "KR": "[3]"
+    }
   },
   "[2]": {
     "Translation": "[2]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[2]",
+      "TW": "[2]",
+      "US": "[2]",
+      "JP": "[2]",
+      "KR": "[2]"
+    }
   },
   "[1]": {
     "Translation": "[1]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[1]",
+      "TW": "[1]",
+      "US": "[1]",
+      "JP": "[1]",
+      "KR": "[1]"
+    }
   }
 }
