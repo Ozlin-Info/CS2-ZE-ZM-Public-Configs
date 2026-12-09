@@ -2,13 +2,13 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " You took too long to trigger! Slaying humans... ": {
     "Translation": " You took too long to trigger! Slaying humans... ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

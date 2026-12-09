@@ -2,18 +2,18 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "   Speed boat leaving in 6s   ": {
     "Translation": "   Speed boat leaving in 6s   ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "   Hold this temple untill Steve does something   ": {
     "Translation": "   Hold this temple untill Steve does something   ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

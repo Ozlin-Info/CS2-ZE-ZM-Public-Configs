@@ -2,33 +2,33 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Arcana Heart": {
     "Translation": "Arcana Heart",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Ver:1.6.12": {
     "Translation": "Ver:1.6.12",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "「Push」": {
     "Translation": "「Push」",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "「Function」Push zombies in the direction of the crosshair": {
     "Translation": "「Function」Push zombies in the direction of the crosshair",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "「Duration」6 sec 「Cooldown」50 sec": {
     "Translation": "「Duration」6 sec 「Cooldown」50 sec",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

@@ -2,38 +2,38 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   "Tram Leaving Momentarily": {
     "Translation": "Tram Leaving Momentarily",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Aux Door Opening In 15 Seconds": {
     "Translation": "Aux Door Opening In 15 Seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Airlock Door Opening In 5 Seconds": {
     "Translation": "Airlock Door Opening In 5 Seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Outdoor Tram Starting in 45 Seconds": {
     "Translation": "Outdoor Tram Starting in 45 Seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Outdoor Tram Starting in 30 Seconds": {
     "Translation": "Outdoor Tram Starting in 30 Seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   "Outdoor Tram Starting in 5 Seconds": {
     "Translation": "Outdoor Tram Starting in 5 Seconds",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }

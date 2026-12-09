@@ -2,23 +2,23 @@
   "MapTextTranslation": {
     "MapTextTranslation": {
       "Translation": "Translated Text",
-      "M-Bool": false,
+      "M-Bool": true,
       "Value": 0
     }
   },
   " This map is based on CSO ze_bloodcastle ": {
     "Translation": " This map is based on CSO ze_bloodcastle ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Map by Hestia ": {
     "Translation": " Map by Hestia ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   },
   " Door Will Open In 25 Seconds ": {
     "Translation": " Door Will Open In 25 Seconds ",
-    "M-Bool": false,
+    "M-Bool": true,
     "Value": 0
   }
 }
