@@ -1,319 +1,808 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Big Gate Opening  20 Seconds": {
     "Translation": "Big Gate Opening  20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门20秒开放",
+      "TW": "大門20秒開放",
+      "US": "Big Gate Opening  20 Seconds",
+      "JP": "ビッグゲート 20秒",
+      "KR": "큰 문 열기 20초"
+    }
   },
   "Big Gate Opening  15 Seconds": {
     "Translation": "Big Gate Opening  15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开放15秒",
+      "TW": "大門開放15秒",
+      "US": "Big Gate Opening  15 Seconds",
+      "JP": "ビッグゲート 15秒",
+      "KR": "큰 문 열기 15초"
+    }
   },
   "Big Gate Opening  10 Seconds": {
     "Translation": "Big Gate Opening  10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开放10秒",
+      "TW": "大門開放10秒",
+      "US": "Big Gate Opening  10 Seconds",
+      "JP": "ビッグゲート開放 10秒",
+      "KR": "큰 문 열기 10초"
+    }
   },
   "Big Gate Opening  5 Seconds": {
     "Translation": "Big Gate Opening  5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开幕5秒",
+      "TW": "大門開幕5秒",
+      "US": "Big Gate Opening  5 Seconds",
+      "JP": "ビッグ・ゲート オープン 5秒",
+      "KR": "빅 게이트 오픈 5초"
+    }
   },
   "Big Gate Opening  0 Seconds": {
     "Translation": "Big Gate Opening  0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开放 0 秒",
+      "TW": "大門開放 0 秒",
+      "US": "Big Gate Opening  0 Seconds",
+      "JP": "オープンゲート 0秒",
+      "KR": "빅 게이트 오픈 0초"
+    }
   },
   "White Gate Opening  30 Seconds": {
     "Translation": "White Gate Opening  30 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门30秒开放",
+      "TW": "白門30秒開放",
+      "US": "White Gate Opening  30 Seconds",
+      "JP": "ホワイトゲート 30秒",
+      "KR": ""
+    }
   },
   "White Gate Opening  25 Seconds": {
     "Translation": "White Gate Opening  25 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开门25秒",
+      "TW": "白門開門25秒",
+      "US": "White Gate Opening  25 Seconds",
+      "JP": "ホワイトゲート開放25秒",
+      "KR": ""
+    }
   },
   "1/2 Big Glass Breaking  4 Seconds": {
     "Translation": "1/2 Big Glass Breaking  4 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1/2 大玻璃打破4秒",
+      "TW": "1/2 大玻璃打破4秒",
+      "US": "1/2 Big Glass Breaking  4 Seconds",
+      "JP": "1/2 ビッググラス ブレイク 4 秒",
+      "KR": "1/2 큰 유리 4 초 깨지기"
+    }
   },
   "White Gate Opening  20 Seconds": {
     "Translation": "White Gate Opening  20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门20秒开放",
+      "TW": "白門20秒開放",
+      "US": "White Gate Opening  20 Seconds",
+      "JP": "ホワイトゲート開放20秒",
+      "KR": ""
+    }
   },
   "White Gate Opening  15 Seconds": {
     "Translation": "White Gate Opening  15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开放15秒",
+      "TW": "白門開放15秒",
+      "US": "White Gate Opening  15 Seconds",
+      "JP": "ホワイトゲート 15秒",
+      "KR": ""
+    }
   },
   "White Gate Opening  10 Seconds": {
     "Translation": "White Gate Opening  10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开放10秒",
+      "TW": "白門開放10秒",
+      "US": "White Gate Opening  10 Seconds",
+      "JP": "ホワイトゲートオープン10秒",
+      "KR": ""
+    }
   },
   "White Gate Opening  5 Seconds": {
     "Translation": "White Gate Opening  5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开幕5秒",
+      "TW": "白門開幕5秒",
+      "US": "White Gate Opening  5 Seconds",
+      "JP": "ホワイトゲート開放5秒",
+      "KR": ""
+    }
   },
   "White Gate Opening  0 Seconds": {
     "Translation": "White Gate Opening  0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开放 0 秒",
+      "TW": "白門開放 0 秒",
+      "US": "White Gate Opening  0 Seconds",
+      "JP": "ホワイトゲートオープン 0秒",
+      "KR": "흰 문 열기 0 초"
+    }
   },
   "Big Gate Opening | 20 Seconds": {
     "Translation": "Big Gate Opening | 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开门20秒",
+      "TW": "大門開門20秒",
+      "US": "Big Gate Opening | 20 Seconds",
+      "JP": "ビッグ・ゲート オープン 20秒",
+      "KR": "큰 문 열기 20초"
+    }
   },
   "Big Gate Opening | 15 Seconds": {
     "Translation": "Big Gate Opening | 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开幕15秒",
+      "TW": "大門開幕15秒",
+      "US": "Big Gate Opening | 15 Seconds",
+      "JP": "ビッグ・ゲート オープン 15秒",
+      "KR": "큰 문 열기 15초"
+    }
   },
   "Big Gate Opening | 10 Seconds": {
     "Translation": "Big Gate Opening | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开口10秒",
+      "TW": "大門開口10秒",
+      "US": "Big Gate Opening | 10 Seconds",
+      "JP": "ビッグ・ゲート・オープン 10秒",
+      "KR": "큰 문 열기 10초"
+    }
   },
   "Big Gate Opening | 5 Seconds": {
     "Translation": "Big Gate Opening | 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开幕5秒",
+      "TW": "大門開幕5秒",
+      "US": "Big Gate Opening | 5 Seconds",
+      "JP": "ビッグ・ゲート オープン 5秒",
+      "KR": "큰 문 열기 5초"
+    }
   },
   "Big Gate Opening | 0 Seconds": {
     "Translation": "Big Gate Opening | 0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门开幕式 0 秒",
+      "TW": "大門開幕式 0 秒",
+      "US": "Big Gate Opening | 0 Seconds",
+      "JP": "オープニング ビッグゲート 0 秒",
+      "KR": ""
+    }
   },
   "White Gate Opening | 30 Seconds": {
     "Translation": "White Gate Opening | 30 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开放30秒",
+      "TW": "白門開放30秒",
+      "US": "White Gate Opening | 30 Seconds",
+      "JP": "ホワイトゲート 30秒",
+      "KR": "흰 문 열기 30초"
+    }
   },
   "White Gate Opening | 25 Seconds": {
     "Translation": "White Gate Opening | 25 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开门25秒",
+      "TW": "白門開門25秒",
+      "US": "White Gate Opening | 25 Seconds",
+      "JP": "ホワイトゲート オープン 25秒",
+      "KR": "흰 문 열기 25초"
+    }
   },
   "1/2 Big Glass Breaking | 4 Seconds": {
     "Translation": "1/2 Big Glass Breaking | 4 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "1/2 Big Glass Breaking | 4 Seconds",
+      "JP": "1/2 ビッググラス ブレイク ワイヤー 4 秒",
+      "KR": "1/2 큰 유리 브레이크  ⁇  4 초"
+    }
   },
   "White Gate Opening | 20 Seconds": {
     "Translation": "White Gate Opening | 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开门20秒",
+      "TW": "白門開門20秒",
+      "US": "White Gate Opening | 20 Seconds",
+      "JP": "ホワイトゲート オープン 20秒",
+      "KR": ""
+    }
   },
   "White Gate Opening | 15 Seconds": {
     "Translation": "White Gate Opening | 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开口15秒",
+      "TW": "白門開口15秒",
+      "US": "White Gate Opening | 15 Seconds",
+      "JP": "ホワイトゲート オープン 15秒",
+      "KR": ""
+    }
   },
   "White Gate Opening | 10 Seconds": {
     "Translation": "White Gate Opening | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开口10秒",
+      "TW": "白門開口10秒",
+      "US": "White Gate Opening | 10 Seconds",
+      "JP": "ホワイトゲート オープン 10秒",
+      "KR": ""
+    }
   },
   "White Gate Opening | 5 Seconds": {
     "Translation": "White Gate Opening | 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开幕5秒",
+      "TW": "白門開幕5秒",
+      "US": "White Gate Opening | 5 Seconds",
+      "JP": "ホワイト・ゲート オープン 5秒",
+      "KR": ""
+    }
   },
   "White Gate Opening | 0 Seconds": {
     "Translation": "White Gate Opening | 0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "白门开口 白门 0 秒",
+      "TW": "白門開口 白門 0 秒",
+      "US": "White Gate Opening | 0 Seconds",
+      "JP": "ホワイト・ゲート オープン ワイヤー 0 秒",
+      "KR": ""
+    }
   },
   "1/1 Small Gate Opening | 4 Seconds": {
     "Translation": "1/1 Small Gate Opening | 4 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1/1 小门 开口 4 秒",
+      "TW": "1/1 小門 開口 4 秒",
+      "US": "1/1 Small Gate Opening | 4 Seconds",
+      "JP": "1/1 小さなゲート オープン 4 秒",
+      "KR": "1/1 작은 문 열기 4 초"
+    }
   },
   "2/2 Big Glass Breaking | 4 Seconds": {
     "Translation": "2/2 Big Glass Breaking | 4 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "2/2 Big Glass Breaking | 4 Seconds",
+      "JP": "2 / 2 ビッググラス ブレイク 4 秒",
+      "KR": "2 / 2 큰 유리 브레이크 케이크 4 초"
+    }
   },
   "Gray Door Opening | 30 Seconds": {
     "Translation": "Gray Door Opening | 30 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灰色门开口30秒",
+      "TW": "灰色門開口30秒",
+      "US": "Gray Door Opening | 30 Seconds",
+      "JP": "グレイドア オープン 30秒",
+      "KR": "녹색 문 열기 30초"
+    }
   },
   "Gray Door Opening | 25 Seconds": {
     "Translation": "Gray Door Opening | 25 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灰色门 开口 25 秒",
+      "TW": "灰色門 開口 25 秒",
+      "US": "Gray Door Opening | 25 Seconds",
+      "JP": "グレイドア オープン 25秒",
+      "KR": "녹색 문 열기 25초"
+    }
   },
   "Gray Door Opening | 20 Seconds": {
     "Translation": "Gray Door Opening | 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灰色门 开门 20 秒",
+      "TW": "灰色門 開門 20 秒",
+      "US": "Gray Door Opening | 20 Seconds",
+      "JP": "グレイドア オープン 20秒",
+      "KR": "녹색 문 열기 20초"
+    }
   },
   "Gray Door Opening | 15 Seconds": {
     "Translation": "Gray Door Opening | 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灰色门 开口 15 秒",
+      "TW": "灰色門 開口 15 秒",
+      "US": "Gray Door Opening | 15 Seconds",
+      "JP": "グレイドア オープン 15秒",
+      "KR": "녹색 문 열기 15초"
+    }
   },
   "Gray Door Opening | 10 Seconds": {
     "Translation": "Gray Door Opening | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灰色门 开口 10 秒",
+      "TW": "灰色門 開口 10 秒",
+      "US": "Gray Door Opening | 10 Seconds",
+      "JP": "グレイドアオープン 10秒",
+      "KR": "녹색 문 열기 10초"
+    }
   },
   "Gray Door Opening | 5 Seconds": {
     "Translation": "Gray Door Opening | 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灰色门 开口 5 秒",
+      "TW": "灰色門 開口 5 秒",
+      "US": "Gray Door Opening | 5 Seconds",
+      "JP": "グレイドア オープン 5秒",
+      "KR": "녹색 문 열기 5초"
+    }
   },
   "Gray Door Opening | 0 Seconds": {
     "Translation": "Gray Door Opening | 0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "灰色门 开口 0 秒",
+      "TW": "灰色門 開口 0 秒",
+      "US": "Gray Door Opening | 0 Seconds",
+      "JP": "グレイドア オープン イヤー 0 秒",
+      "KR": "녹색 문 열기  ⁇  0 초"
+    }
   },
   "1/2 Glow Red Target Teleport [ZM] | 10 Seconds": {
     "Translation": "1/2 Glow Red Target Teleport [ZM] | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "1/2 Glow Red Target Teleport [ZM] | 10 Seconds",
+      "JP": "",
+      "KR": "1/2 Glow 레드 타겟 텔레포트 [ZM] 10 초"
+    }
   },
   "Metal Fence Opening | 20 Seconds": {
     "Translation": "Metal Fence Opening | 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金属窗口 开幕式 20 秒",
+      "TW": "金屬視窗 開幕式 20 秒",
+      "US": "Metal Fence Opening | 20 Seconds",
+      "JP": "金属の穴の開放 20秒",
+      "KR": "금속 오븐 열기 20초"
+    }
   },
   "Metal Fence Opening | 15 Seconds": {
     "Translation": "Metal Fence Opening | 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金属窗口 开幕式 15 秒",
+      "TW": "金屬視窗 開幕式 15 秒",
+      "US": "Metal Fence Opening | 15 Seconds",
+      "JP": "金属の開閉 15秒",
+      "KR": "금속 오븐 열기 15초"
+    }
   },
   "Metal Fence Opening | 10 Seconds": {
     "Translation": "Metal Fence Opening | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金属窗口 开口 10秒",
+      "TW": "金屬視窗 開口 10秒",
+      "US": "Metal Fence Opening | 10 Seconds",
+      "JP": "金属の開口 10秒",
+      "KR": "금속 오븐 열기 10초"
+    }
   },
   "Metal Fence Opening | 5 Seconds": {
     "Translation": "Metal Fence Opening | 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金属窗口 开幕式 5 秒",
+      "TW": "金屬視窗 開幕式 5 秒",
+      "US": "Metal Fence Opening | 5 Seconds",
+      "JP": "金属 オープン  ⁇  5秒",
+      "KR": "금속 오븐 오픈 5초"
+    }
   },
   "Metal Fence Opening | 0 Seconds": {
     "Translation": "Metal Fence Opening | 0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金属窗口 开口 0 秒",
+      "TW": "金屬視窗 開口 0 秒",
+      "US": "Metal Fence Opening | 0 Seconds",
+      "JP": "メタル オープニング ラウンド 0 秒",
+      "KR": "금속 오븐 오픈  ⁇  0 초"
+    }
   },
   "Pink Glass Opening | 30 Seconds": {
     "Translation": "Pink Glass Opening | 30 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色玻璃 30 秒",
+      "TW": "粉紅色玻璃 30 秒",
+      "US": "Pink Glass Opening | 30 Seconds",
+      "JP": "ピンクガラス 30秒",
+      "KR": "핑크 유리 열기 30초"
+    }
   },
   "Pink Glass Opening | 25 Seconds": {
     "Translation": "Pink Glass Opening | 25 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色玻璃 开口 25 秒",
+      "TW": "粉紅色玻璃 開口 25 秒",
+      "US": "Pink Glass Opening | 25 Seconds",
+      "JP": "ピンクグラス 開封 25秒",
+      "KR": "핑크 유리 오픈 25초"
+    }
   },
   "Pink Glass Opening | 20 Seconds": {
     "Translation": "Pink Glass Opening | 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色玻璃 开口 20 秒",
+      "TW": "粉紅色玻璃 開口 20 秒",
+      "US": "Pink Glass Opening | 20 Seconds",
+      "JP": "ピンクガラス 開放 20秒",
+      "KR": "핑크 유리 오픈 20초"
+    }
   },
   "Pink Glass Opening | 15 Seconds": {
     "Translation": "Pink Glass Opening | 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色玻璃 打开线 15 秒",
+      "TW": "粉紅色玻璃 開啟線 15 秒",
+      "US": "Pink Glass Opening | 15 Seconds",
+      "JP": "ピンクグラス オープン 15秒",
+      "KR": "핑크 유리 열기 15초"
+    }
   },
   "Pink Glass Opening | 10 Seconds": {
     "Translation": "Pink Glass Opening | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色玻璃 开口 10 秒",
+      "TW": "粉紅色玻璃 開口 10 秒",
+      "US": "Pink Glass Opening | 10 Seconds",
+      "JP": "ピンクガラス オープン 10秒",
+      "KR": "핑크 유리 열기 10초"
+    }
   },
   "Pink Glass Opening | 5 Seconds": {
     "Translation": "Pink Glass Opening | 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色玻璃 打开 5 秒",
+      "TW": "粉紅色玻璃 開啟 5 秒",
+      "US": "Pink Glass Opening | 5 Seconds",
+      "JP": "ピンクガラス 開放 5秒",
+      "KR": "핑크 유리 오픈 5초"
+    }
   },
   "Pink Glass Opening | 0 Seconds": {
     "Translation": "Pink Glass Opening | 0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "粉红色玻璃 开口 0 秒",
+      "TW": "粉紅色玻璃 開口 0 秒",
+      "US": "Pink Glass Opening | 0 Seconds",
+      "JP": "ピンク グラス オープン ライト 0 秒",
+      "KR": "핑크 유리 오픈  ⁇  0 초"
+    }
   },
   "Portal Opening | 20 Seconds": {
     "Translation": "Portal Opening | 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门户开放 20 秒",
+      "TW": "門戶開放 20 秒",
+      "US": "Portal Opening | 20 Seconds",
+      "JP": "オープンポータル 20秒",
+      "KR": "포털 오픈 20초"
+    }
   },
   "Portal Opening | 15 Seconds": {
     "Translation": "Portal Opening | 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门户开放 15 秒",
+      "TW": "門戶開放 15 秒",
+      "US": "Portal Opening | 15 Seconds",
+      "JP": "オープンポータル 15秒",
+      "KR": "포털 열기 15초"
+    }
   },
   "Portal Opening [Stay in Particle Effect] | 10 Seconds": {
     "Translation": "Portal Opening [Stay in Particle Effect] | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Portal Opening [Stay in Particle Effect] | 10 Seconds",
+      "JP": "ポータルオープン [粒子効果に留まる] 10秒",
+      "KR": "포털 열기 [분자 효과에 머무르기] 10 초"
+    }
   },
   "Portal Opening [Stay in Particle Effect] | 5 Seconds": {
     "Translation": "Portal Opening [Stay in Particle Effect] | 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Portal Opening [Stay in Particle Effect] | 5 Seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Portal Opening [Stay in Particle Effect] | 0 Seconds": {
     "Translation": "Portal Opening [Stay in Particle Effect] | 0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Portal Opening [Stay in Particle Effect] | 0 Seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Just Survival | 30 Seconds": {
     "Translation": "Just Survival | 30 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下30秒",
+      "TW": "只剩下30秒",
+      "US": "Just Survival | 30 Seconds",
+      "JP": "生き残り30秒",
+      "KR": "단지 생존 30 초"
+    }
   },
   "Just Survival | 25 Seconds": {
     "Translation": "Just Survival | 25 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下25秒",
+      "TW": "只剩下25秒",
+      "US": "Just Survival | 25 Seconds",
+      "JP": "生き残り25秒",
+      "KR": "단지 생존 25 초"
+    }
   },
   "Just Survival | 20 Seconds": {
     "Translation": "Just Survival | 20 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下20秒",
+      "TW": "只剩下20秒",
+      "US": "Just Survival | 20 Seconds",
+      "JP": "生き残り20秒",
+      "KR": "단지 생존 20 초"
+    }
   },
   "Just Survival | 15 Seconds": {
     "Translation": "Just Survival | 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下15秒",
+      "TW": "只剩下15秒",
+      "US": "Just Survival | 15 Seconds",
+      "JP": "生き残り15秒",
+      "KR": "단지 생존 15 초"
+    }
   },
   "Just Survival | 10 Seconds": {
     "Translation": "Just Survival | 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下10秒",
+      "TW": "只剩下10秒",
+      "US": "Just Survival | 10 Seconds",
+      "JP": "生き残り10秒",
+      "KR": "단지 생존 10 초"
+    }
   },
   "Just Survival | 5 Seconds": {
     "Translation": "Just Survival | 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下5秒",
+      "TW": "只剩下5秒",
+      "US": "Just Survival | 5 Seconds",
+      "JP": "生き残り5秒",
+      "KR": "단지 생존 5 초"
+    }
   },
   "Just Survival | 0 Seconds": {
     "Translation": "Just Survival | 0 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下 0 秒",
+      "TW": "只剩下 0 秒",
+      "US": "Just Survival | 0 Seconds",
+      "JP": "生き残り 0 秒",
+      "KR": "단지 생존  ⁇  0 초"
+    }
   },
   "Nice Team! - Thanks For Playing Map": {
     "Translation": "Nice Team! - Thanks For Playing Map",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "很棒的球队! - 谢谢玩地图",
+      "TW": "很棒的球隊! - 謝謝玩地圖",
+      "US": "Nice Team! - Thanks For Playing Map",
+      "JP": "素晴らしいチーム! 地図をプレイしてくれてありがとう。",
+      "KR": "멋진 팀! - 카드를 재생해 주셔서 감사합니다"
+    }
   },
   "Map Made By: MUHAMMETS7": {
     "Translation": "Map Made By: MUHAMMETS7",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：MUHAMMETS7",
+      "TW": "地圖作者：MUHAMMETS7",
+      "US": "Map by MUHAMMETS7",
+      "JP": "マップ制作：MUHAMMETS7",
+      "KR": "맵 제작: MUHAMMETS7"
+    }
   }
 }

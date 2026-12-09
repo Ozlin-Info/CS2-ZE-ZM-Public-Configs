@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "---Feedback:noojeff@gmail.com---": {
     "Translation": "---Feedback:noojeff@gmail.com---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "---Feedback:noojeff@gmail.com---",
+      "JP": "●フィードバック:noojeff@gmail.com---",
+      "KR": ""
+    }
   },
   "---Special Thank To:HZM654321 and JackBauer123---": {
     "Translation": "---Special Thank To:HZM654321 and JackBauer123---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "--- 特别感谢:HZM654321和JackBauer123---",
+      "TW": "--- 特別感謝:HZM654321和JackBauer123---",
+      "US": "---Special Thank To:HZM654321 and JackBauer123---",
+      "JP": "●HZM654321とJackBauer123に特別に感謝します。",
+      "KR": "---HZM654321 및 JackBauer123에 대한 특별 감사---"
+    }
   },
   "---Map made by Jeff---": {
     "Translation": "---Map made by Jeff---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由Jeff制作的地图......",
+      "TW": "由Jeff製作的地圖......",
+      "US": "---Map made by Jeff---",
+      "JP": "ジェフが作った地図・・・。",
+      "KR": "- 지도가 제프에 의해 만들어진 - -"
+    }
   },
   "---Have Fun!---": {
     "Translation": "---Have Fun!---",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好玩啊!",
+      "TW": "好玩啊!",
+      "US": "---Have Fun!---",
+      "JP": "",
+      "KR": "재미있게 하세요~"
+    }
   },
   "Now get in the tunnel!": {
     "Translation": "Now get in the tunnel!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走进隧道吧!",
+      "TW": "走進隧道吧!",
+      "US": "Now get in the tunnel!",
+      "JP": "トンネルに突っ込む!",
+      "KR": "이제 터널에 들어가라!"
+    }
   },
   "And def the path for 20 seconds": {
     "Translation": "And def the path for 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走路20秒",
+      "TW": "走路20秒",
+      "US": "And def the path for 20 seconds",
+      "JP": "道を20秒間走る。",
+      "KR": "그리고 20초 동안 길을 열어라."
+    }
   },
   "Door has opened,GOGOGO": {
     "Translation": "Door has opened,GOGOGO",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门,GOGOGO",
+      "TW": "開門,GOGOGO",
+      "US": "Door has opened,GOGOGO",
+      "JP": "ドアが開いた、GOGOGO",
+      "KR": "문이 열려있다, GOGO"
+    }
   }
 }

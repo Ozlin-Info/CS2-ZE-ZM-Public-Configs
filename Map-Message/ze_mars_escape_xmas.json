@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "After a long trip to mars you finally land but something strange has happened...": {
     "Translation": "After a long trip to mars you finally land but something strange has happened...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "经过漫长的火星之旅,你终于登陆了,但奇怪的事情发生了......",
+      "TW": "經過漫長的火星之旅,你終於登陸了,但奇怪的事情發生了......",
+      "US": "After a long trip to mars you finally land but something strange has happened...",
+      "JP": "火星への長い旅の後、あなたはようやく着陸しますが、何か不思議なことが起こりました。",
+      "KR": "긴 여행 후에 마침내 당신은 착륙하지만 이상한 일이 일어났다 ..."
+    }
   },
   "IT'S CHRISTMAS!!!!!!!!!!!": {
     "Translation": "IT'S CHRISTMAS!!!!!!!!!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是圣诞节!!!",
+      "TW": "這是聖誕節!!!",
+      "US": "IT'S CHRISTMAS!!!!!!!!!!!",
+      "JP": "クリスマスは・・・!!!",
+      "KR": "크리스마스가 될 것 같아요!!!"
+    }
   },
   "Map made by Xquality, remixed by Santa, models from Luffaren": {
     "Translation": "Map made by Xquality, remixed by Santa, models from Luffaren",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Xquality, remixed by Santa, models from Luffaren",
+      "TW": "地圖作者：Xquality, remixed by Santa, models from Luffaren",
+      "US": "Map by Xquality, remixed by Santa, models from Luffaren",
+      "JP": "マップ制作：Xquality, remixed by Santa, models from Luffaren",
+      "KR": "맵 제작: Xquality, remixed by Santa, models from Luffaren"
+    }
   },
   "You are starting to feel uneasy about Christmas this year...": {
     "Translation": "You are starting to feel uneasy about Christmas this year...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你今年开始对圣诞节感到不舒服......",
+      "TW": "你今年開始對聖誕節感到不舒服......",
+      "US": "You are starting to feel uneasy about Christmas this year...",
+      "JP": "今年のクリスマスに不快感を感じようとしている...",
+      "KR": "올해 크리스마스에 대해 불편함을 느끼기 시작합니다."
+    }
   },
   "Maybe you shouldn't open your presents...": {
     "Translation": "Maybe you shouldn't open your presents...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "也许你不应该打开你的礼物......",
+      "TW": "也許你不應該開啟你的禮物......",
+      "US": "Maybe you shouldn't open your presents...",
+      "JP": "おそらく、プレゼントを開く必要はないでしょう・・・。",
+      "KR": "당신은 당신의 선물을 열지 않아야 할지도 모른다."
+    }
   },
   "HO HO HO  naughty boys can only defend themselves with their knives...": {
     "Translation": "HO HO HO  naughty boys can only defend themselves with their knives...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可怕的男孩只能用刀来保护自己。",
+      "TW": "可怕的男孩只能用刀來保護自己。",
+      "US": "HO HO HO  naughty boys can only defend themselves with their knives...",
+      "JP": "ひどい男の子は、自分のナイフで自分自身を守ることができる。",
+      "KR": "호 호 호 무지한 소년은 자신의 칼로 자신을 방어 할 수 있습니다 ..."
+    }
   },
   " MATERIALS AT LVL 3 ": {
     "Translation": " MATERIALS AT LVL 3 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "材料在LVL3",
+      "TW": "材料在LVL3",
+      "US": "MATERIALS AT LVL 3",
+      "JP": "LVL3の材料",
+      "KR": ""
+    }
   },
   "HO HO HO - naughty boys can only defend themselves with their knives...": {
     "Translation": "HO HO HO - naughty boys can only defend themselves with their knives...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "HO HO HO - 无奈的男孩只能用刀来自卫。",
+      "TW": "HO HO HO - 無奈的男孩只能用刀來自衛。",
+      "US": "HO HO HO - naughty boys can only defend themselves with their knives...",
+      "JP": "ホホホ - 裸の男の子は、自分のナイフで自分自身を守ることができるだけです。",
+      "KR": "호 호 호 - 무지한 소년은 자신의 칼로 자신을 방어 할 수 있습니다."
+    }
   }
 }

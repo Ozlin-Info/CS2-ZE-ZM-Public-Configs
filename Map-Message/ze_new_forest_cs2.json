@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[FOREST] MAP MADE BY: ODM": {
     "Translation": "[FOREST] MAP MADE BY: ODM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[FOREST] MAP MADE BY: ODM",
+      "JP": "[フォレスト] MAP MADE BY: ODM",
+      "KR": "[포스트] MAP MADE BY: ODM"
+    }
   },
   "[FOREST] JUST SURVIVAL IN HOUSE FOR 40 MINUTES": {
     "Translation": "[FOREST] JUST SURVIVAL IN HOUSE FOR 40 MINUTES",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下40分钟在家中",
+      "TW": "只剩下40分鐘在家中",
+      "US": "[FOREST] JUST SURVIVAL IN HOUSE FOR 40 MINUTES",
+      "JP": "",
+      "KR": "[강] 단지 40 분 동안 집에서 생존"
+    }
   },
   ":UJEL:  Be Careful | Dont Edge | Use Negev | Use Molotov ": {
     "Translation": ":UJEL:  Be Careful | Dont Edge | Use Negev | Use Molotov ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": ":UJEL:  Be Careful | Dont Edge | Use Negev | Use Molotov",
+      "JP": "",
+      "KR": ""
+    }
   },
   "[FOREST] LAST 10 SECONDS... / Zombies is Teleporting... / Door is Opening...": {
     "Translation": "[FOREST] LAST 10 SECONDS... / Zombies is Teleporting... / Door is Opening...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[FOREST] LAST 10 SECONDS... / Zombies is Teleporting... / Door is Opening...",
+      "JP": "最後の10秒... / ゾンビがテレポートしている... / ドアが開いている...",
+      "KR": "[FOREST] 지난 10 초 ... / 좀비가 텔레포트하고있다 ... / 문이 열리고있다 ..."
+    }
   },
   "[FOREST] GO! GO! GO!": {
     "Translation": "[FOREST] GO! GO! GO!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!走吧!走吧!走吧!",
+      "TW": "走吧!走吧!走吧!走吧!",
+      "US": "[FOREST] GO! GO! GO!",
+      "JP": "こんにちは! こんにちは! こんにちは! こんにちは!",
+      "KR": "숲을 가라! 가라! 가라!"
+    }
   },
   ":Jason:  Don't worry, I called the fire department. ": {
     "Translation": ":Jason:  Don't worry, I called the fire department. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "杰森:不要担心,我打电话给消防局。",
+      "TW": "傑森:不要擔心,我打電話給消防局。",
+      "US": ":Jason:  Don't worry, I called the fire department.",
+      "JP": "心配しないで、消防署に電話した。",
+      "KR": "걱정하지 마세요, 나는 화재 부서를 불렀다."
+    }
   }
 }

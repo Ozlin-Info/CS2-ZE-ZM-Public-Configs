@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "[ ze_Kebab_Immigrant ]": {
     "Translation": "[ ze_Kebab_Immigrant ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[ ze_Kebab_Immigrant ]",
+      "JP": "",
+      "KR": ""
+    }
   },
   "[ Map By Nostar ]": {
     "Translation": "[ Map By Nostar ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 地图 由 Nostar ]",
+      "TW": "[ 地圖 由 Nostar ]",
+      "US": "[ Map By Nostar ]",
+      "JP": "[ 地図 によって Nostar ]",
+      "KR": "[ 지도에 의해 우리]"
+    }
   },
   "[ SHOTGUN item has been picked ]": {
     "Translation": "[ SHOTGUN item has been picked ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 射击项目已被选中 ]",
+      "TW": "[ 射擊專案已被選中 ]",
+      "US": "[ SHOTGUN item has been picked ]",
+      "JP": "[ショットゴールデンが選ばれました]",
+      "KR": "[ 총기 촬영이 진행되었습니다 ]"
+    }
   },
   "[ HEAL item has been picked ]": {
     "Translation": "[ HEAL item has been picked ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ 已收取健康元素 ]",
+      "TW": "[ 已收取健康元素 ]",
+      "US": "[ HEAL item has been picked ]",
+      "JP": "[ 健康項目が選ばれました ]",
+      "KR": "[건강 항목은 선택되었습니다]"
+    }
   },
   "[ Bridge coming in 20 SECONDS ]": {
     "Translation": "[ Bridge coming in 20 SECONDS ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[20秒内到达的桥梁]",
+      "TW": "[20秒內到達的橋樑]",
+      "US": "[ Bridge coming in 20 SECONDS ]",
+      "JP": "[20秒で到着する橋]",
+      "KR": "[ 20 초 안에 도착하는 다리]"
+    }
   },
   "[ AMMO item has been picked ]": {
     "Translation": "[ AMMO item has been picked ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[ AMMO 项目已被采取 ]",
+      "TW": "[ AMMO 專案已被採取 ]",
+      "US": "[ AMMO item has been picked ]",
+      "JP": "[ AMMO アイテムが選ばれました ]",
+      "KR": "[ AMMO 항목은 선택되었습니다 ]"
+    }
   },
   "[ The bridges are on the way ]": {
     "Translation": "[ The bridges are on the way ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(路上的桥梁)",
+      "TW": "(路上的橋樑)",
+      "US": "[ The bridges are on the way ]",
+      "JP": "(橋が進んでいます)",
+      "KR": "[중고는 다리로 가는 길을 걷다]"
+    }
   },
   "[ FALL BACK ]": {
     "Translation": "[ FALL BACK ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(重返 )",
+      "TW": "(重返 )",
+      "US": "[ FALL BACK ]",
+      "JP": "(戻ってくる)",
+      "KR": "[ 반환 후 퇴원]"
+    }
   },
   "[ Door open in 20 SECONDS ]": {
     "Translation": "[ Door open in 20 SECONDS ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "[ Door open in 20 SECONDS ]",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   "[ Door open in 15 SECONDS ]": {
     "Translation": "[ Door open in 15 SECONDS ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "[ Door open in 15 SECONDS ]",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "[ AFK Teleport in 5 SECONDS ]": {
     "Translation": "[ AFK Teleport in 5 SECONDS ]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "[ AFK Teleport in 5 SECONDS ]",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

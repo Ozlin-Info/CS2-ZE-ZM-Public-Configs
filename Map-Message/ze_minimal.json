@@ -1,69 +1,158 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " Loading simulation.. ": {
     "Translation": " Loading simulation.. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "充电模拟",
+      "TW": "充電模擬",
+      "US": "Loading simulation..",
+      "JP": "充電シミュレーション",
+      "KR": "충전 시뮬레이션"
+    }
   },
   " Cyan ": {
     "Translation": " Cyan ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西安",
+      "TW": "西安",
+      "US": "Cyan",
+      "JP": "シアン",
+      "KR": "시안"
+    }
   },
   "| WARMUP ROUND |": {
     "Translation": "| WARMUP ROUND |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   "| Loading simulation.. |": {
     "Translation": "| Loading simulation.. |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "| Loading simulation.. |",
+      "JP": "シミュレーション・シミュレーション・シミュレーション・シミュレーション・シミュレーション・シミュレーション・シミュレーション",
+      "KR": "시뮬레이션 시뮬레이션 시뮬레이션 시뮬레이션"
+    }
   },
   "| Cyan |": {
     "Translation": "| Cyan |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "西雅图 西雅图",
+      "TW": "西雅圖 西雅圖",
+      "US": "| Cyan |",
+      "JP": "シアン・シアン・シアン",
+      "KR": "시안 시안 시안"
+    }
   },
   "| 30 |": {
     "Translation": "| 30 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 30 |",
+      "TW": "| 30 |",
+      "US": "| 30 |",
+      "JP": "| 30 |",
+      "KR": "| 30 |"
+    }
   },
   "| 25 |": {
     "Translation": "| 25 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 25 |",
+      "TW": "| 25 |",
+      "US": "| 25 |",
+      "JP": "| 25 |",
+      "KR": "| 25 |"
+    }
   },
   "| 20 |": {
     "Translation": "| 20 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 20 |",
+      "TW": "| 20 |",
+      "US": "| 20 |",
+      "JP": "| 20 |",
+      "KR": "| 20 |"
+    }
   },
   "| 15 |": {
     "Translation": "| 15 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 15 |",
+      "TW": "| 15 |",
+      "US": "| 15 |",
+      "JP": "| 15 |",
+      "KR": "| 15 |"
+    }
   },
   "| 10 |": {
     "Translation": "| 10 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 10 |",
+      "TW": "| 10 |",
+      "US": "| 10 |",
+      "JP": "| 10 |",
+      "KR": "| 10 |"
+    }
   },
   "| 5 |": {
     "Translation": "| 5 |",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "| 5 |",
+      "TW": "| 5 |",
+      "US": "| 5 |",
+      "JP": "| 5 |",
+      "KR": "| 5 |"
+    }
   }
 }

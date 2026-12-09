@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "donut": {
     "Translation": "donut",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "唐纳",
+      "TW": "唐納",
+      "US": "donut",
+      "JP": "ドンツ",
+      "KR": "도네트"
+    }
   },
   "MAP MADE BY ricca2554": {
     "Translation": "MAP MADE BY ricca2554",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：ricca2554",
+      "TW": "地圖作者：ricca2554",
+      "US": "Map by ricca2554",
+      "JP": "マップ制作：ricca2554",
+      "KR": "맵 제작: ricca2554"
+    }
   },
   "THE HILLS OF JAPAN": {
     "Translation": "THE HILLS OF JAPAN",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "日本山脉",
+      "TW": "日本山脈",
+      "US": "THE HILLS OF JAPAN",
+      "JP": "日本の山々",
+      "KR": "일본의 산들"
+    }
   },
   "JUMP ON THE BOAT WHEN THE TIME IS RIGHT": {
     "Translation": "JUMP ON THE BOAT WHEN THE TIME IS RIGHT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跳船,当时间是正确的",
+      "TW": "跳船,當時間是正確的",
+      "US": "JUMP ON THE BOAT WHEN THE TIME IS RIGHT",
+      "JP": "ボートに飛び込む時が正しい。",
+      "KR": "시간이 옳을 때 배를 타고"
+    }
   }
 }

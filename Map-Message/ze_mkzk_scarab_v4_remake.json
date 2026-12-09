@@ -1,114 +1,275 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ze_MkZk_Scarab 重置版": {
     "Translation": "ze_MkZk_Scarab Remake",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_MkZk_Scarab 重置版",
+      "TW": "ze_MkZk_Scarab 重置版",
+      "US": "ze_MkZk_Scarab Remake",
+      "JP": "ze_MkZk_Scarab リセット",
+      "KR": "ze_MkZk_Scarab 재설정"
+    }
   },
   "剩余二十秒": {
     "Translation": "20 seconds left",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩余二十秒",
+      "TW": "剩餘二十秒",
+      "US": "20 seconds left",
+      "JP": "",
+      "KR": ""
+    }
   },
   "最后五秒!": {
     "Translation": "Last 5 seconds!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "最后五秒!",
+      "TW": "最後五秒!",
+      "US": "Last 5 seconds!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "5": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "清剿所有僵尸以获得胜利!": {
     "Translation": "Eliminate all zombies to win!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "清剿所有僵尸以获得胜利!",
+      "TW": "清剿所有殭屍以獲得勝利!",
+      "US": "Eliminate all zombies to win!",
+      "JP": "すべてのゾンビを殺して勝利を得る!",
+      "KR": "승리를 위해 모든 좀비를 닦으십시오!"
+    }
   },
   "请设置僵尸在开局45秒后尸变": {
     "translation": "Please set infection countdown 45 seconds after round start",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请设置僵尸在开局45秒后尸变",
+      "TW": "請設定殭屍在開局45秒後屍變",
+      "US": "Please set infection countdown 45 seconds after round start",
+      "JP": "ゾンビを設定して、スタートから45秒後に死体を変える。",
+      "KR": "시작 후 45 초 후에 좀비를 설정하십시오."
+    }
   },
   "所有人类有20%概率获得神圣屏障": {
     "translation": "All humans have a 20% chance to obtain a sacred barrier",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有人类有20%概率获得神圣屏障",
+      "TW": "所有人類有20%機率獲得神聖屏障",
+      "US": "All humans have a 20% chance to obtain a sacred barrier",
+      "JP": "すべての人間が神聖な障壁に直面する確率は20%です。",
+      "KR": "모든 인간이 신성한 장애물을 얻을 가능성이 20 %입니다."
+    }
   },
   "(在即将触发机关时消耗并传送至安全区域)": {
     "translation": "(Consumed and transported to a safe area before triggering a mechanism)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(在即将触发机关时消耗并传送至安全区域)",
+      "TW": "(在即將觸發機關時消耗並傳送至安全區域)",
+      "US": "(Consumed and transported to a safe area before triggering a mechanism)",
+      "JP": "(機器を起動する際に消費し、セキュリティゾーンに送信する)",
+      "KR": "(이 기관이 발생할 때 소비 및 안전 영역으로 전송)"
+    }
   },
   "进入大门，跟随眼睛的指引找到古代传送门": {
     "translation": "Enter the gate and follow the eyes' guidance to find the ancient portal",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进入大门，跟随眼睛的指引找到古代传送门",
+      "TW": "進入大門，跟隨眼睛的指引找到古代傳送門",
+      "US": "Enter the gate and follow the eyes' guidance to find the ancient portal",
+      "JP": "ドアに入り、目の指示に従って、古代の送信ドアを見つける。",
+      "KR": "문에 들어가서 눈의 지침을 따르고 고대 전송 문을 찾으십시오."
+    }
   },
   "但需要注意...": {
     "translation": "But be cautious...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "但需要注意...",
+      "TW": "但需要注意...",
+      "US": "But be cautious...",
+      "JP": "しかし注意が必要...",
+      "KR": "하지만 주의를 기울여야 한다..."
+    }
   },
   "...死亡会降临到那些看不到圣甲虫的人身上": {
     "translation": "...Death will come to those who cannot see the scarab",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...死亡会降临到那些看不到圣甲虫的人身上",
+      "TW": "...死亡會降臨到那些看不到聖甲蟲的人身上",
+      "US": "...Death will come to those who cannot see the scarab",
+      "JP": "死は、サンタの虫を見ない人たちに届く。",
+      "KR": "죽음은 성도들을 보지 못하는 사람들에게 다가올 것이다."
+    }
   },
   "所有人类有50%概率获得发光沙漏": {
     "translation": "All humans have a 50% chance to obtain a glowing hourglass",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有人类有50%概率获得发光沙漏",
+      "TW": "所有人類有50%機率獲得發光沙漏",
+      "US": "All humans have a 50% chance to obtain a glowing hourglass",
+      "JP": "すべての人間が、光の砂漏れを発見する確率は50%です。",
+      "KR": "모든 인간이 빛나게 흘러나갈 확률이 50퍼센트입니다."
+    }
   },
   "(在即将触发机关时消耗并传送至外场)": {
     "translation": "(Consumed and transported to an outer area before triggering a mechanism)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(在即将触发机关时消耗并传送至外场)",
+      "TW": "(在即將觸發機關時消耗並傳送至外場)",
+      "US": "(Consumed and transported to an outer area before triggering a mechanism)",
+      "JP": "(機器を起動する際に消耗し、外部に送信)",
+      "KR": "(이 기관이 곧 발사 될 때 소비하고 외부로 전송)"
+    }
   },
   "所有人类有20%概率获得终末天启": {
     "translation": "All humans have a 20% chance to obtain the apocalypse",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有人类有20%概率获得终末天启",
+      "TW": "所有人類有20%機率獲得終末天啟",
+      "US": "All humans have a 20% chance to obtain the apocalypse",
+      "JP": "全ての人間が、終わりの天の光を手に入れる確率は20%です。",
+      "KR": "모든 인간이 최종의 빛을 얻을 확률이 20 %입니다."
+    }
   },
   "(触碰圣甲虫时不触发机关)": {
     "translation": "(Touching the scarab does not trigger the mechanism)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(触碰圣甲虫时不触发机关)",
+      "TW": "(觸碰聖甲蟲時不觸發機關)",
+      "US": "(Touching the scarab does not trigger the mechanism)",
+      "JP": "(サンタクロスに触れる際の機器を起動しない)",
+      "KR": "(사람이 염소를 만질 때 기관을 촉발시키지 않는다)"
+    }
   },
   "Sector 1 reached.": {
     "Translation": "Sector 1 reached.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1章 到了",
+      "TW": "第1章 到了",
+      "US": "Sector 1 reached.",
+      "JP": "セクター1が到達しました。",
+      "KR": "제1부가 도달했다."
+    }
   },
   "请设置僵尸在开局30秒后尸变": {
     "Translation": "请设置僵尸在开局30秒后尸变",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请设置僵尸在开局30秒后尸变",
+      "TW": "請設定殭屍在開局30秒後屍變",
+      "US": "Please set the zombie to turn down after 30 seconds of start.",
+      "JP": "ゾンビを設定して、スタートから30秒後に死体を変える。",
+      "KR": "시작 후 30 초 후에 좀비를 설정하십시오."
+    }
   }
 }

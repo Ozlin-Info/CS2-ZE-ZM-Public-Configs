@@ -1,124 +1,301 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP CREATED BY: Hannibal[SPA] (Rafuron) ": {
     "Translation": "MAP CREATED BY: Hannibal[SPA] (Rafuron) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Hannibal[SPA] (Rafuron)",
+      "TW": "地圖作者：Hannibal[SPA] (Rafuron)",
+      "US": "Map by Hannibal[SPA] (Rafuron)",
+      "JP": "マップ制作：Hannibal[SPA] (Rafuron)",
+      "KR": "맵 제작: Hannibal[SPA] (Rafuron)"
+    }
   },
   "Random objective:": {
     "Translation": "Random objective:",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "随机目标:",
+      "TW": "隨機目標:",
+      "US": "Random objective:",
+      "JP": "ランダム目標:",
+      "KR": "우연한 목표 :"
+    }
   },
   "Destroy the Ring": {
     "Translation": "Destroy the Ring",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "破坏戒指",
+      "TW": "破壞戒指",
+      "US": "Destroy the Ring",
+      "JP": "リングを破壊する",
+      "KR": "반지를 파괴하라"
+    }
   },
   "AFK Teleport in 15 s": {
     "Translation": "AFK Teleport in 15 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "AFK 传送将在 15 秒后启动！",
+      "TW": "AFK 傳送將在 15 秒後啟動！",
+      "US": "AFK teleport in 15 seconds!",
+      "JP": "15秒後に AFK 転送が作動する！",
+      "KR": "15초 후 AFK 순간이동이 시작됩니다!"
+    }
   },
   "Reach the Mount Doom": {
     "Translation": "Reach the Mount Doom",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "到达 Doom 山",
+      "TW": "到達 Doom 山",
+      "US": "Reach the Mount Doom",
+      "JP": "山ドームに到着",
+      "KR": "산 도모에 도달하기"
+    }
   },
   "Humans have reached the Cirith Ungol tower": {
     "Translation": "Humans have reached the Cirith Ungol tower",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已经到达了Cirith Ungol塔",
+      "TW": "人類已經到達了Cirith Ungol塔",
+      "US": "Humans have reached the Cirith Ungol tower",
+      "JP": "人類がキリス・アンゴル塔に到達",
+      "KR": "인류가 시리트 앙골 타워에 도달했습니다."
+    }
   },
   "A human MUST pick up the RING while the others defend the entrance.": {
     "Translation": "A human MUST pick up the RING while the others defend the entrance.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个人必须拿起戒指,而其他人则必须捍卫入口。",
+      "TW": "一個人必須拿起戒指,而其他人則必須捍衛入口。",
+      "US": "A human MUST pick up the RING while the others defend the entrance.",
+      "JP": "人間はリングを取り上げなければならないが、他の人は入り口を守る。",
+      "KR": "한 사람은 반지를 잡아야 하고 다른 사람은 입구를 지키야 한다."
+    }
   },
   "Nazguls coming to Minas Morgul in 15 s": {
     "Translation": "Nazguls coming to Minas Morgul in 15 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Nazguls 在 15 秒内到达 Minas Morgul",
+      "TW": "Nazguls 在 15 秒內到達 Minas Morgul",
+      "US": "Nazguls coming to Minas Morgul in 15 s",
+      "JP": "ナズグルスが15秒でミナス・モルグルに到着",
+      "KR": "Nazguls는 15 s 내에 Minas Morgul에 도착합니다."
+    }
   },
   "The ring has been picked!": {
     "Translation": "The ring has been picked!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "戒指已被取出!",
+      "TW": "戒指已被取出!",
+      "US": "The ring has been picked!",
+      "JP": "リングが取られました!",
+      "KR": "반지가 꺼져 왔습니다!"
+    }
   },
   " The bearer feels the weight of the Ring  Protect him! ": {
     "Translation": " The bearer feels the weight of the Ring  Protect him! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "携带者感觉到戒指的重量 保护他!",
+      "TW": "攜帶者感覺到戒指的重量 保護他!",
+      "US": "The bearer feels the weight of the Ring  Protect him!",
+      "JP": "運転手はリングの重さを感じる 彼を守る!",
+      "KR": "운반자는 반지의 무게를 느끼고 그를 보호합니다!"
+    }
   },
   "The ring carrier must go down to open the door.": {
     "Translation": "The ring carrier must go down to open the door.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "戒指携带者必须下去打开门。",
+      "TW": "戒指攜帶者必須下去開啟門。",
+      "US": "The ring carrier must go down to open the door.",
+      "JP": "指輪運転手はドアを開けるために下りなければなりません。",
+      "KR": "반지 운반자는 문을 열기 위해 내려가야합니다."
+    }
   },
   " The Ring bearer has been corrupted! All hope is lost!": {
     "Translation": " The Ring bearer has been corrupted! All hope is lost!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "戒指持有者被腐败了!所有的希望都失去了!",
+      "TW": "戒指持有者被腐敗了!所有的希望都失去了!",
+      "US": "The Ring bearer has been corrupted! All hope is lost!",
+      "JP": "リングの持ち主は腐敗した! すべての希望が失われた!",
+      "KR": "반지 운반자는 부패했습니다!모든 희망은 잃어 버렸습니다!"
+    }
   },
   "Humans have reached Cirith Ungol tower. One human must open the door pressing the lever at the top of the tower": {
     "Translation": "Humans have reached Cirith Ungol tower. One human must open the door pressing the lever at the top of the tower",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类已经到达了Cirith Ungol塔,一个人必须打开门,在塔顶点压着绳子。",
+      "TW": "人類已經到達了Cirith Ungol塔,一個人必須開啟門,在塔頂點壓著繩子。",
+      "US": "Humans have reached Cirith Ungol tower. One human must open the door pressing the lever at the top of the tower",
+      "JP": "人間はキリス・ウンゴル塔に到達し、一人の人間は塔の頂点に本輪を押してドアを開けなければならない。",
+      "KR": "인류는 시리트 앙골 타워에 도달했습니다.인간은 타워의 꼭대기에  ⁇ 을 밀어 문을 열어야합니다."
+    }
   },
   "The door is NOW open! Escape from Cirith Ungol!": {
     "Translation": "The door is NOW open! Escape from Cirith Ungol!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门现在开了!逃离Cirith Ungol!",
+      "TW": "門現在開了!逃離Cirith Ungol!",
+      "US": "The door is NOW open! Escape from Cirith Ungol!",
+      "JP": "ドアは今開いている! キリス・ウンゴルから逃げる!",
+      "KR": "이제 문이 열려 있습니다!Cirith Ungol에서 탈출!"
+    }
   },
   "Nazgul defeated!": {
     "Translation": "Nazgul defeated!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "纳吉尔被打败了!",
+      "TW": "納吉爾被打敗了!",
+      "US": "Nazgul defeated!",
+      "JP": "ナチスが敗北!",
+      "KR": "나스골이 패배!"
+    }
   },
   "Nazguls coming to Cirith Ungol tower in 15 s": {
     "Translation": "Nazguls coming to Cirith Ungol tower in 15 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "纳兹古尔在15秒内到达Cirith Ungol塔",
+      "TW": "納茲古爾在15秒內到達Cirith Ungol塔",
+      "US": "Nazguls coming to Cirith Ungol tower in 15 s",
+      "JP": "ナズグルスが15秒でシリト・ウンゴル塔に到着",
+      "KR": "Nazguls는 15 s에서 Cirith Ungol 타워에 도착합니다."
+    }
   },
   "Nazguls coming to camp in 15 s": {
     "Translation": "Nazguls coming to camp in 15 s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "纳吉尔斯在15秒内到达营地",
+      "TW": "納吉爾斯在15秒內到達營地",
+      "US": "Nazguls coming to camp in 15 s",
+      "JP": "15分以内にキャンプに到着するナズグルス",
+      "KR": ""
+    }
   },
   "THE RING HAS REACHED THE MOUNT DOOM: the ring carrier MUST throw the ring inside the volcano": {
     "Translation": "THE RING HAS REACHED THE MOUNT DOOM: the ring carrier MUST throw the ring inside the volcano",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "戒指已经到达了山道:戒指携带者必须把戒指扔进火山里",
+      "TW": "戒指已經到達了山道:戒指攜帶者必須把戒指扔進火山裡",
+      "US": "THE RING HAS REACHED THE MOUNT DOOM: the ring carrier MUST throw the ring inside the volcano",
+      "JP": "リングは山のドームに到達した:リングの持ち主は火山の内部にリングを投げなければならない",
+      "KR": "반지가 산 도모에 도달했습니다 : 반지 운반자는 반지를 화산 내부에 던져야합니다."
+    }
   },
   "The Ring has been destroyed! Escape from Mordor!": {
     "Translation": "The Ring has been destroyed! Escape from Mordor!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "戒指已被摧毁!逃离摩尔多!",
+      "TW": "戒指已被摧毀!逃離摩爾多!",
+      "US": "The Ring has been destroyed! Escape from Mordor!",
+      "JP": "リングは破壊されました! モルドールから逃げる!",
+      "KR": "링이 파괴되었습니다!모르도르에서 탈출!"
+    }
   },
   "Lever pressed! Door will open in 15s": {
     "Translation": "Lever pressed! Door will open in 15s",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 门在15年内开放",
+      "TW": "下一篇: 門在15年內開放",
+      "US": "Lever pressed! Door will open in 15s",
+      "JP": "ドアが開く!15年後",
+      "KR": "문이 열리면 15년 안에 열리면 됩니다."
+    }
   },
   "Resist 30 s!!": {
     "Translation": "Resist 30 s!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可抵抗30秒!!!",
+      "TW": "可抵抗30秒!!!",
+      "US": "Resist 30 s!!",
+      "JP": "30セントのリズム!!",
+      "KR": "30 세의 저항!!"
+    }
   },
   "Go into the Mount Doom!": {
     "Translation": "Go into the Mount Doom!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走进杜姆山!",
+      "TW": "走進杜姆山!",
+      "US": "Go into the Mount Doom!",
+      "JP": "ドーム山へ向かう!",
+      "KR": "다윗의 산에 들어가라!"
+    }
   },
   "Resist 50 s!!": {
     "Translation": "Resist 50 s!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可抵抗50秒!!!",
+      "TW": "可抵抗50秒!!!",
+      "US": "Resist 50 s!!",
+      "JP": "50セント!!",
+      "KR": "50세 이상의 견고함!!"
+    }
   }
 }

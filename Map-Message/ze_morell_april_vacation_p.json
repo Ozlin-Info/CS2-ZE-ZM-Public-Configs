@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome to MORELL April Vacation! ": {
     "Translation": " Welcome to MORELL April Vacation! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Welcome to MORELL April Vacation!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Please not be upset is normal die early thank you!!! ": {
     "Translation": " Please not be upset is normal die early thank you!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请不要生气,正常早死,谢谢!!!",
+      "TW": "請不要生氣,正常早死,謝謝!!!",
+      "US": "Please not be upset is normal die early thank you!!!",
+      "JP": "早めに死ぬのは普通のことだな、心配しないでください!!!",
+      "KR": "걱정하지 마세요, 일찍 죽는 것이 정상입니다 감사합니다!!!"
+    }
   }
 }

@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map created by Snake": {
     "Translation": "Map created by Snake",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Snake",
+      "TW": "地圖作者：Snake",
+      "US": "Map by Snake",
+      "JP": "マップ制作：Snake",
+      "KR": "맵 제작: Snake"
+    }
   },
   "Defend Inside for 45s!": {
     "Translation": "Defend Inside for 45s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守在45年代!",
+      "TW": "防守在45年代!",
+      "US": "Defend Inside for 45s!",
+      "JP": "内側を守る45年!",
+      "KR": "45년 내부를 지켜보세요!"
+    }
   },
   "5 seconds left!": {
     "Translation": "5 seconds left!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "Hold here for 30s!": {
     "Translation": "Hold here for 30s!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold here for 30s!",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   }
 }

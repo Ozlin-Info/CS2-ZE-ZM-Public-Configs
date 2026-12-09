@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "CURRENT DIFFICULTY IS NORMAL": {
     "Translation": "CURRENT DIFFICULTY IS NORMAL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "常见差异是正常的",
+      "TW": "常見差異是正常的",
+      "US": "CURRENT DIFFICULTY IS NORMAL",
+      "JP": "異常は正常です。",
+      "KR": "현재의 차이점은 정상입니다."
+    }
   }
 }

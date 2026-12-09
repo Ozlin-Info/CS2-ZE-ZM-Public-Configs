@@ -1,89 +1,210 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "++ MAP BY HANNIBAL[SPA] / Rafuron ++": {
     "Translation": "++ MAP BY HANNIBAL[SPA] / Rafuron ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：HANNIBAL[SPA] / Rafuron",
+      "TW": "地圖作者：HANNIBAL[SPA] / Rafuron",
+      "US": "Map by HANNIBAL[SPA] / Rafuron",
+      "JP": "マップ制作：HANNIBAL[SPA] / Rafuron",
+      "KR": "맵 제작: HANNIBAL[SPA] / Rafuron"
+    }
   },
   "++ Thanks to George and Sgt. zuff ++": {
     "Translation": "++ Thanks to George and Sgt. zuff ++",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "+ + 谢谢乔治和Sgt. zuff +",
+      "TW": "+ + 謝謝喬治和Sgt. zuff +",
+      "US": "++ Thanks to George and Sgt. zuff ++",
+      "JP": "+ ありがとう ジョージとSgt. zuff ++",
+      "KR": "++ 조지와 Sgt. zuff에 대한 감사 ++"
+    }
   },
   "Warmup: 80 seconds": {
     "Translation": "Warmup: 80 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热: 80 秒",
+      "TW": "加熱: 80 秒",
+      "US": "Warmup: 80 seconds",
+      "JP": "温度:80秒",
+      "KR": "뜨거움 : 80초"
+    }
   },
   "Warmup: 70 seconds": {
     "Translation": "Warmup: 70 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度:70秒",
+      "TW": "溫度:70秒",
+      "US": "Warmup: 70 seconds",
+      "JP": "温度:70秒",
+      "KR": "뜨거움 : 70초"
+    }
   },
   "Warmup: 60 seconds": {
     "Translation": "Warmup: 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热: 60 秒",
+      "TW": "加熱: 60 秒",
+      "US": "Warmup: 60 seconds",
+      "JP": "温度:60秒",
+      "KR": "뜨거움 : 60초"
+    }
   },
   "Warmup: 50 seconds": {
     "Translation": "Warmup: 50 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热:50秒",
+      "TW": "加熱:50秒",
+      "US": "Warmup: 50 seconds",
+      "JP": "温度:50秒",
+      "KR": "뜨거움 : 50초"
+    }
   },
   "Warmup: 40 seconds": {
     "Translation": "Warmup: 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热: 40 秒",
+      "TW": "加熱: 40 秒",
+      "US": "Warmup: 40 seconds",
+      "JP": "温度:40秒",
+      "KR": "뜨거움 : 40초"
+    }
   },
   "Warmup: 30 seconds": {
     "Translation": "Warmup: 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热: 30 秒",
+      "TW": "加熱: 30 秒",
+      "US": "Warmup: 30 seconds",
+      "JP": "温度:30秒",
+      "KR": "뜨거움 : 30초"
+    }
   },
   "Warmup: 20 seconds": {
     "Translation": "Warmup: 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热:20秒",
+      "TW": "加熱:20秒",
+      "US": "Warmup: 20 seconds",
+      "JP": "温度:20秒",
+      "KR": "뜨거움 : 20초"
+    }
   },
   "Warmup: 10 seconds": {
     "Translation": "Warmup: 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热: 10 秒",
+      "TW": "加熱: 10 秒",
+      "US": "Warmup: 10 seconds",
+      "JP": "温度:10秒",
+      "KR": "뜨거움 : 10초"
+    }
   },
   "Warmup: 5 seconds": {
     "Translation": "Warmup: 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热: 5 秒",
+      "TW": "加熱: 5 秒",
+      "US": "Warmup: 5 seconds",
+      "JP": "温度:5秒",
+      "KR": "뜨거움 : 5초"
+    }
   },
   "Warmup over": {
     "Translation": "Warmup over",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热超越",
+      "TW": "加熱超越",
+      "US": "Warmup over",
+      "JP": "暖かい上",
+      "KR": "뜨거운 위로"
+    }
   },
   "Warmup: 90 seconds": {
     "Translation": "Warmup: 90 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热:90秒",
+      "TW": "加熱:90秒",
+      "US": "Warmup: 90 seconds",
+      "JP": "温度:90秒",
+      "KR": "뜨거움 : 90초"
+    }
   },
   " ZOMBIES TRIGGERED! YOU LOSE ": {
     "Translation": " ZOMBIES TRIGGERED! YOU LOSE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIES TRIGGERED! YOU LOSE",
+      "JP": "ゾンビが落ちてしまい! 失われてしまい!",
+      "KR": ""
+    }
   },
   "[Tank entered the game]": {
     "Translation": "[Tank entered the game]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(坦克进入游戏)",
+      "TW": "(坦克進入遊戲)",
+      "US": "[Tank entered the game]",
+      "JP": "(ゲームに入った)",
+      "KR": "[게임에 탱크가 들어갔다]"
+    }
   },
   "[Summoner entered the game]": {
     "Translation": "[Summoner entered the game]",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "[Summoner进入游戏]",
+      "TW": "[Summoner進入遊戲]",
+      "US": "[Summoner entered the game]",
+      "JP": "(サムソンはゲームに入りました)",
+      "KR": "[Summoner 게임에 들어갔다]"
+    }
   }
 }

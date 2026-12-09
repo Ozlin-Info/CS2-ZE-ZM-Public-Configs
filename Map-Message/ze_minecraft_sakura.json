@@ -1,799 +1,2056 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "此路是我开 此树是我栽(‾◡◝)": {
     "Translation": "This road is made by me, this tree is planted by me (‾◡◝)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此路是我开 此树是我栽(‾◡◝)",
+      "TW": "此路是我開 此樹是我栽(‾◡◝)",
+      "US": "This road is made by me, this tree is planted by me (‾◡◝)",
+      "JP": "わたしはこの道を開き、この木はわたしが植えた。",
+      "KR": "이 길은 내가 열고 이 나무는 내가 뿌린다."
+    }
   },
   "要想从此过，留下买fu财！": {
     "Translation": "If you want to pass this way, leave money for me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "要想从此过，留下买fu财！",
+      "TW": "要想從此過，留下買fu財！",
+      "US": "If you want to pass this way, leave money for me!",
+      "JP": "これからお金を買って、FUを買ってください!",
+      "KR": "이곳에서 돈을 벌고 싶으시다면, FU를 구입하십시오!"
+    }
   },
   "（守住码头 是男人就坚持40秒~o( =∩ω∩= )）": {
     "Translation": "(Defend the dock; if you're a man, hold for 40 seconds~o( =∩ω∩= )）",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（守住码头 是男人就坚持40秒~o( =∩ω∩= )）",
+      "TW": "（守住碼頭 是男人就堅持40秒~o( =∩ω∩= )）",
+      "US": "(Defend the dock; if you're a man, hold for 40 seconds~o( =∩ω∩= )）",
+      "JP": "",
+      "KR": ""
+    }
   },
   "（僵尸10秒后传送 快跑(▽)）": {
     "Translation": "(Zombies will teleport in 10 seconds, run! (▽))",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（僵尸10秒后传送 快跑(▽)）",
+      "TW": "（殭屍10秒後傳送 快跑(▽)）",
+      "US": "(Zombies will teleport in 10 seconds, run! (▽))",
+      "JP": "(ゾンビは10秒後に送信 速い走り(▽))",
+      "KR": "(자동차는 10초 후에 배송됩니다 빠른 달리기 (▽))"
+    }
   },
   "呜啊~(＞ ＜)☆原来是miku的老公来辣！": {
     "Translation": "Whoa~(＞ ＜)☆ So it's Miku's husband who's here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "呜啊~(＞ ＜)☆原来是miku的老公来辣！",
+      "TW": "嗚啊~(＞ ＜)☆原來是miku的老公來辣！",
+      "US": "Whoa~(＞ ＜)☆ So it's Miku's husband who's here!",
+      "JP": "やっぱりマイクの夫が、やっぱりかわいそう!",
+      "KR": ""
+    }
   },
   "进屋坐坐叭！咱是miku的妹妹米库喵ฅ": {
     "Translation": "Come in and sit! I'm Miku's sister, Miku meowฅ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Come in and take a seat! I'm Miku's little sister, Miku-meow!",
+      "JP": "中でくつろいでいって！ミクの妹のミクにゃんだよ。",
+      "KR": "안에 들어와 쉬어요! 미쿠의 여동생 미쿠냥이에요."
+    }
   },
   "（在屋内存活60秒直至后花园门开）": {
     "Translation": "(Survive indoors for 60 seconds until the back garden door opens)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（在屋内存活60秒直至后花园门开）",
+      "TW": "（在屋記憶體活60秒直至後花園門開）",
+      "US": "(Survive indoors for 60 seconds until the back garden door opens)",
+      "JP": "(庭の扉が開くまで、60秒間、家の中で生き残る)",
+      "KR": "(내부에 머무는 60 초 후에 정원 문이 열릴 때까지)"
+    }
   },
   "（僵尸10秒后传送至厕所）": {
     "Translation": "(Zombies will teleport to the restroom in 10 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（僵尸10秒后传送至厕所）",
+      "TW": "（殭屍10秒後傳送至廁所）",
+      "US": "(Zombies will teleport to the restroom in 10 seconds)",
+      "JP": "(10秒後にトイレに送り込む)",
+      "KR": "(물건은 10초 후에 화장실로 전송됩니다.)"
+    }
   },
   "咱记得钓鱼台上的钻石块是树屋开关喵Ծ‸Ծ": {
     "Translation": "I remember the diamond block on the fishing platform is the treehouse switch, meow Ծ‸Ծ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咱记得钓鱼台上的钻石块是树屋开关喵Ծ‸Ծ",
+      "TW": "咱記得釣魚臺上的鑽石塊是樹屋開關喵Ծ‸Ծ",
+      "US": "I remember the diamond block on the fishing platform is the treehouse switch, meow Ծ‸Ծ",
+      "JP": "釣り場のダイヤモンドは木屋のつながりである。",
+      "KR": "낚시장에 있는 다이아몬드가 나무 집에 묶여 있는 것을 기억하자."
+    }
   },
   "海的对面是敌人啊...": {
     "Translation": "The enemy is across the sea...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海的对面是敌人啊...",
+      "TW": "海的對面是敵人啊...",
+      "US": "The enemy is across the sea...",
+      "JP": "海の向こう側は敵。",
+      "KR": "바다의 반대편은 적이다."
+    }
   },
   "啊咧！_(:з」∠)_马桶里爬出了怪怪的东西": {
     "Translation": "Oh no! _(:з」∠)_ Something weird crawled out of the toilet.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "洗手间里出现了奇怪的东西。",
+      "TW": "洗手間裡出現了奇怪的東西。",
+      "US": "A strange thing came out in the bathroom.",
+      "JP": "トイレの中には奇妙なものが出てきた。",
+      "KR": "화장실에서 이상한 것들이 나온다."
+    }
   },
   "你惊扰了 文爱警察": {
     "Translation": "You startled the Saxting Police.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你惊扰了 文爱警察",
+      "TW": "你驚擾了 文愛警察",
+      "US": "You startled the Saxting Police.",
+      "JP": "警察に迷惑をかけた。",
+      "KR": "경찰을 괴롭히고 경찰을 괴롭혔다."
+    }
   },
   "(树屋将在60s后开放)": {
     "Translation": "(The treehouse will open in 60 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(树屋将在60s后开放)",
+      "TW": "(樹屋將在60s後開放)",
+      "US": "(The treehouse will open in 60 seconds)",
+      "JP": "(建物は60年代以降に開設されます。",
+      "KR": "(집은 60s 후에 열릴 것입니다)"
+    }
   },
   "(僵尸20秒后传送，开润！）": {
     "Translation": "(Zombies will teleport in 20 seconds, let’s go!)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(僵尸20秒后传送，开润！）",
+      "TW": "(殭屍20秒後傳送，開潤！）",
+      "US": "(Zombies will teleport in 20 seconds, let’s go!)",
+      "JP": "(20秒後に送り出し、オープン!)",
+      "KR": "(부스미트는 20 초 후에 전달되며, 팽창합니다!)"
+    }
   },
   "(树屋将在10s后开放)": {
     "Translation": "(The treehouse will open in 10 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(树屋将在10s后开放)",
+      "TW": "(樹屋將在10s後開放)",
+      "US": "(The treehouse will open in 10 seconds)",
+      "JP": "(木屋は10分後に開館します。",
+      "KR": "(집은 10s 후에 열릴 것입니다)"
+    }
   },
   "(僵尸被阻挡5秒，快跑！！(o゜▽゜)o☆）": {
     "Translation": "(Zombies are blocked for 5 seconds, run!! (o゜▽゜)o☆)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸被阻止5秒,快跑!",
+      "TW": "殭屍被阻止5秒,快跑!",
+      "US": "The zombie was blocked for 5 seconds, fast run!",
+      "JP": "(僵尸被阻挡5秒，快跑！！(o゜▽゜)o☆）",
+      "KR": "(지난 5분 동안 짐승이 멈추고, 빨리 달려가라!"
+    }
   },
   "啊咧 忘记平常这里是死路咧！Σ( °Д °": {
     "Translation": "Oh no! I forgot this is usually a dead end! Σ( °Д °)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "忘记,这里是死亡之路。",
+      "TW": "忘記,這裡是死亡之路。",
+      "US": "Remember that this is the normal way of death!",
+      "JP": "忘れてしまい、死の道は常にここにある。",
+      "KR": "잊어버리면 이곳은 평범한 죽음의 길이다."
+    }
   },
   "˃̶͈ ˂̶͈ 康来只能走夜袭（划掉）的秘密通道了": {
     "Translation": "˃̶͈ ˂̶͈ I can only use the secret passage for night raids (crossed out).",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "˃̶͈ ˂̶͈ 康来只能走夜袭（划掉）的秘密通道了",
+      "TW": "˃̶͈ ˂̶͈ 康來只能走夜襲（劃掉）的秘密通道了",
+      "US": "˃̶͈ ˂̶͈ I can only use the secret passage for night raids (crossed out).",
+      "JP": "",
+      "KR": ""
+    }
   },
   "(30秒后门开）": {
     "Translation": "(The door will open in 30 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(30秒后门开）",
+      "TW": "(30秒後門開）",
+      "US": "(The door will open in 30 seconds)",
+      "JP": "(30秒後、ドアを開く)",
+      "KR": "30초 후에 문이 열립니다."
+    }
   },
   "(10秒后门开）": {
     "Translation": "(The door will open in 10 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(10秒后门开）",
+      "TW": "(10秒後門開）",
+      "US": "(The door will open in 10 seconds)",
+      "JP": "(10秒後に開く)",
+      "KR": "(10 초 후에 문이 열립니다)"
+    }
   },
   "那咱就从这里下去吧！": {
     "Translation": "Then let's go down from here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那咱就从这里下去吧！",
+      "TW": "那咱就從這裡下去吧！",
+      "US": "Then let's go down from here!",
+      "JP": "さあ、ここから下りましょう!",
+      "KR": "그럼 여기서 내려가자!"
+    }
   },
   "（僵尸5秒后传送）": {
     "Translation": "(Zombies will teleport in 5 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（僵尸5秒后传送）",
+      "TW": "（殭屍5秒後傳送）",
+      "US": "(Zombies will teleport in 5 seconds)",
+      "JP": "(ゾンビは5秒後に送信)",
+      "KR": "(보트는 5초 후에 전송됩니다)"
+    }
   },
   "三个字，让大家多守40秒(/ω＼)": {
     "Translation": "Three words, let everyone hold for 40 more seconds (/ω＼)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "三个字，让大家多守40秒(/ω＼)",
+      "TW": "三個字，讓大家多守40秒(/ω＼)",
+      "US": "Three words, let everyone hold for 40 more seconds (/ω＼)",
+      "JP": "",
+      "KR": ""
+    }
   },
   "四十秒": {
     "Translation": "Forty more seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "四十秒",
+      "TW": "四十秒",
+      "US": "Forty more seconds",
+      "JP": "",
+      "KR": ""
+    }
   },
   "门开辣！": {
     "Translation": "The door is open now!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门开辣！",
+      "TW": "門開辣！",
+      "US": "The door is open now!",
+      "JP": "ドアがオープン!",
+      "KR": "문이 열려있다!"
+    }
   },
   "漂流瓶里闪闪发光的是钥匙捏ο(=•ω＜=)ρ⌒☆": {
     "Translation": "The shining thing in the bottle is a key, yo ο(=•ω＜=)ρ⌒☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "漂流瓶里闪闪发光的是钥匙捏ο(=•ω＜=)ρ⌒☆",
+      "TW": "漂流瓶裡閃閃發光的是鑰匙捏ο(=•ω＜=)ρ⌒☆",
+      "US": "The shining thing in the bottle is a key, yo ο(=•ω＜=)ρ⌒☆",
+      "JP": "",
+      "KR": ""
+    }
   },
   "（码头30秒后开放！）": {
     "Translation": "(The dock will open in 30 seconds!)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（码头30秒后开放！）",
+      "TW": "（碼頭30秒後開放！）",
+      "US": "(The dock will open in 30 seconds!)",
+      "JP": "(港は30秒後に開放!)",
+      "KR": "(포트는 30 초 후에 열립니다!)"
+    }
   },
   "让我们去酒馆做做吧": {
     "Translation": "Let's go to the tavern and do something.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们去酒馆做做吧",
+      "TW": "讓我們去酒館做做吧",
+      "US": "Let's go to the tavern and do something.",
+      "JP": "酒屋に行ってやろう。",
+      "KR": "술집에 가서 해보자."
+    }
   },
   "啊咧⊙▾⊙酒馆被海盗霸占了 还是绕个路吧！": {
     "Translation": "Oh no⊙▾⊙ The tavern is occupied by pirates, let's take a detour!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "啊咧⊙▾⊙酒馆被海盗霸占了 还是绕个路吧！",
+      "TW": "啊咧⊙▾⊙酒館被海盜霸佔了 還是繞個路吧！",
+      "US": "Oh no⊙▾⊙ The tavern is occupied by pirates, let's take a detour!",
+      "JP": "酒屋は海賊に占領され、あるいは道を回る!",
+      "KR": ""
+    }
   },
   "这个宫殿看起来很复杂的样子( ╯▽╰)": {
     "Translation": "This palace looks very complicated ( ╯▽╰)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个宫殿看起来很复杂的样子( ╯▽╰)",
+      "TW": "這個宮殿看起來很複雜的樣子( ╯▽╰)",
+      "US": "This palace looks very complicated ( ╯▽╰)",
+      "JP": "この宮殿は非常に複雑に見える( ⁇ ▽ ⁇ )",
+      "KR": "이 궁전은 매우 복잡한 것처럼 보입니다 (  ⁇ ▽ ⁇ )"
+    }
   },
   "让咱想想走哪里好捏！": {
     "Translation": "Let me think about where to go!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让咱想想走哪里好捏！",
+      "TW": "讓咱想想走哪裡好捏！",
+      "US": "Let me think about where to go!",
+      "JP": "どこへ行くか考えてみよう!",
+      "KR": "어디로 가야 할지 생각해 보자!"
+    }
   },
   "（守住30s）": {
     "Translation": "(Hold for 30 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（守住30s）",
+      "TW": "（守住30s）",
+      "US": "(Hold for 30 seconds)",
+      "JP": "(30sを保存する)",
+      "KR": "( 30 세를 지키기 위해)"
+    }
   },
   "右侧二楼小屋有一个通往哨站的梯子捏！": {
     "Translation": "There’s a ladder to the watchtower in the small room on the second floor to the right!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "右侧二楼小屋有一个通往哨站的梯子捏！",
+      "TW": "右側二樓小屋有一個通往哨站的梯子捏！",
+      "US": "There’s a ladder to the watchtower in the small room on the second floor to the right!",
+      "JP": "",
+      "KR": "오른쪽에 두 번째 층에 있는 홀에는 좌석으로 가는 계단이 있습니다!"
+    }
   },
   "咱记得二楼小屋开关在秋千旁来着": {
     "Translation": "I remember the switch for the second-floor small room is next to the swing.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咱记得二楼小屋开关在秋千旁来着",
+      "TW": "咱記得二樓小屋開關在鞦韆旁來著",
+      "US": "I remember the switch for the second-floor small room is next to the swing.",
+      "JP": "二階の小屋が秋千の近くに閉じ込められていることを覚えています。",
+      "KR": "두 번째 층에 있는 집은 옥수수 옆에 닫혀 있었다."
+    }
   },
   "侧路暂时无法通行哦喵~( ╯▽╰)": {
     "Translation": "The side road is temporarily impassable, meow~( ╯▽╰)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "侧路暂时无法通行哦喵~( ╯▽╰)",
+      "TW": "側路暫時無法通行哦喵~( ╯▽╰)",
+      "US": "The side road is temporarily impassable, meow~( ╯▽╰)",
+      "JP": "サイドルートは一時的に通行できない ☆☆☆☆☆",
+      "KR": "옆길은 일시적으로 통과할 수 없습니다 오 미~( ⁇ ▽ ⁇ )"
+    }
   },
   "二楼门30秒后打开喵！": {
     "Translation": "The second-floor door will open in 30 seconds, meow!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "二楼门30秒后打开喵！",
+      "TW": "二樓門30秒後開啟喵！",
+      "US": "The second-floor door will open in 30 seconds, meow!",
+      "JP": "二階のドアは30秒後に開きます!",
+      "KR": ""
+    }
   },
   "（侧路15秒后开放）": {
     "Translation": "(The side road will open in 15 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（侧路15秒后开放）",
+      "TW": "（側路15秒後開放）",
+      "US": "(The side road will open in 15 seconds)",
+      "JP": "(サイドルートは15秒後に開きます)",
+      "KR": "(방향은 15초 후에 열립니다)"
+    }
   },
   "试试走哨站再绕进酒馆！": {
     "Translation": "Let's try going through the watchtower and then into the tavern!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "试试走哨站再绕进酒馆！",
+      "TW": "試試走哨站再繞進酒館！",
+      "US": "Let's try going through the watchtower and then into the tavern!",
+      "JP": "スタンドを試してみて、酒屋に戻る!",
+      "KR": "다시 술집으로 돌아가서 술집으로 돌아갑니다!"
+    }
   },
   "呜啊 好烧啊φ(゜▽゜)♪": {
     "Translation": "Oh no, it's so hot φ(゜▽゜)♪",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "啊啊啊啊啊啊啊啊啊啊啊啊",
+      "TW": "啊啊啊啊啊啊啊啊啊啊啊啊",
+      "US": "Aah, it's so hot!",
+      "JP": "うわっ、あついよ！",
+      "KR": "으아, 너무 뜨거워!"
+    }
   },
   "咱精通撬锁17余年，撬个烟囱也不在话下！": {
     "Translation": "I've been proficient in lock picking for over 17 years, picking a chimney is no problem!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咱精通撬锁17余年，撬个烟囱也不在话下！",
+      "TW": "咱精通撬鎖17餘年，撬個煙囪也不在話下！",
+      "US": "I've been proficient in lock picking for over 17 years, picking a chimney is no problem!",
+      "JP": "17年ぶりにタバコを吸い込んでいない!",
+      "KR": "17년이 넘는 세월이 지나고, 담배를 끊지 않았다."
+    }
   },
   "（给米库30秒撬烟囱时间）": {
     "Translation": "(Give Miku 30 seconds to pick the chimney)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（给米库30秒撬烟囱时间）",
+      "TW": "（給米庫30秒撬煙囪時間）",
+      "US": "(Give Miku 30 seconds to pick the chimney)",
+      "JP": "(マイクに30秒のタバコを吸う時間を与える)",
+      "KR": "(미쿠에게 30초 담배 흡연 시간을 주어야 한다)"
+    }
   },
   "根本难不倒咱捏！(≧∀≦)": {
     "Translation": "This is nothing to me! (≧∀≦)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "根本难不倒咱捏！(≧∀≦)",
+      "TW": "根本難不倒咱捏！(≧∀≦)",
+      "US": "This is nothing to me! (≧∀≦)",
+      "JP": "うん、うん、うん、うん、うん、うん、うん、うん、うん!",
+      "KR": "딱히 짜증나지 않아도 될 것 같아요!!"
+    }
   },
   "我们下去吧！": {
     "Translation": "Let's go down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们下去吧！",
+      "TW": "我們下去吧！",
+      "US": "Let's go down!",
+      "JP": "下りましょう!",
+      "KR": "우리는 내려가자!"
+    }
   },
   "哨站顶部有一个钟": {
     "Translation": "There’s a bell at the top of the watchtower.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "哨站顶部有一个钟",
+      "TW": "哨站頂部有一個鐘",
+      "US": "There’s a bell at the top of the watchtower.",
+      "JP": "",
+      "KR": "한 시간 정도는 맨 위에 앉아있다."
+    }
   },
   "敲响它或许就能扰乱海盗的注意力！": {
     "Translation": "Ring it, and it might distract the pirates!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敲响它或许就能扰乱海盗的注意力！",
+      "TW": "敲響它或許就能擾亂海盜的注意力！",
+      "US": "Ring it, and it might distract the pirates!",
+      "JP": "もしかしたら、海賊の注意を引きずり込むのかもしれない。",
+      "KR": "그것을 흔들면 해적의 관심을 방해 할 수 있습니다!"
+    }
   },
   "duang~duang~duang~": {
     "Translation": "duang~duang~duang~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "duang~duang~duang~",
+      "JP": "ドゥアン ドゥアン ドゥアン ドゥアン",
+      "KR": ""
+    }
   },
   "（僵尸10秒后传送）": {
     "Translation": "(Zombies will teleport in 10 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（僵尸10秒后传送）",
+      "TW": "（殭屍10秒後傳送）",
+      "US": "(Zombies will teleport in 10 seconds)",
+      "JP": "(ゾンビは10秒後に送信)",
+      "KR": "(자동차는 10초 후에 발송됩니다)"
+    }
   },
   "海盗们果然都被吸引到岸边了捏！": {
     "Translation": "The pirates have indeed been drawn to the shore!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海盗们果然都被吸引到岸边了捏！",
+      "TW": "海盜們果然都被吸引到岸邊了捏！",
+      "US": "The pirates have indeed been drawn to the shore!",
+      "JP": "海賊たちは海岸に引き寄せられました!",
+      "KR": "해적들은 모두 해안에 끌려가서 굴러갔다!"
+    }
   },
   "我们就光明正大地从哨站门口走出去吧！": {
     "Translation": "Let's walk out openly from the entrance of the watchtower!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们就光明正大地从哨站门口走出去吧！",
+      "TW": "我們就光明正大地從哨站門口走出去吧！",
+      "US": "Let's walk out openly from the entrance of the watchtower!",
+      "JP": "光の向こうの地を、駅の門から出よう!",
+      "KR": "빛이 빛나는 지구를 밖으로 나가자!"
+    }
   },
   "拉动门卫室的拉杆就能开门了(/≧▽≦)/": {
     "Translation": "Pull the lever in the guard room to open the door (/≧▽≦)/",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "拉动门卫室的拉杆就能开门了(/≧▽≦)/",
+      "TW": "拉動門衛室的拉桿就能開門了(/≧▽≦)/",
+      "US": "Pull the lever in the guard room to open the door (/≧▽≦)/",
+      "JP": "",
+      "KR": ""
+    }
   },
   "(大门25秒后打开)": {
     "Translation": "(The main door will open in 25 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(大门25秒后打开)",
+      "TW": "(大門25秒後開啟)",
+      "US": "(The main door will open in 25 seconds)",
+      "JP": "(ドアは25秒後に開きます)",
+      "KR": "(문은 25초 후에 열립니다)"
+    }
   },
   "进酒馆小酌一杯( /ω＼)": {
     "Translation": "Let's go into the tavern for a drink ( /ω＼)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "进酒馆小酌一杯( /ω＼)",
+      "TW": "進酒館小酌一杯( /ω＼)",
+      "US": "Let's go into the tavern for a drink ( /ω＼)",
+      "JP": "酒屋に入って、お酒を飲む(/ω\\)",
+      "KR": "술집에 들어가서 한 잔을 마시며 ( /ω\\)"
+    }
   },
   "老板，温两碗酒，来一碟茴香豆。": {
     "Translation": "Boss, warm up two bowls of wine and bring a plate of fennel beans.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "老板，温两碗酒，来一碟茴香豆。",
+      "TW": "老闆，溫兩碗酒，來一碟茴香豆。",
+      "US": "Boss, warm up two bowls of wine and bring a plate of fennel beans.",
+      "JP": "",
+      "KR": "주인님, 뜨거운 두 잔의 와인, 와서 콩나물 한 잔."
+    }
   },
   "咱们去楼上坐叭！": {
     "Translation": "Let's go sit upstairs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咱们去楼上坐叭！",
+      "TW": "咱們去樓上坐叭！",
+      "US": "Let's go sit upstairs!",
+      "JP": "上に座って行こう!",
+      "KR": "우리는 위에 앉아있어!"
+    }
   },
   "真是的 这么着急领我进屋吖(/ω＼)": {
     "Translation": "Really, you're so eager to take me inside (/ω＼)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "真是的 这么着急领我进屋吖(/ω＼)",
+      "TW": "真是的 這麼著急領我進屋吖(/ω＼)",
+      "US": "Really, you're so eager to take me inside (/ω＼)",
+      "JP": "こんなに急いで私を家に連れて行く(/ω\\)",
+      "KR": "정말 그렇게 서둘러 나를 집에 데려다 주었다(/ω\\)"
+    }
   },
   "（十分钟后）": {
     "Translation": "(Ten minutes later)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（十分钟后）",
+      "TW": "（十分鐘後）",
+      "US": "(Ten minutes later)",
+      "JP": "",
+      "KR": ""
+    }
   },
   "⊙▽⊙海盗又鲨回来了 咱们快跑": {
     "Translation": "⊙▽⊙ The pirates are back, let's run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "⊙▽⊙海盗又鲨回来了 咱们快跑",
+      "TW": "⊙▽⊙海盜又鯊回來了 咱們快跑",
+      "US": "⊙▽⊙ The pirates are back, let's run!",
+      "JP": "海賊と鲨が戻ってきて、すぐ逃げましょう。",
+      "KR": "해적이 다시 돌아와서, 우리는 도망갈 것이다."
+    }
   },
   "可是楼下已经被包围了": {
     "Translation": "But the downstairs is already surrounded.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "可是楼下已经被包围了",
+      "TW": "可是樓下已經被包圍了",
+      "US": "But the downstairs is already surrounded.",
+      "JP": "ところが、下層が囲まれてしまいました。",
+      "KR": "그러나 아래쪽은 이미 둘러싸여있다."
+    }
   },
   "看来只能走窗户了喵！": {
     "Translation": "It seems we can only escape through the window, meow!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看来只能走窗户了喵！",
+      "TW": "看來只能走窗戶了喵！",
+      "US": "It seems we can only escape through the window, meow!",
+      "JP": "ウィンドウを通り抜けるだけだな!",
+      "KR": "그냥 창문으로 가는 것 같아요!"
+    }
   },
   "(25秒后玻璃碎掉）": {
     "Translation": "(The glass will shatter in 25 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(25秒后玻璃碎掉）",
+      "TW": "(25秒後玻璃碎掉）",
+      "US": "(The glass will shatter in 25 seconds)",
+      "JP": "(25秒後、ガラスが壊れてしまいます)",
+      "KR": "(25 초 후에 유리가 찢어집니다)"
+    }
   },
   "海盗这会儿都在酒馆": {
     "Translation": "The pirates are all at the tavern right now.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海盗这会儿都在酒馆",
+      "TW": "海盜這會兒都在酒館",
+      "US": "The pirates are all at the tavern right now.",
+      "JP": "海賊は今、酒屋にいる。",
+      "KR": "해적들은 지금 바로 술집에 있다."
+    }
   },
   "那咱们就趁虚而入 端了他们的老窝♪(´∇`)": {
     "Translation": "Then let's sneak in and take over their hideout♪(´∇`)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "那咱们就趁虚而入 端了他们的老窝♪(´∇`)",
+      "TW": "那咱們就趁虛而入 端了他們的老窩♪(´∇`)",
+      "US": "Then let's sneak in and take over their hideout♪(´∇`)",
+      "JP": "「あの時、私たちは彼らの古い家を終わらせよう」(『 ⁇ 』)",
+      "KR": "그때 우리는 그들의 오래된 집에 들어갈 때까지 헛소리로 들어갔다."
+    }
   },
   "根据咱多年坐船全球巡回演唱的经历": {
     "Translation": "Based on my years of experience touring the world by boat",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "根据咱多年坐船全球巡回演唱的经历",
+      "TW": "根據咱多年坐船全球巡迴演唱的經歷",
+      "US": "Based on my years of experience touring the world by boat",
+      "JP": "長年にわたって、世界ツアーで歌う経験に基づいて、",
+      "KR": "우리는 수년간 배를 타고 세계 투어에서 노래하는 경험에 따라"
+    }
   },
   "船舱开关一定在船舵旁边！^O^": {
     "Translation": "The cabin switch must be next to the helm! ^O^",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船舱开关一定在船舵旁边！^O^",
+      "TW": "船艙開關一定在船舵旁邊！^O^",
+      "US": "The cabin switch must be next to the helm! ^O^",
+      "JP": "ボートボードの接続は、ボートボードのそばにあります!^O^",
+      "KR": "배의 좌석은 배의 좌석 옆에 있어야 합니다!"
+    }
   },
   "船舱在40秒后打开": {
     "Translation": "The cabin will open in 40 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船舱在40秒后打开",
+      "TW": "船艙在40秒後開啟",
+      "US": "The cabin will open in 40 seconds.",
+      "JP": "40秒後に船が開きます。",
+      "KR": "탑승실은 40초 후에 열립니다."
+    }
   },
   "潜入舰长室计划开始ヾ(≧O≦)〃": {
     "Translation": "The plan to infiltrate the captain's room beginsヾ(≧O≦)〃",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Operation Infiltrate the Captain's Cabin is underway!",
+      "JP": "艦長室に潜入する作戦、開始！",
+      "KR": "함장실 잠입 작전 개시!"
+    }
   },
   "康来没办法从正门进入舰长室了！": {
     "Translation": "I can't enter the captain's room through the front door!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "康来没办法从正门进入舰长室了！",
+      "TW": "康來沒辦法從正門進入艦長室了！",
+      "US": "I can't enter the captain's room through the front door!",
+      "JP": "キャプテン・ルームから入ることはできない!",
+      "KR": "칸은 오른쪽 문에서 캡틴 룸에 들어갈 수 없습니다!"
+    }
   },
   "会不会有秘密通道捏（´v｀）": {
     "Translation": "Could there be a secret passage? (´v｀)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "会不会有秘密通道捏（´v｀）",
+      "TW": "會不會有秘密通道捏（´v｀）",
+      "US": "Could there be a secret passage? (´v｀)",
+      "JP": "秘密通路が浮かび上がる(「v」)",
+      "KR": "비밀 통로가 거짓말을 할 수 있을까(‘v’)"
+    }
   },
   "咱就说的吧 果然脚下有秘密通道╰(°▽°)╯": {
     "Translation": "I told you! There really is a secret passage underfoot ╰(°▽°)╯",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "咱就说的吧 果然脚下有秘密通道╰(°▽°)╯",
+      "TW": "咱就說的吧 果然腳下有秘密通道╰(°▽°)╯",
+      "US": "I told you! There really is a secret passage underfoot ╰(°▽°)╯",
+      "JP": "確かに足の下に秘密通路がある(°▽°) ⁇",
+      "KR": ""
+    }
   },
   "(30秒后门开)": {
     "Translation": "(The door will open in 30 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(30秒后门开)",
+      "TW": "(30秒後門開)",
+      "US": "(The door will open in 30 seconds)",
+      "JP": "(30秒後、ドアを開く)",
+      "KR": "30초 후에 문이 열립니다."
+    }
   },
   "(10秒后僵尸传送)": {
     "Translation": "(Zombies will teleport in 10 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "(10秒后僵尸传送)",
+      "TW": "(10秒後殭屍傳送)",
+      "US": "(Zombies will teleport in 10 seconds)",
+      "JP": "(10秒後、ゾンビが送信される)",
+      "KR": "(10 초 후에 좀비 전송)"
+    }
   },
   "朝着最后一个房间前进吧！": {
     "Translation": "Let's head to the last room!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "朝着最后一个房间前进吧！",
+      "TW": "朝著最後一個房間前進吧！",
+      "US": "Let's head to the last room!",
+      "JP": "最後の部屋に向かって進んでください。",
+      "KR": "마지막 방으로 향해 가자!"
+    }
   },
   "守住这扇铁门咱们就成功辣(/≧▽≦)/": {
     "Translation": "If we hold this iron door, we will succeed (/≧▽≦)/",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住这扇铁门咱们就成功辣(/≧▽≦)/",
+      "TW": "守住這扇鐵門咱們就成功辣(/≧▽≦)/",
+      "US": "If we hold this iron door, we will succeed (/≧▽≦)/",
+      "JP": "",
+      "KR": ""
+    }
   },
   "（最后30秒！！）": {
     "Translation": "(Final 30 seconds!!)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "（最后30秒！！）",
+      "TW": "（最後30秒！！）",
+      "US": "(Final 30 seconds!!)",
+      "JP": "(最後の30秒!!)",
+      "KR": "(마지막 30초 동안의 시간을 보냈습니다!)"
+    }
   },
   "成功辣！！!φ(≧ω≦)♪": {
     "Translation": "We succeeded!!! φ(≧ω≦)♪",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "成功辣！！!φ(≧ω≦)♪",
+      "TW": "成功辣！！!φ(≧ω≦)♪",
+      "US": "We succeeded!!! φ(≧ω≦)♪",
+      "JP": "うまくいく!! ☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆☆",
+      "KR": ""
+    }
   },
   "此刻开始我们要征服星辰大海！！": {
     "Translation": "From this moment on, we will conquer the stars and the sea!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此刻开始我们要征服星辰大海！！",
+      "TW": "此刻開始我們要征服星辰大海！！",
+      "US": "From this moment on, we will conquer the stars and the sea!!",
+      "JP": "星の海を征服しよう!!",
+      "KR": "지금부터 우리는 별의 바다를 정복하기 시작합니다!"
+    }
   },
   "剧终 感谢游玩！~o( =∩ω∩= )m": {
     "Translation": "The end. Thank you for playing! ~o( =∩ω∩= )m",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剧终 感谢游玩！~o( =∩ω∩= )m",
+      "TW": "劇終 感謝遊玩！~o( =∩ω∩= )m",
+      "US": "The end. Thank you for playing! ~o( =∩ω∩= )m",
+      "JP": "",
+      "KR": ""
+    }
   },
   "嘤嘤嘤有坏比o(≧口≦)o": {
     "Translation": "Waaah, you meanie! o(≧口≦)o",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "嘤嘤嘤有坏比o(≧口≦)o",
+      "TW": "嚶嚶嚶有壞比o(≧口≦)o",
+      "US": "There is a bad thing than O.O.",
+      "JP": "⁇  悪 比o ( ↓ ↓ ↓ ↓ ↓ )",
+      "KR": ""
+    }
   },
   "I made this road. I planted this tree (‾◡◝)": {
     "Translation": "I made this road. I planted this tree (‾◡◝)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我做这条路,我种了这棵树。",
+      "TW": "我做這條路,我種了這棵樹。",
+      "US": "I made this road. I planted this tree (‾◡◝)",
+      "JP": "わたしはこの道を造り、この木を植えました。",
+      "KR": "나는 이 길을 만들었다.나는 이 나무를 심었다."
+    }
   },
   "If you want to pass this way, leave money for me!": {
     "Translation": "If you want to pass this way, leave money for me!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "如果你想走这条路,给我钱吧!",
+      "TW": "如果你想走這條路,給我錢吧!",
+      "US": "If you want to pass this way, leave money for me!",
+      "JP": "もしあなたがこの方法を通り過ぎたいなら、お金を私に残してください!",
+      "KR": "이 방법을 통과하고 싶다면, 나를 위해 돈을 남겨 두십시오!"
+    }
   },
   " Hold the dock. If you're a man, hold it for 40 seconds. ~o( =∩ω∩= ) ": {
     "Translation": " Hold the dock. If you're a man, hold it for 40 seconds. ~o( =∩ω∩= ) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Hold the dock. If you're a man, hold it for 40 seconds. ~o( =∩ω∩= )",
+      "JP": "ドックを握って、もしあなたが男なら、それを40秒間持ってください。",
+      "KR": ""
+    }
   },
   " Zombies teleport in 10 seconds. Run! (▽) ": {
     "Translation": " Zombies teleport in 10 seconds. Run! (▽) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies teleport in 10 seconds. Run! (▽)",
+      "JP": "ゾンビのテレポート 10秒で走る!(▽)",
+      "KR": "10초 만에 좀비를 텔레포트하십시오! (▽)"
+    }
   },
   "Woah~(＞ ＜)☆ It's Miku's hot spouse!": {
     "Translation": "Woah~(＞ ＜)☆ It's Miku's hot spouse!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "TW": "是啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "US": "Woah~(＞ ＜)☆ It's Miku's hot spouse!",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Come in and have a seat! I'm Miku's sister, Meow ฅ": {
     "Translation": "Come in and have a seat! I'm Miku's sister, Meow ฅ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Come in and have a seat! I'm Miku's sister, 梅奥",
+      "TW": "Come in and have a seat! I'm Miku's sister, 梅奧",
+      "US": "Come in and have a seat! I'm Miku's sister, Meow",
+      "JP": "I'm Miku's sister, メオウの妹です。",
+      "KR": "와서 좌석을 가지고! I'm Miku's sister, Meow"
+    }
   },
   " Survive in the house for 60 seconds until the back garden door opens ": {
     "Translation": " Survive in the house for 60 seconds until the back garden door opens ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在房子里存活60秒,直到后院门打开。",
+      "TW": "在房子裡存活60秒,直到後院門開啟。",
+      "US": "Survive in the house for 60 seconds until the back garden door opens",
+      "JP": "後ろの庭のドアが開くまで60秒間家に滞在します。",
+      "KR": "뒷문이 열리기 전까지 60초 동안 집에서 살아남으십시오."
+    }
   },
   "Waaah, you meanie! o(≧口≦)o": {
     "Translation": "Waaah, you meanie! o(≧口≦)o",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Waaah, you meanie! o(≧口≦)o",
+      "TW": "Waaah, you meanie! o(≧口≦)o",
+      "US": "Waah, you meanie! o",
+      "JP": "ワイア、あなた meanie! o( ↓ ↓ ↓ )",
+      "KR": ""
+    }
   },
   "_(:з」∠)_ Stop hitting me": {
     "Translation": "_(:з」∠)_ Stop hitting me",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 停止攻击我",
+      "TW": "此分類上一篇: 停止攻擊我",
+      "US": "-Stop hiting me",
+      "JP": "タイトル(英名):Stop hiting me",
+      "KR": ""
+    }
   },
   "Can't you believe that, we're back meow~": {
     "Translation": "Can't you believe that, we're back meow~",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你不能相信,我们回来了,梅奥",
+      "TW": "你不能相信,我們回來了,梅奧",
+      "US": "Can't you believe that, we're back meow~",
+      "JP": "信じられないよ、俺は戻ってくるよ♪",
+      "KR": "믿을 수가 없어, 우리는 다시 돌아온다~"
+    }
   },
   "If you stay here, you'll be punished! ο(=•ω＜=)ρ⌒☆": {
     "Translation": "If you stay here, you'll be punished! ο(=•ω＜=)ρ⌒☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "If you stay here, you'll be punished! ο(=•ω＜=)ρ⌒☆",
+      "JP": "",
+      "KR": ""
+    }
   },
   "The portal has been closed meow! Σ(っ °Д °": {
     "Translation": "The portal has been closed meow! Σ(っ °Д °",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The portal has been closed meow!",
+      "JP": "The portal has been closed meow! Σ(っ °Д °",
+      "KR": "The portal has been closed meow! (오 °D °)"
+    }
   },
   "Come early next time! (o≖◡≖)": {
     "Translation": "Come early next time! (o≖◡≖)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下次早点来吧!(或 ⁇ )",
+      "TW": "下次早點來吧!(或 ⁇ )",
+      "US": "Come early next time! (o≖◡≖)",
+      "JP": "次回は早めに来てください!(笑)",
+      "KR": "다음번에 일찍 오세요! (오 ⁇ )"
+    }
   },
   " Zombies teleport to the bathroom in 10 seconds ": {
     "Translation": " Zombies teleport to the bathroom in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies teleport to the bathroom in 10 seconds",
+      "JP": "ゾンビが10秒でトイレにテレポート",
+      "KR": "10초 만에 화장실에 텔레포트하는 좀비"
+    }
   },
   "Remember that the diamond block on the fishing platform is the treehouse's switch, meow Ծ‸Ծ": {
     "Translation": "Remember that the diamond block on the fishing platform is the treehouse's switch, meow Ծ‸Ծ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "请记住,在渔场上的钻石块是树屋的交换机。",
+      "TW": "請記住,在漁場上的鑽石塊是樹屋的交換機。",
+      "US": "Remember that the diamond block on the fishing platform is the treehouse's switch, meow Ծ‸Ծ",
+      "JP": "釣りプラットフォームのダイヤモンドブロックが木屋のスイッチであることを覚えておいてください。",
+      "KR": "낚시 플랫폼의 다이아몬드 블록이 나무집의 스위치임을 기억하십시오."
+    }
   },
   "The enemies are across the sea...": {
     "Translation": "The enemies are across the sea...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "敌人在海边......",
+      "TW": "敵人在海邊......",
+      "US": "The enemies are across the sea...",
+      "JP": "敵は海を越えて...",
+      "KR": "적들은 바다를 넘어서고 있다."
+    }
   },
   "Ahhhh! _(:з」∠)_ Something weird crawled out of the toilet!": {
     "Translation": "Ahhhh! _(:з」∠)_ Something weird crawled out of the toilet!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: Something Strange Crawled Out Of The Toilet!",
+      "TW": "此分類上一篇: Something Strange Crawled Out Of The Toilet!",
+      "US": "Something weird crawled out of the toilet!",
+      "JP": "トイレの外で何か奇妙なクロック!",
+      "KR": "화장실 밖으로 나온 뭔가 이상한 것!"
+    }
   },
   " The treehouse will open in 60 seconds ": {
     "Translation": " The treehouse will open in 60 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木屋将在60秒内开放",
+      "TW": "木屋將在60秒內開放",
+      "US": "The treehouse will open in 60 seconds",
+      "JP": "木屋は60秒で開きます。",
+      "KR": "나무집은 60초 안에 열립니다."
+    }
   },
   " Zombies teleport in 20 seconds. Run! ": {
     "Translation": " Zombies teleport in 20 seconds. Run! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies teleport in 20 seconds. Run!",
+      "JP": "20秒でゾンビをテレポートする!走る!",
+      "KR": "20초에 좀비 텔레포트를  ⁇ 다!"
+    }
   },
   " The treehouse will open in 10 seconds ": {
     "Translation": " The treehouse will open in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "木屋将在10秒内开放",
+      "TW": "木屋將在10秒內開放",
+      "US": "The treehouse will open in 10 seconds",
+      "JP": "木屋は10秒で開きます。",
+      "KR": "나무집은 10초 안에 열립니다."
+    }
   },
   " Zombies are blocked for 5 seconds, run! (o゜▽゜)o☆ ": {
     "Translation": " Zombies are blocked for 5 seconds, run! (o゜▽゜)o☆ ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Zombies are blocked for 5 seconds, run!",
+      "JP": "Zombies are blocked for 5 seconds, run! (o゜▽゜)o☆",
+      "KR": ""
+    }
   },
   "Oh, I forgot this was a dead end! Σ( °Д °,)": {
     "Translation": "Oh, I forgot this was a dead end! Σ( °Д °,)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我忘记了这是一场死亡的结局!",
+      "TW": "我忘記了這是一場死亡的結局!",
+      "US": "Oh, I forgot this was a dead end!",
+      "JP": "忘れてしまいました!これは死んだ終わりでした!",
+      "KR": "잊어버린 이건 죽은 끝이었어요!"
+    }
   },
   "˃̶͈ ˂̶͈  Take the secret passage meant for night raids.": {
     "Translation": "˃̶͈ ˂̶͈  Take the secret passage meant for night raids.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "˃̶͈ ˂̶͈  Take the secret passage meant for night raids.",
+      "JP": "⁇   ⁇   ⁇   ⁇  夜間攻撃のための秘密通行を取る。",
+      "KR": "⁇  ⁇   ⁇   ⁇  밤의 공격을 위해 고안된 비밀 통로를 취하십시오."
+    }
   },
   " The door opens in 30 seconds ": {
     "Translation": " The door opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
+      "US": "Door opens in 30 seconds!",
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
+    }
   },
   " The door opens in 10 seconds ": {
     "Translation": " The door opens in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 10 秒后打开！",
+      "TW": "門將在 10 秒後開啟！",
+      "US": "Door opens in 10 seconds!",
+      "JP": "10秒後に扉が開く！",
+      "KR": "10초 후 문이 열립니다!"
+    }
   },
   "Head down from here!": {
     "Translation": "Head down from here!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从这里下头!",
+      "TW": "從這裡下頭!",
+      "US": "Head down from here!",
+      "JP": "こっちから下り!",
+      "KR": "여기서 내려오세요!"
+    }
   },
   "(Zombies teleporting in 5 seconds)": {
     "Translation": "(Zombies teleporting in 5 seconds)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "(Zombies teleporting in 5 seconds)",
+      "JP": "(ゾンビは5秒でテレポートする)",
+      "KR": "(5초 안에 텔레포트하는 좀비)"
+    }
   },
   " Keep defending for an extra 40 seconds (/ω＼) ": {
     "Translation": " Keep defending for an extra 40 seconds (/ω＼) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持防守40秒(/ω\\)",
+      "TW": "保持防守40秒(/ω\\)",
+      "US": "Keep defending for an extra 40 seconds (/ω＼)",
+      "JP": "さらに40秒間防御を続ける(/ω\\)",
+      "KR": "40 초 동안 방어를 계속하십시오 (/ω\\)"
+    }
   },
   "40 seconds": {
     "Translation": "40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒",
+      "TW": "40秒",
+      "US": "40s",
+      "JP": "40秒",
+      "KR": "40초"
+    }
   },
   "The door is open!": {
     "Translation": "The door is open!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门是开放的!",
+      "TW": "門是開放的!",
+      "US": "The door is open!",
+      "JP": "ドアが開いています!",
+      "KR": "문이 열려있다!"
+    }
   },
   "The diamond in the bottle is the key ο(=•ω＜=)ρ⌒☆": {
     "Translation": "The diamond in the bottle is the key ο(=•ω＜=)ρ⌒☆",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The diamond in the bottle is the key ο(=•ω＜=)ρ⌒☆",
+      "JP": "",
+      "KR": ""
+    }
   },
   " The docks open in 30 seconds! ": {
     "Translation": " The docks open in 30 seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毛巾在30秒内打开!",
+      "TW": "毛巾在30秒內開啟!",
+      "US": "The docks open in 30 seconds!",
+      "JP": "30秒でオープン!",
+      "KR": "30초 안에 개방할 수 있는 듀크!"
+    }
   },
   "Let's head into the tavern.": {
     "Translation": "Let's head into the tavern.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们走进塔伯。",
+      "TW": "讓我們走進塔伯。",
+      "US": "Let's head into the tavern.",
+      "JP": "タベルに頭を向けよう。",
+      "KR": "우리는 타버에 들어가자."
+    }
   },
   "Ah! ⊙▾⊙ The tavern is overrun by pirates. We'd better take a detour": {
     "Translation": "Ah! ⊙▾⊙ The tavern is overrun by pirates. We'd better take a detour",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Ah! ⊙▾⊙ The tavern is overrun by pirates. We'd better take a detour",
+      "JP": "タバーは海賊に襲われており、我々はデトゥールを取るべきだ。",
+      "KR": ""
+    }
   },
   "This place's layout is very complicated ( ╯▽╰)": {
     "Translation": "This place's layout is very complicated ( ╯▽╰)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方的布局非常复杂(  ⁇ ▽ ⁇ )",
+      "TW": "這個地方的佈局非常複雜(  ⁇ ▽ ⁇ )",
+      "US": "This place's layout is very complicated ( ╯▽╰)",
+      "JP": "この場所の配置は非常に複雑です(  ⁇ ▽ ⁇ )",
+      "KR": "이 장소의 배열은 매우 복잡합니다 (  ⁇ ▽ ⁇ )"
+    }
   },
   "Let's figure out where to go!": {
     "Translation": "Let's figure out where to go!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们来看看去哪里吧!",
+      "TW": "讓我們來看看去哪裡吧!",
+      "US": "Let's figure out where to go!",
+      "JP": "どこへ行くかを調べよう!",
+      "KR": "어디로 가야 할지 알아보자!"
+    }
   },
   " Hold for 30 seconds ": {
     "Translation": " Hold for 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "Hold for 30 seconds",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   "The cabin's 2nd floor has stairs leading to the outpost!": {
     "Translation": "The cabin's 2nd floor has stairs leading to the outpost!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客厅的2楼有楼梯,导致上楼!",
+      "TW": "客廳的2樓有樓梯,導致上樓!",
+      "US": "The cabin's 2nd floor has stairs leading to the outpost!",
+      "JP": "キャビンの2階には階段が上昇に向かいます!",
+      "KR": "객실의 2 층에는 상단으로 이끄는 계단이 있습니다!"
+    }
   },
   "The switch for the cabin's 2nd floor is near the swing set.": {
     "Translation": "The switch for the cabin's 2nd floor is near the swing set.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The switch for the cabin's 2nd floor is near the swing set.",
+      "JP": "キャビンの2階のスイッチはスイッチセットの近くにあります。",
+      "KR": "객실의 2 층을위한 스위치는 스위치 세트 근처에 있습니다."
+    }
   },
   "The side road is temporarily closed ~( ╯▽╰)": {
     "Translation": "The side road is temporarily closed ~( ╯▽╰)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线暂时关闭( ⁇ ▽ ⁇ )",
+      "TW": "路線暫時關閉( ⁇ ▽ ⁇ )",
+      "US": "The side road is temporarily closed ~( ╯▽╰)",
+      "JP": "道路は一時的に閉鎖されている( ⁇ ▽ ⁇ )",
+      "KR": "도로가 일시적으로 폐쇄되었습니다 ~(  ⁇ ▽ ⁇ )"
+    }
   },
   " The 2nd floor door opens in 30 seconds, meow! ": {
     "Translation": " The 2nd floor door opens in 30 seconds, meow! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "The 2nd floor door opens in 30 seconds, meow!",
+      "JP": "2階のドアは30秒で開きます!",
+      "KR": "2층 문은 30초 만에 열립니다!"
+    }
   },
   " The side road opens in 15 seconds ": {
     "Translation": " The side road opens in 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线在15秒内开通",
+      "TW": "路線在15秒內開通",
+      "US": "The side road opens in 15 seconds",
+      "JP": "サイドロードは15秒で開きます。",
+      "KR": "15초 만에 길이 열립니다."
+    }
   },
   "Try entering the outpost, then circle back through the tavern!": {
     "Translation": "Try entering the outpost, then circle back through the tavern!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "试着进入外部,然后回循环通过塔伯!",
+      "TW": "試著進入外部,然後回迴圈透過塔伯!",
+      "US": "Try entering the outpost, then circle back through the tavern!",
+      "JP": "出場に入ってみて、タバーを通して回りましょう!",
+      "KR": "밖으로 들어가서 타버를 통해 다시 회전하십시오!"
+    }
   },
   "Ooohhhh, it burns so much! φ(゜▽゜)♪": {
     "Translation": "Ooohhhh, it burns so much! φ(゜▽゜)♪",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "TW": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "US": "Oh ohhhh, it burns so much! φ",
+      "JP": "Ooohhhh, it burns so much! φ(゜▽゜)♪",
+      "KR": "오오히히, 그것은 너무 많이 불타! φ( ☆☆☆)"
+    }
   },
   "I've been breaking locks for 17 years, so breaking into this chimney is easy!": {
     "Translation": "I've been breaking locks for 17 years, so breaking into this chimney is easy!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "I've been breaking locks for 17 years, so breaking into this chimney is easy!",
+      "JP": "私は17年間ロックを破っているので、このキムニーに壊れるのは簡単です!",
+      "KR": "나는 17 년 동안 잠금을 깨고있다, 그래서이 낙타에 깨는 것은 쉽습니다!"
+    }
   },
   " Give Miku 30 seconds to pry open the chimney ": {
     "Translation": " Give Miku 30 seconds to pry open the chimney ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "给Miku30秒,以便Pry打开小麦。",
+      "TW": "給Miku30秒,以便Pry開啟小麥。",
+      "US": "Give Miku 30 seconds to pry open the chimney",
+      "JP": "ミクに30秒を与え、キムニーを開ける。",
+      "KR": "Miku를 30초씩 주어 피미니를 열어 주세요."
+    }
   },
   "It's wasn't even difficult! (≧∀≦)": {
     "Translation": "It's wasn't even difficult! (≧∀≦)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没什么难事!( ⁇ )",
+      "TW": "沒什麼難事!( ⁇ )",
+      "US": "It's wasn't even difficult! (≧∀≦)",
+      "JP": "難しくない! 難しくない! 難しくない!",
+      "KR": "어렵지 않은 건 아니에요!!"
+    }
   },
   "Let's head down!": {
     "Translation": "Let's head down!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们下头吧!",
+      "TW": "讓我們下頭吧!",
+      "US": "Let's head down!",
+      "JP": "頭を下ろしましょう!",
+      "KR": "우리는 내려가자!"
+    }
   },
   "Ring the bell on top of the outpost": {
     "Translation": "Ring the bell on top of the outpost",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打电话在上方的顶部",
+      "TW": "打電話在上方的頂部",
+      "US": "Ring the bell on top of the outpost",
+      "JP": "鐘を鳴らすのは、上部の上部。",
+      "KR": "벨소리 위에 벨소리 벨소리"
+    }
   },
   "Hitting it might distract the pirates!": {
     "Translation": "Hitting it might distract the pirates!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "打破它可能会让海盗感到困惑!",
+      "TW": "打破它可能會讓海盜感到困惑!",
+      "US": "Hitting it might distract the pirates!",
+      "JP": "海賊に迷惑をかけるかもしれない!",
+      "KR": "그것을 흔들면 해적들을 혼란스럽게 할 수 있습니다!"
+    }
   },
   " Zombies will teleport in 10 seconds ": {
     "Translation": " Zombies will teleport in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "All the pirates were drawn to the shore!": {
     "Translation": "All the pirates were drawn to the shore!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "所有海盗都被拖到海岸!",
+      "TW": "所有海盜都被拖到海岸!",
+      "US": "All the pirates were drawn to the shore!",
+      "JP": "海賊は海岸に連れて行かれた!",
+      "KR": "모든 해적들이 해안으로 끌려갔다!"
+    }
   },
   "Let's leave the outpost and get outside!": {
     "Translation": "Let's leave the outpost and get outside!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们离开外面,走出去吧!",
+      "TW": "讓我們離開外面,走出去吧!",
+      "US": "Let's leave the outpost and get outside!",
+      "JP": "出場をやめて外に出よう!",
+      "KR": "밖으로 나가서 밖으로 나가자!"
+    }
   },
   "Pull the lever in the guard's room to open the door (/≧▽≦)/": {
     "Translation": "Pull the lever in the guard's room to open the door (/≧▽≦)/",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把火柴放在守卫室里,打开门(/ ∀ ∀ ∀)",
+      "TW": "把火柴放在守衛室裡,開啟門(/ ∀ ∀ ∀)",
+      "US": "Pull the lever in the guard's room to open the door (/≧▽≦)/",
+      "JP": "警備員の部屋に、ドアを開けるために、 ⁇ を押す(/ ∀ ∀ ∀)",
+      "KR": ""
+    }
   },
   " The door opens in 25 seconds ": {
     "Translation": " The door opens in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "Head into the tavern and grab a drink ( /ω＼)": {
     "Translation": "Head into the tavern and grab a drink ( /ω＼)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "把头进了酒吧,喝一杯( /ω\\)",
+      "TW": "把頭進了酒吧,喝一杯( /ω\\)",
+      "US": "Head into the tavern and grab a drink ( /ω＼)",
+      "JP": "タバーに入り、飲み物を飲み込む(/ω\\)",
+      "KR": "머리를 타버에 들어가서 음료를 잡으십시오 ( /ω\\)"
+    }
   },
   "Boss, give me two bottles of wine and a plate of fennel beans.": {
     "Translation": "Boss, give me two bottles of wine and a plate of fennel beans.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Boss, give me two bottles of wine and a plate of fennel beans.",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Let's head upstairs!": {
     "Translation": "Let's head upstairs!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们向上走吧!",
+      "TW": "讓我們向上走吧!",
+      "US": "Let's head upstairs!",
+      "JP": "頭を上に上げよう!",
+      "KR": "꼭 위로 올라가보자!"
+    }
   },
   "What's the rush to get me into the house~ (/ω＼)": {
     "Translation": "What's the rush to get me into the house~ (/ω＼)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "什么是匆忙把我带进房子(/ω\\)",
+      "TW": "什麼是匆忙把我帶進房子(/ω\\)",
+      "US": "What's the rush to get me into the house~ (/ω＼)",
+      "JP": "何が急いで家に入るか(/ω\\)",
+      "KR": "집에 들어가기 위해 서두르는 것은 무엇입니까~ (/ω\\)"
+    }
   },
   "10 minutes later...": {
     "Translation": "10 minutes later...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10分钟后......",
+      "TW": "10分鐘後......",
+      "US": "10 minutes later...",
+      "JP": "10分後・・・",
+      "KR": "10분 후..."
+    }
   },
   "⊙▽⊙ The pirates are back, run!": {
     "Translation": "⊙▽⊙ The pirates are back, run!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "⊙▽⊙ The pirates are back, run!",
+      "JP": "海賊は戻って来て、走りましょう!",
+      "KR": "해적들이 다시 돌아와서 달려가고 있다!"
+    }
   },
   "The bottom floor is surrounded!": {
     "Translation": "The bottom floor is surrounded!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "底层被包围了!",
+      "TW": "底層被包圍了!",
+      "US": "The bottom floor is surrounded!",
+      "JP": "地下室が囲まれています!",
+      "KR": "바닥은 둘러싸여있다!"
+    }
   },
   "Looks like the only way to go is out the window, meow!": {
     "Translation": "Looks like the only way to go is out the window, meow!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看起来唯一的路是走出窗外,梅奥!",
+      "TW": "看起來唯一的路是走出窗外,梅奧!",
+      "US": "Looks like the only way to go is out the window, meow!",
+      "JP": "見た目は、窓から出る唯一の方法、メオ!",
+      "KR": "밖으로 나갈 수 있는 유일한 방법은 창문 밖으로 나가는 것처럼 보인다."
+    }
   },
   " The glass will break in 25 seconds ": {
     "Translation": " The glass will break in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玻璃杯在25秒内破裂",
+      "TW": "玻璃杯在25秒內破裂",
+      "US": "The glass will break in 25 seconds",
+      "JP": "ガラスは25秒で壊れる。",
+      "KR": "컵이 25초 안에 깨질 것이다."
+    }
   },
   "The pirates are inside of the tavern.": {
     "Translation": "The pirates are inside of the tavern.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "海盗在塔文里。",
+      "TW": "海盜在塔文裡。",
+      "US": "The pirates are inside of the tavern.",
+      "JP": "海賊はタバーの内側にいる。",
+      "KR": "해적들은 타버니 안에 있다."
+    }
   },
   "Let's take advantage of this situation and take them out ♪(´∇`)": {
     "Translation": "Let's take advantage of this situation and take them out ♪(´∇`)",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Let's take advantage of this situation and take them out ♪(´∇`)",
+      "JP": "",
+      "KR": ""
+    }
   },
   "Based on my many years of boating experience...": {
     "Translation": "Based on my many years of boating experience...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "基于我多年的航行经验,",
+      "TW": "基於我多年的航行經驗,",
+      "US": "Based on my many years of boating experience...",
+      "JP": "私の長年の船乗り経験に基づいて、",
+      "KR": "나의 수년간의 배 운전 경험을 바탕으로 ..."
+    }
   },
   "The cabin switch must be near the boat's wheel! ^O^": {
     "Translation": "The cabin switch must be near the boat's wheel! ^O^",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客舱交换机必须靠近船的轮子! ^O^",
+      "TW": "客艙交換機必須靠近船的輪子! ^O^",
+      "US": "The cabin switch must be near the boat's wheel! ^O^",
+      "JP": "キャビンスイッチは、ボートの車輪の近くに置く必要があります! ^O^",
+      "KR": "객실 스위치는 배의 바퀴 근처에 있어야합니다! ^O^"
+    }
   },
   " The cabin opens in 40 seconds ": {
     "Translation": " The cabin opens in 40 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "客厅在40秒内开放",
+      "TW": "客廳在40秒內開放",
+      "US": "The cabin opens in 40 seconds",
+      "JP": "キャビンは40秒で開きます。",
+      "KR": "객실은 40초 만에 열립니다."
+    }
   },
   "Time to infiltrate the captain's quarters ヾ(≧O≦)〃": {
     "Translation": "Time to infiltrate the captain's quarters ヾ(≧O≦)〃",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Time to infiltrate the captain's quarters",
+      "JP": "Time to infiltrate the captain's quarters ヾ(≧O≦)〃",
+      "KR": "시간은 캡틴의 쿼터스를 침투 할 때입니다."
+    }
   },
   "There's no way to enter the Captain's quarters through the front door!": {
     "Translation": "There's no way to enter the Captain's quarters through the front door!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "没有办法通过前门进入船长的公寓!",
+      "TW": "沒有辦法透過前門進入船長的公寓!",
+      "US": "There's no way to enter the Captain's quarters through the front door!",
+      "JP": "キャプテンの部屋に入る方法は、前門を通してありません!",
+      "KR": "앞 문을 통해 캡틴의 쿼터에 들어갈 수있는 방법은 없습니다!"
+    }
   },
   "Is there a secret passage?": {
     "Translation": "Is there a secret passage?",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有没有一个秘密通道?",
+      "TW": "有沒有一個秘密通道?",
+      "US": "Is there a secret passage?",
+      "JP": "秘密の通路はありますか?",
+      "KR": "비밀 통로가 있습니까?"
+    }
   },
   "I told you there was a secret passage underneath ╰(°▽°)╯": {
     "Translation": "I told you there was a secret passage underneath ╰(°▽°)╯",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我告诉你,在 ⁇ (°▽°) ⁇ 下有一个秘密通道。",
+      "TW": "我告訴你,在 ⁇ (°▽°) ⁇ 下有一個秘密通道。",
+      "US": "I told you there was a secret passage underneath ╰(°▽°)╯",
+      "JP": "",
+      "KR": "나는 당신에게  ⁇ (°▽°)  ⁇  아래에 비밀 통로가 있었다고 말했습니다."
+    }
   },
   " The secret passage opens in 30 seconds ": {
     "Translation": " The secret passage opens in 30 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "秘密通道在30秒内打开",
+      "TW": "秘密通道在30秒內開啟",
+      "US": "The secret passage opens in 30 seconds",
+      "JP": "秘密通路は30秒で開きます。",
+      "KR": "비밀 통로가 30초 만에 열립니다."
+    }
   },
   "Let's make our way to the final room!": {
     "Translation": "Let's make our way to the final room!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们走到最后的房间吧!",
+      "TW": "讓我們走到最後的房間吧!",
+      "US": "Let's make our way to the final room!",
+      "JP": "最後の部屋へ向かう道を進めよう!",
+      "KR": "마지막 방으로 가는 길을 가자!"
+    }
   },
   "Just hold this gate, and we can make it (/≧▽≦)/": {
     "Translation": "Just hold this gate, and we can make it (/≧▽≦)/",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只需保持这个门,我们可以做到(/ ± ± ± ±)",
+      "TW": "只需保持這個門,我們可以做到(/ ± ± ± ±)",
+      "US": "Just hold this gate, and we can make it (/≧▽≦)/",
+      "JP": "このゲートを握り、私たちはそれをできる(/ ∀ ∀) /",
+      "KR": ""
+    }
   },
   " Just 30 seconds left! ": {
     "Translation": " Just 30 seconds left! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下30秒!",
+      "TW": "只剩下30秒!",
+      "US": "Just 30 seconds left!",
+      "JP": "残り30秒!",
+      "KR": "30초만 남았습니다!"
+    }
   },
   "Sweet victory!!! φ(≧ω≦)♪": {
     "Translation": "Sweet victory!!! φ(≧ω≦)♪",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Sweet victory!!! φ(≧ω≦)♪",
+      "JP": "甘い勝利!!! ☆☆☆☆",
+      "KR": ""
+    }
   },
   "From here on out, we are going to conquer the world!": {
     "Translation": "From here on out, we are going to conquer the world!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "从这里到外面,我们将征服世界!",
+      "TW": "從這裡到外面,我們將征服世界!",
+      "US": "From here on out, we are going to conquer the world!",
+      "JP": "ここから出て、世界を征服しよう!",
+      "KR": "여기서부터, 우리는 세계를 정복 할 것입니다!"
+    }
   },
   "This is the end, thanks for playing! ~o( =∩ω∩= )m": {
     "Translation": "This is the end, thanks for playing! ~o( =∩ω∩= )m",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这是结局,谢谢你玩了! 啊啊啊啊啊啊",
+      "TW": "這是結局,謝謝你玩了! 啊啊啊啊啊啊",
+      "US": "This is the end, thanks for playing! ~o( =∩ω∩= )m",
+      "JP": "終わりです! 遊んでくれてありがとう!",
+      "KR": ""
+    }
   }
 }

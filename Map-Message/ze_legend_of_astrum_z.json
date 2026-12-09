@@ -1,204 +1,509 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Warmup -- 60 seconds": {
     "Translation": "Warmup -- 60 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热 - 60 秒",
+      "TW": "加熱 - 60 秒",
+      "US": "Warmup -- 60 seconds",
+      "JP": "温暖化 - 60秒",
+      "KR": "뜨거운 - 60 초"
+    }
   },
   "Map made by Pasas1345": {
     "Translation": "Map made by Pasas1345",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Pasas1345",
+      "TW": "地圖作者：Pasas1345",
+      "US": "Map by Pasas1345",
+      "JP": "マップ制作：Pasas1345",
+      "KR": "맵 제작: Pasas1345"
+    }
   },
   "Inspired by the game: Princess Connect Re:Dive!": {
     "Translation": "Inspired by the game: Princess Connect Re:Dive!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "游戏名称:Princess Connect Re:Dive!",
+      "TW": "遊戲名稱:Princess Connect Re:Dive!",
+      "US": "Inspired by the game: Princess Connect Re:Dive!",
+      "JP": "プリンセス・コネクト Re:Dive!",
+      "KR": "게임에 영감을 : 공주 연결 Re:Dive!"
+    }
   },
   "Let's get familiar with the abilities of the weapons": {
     "Translation": "Let's get familiar with the abilities of the weapons",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我们熟悉武器的能力。",
+      "TW": "讓我們熟悉武器的能力。",
+      "US": "Let's get familiar with the abilities of the weapons",
+      "JP": "武器の能力を知りましょう。",
+      "KR": "무기의 능력을 알아보자."
+    }
   },
   "Warmup -- 50 seconds": {
     "Translation": "Warmup -- 50 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热 - 50 秒",
+      "TW": "加熱 - 50 秒",
+      "US": "Warmup -- 50 seconds",
+      "JP": "温暖化 - 50秒",
+      "KR": "뜨거운 - 50초"
+    }
   },
   "Kokkoro's Spear - Heals 50 HP. After that it pushes zombies away with the faeries it spawns": {
     "Translation": "Kokkoro's Spear - Heals 50 HP. After that it pushes zombies away with the faeries it spawns",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kokkoro's Spear - 治愈 50 HP. 然后它将僵尸推离,并且它将它推动",
+      "TW": "Kokkoro's Spear - 治癒 50 HP. 然後它將殭屍推離,並且它將它推動",
+      "US": "Kokkoro's Spear - Heals 50 HP. After that it pushes zombies away with the faeries it spawns",
+      "JP": "Kokkoro's Spear - Heals 50 HP. その後、ゾンビを追い出し、スパイアでスパイアする。",
+      "KR": "Kokkoro's Spear - 치유 50 HP. 그 후에 그것은 좀비를 멀리 밀어 그것은 스파이"
+    }
   },
   "Kokkoro's Spear - After casting a healing aura will appear for 8 seconds.": {
     "Translation": "Kokkoro's Spear - After casting a healing aura will appear for 8 seconds.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kokkoro's Spear - 投射后,治愈的 aura 将出现 8 秒。",
+      "TW": "Kokkoro's Spear - 投射後,治癒的 aura 將出現 8 秒。",
+      "US": "Kokkoro's Spear - After casting a healing aura will appear for 8 seconds.",
+      "JP": "Kokkoro's Spear - 癒しのオーラを投げ出した後、8秒間現れます。",
+      "KR": "Kokkoro's Spear - 치유 오라를 던지면 8 초 동안 나타납니다."
+    }
   },
   "Warmup -- 40 seconds": {
     "Translation": "Warmup -- 40 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热 - 40 秒",
+      "TW": "加熱 - 40 秒",
+      "US": "Warmup -- 40 seconds",
+      "JP": "温暖化 - 40秒",
+      "KR": "뜨거운 - 40초"
+    }
   },
   "Pecorine's Sword - Become a shield which blocks zombies from going through you.": {
     "Translation": "Pecorine's Sword - Become a shield which blocks zombies from going through you.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "佩科林的剑 - 成为一个盾牌,阻止僵尸走过你。",
+      "TW": "佩科林的劍 - 成為一個盾牌,阻止殭屍走過你。",
+      "US": "Pecorine's Sword - Become a shield which blocks zombies from going through you.",
+      "JP": "Pecorine's Sword - ゾンビがあなたを通るのをブロックする盾になる。",
+      "KR": "Pecorine의 검 - 당신을 통과하는 좀비를 차단하는 방패가되십시오."
+    }
   },
   "Pecorine's Sword - After which the sword swings 3 times freezing and pushing back the zombies.": {
     "Translation": "Pecorine's Sword - After which the sword swings 3 times freezing and pushing back the zombies.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "佩科林的剑 - 之后,剑旋转3次冻结和推回僵尸。",
+      "TW": "佩科林的劍 - 之後,劍旋轉3次凍結和推回殭屍。",
+      "US": "Pecorine's Sword - After which the sword swings 3 times freezing and pushing back the zombies.",
+      "JP": "ペコリンの剣(ペコリンの剣)は、その後、剣が3回振り回され、ゾンビを凍結させ、振り回す。",
+      "KR": "Pecorine의 검 - 그 후에 검은 3 번 냉동하고 좀비를 뒤로 밀어."
+    }
   },
   "Warmup -- 30 seconds": {
     "Translation": "Warmup -- 30 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热 - 30 秒",
+      "TW": "加熱 - 30 秒",
+      "US": "Warmup -- 30 seconds",
+      "JP": "温暖化 - 30秒",
+      "KR": "뜨거운 - 30초"
+    }
   },
   "Kyaru's Grimore - Charge magic which then shoots an orb that damages and slows zombies.": {
     "Translation": "Kyaru's Grimore - Charge magic which then shoots an orb that damages and slows zombies.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kyaru's Grimore - 充电魔法,然后射出一个破坏和缓慢僵尸的盲人。",
+      "TW": "Kyaru's Grimore - 充電魔法,然後射出一個破壞和緩慢殭屍的盲人。",
+      "US": "Kyaru's Grimore - Charge magic which then shoots an orb that damages and slows zombies.",
+      "JP": "",
+      "KR": "Kyaru's Grimore - 좀비를 손상시키고 느리게하는 궤를 쏘는 마법을 충전합니다."
+    }
   },
   "Warmup -- 20 seconds": {
     "Translation": "Warmup -- 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热 - 20 秒",
+      "TW": "加熱 - 20 秒",
+      "US": "Warmup -- 20 seconds",
+      "JP": "温暖化 - 20秒",
+      "KR": "뜨거운 - 20초"
+    }
   },
   "Hopefully you'll be able to adventure with everyone.": {
     "Translation": "Hopefully you'll be able to adventure with everyone.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "希望你能和所有人一起冒险。",
+      "TW": "希望你能和所有人一起冒險。",
+      "US": "Hopefully you'll be able to adventure with everyone.",
+      "JP": "みんなで冒険できるようになる。",
+      "KR": "모두와 함께 모험을 할 수 있기를 바랍니다."
+    }
   },
   "Warmup -- 10 seconds": {
     "Translation": "Warmup -- 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "加热 - 10 秒",
+      "TW": "加熱 - 10 秒",
+      "US": "Warmup -- 10 seconds",
+      "JP": "温暖化 - 10秒",
+      "KR": "뜨거운 - 10 초"
+    }
   },
   "Warmup -- Ending": {
     "Translation": "Warmup -- Ending",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 - 结束",
+      "TW": "溫暖 - 結束",
+      "US": "Warmup -- Ending",
+      "JP": "温暖化 - 終了",
+      "KR": "뜨거운 - 끝"
+    }
   },
   "Stage 1 - Forest & Landosol": {
     "Translation": "Stage 1 - Forest & Landosol",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Stage 1 - Forest & Landosol",
+      "JP": "ステージ1 - 森とランドソール",
+      "KR": "1단계 - Forest & Landosol"
+    }
   },
   "Kyaru's Grimore has been picked up": {
     "Translation": "Kyaru's Grimore has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kyaru Grimore 已被收集",
+      "TW": "Kyaru Grimore 已被收集",
+      "US": "Kyaru's Grimore has been picked up",
+      "JP": "Kyaruのグリモアが取り上げられました。",
+      "KR": "Kyaru's Grimore의 발음을 Kyaru's Grimore [en]"
+    }
   },
   " The trees are in the way! We'll be able to clear it in 20 seconds. ": {
     "Translation": " The trees are in the way! We'll be able to clear it in 20 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "树木在路上!我们将在20秒内清理它。",
+      "TW": "樹木在路上!我們將在20秒內清理它。",
+      "US": "The trees are in the way! We'll be able to clear it in 20 seconds.",
+      "JP": "木々は途中で!20秒で掃除できるようになる。",
+      "KR": "나무는 길에있다!우리는 20 초 안에 그것을 깨끗이 할 수있을 것입니다."
+    }
   },
   " Just 10 more seconds! ": {
     "Translation": " Just 10 more seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "只剩下10秒!",
+      "TW": "只剩下10秒!",
+      "US": "Just 10 more seconds!",
+      "JP": "さらに10秒!",
+      "KR": "10초 더 봐요!"
+    }
   },
   " 5 seconds left. Just one last log. ": {
     "Translation": " 5 seconds left. Just one last log. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "剩下5秒,只剩下最后一刻。",
+      "TW": "剩下5秒,只剩下最後一刻。",
+      "US": "5 seconds left. Just one last log.",
+      "JP": "",
+      "KR": "5초만 남았는데 마지막으로 한 번만 녹음했다."
+    }
   },
   " Its clear! ": {
     "Translation": " Its clear! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "是清楚的!",
+      "TW": "是清楚的!",
+      "US": "Its clear!",
+      "JP": "はっきり!",
+      "KR": "그것은 분명하다!"
+    }
   },
   " More trees on the way! Hold on for a bit. It will take around 20 seconds again. ": {
     "Translation": " More trees on the way! Hold on for a bit. It will take around 20 seconds again. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "更多树木在路上! 继续一点点! 将需要大约20秒。",
+      "TW": "更多樹木在路上! 繼續一點點! 將需要大約20秒。",
+      "US": "More trees on the way! Hold on for a bit. It will take around 20 seconds again.",
+      "JP": "もう少し続けて、20秒くらいかかります。",
+      "KR": "더 많은 나무가 길에있다! 조금 계속하십시오.이것은 다시 약 20 초 걸릴 것입니다."
+    }
   },
   " 5 more seconds! ": {
     "Translation": " 5 more seconds! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 5 秒！",
+      "TW": "再等 5 秒！",
+      "US": "5 more seconds!",
+      "JP": "あと5秒！",
+      "KR": "5초만 더!"
+    }
   },
   " Now... We may need our weapons. Could you find them in the forest? ": {
     "Translation": " Now... We may need our weapons. Could you find them in the forest? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现在......我们可能需要我们的武器吗?你能在森林里找到它们吗?",
+      "TW": "現在......我們可能需要我們的武器嗎?你能在森林裡找到它們嗎?",
+      "US": "Now... We may need our weapons. Could you find them in the forest?",
+      "JP": "もしかしたら、私たちは武器を必要としているのか? あなたは森の中でそれらを見つけることができますか?",
+      "KR": "이제...우리는 우리의 무기를 필요로 할 수 있습니다.그들을 숲에서 찾을 수 있습니까?"
+    }
   },
   " There should be three paths. I think all paths has a weapon of ours. Thanks in advance. ": {
     "Translation": " There should be three paths. I think all paths has a weapon of ours. Thanks in advance. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "应该有三条路,我认为每条路都有我们的武器,谢谢提前。",
+      "TW": "應該有三條路,我認為每條路都有我們的武器,謝謝提前。",
+      "US": "There should be three paths. I think all paths has a weapon of ours. Thanks in advance.",
+      "JP": "すべての道には、我々の武器があると思う。",
+      "KR": ""
+    }
   },
   " Kyaru: These rocks are in the way! I think I should have enough magic to blow these up. Hold on for 20 seconds. ": {
     "Translation": " Kyaru: These rocks are in the way! I think I should have enough magic to blow these up. Hold on for 20 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Kyaru: These rocks are in the way! I think I should have enough magic to blow these up. Hold on for 20 seconds.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Kyaru: 5 more... Charging! ": {
     "Translation": " Kyaru: 5 more... Charging! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kyaru: 5 更多... 充电!",
+      "TW": "Kyaru: 5 更多... 充電!",
+      "US": "Kyaru: 5 more... Charging!",
+      "JP": "",
+      "KR": "Kyaru : 5 더 ... 충전!"
+    }
   },
   " Kyaru: The way is clear! ": {
     "Translation": " Kyaru: The way is clear! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kyaru:路是明确的!",
+      "TW": "Kyaru:路是明確的!",
+      "US": "Kyaru: The way is clear!",
+      "JP": "タグ : 道は明確!",
+      "KR": "Kyaru : 길은 명확합니다!"
+    }
   },
   " We have found Kyaru's Grimore! ": {
     "Translation": " We have found Kyaru's Grimore! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们已经找到了Kyaru的Grimor!",
+      "TW": "我們已經找到了Kyaru的Grimor!",
+      "US": "We have found Kyaru's Grimore!",
+      "JP": "Kyaruのグリモアを見つけました!",
+      "KR": "우리는 Kyaru의 Grimore을 찾았습니다!"
+    }
   },
   " Kokkoro: I see my spear right there. Unfortunately it's blocked by a tree. I can summon spirits to carry them. ": {
     "Translation": " Kokkoro: I see my spear right there. Unfortunately it's blocked by a tree. I can summon spirits to carry them. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kokkoro:我看到我的 ⁇ 在那里,不幸的是,它被一棵树封锁,我可以把灵魂带走。",
+      "TW": "Kokkoro:我看到我的 ⁇ 在那裡,不幸的是,它被一棵樹封鎖,我可以把靈魂帶走。",
+      "US": "Kokkoro: I see my spear right there. Unfortunately it's blocked by a tree. I can summon spirits to carry them.",
+      "JP": "コココロ:私はそこで私のスパイラを見ますが、残念ながら木によって封鎖されていますが、私はそれらを運ぶために霊を集めることができます。",
+      "KR": "Kokkoro : 나는 바로 거기에서 내 스파이어를 볼 수 있습니다. 불행히도 그것은 나무에 의해 차단되어 있습니다."
+    }
   },
   " Kokkoro: This will take 15 seconds. ": {
     "Translation": " Kokkoro: This will take 15 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kokkoro:这将需要15秒。",
+      "TW": "Kokkoro:這將需要15秒。",
+      "US": "Kokkoro: This will take 15 seconds.",
+      "JP": "コココロ:これは15秒かかります。",
+      "KR": "Kokkoro : 이것은 15 초가 걸릴 것입니다."
+    }
   },
   " Kokkoro: The way is clear now. We can go on right ahead. ": {
     "Translation": " Kokkoro: The way is clear now. We can go on right ahead. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kokkoro:路已清晰,我们可以走向前进。",
+      "TW": "Kokkoro:路已清晰,我們可以走向前進。",
+      "US": "Kokkoro: The way is clear now. We can go on right ahead.",
+      "JP": "コココロ: 道は今は明確だ、私たちは正しい前進を進めることができる。",
+      "KR": "Kokkoro : 길은 지금 명확합니다.우리는 앞으로 나아갈 수 있습니다."
+    }
   },
   " We have found Kokkoro's Staff! ": {
     "Translation": " We have found Kokkoro's Staff! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们找到了Kokkoro的员工!",
+      "TW": "我們找到了Kokkoro的員工!",
+      "US": "We have found Kokkoro's Staff!",
+      "JP": "Kokkoroのスタッフを見つけました!",
+      "KR": "우리는 Kokkoro의 직원을 찾았습니다!"
+    }
   },
   "Kokkoro's Spear has been picked up": {
     "Translation": "Kokkoro's Spear has been picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kokkoro的 Spear 已被提取",
+      "TW": "Kokkoro的 Spear 已被提取",
+      "US": "Kokkoro's Spear has been picked up",
+      "JP": "Kokkoroのスパイアが取り上げられました。",
+      "KR": "Kokkoro의 스파이어가 꺼져 있습니다."
+    }
   },
   " Pecorine: Seems like the rock wall is blocking the path. I guess I can punch through it. ": {
     "Translation": " Pecorine: Seems like the rock wall is blocking the path. I guess I can punch through it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Pecorine:看起来像岩墙正在阻止路径,我猜我可以通过它。",
+      "TW": "Pecorine:看起來像巖牆正在阻止路徑,我猜我可以透過它。",
+      "US": "Pecorine: Seems like the rock wall is blocking the path. I guess I can punch through it.",
+      "JP": "Pecorine:岩の壁が道をブロックしているように見えます。",
+      "KR": "Pecorine : 바위 벽이 길을 막는 것처럼 보입니다."
+    }
   },
   " Pecorine: Give me 20 seconds to warm up and charge the punch. ": {
     "Translation": " Pecorine: Give me 20 seconds to warm up and charge the punch. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Pecorine:给我20秒,加热和加载点。",
+      "TW": "Pecorine:給我20秒,加熱和載入點。",
+      "US": "Pecorine: Give me 20 seconds to warm up and charge the punch.",
+      "JP": "Pecorine: 20秒間、暖かくなってパンチを充電します。",
+      "KR": "Pecorine : 20 초를 따뜻하게하고 펀치를 충전하십시오."
+    }
   },
   " Pecorine: Here we go! ": {
     "Translation": " Pecorine: Here we go! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "李克强:我们去吧!",
+      "TW": "李克強:我們去吧!",
+      "US": "Pecorine: Here we go!",
+      "JP": "ペコリーン:ここへ行こう!",
+      "KR": "Pecorine : 여기서 우리는 가고 있습니다!"
+    }
   },
   " We have found Pecorine's Sword! ": {
     "Translation": " We have found Pecorine's Sword! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们找到了佩科林的剑!",
+      "TW": "我們找到了佩科林的劍!",
+      "US": "We have found Pecorine's Sword!",
+      "JP": "ペコリンの剣を見つけました!",
+      "KR": "우리는 페코린의 검을 발견했습니다!"
+    }
   }
 }

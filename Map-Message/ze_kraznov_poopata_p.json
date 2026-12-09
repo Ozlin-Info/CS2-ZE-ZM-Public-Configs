@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Welcome to the mystical island of Kraznov Poopata ": {
     "Translation": " Welcome to the mystical island of Kraznov Poopata ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "欢迎来到神秘的克拉佐夫波帕塔岛",
+      "TW": "歡迎來到神秘的克拉佐夫波帕塔島",
+      "US": "Welcome to the mystical island of Kraznov Poopata",
+      "JP": "神秘的な島のKraznov Poopataへようこそ。",
+      "KR": "크라즈노프 포파타의 신비한 섬에 오신 것을 환영합니다."
+    }
   },
   " Its existence is far away from time or matter  it exists out of pure belief ": {
     "Translation": " Its existence is far away from time or matter  it exists out of pure belief ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它的存在远离时间或物质,它存在于纯粹的信念。",
+      "TW": "它的存在遠離時間或物質,它存在於純粹的信念。",
+      "US": "Its existence is far away from time or matter  it exists out of pure belief",
+      "JP": "その存在は時間や物質から遠く離れ、純粋な信念から存在する。",
+      "KR": "그것의 존재는 시간이나 물질에서 멀리 떨어져 있으며, 그것은 순수한 믿음에서 존재한다."
+    }
   },
   " The horror of absolute reason of no doubt might be released soon! Beware! ": {
     "Translation": " The horror of absolute reason of no doubt might be released soon! Beware! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "毫无疑问的绝对理由的恐怖可能很快就会被释放!注意!",
+      "TW": "毫無疑問的絕對理由的恐怖可能很快就會被釋放!注意!",
+      "US": "The horror of absolute reason of no doubt might be released soon! Beware!",
+      "JP": "絶対的な理由の恐怖は、間違いなくすぐに解放されるかもしれない! 注意!",
+      "KR": "절대적인 이유의 공포는 의심의 여지가없는 곧 풀려날 수 있습니다!"
+    }
   },
   " A wall of stubbornness will open soon and will the journey begin... ": {
     "Translation": " A wall of stubbornness will open soon and will the journey begin... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "一个坚固的墙将很快打开,旅程将开始。",
+      "TW": "一個堅固的牆將很快開啟,旅程將開始。",
+      "US": "A wall of stubbornness will open soon and will the journey begin...",
+      "JP": "緊張の壁がすぐに開き、旅が始まる。",
+      "KR": "곧 열려 있는 끈기있는 벽이 열리고 여행이 시작될 것이다."
+    }
   },
   " Descend back to purity to play the games that had once freed you ": {
     "Translation": " Descend back to purity to play the games that had once freed you ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下到纯洁,玩曾经解放过你游戏。",
+      "TW": "下到純潔,玩曾經解放過你遊戲。",
+      "US": "Descend back to purity to play the games that had once freed you",
+      "JP": "純粋さに戻って、かつてあなたを解放したゲームをプレイする。",
+      "KR": "한때 당신을 자유롭게 한 게임을 재생하기 위해 순수함으로 돌아가십시오."
+    }
   },
   " and meet again the wippity part of yourselves... ": {
     "Translation": " and meet again the wippity part of yourselves... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再见到你自己的一部分......",
+      "TW": "再見到你自己的一部分......",
+      "US": "and meet again the wippity part of yourselves...",
+      "JP": "あなた自身の素晴らしい部分を再び見る...",
+      "KR": "그리고 또다시 너희 자신의 부드러운 부분을 만나게 하라."
+    }
   },
   " TIP: I think that means you have to play some puzzle or game now... ": {
     "Translation": " TIP: I think that means you have to play some puzzle or game now... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:我认为这意味着你现在必须玩一些拼图或游戏。",
+      "TW": "提示:我認為這意味著你現在必須玩一些拼圖或遊戲。",
+      "US": "TIP: I think that means you have to play some puzzle or game now...",
+      "JP": "ヒント:私は、それはあなたが今、いくつかのパズルやゲームをプレイする必要があることを意味します。",
+      "KR": "팁: 나는 당신이 지금 몇 가지 퍼즐이나 게임을해야한다는 것을 의미한다 ..."
+    }
   },
   " There is an orange cube thing and a sorta basket thing... Might it be basketball? ": {
     "Translation": " There is an orange cube thing and a sorta basket thing... Might it be basketball? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有一个橙色泡沫和各种篮球东西......这可能是篮球吗?",
+      "TW": "有一個橙色泡沫和各種籃球東西......這可能是籃球嗎?",
+      "US": "There is an orange cube thing and a sorta basket thing... Might it be basketball?",
+      "JP": "オレンジのキューブの物とバッグの物がある...それはバスケットボールなのか?",
+      "KR": "오렌지 큐브 물건이 있고 다양한 농구 물건이 있습니다...그것은 농구일 수 있습니까?"
+    }
   },
   " MOVE! Clear the path to the one who will set you and I free ": {
     "Translation": " MOVE! Clear the path to the one who will set you and I free ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "走吧!向你和我自由的人开启道路。",
+      "TW": "走吧!向你和我自由的人開啟道路。",
+      "US": "MOVE! Clear the path to the one who will set you and I free",
+      "JP": "あなたを自由にし、あなたを自由にし、あなたを自由にし、あなたを自由にし、あなたを自由にし、あなたを自由にし。",
+      "KR": "움직이십시오!당신을 자유롭게 하는 사람에게 길을 열어 주십시오."
+    }
   },
   " Or else, face the consequences of the cubic ball! ": {
     "Translation": " Or else, face the consequences of the cubic ball! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "或者,面对库布球的后果!",
+      "TW": "或者,面對庫布球的後果!",
+      "US": "Or else, face the consequences of the cubic ball!",
+      "JP": "それとも、キューブボールの結果に直面する!",
+      "KR": "또는 그렇지 않으면, 큐브 공의 결과에 직면!"
+    }
   },
   " TIP: You should get off the ramp if you do not want to die ": {
     "Translation": " TIP: You should get off the ramp if you do not want to die ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:如果你不想死,你应该离开拉姆。",
+      "TW": "提示:如果你不想死,你應該離開拉姆。",
+      "US": "TIP: You should get off the ramp if you do not want to die",
+      "JP": "ヒント:あなたが死ぬことを望まないなら、ランプから抜け出すべきです。",
+      "KR": "팁: 당신이 죽고 싶지 않다면 램프를 벗어야합니다."
+    }
   },
   " YOU'RE GETTING POOPFARTED FOR BEING 2LOW WACKOS ": {
     "Translation": " YOU'RE GETTING POOPFARTED FOR BEING 2LOW WACKOS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "您正在努力成为2级醒来",
+      "TW": "您正在努力成為2級醒來",
+      "US": "YOU'RE GETTING POOPFARTED FOR BEING 2LOW WACKOS",
+      "JP": "あなたは2度目覚めになるために不快になる",
+      "KR": "당신은 2LOW WACKOS가 되기 위해 겸손해지고 있습니다."
+    }
   },
   " ERRBODY GETTIN' DEDED  GO H8 THE MAP MOAR! ": {
     "Translation": " ERRBODY GETTIN' DEDED  GO H8 THE MAP MOAR! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "埃尔博迪·盖丁的祖父去H8《地图》",
+      "TW": "埃爾博迪·蓋丁的祖父去H8《地圖》",
+      "US": "ERRBODY GETTIN' DEDED  GO H8 THE MAP MOAR!",
+      "JP": "エルボディ・ゲティン『DED GO H8 THE MAP MOAR!",
+      "KR": "에르보디 게틴 'DED GO H8 THE MAP MOAR!"
+    }
   },
   " And all this tiresome effort for a simple cartoony cock? Oh dear... ": {
     "Translation": " And all this tiresome effort for a simple cartoony cock? Oh dear... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这一切都为一个简单的漫画鸡而努力了吗?哦,亲爱的......",
+      "TW": "這一切都為一個簡單的漫畫雞而努力了嗎?哦,親愛的......",
+      "US": "And all this tiresome effort for a simple cartoony cock? Oh dear...",
+      "JP": "そして、単純なキャラクターコックのためのこのすべての熱心な努力? ああ、親愛なる...",
+      "KR": "그리고 간단한 만화 칵테일을위한 이 모든 흥미로운 노력?오, 사랑하는..."
+    }
   },
   " Perhaps you are in need of some morale encouragements... ": {
     "Translation": " Perhaps you are in need of some morale encouragements... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "你可能需要一些道德鼓励......",
+      "TW": "你可能需要一些道德鼓勵......",
+      "US": "Perhaps you are in need of some morale encouragements...",
+      "JP": "もしかしたら、道徳的な励ましが必要なのかもしれません。",
+      "KR": "어쩌면 당신은 도덕적 인 격려가 필요할지도 모른다 ..."
+    }
   },
   " Here, an extra pressure never does anything bad at all ": {
     "Translation": " Here, an extra pressure never does anything bad at all ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "在这里,额外的压力永远不会造成任何坏事。",
+      "TW": "在這裡,額外的壓力永遠不會造成任何壞事。",
+      "US": "Here, an extra pressure never does anything bad at all",
+      "JP": "ここでは、余分な圧力は決して何もしない。",
+      "KR": "여기서, 추가 압력은 결코 아무것도 나쁘게하지 않습니다."
+    }
   },
   " TIP: The map does not tolerate missed shots ": {
     "Translation": " TIP: The map does not tolerate missed shots ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示:地图不容忍丢失的射击",
+      "TW": "提示:地圖不容忍丟失的射擊",
+      "US": "TIP: The map does not tolerate missed shots",
+      "JP": "ヒント:地図は見逃したショットを許さない",
+      "KR": "팁: 지도는 놓친 샷을 용납하지 않습니다."
+    }
   },
   " Its existence is far away from time or matter - it exists out of pure belief ": {
     "Translation": " Its existence is far away from time or matter - it exists out of pure belief ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它的存在远离时间或物质 - 它存在于纯粹的信念",
+      "TW": "它的存在遠離時間或物質 - 它存在於純粹的信念",
+      "US": "Its existence is far away from time or matter - it exists out of pure belief",
+      "JP": "その存在は時間や物質から遠く離れ、純粋な信念から存在する。",
+      "KR": "그것의 존재는 시간이나 물질에서 멀리 떨어져있다 - 그것은 순수한 믿음에서 존재한다."
+    }
   },
   " ERRBODY GETTIN' DEDED - GO H8 THE MAP MOAR! ": {
     "Translation": " ERRBODY GETTIN' DEDED - GO H8 THE MAP MOAR! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "格蒂恩的死去 - 去H8地图!",
+      "TW": "格蒂恩的死去 - 去H8地圖!",
+      "US": "ERRBODY GETTIN' DEDED - GO H8 THE MAP MOAR!",
+      "JP": "エルボディ・ゲティンの死去 - GO H8 THE MAP MOAR!",
+      "KR": "에르보디 게틴의 죽음 - GO H8 THE MAP MOAR!"
+    }
   }
 }

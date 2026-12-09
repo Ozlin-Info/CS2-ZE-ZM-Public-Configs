@@ -1,284 +1,717 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ZE LAZERS": {
     "Translation": "ZE LAZERS",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "激光",
+      "TW": "鐳射",
+      "US": "ZE LAZERS",
+      "JP": "レーザーズ",
+      "KR": "라저스"
+    }
   },
   "MAP BY POLYNATION": {
     "Translation": "MAP BY POLYNATION",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：POLYNATION",
+      "TW": "地圖作者：POLYNATION",
+      "US": "Map by POLYNATION",
+      "JP": "マップ制作：POLYNATION",
+      "KR": "맵 제작: POLYNATION"
+    }
   },
   "OPTIMIZATION BY BLUE DRAGON": {
     "Translation": "OPTIMIZATION BY BLUE DRAGON",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "蓝龙优化",
+      "TW": "藍龍最佳化",
+      "US": "OPTIMIZATION BY BLUE DRAGON",
+      "JP": "ブルードラゴンによる最適化",
+      "KR": "블루 드래곤의 최적화"
+    }
   },
   "Now Playing: On The Floor  IceJJFish": {
     "Translation": "Now Playing: On The Floor  IceJJFish",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：On The Floor  IceJJFish",
+      "TW": "正在播放：On The Floor  IceJJFish",
+      "US": "Now playing: On The Floor  IceJJFish",
+      "JP": "再生中：On The Floor  IceJJFish",
+      "KR": "재생 중: On The Floor  IceJJFish"
+    }
   },
   "Now Playing: So You Wanna Be Hip? (Suck Your Own Dick)  SkyCorp": {
     "Translation": "Now Playing: So You Wanna Be Hip? (Suck Your Own Dick)  SkyCorp",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：So You Wanna Be Hip? (Suck Your Own Dick)  SkyCorp",
+      "TW": "正在播放：So You Wanna Be Hip? (Suck Your Own Dick)  SkyCorp",
+      "US": "Now playing: So You Wanna Be Hip? (Suck Your Own Dick)  SkyCorp",
+      "JP": "再生中：So You Wanna Be Hip? (Suck Your Own Dick)  SkyCorp",
+      "KR": "재생 중: So You Wanna Be Hip? (Suck Your Own Dick)  SkyCorp"
+    }
   },
   "Wall Breaking in 15 Seconds": {
     "Translation": "Wall Breaking in 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内破墙",
+      "TW": "15秒內破牆",
+      "US": "Wall Breaking in 15 Seconds",
+      "JP": "15秒で壁を壊す",
+      "KR": "15초 만에 벽을 깨는 것"
+    }
   },
   "Wall Breaking in 5 Seconds": {
     "Translation": "Wall Breaking in 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内破墙",
+      "TW": "5秒內破牆",
+      "US": "Wall Breaking in 5 Seconds",
+      "JP": "5秒で壁を破る",
+      "KR": "5초 만에 벽을 깨는 것"
+    }
   },
   "Now Playing: Little Girls  Oingo Boingo": {
     "Translation": "Now Playing: Little Girls  Oingo Boingo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Little Girls  Oingo Boingo",
+      "TW": "正在播放：Little Girls  Oingo Boingo",
+      "US": "Now playing: Little Girls  Oingo Boingo",
+      "JP": "再生中：Little Girls  Oingo Boingo",
+      "KR": "재생 중: Little Girls  Oingo Boingo"
+    }
   },
   "Now Playing: By The Way  Neco Arc Chili Peppers": {
     "Translation": "Now Playing: By The Way  Neco Arc Chili Peppers",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：By The Way  Neco Arc Chili Peppers",
+      "TW": "正在播放：By The Way  Neco Arc Chili Peppers",
+      "US": "Now playing: By The Way  Neco Arc Chili Peppers",
+      "JP": "再生中：By The Way  Neco Arc Chili Peppers",
+      "KR": "재생 중: By The Way  Neco Arc Chili Peppers"
+    }
   },
   "Now Playing: KFC  Glorb, Dankton, & The Notorious P.A.T.": {
     "Translation": "Now Playing: KFC  Glorb, Dankton, & The Notorious P.A.T.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：KFC  Glorb, Dankton, & The Notorious P.A.T.",
+      "TW": "正在播放：KFC  Glorb, Dankton, & The Notorious P.A.T.",
+      "US": "Now playing: KFC  Glorb, Dankton, & The Notorious P.A.T.",
+      "JP": "再生中：KFC  Glorb, Dankton, & The Notorious P.A.T.",
+      "KR": "재생 중: KFC  Glorb, Dankton, & The Notorious P.A.T."
+    }
   },
   "Now Playing: On Da Creep  Tommy Wright III": {
     "Translation": "Now Playing: On Da Creep  Tommy Wright III",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：On Da Creep  Tommy Wright III",
+      "TW": "正在播放：On Da Creep  Tommy Wright III",
+      "US": "Now playing: On Da Creep  Tommy Wright III",
+      "JP": "再生中：On Da Creep  Tommy Wright III",
+      "KR": "재생 중: On Da Creep  Tommy Wright III"
+    }
   },
   "Wall Breaks in 10 Seconds": {
     "Translation": "Wall Breaks in 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内墙破裂",
+      "TW": "10秒內牆破裂",
+      "US": "Wall Breaks in 10 Seconds",
+      "JP": "10秒で壁が壊れる。",
+      "KR": "10초 만에 벽이 붕괴"
+    }
   },
   "Doorhuggers Will Be Rewarded": {
     "Translation": "Doorhuggers Will Be Rewarded",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门徒将得到奖励",
+      "TW": "門徒將得到獎勵",
+      "US": "Doorhuggers Will Be Rewarded",
+      "JP": "ドアハンガーが報酬",
+      "KR": "도어 도어는 보상받을 것이다."
+    }
   },
   "Now Playing: Slam  Pendulum": {
     "Translation": "Now Playing: Slam  Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Slam  Pendulum",
+      "TW": "正在播放：Slam  Pendulum",
+      "US": "Now playing: Slam  Pendulum",
+      "JP": "再生中：Slam  Pendulum",
+      "KR": "재생 중: Slam  Pendulum"
+    }
   },
   "Now Playing: Superman  Goldfinger": {
     "Translation": "Now Playing: Superman  Goldfinger",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Superman  Goldfinger",
+      "TW": "正在播放：Superman  Goldfinger",
+      "US": "Now playing: Superman  Goldfinger",
+      "JP": "再生中：Superman  Goldfinger",
+      "KR": "재생 중: Superman  Goldfinger"
+    }
   },
   "Now Playing: Fried Chicken  Der Witz": {
     "Translation": "Now Playing: Fried Chicken  Der Witz",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Fried Chicken  Der Witz",
+      "TW": "正在播放：Fried Chicken  Der Witz",
+      "US": "Now playing: Fried Chicken  Der Witz",
+      "JP": "再生中：Fried Chicken  Der Witz",
+      "KR": "재생 중: Fried Chicken  Der Witz"
+    }
   },
   "Now Playing: 4 DA TRAP  645AR": {
     "Translation": "Now Playing: 4 DA TRAP  645AR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：4 DA TRAP  645AR",
+      "TW": "正在播放：4 DA TRAP  645AR",
+      "US": "Now playing: 4 DA TRAP  645AR",
+      "JP": "再生中：4 DA TRAP  645AR",
+      "KR": "재생 중: 4 DA TRAP  645AR"
+    }
   },
   "Now Playing: Emotional Titanic Flute": {
     "Translation": "Now Playing: Emotional Titanic Flute",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Emotional Titanic Flute",
+      "TW": "正在播放：Emotional Titanic Flute",
+      "US": "Now playing: Emotional Titanic Flute",
+      "JP": "再生中：Emotional Titanic Flute",
+      "KR": "재생 중: Emotional Titanic Flute"
+    }
   },
   "Now Playing: 3 Big Balls  DigBar": {
     "Translation": "Now Playing: 3 Big Balls  DigBar",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：3 Big Balls  DigBar",
+      "TW": "正在播放：3 Big Balls  DigBar",
+      "US": "Now playing: 3 Big Balls  DigBar",
+      "JP": "再生中：3 Big Balls  DigBar",
+      "KR": "재생 중: 3 Big Balls  DigBar"
+    }
   },
   "Now Playing: Halo  Pendulum": {
     "Translation": "Now Playing: Halo  Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Halo  Pendulum",
+      "TW": "正在播放：Halo  Pendulum",
+      "US": "Now playing: Halo  Pendulum",
+      "JP": "再生中：Halo  Pendulum",
+      "KR": "재생 중: Halo  Pendulum"
+    }
   },
   "Train Leaving in 15 Seconds": {
     "Translation": "Train Leaving in 15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火车在15秒内离开",
+      "TW": "火車在15秒內離開",
+      "US": "Train Leaving in 15 Seconds",
+      "JP": "15秒で列車を離れる。",
+      "KR": "15초 만에 열차를 떠나다."
+    }
   },
   "Train Leaving": {
     "Translation": "Train Leaving",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "列车离开",
+      "TW": "列車離開",
+      "US": "Train Leaving",
+      "JP": "列車出発",
+      "KR": "기차 출발"
+    }
   },
   "Now Playing: Shes So Kawaii  LeetStreet Boys": {
     "Translation": "Now Playing: Shes So Kawaii  LeetStreet Boys",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Shes So Kawaii  LeetStreet Boys",
+      "TW": "正在播放：Shes So Kawaii  LeetStreet Boys",
+      "US": "Now playing: Shes So Kawaii  LeetStreet Boys",
+      "JP": "再生中：Shes So Kawaii  LeetStreet Boys",
+      "KR": "재생 중: Shes So Kawaii  LeetStreet Boys"
+    }
   },
   "this song was personally requested by vauff": {
     "Translation": "this song was personally requested by vauff",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这首歌是由vauff亲自请求的。",
+      "TW": "這首歌是由vauff親自請求的。",
+      "US": "this song was personally requested by vauff",
+      "JP": "この曲は、個人的にワフによって要求されました。",
+      "KR": "이 노래는 개인적으로 Vauff에 의해 요청되었습니다."
+    }
   },
   "Now Playing: The Fountain  Pendulum": {
     "Translation": "Now Playing: The Fountain  Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：The Fountain  Pendulum",
+      "TW": "正在播放：The Fountain  Pendulum",
+      "US": "Now playing: The Fountain  Pendulum",
+      "JP": "再生中：The Fountain  Pendulum",
+      "KR": "재생 중: The Fountain  Pendulum"
+    }
   },
   "Now Playing: I'm a Coomer  Hallowed": {
     "Translation": "Now Playing: I'm a Coomer  Hallowed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：I'm a Coomer  Hallowed",
+      "TW": "正在播放：I'm a Coomer  Hallowed",
+      "US": "Now playing: I'm a Coomer  Hallowed",
+      "JP": "再生中：I'm a Coomer  Hallowed",
+      "KR": "재생 중: I'm a Coomer  Hallowed"
+    }
   },
   "Now Playing: I Really, Really, Really Like This Image  Hot Dad": {
     "Translation": "Now Playing: I Really, Really, Really Like This Image  Hot Dad",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：I Really, Really, Really Like This Image  Hot Dad",
+      "TW": "正在播放：I Really, Really, Really Like This Image  Hot Dad",
+      "US": "Now playing: I Really, Really, Really Like This Image  Hot Dad",
+      "JP": "再生中：I Really, Really, Really Like This Image  Hot Dad",
+      "KR": "재생 중: I Really, Really, Really Like This Image  Hot Dad"
+    }
   },
   "Now Playing: Witchcraft  Pendulum": {
     "Translation": "Now Playing: Witchcraft  Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Witchcraft  Pendulum",
+      "TW": "正在播放：Witchcraft  Pendulum",
+      "US": "Now playing: Witchcraft  Pendulum",
+      "JP": "再生中：Witchcraft  Pendulum",
+      "KR": "재생 중: Witchcraft  Pendulum"
+    }
   },
   "Now Playing: Blood Sugar  Pendulum": {
     "Translation": "Now Playing: Blood Sugar  Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Blood Sugar  Pendulum",
+      "TW": "正在播放：Blood Sugar  Pendulum",
+      "US": "Now playing: Blood Sugar  Pendulum",
+      "JP": "再生中：Blood Sugar  Pendulum",
+      "KR": "재생 중: Blood Sugar  Pendulum"
+    }
   },
   "Now Playing: Mask  Dream": {
     "Translation": "Now Playing: Mask  Dream",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Mask  Dream",
+      "TW": "正在播放：Mask  Dream",
+      "US": "Now playing: Mask  Dream",
+      "JP": "再生中：Mask  Dream",
+      "KR": "재생 중: Mask  Dream"
+    }
   },
   "Now Playing: By The Way - Neco Arc Chili Peppers": {
     "Translation": "Now Playing: By The Way - Neco Arc Chili Peppers",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：By The Way - Neco Arc Chili Peppers",
+      "TW": "正在播放：By The Way - Neco Arc Chili Peppers",
+      "US": "Now playing: By The Way - Neco Arc Chili Peppers",
+      "JP": "再生中：By The Way - Neco Arc Chili Peppers",
+      "KR": "재생 중: By The Way - Neco Arc Chili Peppers"
+    }
   },
   "Now Playing: Halo - Pendulum": {
     "Translation": "Now Playing: Halo - Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Halo - Pendulum",
+      "TW": "正在播放：Halo - Pendulum",
+      "US": "Now playing: Halo - Pendulum",
+      "JP": "再生中：Halo - Pendulum",
+      "KR": "재생 중: Halo - Pendulum"
+    }
   },
   "Now Playing: So You Wanna Be Hip? (Suck Your Own Dick) - SkyCorp": {
     "Translation": "Now Playing: So You Wanna Be Hip? (Suck Your Own Dick) - SkyCorp",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：So You Wanna Be Hip? (Suck Your Own Dick) - SkyCorp",
+      "TW": "正在播放：So You Wanna Be Hip? (Suck Your Own Dick) - SkyCorp",
+      "US": "Now playing: So You Wanna Be Hip? (Suck Your Own Dick) - SkyCorp",
+      "JP": "再生中：So You Wanna Be Hip? (Suck Your Own Dick) - SkyCorp",
+      "KR": "재생 중: So You Wanna Be Hip? (Suck Your Own Dick) - SkyCorp"
+    }
   },
   "Now Playing: I Really, Really, Really Like This Image - Hot Dad": {
     "Translation": "Now Playing: I Really, Really, Really Like This Image - Hot Dad",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：I Really, Really, Really Like This Image - Hot Dad",
+      "TW": "正在播放：I Really, Really, Really Like This Image - Hot Dad",
+      "US": "Now playing: I Really, Really, Really Like This Image - Hot Dad",
+      "JP": "再生中：I Really, Really, Really Like This Image - Hot Dad",
+      "KR": "재생 중: I Really, Really, Really Like This Image - Hot Dad"
+    }
   },
   "Now Playing: Blood Sugar - Pendulum": {
     "Translation": "Now Playing: Blood Sugar - Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Blood Sugar - Pendulum",
+      "TW": "正在播放：Blood Sugar - Pendulum",
+      "US": "Now playing: Blood Sugar - Pendulum",
+      "JP": "再生中：Blood Sugar - Pendulum",
+      "KR": "재생 중: Blood Sugar - Pendulum"
+    }
   },
   "Now Playing: KFC - Glorb, Dankton, & The Notorious P.A.T.": {
     "Translation": "Now Playing: KFC - Glorb, Dankton, & The Notorious P.A.T.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：KFC - Glorb, Dankton, & The Notorious P.A.T.",
+      "TW": "正在播放：KFC - Glorb, Dankton, & The Notorious P.A.T.",
+      "US": "Now playing: KFC - Glorb, Dankton, & The Notorious P.A.T.",
+      "JP": "再生中：KFC - Glorb, Dankton, & The Notorious P.A.T.",
+      "KR": "재생 중: KFC - Glorb, Dankton, & The Notorious P.A.T."
+    }
   },
   "Now Playing: Shes So Kawaii - LeetStreet Boys": {
     "Translation": "Now Playing: Shes So Kawaii - LeetStreet Boys",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Shes So Kawaii - LeetStreet Boys",
+      "TW": "正在播放：Shes So Kawaii - LeetStreet Boys",
+      "US": "Now playing: Shes So Kawaii - LeetStreet Boys",
+      "JP": "再生中：Shes So Kawaii - LeetStreet Boys",
+      "KR": "재생 중: Shes So Kawaii - LeetStreet Boys"
+    }
   },
   "Now Playing: Fried Chicken - Der Witz": {
     "Translation": "Now Playing: Fried Chicken - Der Witz",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Fried Chicken - Der Witz",
+      "TW": "正在播放：Fried Chicken - Der Witz",
+      "US": "Now playing: Fried Chicken - Der Witz",
+      "JP": "再生中：Fried Chicken - Der Witz",
+      "KR": "재생 중: Fried Chicken - Der Witz"
+    }
   },
   "Now Playing: Mask - Dream": {
     "Translation": "Now Playing: Mask - Dream",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Mask - Dream",
+      "TW": "正在播放：Mask - Dream",
+      "US": "Now playing: Mask - Dream",
+      "JP": "再生中：Mask - Dream",
+      "KR": "재생 중: Mask - Dream"
+    }
   },
   "Now Playing: On Da Creep - Tommy Wright III": {
     "Translation": "Now Playing: On Da Creep - Tommy Wright III",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：On Da Creep - Tommy Wright III",
+      "TW": "正在播放：On Da Creep - Tommy Wright III",
+      "US": "Now playing: On Da Creep - Tommy Wright III",
+      "JP": "再生中：On Da Creep - Tommy Wright III",
+      "KR": "재생 중: On Da Creep - Tommy Wright III"
+    }
   },
   "Now Playing: On The Floor - IceJJFish": {
     "Translation": "Now Playing: On The Floor - IceJJFish",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：On The Floor - IceJJFish",
+      "TW": "正在播放：On The Floor - IceJJFish",
+      "US": "Now playing: On The Floor - IceJJFish",
+      "JP": "再生中：On The Floor - IceJJFish",
+      "KR": "재생 중: On The Floor - IceJJFish"
+    }
   },
   "Now Playing: Superman - Goldfinger": {
     "Translation": "Now Playing: Superman - Goldfinger",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Superman - Goldfinger",
+      "TW": "正在播放：Superman - Goldfinger",
+      "US": "Now playing: Superman - Goldfinger",
+      "JP": "再生中：Superman - Goldfinger",
+      "KR": "재생 중: Superman - Goldfinger"
+    }
   },
   "Now Playing: I'm a Coomer - Hallowed": {
     "Translation": "Now Playing: I'm a Coomer - Hallowed",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：I'm a Coomer - Hallowed",
+      "TW": "正在播放：I'm a Coomer - Hallowed",
+      "US": "Now playing: I'm a Coomer - Hallowed",
+      "JP": "再生中：I'm a Coomer - Hallowed",
+      "KR": "재생 중: I'm a Coomer - Hallowed"
+    }
   },
   "Now Playing: Slam - Pendulum": {
     "Translation": "Now Playing: Slam - Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Slam - Pendulum",
+      "TW": "正在播放：Slam - Pendulum",
+      "US": "Now playing: Slam - Pendulum",
+      "JP": "再生中：Slam - Pendulum",
+      "KR": "재생 중: Slam - Pendulum"
+    }
   },
   "Now Playing: The Fountain - Pendulum": {
     "Translation": "Now Playing: The Fountain - Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：The Fountain - Pendulum",
+      "TW": "正在播放：The Fountain - Pendulum",
+      "US": "Now playing: The Fountain - Pendulum",
+      "JP": "再生中：The Fountain - Pendulum",
+      "KR": "재생 중: The Fountain - Pendulum"
+    }
   },
   "Now Playing: Witchcraft - Pendulum": {
     "Translation": "Now Playing: Witchcraft - Pendulum",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Witchcraft - Pendulum",
+      "TW": "正在播放：Witchcraft - Pendulum",
+      "US": "Now playing: Witchcraft - Pendulum",
+      "JP": "再生中：Witchcraft - Pendulum",
+      "KR": "재생 중: Witchcraft - Pendulum"
+    }
   },
   "Transporters Open in 10 Seconds": {
     "Translation": "Transporters Open in 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内开车",
+      "TW": "10秒內開車",
+      "US": "Transporters Open in 10 Seconds",
+      "JP": "10秒でオープン運送",
+      "KR": "10초 만에 열려 있는 교통사고"
+    }
   },
   "Helicopter Leaves in 40 Seconds": {
     "Translation": "Helicopter Leaves in 40 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在40秒内飞行",
+      "TW": "直升機在40秒內飛行",
+      "US": "Helicopter Leaves in 40 Seconds",
+      "JP": "ヘリコプターが40秒で出発",
+      "KR": "헬리콥터가 40초 만에 떠나다."
+    }
   },
   "Now Playing: 3 Big Balls - DigBar": {
     "Translation": "Now Playing: 3 Big Balls - DigBar",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：3 Big Balls - DigBar",
+      "TW": "正在播放：3 Big Balls - DigBar",
+      "US": "Now playing: 3 Big Balls - DigBar",
+      "JP": "再生中：3 Big Balls - DigBar",
+      "KR": "재생 중: 3 Big Balls - DigBar"
+    }
   },
   "Helicopter Leaves in 10 Seconds": {
     "Translation": "Helicopter Leaves in 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "直升机在10秒内离开",
+      "TW": "直升機在10秒內離開",
+      "US": "Helicopter Leaves in 10 Seconds",
+      "JP": "ヘリコプターが10秒で降りる。",
+      "KR": "헬리콥터가 10초 만에 떠나다."
+    }
   },
   "Doors Opening in 35 Seconds": {
     "Translation": "Doors Opening in 35 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在35秒内打开",
+      "TW": "門在35秒內開啟",
+      "US": "Doors Opening in 35 Seconds",
+      "JP": "35秒でドアを開く",
+      "KR": "문은 35초 만에 열립니다."
+    }
   },
   "Doors Opening in 5 Seconds": {
     "Translation": "Doors Opening in 5 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内打开门",
+      "TW": "5秒內開啟門",
+      "US": "Doors Opening in 5 Seconds",
+      "JP": "5秒でドアを開く",
+      "KR": "5초 만에 문을 열어보세요."
+    }
   },
   "Bridge Breaking in 10 Seconds": {
     "Translation": "Bridge Breaking in 10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒内打破桥梁",
+      "TW": "10秒內打破橋樑",
+      "US": "Bridge Breaking in 10 Seconds",
+      "JP": "10秒でブリッジ破壊",
+      "KR": "10초 만에 다리를 깨뜨린다."
+    }
   },
   "Now Playing: 4 DA TRAP - 645AR": {
     "Translation": "Now Playing: 4 DA TRAP - 645AR",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：4 DA TRAP - 645AR",
+      "TW": "正在播放：4 DA TRAP - 645AR",
+      "US": "Now playing: 4 DA TRAP - 645AR",
+      "JP": "再生中：4 DA TRAP - 645AR",
+      "KR": "재생 중: 4 DA TRAP - 645AR"
+    }
   },
   "Now Playing: Little Girls - Oingo Boingo": {
     "Translation": "Now Playing: Little Girls - Oingo Boingo",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正在播放：Little Girls - Oingo Boingo",
+      "TW": "正在播放：Little Girls - Oingo Boingo",
+      "US": "Now playing: Little Girls - Oingo Boingo",
+      "JP": "再生中：Little Girls - Oingo Boingo",
+      "KR": "재생 중: Little Girls - Oingo Boingo"
+    }
   }
 }

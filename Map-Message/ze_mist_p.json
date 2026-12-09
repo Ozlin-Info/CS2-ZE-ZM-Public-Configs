@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map by Soft Serve ": {
     "Translation": " Map by Soft Serve ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Soft Serve",
+      "TW": "地圖作者：Soft Serve",
+      "US": "Map by Soft Serve",
+      "JP": "マップ制作：Soft Serve",
+      "KR": "맵 제작: Soft Serve"
+    }
   }
 }

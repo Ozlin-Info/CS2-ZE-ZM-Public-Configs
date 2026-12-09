@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "ZE Journey": {
     "Translation": "ZE Journey",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ZE 旅行",
+      "TW": "ZE 旅行",
+      "US": "ZE Journey",
+      "JP": "ツアー",
+      "KR": "여행을 위한"
+    }
   },
   "Created by Soft Serve": {
     "Translation": "Created by Soft Serve",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 Soft Serve 创建",
+      "TW": "由 Soft Serve 建立",
+      "US": "Created by Soft Serve",
+      "JP": "ソフトサーバーによって作成",
+      "KR": "소프트 서버에 의해 만들어진"
+    }
   },
   " Door opening in 20 seconds ": {
     "Translation": " Door opening in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
+      "US": "Door opens in 20 seconds!",
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
+    }
   },
   " Door opening in 5 seconds ": {
     "Translation": " Door opening in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " Boats departing in 20 seconds ": {
     "Translation": " Boats departing in 20 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在20秒内出发",
+      "TW": "船在20秒內出發",
+      "US": "Boats departing in 20 seconds",
+      "JP": "船は20秒で出発。",
+      "KR": "20초 만에 배를 떠나다."
+    }
   },
   " Boats departing in 5 seconds ": {
     "Translation": " Boats departing in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在5秒内出发",
+      "TW": "船在5秒內出發",
+      "US": "Boats departing in 5 seconds",
+      "JP": "船は5秒で出発。",
+      "KR": "배가 5초 만에 출발한다."
+    }
   },
   " Gust Orb has been acquired ": {
     "Translation": " Gust Orb has been acquired ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Gust Orb 已被收购",
+      "TW": "Gust Orb 已被收購",
+      "US": "Gust Orb has been acquired",
+      "JP": "Gust Orb が買収されました。",
+      "KR": "Gust Orb는 구입되었습니다."
+    }
   },
   " Gate opening in 10 seconds ": {
     "Translation": " Gate opening in 10 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 10 秒后打开！",
+      "TW": "大門將在 10 秒後開啟！",
+      "US": "Gate opens in 10 seconds!",
+      "JP": "10秒後にゲートが開く！",
+      "KR": "10초 후 정문이 열립니다!"
+    }
   },
   " 5 seconds left ": {
     "Translation": " 5 seconds left ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " Lightning Orb has been acquired ": {
     "Translation": " Lightning Orb has been acquired ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Lightning Orb 已被收购",
+      "TW": "Lightning Orb 已被收購",
+      "US": "Lightning Orb has been acquired",
+      "JP": "ライトニング・オーブが買収されました。",
+      "KR": "Lightning Orb는 구입되었습니다."
+    }
   },
   " Round failed! Zombies have reached the objective! ": {
     "Translation": " Round failed! Zombies have reached the objective! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "回合失败！僵尸已抵达目标！",
+      "TW": "回合失敗！殭屍已抵達目標！",
+      "US": "Round failed! Zombies have reached the objective!",
+      "JP": "ラウンド失敗！ゾンビが目標地点に到達した！",
+      "KR": "라운드 실패! 좀비가 목표 지점에 도착했습니다!"
+    }
   }
 }

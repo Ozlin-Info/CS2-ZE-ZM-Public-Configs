@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "### WARMUP 30 SECONDES ###": {
     "Translation": "### WARMUP 30 SECONDES ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP 30 SECONDES ###",
+      "JP": "温暖化30秒",
+      "KR": ""
+    }
   },
   "### WARMUP 20 SECONDES ###": {
     "Translation": "### WARMUP 20 SECONDES ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖20秒",
+      "TW": "溫暖20秒",
+      "US": "### WARMUP 20 SECONDES ###",
+      "JP": "温暖化(20秒間)",
+      "KR": "# # # 뜨거운 20 초 # # # #"
+    }
   },
   "### WARMUP 10 SECONDES ###": {
     "Translation": "### WARMUP 10 SECONDES ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "### WARMUP 10 SECONDES ###",
+      "JP": "温暖化10秒",
+      "KR": ""
+    }
   },
   "### STAGE 1 ###": {
     "Translation": "### STAGE 1 ###",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   }
 }

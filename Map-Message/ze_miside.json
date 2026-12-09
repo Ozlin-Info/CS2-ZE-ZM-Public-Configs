@@ -1,219 +1,548 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " ze_MiSide ": {
     "Translation": " ze_MiSide ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "ze_MiSide",
+      "TW": "ze_MiSide",
+      "US": "ze_MiSide",
+      "JP": "ze_MiSide",
+      "KR": "ze_MiSide"
+    }
   },
   " Map by @Seth ": {
     "Translation": " Map by @Seth ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：@Seth",
+      "TW": "地圖作者：@Seth",
+      "US": "Map by @Seth",
+      "JP": "マップ制作：@Seth",
+      "KR": "맵 제작: @Seth"
+    }
   },
   " Stage 1 ": {
     "Translation": " Stage 1 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "阶段 1",
+      "TW": "階段 1",
+      "US": "Stage 1",
+      "JP": "ステージ 1",
+      "KR": "스테이지 1"
+    }
   },
   " ... ": {
     "Translation": " ... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "...",
+      "TW": "...",
+      "US": "...",
+      "JP": "...",
+      "KR": "..."
+    }
   },
   " Someone left a message for me. ": {
     "Translation": " Someone left a message for me. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "有人给我留下了一封信。",
+      "TW": "有人給我留下了一封信。",
+      "US": "Someone left a message for me.",
+      "JP": "誰かが私にメッセージを残した。",
+      "KR": "누군가가 나에게 메시지를 남겼다."
+    }
   },
   " Hmm...A new version,from M.K. ": {
     "Translation": " Hmm...A new version,from M.K. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "此分类上一篇: 从MK的新版本",
+      "TW": "此分類上一篇: 從MK的新版本",
+      "US": "Hmm...A new version,from M.K.",
+      "JP": "新しいバージョン、MKから。",
+      "KR": "새로운 버전, M.K."
+    }
   },
   " Let me have a look... ": {
     "Translation": " Let me have a look... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "让我看一看......",
+      "TW": "讓我看一看......",
+      "US": "Let me have a look...",
+      "JP": "見てみよう・・・",
+      "KR": "한눈에 보게 될 것 같아요..."
+    }
   },
   " Mita: Hi,I'm Mita! ": {
     "Translation": " Mita: Hi,I'm Mita! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "好吧,我是米塔!",
+      "TW": "好吧,我是米塔!",
+      "US": "Mita: Hi,I'm Mita!",
+      "JP": "こんにちは、私はミタです!",
+      "KR": "안녕하세요 나는 미타입니다!"
+    }
   },
   " Mita: What's your name? ": {
     "Translation": " Mita: What's your name? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "米塔:你的名字是什么?",
+      "TW": "米塔:你的名字是什麼?",
+      "US": "Mita: What's your name?",
+      "JP": "ミタ:あなたの名前は何ですか?",
+      "KR": "미타 : 당신의 이름은 무엇입니까?"
+    }
   },
   " Mita: Nice to meet you,Player! ": {
     "Translation": " Mita: Nice to meet you,Player! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "美好见到你,玩家!",
+      "TW": "美好見到你,玩家!",
+      "US": "Mita: Nice to meet you,Player!",
+      "JP": "お会いできてよかった、プレイヤー!",
+      "KR": "미타 : 당신을 만날 수있는 기쁨, 플레이어!"
+    }
   },
   " ...Where am I? ": {
     "Translation": " ...Where am I? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我在哪里?",
+      "TW": "我在哪裡?",
+      "US": "...Where am I?",
+      "JP": "俺はどこ?",
+      "KR": "내가 어디에 있나?"
+    }
   },
   " This place looks familiar. ": {
     "Translation": " This place looks familiar. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "这个地方看起来很熟悉。",
+      "TW": "這個地方看起來很熟悉。",
+      "US": "This place looks familiar.",
+      "JP": "この場所はよく知られている。",
+      "KR": "이 장소는 익숙해 보인다."
+    }
   },
   " Wait...I'm in the game? ": {
     "Translation": " Wait...I'm in the game? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等......我在游戏中吗?",
+      "TW": "等......我在遊戲中嗎?",
+      "US": "Wait...I'm in the game?",
+      "JP": "待つ...ゲーム中ですか?",
+      "KR": "기다리라, 내가 게임에 있나?"
+    }
   },
   " And..Everything looks huge.. ": {
     "Translation": " And..Everything looks huge.. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "而且......一切都看起来都很巨大的。",
+      "TW": "而且......一切都看起來都很巨大的。",
+      "US": "And..Everything looks huge..",
+      "JP": "・・・すべてが巨大に見える・・・。",
+      "KR": "그리고 모든 것이 엄청나게 보인다.."
+    }
   },
   " No,It's me turn smaller,that's not good.. ": {
     "Translation": " No,It's me turn smaller,that's not good.. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "不,我变得小,这不好。",
+      "TW": "不,我變得小,這不好。",
+      "US": "No,It's me turn smaller,that's not good..",
+      "JP": "いやいやいやいやいやいやいやいやいやいやいやいやいや",
+      "KR": "아니, 나는 더 작아지고, 그것은 좋지 않다.."
+    }
   },
   " 25 ": {
     "Translation": " 25 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25",
+      "TW": "25",
+      "US": "25",
+      "JP": "25",
+      "KR": "25"
+    }
   },
   " Kind Mita: Player,Can you see my message? ": {
     "Translation": " Kind Mita: Player,Can you see my message? ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita: 玩家,你能看到我的消息吗?",
+      "TW": "Kind Mita: 玩家,你能看到我的訊息嗎?",
+      "US": "Kind Mita: Player,Can you see my message?",
+      "JP": "",
+      "KR": "미타 유형 : 플레이어, 내 메시지를 볼 수 있습니까?"
+    }
   },
   " ...Mita? What just happen on me. ": {
     "Translation": " ...Mita? What just happen on me. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "米塔?我怎么了。",
+      "TW": "米塔?我怎麼了。",
+      "US": "...Mita? What just happen on me.",
+      "JP": "ミタ?私に何が起きているのか。",
+      "KR": "미타 : 나에게 무슨 일이 일어나고 있는가?"
+    }
   },
   " Kind Mita: It's Crazy Mita done this.. ": {
     "Translation": " Kind Mita: It's Crazy Mita done this.. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪的米塔:这是疯狂的米塔做了这件事。",
+      "TW": "奇怪的米塔:這是瘋狂的米塔做了這件事。",
+      "US": "Kind Mita: It's Crazy Mita done this..",
+      "JP": "クレイジーなミタがこれをやった。",
+      "KR": "미타 미타 미타 미타 미타 미타 미타 미타 미타 미타"
+    }
   },
   " Kind Mita: She turn you into this size,Just make sure you can't escape the game. ": {
     "Translation": " Kind Mita: She turn you into this size,Just make sure you can't escape the game. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita:她把你转到这个尺寸,只是确保你不能逃避游戏。",
+      "TW": "Kind Mita:她把你轉到這個尺寸,只是確保你不能逃避遊戲。",
+      "US": "Kind Mita: She turn you into this size,Just make sure you can't escape the game.",
+      "JP": "Kind Mita: 彼女はあなたをこのサイズに変え、ただあなたがゲームを逃れることができないことを確認してください。",
+      "KR": "미타: 그녀는 당신을이 크기로 바꾸고,당신이 게임을 피할 수 없다는 것을 확인하십시오."
+    }
   },
   " Kind Mita: But don't worry,I still got a way to help you. ": {
     "Translation": " Kind Mita: But don't worry,I still got a way to help you. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "米塔:但是不要担心,我仍然有办法帮助你。",
+      "TW": "米塔:但是不要擔心,我仍然有辦法幫助你。",
+      "US": "Kind Mita: But don't worry,I still got a way to help you.",
+      "JP": "キン・ミタ:しかし心配しないで、私はまだあなたを助ける方法があります。",
+      "KR": "미타: 그러나 걱정하지 마십시오, 나는 여전히 당신을 도울 수있는 방법이 있습니다."
+    }
   },
   " Kind Mita: I could modify or move some Models in the game to creat a way for you. ": {
     "Translation": " Kind Mita: I could modify or move some Models in the game to creat a way for you. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita:我可以修改或移动游戏中的某些模型,以便为您创造一种方式。",
+      "TW": "Kind Mita:我可以修改或移動遊戲中的某些模型,以便為您創造一種方式。",
+      "US": "Kind Mita: I could modify or move some Models in the game to creat a way for you.",
+      "JP": "タイプミタ:私はあなたのために方法を作成するためにゲーム内のいくつかのモデルを変更または移動することができました。",
+      "KR": "Kind Mita: 나는 당신을 위해 방법을 만들기 위해 게임의 일부 모델을 수정하거나 이동할 수있었습니다."
+    }
   },
   " Kind Mita: There has a Portal in my bedroom,It could help you get to the normal size version. ": {
     "Translation": " Kind Mita: There has a Portal in my bedroom,It could help you get to the normal size version. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita: 在我的卧室里有一个门户,它可以帮助你达到正常尺寸的版本。",
+      "TW": "Kind Mita: 在我的臥室裡有一個門戶,它可以幫助你達到正常尺寸的版本。",
+      "US": "Kind Mita: There has a Portal in my bedroom,It could help you get to the normal size version.",
+      "JP": "タイプミタ:私のベッドルームにポータルがあります、それはあなたが通常のサイズのバージョンに到達するのに役立ちます。",
+      "KR": "유형 미타 : 내 침실에 포털이있다,그것은 당신이 정상 크기 버전에 도달하는 데 도움이 될 수 있습니다."
+    }
   },
   " Kind Mita: But you need to find 3 battery,Crazy Mita separate them in the house. ": {
     "Translation": " Kind Mita: But you need to find 3 battery,Crazy Mita separate them in the house. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "奇怪的米塔:但是你需要找到3个电池,奇怪的米塔在房子里分开它们。",
+      "TW": "奇怪的米塔:但是你需要找到3個電池,奇怪的米塔在房子裡分開它們。",
+      "US": "Kind Mita: But you need to find 3 battery,Crazy Mita separate them in the house.",
+      "JP": "タイプミタ:しかし、あなたは3つのバッテリーを見つける必要があります、クレイジーミタは家でそれらを分離します。",
+      "KR": "유형 미타 : 그러나 당신은 3 배터리를 찾을 필요가있다,미친 미타 집에서 그들을 분리."
+    }
   },
   " Kind Mita: Yes!I placed a Icon on the battery,Go get it. ": {
     "Translation": " Kind Mita: Yes!I placed a Icon on the battery,Go get it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita:是的!我把一个图标放在电池上,去拿它。",
+      "TW": "Kind Mita:是的!我把一個圖示放在電池上,去拿它。",
+      "US": "Kind Mita: Yes!I placed a Icon on the battery,Go get it.",
+      "JP": "バッテリーにアイコンを置いて、それを手に入れましょう。",
+      "KR": "아이콘을 배터리에 넣어, 가서 그것을 얻으십시오."
+    }
   },
   " Kind Mita: I could help you to clear the way,But it take some time. ": {
     "Translation": " Kind Mita: I could help you to clear the way,But it take some time. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita:我可以帮助你清理道路,但需要一些时间。",
+      "TW": "Kind Mita:我可以幫助你清理道路,但需要一些時間。",
+      "US": "Kind Mita: I could help you to clear the way,But it take some time.",
+      "JP": "キン・ミタ:道を明るくするのを助けることができたが、時間がかかる。",
+      "KR": "미타: 나는 당신이 길을 명확히하는 데 도움이 될 수있다,그러나 그것은 약간의 시간이 걸립니다."
+    }
   },
   " 20 ": {
     "Translation": " 20 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20",
+      "TW": "20",
+      "US": "20",
+      "JP": "20",
+      "KR": "20"
+    }
   },
   " Kind Mita: That..That's not my panties,Don't ask!.. ": {
     "Translation": " Kind Mita: That..That's not my panties,Don't ask!.. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "金米塔:这不是我的屁股,不要问!",
+      "TW": "金米塔:這不是我的屁股,不要問!",
+      "US": "Kind Mita: That..That's not my panties,Don't ask!..",
+      "JP": "タイトル(英名):That's not my panties, don't ask!",
+      "KR": "미타 : 그건 내 엉덩이가 아니고, 물어보지 마세요!"
+    }
   },
   " A player found Toy Duck ": {
     "Translation": " A player found Toy Duck ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩具玩具玩具玩具玩具",
+      "TW": "玩具玩具玩具玩具玩具",
+      "US": "A player found Toy Duck",
+      "JP": "プレイヤーがToy Duckを発見",
+      "KR": "플레이어가 Toy Duck을 발견했습니다."
+    }
   },
   " Press E to place a duck to block zombies. ": {
     "Translation": " Press E to place a duck to block zombies. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按 E 放置一支公爵,阻止僵尸。",
+      "TW": "按 E 放置一支公爵,阻止殭屍。",
+      "US": "Press E to place a duck to block zombies.",
+      "JP": "",
+      "KR": ""
+    }
   },
   " 15 ": {
     "Translation": " 15 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15",
+      "TW": "15",
+      "US": "15",
+      "JP": "15",
+      "KR": "15"
+    }
   },
   " Kind Mita: Nice,You have a battery now! ": {
     "Translation": " Kind Mita: Nice,You have a battery now! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "美好,你现在有电池了!",
+      "TW": "美好,你現在有電池了!",
+      "US": "Kind Mita: Nice,You have a battery now!",
+      "JP": "バッテリー:いいね、バッテリーは今!",
+      "KR": "미타: 좋은, 당신은 지금 배터리를 가지고있다!"
+    }
   },
   " Kind Mita: Now get to the bedroom and insert it. ": {
     "Translation": " Kind Mita: Now get to the bedroom and insert it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita:现在去卧室并插入它。",
+      "TW": "Kind Mita:現在去臥室並插入它。",
+      "US": "Kind Mita: Now get to the bedroom and insert it.",
+      "JP": "キン・ミタ:今、ベッドルームに入って入れてください。",
+      "KR": "미타 유형 : 이제 침실에 가서 그것을 넣으십시오."
+    }
   },
   " Kind Mita: I'll drag that schoolbag closer,You have to jump on it. ": {
     "Translation": " Kind Mita: I'll drag that schoolbag closer,You have to jump on it. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Kind Mita:我会把那个学校袋走近,你必须跳上它。",
+      "TW": "Kind Mita:我會把那個學校袋走近,你必須跳上它。",
+      "US": "Kind Mita: I'll drag that schoolbag closer,You have to jump on it.",
+      "JP": "キン・ミタ:私はその学校バッグをもっと近づける、あなたはそれをジャンプする必要があります。",
+      "KR": "미타: 나는 그 학교 가방을 더 가까이 끌어 올 것이다,당신은 그것에 점프해야합니다."
+    }
   },
   " Kind Mita: Give me a sec... ": {
     "Translation": " Kind Mita: Give me a sec... ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "美丽的米塔:给我一秒钟......",
+      "TW": "美麗的米塔:給我一秒鐘......",
+      "US": "Kind Mita: Give me a sec...",
+      "JP": "タイトル(英名):Give me a sec...",
+      "KR": "미타 미타 : 나에게 세크를 주십시오 ..."
+    }
   },
   " 5 ": {
     "Translation": " 5 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   " Kind Mita: Get on the plane,I will try to start it up. ": {
     "Translation": " Kind Mita: Get on the plane,I will try to start it up. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "米塔:乘坐飞机,我会试着起飞。",
+      "TW": "米塔:乘坐飛機,我會試著起飛。",
+      "US": "Kind Mita: Get on the plane,I will try to start it up.",
+      "JP": "ミタ:飛行機に乗って、起動しようとします。",
+      "KR": "미타: 비행기에 가서, 나는 그것을 시작하려고 할 것이다."
+    }
   },
   " Kind Mita: Once you near the door handle,Jump on it then bedroom door will open!. ": {
     "Translation": " Kind Mita: Once you near the door handle,Jump on it then bedroom door will open!. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "善良的神话:一旦你接近门手工,点击它,然后卧室门会打开!",
+      "TW": "善良的神話:一旦你接近門手工,點選它,然後臥室門會開啟!",
+      "US": "Kind Mita: Once you near the door handle,Jump on it then bedroom door will open!.",
+      "JP": "キン・ミタ: あなたがドアの近くで手を握った後、それを押し、その後、ベッドルームのドアが開きます!",
+      "KR": "미타: 당신이 문에 가까이 손잡이,그것을 눌러 침실 문이 열릴 것입니다!"
+    }
   },
   " Kind Mita: Come on,Ready to take off! ": {
     "Translation": " Kind Mita: Come on,Ready to take off! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "美丽的米塔:继续,准备好离开!",
+      "TW": "美麗的米塔:繼續,準備好離開!",
+      "US": "Kind Mita: Come on,Ready to take off!",
+      "JP": "キン・ミタ:進む準備が整った!",
+      "KR": "미타 미타 : 계속하십시오, 떠날 준비가되어 있습니다!"
+    }
   },
   " Kind Mita: Prepare to jump! ": {
     "Translation": " Kind Mita: Prepare to jump! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特斯拉:准备好跳跃!",
+      "TW": "特斯拉:準備好跳躍!",
+      "US": "Kind Mita: Prepare to jump!",
+      "JP": "タグ : ジャンプの準備!",
+      "KR": "미타 미타 : 점프 할 준비!"
+    }
   },
   " A player found Toy Hammer! ": {
     "Translation": " A player found Toy Hammer! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家找到了玩具汉姆!",
+      "TW": "玩家找到了玩具漢姆!",
+      "US": "A player found Toy Hammer!",
+      "JP": "プレイヤーがToy Hammerを発見!",
+      "KR": "플레이어가 Toy Hammer를 발견했습니다!"
+    }
   },
   " Press E smash zombies to make them slow down. ": {
     "Translation": " Press E smash zombies to make them slow down. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "按 E 打破僵尸,让它们放慢。",
+      "TW": "按 E 打破殭屍,讓它們放慢。",
+      "US": "Press E smash zombies to make them slow down.",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

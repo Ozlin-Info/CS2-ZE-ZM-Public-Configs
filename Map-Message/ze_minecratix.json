@@ -1,59 +1,132 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Hi guys, I hope you are having a good day.": {
     "Translation": "Hi guys, I hope you are having a good day.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "亲爱的朋友们,我希望你有一个好日子。",
+      "TW": "親愛的朋友們,我希望你有一個好日子。",
+      "US": "Hi guys, I hope you are having a good day.",
+      "JP": "こんにちは、みなさん、おやすみなさい。",
+      "KR": "안녕하세요 여러분, 좋은 하루를 보내시길 바랍니다."
+    }
   },
   "Find the best defense and survive.": {
     "Translation": "Find the best defense and survive.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "找出最好的防御,并生存。",
+      "TW": "找出最好的防禦,並生存。",
+      "US": "Find the best defense and survive.",
+      "JP": "最良の防御をし、生き残る。",
+      "KR": "최고의 방어를 찾고 살아남으십시오."
+    }
   },
   "Map Creator : Platin": {
     "Translation": "Map Creator : Platin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Platin",
+      "TW": "地圖作者：Platin",
+      "US": "Map by Platin",
+      "JP": "マップ制作：Platin",
+      "KR": "맵 제작: Platin"
+    }
   },
   "In 150 seconds, the doors will open.": {
     "Translation": "In 150 seconds, the doors will open.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "150秒后,门就打开了。",
+      "TW": "150秒後,門就開啟了。",
+      "US": "In 150 seconds, the doors will open.",
+      "JP": "150秒でドアが開きます。",
+      "KR": "150초 후에 문이 열리게 됩니다."
+    }
   },
   "Opening the Door RUN !!!": {
     "Translation": "Opening the Door RUN !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开门走路!!!",
+      "TW": "開門走路!!!",
+      "US": "Opening the Door RUN !!!",
+      "JP": "ドアを開けよう!!!",
+      "KR": "문을 열어 주세요!!"
+    }
   },
   "The boat will leave in 60 seconds !!!": {
     "Translation": "The boat will leave in 60 seconds !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船只将在60秒内离开!!!",
+      "TW": "船隻將在60秒內離開!!!",
+      "US": "The boat will leave in 60 seconds !!!",
+      "JP": "船は60秒で出る!!!",
+      "KR": "60초 안에 배를 떠날 수 있습니다!!"
+    }
   },
   "ZOMBIE TELEPORT 10 SECONDS !!!": {
     "Translation": "ZOMBIE TELEPORT 10 SECONDS !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "僵尸将在 10 秒后传送！",
+      "TW": "殭屍將在 10 秒後傳送！",
+      "US": "Zombies teleport in 10 seconds!",
+      "JP": "10秒後にゾンビが転送される！",
+      "KR": "10초 후 좀비가 순간이동합니다!"
+    }
   },
   "HUMAN TELEPORT ACTIVATED !": {
     "Translation": "HUMAN TELEPORT ACTIVATED !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "人类传送已启动！",
+      "TW": "人類傳送已啟動！",
+      "US": "Human teleport activated!",
+      "JP": "人間側の転送が作動した！",
+      "KR": "인간 순간이동이 활성화되었습니다!"
+    }
   },
   "boat leave time 10 seconds": {
     "Translation": "boat leave time 10 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船长时间10秒",
+      "TW": "船長時間10秒",
+      "US": "boat leave time 10 seconds",
+      "JP": "ボートは10秒。",
+      "KR": "보트는 10초를 떠난다."
+    }
   },
   "ZOMBIE DIE TIME !!!": {
     "Translation": "ZOMBIE DIE TIME !!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "ZOMBIE DIE TIME !!!",
+      "JP": "ゾンビは死んだ!!!",
+      "KR": "좀비는 죽는 시간!!"
+    }
   }
 }

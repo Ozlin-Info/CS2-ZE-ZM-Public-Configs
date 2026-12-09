@@ -1,14 +1,15 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "MAP MADE BY GARGANTUA": {
     "Translation": "MAP MADE BY GARGANTUA",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：GARGANTUA",
+      "TW": "地圖作者：GARGANTUA",
+      "US": "Map by GARGANTUA",
+      "JP": "マップ制作：GARGANTUA",
+      "KR": "맵 제작: GARGANTUA"
+    }
   }
 }

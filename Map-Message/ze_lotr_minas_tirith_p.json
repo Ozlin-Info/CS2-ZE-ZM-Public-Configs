@@ -1,149 +1,366 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP BY Hannibal [SPA] (Rafuron) ": {
     "Translation": " MAP BY Hannibal [SPA] (Rafuron) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Hannibal [SPA] (Rafuron)",
+      "TW": "地圖作者：Hannibal [SPA] (Rafuron)",
+      "US": "Map by Hannibal [SPA] (Rafuron)",
+      "JP": "マップ制作：Hannibal [SPA] (Rafuron)",
+      "KR": "맵 제작: Hannibal [SPA] (Rafuron)"
+    }
   },
   " Thanks to Kaemon ": {
     "Translation": " Thanks to Kaemon ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "谢谢凯蒙",
+      "TW": "謝謝凱蒙",
+      "US": "Thanks to Kaemon",
+      "JP": "ありがとうカエモン",
+      "KR": "덕분에 카이몬"
+    }
   },
   " WARMUP ROUND ": {
     "Translation": " WARMUP ROUND ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "热身回合",
+      "TW": "熱身回合",
+      "US": "Warmup round",
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
+    }
   },
   " This is the first round. Wait for more players to restart round or suicide. ": {
     "Translation": " This is the first round. Wait for more players to restart round or suicide. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待更多的球员重新启动或自杀。",
+      "TW": "等待更多的球員重新啟動或自殺。",
+      "US": "This is the first round. Wait for more players to restart round or suicide.",
+      "JP": "",
+      "KR": "이것은 첫 번째 라운드입니다.더 많은 플레이어가 라운드를 다시 시작하거나 자살 할 때까지 기다리십시오."
+    }
   },
   " Tip 1 : press +use on pickable objects to build barricades  ": {
     "Translation": " Tip 1 : press +use on pickable objects to build barricades  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示1:按 + 使用可取物品来构建障碍物",
+      "TW": "提示1:按 + 使用可取物品來構建障礙物",
+      "US": "Tip 1 : press +use on pickable objects to build barricades",
+      "JP": "ヒント1 : プレッシャー + 使用 選択可能なオブジェクト バリケードを構築する",
+      "KR": "팁 1 : 눌러 + 사용하여 배리케이드를 구축하기 위해 선택 가능한 물건에"
+    }
   },
   " Tip 2 : reach and win the end of a stage to level up  ": {
     "Translation": " Tip 2 : reach and win the end of a stage to level up  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示2:到达并赢得一个阶段的结束,以达到水平",
+      "TW": "提示2:到達並贏得一個階段的結束,以達到水平",
+      "US": "Tip 2 : reach and win the end of a stage to level up",
+      "JP": "ヒント2:ステージの終わりを達成し、レベルアップに勝つ",
+      "KR": "팁 2 : 도달하고 단계의 끝을 승리하여 레벨을 올립니다."
+    }
   },
   " Tip 3 : take items at zombie and human shops in spawn  ": {
     "Translation": " Tip 3 : take items at zombie and human shops in spawn  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示3:在僵尸和人类商店的物品",
+      "TW": "提示3:在殭屍和人類商店的物品",
+      "US": "Tip 3 : take items at zombie and human shops in spawn",
+      "JP": "ヒント3:ゾンビや人間の店で物品を取る",
+      "KR": "팁 3 : 좀비와 인간 상점에서 물건을 가져 가기"
+    }
   },
   " Tip 4 : your current level is always displayed on new rounds or your kill score divided by 100 approximately ": {
     "Translation": " Tip 4 : your current level is always displayed on new rounds or your kill score divided by 100 approximately ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示 4 : 您的当前水平总是显示在新的轮子或您的死亡分数分为大约100",
+      "TW": "提示 4 : 您的當前水平總是顯示在新的輪子或您的死亡分數分為大約100",
+      "US": "Tip 4 : your current level is always displayed on new rounds or your kill score divided by 100 approximately",
+      "JP": "ヒント4:現在のレベルは常に新しいラウンドで表示されますか、またはあなたの殺しスコアは約100で分けられます。",
+      "KR": "팁 4 : 현재 레벨은 항상 새로운 라운드에 표시되거나 죽음 점수가 약 100으로 나뉘어져 있습니다."
+    }
   },
   " Tip 5 : barricades health depends on the size and material ": {
     "Translation": " Tip 5 : barricades health depends on the size and material ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示5:障碍健康取决于尺寸和材料",
+      "TW": "提示5:障礙健康取決於尺寸和材料",
+      "US": "Tip 5 : barricades health depends on the size and material",
+      "JP": "ヒント5 : バリケードの健康は、サイズと材料に依存します。",
+      "KR": "팁 5 : 바리케이드 건강은 크기와 재료에 따라 달라집니다"
+    }
   },
   " Tip 6 : hold spots tend to be long    hold as much as possible at previous positions ": {
     "Translation": " Tip 6 : hold spots tend to be long    hold as much as possible at previous positions ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示6 : 保持点倾向于在以前的位置保持尽可能长",
+      "TW": "提示6 : 保持點傾向於在以前的位置保持儘可能長",
+      "US": "Tip 6 : hold spots tend to be long    hold as much as possible at previous positions",
+      "JP": "ヒント6 : 持つポイントは、以前の位置でできるだけ長く持つ傾向があります。",
+      "KR": "팁 6 : 붙잡기 점은 이전 위치에서 가능한 한 오래 붙잡는 경향이 있습니다."
+    }
   },
   " Tip 7 : guards work as stoppers  but you can shoot throught them ": {
     "Translation": " Tip 7 : guards work as stoppers  but you can shoot throught them ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示7:守卫作为阻止器工作,但你可以射击他们",
+      "TW": "提示7:守衛作為阻止器工作,但你可以射擊他們",
+      "US": "Tip 7 : guards work as stoppers  but you can shoot throught them",
+      "JP": "ヒント7 : 警備員はストレッチとして働くが、あなたは彼らを投げ捨てることができる",
+      "KR": "팁 7 : 경비원은 멈추는 사람처럼 작동하지만 당신은 그들을 던져 쏘는 수 있습니다"
+    }
   },
   " Tip 8 : the ladder and bomb items are powerful items  you must kill these zombies the first! ": {
     "Translation": " Tip 8 : the ladder and bomb items are powerful items  you must kill these zombies the first! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示8:楼梯和炸弹物品是强大的物品,你必须先杀死这些僵尸!",
+      "TW": "提示8:樓梯和炸彈物品是強大的物品,你必須先殺死這些殭屍!",
+      "US": "Tip 8 : the ladder and bomb items are powerful items  you must kill these zombies the first!",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Tip 9 : you must put the barricades BEHIND the guards to get maximum efficacy ": {
     "Translation": " Tip 9 : you must put the barricades BEHIND the guards to get maximum efficacy ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示9:你必须把边缘放在守卫后面,以获得最大效能",
+      "TW": "提示9:你必須把邊緣放在守衛後面,以獲得最大效能",
+      "US": "Tip 9 : you must put the barricades BEHIND the guards to get maximum efficacy",
+      "JP": "ヒント9:あなたは最大限の効率を得るために警備員の後ろに障壁を置く必要があります。",
+      "KR": "팁 9 : 당신은 최대 효율성을 얻기 위해 경비원 뒤에 막대기를 넣어야합니다."
+    }
   },
   " Tip 10 : horse and armor (while shield is not broken) items can push zombies ": {
     "Translation": " Tip 10 : horse and armor (while shield is not broken) items can push zombies ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示10:马和武器(而盾牌不被打破)物品可以推僵尸",
+      "TW": "提示10:馬和武器(而盾牌不被打破)物品可以推殭屍",
+      "US": "Tip 10 : horse and armor (while shield is not broken) items can push zombies",
+      "JP": "ヒント10 : 馬と武器(シールドが壊れていない間) アイテムはゾンビを押すことができます",
+      "KR": "팁 10 : 말과 갑옷 (방어가 깨지지 않을 때) 항목은 좀비를 밀어 넣을 수 있습니다."
+    }
   },
   " WARMUP ROUND  ROUND RESTART IN 10 SECONDS  ": {
     "Translation": " WARMUP ROUND  ROUND RESTART IN 10 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度环回在10秒内重新启动",
+      "TW": "溫度環回在10秒內重新啟動",
+      "US": "WARMUP ROUND  ROUND RESTART IN 10 SECONDS",
+      "JP": "温泉ラウンドは10秒で再開。",
+      "KR": "뜨거운 라운드 라운드는 10초 만에 다시 시작됩니다."
+    }
   },
   " Tip 11 : Balrog scream heals near zombies and increases speed temporally ": {
     "Translation": " Tip 11 : Balrog scream heals near zombies and increases speed temporally ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示11:巴洛格尖叫在僵尸附近治愈,暂时增加速度",
+      "TW": "提示11:巴洛格尖叫在殭屍附近治癒,暫時增加速度",
+      "US": "Tip 11 : Balrog scream heals near zombies and increases speed temporally",
+      "JP": "ヒント11:バログの叫びはゾンビの近くで癒し、一時的にスピードを上げる",
+      "KR": "팁 11 : Balrog 비명은 좀비 근처에서 치유하고 일시적으로 속도를 증가시킵니다."
+    }
   },
   " Tip 12 : the stage 4 WC is in the top of the second tower (turn right after the wooden ramp) ": {
     "Translation": " Tip 12 : the stage 4 WC is in the top of the second tower (turn right after the wooden ramp) ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示 12 : 步骤 4 厕所位于第二座塔顶部(直后转向木头拉姆)",
+      "TW": "提示 12 : 步驟 4 廁所位於第二座塔頂部(直後轉向木頭拉姆)",
+      "US": "Tip 12 : the stage 4 WC is in the top of the second tower (turn right after the wooden ramp)",
+      "JP": "",
+      "KR": "팁 12 : 단계 4 화장실은 두 번째 타워의 꼭대기에 있습니다 (나무 램프 직후로 회전)"
+    }
   },
   " Tip 13 : Gandalf +You shall not pass!+ is DAWDS and White Knight is AADDSWSW ": {
     "Translation": " Tip 13 : Gandalf +You shall not pass!+ is DAWDS and White Knight is AADDSWSW ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "提示13:Gandalf +You will not pass!+是 DAWDS 和白骑士是 AADDSWSW",
+      "TW": "提示13:Gandalf +You will not pass!+是 DAWDS 和白騎士是 AADDSWSW",
+      "US": "Tip 13 : Gandalf +You shall not pass!+ is DAWDS and White Knight is AADDSWSW",
+      "JP": "ヒント13 : ガンダルフ + あなたは通り過ぎない! + ダウドスであり、ホワイト・ライダーはアドスワスです。",
+      "KR": "팁 13 : Gandalf + 당신은 통과하지 않을 것입니다!+는 DAWDS이고 백인 기사는 AADDSWSW입니다."
+    }
   },
   " WARMUP ROUND IS OVER! ": {
     "Translation": " WARMUP ROUND IS OVER! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖之路已经过去了!",
+      "TW": "溫暖之路已經過去了!",
+      "US": "WARMUP ROUND IS OVER!",
+      "JP": "温暖化は上回りです!",
+      "KR": "뜨거운 라운드가 넘어가고 있습니다!"
+    }
   },
   " STARTING AT FIRST LEVEL! ": {
     "Translation": " STARTING AT FIRST LEVEL! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "开始在第一层!",
+      "TW": "開始在第一層!",
+      "US": "STARTING AT FIRST LEVEL!",
+      "JP": "初レベルでスタート!",
+      "KR": "첫 레벨에서 시작하세요!"
+    }
   },
   "CURRENT STAGE  PART 1  OSGILIATH ": {
     "Translation": "CURRENT STAGE  PART 1  OSGILIATH ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第1集 奥斯吉利亚特",
+      "TW": "第1集 奧斯吉利亞特",
+      "US": "CURRENT STAGE  PART 1  OSGILIATH",
+      "JP": "ステージ1 オスギリヤト",
+      "KR": "현재 단계 1부 OSGILIATH"
+    }
   },
   " THE ROUND WILL START IN FEW SECONDS  CHECK YOUR LEVEL AND PROCEED TO BUY AN ITEM ": {
     "Translation": " THE ROUND WILL START IN FEW SECONDS  CHECK YOUR LEVEL AND PROCEED TO BUY AN ITEM ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "赛事将在五秒钟内开始,检查您的水平,并尝试购买一个项目",
+      "TW": "賽事將在五秒鐘內開始,檢查您的水平,並嘗試購買一個專案",
+      "US": "THE ROUND WILL START IN FEW SECONDS  CHECK YOUR LEVEL AND PROCEED TO BUY AN ITEM",
+      "JP": "",
+      "KR": ""
+    }
   },
   " THE ROUND HAS STARTED  TAKE ONE OF THE PORTALS  MASSIVE TELEPORTATION IN 20 SECONDS ": {
     "Translation": " THE ROUND HAS STARTED  TAKE ONE OF THE PORTALS  MASSIVE TELEPORTATION IN 20 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "THE ROUND HAS STARTED  TAKE ONE OF THE PORTALS  MASSIVE TELEPORTATION IN 20 SECONDS",
+      "JP": "",
+      "KR": "라운드는 20초 만에 포털의 대규모 텔레포트 중 하나를 가져왔다."
+    }
   },
   " THE BOATS ARE COMMING  PREPARE YOURSELVES ": {
     "Translation": " THE BOATS ARE COMMING  PREPARE YOURSELVES ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船正在准备你的救援",
+      "TW": "船正在準備你的救援",
+      "US": "THE BOATS ARE COMMING  PREPARE YOURSELVES",
+      "JP": "ボートが準備を進めている。",
+      "KR": "배가 당신을 준비하기 시작합니다."
+    }
   },
   " RESIST 25 SECONDS! ": {
     "Translation": " RESIST 25 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "抵抗25秒!",
+      "TW": "抵抗25秒!",
+      "US": "RESIST 25 SECONDS!",
+      "JP": "耐え25秒!",
+      "KR": "25초만에 저항하라!"
+    }
   },
   " RETREAT !! RIVER ZONE IS LOST ": {
     "Translation": " RETREAT !! RIVER ZONE IS LOST ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "下一篇: 河流失落!",
+      "TW": "下一篇: 河流失落!",
+      "US": "RETREAT !! RIVER ZONE IS LOST",
+      "JP": "リヴァー・ゾーンが失われた!!",
+      "KR": "리버 즈니가 잃어버린 것!!"
+    }
   },
   " WATCH OUT! WE ARE UNDER SIEGE ": {
     "Translation": " WATCH OUT! WE ARE UNDER SIEGE ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "看吧!我们在下方",
+      "TW": "看吧!我們在下方",
+      "US": "WATCH OUT! WE ARE UNDER SIEGE",
+      "JP": "こっちは! こっちは! こっちは! こっちは!",
+      "KR": "밖으로 나가보세요!우리는 밑에 있습니다."
+    }
   },
   " WARMUP ROUND  ROUND RESTART IN 60 SECONDS  ": {
     "Translation": " WARMUP ROUND  ROUND RESTART IN 60 SECONDS  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温度旋转在60秒内重新启动",
+      "TW": "溫度旋轉在60秒內重新啟動",
+      "US": "WARMUP ROUND  ROUND RESTART IN 60 SECONDS",
+      "JP": "ホットマップ・ラウンド 60秒で再開",
+      "KR": "뜨거운 라운드 라운드는 60초 만에 다시 시작됩니다."
+    }
   }
 }

@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " MAP MADE BY PATRAO ": {
     "Translation": " MAP MADE BY PATRAO ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：PATRAO",
+      "TW": "地圖作者：PATRAO",
+      "US": "Map by PATRAO",
+      "JP": "マップ制作：PATRAO",
+      "KR": "맵 제작: PATRAO"
+    }
   },
   " SPECIAL THANKS TO ENVIOLINADOR ": {
     "Translation": " SPECIAL THANKS TO ENVIOLINADOR ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感恩 爱因斯坦",
+      "TW": "特別感恩 愛因斯坦",
+      "US": "SPECIAL THANKS TO ENVIOLINADOR",
+      "JP": "エヴィオリンダーに感謝",
+      "KR": "에피소드에 대한 특별한 감사"
+    }
   },
   " WHITE BLOCKS = PRO WAY  NOOBS HAVE LADDER ": {
     "Translation": " WHITE BLOCKS = PRO WAY  NOOBS HAVE LADDER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WHITE BLOCKS = PRO WAY  NOOBS HAVE LADDER",
+      "JP": "",
+      "KR": ""
+    }
   },
   " HOLD FOR 30 SECONDS ": {
     "Translation": " HOLD FOR 30 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
+      "US": "HOLD FOR 30 SECONDS",
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
+    }
   },
   " HOLD THIS AREA FOR 60 SECONDS ": {
     "Translation": " HOLD THIS AREA FOR 60 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个区域60秒",
+      "TW": "保持這個區域60秒",
+      "US": "HOLD THIS AREA FOR 60 SECONDS",
+      "JP": "この領域を60秒間保つ。",
+      "KR": "이 영역을 60초 동안 유지하십시오."
+    }
   },
   " 5 SECONDS LEFT ": {
     "Translation": " 5 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   " CHOOSE ONE PORTAL": {
     "Translation": " CHOOSE ONE PORTAL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "选择一个门户",
+      "TW": "選擇一個門戶",
+      "US": "CHOOSE ONE PORTAL",
+      "JP": "",
+      "KR": ""
+    }
   },
   " HOLD ZOMBIES FOR 45 SECONDS ": {
     "Translation": " HOLD ZOMBIES FOR 45 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持僵尸45秒",
+      "TW": "保持殭屍45秒",
+      "US": "HOLD ZOMBIES FOR 45 SECONDS",
+      "JP": "ゾンビを45秒間保管",
+      "KR": "좀비를 45초 동안 유지하라."
+    }
   },
   " WALL BREAKING IN 5 SECONDS ": {
     "Translation": " WALL BREAKING IN 5 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内破裂",
+      "TW": "5秒內破裂",
+      "US": "WALL BREAKING IN 5 SECONDS",
+      "JP": "壁が5秒で崩壊",
+      "KR": "5초 만에 벽이 붕괴"
+    }
   },
   " HOLD THIS PLATFORM FOR 37 SECONDS ": {
     "Translation": " HOLD THIS PLATFORM FOR 37 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个平台37秒",
+      "TW": "保持這個平臺37秒",
+      "US": "HOLD THIS PLATFORM FOR 37 SECONDS",
+      "JP": "このプラットフォームを37秒間保管する",
+      "KR": "이 플랫폼을 37초 동안 유지하십시오."
+    }
   },
   " HOLD THIS AREA FOR 30 SECONDS! ": {
     "Translation": " HOLD THIS AREA FOR 30 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个空间30秒!",
+      "TW": "保持這個空間30秒!",
+      "US": "HOLD THIS AREA FOR 30 SECONDS!",
+      "JP": "この領域を30秒間保つ!",
+      "KR": "이 공간을 30초 동안 유지하십시오!"
+    }
   },
   " 5 MORE SECONDS ": {
     "Translation": " 5 MORE SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "再等 5 秒！",
+      "TW": "再等 5 秒！",
+      "US": "5 more seconds!",
+      "JP": "あと5秒！",
+      "KR": "5초만 더!"
+    }
   },
   " HOLD THIS AREA FOR 33 SECONDS! ": {
     "Translation": " HOLD THIS AREA FOR 33 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个空间33秒!",
+      "TW": "保持這個空間33秒!",
+      "US": "HOLD THIS AREA FOR 33 SECONDS!",
+      "JP": "この領域を33秒間保つ!",
+      "KR": "이 영역을 33 초 동안 유지하십시오!"
+    }
   },
   " TELEPORT CHARGING  ": {
     "Translation": " TELEPORT CHARGING  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "TELEPORT CHARGING",
+      "JP": "",
+      "KR": ""
+    }
   },
   "HOLD ZOMBIES UNTILL IT IS FULLY CHARGED ": {
     "Translation": "HOLD ZOMBIES UNTILL IT IS FULLY CHARGED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持僵尸,直到它充电",
+      "TW": "保持殭屍,直到它充電",
+      "US": "HOLD ZOMBIES UNTILL IT IS FULLY CHARGED",
+      "JP": "ゾンビは、充電されない限り",
+      "KR": ""
+    }
   },
   " 25 % CHARGED ": {
     "Translation": " 25 % CHARGED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "25% 收费",
+      "TW": "25% 收費",
+      "US": "25 % CHARGED",
+      "JP": "25% 充電",
+      "KR": "25 % 수수료"
+    }
   },
   " 50 % CHARGED ": {
     "Translation": " 50 % CHARGED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "50% 收费",
+      "TW": "50% 收費",
+      "US": "50 % CHARGED",
+      "JP": "50% 充電",
+      "KR": "50 % 충전"
+    }
   },
   " 75% CHARGED ": {
     "Translation": " 75% CHARGED ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "75% 收费",
+      "TW": "75% 收費",
+      "US": "75% CHARGED",
+      "JP": "75% 充電",
+      "KR": "75 % 납부"
+    }
   },
   " 100 %! GO GO GO!!! ": {
     "Translation": " 100 %! GO GO GO!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "100 %! GO GO GO!!!",
+      "JP": "",
+      "KR": "100 % 가라 가라 가라 가라 가라 가라 가라 가라 가라"
+    }
   },
   " WHITE BLOCKS = PRO WAY | NOOBS HAVE LADDER ": {
     "Translation": " WHITE BLOCKS = PRO WAY | NOOBS HAVE LADDER ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "WHITE BLOCKS = PRO WAY | NOOBS HAVE LADDER",
+      "JP": "",
+      "KR": ""
+    }
   },
   " Cool'R Gun has been picked up. Press +USE (E) to activate. ": {
     "Translation": " Cool'R Gun has been picked up. Press +USE (E) to activate. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Cool'R Gun 已被收集. 点击 +USE (E) 以激活。",
+      "TW": "Cool'R Gun 已被收集. 點選 +USE (E) 以啟用。",
+      "US": "Cool'R Gun has been picked up. Press +USE (E) to activate.",
+      "JP": "Cool'R Gun はアップしました. アクティベートするには、圧力 +USE (E) を押します。",
+      "KR": "Cool'R Gun 를 눌러 +USE (E)를 활성화합니다."
+    }
   },
   " It has a 75 seconds cooldown. ": {
     "Translation": " It has a 75 seconds cooldown. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "它有一个75秒的冷却。",
+      "TW": "它有一個75秒的冷卻。",
+      "US": "It has a 75 seconds cooldown.",
+      "JP": "75秒の冷凍状態です。",
+      "KR": "75초 정도의 차가운 곳이 있습니다."
+    }
   }
 }

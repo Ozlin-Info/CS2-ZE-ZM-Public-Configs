@@ -1,44 +1,93 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Wait for other survivors 25  seconds ": {
     "Translation": " Wait for other survivors 25  seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等待其他幸存者25秒",
+      "TW": "等待其他倖存者25秒",
+      "US": "Wait for other survivors 25  seconds",
+      "JP": "他の生存者を待つ25秒",
+      "KR": "다른 생존자들을 기다리십시오 25 초"
+    }
   },
   " Get Ready ": {
     "Translation": " Get Ready ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "做好准备",
+      "TW": "做好準備",
+      "US": "Get Ready",
+      "JP": "準備する",
+      "KR": "준비가 되세요"
+    }
   },
   " Run! ": {
     "Translation": " Run! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "Run!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   " Call the mainland  Tell them to send the damn helicopters! ": {
     "Translation": " Call the mainland  Tell them to send the damn helicopters! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Call the mainland  Tell them to send the damn helicopters!",
+      "JP": "大陸を呼び出し、呪われたヘリコプターを送ってください!",
+      "KR": "대륙을 부르라 그들에게 저주받은 헬리콥터를 보내라고 말하라!"
+    }
   },
   " SECURE THE LZ  ": {
     "Translation": " SECURE THE LZ  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全的LZ",
+      "TW": "安全的LZ",
+      "US": "SECURE THE LZ",
+      "JP": "セキュリティ LZ",
+      "KR": "안전한 LZ"
+    }
   },
   " Biosyn Huey inbound  ETA 15 seconds ": {
     "Translation": " Biosyn Huey inbound  ETA 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Biosyn Huey 进入 ETA 15 秒",
+      "TW": "Biosyn Huey 進入 ETA 15 秒",
+      "US": "Biosyn Huey inbound  ETA 15 seconds",
+      "JP": "ビオシン・ヒューイ ETA 15秒",
+      "KR": "Biosyn Huey, ETA 15초에 출전"
+    }
   },
   " Nerve gas released  ": {
     "Translation": " Nerve gas released  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "神经气体释放",
+      "TW": "神經氣體釋放",
+      "US": "Nerve gas released",
+      "JP": "神経ガス放出",
+      "KR": "신경 가스가 풀려나"
+    }
   }
 }

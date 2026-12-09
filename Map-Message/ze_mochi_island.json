@@ -1,74 +1,171 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Door opens in 15 seconds .": {
     "Translation": "Door opens in 15 seconds .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds .",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "DOOR OPENS IN 5 SECONDS .": {
     "Translation": "DOOR OPENS IN 5 SECONDS .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "DOOR OPENS IN 5 SECONDS .",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "Gate will be available in 20 seconds keep holding !": {
     "Translation": "Gate will be available in 20 seconds keep holding !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在20秒内可用,继续保持!",
+      "TW": "門將在20秒內可用,繼續保持!",
+      "US": "Gate will be available in 20 seconds keep holding !",
+      "JP": "ゲートは20秒で利用可能になります!",
+      "KR": "문은 20 초 안에 사용할 수 있습니다 계속 유지!"
+    }
   },
   "GATE WILL BE AVAILABLE IN 5 SECONDS KEEP HOLDING !": {
     "Translation": "GATE WILL BE AVAILABLE IN 5 SECONDS KEEP HOLDING !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "GATE WILL BE AVAILABLE IN 5 SECONDS KEEP HOLDING !",
+      "JP": "ゲートは5秒で開放されます!",
+      "KR": "게이트는 5초 안에 열려있을 것입니다!"
+    }
   },
   "Path will be open in 15 seconds .": {
     "Translation": "Path will be open in 15 seconds .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在15秒内开放。",
+      "TW": "路線將在15秒內開放。",
+      "US": "Path will be open in 15 seconds .",
+      "JP": "道は15秒で開きます。",
+      "KR": "길은 15초 안에 열릴 것이다."
+    }
   },
   "PATH WILL BE OPEN IN 5 SECONDS .": {
     "Translation": "PATH WILL BE OPEN IN 5 SECONDS .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在5秒内打开。",
+      "TW": "路線將在5秒內開啟。",
+      "US": "PATH WILL BE OPEN IN 5 SECONDS .",
+      "JP": "パスは5秒で開きます。",
+      "KR": "길이 5초 안에 열려있다."
+    }
   },
   "Door opens in 12 seconds .": {
     "Translation": "Door opens in 12 seconds .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 12 秒后打开！",
+      "TW": "門將在 12 秒後開啟！",
+      "US": "Door opens in 12 seconds .",
+      "JP": "12秒後に扉が開く！",
+      "KR": "12초 후 문이 열립니다!"
+    }
   },
   "Path will be open in 20 seconds .": {
     "Translation": "Path will be open in 20 seconds .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "路线将在20秒内开放。",
+      "TW": "路線將在20秒內開放。",
+      "US": "Path will be open in 20 seconds .",
+      "JP": "道は20秒で開きます。",
+      "KR": "길은 20초 안에 열릴 것이다."
+    }
   },
   "There are 10 seconds left until the wagon departs.": {
     "Translation": "There are 10 seconds left until the wagon departs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还有10秒的时间,直到车子离开。",
+      "TW": "還有10秒的時間,直到車子離開。",
+      "US": "There are 10 seconds left until the wagon departs.",
+      "JP": "車が出発するまで10秒も残ります。",
+      "KR": "차가 떠날 때까지 10초가 남았습니다."
+    }
   },
   "DOOR CLOSES IN 15 SECONDS . KEEP HOLDING !": {
     "Translation": "DOOR CLOSES IN 15 SECONDS . KEEP HOLDING !",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒内关门,保守!",
+      "TW": "15秒內關門,保守!",
+      "US": "DOOR CLOSES IN 15 SECONDS . KEEP HOLDING !",
+      "JP": "15秒でドアを閉じる! 気をつけて!",
+      "KR": "15초 안에 문을 닫으세요!더 보기"
+    }
   },
   "DOOR CLOSES IN 5 SECONDS . KEEP HOLDING !!": {
     "Translation": "DOOR CLOSES IN 5 SECONDS . KEEP HOLDING !!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5秒内关门,保守好!!!",
+      "TW": "5秒內關門,保守好!!!",
+      "US": "DOOR CLOSES IN 5 SECONDS . KEEP HOLDING !!",
+      "JP": "",
+      "KR": "5초 안에 문을 닫으세요!!"
+    }
   },
   "Door opens in 25 seconds .": {
     "Translation": "Door opens in 25 seconds .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds .",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   "DOOR CLOSES IN 5 SECONDS .": {
     "Translation": "DOOR CLOSES IN 5 SECONDS .",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门在5秒内关闭",
+      "TW": "門在5秒內關閉",
+      "US": "DOOR CLOSES IN 5 SECONDS .",
+      "JP": "ドアは5秒で閉じます。",
+      "KR": "5초 안에 문을 닫습니다."
+    }
   }
 }

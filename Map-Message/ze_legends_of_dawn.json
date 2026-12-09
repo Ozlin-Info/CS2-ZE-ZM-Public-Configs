@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Enter the lost land in 20 seconds": {
     "Translation": "Enter the lost land in 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内进入失落的土地",
+      "TW": "20秒內進入失落的土地",
+      "US": "Enter the lost land in 20 seconds",
+      "JP": "20秒で失われた土地に入る",
+      "KR": "20초 안에 잃어버린 땅에 들어가라."
+    }
   },
   "zombieTP 20": {
     "Translation": "zombieTP 20",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombieTP 20",
+      "JP": "ゾンビ20",
+      "KR": ""
+    }
   },
   "We need to defend for 20 seconds": {
     "Translation": "We need to defend for 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "我们需要防守20秒。",
+      "TW": "我們需要防守20秒。",
+      "US": "We need to defend for 20 seconds",
+      "JP": "20秒間防衛する必要がある。",
+      "KR": "우리는 20 초 동안 방어해야합니다."
+    }
   },
   "zombieTP 30": {
     "Translation": "zombieTP 30",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "zombieTP 30",
+      "JP": "ゾンビ30",
+      "KR": "짐비트 30"
+    }
   }
 }

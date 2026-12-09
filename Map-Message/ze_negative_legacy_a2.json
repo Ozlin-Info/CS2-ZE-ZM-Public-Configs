@@ -1,29 +1,54 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Special Thanks: Airvulpes": {
     "Translation": "Special Thanks: Airvulpes",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "专辑中文名: Airvulpes",
+      "TW": "專輯中文名: Airvulpes",
+      "US": "Special Thanks: Airvulpes",
+      "JP": "特別のおかげ:エアウルペス",
+      "KR": "특별 감사: Airvulpes"
+    }
   },
   "Test Server: Possession": {
     "Translation": "Test Server: Possession",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "测试服务器:持有",
+      "TW": "測試伺服器:持有",
+      "US": "Test Server: Possession",
+      "JP": "テストサーバー:所有権",
+      "KR": "테스트 서버 : 소유"
+    }
   },
   "15 Seconds": {
     "Translation": "15 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "15秒",
+      "TW": "15秒",
+      "US": "15s",
+      "JP": "15秒",
+      "KR": "15초"
+    }
   },
   "10 Seconds": {
     "Translation": "10 Seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒",
+      "TW": "10秒",
+      "US": "10s",
+      "JP": "10秒",
+      "KR": "10초"
+    }
   }
 }

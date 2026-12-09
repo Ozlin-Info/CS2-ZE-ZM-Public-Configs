@@ -1,64 +1,145 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "fire!!!": {
     "Translation": "fire!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火啊!!!",
+      "TW": "火啊!!!",
+      "US": "fire!!!",
+      "JP": "火事!!!",
+      "KR": "화재가 발생해요!!"
+    }
   },
   " wait 60s ": {
     "Translation": " wait 60s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 60 秒！",
+      "TW": "等 60 秒！",
+      "US": "wait 60s",
+      "JP": "60秒待て！",
+      "KR": "60초 기다려!"
+    }
   },
   " “我不知道，但是我不能往回走” ": {
     "Translation": " “我不知道，但是我不能往回走” ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“我不知道，但是我不能往回走”",
+      "TW": "“我不知道，但是我不能往回走”",
+      "US": "“I don’t know, but I can’t go back.”",
+      "JP": "「知らないけど、戻ってこない」",
+      "KR": "“나는 모르겠지만, 나는 돌아갈 수 없다.”"
+    }
   },
   " wait 42s ": {
     "Translation": " wait 42s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 42 秒！",
+      "TW": "等 42 秒！",
+      "US": "wait 42s",
+      "JP": "42秒待て！",
+      "KR": "42초 기다려!"
+    }
   },
   " wait 50s ": {
     "Translation": " wait 50s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 50 秒！",
+      "TW": "等 50 秒！",
+      "US": "wait 50s",
+      "JP": "50秒待て！",
+      "KR": "50초 기다려!"
+    }
   },
   " wait 40s ": {
     "Translation": " wait 40s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 40 秒！",
+      "TW": "等 40 秒！",
+      "US": "wait 40s",
+      "JP": "40秒待て！",
+      "KR": "40초 기다려!"
+    }
   },
   " “或许我真的想逃避现实，但这里真的很好，不是吗？我想象它们很和善，然后迷失……” ": {
     "Translation": " “或许我真的想逃避现实，但这里真的很好，不是吗？我想象它们很和善，然后迷失……” ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "“或许我真的想逃避现实，但这里真的很好，不是吗？我想象它们很和善，然后迷失……”",
+      "TW": "“或許我真的想逃避現實，但這裡真的很好，不是嗎？我想象它們很和善，然後迷失……”",
+      "US": "“Maybe I really want to escape the reality, but it’s really good here, right?",
+      "JP": "「現実から逃げたいと思っているかもしれないが、ここは本当に良かったのだろうか?それらはとても良かったのだろうか?それから失われたのだろうか?」",
+      "KR": "“어쩌면 나는 정말로 현실에서 탈출하고 싶지만, 여기 정말로 좋은, 아니?"
+    }
   },
   " wait 30s ": {
     "Translation": " wait 30s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 30 秒！",
+      "TW": "等 30 秒！",
+      "US": "wait 30s",
+      "JP": "30秒待て！",
+      "KR": "30초 기다려!"
+    }
   },
   " 别着急，你其实可以慢下来 ": {
     "Translation": " 别着急，你其实可以慢下来 ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "别着急，你其实可以慢下来",
+      "TW": "彆著急，你其實可以慢下來",
+      "US": "Don’t rush, you can slow down.",
+      "JP": "急いでいけないで、ゆっくりとゆっくり。",
+      "KR": "서두르지 말고, 진짜 천천히 움직일 수 있습니다."
+    }
   },
   " wait 20s ": {
     "Translation": " wait 20s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 20 秒！",
+      "TW": "等 20 秒！",
+      "US": "wait 20s",
+      "JP": "20秒待て！",
+      "KR": "20초 기다려!"
+    }
   },
   " wait 25s ": {
     "Translation": " wait 25s ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "等 25 秒！",
+      "TW": "等 25 秒！",
+      "US": "wait 25s",
+      "JP": "25秒待て！",
+      "KR": "25초 기다려!"
+    }
   }
 }

@@ -1,49 +1,106 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "  Level 1  ": {
     "Translation": "  Level 1  ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "第 1 关",
+      "TW": "第 1 關",
+      "US": "Level 1",
+      "JP": "レベル 1",
+      "KR": "레벨 1"
+    }
   },
   " GATE OPENS IN 15 SECONDS ": {
     "Translation": " GATE OPENS IN 15 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "大门将在 15 秒后打开！",
+      "TW": "大門將在 15 秒後開啟！",
+      "US": "Gate opens in 15 seconds!",
+      "JP": "15秒後にゲートが開く！",
+      "KR": "15초 후 정문이 열립니다!"
+    }
   },
   "5 SECONDS LEFT ": {
     "Translation": "5 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "  PLAYER PICKED HURT ITEM   ": {
     "Translation": "  PLAYER PICKED HURT ITEM   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家打了点",
+      "TW": "玩家打了點",
+      "US": "PLAYER PICKED HURT ITEM",
+      "JP": "プレーヤー ハート テーマ",
+      "KR": "플레이어  ⁇ 트 주제"
+    }
   },
   "  PLAYER PICKED FIRE ITEM   ": {
     "Translation": "  PLAYER PICKED FIRE ITEM   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "球迷点火",
+      "TW": "球迷點火",
+      "US": "PLAYER PICKED FIRE ITEM",
+      "JP": "プレイヤー 火の問題",
+      "KR": "플레이어가 화재를 뽑았다."
+    }
   },
   " HOLD FOR 25 SECONDS ": {
     "Translation": " HOLD FOR 25 SECONDS ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
+      "US": "HOLD FOR 25 SECONDS",
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
+    }
   },
   " 5 SECONDS LEFT ": {
     "Translation": " 5 SECONDS LEFT ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 5 秒！",
+      "TW": "還剩 5 秒！",
+      "US": "5 seconds left!",
+      "JP": "残り5秒！",
+      "KR": "5초 남았습니다!"
+    }
   },
   "  PLAYER PICKED SLOW ITEM   ": {
     "Translation": "  PLAYER PICKED SLOW ITEM   ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "玩家 点击 缓慢 主题",
+      "TW": "玩家 點選 緩慢 主題",
+      "US": "PLAYER PICKED SLOW ITEM",
+      "JP": "プレーヤー ゆっくり テーマ",
+      "KR": "플레이어가 늦게 늦게 늦게"
+    }
   }
 }

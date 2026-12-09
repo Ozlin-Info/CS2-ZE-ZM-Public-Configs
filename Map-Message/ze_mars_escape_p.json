@@ -1,104 +1,249 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "After a long trip to mars you finally land but something strange has happend...": {
     "Translation": "After a long trip to mars you finally land but something strange has happend...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "经过漫长的火星之旅,你终于登陆了,但有什么奇怪的幸福......",
+      "TW": "經過漫長的火星之旅,你終於登陸了,但有什麼奇怪的幸福......",
+      "US": "After a long trip to mars you finally land but something strange has happend...",
+      "JP": "火星への長い旅の後、あなたはようやく着陸しますが、何か不思議なものが幸せに...",
+      "KR": "긴 여행 후에 마침내 당신은 착륙하지만 이상한 무언가가 행복합니다 ..."
+    }
   },
   "Map made by Xquality.": {
     "Translation": "Map made by Xquality.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Xquality.",
+      "TW": "地圖作者：Xquality.",
+      "US": "Map by Xquality.",
+      "JP": "マップ制作：Xquality.",
+      "KR": "맵 제작: Xquality."
+    }
   },
   "Security airlock closing.": {
     "Translation": "Security airlock closing.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "安全空气锁关闭。",
+      "TW": "安全空氣鎖關閉。",
+      "US": "Security airlock closing.",
+      "JP": "セキュリティエアロック閉鎖",
+      "KR": "안전 공기 닫기"
+    }
   },
   "Mini airlock opening in 5.": {
     "Translation": "Mini airlock opening in 5.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "小型空气锁在5点开启。",
+      "TW": "小型空氣鎖在5點開啟。",
+      "US": "Mini airlock opening in 5.",
+      "JP": "ミニエアロックのオープン5",
+      "KR": "미니 공기 잠금 5에서 열립니다."
+    }
   },
   "Power generator Offline.": {
     "Translation": "Power generator Offline.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电源发电机 Offline",
+      "TW": "電源發電機 Offline",
+      "US": "Power generator Offline.",
+      "JP": "電源発電機 Offline",
+      "KR": "오프라인 전원 발전기"
+    }
   },
   "Power generator waiting for restart.": {
     "Translation": "Power generator waiting for restart.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电源发电机等待重新启动。",
+      "TW": "電源發電機等待重新啟動。",
+      "US": "Power generator waiting for restart.",
+      "JP": "再起動を待つエネルギー発電機。",
+      "KR": "전원 발전기는 다시 시작하기를 기다리고 있습니다."
+    }
   },
   "Airlock opening in 20 secs.": {
     "Translation": "Airlock opening in 20 secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空气锁在20秒内打开。",
+      "TW": "空氣鎖在20秒內開啟。",
+      "US": "Airlock opening in 20 secs.",
+      "JP": "エアロックは20秒で開きます。",
+      "KR": "공기 잠금은 20초에 열립니다."
+    }
   },
   "Power Generator Online.": {
     "Translation": "Power Generator Online.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电源发电机在线",
+      "TW": "電源發電機線上",
+      "US": "Power Generator Online.",
+      "JP": "Power Generator オンライン",
+      "KR": "전원 발전기 온라인"
+    }
   },
   "Airlock opening in 15 secs.": {
     "Translation": "Airlock opening in 15 secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空气锁在15秒内打开。",
+      "TW": "空氣鎖在15秒內開啟。",
+      "US": "Airlock opening in 15 secs.",
+      "JP": "15秒でエアロックをオープン",
+      "KR": "공기 잠금 15초에 열립니다."
+    }
   },
   "Airlock opening in 10 secs.": {
     "Translation": "Airlock opening in 10 secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空气锁在10秒内打开。",
+      "TW": "空氣鎖在10秒內開啟。",
+      "US": "Airlock opening in 10 secs.",
+      "JP": "エアロックは10秒で開きます。",
+      "KR": "공기 잠금 10초에 열립니다."
+    }
   },
   "Airlock opening in 5 secs.": {
     "Translation": "Airlock opening in 5 secs.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "空气锁在5秒内打开",
+      "TW": "空氣鎖在5秒內開啟",
+      "US": "Airlock opening in 5 secs.",
+      "JP": "エアロックは5秒で開きます。",
+      "KR": "공기 잠금은 5초 안에 열립니다."
+    }
   },
   "Airlock opening.": {
     "Translation": "Airlock opening.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Airlock 开启",
+      "TW": "Airlock 開啟",
+      "US": "Airlock opening.",
+      "JP": "エアロックオープン",
+      "KR": "Airlock 열기"
+    }
   },
   "Bunker closing in 60 secs": {
     "Translation": "Bunker closing in 60 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "60秒内关闭公园",
+      "TW": "60秒內關閉公園",
+      "US": "Bunker closing in 60 secs",
+      "JP": "ブンカー 60秒で閉鎖",
+      "KR": "60세기 동안 벤커 닫기"
+    }
   },
   "Pole doors closing.": {
     "Translation": "Pole doors closing.",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "⁇ 门关闭。",
+      "TW": "⁇ 門關閉。",
+      "US": "Pole doors closing.",
+      "JP": "ポールドアが閉まっている。",
+      "KR": "폴 문이 닫혀있다."
+    }
   },
   "Bunker closing in 40 secs": {
     "Translation": "Bunker closing in 40 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "40秒内关闭公园",
+      "TW": "40秒內關閉公園",
+      "US": "Bunker closing in 40 secs",
+      "JP": "ブンカー 40秒で閉鎖",
+      "KR": "40세기 동안 벤커 닫기"
+    }
   },
   "Bunker closing in 20 secs": {
     "Translation": "Bunker closing in 20 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "20秒内关闭公园",
+      "TW": "20秒內關閉公園",
+      "US": "Bunker closing in 20 secs",
+      "JP": "ブンカー閉鎖20秒",
+      "KR": "20세기 동안 벤커 닫기"
+    }
   },
   "Bunker closing in 10 secs": {
     "Translation": "Bunker closing in 10 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "10秒钟内关闭布纳克",
+      "TW": "10秒鐘內關閉布納克",
+      "US": "Bunker closing in 10 secs",
+      "JP": "ブンカー閉鎖 10秒",
+      "KR": "벤커 닫기 10초"
+    }
   },
   "Bunker closing in 5 secs": {
     "Translation": "Bunker closing in 5 secs",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Bunker closing in 5 secs",
+      "JP": "ブンカー5秒で閉鎖",
+      "KR": "벤커 닫기 5초"
+    }
   },
   "Marslab self-destructing in...": {
     "Translation": "Marslab self-destructing in...",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "马斯拉布自毁在...",
+      "TW": "馬斯拉布自毀在...",
+      "US": "Marslab self-destructing in...",
+      "JP": "マルシェルは自滅の...",
+      "KR": "마르슬라브는 자기 파괴에 ..."
+    }
   }
 }

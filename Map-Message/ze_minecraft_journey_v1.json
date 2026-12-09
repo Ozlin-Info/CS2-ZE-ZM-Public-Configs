@@ -1,54 +1,119 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "= = = WARNING HUMANS 1/2 : You can't go never by water.  = = =": {
     "Translation": "= = = WARNING HUMANS 1/2 : You can't go never by water.  = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= = = 警告人 1/2 : 你永远不能通过水去。",
+      "TW": "= = = 警告人 1/2 : 你永遠不能透過水去。",
+      "US": "= = = WARNING HUMANS 1/2 : You can't go never by water.  = = =",
+      "JP": "= = = 警告 ヒューマン 1/2 : あなたは決して水で行くことはできません。",
+      "KR": "= = = 경고 인간 1/2 : 당신은 결코 물로 갈 수 없습니다. = = ="
+    }
   },
   "= = = WARNING HUMANS 2/2 : Only zombies can enter.  = = =": {
     "Translation": "= = = WARNING HUMANS 2/2 : Only zombies can enter.  = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= = = 警告人 2/2 : 只有僵尸可以进去。",
+      "TW": "= = = 警告人 2/2 : 只有殭屍可以進去。",
+      "US": "= = = WARNING HUMANS 2/2 : Only zombies can enter.  = = =",
+      "JP": "= = = 警告 ヒューマン 2/2 : ゾンビだけが入ることができます。",
+      "KR": "= = = 경고 인간 2/2 : 좀비만 들어갈 수 있습니다. = = ="
+    }
   },
   "= = = CURRENT ARENA 1 / 8  = = =": {
     "Translation": "= = = CURRENT ARENA 1 / 8  = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "= = = CURRENT ARENA 1 / 8  = = =",
+      "JP": "",
+      "KR": "= = = 현재 아레나 1 / 8 = = ="
+    }
   },
   "= = = 10 Second Doors Opening = = =": {
     "Translation": "= = = 10 Second Doors Opening = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= = = 10 第二门打开 = = =",
+      "TW": "= = = 10 第二門開啟 = = =",
+      "US": "= = = 10 Second Doors Opening = = =",
+      "JP": "",
+      "KR": "= = = 10 두 번째 문 열기 = = ="
+    }
   },
   "= = = Doors Open = = =": {
     "Translation": "= = = Doors Open = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "= = = 门开放 = = =",
+      "TW": "= = = 門開放 = = =",
+      "US": "= = = Doors Open = = =",
+      "JP": "= = = ドアオープン = = =",
+      "KR": "= = = 문 열기 = = ="
+    }
   },
   "= = = CURRENT ARENA 2 / 8  = = =": {
     "Translation": "= = = CURRENT ARENA 2 / 8  = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "= = = CURRENT ARENA 2 / 8  = = =",
+      "JP": "",
+      "KR": "= = = 현재 아레나 2 / 8 = = ="
+    }
   },
   "= = = Jump Down  = = =": {
     "Translation": "= = = Jump Down  = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "= = = Jump Down  = = =",
+      "JP": "ジャンプダウン=ジャンプダウン=",
+      "KR": ""
+    }
   },
   "= = = 5 Second Zombie TP Activating = = =": {
     "Translation": "= = = 5 Second Zombie TP Activating = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "= = = 5 Second Zombie TP Activating = = =",
+      "JP": "",
+      "KR": ""
+    }
   },
   "= = = Zombie TP Activate = = =": {
     "Translation": "= = = Zombie TP Activate = = =",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "= = = Zombie TP Activate = = =",
+      "JP": "= = = ゾンビ TP アクティベート = = =",
+      "KR": ""
+    }
   }
 }

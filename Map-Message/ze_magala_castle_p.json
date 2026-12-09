@@ -1,129 +1,314 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Map created by Cisneros": {
     "Translation": "Map created by Cisneros",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Cisneros",
+      "TW": "地圖作者：Cisneros",
+      "US": "Map by Cisneros",
+      "JP": "マップ制作：Cisneros",
+      "KR": "맵 제작: Cisneros"
+    }
   },
   "The door will open in 5 seconds": {
     "Translation": "The door will open in 5 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   "Objetive: survive escaping the castle": {
     "Translation": "Objetive: survive escaping the castle",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "目标:逃离城堡的生存",
+      "TW": "目標:逃離城堡的生存",
+      "US": "Objetive: survive escaping the castle",
+      "JP": "目標:城から逃げて生き残る",
+      "KR": "목표 : 성을 탈출하여 살아남기"
+    }
   },
   "Hold the door until the door open": {
     "Translation": "Hold the door until the door open",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持门,直到门开。",
+      "TW": "保持門,直到門開。",
+      "US": "Hold the door until the door open",
+      "JP": "ドアが開くまでドアを閉じる。",
+      "KR": "문이 열릴 때까지 문을 두십시오."
+    }
   },
   "The door will open soon": {
     "Translation": "The door will open soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门就要开了！",
+      "TW": "門就要開了！",
+      "US": "The door will open soon!",
+      "JP": "まもなく扉が開く！",
+      "KR": "곧 문이 열립니다!"
+    }
   },
   "Hold this position, the elevators leaves soon": {
     "Translation": "Hold this position, the elevators leaves soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置,电梯很快离开",
+      "TW": "保持這個位置,電梯很快離開",
+      "US": "Hold this position, the elevators leaves soon",
+      "JP": "この位置を維持し、エレベーターはすぐに離れる。",
+      "KR": "이 위치를 유지하십시오, 엘리베이터는 곧 떠날 것입니다."
+    }
   },
   "Hold this position": {
     "Translation": "Hold this position",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个立场",
+      "TW": "保持這個立場",
+      "US": "Hold this position",
+      "JP": "この立場を守る",
+      "KR": "이 위치를 유지하라"
+    }
   },
   "Defend a little bit more": {
     "Translation": "Defend a little bit more",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守一点点",
+      "TW": "防守一點點",
+      "US": "Defend a little bit more",
+      "JP": "もう少し防御する",
+      "KR": "조금 더 방어하라"
+    }
   },
   "The door will open in 45 seconds": {
     "Translation": "The door will open in 45 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 45 秒后打开！",
+      "TW": "門將在 45 秒後開啟！",
+      "US": "Door opens in 45 seconds!",
+      "JP": "45秒後に扉が開く！",
+      "KR": "45초 후 문이 열립니다!"
+    }
   },
   "The door will open in 15 seconds": {
     "Translation": "The door will open in 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 15 秒后打开！",
+      "TW": "門將在 15 秒後開啟！",
+      "US": "Door opens in 15 seconds!",
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
+    }
   },
   "Hold this position for 15 seconds": {
     "Translation": "Hold this position for 15 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置15秒",
+      "TW": "保持這個位置15秒",
+      "US": "Hold this position for 15 seconds",
+      "JP": "このポジションを15秒間保つ。",
+      "KR": "이 위치를 15 초 동안 유지하십시오."
+    }
   },
   "Hold this position for 20 seconds": {
     "Translation": "Hold this position for 20 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个位置20秒",
+      "TW": "保持這個位置20秒",
+      "US": "Hold this position for 20 seconds",
+      "JP": "このポジションを20秒間保つ。",
+      "KR": "이 위치를 20 초 동안 유지하십시오."
+    }
   },
   "RUN!!!": {
     "Translation": "RUN!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN!!!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "Shoot door!!!": {
     "Translation": "Shoot door!!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "",
+      "TW": "",
+      "US": "Shoot door!!!",
+      "JP": "ショットドア!!!",
+      "KR": "문을 쏘아라!!"
+    }
   },
   "RUN!!": {
     "Translation": "RUN!!",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "快跑！",
+      "TW": "快跑！",
+      "US": "RUN!!",
+      "JP": "走れ！",
+      "KR": "달려!"
+    }
   },
   "The boat leave in 35 seconds": {
     "Translation": "The boat leave in 35 seconds",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船在35秒内离开",
+      "TW": "船在35秒內離開",
+      "US": "The boat leave in 35 seconds",
+      "JP": "船は35秒で出る。",
+      "KR": "35초 안에 배를 떠나다."
+    }
   },
   "The boat is here!!, defend a little bit more": {
     "Translation": "The boat is here!!, defend a little bit more",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "船是这里的!!!,防守一点点更多",
+      "TW": "船是這裡的!!!,防守一點點更多",
+      "US": "The boat is here!!, defend a little bit more",
+      "JP": "ボートはここに!! もう少し防御する",
+      "KR": "배는 여기에있다!!, 약간 더 방어"
+    }
   },
   " The door will open in 25 seconds ": {
     "Translation": " The door will open in 25 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 25 秒后打开！",
+      "TW": "門將在 25 秒後開啟！",
+      "US": "Door opens in 25 seconds!",
+      "JP": "25秒後に扉が開く！",
+      "KR": "25초 후 문이 열립니다!"
+    }
   },
   " Hold this position ": {
     "Translation": " Hold this position ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "保持这个立场",
+      "TW": "保持這個立場",
+      "US": "Hold this position",
+      "JP": "この立場を守る",
+      "KR": "이 위치를 유지하라"
+    }
   },
   " The door will open soon": {
     "Translation": " The door will open soon",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门就要开了！",
+      "TW": "門就要開了！",
+      "US": "The door will open soon!",
+      "JP": "まもなく扉が開く！",
+      "KR": "곧 문이 열립니다!"
+    }
   },
   " Defend a little bit more! ": {
     "Translation": " Defend a little bit more! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守一点!",
+      "TW": "防守一點!",
+      "US": "Defend a little bit more!",
+      "JP": "もう少し守ってください!",
+      "KR": "조금 더 방어하라!"
+    }
   },
   " The door will open in 5 seconds ": {
     "Translation": " The door will open in 5 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "门将在 5 秒后打开！",
+      "TW": "門將在 5 秒後開啟！",
+      "US": "Door opens in 5 seconds!",
+      "JP": "5秒後に扉が開く！",
+      "KR": "5초 후 문이 열립니다!"
+    }
   },
   " The elevator will leave in 35 seconds ": {
     "Translation": " The elevator will leave in 35 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "电梯将在 35 秒后离开！",
+      "TW": "電梯將在 35 秒後離開！",
+      "US": "The elevator will leave in 35 seconds",
+      "JP": "35秒後にエレベーターが出発する！",
+      "KR": "35초 후 엘리베이터가 출발합니다!"
+    }
   },
   " Defend the ladder 15 seconds ": {
     "Translation": " Defend the ladder 15 seconds ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "防守楼梯15秒",
+      "TW": "防守樓梯15秒",
+      "US": "Defend the ladder 15 seconds",
+      "JP": "",
+      "KR": ""
+    }
   }
 }

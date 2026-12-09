@@ -1,19 +1,28 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Map made by Lup4n. ": {
     "Translation": " Map made by Lup4n. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "地图作者：Lup4n.",
+      "TW": "地圖作者：Lup4n.",
+      "US": "Map by Lup4n.",
+      "JP": "マップ制作：Lup4n.",
+      "KR": "맵 제작: Lup4n."
+    }
   },
   " Follow the pipe, to dodge anti personal mine!!! ": {
     "Translation": " Follow the pipe, to dodge anti personal mine!!! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "跟随管道,以防私人矿井!!!",
+      "TW": "跟隨管道,以防私人礦井!!!",
+      "US": "Follow the pipe, to dodge anti personal mine!!!",
+      "JP": "パイプに従って、反個人鉱山を吹き飛ばす!!!",
+      "KR": "파이프를 따르고, 항 개인 광산을 탐색하십시오!!!"
+    }
   }
 }

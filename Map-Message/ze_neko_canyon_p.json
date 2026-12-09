@@ -1,39 +1,80 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   " Rocket leaving in 8 seconds. ": {
     "Translation": " Rocket leaving in 8 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火箭在8秒内离开。",
+      "TW": "火箭在8秒內離開。",
+      "US": "Rocket leaving in 8 seconds.",
+      "JP": "ロケットは8秒で出る。",
+      "KR": "8초만에 로켓을 꺼내다."
+    }
   },
   " Nuke will explode in 50 seconds. ": {
     "Translation": " Nuke will explode in 50 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基将在50秒内爆炸。",
+      "TW": "諾基將在50秒內爆炸。",
+      "US": "Nuke will explode in 50 seconds.",
+      "JP": "Nukeは50秒で爆発する。",
+      "KR": "노크는 50초 안에 폭발할 것이다."
+    }
   },
   " Nuke will explode in 30 seconds. ": {
     "Translation": " Nuke will explode in 30 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺克将在30秒内爆炸。",
+      "TW": "諾克將在30秒內爆炸。",
+      "US": "Nuke will explode in 30 seconds.",
+      "JP": "30秒で爆発する。",
+      "KR": "30초 안에 노크가 폭발할 것이다."
+    }
   },
   " Nuke will explode in 10 seconds. ": {
     "Translation": " Nuke will explode in 10 seconds. ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺克将在10秒内爆炸。",
+      "TW": "諾克將在10秒內爆炸。",
+      "US": "Nuke will explode in 10 seconds.",
+      "JP": "ノークは10秒で爆発する。",
+      "KR": "노크는 10초 안에 폭발할 것이다."
+    }
   },
   " NUKE WILL EXPLODE IN 5 SECONDS! ": {
     "Translation": " NUKE WILL EXPLODE IN 5 SECONDS! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "NUKE将在5秒内爆发!",
+      "TW": "NUKE將在5秒內爆發!",
+      "US": "NUKE WILL EXPLODE IN 5 SECONDS!",
+      "JP": "5秒でNUKEが爆発する!",
+      "KR": "5초 안에 노크가 쏟아질 것이다!"
+    }
   },
   " Nuke impact! ": {
     "Translation": " Nuke impact! ",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚影响!",
+      "TW": "諾基亞影響!",
+      "US": "Nuke impact!",
+      "JP": "NUKEの影響!",
+      "KR": "니키의 영향!"
+    }
   }
 }

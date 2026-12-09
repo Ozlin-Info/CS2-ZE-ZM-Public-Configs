@@ -1,119 +1,288 @@
 {
-  "MapTextTranslation": {
-    "MapTextTranslation": {
-      "Translation": "Translated Text",
-      "M-Bool": true,
-      "Value": 0
-    }
-  },
   "Modified by Reflelia": {
     "Translation": "Modified by Reflelia",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "由 Reflelia 修改",
+      "TW": "由 Reflelia 修改",
+      "US": "Modified by Reflelia",
+      "JP": "改正 Reflelia",
+      "KR": "Reflelia에 의해 수정"
+    }
   },
   "Special Thanks to Mentalspin": {
     "Translation": "Special Thanks to Mentalspin",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "特别感谢Mentalspin",
+      "TW": "特別感謝Mentalspin",
+      "US": "Special Thanks to Mentalspin",
+      "JP": "Mentalspinのおかげで",
+      "KR": "정신적 스핀에 대한 특별한 감사"
+    }
   },
   "50 SECONDS LEFT": {
     "Translation": "50 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 50 秒！",
+      "TW": "還剩 50 秒！",
+      "US": "50 seconds left!",
+      "JP": "残り50秒！",
+      "KR": "50초 남았습니다!"
+    }
   },
   "WARM UP ROUIND": {
     "Translation": "WARM UP ROUIND",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖周围",
+      "TW": "溫暖周圍",
+      "US": "WARM UP ROUIND",
+      "JP": "温暖化 ルーインド",
+      "KR": "뜨거운 링크"
+    }
   },
   "40 SECONDS LEFT": {
     "Translation": "40 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 40 秒！",
+      "TW": "還剩 40 秒！",
+      "US": "40 seconds left!",
+      "JP": "残り40秒！",
+      "KR": "40초 남았습니다!"
+    }
   },
   "30 SECONDS LEFT": {
     "Translation": "30 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 30 秒！",
+      "TW": "還剩 30 秒！",
+      "US": "30 seconds left!",
+      "JP": "残り30秒！",
+      "KR": "30초 남았습니다!"
+    }
   },
   "20 SECONDS LEFT": {
     "Translation": "20 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 20 秒！",
+      "TW": "還剩 20 秒！",
+      "US": "20 seconds left!",
+      "JP": "残り20秒！",
+      "KR": "20초 남았습니다!"
+    }
   },
   "10 SECONDS LEFT": {
     "Translation": "10 SECONDS LEFT",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "还剩 10 秒！",
+      "TW": "還剩 10 秒！",
+      "US": "10 seconds left!",
+      "JP": "残り10秒！",
+      "KR": "10초 남았습니다!"
+    }
   },
   "WARM UP ROUND END": {
     "Translation": "WARM UP ROUND END",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "温暖 周末",
+      "TW": "溫暖 週末",
+      "US": "WARM UP ROUND END",
+      "JP": "温暖化 ラウンド・エンド",
+      "KR": "뜨거운 뜨거운 끝"
+    }
   },
   "CURRENT MODE NORMAL": {
     "Translation": "CURRENT MODE NORMAL",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "正常时尚",
+      "TW": "正常時尚",
+      "US": "CURRENT MODE NORMAL",
+      "JP": "現状モード 正常",
+      "KR": "현재 모드 정상"
+    }
   },
   "CURRENT MODE CUSTOM": {
     "Translation": "CURRENT MODE CUSTOM",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "现行时尚客户端",
+      "TW": "現行時尚客戶端",
+      "US": "CURRENT MODE CUSTOM",
+      "JP": "現時点のお客様",
+      "KR": "현재의 고객 모드"
+    }
   },
   "grenade picked up": {
     "Translation": "grenade picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "火箭被抓获",
+      "TW": "火箭被抓獲",
+      "US": "grenade picked up",
+      "JP": "グラナダが取り上げられた。",
+      "KR": "그레나다가 끌려갔다."
+    }
   },
   "Nuke launched": {
     "Translation": "Nuke launched",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "诺基亚启动",
+      "TW": "諾基亞啟動",
+      "US": "Nuke launched",
+      "JP": "NUKE 発売",
+      "KR": "NUKE 출시"
+    }
   },
   "Jump portal opened": {
     "Translation": "Jump portal opened",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "Jump 门户开放",
+      "TW": "Jump 門戶開放",
+      "US": "Jump portal opened",
+      "JP": "ジャンプポータル開設",
+      "KR": "Jump 포털 개방"
+    }
   },
   "5": {
     "Translation": "5",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "5",
+      "TW": "5",
+      "US": "5",
+      "JP": "5",
+      "KR": "5"
+    }
   },
   "4": {
     "Translation": "4",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "4",
+      "TW": "4",
+      "US": "4",
+      "JP": "4",
+      "KR": "4"
+    }
   },
   "3": {
     "Translation": "3",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "3",
+      "TW": "3",
+      "US": "3",
+      "JP": "3",
+      "KR": "3"
+    }
   },
   "Heal picked up": {
     "Translation": "Heal picked up",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "康复 收拾",
+      "TW": "康復 收拾",
+      "US": "Heal picked up",
+      "JP": "癒しを上げる",
+      "KR": "치유가 올라온다"
+    }
   },
   "2": {
     "Translation": "2",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "2",
+      "TW": "2",
+      "US": "2",
+      "JP": "2",
+      "KR": "2"
+    }
   },
   "1": {
     "Translation": "1",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "1",
+      "TW": "1",
+      "US": "1",
+      "JP": "1",
+      "KR": "1"
+    }
   },
   "Nuke impact": {
     "Translation": "Nuke impact",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "NUKE 影响",
+      "TW": "NUKE 影響",
+      "US": "Nuke impact",
+      "JP": "NUKE 影響",
+      "KR": "NUKE 영향"
+    }
   },
   "bunnyhopping enable": {
     "Translation": "bunnyhopping enable",
     "M-Bool": true,
-    "Value": 0
+    "Value": 0,
+    "Timer": -1,
+    "MultiLang": {
+      "CN": "⁇   ⁇  允许",
+      "TW": "⁇   ⁇  允許",
+      "US": "bunnyhopping enable",
+      "JP": "ブンニーハッピング可能",
+      "KR": "BUNNYHOPP는 가능하다"
+    }
   }
 }
