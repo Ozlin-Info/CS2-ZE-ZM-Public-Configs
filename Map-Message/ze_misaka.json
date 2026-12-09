@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在20秒后启用",
+      "TW": "傳送門將在20秒後啟用",
       "US": "teleport will be enabled in 20 seconds",
       "JP": "テレポートは20秒で起動します。",
       "KR": "텔레포트는 20초 안에 활성화될 예정입니다."
@@ -57,8 +57,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在10秒后启用",
+      "TW": "傳送門將在10秒後啟用",
       "US": "teleport will be enabled in 10 seconds",
       "JP": "テレポートは10秒で起動します。",
       "KR": "텔레포트는 10초 안에 활성화될 예정입니다."
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "人类已传送",
+      "TW": "人類已傳送",
       "US": "human teleported",
       "JP": "人間テレポート",
       "KR": "인간 텔레포트"
@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸即将被传送",
+      "TW": "殭屍即將被傳送",
       "US": "zombie will be teleported soon",
       "JP": "ゾンビはすぐにテレポートされる。",
       "KR": "좀비는 곧 텔레포트 될 것입니다."
@@ -265,8 +265,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有5秒可以移动",
+      "TW": "還有5秒可以移動",
       "US": "5 seconds to move",
       "JP": "移動する5秒",
       "KR": "이동하기 위한 5초"
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 战将在10秒后开始",
+      "TW": "Boss 戰將在10秒後開始",
       "US": "boss fight will begin in 10 seconds",
       "JP": "ボス戦は10秒で始まる。",
-      "KR": ""
+      "KR": "보스전이 10초 후 시작됩니다"
     }
   },
   " defeat the boss ": {
@@ -317,8 +317,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "小心！你们只有120秒击败 Boss",
+      "TW": "小心！你們只有120秒擊敗 Boss",
       "US": "Be Careful! You only have 120 seconds to defeat the boss",
       "JP": "ボスに打ち負かすのに120秒しかない。",
       "KR": "당신은 보스를 이길 수있는 단지 120 초가 있습니다."

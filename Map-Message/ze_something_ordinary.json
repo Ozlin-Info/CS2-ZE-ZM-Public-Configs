@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸传送门已启动！",
+      "TW": "殭屍傳送門已啟動！",
       "US": "## ZOMBIE TELEPORT ACTIVATED! ##",
       "JP": "",
-      "KR": ""
+      "KR": "좀비 순간이동 포털이 활성화되었습니다!"
     }
   },
   "## DOOR OPENS 10 SECONDS ##": {
@@ -395,8 +395,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在25秒后关闭！",
+      "TW": "傳送門將在25秒後關閉！",
       "US": "## TELEPORT CLOSED IN 25 SECONDS! ##",
       "JP": "",
       "KR": "## 25초 안에 텔레포트가 닫혀있다! ##"
@@ -408,8 +408,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在20秒后关闭！",
+      "TW": "傳送門將在20秒後關閉！",
       "US": "## TELEPORT CLOSED IN 20 SECONDS! ##",
       "JP": "",
       "KR": "## 20초 안에 텔레포트가 닫혀있다! ##"
@@ -421,8 +421,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在5秒后关闭！",
+      "TW": "傳送門將在5秒後關閉！",
       "US": "## TELEPORT CLOSED IN 5 SECONDS! ##",
       "JP": "",
       "KR": "## 5초 안에 텔레포트가 닫혀있다! ##"
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门已关闭！",
+      "TW": "傳送門已關閉！",
       "US": "## TELEPORT CLOSED!!! ##",
       "JP": "",
-      "KR": ""
+      "KR": "순간이동 포털이 닫혔습니다!"
     }
   },
   "## STAGE 1 COMPLETED ##": {

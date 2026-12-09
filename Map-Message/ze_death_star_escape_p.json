@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "右侧电梯将在10秒后离开",
+      "TW": "右側電梯將在10秒後離開",
       "US": "Right-Elevator leaving in 10 seconds",
       "JP": "10秒で右エレベーターを出る",
       "KR": "오른쪽 엘리베이터가 10초 만에 떠난다."
@@ -200,10 +200,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "左侧电梯将在10秒后离开",
+      "TW": "左側電梯將在10秒後離開",
       "US": "Left-Elevator leaving in 10 seconds",
-      "JP": "",
+      "JP": "左のエレベーターが10秒後に出発します",
       "KR": "10초 만에 왼쪽 엘리베이터를 떠난다."
     }
   },

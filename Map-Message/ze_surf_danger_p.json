@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "所有玩家将在30秒后传送",
+      "TW": "所有玩家將在30秒後傳送",
       "US": "Teleporting everyone in 30 sec",
       "JP": "30秒で全員をテレポートする",
       "KR": "모든 사람을 30초 안에 전송합니다."
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "所有玩家将在5秒后传送",
+      "TW": "所有玩家將在5秒後傳送",
       "US": "Teleporting everyone in 5 sec",
       "JP": "5秒で全員をテレポートする",
       "KR": "모든 사람을 5초 안에 전송"
@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "正在传送所有人类……",
+      "TW": "正在傳送所有人類……",
       "US": "Teleporting all humans...",
       "JP": "すべての人間をテレポートする...",
       "KR": "모든 인간을 전송하는 ..."
@@ -187,10 +187,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "正在传送所有僵尸……",
+      "TW": "正在傳送所有殭屍……",
       "US": "Teleporting all Zombies...",
-      "JP": "",
+      "JP": "ゾンビ側全員を転送中……",
       "KR": "모든 좀비를 전송하는 ..."
     }
   },
@@ -226,8 +226,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门将在20秒后开启",
+      "TW": "傳送門將在20秒後開啟",
       "US": "Teleport enable in 20 sec",
       "JP": "",
       "KR": "텔레포트는 20초 안에 가능하다."

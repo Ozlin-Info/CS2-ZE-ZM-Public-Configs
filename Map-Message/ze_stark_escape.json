@@ -308,7 +308,7 @@
       "TW": "殭屍之門開放",
       "US": "Zombie door is opening",
       "JP": "ゾンビの扉が開かれている。",
-      "KR": ""
+      "KR": "좀비 쪽 문이 열리고 있습니다"
     }
   },
   "Finish the parkour quickly.": {
@@ -356,8 +356,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还剩20秒僵尸就会传送，快跑！",
+      "TW": "還剩20秒殭屍就會傳送，快跑！",
       "US": "20 seconds left until the zombie teleports. RUN",
       "JP": "ゾンビのテレポートまで残る20秒。",
       "KR": "좀비 텔레포트까지 20초 남았습니다."
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸通道的门已打开！",
+      "TW": "殭屍通道的門已開啟！",
       "US": "ZOMBIE DOOR OPENED !",
       "JP": "ゾンビのドアがオープン!",
-      "KR": ""
+      "KR": "좀비 쪽 문이 열렸습니다!"
     }
   },
   "Go to the exit door, zombies will come soon.": {
@@ -568,7 +568,7 @@
       "TW": "跑步,電梯將在10秒內關閉。",
       "US": "Run Run, The elevator will close in 10 seconds.",
       "JP": "エレベーターは10秒で閉まります。",
-      "KR": ""
+      "KR": "어서 뛰어! 엘리베이터 문이 10초 후 닫힌다"
     }
   },
   "Zombie doors will open in 20 seconds.": {
@@ -603,11 +603,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸通道的门开了",
+      "TW": "殭屍通道的門開了",
       "US": "Zombie doors open",
       "JP": "ゾンビのドアがオープン",
-      "KR": ""
+      "KR": "좀비 쪽 문이 열렸습니다"
     }
   },
   "Test Server :  Mapeadores | GFL": {

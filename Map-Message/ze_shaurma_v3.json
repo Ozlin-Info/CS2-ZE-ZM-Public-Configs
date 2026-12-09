@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "在下水道守40秒",
+      "TW": "在下水道守40秒",
       "US": "Defend in the sewers for 40 seconds",
-      "JP": "",
-      "KR": ""
+      "JP": "下水道を40秒間守れ",
+      "KR": "하수도에서 40초 동안 방어해!"
     }
   },
   " 5 SECONDS!!! ": {
@@ -278,10 +278,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "所有玩家将在15秒后传送到停车场！",
+      "TW": "所有玩家將在15秒後傳送到停車場！",
       "US": "Teleporting everyone to the parking lot in 15 seconds!",
-      "JP": "",
+      "JP": "15秒後に全員を駐車場へ転送します！",
       "KR": "모든 사람을 15초 안에 주차장으로 전송합니다!"
     }
   },
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "所有玩家将在15秒后传送到仓库！",
+      "TW": "所有玩家將在15秒後傳送到倉庫！",
       "US": "Teleporting everyone to the warehouse in 15 seconds!",
-      "JP": "",
-      "KR": ""
+      "JP": "15秒後に全員を倉庫へ転送します！",
+      "KR": "모두 15초 후 창고로 순간이동합니다!"
     }
   },
   " Defend the warehouse for 10 seconds! ": {
@@ -464,7 +464,7 @@
       "TW": "5秒後!回來吧!",
       "US": "5 Seconds left! Get back!",
       "JP": "5分後!戻ってくる!",
-      "KR": ""
+      "KR": "5초 남았다! 뒤로 빠져!"
     }
   },
   " Shoot off remaining zombies! ": {
