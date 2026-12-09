@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "四年后……",
+      "TW": "四年後……",
       "US": "+ 4 Years Later... +",
       "JP": "4年後・・・+",
       "KR": "+ 4 년 후 ... +"
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快撤！接下来的 5 秒内僵尸会传送！",
+      "TW": "快撤！接下來的 5 秒內殭屍會傳送！",
       "US": "+ Fall Back Guys, Zombies Teleporting For 5 Seconds... +",
-      "JP": "",
-      "KR": ""
+      "JP": "後退しろ！ これから5秒間、ゾンビが転送される！",
+      "KR": "후퇴해! 앞으로 5초 동안 좀비가 순간이동한다!"
     }
   },
   "+ 20 Seconds Defend For Strong Defend... +": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快跑！接下来的 5 秒内僵尸会传送！",
+      "TW": "快跑！接下來的 5 秒內殭屍會傳送！",
       "US": "+ Run Boys, Zombies Teleporting For 5 Seconds... +",
       "JP": "ラン・ボーイズ、ゾンビが5秒間テレポート",
       "KR": ""
@@ -109,10 +109,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快出去！僵尸已经传送过来了！",
+      "TW": "快出去！殭屍已經傳送過來了！",
       "US": "+ Get Out Dudes!, Zombies Teleported... +",
-      "JP": "",
+      "JP": "外へ出ろ！ ゾンビはもう転送された！",
       "KR": "+ Get Out Dudes!, 좀비 텔레포트 ... +"
     }
   },
@@ -213,10 +213,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "大家一起打 RTV！换 Frostdrake！",
+      "TW": "大家一起打 RTV！換 Frostdrake！",
       "US": "+ Everyone RTV! for Frostdrake! +",
-      "JP": "",
+      "JP": "みんなRTVを入力しよう！ Frostdrakeへ！",
       "KR": "+ 모든 RTV! for Frostdrake! +"
     }
   }
