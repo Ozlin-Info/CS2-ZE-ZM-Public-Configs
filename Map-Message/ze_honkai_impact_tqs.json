@@ -148,10 +148,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "守住25秒。5秒后，不在发光范围内的玩家都会被传送",
+      "TW": "守住25秒。5秒後，不在發光範圍內的玩家都會被傳送",
       "US": "Hold For 25seconds,Teleport all players not in the glowing range in 5seconds",
-      "JP": "",
+      "JP": "25秒間守れ。5秒後、発光範囲の外にいるプレイヤーは全員転送される",
       "KR": "25초 동안 유지, 5초 안에 빛나는 범위에 있지 않은 모든 플레이어를 전송"
     }
   }

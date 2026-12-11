@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 战将在10秒后开始！",
+      "TW": "Boss 戰將在10秒後開始！",
       "US": "! 10 sec until boss battle starts !",
       "JP": "! ボス戦開始まで 10 sec !",
-      "KR": ""
+      "KR": "보스전까지 10초!"
     }
   },
   "! ボス戦開始まで 60 sec !": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 战将在60秒后开始！",
+      "TW": "Boss 戰將在60秒後開始！",
       "US": "! 60 sec until boss battle starts !",
       "JP": "! ボス戦開始まで 60 sec !",
-      "KR": ""
+      "KR": "보스전까지 60초!"
     }
   },
   "! 七支刀プログラムを入手した！ !": {
