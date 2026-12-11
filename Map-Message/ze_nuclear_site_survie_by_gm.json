@@ -239,8 +239,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "出生点的正门刚炸开了",
+      "TW": "出生點的正門剛炸開了",
       "US": "PRINCIPAL DOOR AT SPAWN JUST BLOW UP",
       "JP": "スパウンの主なドアは、ただ下がるだけ。",
       "KR": "스파운의 주요 문은 단지 블루 위에 있습니다."
@@ -308,7 +308,7 @@
       "TW": "命令室門將返回5S",
       "US": "THE COMMAND ROOM DOOR WILL REOPEN IN 5S",
       "JP": "コマンドルームドアが5Sで復元",
-      "KR": ""
+      "KR": "지휘실 문이 5초 후 다시 열립니다"
     }
   },
   " THE MINES WILL BLOW UP IN 30S ": {
@@ -385,7 +385,7 @@
       "CN": "接入控制塔门将在5S关闭",
       "TW": "接入控制塔門將在5S關閉",
       "US": "THE DOOR TO ACCESS CONTROL TOWER WILL CLOSE IN 5S",
-      "JP": "",
+      "JP": "管制塔へ通じる扉が5秒後に閉まります",
       "KR": "컨트롤 타워에 접근하는 문은 5S에서 닫힐 것입니다."
     }
   },

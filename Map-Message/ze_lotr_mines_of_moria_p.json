@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "炎魔将在15秒后抵达出生点洞穴和梯子区域",
+      "TW": "炎魔將在15秒後抵達出生點洞穴和梯子區域",
       "US": "Balrog coming to SPAWN CAVE AND LADDER ZONE in 15s",
-      "JP": "",
-      "KR": ""
+      "JP": "バルログが15秒後に初期地点の洞窟と、はしごのエリアに来ます",
+      "KR": "발록이 15초 후 시작 지점 동굴과 사다리 구역에 나타납니다"
     }
   },
   "Resist 30 s": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "（僵尸）通往卡扎督姆之桥的门已打开",
+      "TW": "（殭屍）通往卡扎督姆之橋的門已開啟",
       "US": "(Zombies) The door to Khazad-Dum bridge is now open",
       "JP": "(ゾンビ) Khazad-Dum 橋へのドアが今すぐオープン",
-      "KR": ""
+      "KR": "(좀비) 카자드둠 다리로 가는 문이 열렸습니다"
     }
   },
   "Balrog coming to SUPERIOR STAIRS ZONE in 15s": {
@@ -347,7 +347,7 @@
       "TW": "35年代保護甘道夫!他必須打破橋樑!",
       "US": "Protect Gandalf during 35s! He must break the bridge!",
       "JP": "35年代にガンダルフを守って、橋を破る!",
-      "KR": ""
+      "KR": "간달프를 35초 동안 지켜! 간달프가 다리를 부숴야 해!"
     }
   },
   "Gandalf is gone!": {

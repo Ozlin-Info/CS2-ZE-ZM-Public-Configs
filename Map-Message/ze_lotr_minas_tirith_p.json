@@ -47,7 +47,7 @@
       "CN": "等待更多的球员重新启动或自杀。",
       "TW": "等待更多的球員重新啟動或自殺。",
       "US": "This is the first round. Wait for more players to restart round or suicide.",
-      "JP": "",
+      "JP": "最初のラウンドです。プレイヤーが増えるまで待ってラウンドをやり直すか、自滅してください",
       "KR": "이것은 첫 번째 라운드입니다.더 많은 플레이어가 라운드를 다시 시작하거나 자살 할 때까지 기다리십시오."
     }
   },
@@ -281,8 +281,8 @@
       "CN": "赛事将在五秒钟内开始,检查您的水平,并尝试购买一个项目",
       "TW": "賽事將在五秒鐘內開始,檢查您的水平,並嘗試購買一個專案",
       "US": "THE ROUND WILL START IN FEW SECONDS  CHECK YOUR LEVEL AND PROCEED TO BUY AN ITEM",
-      "JP": "",
-      "KR": ""
+      "JP": "まもなくラウンド開始です。レベルを確認してアイテムを購入してください",
+      "KR": "잠시 후 라운드가 시작됩니다. 레벨을 확인한 뒤 아이템을 구매하세요"
     }
   },
   " THE ROUND HAS STARTED  TAKE ONE OF THE PORTALS  MASSIVE TELEPORTATION IN 20 SECONDS ": {
@@ -291,10 +291,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "回合已经开始！进入任一传送门，20秒后将进行大规模传送",
+      "TW": "回合已經開始！進入任一傳送門，20秒後將進行大規模傳送",
       "US": "THE ROUND HAS STARTED  TAKE ONE OF THE PORTALS  MASSIVE TELEPORTATION IN 20 SECONDS",
-      "JP": "",
+      "JP": "ラウンド開始！いずれかのポータルに入ってください。20秒後に大規模転送が始まります",
       "KR": "라운드는 20초 만에 포털의 대규모 텔레포트 중 하나를 가져왔다."
     }
   },
