@@ -230,7 +230,7 @@
       "TW": "大門開幕式 0 秒",
       "US": "Big Gate Opening | 0 Seconds",
       "JP": "オープニング ビッグゲート 0 秒",
-      "KR": ""
+      "KR": "큰 문 열림 | 0초"
     }
   },
   "White Gate Opening | 30 Seconds": {
@@ -265,8 +265,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "1/2 大玻璃破碎｜4秒",
+      "TW": "1/2 大玻璃破碎｜4秒",
       "US": "1/2 Big Glass Breaking | 4 Seconds",
       "JP": "1/2 ビッググラス ブレイク ワイヤー 4 秒",
       "KR": "1/2 큰 유리 브레이크  ⁇  4 초"
@@ -356,8 +356,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "2/2 大玻璃破碎｜4秒",
+      "TW": "2/2 大玻璃破碎｜4秒",
       "US": "2/2 Big Glass Breaking | 4 Seconds",
       "JP": "2 / 2 ビッググラス ブレイク 4 秒",
       "KR": "2 / 2 큰 유리 브레이크 케이크 4 초"
@@ -655,8 +655,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门开启［留在粒子效果范围内］｜10秒",
+      "TW": "傳送門開啟［留在粒子效果範圍內］｜10秒",
       "US": "Portal Opening [Stay in Particle Effect] | 10 Seconds",
       "JP": "ポータルオープン [粒子効果に留まる] 10秒",
       "KR": "포털 열기 [분자 효과에 머무르기] 10 초"
@@ -668,11 +668,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门开启［留在粒子效果范围内］｜5秒",
+      "TW": "傳送門開啟［留在粒子效果範圍內］｜5秒",
       "US": "Portal Opening [Stay in Particle Effect] | 5 Seconds",
-      "JP": "",
-      "KR": ""
+      "JP": "ポータルが開きます［エフェクトの範囲内に留まれ］｜5秒",
+      "KR": "포털 열림 [입자 효과 범위 안에 머무르세요] | 5초"
     }
   },
   "Portal Opening [Stay in Particle Effect] | 0 Seconds": {
@@ -681,11 +681,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "传送门开启［留在粒子效果范围内］｜0秒",
+      "TW": "傳送門開啟［留在粒子效果範圍內］｜0秒",
       "US": "Portal Opening [Stay in Particle Effect] | 0 Seconds",
-      "JP": "",
-      "KR": ""
+      "JP": "ポータルが開きます［エフェクトの範囲内に留まれ］｜0秒",
+      "KR": "포털 열림 [입자 효과 범위 안에 머무르세요] | 0초"
     }
   },
   "Just Survival | 30 Seconds": {

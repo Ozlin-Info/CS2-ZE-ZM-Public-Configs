@@ -425,7 +425,7 @@
       "TW": "下一篇: 收集!跑步!",
       "US": "SUITCASE COLLECTED! RUN!",
       "JP": "コレクションコレクションコレクションコレクションコレクション!",
-      "KR": ""
+      "KR": "가방을 회수했다! 뛰어!"
     }
   },
   " SUITCASE MADE IT ON TO CHOPPER. WELL DONE YOU WIN ": {
@@ -438,7 +438,7 @@
       "TW": "此分類上一篇: 下一篇: 將獲得你",
       "US": "SUITCASE MADE IT ON TO CHOPPER. WELL DONE YOU WIN",
       "JP": "スイーツは勝ち取るために作った! 勝ち取る",
-      "KR": ""
+      "KR": "가방을 헬기에 실었다. 잘했어, 승리야!"
     }
   },
   " DIFFICULTY LEVEL : EXTREME ": {
@@ -512,8 +512,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "存放手提箱的门正在打开！按下按钮！",
+      "TW": "存放手提箱的門正在開啟！按下按鈕！",
       "US": "SUITCASE DOOR IS OPENING! PRESS THE BUTTON",
       "JP": "ドアが開きます! ボタンを押す",
       "KR": "주방 문이 열려있다! - 버튼을 눌러주세요"
@@ -616,11 +616,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "门破了！快跑！",
+      "TW": "門破了！快跑！",
       "US": "DOOR ITS BROKEN!! RUN!!!!",
-      "JP": "",
-      "KR": ""
+      "JP": "扉が壊れた！走れ！",
+      "KR": "문이 부서졌다! 뛰어!"
     }
   },
   " Door Opens In 35 sec ": {
