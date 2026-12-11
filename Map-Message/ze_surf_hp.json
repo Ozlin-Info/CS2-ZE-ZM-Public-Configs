@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 战开始！",
+      "TW": "Boss 戰開始！",
       "US": "BOSS FIGHT !!!",
       "JP": "ボスが戦う!!!",
-      "KR": ""
+      "KR": "보스전 시작!"
     }
   },
   " BOSS DIED !!! ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "Boss 已死亡！",
+      "TW": "Boss 已死亡！",
       "US": "BOSS DIED !!!",
       "JP": "ボスが亡くなった!!!",
-      "KR": ""
+      "KR": "보스가 쓰러졌다!"
     }
   },
   " LASER BOSS FIGHT !!! ": {
@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "激光 Boss 战开始！",
+      "TW": "鐳射 Boss 戰開始！",
       "US": "LASER BOSS FIGHT !!!",
       "JP": "レーザーボス戦!!",
       "KR": "레이저 보스 전투 !!!"

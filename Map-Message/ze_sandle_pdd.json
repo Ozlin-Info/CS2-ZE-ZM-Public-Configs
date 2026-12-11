@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "需要 90% 的人类玩家投票才能通过",
+      "TW": "需要 90% 的人類玩家投票才能透過",
       "US": "90% OF THE HUMANS NEED TO VOTE IN ORDER FOR IT TO PASS",
       "JP": "人口の90%が投票する必要があり、それを通過するための命令に投票する必要があります。",
       "KR": "인구의 90%가 그것을 통과하기 위해 명령에 투표해야합니다."
@@ -138,7 +138,7 @@
       "CN": "请求,我们只能在某个时候留下一个人",
       "TW": "請求,我們只能在某個時候留下一個人",
       "US": "DUE TO HUGE ITEM DEMAND WE CAN ONLY LET ONE PERSON IN AT A TIME",
-      "JP": "",
+      "JP": "アイテムを求める人が多いため、一度に一人しか入れません",
       "KR": "우리는 단지 한 시간에 한 사람을 떠날 수 있습니다."
     }
   },
@@ -148,8 +148,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "排好队，贴着门等进去的机会",
+      "TW": "排好隊，貼著門等進去的機會",
       "US": "LINE UP AND KEEP HUGGING THE DOOR FOR A CHANCE TO GET INSIDE",
       "JP": "ドアを閉め、入るチャンスを得る。",
       "KR": "위로 올라가서 문을 두드리며 들어갈 기회를 얻으십시오."
@@ -226,8 +226,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "另一条路线完成后，这部电梯就会出发",
+      "TW": "另一條路線完成後，這部電梯就會出發",
       "US": "THIS ELEVATOR WILL LEAVE ONCE THE OTHER PATH HAS BEEN FINISHED",
       "JP": "このエレベーターは、もう一つ終わった道を踏み出す。",
       "KR": "이 엘리베이터는 한 번에 끝난 다른 길을 가게 될 것이다."
@@ -1266,8 +1266,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "将在2秒后结束",
+      "TW": "將在2秒後結束",
       "US": "THE END IS COMING IN 2 SECONDS",
       "JP": "2秒で終わりです。",
       "KR": "끝은 2초 안에 나온다."
@@ -1279,8 +1279,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "将在1秒后结束",
+      "TW": "將在1秒後結束",
       "US": "THE END IS COMING IN 1 SECOND",
       "JP": "1秒で終わりです。",
       "KR": "끝은 1초 안에 온다."
@@ -1357,11 +1357,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "正在把僵尸传送到 Boss 那里",
+      "TW": "正在把殭屍傳送到 Boss 那裡",
       "US": "ZOMBIE TP TO BOSS",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビをボスのもとへ転送中",
+      "KR": "좀비를 보스 쪽으로 순간이동시키는 중"
     }
   },
   "THE DIDDLE DICK HAS BEEN DEFEATED": {

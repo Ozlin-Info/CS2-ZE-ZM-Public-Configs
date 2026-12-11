@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "人类道具每种同时只能拿1件",
+      "TW": "人類道具每種同時只能拿1件",
       "US": "ONLY 1 OF EACH HUMAN ITEMS CAN BE TAKEN AT ONCE",
       "JP": "人間の物件の1つだけが一度に取り上げられる。",
-      "KR": ""
+      "KR": "인간용 아이템은 종류별로 한 번에 1개만 가져갈 수 있습니다"
     }
   },
   " Stage 1 Helgen ": {
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "第1关：海尔根",
+      "TW": "第1關：海爾根",
       "US": "Stage 1 Helgen",
       "JP": "ステージ1 ヘルゲン",
       "KR": "1단계 헬렌"

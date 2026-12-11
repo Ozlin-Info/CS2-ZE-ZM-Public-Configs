@@ -47,7 +47,7 @@
       "CN": "进入Hall的中心,进入SP项目室",
       "TW": "進入Hall的中心,進入SP專案室",
       "US": "ENTER THE CENTER OF HALL TO ACCESS SP ITEM ROOM",
-      "JP": "",
+      "JP": "ホール中央からSPアイテム部屋に入れ",
       "KR": "홀의 중심에 들어가 SP ITEM ROOM에 액세스"
     }
   },
@@ -57,10 +57,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "试着用用它们",
+      "TW": "試著用用它們",
       "US": "TRY TO USE THEM",
-      "JP": "",
+      "JP": "使ってみて",
       "KR": "사용하기 위한 세 가지"
     }
   },
@@ -73,7 +73,7 @@
       "CN": "路一",
       "TW": "路一",
       "US": "ROUTE ONE",
-      "JP": "",
+      "JP": "ルートその一",
       "KR": "길 하나"
     }
   },
@@ -148,8 +148,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "撑住！",
+      "TW": "撐住！",
       "US": "HOLDDDD",
       "JP": "ホルドド",
       "KR": "홀드드드"
@@ -178,7 +178,7 @@
       "TW": "15秒內打破門",
       "US": "DOOR BREAKING IN 15 SECS",
       "JP": "15セクションでドアブレイク",
-      "KR": ""
+      "KR": "문이 15초 후 부서집니다"
     }
   },
   "DOOR OPENING 20 SECS": {
@@ -226,10 +226,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "我们已经控制了一号路线",
+      "TW": "我們已經控制了一號路線",
       "US": "WE SECURED ROUTE ONE",
-      "JP": "",
+      "JP": "最初のルートを確保した",
       "KR": "우리는 길 하나를 확보했다."
     }
   },
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "二号路线",
+      "TW": "二號路線",
       "US": "ROUTE TWO",
-      "JP": "",
-      "KR": ""
+      "JP": "ルートその二",
+      "KR": "두 번째 경로"
     }
   },
   " TAKE FRONTRIGHT DOOR ": {

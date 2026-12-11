@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "门将在10秒后关上，快跑！",
+      "TW": "門將在10秒後關上，快跑！",
       "US": "DOOR WILL CLOSE AFTER 10 SECONDS RUN RUN RUN",
       "JP": "ドアは10秒後に閉鎖",
-      "KR": ""
+      "KR": "문이 10초 후 닫힌다. 뛰어!"
     }
   },
   " DOOR CLOSING  ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸通道的门正在打开，守住！",
+      "TW": "殭屍通道的門正在開啟，守住！",
       "US": "ZOMBIE GATES OPENING, DEFEND",
       "JP": "ゾンビゲート開放、防衛",
-      "KR": ""
+      "KR": "좀비 쪽 문이 열리고 있다. 막아!"
     }
   },
   " ACTIVATING FLAME LAUNCH ": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "人类将在3秒后传送",
+      "TW": "人類將在3秒後傳送",
       "US": "HUMAN TELEPORT 3 SECONDS",
-      "JP": "",
-      "KR": ""
+      "JP": "人間側は3秒後に転送されます",
+      "KR": "인간은 3초 후 순간이동합니다"
     }
   },
   " EVACUATION HALTED! MISSION COMPLATED ": {

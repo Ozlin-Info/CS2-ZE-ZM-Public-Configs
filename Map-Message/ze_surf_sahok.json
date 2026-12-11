@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有10秒开始 Boss 战",
+      "TW": "還有10秒開始 Boss 戰",
       "US": "Boss Fight in 10s",
       "JP": "ボスは10年で戦う。",
-      "KR": ""
+      "KR": "보스전까지 10초!"
     }
   },
   " Boss Fight in 5s ": {
@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "还有5秒开始 Boss 战",
+      "TW": "還有5秒開始 Boss 戰",
       "US": "Boss Fight in 5s",
       "JP": "ボス戦 5S",
       "KR": "5S에서 싸우는 보스"
@@ -125,7 +125,7 @@
       "CN": "门在30秒内打开,覆盖!!!",
       "TW": "門在30秒內開啟,覆蓋!!!",
       "US": "The door will open in 30 seconds. Cover!!",
-      "JP": "",
+      "JP": "扉は30秒後に開く。援護しろ！",
       "KR": "문은 30초 안에 열리게 됩니다!!"
     }
   }
