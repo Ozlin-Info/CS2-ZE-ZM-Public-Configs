@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身30秒",
+      "TW": "熱身30秒",
       "US": "### WARMUP 30 SECONDES ###",
       "JP": "温暖化30秒",
-      "KR": ""
+      "KR": "준비 운동 30초"
     }
   },
   "### WARMUP 20 SECONDES ###": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "热身10秒",
+      "TW": "熱身10秒",
       "US": "### WARMUP 10 SECONDES ###",
       "JP": "温暖化10秒",
-      "KR": ""
+      "KR": "준비 운동 10초"
     }
   },
   "### STAGE 1 ###": {

@@ -1799,8 +1799,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "挡住僵尸30秒，等桥升起来",
+      "TW": "擋住殭屍30秒，等橋升起來",
       "US": "Wait for 30 seconds to hold onto the zombies until the bridge rises",
       "JP": "橋が上がるまで、ゾンビに30秒待ってください。",
       "KR": "30 초 동안 기다리십시오, 좀비가 올라갈 때까지 좀비를 잡으십시오."
@@ -2150,11 +2150,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "导弹将在五秒后发射",
+      "TW": "導彈將在五秒後發射",
       "US": "The missile will be launched in five seconds",
-      "JP": "",
-      "KR": ""
+      "JP": "ミサイルは五秒後に発射されます",
+      "KR": "미사일이 오 초 후 발사됩니다"
     }
   },
   " 这是我的第一张地图 ": {

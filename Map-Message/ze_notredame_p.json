@@ -21,8 +21,8 @@
       "CN": "### 打印 E 使用项目##",
       "TW": "### 列印 E 使用專案##",
       "US": "###Press E to use items###",
-      "JP": "",
-      "KR": ""
+      "JP": "Eキーでアイテムを使えます",
+      "KR": "E 키를 눌러 아이템을 사용하세요"
     }
   },
   "###All items have 1 Minute Cooldown###": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "排水通道大门将在30秒后打开……活下去！",
+      "TW": "排水通道大門將在30秒後開啟……活下去！",
       "US": "###Gutter Gate Will Open in 30 Seconds...Survive###",
-      "JP": "",
-      "KR": ""
+      "JP": "排水路の門が30秒後に開く……生き延びろ！",
+      "KR": "배수로 문이 30초 후 열린다… 살아남아!"
     }
   },
   "###Gutter Gate Open...Run!###": {
