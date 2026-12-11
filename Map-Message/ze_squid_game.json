@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸不见了！去门那边！",
+      "TW": "殭屍不見了！去門那邊！",
       "US": "ZOMBIES ARE GONE ! GO TO THE DOOR !",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビがいなくなった！扉へ行け！",
+      "KR": "좀비가 사라졌다! 문으로 가!"
     }
   },
   "DOOR OPENING IN 30 SEC": {
@@ -61,7 +61,7 @@
       "TW": "防守殭屍40秒",
       "US": "DEFEND ZOMBIES FOR 40 SEC",
       "JP": "ゾンビを守る40セクシー",
-      "KR": ""
+      "KR": "좀비를 40초 동안 막아!"
     }
   },
   "DOOR OPENING IN 60 SEC": {

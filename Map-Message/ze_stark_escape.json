@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在10秒后传送，快跑！",
+      "TW": "殭屍將在10秒後傳送，快跑！",
       "US": "Zombie tp 10 sec. RUN",
       "JP": "ゾンビ tp 10 sec. RUN",
-      "KR": ""
+      "KR": "좀비 순간이동까지 10초. 뛰어!"
     }
   },
   "Through the door.": {
@@ -421,8 +421,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在10秒后传送，快跑！",
+      "TW": "殭屍將在10秒後傳送，快跑！",
       "US": "Zombie tp 10 sec ! RUN",
       "JP": "ゾンビ トップ 10 秒! RUN",
       "KR": "좀비 tp 10 초!"
@@ -473,8 +473,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在10秒后传送，快跑！",
+      "TW": "殭屍將在10秒後傳送，快跑！",
       "US": "zombie tp 10 sec, RUN RUN",
       "JP": "ゾンビ tp 10 sec, RUN RUN",
       "KR": "좀비 tp 10 sec, RUN RUN"
@@ -528,7 +528,7 @@
       "CN": "走到出口门,僵尸很快就会到来。",
       "TW": "走到出口門,殭屍很快就會到來。",
       "US": "Go to the exit door, zombies will come soon.",
-      "JP": "",
+      "JP": "出口の扉へ行け。もうすぐゾンビが来る",
       "KR": "출구 문으로 가면 좀비가 곧 오게 될 것입니다."
     }
   },
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在5秒后传送，快跑！",
+      "TW": "殭屍將在5秒後傳送，快跑！",
       "US": "Zombie tp 5 sec ! RUN",
-      "JP": "",
-      "KR": ""
+      "JP": "ゾンビの転送まで5秒。走れ！",
+      "KR": "좀비 순간이동까지 5초. 뛰어!"
     }
   },
   "Get in the elevator, it'll close in 10 seconds.": {

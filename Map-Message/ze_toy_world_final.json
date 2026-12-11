@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在10秒后传送",
+      "TW": "殭屍將在10秒後傳送",
       "US": "zombie tele in 10 seconds",
       "JP": "10秒でゾンビテレビ",
       "KR": "10초 만에 좀비 텔레비전"
@@ -135,8 +135,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸正在传送，快跑！",
+      "TW": "殭屍正在傳送，快跑！",
       "US": "zombie teleport run now",
       "JP": "ゾンビ テレポート 実行",
       "KR": "좀비 텔레포트 지금 실행"
@@ -515,8 +515,8 @@
       "CN": "爬楼梯,跑步。",
       "TW": "爬樓梯,跑步。",
       "US": "Climb the ladder and run",
-      "JP": "",
-      "KR": ""
+      "JP": "はしごを登って走れ！",
+      "KR": "사다리를 타고 올라가서 뛰어!"
     }
   },
   " Waiting for rescue,Hold 35 seconds ": {
