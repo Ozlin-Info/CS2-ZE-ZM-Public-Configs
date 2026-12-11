@@ -86,7 +86,7 @@
       "CN": "提示:一个玩家必须触摸关闭的门来启动",
       "TW": "提示:一個玩家必須觸控關閉的門來啟動",
       "US": "TIP: one player must touch the closed door to trigger",
-      "JP": "",
+      "JP": "ヒント：閉じた扉にプレイヤーが一人触れると作動します",
       "KR": "팁: 한 플레이어가 닫힌 문을 터치하여 시작해야합니다."
     }
   },
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "提示：大多数僵尸传送很快就会触发，不要守太久！",
+      "TW": "提示：大多數殭屍傳送很快就會觸發，不要守太久！",
       "US": "TIP: most zombie teleports are quick so do not overdefend!",
       "JP": "ヒント:ほとんどのゾンビテレポートは速いので、過剰に防衛しないでください!",
       "KR": "조언: 대부분의 좀비 텔레포트는 빠르므로 과도하게 방어하지 마십시오!"
@@ -187,8 +187,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "第1关：地下",
+      "TW": "第1關：地下",
       "US": "STAGE 1: Underground",
       "JP": "ステージ1:地下",
       "KR": "단계 1 : 지하"
@@ -425,7 +425,7 @@
       "TW": "好吧!門要開了!",
       "US": "Nicely done! The door is going to unlock!",
       "JP": "うーん!ドアが開く!",
-      "KR": ""
+      "KR": "잘했어! 이제 곧 문이 열려!"
     }
   },
   " JUMP! ": {

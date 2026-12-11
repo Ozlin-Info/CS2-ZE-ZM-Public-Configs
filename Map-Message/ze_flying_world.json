@@ -5,10 +5,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快跑去 CT 的飞行艇！",
+      "TW": "快跑去 CT 的飛行艇！",
       "US": "RUN TO THE CT FLIGHING BOAT",
-      "JP": "",
+      "JP": "CTの飛行艇へ急げ！",
       "KR": "CT 비행선으로 가기"
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸的飞行艇正在出发",
+      "TW": "殭屍的飛行艇正在出發",
       "US": "ZOMBIES FLIGHING BOAT LEAVING",
       "JP": "ゾンビ 飛ぶボート",
-      "KR": ""
+      "KR": "좀비 비행정이 출발합니다"
     }
   },
   "BREAK THE WOODEN BLOCKER ON TOP": {
@@ -99,7 +99,7 @@
       "CN": "打破水块在顶部",
       "TW": "打破水塊在頂部",
       "US": "BREAK THE WOODEN BLOCKER ON TOP",
-      "JP": "",
+      "JP": "上にある木の障害物を壊せ",
       "KR": "위에 물 차단기를 뚫고"
     }
   },
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "走梯子！",
+      "TW": "走梯子！",
       "US": "TAKE THE LADDER",
-      "JP": "",
-      "KR": ""
+      "JP": "はしごを使え！",
+      "KR": "사다리로 가!"
     }
   },
   "RUN TO THE NEXT CONTROL PANEL": {
