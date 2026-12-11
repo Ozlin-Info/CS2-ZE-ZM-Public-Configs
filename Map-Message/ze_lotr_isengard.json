@@ -44,10 +44,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在7秒后被传送至僵尸房",
+      "TW": "殭屍將在7秒後被傳送至殭屍房",
       "US": "Teleporting zombies to Zombie Room in 7 sec",
-      "JP": "",
+      "JP": "ゾンビは7秒後にゾンビ部屋へ転送されます",
       "KR": "7초 만에 좀비 방으로 텔레포트"
     }
   },
@@ -148,10 +148,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在15秒后被传送回出生点",
+      "TW": "殭屍將在15秒後被傳送回出生點",
       "US": "Teleporting Zombies to spawn in 15 sec",
-      "JP": "",
+      "JP": "ゾンビは15秒後に初期地点へ転送されます",
       "KR": "15초 만에 좀비를 탐색하기 위한 텔레포트"
     }
   },

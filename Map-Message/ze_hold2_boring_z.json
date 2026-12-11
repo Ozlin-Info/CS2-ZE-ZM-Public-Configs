@@ -96,10 +96,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸强化：加速",
+      "TW": "殭屍強化：加速",
       "US": "Zombie Buff : SPEED",
-      "JP": "",
+      "JP": "ゾンビ強化：移動速度アップ",
       "KR": "좀비 버프 : 속도"
     }
   },
@@ -109,10 +109,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸强化：隐身",
+      "TW": "殭屍強化：隱身",
       "US": "Zombie Buff : INVIS",
-      "JP": "",
+      "JP": "ゾンビ強化：透明化",
       "KR": "좀비 버프 : INVIS"
     }
   },
@@ -122,8 +122,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸强化：无敌",
+      "TW": "殭屍強化：無敵",
       "US": "Zombie Buff : GODMODE",
       "JP": "ゾンビ・バッフ:神様",
       "KR": "좀비 버프 : 신성한"
