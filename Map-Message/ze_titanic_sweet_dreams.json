@@ -44,10 +44,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "(2/5) 地图提示：在白色霓虹灯围出的亮区内防守。",
+      "TW": "(2/5) 地圖提示：在白色霓虹燈圍出的亮區內防守。",
       "US": "# (2/5) Map Tip: Defend in the area surrounded by white neon light, so, defend in the bright area.. #",
-      "JP": "",
+      "JP": "(2/5) マップヒント：白いネオンに囲まれた明るいエリアを防衛せよ。",
       "KR": "# (2/5) 지도 팁 : 흰색 니온 빛으로 둘러싸인 지역에서 방어하십시오, 그래서 밝은 지역에서 방어하십시오. #"
     }
   },
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "(3/5) 地图提示：人类必须站在亮处，站在暗处无法传送。",
+      "TW": "(3/5) 地圖提示：人類必須站在亮處，站在暗處無法傳送。",
       "US": "# (3/5) Map Tip: Humans have to stand in the bright area, if you stand in the dark place, you cannot teleport. #",
-      "JP": "",
-      "KR": ""
+      "JP": "(3/5) マップヒント：人間は明るい場所に立ってください。暗い場所からはテレポートできません。",
+      "KR": "(3/5) 맵 팁: 인간은 밝은 곳에 서 있어야 합니다. 어두운 곳에서는 순간이동할 수 없습니다."
     }
   },
   "# (4/5) Map Tip: If you are next to the defensive area, gravity becomes normal. If you are farther away, gravity decreases. #": {
@@ -70,10 +70,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "(4/5) 地图提示：靠近防守区时重力正常，离得越远，重力越小。",
+      "TW": "(4/5) 地圖提示：靠近防守區時重力正常，離得越遠，重力越小。",
       "US": "# (4/5) Map Tip: If you are next to the defensive area, gravity becomes normal. If you are farther away, gravity decreases. #",
-      "JP": "",
+      "JP": "(4/5) マップヒント：防衛エリアの近くでは重力が通常どおりですが、離れるほど弱くなります。",
       "KR": "# (4/5) 지도 팁 : 당신이 방어 영역 옆에 있다면, 중력이 정상이됩니다."
     }
   },

@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "挂机玩家将在十秒后被传送到草地。",
+      "TW": "掛機玩家將在十秒後被傳送到草地。",
       "US": "AFK players will teleport to the grass in ten seconds",
-      "JP": "",
-      "KR": ""
+      "JP": "放置プレイヤーは10秒後に草地へテレポートします。",
+      "KR": "자리 비운 플레이어는 10초 후 풀밭으로 순간이동합니다."
     }
   },
   "Hold for 10 seconds before the gates open": {

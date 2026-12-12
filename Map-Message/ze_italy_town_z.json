@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "当前难度：简单",
+      "TW": "目前難度：簡單",
       "US": "+++ CURRENT LEVEL: EASY +++",
-      "JP": "",
-      "KR": ""
+      "JP": "現在の難易度：イージー",
+      "KR": "현재 난이도: 쉬움"
     }
   },
   "++ HOLD! THE DOOR OPENS SOON! ++": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "下一关难度：普通",
+      "TW": "下一關難度：普通",
       "US": "+++ NEXT LEVEL IS NORMAL +++",
-      "JP": "",
-      "KR": ""
+      "JP": "次のステージの難易度：ノーマル",
+      "KR": "다음 스테이지 난이도: 보통"
     }
   },
   "+++ CURRENT LEVEL: NORMAL +++": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "当前难度：普通",
+      "TW": "目前難度：普通",
       "US": "+++ CURRENT LEVEL: NORMAL +++",
-      "JP": "",
-      "KR": ""
+      "JP": "現在の難易度：ノーマル",
+      "KR": "현재 난이도: 보통"
     }
   }
 }

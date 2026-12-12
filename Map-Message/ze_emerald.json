@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "把绿宝石带到救援区。",
+      "TW": "把綠寶石帶到救援區。",
       "US": "||| Bring the Emerald to the rescue zone |||",
-      "JP": "",
-      "KR": ""
+      "JP": "エメラルドを救助エリアへ運べ。",
+      "KR": "에메랄드를 구조 구역으로 가져가세요."
     }
   },
   "||| Defend for 15 seconds |||": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "绿宝石不在。",
+      "TW": "綠寶石不在。",
       "US": "||| Missing Emerald |||",
-      "JP": "",
-      "KR": ""
+      "JP": "エメラルドが見つかりません。",
+      "KR": "에메랄드가 없습니다."
     }
   },
   "||| Round Failed |||": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "回合失败",
+      "TW": "回合失敗",
       "US": "||| Round Failed |||",
-      "JP": "",
-      "KR": ""
+      "JP": "ラウンド失敗",
+      "KR": "라운드 실패"
     }
   }
 }
