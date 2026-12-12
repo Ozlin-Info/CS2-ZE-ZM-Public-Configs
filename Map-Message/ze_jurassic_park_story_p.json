@@ -590,11 +590,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快爬梯子！梯子将在 10 秒后断裂！",
+      "TW": "快爬梯子！梯子將在 10 秒後斷裂！",
       "US": "TAKE THE LADDER ! BREAKING IN 10s",
-      "JP": "",
-      "KR": ""
+      "JP": "はしごを登れ！10秒後に壊れるぞ！",
+      "KR": "사다리를 타세요! 10초 후에 부서집니다!"
     }
   },
   "TAKE THE LADDER ! BREAKING IN 5s": {
@@ -603,11 +603,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "快爬梯子！梯子将在 5 秒后断裂！",
+      "TW": "快爬梯子！梯子將在 5 秒後斷裂！",
       "US": "TAKE THE LADDER ! BREAKING IN 5s",
-      "JP": "",
-      "KR": ""
+      "JP": "はしごを登れ！5秒後に壊れるぞ！",
+      "KR": "사다리를 타세요! 5초 후에 부서집니다!"
     }
   },
   "LADDER BROKEN ! YOU ARE DEAD IF YOU STILL THERE": {
@@ -616,11 +616,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "梯子断了！还留在那里就死定了！",
+      "TW": "梯子斷了！還留在那裡就死定了！",
       "US": "LADDER BROKEN ! YOU ARE DEAD IF YOU STILL THERE",
-      "JP": "",
-      "KR": ""
+      "JP": "はしごが壊れた！まだそこにいるなら助からないぞ！",
+      "KR": "사다리가 부서졌습니다! 아직 거기 있다면 죽습니다!"
     }
   },
   "GO TO THE MAIN DOOR": {

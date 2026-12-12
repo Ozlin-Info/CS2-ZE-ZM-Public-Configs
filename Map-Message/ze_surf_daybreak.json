@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "最后一次 AFK 传送将在 20 秒后触发。",
+      "TW": "最後一次 AFK 傳送將在 20 秒後觸發。",
       "US": "~ Last afk tele in 20 sec ~",
-      "JP": "",
-      "KR": ""
+      "JP": "最後のAFKテレポートまで20秒。",
+      "KR": "마지막 AFK 순간이동까지 20초."
     }
   },
   "~ 25sec until platform break ~": {

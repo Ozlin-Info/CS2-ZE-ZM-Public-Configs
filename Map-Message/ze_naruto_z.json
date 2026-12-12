@@ -70,10 +70,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "本回合禁用首次僵尸感染！",
+      "TW": "本回合停用首次殭屍感染！",
       "US": "!!! FIRST ZOMBIE INFECTION DISABLE FOR THIS ROUND !!!",
-      "JP": "",
+      "JP": "このラウンドは最初のゾンビ感染が無効です！",
       "KR": "!!! 첫 번째 좀비 감염이 이 라운드에 불가능합니다 !!!"
     }
   },
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "城市 AFK 传送将在 10 秒后触发。",
+      "TW": "城市 AFK 傳送將在 10 秒後觸發。",
       "US": "CITY AFK TELEPORT IN 10s",
-      "JP": "",
-      "KR": ""
+      "JP": "市街地のAFKテレポートまで10秒。",
+      "KR": "도시 AFK 순간이동까지 10초."
     }
   },
   "15 SECOND LEFT": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "要塞 AFK 传送将在 10 秒后触发。",
+      "TW": "要塞 AFK 傳送將在 10 秒後觸發。",
       "US": "FORTRESS AFK TELEPORT IN 10s",
-      "JP": "",
-      "KR": ""
+      "JP": "要塞のAFKテレポートまで10秒。",
+      "KR": "요새 AFK 순간이동까지 10초."
     }
   },
   "FORTRESS AFK TELEPORT": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "要塞 AFK 传送",
+      "TW": "要塞 AFK 傳送",
       "US": "FORTRESS AFK TELEPORT",
-      "JP": "",
-      "KR": ""
+      "JP": "要塞のAFKテレポート",
+      "KR": "요새 AFK 순간이동"
     }
   },
   "!!! NEXT DIFFICULTY : NORMAL !!!": {

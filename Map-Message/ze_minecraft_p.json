@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "挂机玩家将在 15 秒后被传送到笼子里。",
+      "TW": "掛機玩家將在 15 秒後被傳送到籠子裡。",
       "US": "AFK TELE TO CAGE IN 15 SECONDS",
-      "JP": "",
-      "KR": ""
+      "JP": "放置プレイヤーは15秒後に檻へテレポートします。",
+      "KR": "자리 비운 플레이어는 15초 후 우리로 순간이동합니다."
     }
   },
   "AFK TELE 2 TELEPORTING IN 20 SECONDS": {
@@ -161,10 +161,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "2 号 AFK 传送将在 20 秒后触发。",
+      "TW": "2 號 AFK 傳送將在 20 秒後觸發。",
       "US": "AFK TELE 2 TELEPORTING IN 20 SECONDS",
-      "JP": "",
+      "JP": "AFKテレポート2の作動まで20秒。",
       "KR": "20초 만에 텔레포트를 통한 AFK TV 2"
     }
   }
