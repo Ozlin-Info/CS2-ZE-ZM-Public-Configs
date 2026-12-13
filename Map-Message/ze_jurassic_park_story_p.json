@@ -343,10 +343,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "CT：坚守阵地，等霸王龙撞破围栏。",
+      "TW": "CT：守住陣地，等暴龍撞破圍欄。",
       "US": "CT : COVER UNTIL T-REX BREAK THE FENCE",
-      "JP": "",
+      "JP": "CT：Tレックスが柵を壊すまで援護せよ。",
       "KR": "CT : COVER UNTIL T-REX 벽난로를 뚫고"
     }
   },
@@ -408,8 +408,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸正在爬上山坡！",
+      "TW": "殭屍正在爬上山坡！",
       "US": "ZOMBIES CLIMB THE HILL",
       "JP": "ゾンビの気候 The Hill",
       "KR": "좀비 클림브 힐"
@@ -685,7 +685,7 @@
       "TW": "上一篇:雷克斯阻止殭屍",
       "US": "RUN. REX BLOCK THE ZOMBIES",
       "JP": "レックス・ブロック・ザ・ゾンビ",
-      "KR": ""
+      "KR": "달려! 티렉스가 좀비를 막고 있어!"
     }
   },
   "JEEPS LEAVING IN 5s AND 8s": {
