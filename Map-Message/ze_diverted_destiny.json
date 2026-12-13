@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸道具已生成。",
+      "TW": "殭屍道具已生成。",
       "US": "Zombie Items have been spawned",
       "JP": "ゾンビ アイテムがスパイダン",
-      "KR": ""
+      "KR": "좀비 아이템이 생성되었습니다."
     }
   },
   "Turn up your graphics settings to enjoy the best experience!": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸飞行道具已被拾取。",
+      "TW": "殭屍飛行道具已被拾取。",
       "US": "Zombie Flight has been picked up",
       "JP": "ゾンビフライトが取り上げられました。",
-      "KR": ""
+      "KR": "좀비 비행 아이템을 획득했습니다."
     }
   },
   "Cooldown: 45 Seconds | Duration: 5 Seconds": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸重力道具已被拾取。",
+      "TW": "殭屍重力道具已被拾取。",
       "US": "Zombie Gravity has been picked up",
       "JP": "ゾンビ重力が取り上げられました。",
-      "KR": ""
+      "KR": "좀비 중력 아이템을 획득했습니다."
     }
   },
   "Cooldown: 90 Seconds | Duration: 5 Seconds": {
