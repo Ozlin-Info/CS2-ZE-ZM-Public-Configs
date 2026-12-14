@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "击退",
+      "TW": "擊退",
       "US": "「Push」",
-      "JP": "",
-      "KR": ""
+      "JP": "ノックバック",
+      "KR": "밀쳐내기"
     }
   },
   "「Function」Push zombies in the direction of the crosshair": {
