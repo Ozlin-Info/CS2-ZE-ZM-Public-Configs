@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在20秒后传送",
+      "TW": "殭屍將在20秒後傳送",
       "US": "zombieTP 20",
       "JP": "ゾンビ20",
-      "KR": ""
+      "KR": "좀비가 20초 후 순간이동합니다"
     }
   },
   "We need to defend for 20 seconds": {
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "僵尸将在30秒后传送",
+      "TW": "殭屍將在30秒後傳送",
       "US": "zombieTP 30",
       "JP": "ゾンビ30",
       "KR": "짐비트 30"
