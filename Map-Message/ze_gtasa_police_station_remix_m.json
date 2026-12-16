@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "",
-      "TW": "",
+      "CN": "[LEVEL 3] | 前往警察局长处，停留 5 秒。 |",
+      "TW": "[LEVEL 3] | 前往警察局長處，停留 5 秒。 |",
       "US": "[LEVEL 3] | Go to the CHIEF CONSTABLE for 5 seconds. |",
-      "JP": "",
-      "KR": ""
+      "JP": "[LEVEL 3] | 警察署長のところへ行き、5秒間とどまれ。 |",
+      "KR": "[LEVEL 3] | 경찰서장에게 가서 5초 동안 머무르세요. |"
     }
   },
   "[LEVEL 3] | 20 Seconds Strong Defend. |": {
