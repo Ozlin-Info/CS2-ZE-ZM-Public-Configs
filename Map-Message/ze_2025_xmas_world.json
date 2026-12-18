@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ 20秒防御双门",
-      "TW": "+ 20秒防禦雙門",
+      "CN": "在双开门处守 20 秒。",
+      "TW": "在雙開門處守 20 秒。",
       "US": "+ 20 Seconds Defend For Double Doors... +",
-      "JP": "二重ドアのための20秒防衛",
-      "KR": "+ 20 초 방어 더블 문 ... +"
+      "JP": "両開きの扉で20秒間守れ。",
+      "KR": "양문 앞에서 20초 동안 버텨!"
     }
   },
   "+ Fall Back Guys, Zombies Teleporting For 5 Seconds... +": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ 20秒防守为强大的防守",
-      "TW": "+ 20秒防守為強大的防守",
+      "CN": "守住，撑 20 秒！",
+      "TW": "守住，撐 20 秒！",
       "US": "+ 20 Seconds Defend For Strong Defend... +",
-      "JP": "+20秒防衛 強力な防衛のために",
-      "KR": "+ 20 초 방어 강한 방어를 위해 ... +"
+      "JP": "しっかり守れ、あと20秒！",
+      "KR": "단단히 막아, 20초 동안 버텨!"
     }
   },
   "+ Run Boys, Zombies Teleporting For 5 Seconds... +": {
@@ -73,7 +73,7 @@
       "CN": "快跑！接下来的 5 秒内僵尸会传送！",
       "TW": "快跑！接下來的 5 秒內殭屍會傳送！",
       "US": "+ Run Boys, Zombies Teleporting For 5 Seconds... +",
-      "JP": "ラン・ボーイズ、ゾンビが5秒間テレポート",
+      "JP": "走れ！ これから5秒間、ゾンビがテレポートしてくる！",
       "KR": "달려요! 앞으로 5초 동안 좀비가 순간이동합니다!"
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "俄罗斯10秒防守 俄罗斯家",
-      "TW": "俄羅斯10秒防守 俄羅斯家",
+      "CN": "在俄罗斯人的房子这里守 10 秒。",
+      "TW": "在俄羅斯人的房子這裡守 10 秒。",
       "US": "+ 10 Seconds Defend For Russian's House... +",
-      "JP": "ロシアの家を守るための10秒の防衛",
-      "KR": "+ 10 초 방어 러시아의 집을 위해 ... +"
+      "JP": "ロシア人の家で10秒間守れ。",
+      "KR": "러시아인의 집에서 10초 동안 버텨!"
     }
   },
   "+ Get in Bros, 40 Seconds Defend... +": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ Get in Bros, 40 Seconds 防守",
-      "TW": "+ Get in Bros, 40 Seconds 防守",
+      "CN": "快进去，守 40 秒！",
+      "TW": "快進去，守 40 秒！",
       "US": "+ Get in Bros, 40 Seconds Defend... +",
       "JP": "中に入れ！ 40秒間防衛せよ。",
-      "KR": "+ Get in Bros, 40 Seconds 방어 ... +"
+      "KR": "어서 들어가! 40초 동안 버텨!"
     }
   },
   "+ Get Out Dudes!, Zombies Teleported... +": {
@@ -113,7 +113,7 @@
       "TW": "快出去！殭屍已經傳送過來了！",
       "US": "+ Get Out Dudes!, Zombies Teleported... +",
       "JP": "外へ出ろ！ ゾンビはもう転送された！",
-      "KR": "+ Get Out Dudes!, 좀비 텔레포트 ... +"
+      "KR": "어서 나가! 좀비가 이미 순간이동했어!"
     }
   },
   "+ 30 Seconds Defend For Military Vehicle... +": {
@@ -125,8 +125,8 @@
       "CN": "+ 30秒防御军用车辆",
       "TW": "+ 30秒防禦軍用車輛",
       "US": "+ 30 Seconds Defend For Military Vehicle... +",
-      "JP": "軍用車両の30秒防衛",
-      "KR": "+ 30 초 군용 차량 방어 ... +"
+      "JP": "軍用車両を30秒間守れ。",
+      "KR": "군용 차량을 30초 동안 지켜!"
     }
   },
   "+ Last 10 Seconds, Humans Teleporting...+": {
@@ -138,8 +138,8 @@
       "CN": "最后 10 秒，人类即将传送！",
       "TW": "最後 10 秒，人類即將傳送！",
       "US": "+ Last 10 Seconds, Humans Teleporting...+",
-      "JP": "+ 過去 10 秒, 人々 テレポート ... +",
-      "KR": "+ 지난 10 초, 인간 텔레포트 ... +"
+      "JP": "残り10秒、人間はもうすぐテレポートする！",
+      "KR": "마지막 10초! 곧 인간이 순간이동합니다!"
     }
   },
   "+ Humans Teleported!+": {
@@ -165,7 +165,7 @@
       "TW": "頂樓堅持 40 秒（20 秒後殭屍會傳送）。",
       "US": "+ 40 Seconds Survival For Top Floor, (20 sc zm tp) +",
       "JP": "最上階で40秒間生き延びろ（20秒でゾンビがテレポート）。",
-      "KR": "+ 40 초 생존 상단 층, (20 sc zm tp) +"
+      "KR": "+ 최상층에서 40초 동안 버티세요. 20초 후 좀비가 순간이동합니다. +"
     }
   },
   "+ Zombies Teleported +": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ 最后10秒的决赛! +",
-      "TW": "+ 最後10秒的決賽! +",
+      "CN": "最后 10 秒！",
+      "TW": "最後 10 秒！",
       "US": "+ Last 10 Seconds Final! +",
-      "JP": "最後の10秒の決勝!",
-      "KR": "+ 마지막 10 초 최종! +"
+      "JP": "いよいよ最後の10秒！",
+      "KR": "이제 마지막 10초!"
     }
   },
   "+ GG! Humans Win EZ!! +": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ GG! 人类赢得EZ!! +",
-      "TW": "+ GG! 人類贏得EZ!! +",
+      "CN": "GG！人类轻松获胜！",
+      "TW": "GG！人類輕鬆獲勝！",
       "US": "+ GG! Humans Win EZ!! +",
-      "JP": "GG! ヒューマンが勝ちます!!",
-      "KR": "+ GG! 인간이 이길 수 있습니다!! +"
+      "JP": "GG！ 人間の楽勝だ！！",
+      "KR": "GG! 인간이 손쉽게 이겼다!!"
     }
   },
   "+ Everyone RTV! for Frostdrake! +": {
@@ -217,7 +217,7 @@
       "TW": "大家一起打 RTV！換 Frostdrake！",
       "US": "+ Everyone RTV! for Frostdrake! +",
       "JP": "みんなRTVを入力しよう！ Frostdrakeへ！",
-      "KR": "+ 모든 RTV! for Frostdrake! +"
+      "KR": "다들 RTV 입력해! Frostdrake로 가자!"
     }
   }
 }

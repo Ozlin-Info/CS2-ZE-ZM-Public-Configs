@@ -9,7 +9,7 @@
       "TW": "歡迎，ShIzO",
       "US": "WeLcOmE ShIzO",
       "JP": "ようこそ、ShIzO",
-      "KR": "샤오미 샤오미"
+      "KR": "환영한다, ShIzO!"
     }
   },
   "After 10 seconds, the teleport will open.": {
@@ -34,8 +34,8 @@
       "CN": "# # # 级别 : SCHIZO # #",
       "TW": "# # # 級別 : SCHIZO # #",
       "US": "### LEVEL : SCHIZO ###",
-      "JP": "レベル : スチゾー ##",
-      "KR": "## 레벨 : 스키소 ##"
+      "JP": "### レベル：SCHIZO ###",
+      "KR": "### 레벨: SCHIZO ###"
     }
   },
   "Humans Teleported": {
@@ -60,8 +60,8 @@
       "CN": "哦不！！地图坏了！",
       "TW": "哦不！！地圖壞了！",
       "US": "OH !! NOO MAP BROKEN",
-      "JP": "マップ・ブロッケン No Map Broken",
-      "KR": "오!! 니오 맵 브로켄"
+      "JP": "うわっ！！ マップが壊れた！",
+      "KR": "으악!! 맵이 고장 났어!"
     }
   },
   "SHIT MAP": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "SHIT 地图",
-      "TW": "SHIT 地圖",
+      "CN": "烂图",
+      "TW": "爛圖",
       "US": "SHIT MAP",
-      "JP": "シートマップ",
-      "KR": "SHIT 지도"
+      "JP": "クソマップ",
+      "KR": "쓰레기 맵"
     }
   },
   "THE TELEPORT SYSTEM IS BEING REINTRODUCED.": {
@@ -87,7 +87,7 @@
       "TW": "傳送系統正在恢復。",
       "US": "THE TELEPORT SYSTEM IS BEING REINTRODUCED.",
       "JP": "転送システムを復旧中。",
-      "KR": "텔레포트 시스템이 다시 입력되고 있습니다."
+      "KR": "텔레포트 시스템을 복구 중입니다."
     }
   },
   "YEAH WORKS !": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "是的,工作!",
-      "TW": "是的,工作!",
+      "CN": "耶，能用了！",
+      "TW": "耶，能用了！",
       "US": "YEAH WORKS !",
-      "JP": "やっぱり仕事!",
-      "KR": "일자리 일자리!"
+      "JP": "よし、動いた！",
+      "KR": "좋아, 작동한다!"
     }
   },
   "ZOMBIE TP 7 SEC !": {
@@ -125,8 +125,8 @@
       "CN": "欢迎，SchIzO",
       "TW": "歡迎，SchIzO",
       "US": "WeLcOmE SchIzO",
-      "JP": "シェイソン シェイソン",
-      "KR": "스키스 스키스 스키스"
+      "JP": "ようこそ、SchIzO！",
+      "KR": "환영한다, SchIzO!"
     }
   },
   "In 20 seconds, the doors will open.": {
@@ -138,8 +138,8 @@
       "CN": "20秒后,门就打开了。",
       "TW": "20秒後,門就開啟了。",
       "US": "In 20 seconds, the doors will open.",
-      "JP": "20秒でドアが開きます。",
-      "KR": "20초 안에 문이 열리게 됩니다."
+      "JP": "20秒後に扉が開きます。",
+      "KR": "20초 후에 문이 열립니다."
     }
   },
   "DOOR OPEN": {
@@ -164,7 +164,7 @@
       "CN": "15秒后,门就打开了。",
       "TW": "15秒後,門就開啟了。",
       "US": "In 15 seconds, the doors will open.",
-      "JP": "15秒でドアが開きます。",
+      "JP": "15秒後に扉が開きます。",
       "KR": "15초 후에 문이 열리게 됩니다."
     }
   },
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "不要防守!去吧!",
-      "TW": "不要防守!去吧!",
+      "CN": "别守了！快走！",
+      "TW": "別守了！快走！",
       "US": "DONT DEFEND! GO GO",
-      "JP": "防御しないで!行って",
-      "KR": "방어하지 마세요 - 가라"
+      "JP": "守るな！ 走れ！",
+      "KR": "막지 말고 달려!"
     }
   },
   "ZOMBIE TP 10 SEC !": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打破墙壁,移动",
-      "TW": "打破牆壁,移動",
+      "CN": "打破墙壁，继续前进！",
+      "TW": "打破牆壁，繼續前進！",
       "US": "BREAK THE WALLS AND MOVE ON",
-      "JP": "壁を壊して動く",
-      "KR": "벽을 뚫고 움직이십시오"
+      "JP": "壁を壊して先へ進め！",
+      "KR": "벽을 부수고 계속 전진해!"
     }
   },
   "ZOMBIE TP 7 SEC !!!": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门!跑步",
-      "TW": "開門!跑步",
+      "CN": "门开了！快跑！",
+      "TW": "門開了！快跑！",
       "US": "DOOR OPEN! RUN",
-      "JP": "ドアオープン!走る!",
-      "KR": "문을 열어 주세요!"
+      "JP": "扉が開いた！ 走れ！",
+      "KR": "문이 열렸어! 달려!"
     }
   }
 }
