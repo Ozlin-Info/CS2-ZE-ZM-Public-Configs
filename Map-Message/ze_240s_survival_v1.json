@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这是被僵尸击败的!核罢工在4分钟内!",
-      "TW": "這是被殭屍擊敗的!核罷工在4分鐘內!",
+      "CN": "这里已被僵尸占领！距离核打击还有 4 分钟！",
+      "TW": "這裡已被殭屍占領！距離核打擊還有 4 分鐘！",
       "US": "This has been overrun by zombies! Nuclear strike is in 4 minutes!",
       "JP": "ここはゾンビに占拠された！ 核攻撃まであと4分！",
-      "KR": "이건 좀비들에 의해 극복되었습니다!핵 공격은 4 분 안에있다!"
+      "KR": "여긴 좀비에게 점령당했어! 4분 뒤 핵 공격이 시작된다!"
     }
   },
   "Head over to one of the safe spots to escape from the nuclear blast!": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "做任何需要的,以便以任何代价生存",
-      "TW": "做任何需要的,以便以任何代價生存",
+      "CN": "不惜一切代价活下去！",
+      "TW": "不惜一切代價活下去！",
       "US": "Do whatever it takes to survive at all cost",
-      "JP": "あらゆる代償で生き残るために必要なことをする。",
-      "KR": "모든 비용으로 살아남기 위해 필요한 일을 하라."
+      "JP": "何としてでも生き延びろ！",
+      "KR": "무슨 수를 써서라도 살아남아!"
     }
   },
   "WARNING! PINK BOXES ARE LANDMINES! YOU HAVE BEEN WARNED!": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告!粉红盒子是农民!你已经警告了!",
-      "TW": "警告!粉紅盒子是農民!你已經警告了!",
+      "CN": "警告！粉色箱子是地雷！别说没提醒你！",
+      "TW": "警告！粉紅色箱子是地雷！別說沒提醒你！",
       "US": "WARNING! PINK BOXES ARE LANDMINES! YOU HAVE BEEN WARNED!",
-      "JP": "ピンクボックスは野生の! あなたは警告されました!",
-      "KR": "핑크 박스는 땅에 있는 사람들입니다!당신은 경고를 받았습니다!"
+      "JP": "警告！ ピンクの箱は地雷だ！ 警告したぞ！",
+      "KR": "경고! 분홍색 상자는 지뢰다! 분명히 경고했다!"
     }
   },
   "30 seconds left!": {
