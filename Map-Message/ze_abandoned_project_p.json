@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "级别:正常",
-      "TW": "級別:正常",
+      "CN": "难度：普通",
+      "TW": "難度：普通",
       "US": "LEVEL: NORMAL",
-      "JP": "レベル:正常",
-      "KR": "레벨 : 정상"
+      "JP": "難易度：ノーマル",
+      "KR": "난이도: 보통"
     }
   },
   " ORIGINAL MAP BY SOLDIERBEST ": {
@@ -21,8 +21,8 @@
       "CN": "原版地图作者：SOLDIERBEST",
       "TW": "原版地圖作者：SOLDIERBEST",
       "US": "ORIGINAL MAP BY SOLDIERBEST",
-      "JP": "オリジナルマップ by ソルディエルベスト",
-      "KR": "원래의 지도: SOLDIERBEST"
+      "JP": "オリジナルマップ制作：SOLDIERBEST",
+      "KR": "원본 맵 제작: SOLDIERBEST"
     }
   },
   " MAPPING BY KAGALERA ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "卡加利拉地图",
-      "TW": "卡加利拉地圖",
+      "CN": "地图制作：KAGALERA",
+      "TW": "地圖製作：KAGALERA",
       "US": "MAPPING BY KAGALERA",
-      "JP": "カガレラによる地図",
-      "KR": "카가레라에 의해 지도"
+      "JP": "マップ制作：KAGALERA",
+      "KR": "맵 제작: KAGALERA"
     }
   },
   " MODELS IDEAS SOME HELP AND ORIGINALITY BY K.": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "模型有助于和原创性由K。",
-      "TW": "模型有助於和原創性由K。",
+      "CN": "模型、点子及部分协助与原创内容：K。",
+      "TW": "模型、點子及部分協助與原創內容：K。",
       "US": "MODELS IDEAS SOME HELP AND ORIGINALITY BY K.",
-      "JP": "モデルは、Kによる助けとオリジナリティをいくつか考えています。",
-      "KR": "모델은 K에 의해 약간의 도움과 원시성에 대한 아이디어."
+      "JP": "モデル、アイデア、協力、オリジナル要素：K",
+      "KR": "모델, 아이디어, 일부 도움 및 창작 요소: K."
     }
   },
   " THANKS FOR PLAYING ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "覆盖这里15",
-      "TW": "覆蓋這裡15",
+      "CN": "在这里守 15 秒！",
+      "TW": "在這裡守 15 秒！",
       "US": "COVER HERE 15s",
-      "JP": "こちらをカバーする15",
-      "KR": "여기서 15세기"
+      "JP": "ここを15秒間守れ！",
+      "KR": "여기서 15초 동안 버텨!"
     }
   },
   " PRESS THE BUTTON ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打印按钮",
-      "TW": "列印按鈕",
+      "CN": "按下按钮！",
+      "TW": "按下按鈕！",
       "US": "PRESS THE BUTTON",
-      "JP": "プレスボタン",
-      "KR": "눌러 버튼"
+      "JP": "ボタンを押せ！",
+      "KR": "버튼을 눌러!"
     }
   },
   " RESIST 15 SECONDS ": {
@@ -99,8 +99,8 @@
       "CN": "抵抗15秒",
       "TW": "抵抗15秒",
       "US": "RESIST 15 SECONDS",
-      "JP": "耐え15秒",
-      "KR": "저항 15초"
+      "JP": "15秒間持ちこたえろ！",
+      "KR": "15초 동안 버텨!"
     }
   },
   " GO GO GO ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "去去去去",
-      "TW": "去去去去",
+      "CN": "快走！快走！",
+      "TW": "快走！快走！",
       "US": "GO GO GO",
-      "JP": "行き行き行き",
-      "KR": "가 가 가 가 가 가 가"
+      "JP": "行け、行け、行け！",
+      "KR": "가자, 가자, 가자!"
     }
   }
 }

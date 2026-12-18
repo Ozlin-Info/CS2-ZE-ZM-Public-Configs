@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢 / 冰 / 风暴 / 粒子",
-      "TW": "特別感謝 / 冰 / 風暴 / 粒子",
+      "CN": "特别感谢 /Ice/Storm/ 提供粒子特效。",
+      "TW": "特別感謝 /Ice/Storm/ 提供粒子特效。",
       "US": "Special thanks /Ice/Storm/ for particles",
-      "JP": "アイスクリーム / アイスクリーム / アイスクリーム / アイスクリーム",
-      "KR": "특별 감사 / 얼음 / 폭풍 / 입자에 대한"
+      "JP": "パーティクル素材の提供：/Ice/Storm/（感謝）",
+      "KR": "파티클 효과를 제공해 준 /Ice/Storm/에게 특별히 감사드립니다."
     }
   },
   "[STAGE 1 NORMAL]": {
@@ -34,8 +34,8 @@
       "CN": "[第 1 关：普通]",
       "TW": "[第 1 關：普通]",
       "US": "[STAGE 1 NORMAL]",
-      "JP": "(ステージ1 正常)",
-      "KR": "[정상적인 1 단계]"
+      "JP": "[ステージ1：ノーマル]",
+      "KR": "[1단계: 보통]"
     }
   },
   " Player has picked up Fire magick. ": {
@@ -48,7 +48,7 @@
       "TW": "玩家拿起火魔法。",
       "US": "Player has picked up Fire magick.",
       "JP": "プレイヤーは火の魔法を手に入れた。",
-      "KR": "플레이어는 화재 마법을 얻었습니다."
+      "KR": "플레이어가 불 마법을 획득했습니다."
     }
   },
   "THE MAIN DOOR OPENS IN 35 SECONDS": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首门在35秒内打开",
-      "TW": "首門在35秒內開啟",
+      "CN": "主门将在 35 秒后开启。",
+      "TW": "主門將在 35 秒後開啟。",
       "US": "THE MAIN DOOR OPENS IN 35 SECONDS",
-      "JP": "35秒でドアが開きます。",
-      "KR": "35초 안에 문이 열리다."
+      "JP": "正面の扉は35秒後に開く。",
+      "KR": "35초 후 정문이 열립니다."
     }
   },
   "THE MAIN DOOR OPENS IN 5 SECONDS": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内开门",
-      "TW": "5秒內開門",
+      "CN": "主门将在 5 秒后开启。",
+      "TW": "主門將在 5 秒後開啟。",
       "US": "THE MAIN DOOR OPENS IN 5 SECONDS",
-      "JP": "5秒でドアが開きます。",
-      "KR": "5초 안에 문이 열립니다."
+      "JP": "正面の扉は5秒後に開く。",
+      "KR": "5초 후 정문이 열립니다."
     }
   },
   "AFK TELEPORT IN 10 SECOND": {

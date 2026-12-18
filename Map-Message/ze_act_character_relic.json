@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一个未知的病毒流动正在迅速蔓延到世界各地。",
-      "TW": "一個未知的病毒流動正在迅速蔓延到世界各地。",
+      "CN": "[剧情] 一种未知病毒株正在全球迅速蔓延。",
+      "TW": "[劇情] 一種未知病毒株正在全球迅速蔓延。",
       "US": "[story] An unidentified virus strain is rapidly spreading across the world.",
       "JP": "未確認のウイルスが世界中で急速に広がっています。",
-      "KR": "[역사] 식별되지 않은 바이러스 종류가 세계적으로 빠르게 퍼지고 있습니다."
+      "KR": "[스토리] 정체불명의 바이러스 변종이 전 세계로 빠르게 퍼지고 있다."
     }
   },
   " Map By Ts ": {
@@ -99,7 +99,7 @@
       "CN": "由于某种原因,地图只使用2k编译。",
       "TW": "由於某種原因,地圖只使用2k編譯。",
       "US": "Because some reason,map just use 2k compile.",
-      "JP": "何らかの理由で、マップは単に2kコピーを使用します。",
+      "JP": "事情により、このマップは2K設定でコンパイルしています。",
       "KR": "어떤 이유로,지도는 단지 2k 컴파일을 사용합니다."
     }
   },
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "对不起所有球员",
-      "TW": "對不起所有球員",
+      "CN": "向所有玩家道歉。",
+      "TW": "向所有玩家道歉。",
       "US": "Sorry to all player",
       "JP": "すべてのプレイヤーに申し訳ありません。",
       "KR": "모든 플레이어에게 사과합니다."
@@ -125,8 +125,8 @@
       "CN": "也许这会让你有一个糟糕的经历。",
       "TW": "也許這會讓你有一個糟糕的經歷。",
       "US": "This maybe let you get a bad experience.",
-      "JP": "もしかしたら、悪い経験を手に入れるのかもしれません。",
-      "KR": "이것은 당신이 나쁜 경험을 얻을 수 있습니다."
+      "JP": "そのため、プレイ体験が悪くなるかもしれません。",
+      "KR": "이 때문에 플레이 경험이 좋지 않을 수 있습니다."
     }
   },
   "[story] Infectors will attack all alive and laughing uncontrollably.": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "感染者将攻击所有活着和笑着无控制。",
-      "TW": "感染者將攻擊所有活著和笑著無控制。",
+      "CN": "[剧情] 感染者会失控地大笑，攻击所有活人。",
+      "TW": "[劇情] 感染者會失控地大笑，攻擊所有活人。",
       "US": "[story] Infectors will attack all alive and laughing uncontrollably.",
-      "JP": "インフルエンザはすべての生きている人々を攻撃し、コントロールできないように笑う。",
-      "KR": "[역사] 감염자는 모든 살아있는 사람과 웃는 사람을 통제 할 수없이 공격 할 것입니다."
+      "JP": "[物語] 感染者は笑いが止まらなくなり、生きている者を見境なく襲う。",
+      "KR": "[스토리] 감염자들은 웃음을 참지 못하고 살아 있는 모든 사람을 공격한다."
     }
   },
   " I will do my best to fix it. ": {
@@ -165,7 +165,7 @@
       "TW": "災難爆發一週後,幾乎所有國家都處於無政府狀態。",
       "US": "[story] After disaster outbreak one week,almost all of the countries are in a state of anarchy.",
       "JP": "［ストーリー］災厄の発生から1週間。ほぼすべての国が無政府状態に陥った。",
-      "KR": "[역사] 재앙이 일주일 후에, 거의 모든 국가가 무역 상태에 있습니다."
+      "KR": "[스토리] 재앙이 시작된 지 일주일 만에 거의 모든 나라가 무정부 상태에 빠졌다."
     }
   },
   "[story] Survivor named it 'Crazy Disease'.": {
@@ -204,7 +204,7 @@
       "TW": "[劇情] 下午 3:36，遺忘森林",
       "US": "[story] 3:36 PM Forgotten Forest",
       "JP": "[物語] 午後3時36分、忘れられた森",
-      "KR": "[역사] 3:36 PM 잊혀진 숲"
+      "KR": "[스토리] 오후 3시 36분, 잊힌 숲"
     }
   },
   "[Radio] ...(hiss)...This is Command Center...come in,over.": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "【广播电台】......(hiss)...这就是指挥中心......来吧,上。",
-      "TW": "【廣播電臺】......(hiss)...這就是指揮中心......來吧,上。",
+      "CN": "[无线电] ……（杂音）……这里是指挥中心……听到请回答，完毕。",
+      "TW": "[無線電] ……（雜音）……這裡是指揮中心……聽到請回答，完畢。",
       "US": "[Radio] ...(hiss)...This is Command Center...come in,over.",
-      "JP": "【ラジオ】...(ヒス)...これはコマンドセンター...入り、上へ。",
-      "KR": "[Radio] ...(hiss)...이것은 명령 센터입니다 ... 들어가서, 위로 들어가십시오."
+      "JP": "[無線] ……（雑音）……こちら司令部……応答せよ、どうぞ。",
+      "KR": "[무전] …(잡음)… 여기는 지휘 본부다. 응답하라, 오버."
     }
   },
   "[Captain.Li] This is Alpha,we have arrived location nearly and we have contacted with part of Delta,over.": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这是阿尔法,我们已经到达了位置业务,我们已经与德尔塔的一部分联系了。",
-      "TW": "這是阿爾法,我們已經到達了位置業務,我們已經與德爾塔的一部分聯絡了。",
+      "CN": "[李队长] 这里是 Alpha 小队。我们快到目标地点了，已联系上部分 Delta 队员，完毕。",
+      "TW": "[李隊長] 這裡是 Alpha 小隊。我們快到目標地點了，已聯絡上部分 Delta 隊員，完畢。",
       "US": "[Captain.Li] This is Alpha,we have arrived location nearly and we have contacted with part of Delta,over.",
-      "JP": "[キャプテン.リ] これはアルファ、我々は場所に到着し、我々はデルタの一部と連絡を取った。",
-      "KR": "[Captain.Li] 이것은 알파,우리는 위치에 도착했고 우리는 델타의 일부와 접촉했습니다."
+      "JP": "[リー隊長] こちらアルファ。目標地点にまもなく到着する。デルタの一部と連絡が取れた。どうぞ。",
+      "KR": "[리 대장] 여기는 알파. 목표 지점에 거의 도착했고 델타 일부와 연락이 닿았다. 오버."
     }
   },
   "[Radio] More survivors have lost contact with us.It doesn't well.How about Dr.He and others.": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[广播] 更多幸存者已经失去了与我们联系,这不对劲。",
-      "TW": "[廣播] 更多倖存者已經失去了與我們聯絡,這不對勁。",
+      "CN": "[无线电] 又有幸存者和我们失联了，情况不妙。何博士他们怎么样？",
+      "TW": "[無線電] 又有倖存者和我們失聯了，情況不妙。何博士他們怎麼樣？",
       "US": "[Radio] More survivors have lost contact with us.It doesn't well.How about Dr.He and others.",
-      "JP": "[ラジオ] もっと生き残った人々が私たちと連絡を失いました.それは大丈夫です. ドクター・ヘと他の人々について。",
-      "KR": "[라디오] 더 많은 생존자들은 우리와의 접촉을 잃었습니다.그것은 괜찮지 않습니다.Dr.He와 다른 사람들에 대해 어떻게."
+      "JP": "[無線] 生存者との連絡がさらに途絶えた。まずい状況だ。何博士たちは無事か？",
+      "KR": "[무전] 더 많은 생존자와 연락이 끊겼다. 상황이 좋지 않다. 허 박사와 다른 사람들은 어떤가?"
     }
   },
   "[Captain.Li] Dr.He is ok.Team Alpha can still finish mission.": {
@@ -252,8 +252,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Captain.Li] Dr.He 是 OK.Team Alpha 仍然可以完成任务。",
-      "TW": "[Captain.Li] Dr.He 是 OK.Team Alpha 仍然可以完成任務。",
+      "CN": "[李队长] 何博士没事。Alpha 小队还能完成任务。",
+      "TW": "[李隊長] 何博士沒事。Alpha 小隊還能完成任務。",
       "US": "[Captain.Li] Dr.He is ok.Team Alpha can still finish mission.",
       "JP": "【キャプテン・リー】 ドクター・ヘはOKです チーム・アルファはまだミッションを終えることができます。",
       "KR": "[Captain.Li] Dr.He는 괜찮습니다.팀 알파는 여전히 임무를 완료 할 수 있습니다."
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[广播] 好,祝你好......(hiss)...被发现的感染者转向你......",
-      "TW": "[廣播] 好,祝你好......(hiss)...被發現的感染者轉向你......",
+      "CN": "[无线电] 好，祝你们好运……（杂音）……发现感染者正在向你们靠近……",
+      "TW": "[無線電] 好，祝你們好運……（雜音）……發現感染者正在向你們靠近……",
       "US": "[Radio] Ok,Good luck to you...(hiss)...Detected infectors move to you...",
-      "JP": "【ラジオ】OK、おめでとうございます...(ヒス)...検出された感染者があなたに移動する...",
-      "KR": "[Radio] OK,Good luck to you...(hiss) 감염된 감염이 당신에게 옮겨진다."
+      "JP": "[無線] 了解、幸運を祈る……（雑音）……感染者がそちらに接近中……",
+      "KR": "[무전] 알겠다. 행운을 빈다…(잡음)… 감염자들이 그쪽으로 접근 중이다…"
     }
   },
   "[Map] Game and Zombie start in 10 seconds": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "游戏和僵尸在10秒内开始",
-      "TW": "遊戲和殭屍在10秒內開始",
+      "CN": "[地图] 10 秒后游戏开始，僵尸出动！",
+      "TW": "[地圖] 10 秒後遊戲開始，殭屍出動！",
       "US": "[Map] Game and Zombie start in 10 seconds",
-      "JP": "ゲームとゾンビは10秒で始まる。",
-      "KR": "[지도] 게임과 좀비는 10 초 만에 시작됩니다."
+      "JP": "[マップ] 10秒後にゲーム開始、ゾンビが動き出す！",
+      "KR": "[맵] 10초 후 게임이 시작되고 좀비가 움직입니다!"
     }
   },
   "[Dr.He] They are coming.It seems that this is the origin of the disaster.": {
@@ -304,8 +304,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "“我们去吧,我们必须找到那个晶体来完成这一切。",
-      "TW": "“我們去吧,我們必須找到那個晶體來完成這一切。",
+      "CN": "[李队长] 走吧，我们必须找到那块水晶，结束这一切。",
+      "TW": "[李隊長] 走吧，我們必須找到那塊水晶，結束這一切。",
       "US": "[Captain.Li] Let's go,we must find that crystal to finish all of this.",
       "JP": "行こう、そのクリスタルを見つけなければならない、これらのすべてを終わらせる。",
       "KR": "[캡틴 리] 가자,이 모든 것을 끝내기 위해 그 크리스탈을 찾아야합니다."
@@ -321,7 +321,7 @@
       "TW": "[地圖] 遊戲開始",
       "US": "[Map] Game start",
       "JP": "[マップ] ゲーム開始",
-      "KR": "[중고] 게임 시작"
+      "KR": "[맵] 게임 시작"
     }
   },
   "[Captain.Li] Doctor,you think that meteor is important of this?": {
@@ -333,8 +333,8 @@
       "CN": "[李队长] 博士，你觉得这颗陨石与此事有关吗？",
       "TW": "[李隊長] 博士，你覺得這顆隕石與此事有關嗎？",
       "US": "[Captain.Li] Doctor,you think that meteor is important of this?",
-      "JP": "ドクター、あなたは、このメトロが重要だと考えていますか?",
-      "KR": "[캡틴 리] 박사, 당신은 이것에 대해 메테로가 중요하다고 생각합니까?"
+      "JP": "[リー隊長] 博士、この隕石が今回の件に関係していると思いますか？",
+      "KR": "[리 대장] 박사님, 이 운석이 이번 일과 관련이 있다고 보십니까?"
     }
   },
   "[Map] Be careful! ZM can across fire area but HM can not!": {
@@ -360,7 +360,7 @@
       "TW": "[地圖] 射擊障礙開通道路",
       "US": "[Map] Shoot barries to open road",
       "JP": "[マップ] 道路を開くために障壁を撃つ",
-      "KR": "[지도] 도로를 열기 위해 장벽을 촬영"
+      "KR": "[맵] 장애물을 쏴서 길을 열어라."
     }
   },
   "[Dr.He] Not sure,but in all probability.Before disaster outbreak we have received many messages.": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[博士] 不确定,但在所有可能的情况下,在灾难爆发之前,我们收到了许多消息。",
-      "TW": "[博士] 不確定,但在所有可能的情況下,在災難爆發之前,我們收到了許多訊息。",
+      "CN": "[何博士] 还不能确定，但很有可能。灾难爆发前我们收到了不少消息。",
+      "TW": "[何博士] 還不能確定，但很有可能。災難爆發前我們收到了不少消息。",
       "US": "[Dr.He] Not sure,but in all probability.Before disaster outbreak we have received many messages.",
-      "JP": "確かではないが、確かであるが、災害が発生する前に多くのメッセージが届いた。",
-      "KR": "[Dr.He] 확실하지 않지만 모든 가능성에 따라.재해가 발생하기 전에 우리는 많은 메시지를 받았습니다."
+      "JP": "[何博士] 断言はできないが、おそらくな。災害が起きる前に、たくさんの連絡が入っていた。",
+      "KR": "[허 박사] 확실하진 않지만 그럴 가능성이 크다. 재앙이 시작되기 전에 많은 연락을 받았어."
     }
   },
   "[Dr.He] In start of this we all ignore it and just think it is a riot.But soon almost all of area is out of control.": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "在这一点开始时,我们都忽略了这一点,只是认为这是一个暴风雨,但很快几乎整个区域都无法控制。",
-      "TW": "在這一點開始時,我們都忽略了這一點,只是認為這是一個暴風雨,但很快幾乎整個區域都無法控制。",
+      "CN": "[何博士] 起初我们没在意，以为只是骚乱。但很快，几乎整片区域都失控了。",
+      "TW": "[何博士] 起初我們沒在意，以為只是騷亂。但很快，幾乎整片區域都失控了。",
       "US": "[Dr.He] In start of this we all ignore it and just think it is a riot.But soon almost all of area is out of control.",
-      "JP": "[ドクター・ハー] 初めに、私たちはそれを無視し、ただそれが暴風雨だと思っているが、すぐにほぼすべての領域がコントロールから抜け出している。",
-      "KR": "[Dr.He] 처음에 우리는 모두 그것을 무시하고 그것이 폭발이라고 생각하지만 곧 거의 모든 영역이 통제되지 않습니다."
+      "JP": "[何博士] 最初はただの暴動だと思って見過ごした。だがすぐに、地域のほぼ全域が制御不能になった。",
+      "KR": "[허 박사] 처음엔 단순한 폭동이라고 생각해 무시했어. 하지만 곧 거의 모든 지역이 통제 불능이 됐지."
     }
   },
   "[Dr.He] Here is where the meteorite landed and disaster outbreak from here and in same time Crnobog go this relic build some facilities.": {
@@ -399,7 +399,7 @@
       "TW": "[何博士] 隕石就落在這裡，災難也從這裡爆發。同時，Crnobog 來到這處遺蹟建造了一些設施。",
       "US": "[Dr.He] Here is where the meteorite landed and disaster outbreak from here and in same time Crnobog go this relic build some facilities.",
       "JP": "[何博士] 隕石はここに落ち、災害もここから始まった。同じ頃、Crnobogがこの遺跡に来て施設を建設した。",
-      "KR": "[Dr.He] 여기에서 기상이 착륙하고 여기에서 재앙이 발생하고 동시에 Crnobog이 릴리크가 몇 가지 시설을 구축하는 곳입니다."
+      "KR": "[허 박사] 운석이 떨어진 곳이 여기야. 재앙도 여기서 시작됐어. 그 무렵 Crnobog가 이 유적에 와서 시설을 몇 개 지었지."
     }
   },
   "[Dr.He] So I think they Caused this.": {
@@ -421,11 +421,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "好吧,我们已经到达了,我们去找真相吧! 夫人,为什么这些感染者不能杀死?",
-      "TW": "好吧,我們已經到達了,我們去找真相吧! 夫人,為什麼這些感染者不能殺死?",
+      "CN": "[李队长] 好，我们到遗迹了。去查清真相！可恶，怎么杀不死这些感染者？",
+      "TW": "[李隊長] 好，我們到遺跡了。去查清真相！可惡，怎麼殺不死這些感染者？",
       "US": "[Captain.Li] Ok,we have arrived relic,let's go to find truth!Damn,why these infectors can't killed?",
-      "JP": "こんにちは、私たちはリリックに到着しました!真実を見つけよう! ダムン、なぜこれらの感染者は殺すことができないのですか?",
-      "KR": "[캡틴.리] 괜찮아,우리는 릴릭에 도착했습니다,우리는 진실을 찾으러 가자!사랑,왜 이 감염병은 죽일 수 없습니까?"
+      "JP": "[リー隊長] よし、遺跡に着いた。真相を突き止めよう！ くそ、なぜこいつらは倒せないんだ？",
+      "KR": "[리 대장] 좋아, 유적에 도착했다. 진실을 밝히러 가자! 젠장, 왜 이 감염자들은 죽지 않는 거야?"
     }
   },
   "[Dr.He] Maybe he has known we arrive and these infectors are all reformed.": {
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "也许他已经知道我们来了,这些感染者都是改革的。",
-      "TW": "也許他已經知道我們來了,這些感染者都是改革的。",
+      "CN": "[何博士] 他可能早知道我们会来，这些感染者都被改造过。",
+      "TW": "[何博士] 他可能早知道我們會來，這些感染者都被改造過。",
       "US": "[Dr.He] Maybe he has known we arrive and these infectors are all reformed.",
-      "JP": "もしかしたら、彼は私たちが到着することを知っているかもしれないし、これらの感染症はすべて改革されている。",
-      "KR": "[Dr.He] 아마도 그는 우리가 도착하고 이 모든 감염병이 개혁되어 있다는 것을 알고있을 것입니다."
+      "JP": "[何博士] 我々が来ることを察していたのかもしれない。ここの感染者は全員改造されている。",
+      "KR": "[허 박사] 우리가 올 걸 알고 있었는지도 몰라. 이 감염자들은 전부 개조됐어."
     }
   },
   "[Map] Detected ZM you have failed": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[地图] 发现 ZM 你失败了",
-      "TW": "[地圖] 發現 ZM 你失敗了",
+      "CN": "[地图] 检测到僵尸，任务失败。",
+      "TW": "[地圖] 偵測到殭屍，任務失敗。",
       "US": "[Map] Detected ZM you have failed",
-      "JP": "[マップ] あなたが失敗したZMを検出",
-      "KR": "[지도] 실패한 ZM 발견"
+      "JP": "[マップ] ゾンビを検知。任務失敗。",
+      "KR": "[맵] 좀비 감지. 임무 실패."
     }
   },
   "[Map] The door will open in 30 seconds": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[地图] 门将在30秒内打开",
-      "TW": "[地圖] 門將在30秒內開啟",
+      "CN": "[地图] 门将在 30 秒后开启。",
+      "TW": "[地圖] 門將在 30 秒後開啟。",
       "US": "[Map] The door will open in 30 seconds",
       "JP": "ドアが30秒で開きます。",
-      "KR": "[지도] 문은 30초 안에 열립니다."
+      "KR": "[맵] 30초 후 문이 열립니다."
     }
   },
   "[Map] The door open in 30 seconds": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[地图] 30 秒内打开门",
-      "TW": "[地圖] 30 秒內開啟門",
+      "CN": "[地图] 门将在 30 秒后开启。",
+      "TW": "[地圖] 門將在 30 秒後開啟。",
       "US": "[Map] The door open in 30 seconds",
       "JP": "ドアが30秒で開きます。",
-      "KR": "[지도] 30초 만에 문이 열립니다."
+      "KR": "[맵] 30초 후 문이 열립니다."
     }
   },
   "[Map] Team Delta has been saved ": {
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[地图] 门在20秒内打开",
-      "TW": "[地圖] 門在20秒內開啟",
+      "CN": "[地图] 门将在 20 秒后开启。",
+      "TW": "[地圖] 門將在 20 秒後開啟。",
       "US": "[Map] The door open in 20 seconds",
       "JP": "ドアは20秒で開きます。",
-      "KR": "[지도] 20초 만에 문이 열립니다."
+      "KR": "[맵] 20초 후 문이 열립니다."
     }
   },
   "[Map] TowerGuard can press lever now": {
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[地图] TowerGuard 可以按下升起现在",
-      "TW": "[地圖] TowerGuard 可以按下升起現在",
+      "CN": "[地图] TowerGuard 现在可以拉动拉杆。",
+      "TW": "[地圖] TowerGuard 現在可以拉動拉桿。",
       "US": "[Map] TowerGuard can press lever now",
-      "JP": "[マップ] タワーガードは今、プレッシャーアップすることができます",
-      "KR": "[Map] TowerGuard는 지금 눌러 올릴 수 있습니다."
+      "JP": "[マップ] TowerGuardはレバーを操作できるようになった。",
+      "KR": "[맵] 이제 TowerGuard가 레버를 작동시킬 수 있습니다."
     }
   }
 }
