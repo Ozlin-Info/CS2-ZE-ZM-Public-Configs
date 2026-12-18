@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "移植者：Hephasfos   Support by BiliBili ELaiNa娜娜桑",
-      "TW": "移植者：Hephasfos   Support by BiliBili ELaiNa娜娜桑",
+      "CN": "移植：Hephasfos；支持：哔哩哔哩 ELaiNa娜娜桑",
+      "TW": "移植：Hephasfos；支援：BiliBili ELaiNa娜娜桑",
       "US": "Port by Hephasfos   Support by BiliBili ELaiNa娜娜桑",
-      "JP": "移植：Hephasfos   Support by BiliBili ELaiNa娜娜桑",
-      "KR": "포팅: Hephasfos   Support by BiliBili ELaiNa娜娜桑"
+      "JP": "移植：Hephasfos、協力：BiliBili ELaiNa娜娜桑",
+      "KR": "포팅: Hephasfos / 지원: BiliBili ELaiNa娜娜桑"
     }
   },
   "Thanks:冰雪葬泪Eugen  FongLishang  Spxctator": {
@@ -45,10 +45,10 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "Thanks:冰雪葬泪Eugen  FongLishang  Spxctator",
-      "TW": "Thanks:冰雪葬淚Eugen  FongLishang  Spxctator",
+      "TW": "Thanks:冰雪葬泪Eugen  FongLishang  Spxctator",
       "US": "Thanks: Ice Cave Tears Eugen FongLishang Spxctator",
-      "JP": "Thanks: 氷の涙を埋めるEugen FongLishang Spxctator",
-      "KR": "감사: 얼음 묻은 눈물 Eugen FongLishang Spxctator"
+      "JP": "スペシャルサンクス：冰雪葬泪Eugen、FongLishang、Spxctator",
+      "KR": "감사: 冰雪葬泪Eugen, FongLishang, Spxctator"
     }
   },
   "ZE_Aooka": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内开始",
-      "TW": "5秒內開始",
+      "CN": "5 秒后开始",
+      "TW": "5 秒後開始",
       "US": "Start in 5 seconds",
-      "JP": "5秒でスタート",
-      "KR": "5초만에 시작한다."
+      "JP": "5秒後に開始",
+      "KR": "5초 후 시작"
     }
   },
   " Stage I ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一个僵尸收购了Shackles Magick",
-      "TW": "一個殭屍收購了Shackles Magick",
+      "CN": "有僵尸拾取了束缚魔法",
+      "TW": "有殭屍拾取了束縛魔法",
       "US": "A zombie has acquired Shackles Magick",
-      "JP": "ゾンビがシャクルズ・マジックを買収",
-      "KR": "좀비가 Shackles Magick을 구입했습니다."
+      "JP": "ゾンビが拘束魔法を手に入れた",
+      "KR": "좀비가 속박 마법을 획득했습니다."
     }
   },
   "Hold here": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "留在这里",
-      "TW": "留在這裡",
+      "CN": "守住这里！",
+      "TW": "守住這裡！",
       "US": "Hold here",
-      "JP": "こっちに留まる",
-      "KR": "여기서 유지"
+      "JP": "ここを守れ！",
+      "KR": "여기를 지켜!"
     }
   },
   "The gate will open in 35 seconds": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了Fire Magick",
-      "TW": "一名玩家收購了Fire Magick",
+      "CN": "一名玩家拾取了火焰魔法",
+      "TW": "一名玩家拾取了火焰魔法",
       "US": "A player has acquired Fire Magick",
-      "JP": "プレイヤーがFire Magickを買収",
-      "KR": "플레이어가 Fire Magick을 구입했습니다."
+      "JP": "プレイヤーが炎の魔法を手に入れた",
+      "KR": "플레이어가 화염 마법을 획득했습니다."
     }
   },
   " A player has acquired Electric Magick ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了电气魔法",
-      "TW": "一名玩家收購了電氣魔法",
+      "CN": "一名玩家拾取了雷电魔法",
+      "TW": "一名玩家拾取了雷電魔法",
       "US": "A player has acquired Electric Magick",
-      "JP": "プレイヤーが電気マジックを買収",
-      "KR": "플레이어가 전기 마법을 구입했습니다."
+      "JP": "プレイヤーが雷の魔法を手に入れた",
+      "KR": "플레이어가 전기 마법을 획득했습니다."
     }
   },
   "Thanks:冰雪葬泪Eugen - FongLishang - Spxctator": {
@@ -162,10 +162,10 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "Thanks:冰雪葬泪Eugen - FongLishang - Spxctator",
-      "TW": "Thanks:冰雪葬淚Eugen - FongLishang - Spxctator",
+      "TW": "Thanks:冰雪葬泪Eugen - FongLishang - Spxctator",
       "US": "Thanks: Ice Crowing Eugen - FongLishang - Spxctator",
-      "JP": "Thanks: 氷の涙を埋めるEugen - FongLishang - Spxctator",
-      "KR": "Thanks: 얼음 묻은 눈물 Eugen - FongLishang - Spxctator"
+      "JP": "スペシャルサンクス：冰雪葬泪Eugen、FongLishang、Spxctator",
+      "KR": "감사: 冰雪葬泪Eugen, FongLishang, Spxctator"
     }
   },
   "---ZE_Aooka---": {

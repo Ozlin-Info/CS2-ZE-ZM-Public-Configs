@@ -34,7 +34,7 @@
       "CN": "由 ]HeLL[ Clan 赞助",
       "TW": "由 ]HeLL[ Clan 贊助",
       "US": "Sponsored by ]HeLL[ Clan",
-      "JP": "によってスポンサー ]HeLL[ クラン",
+      "JP": "協賛：]HeLL[ クラン",
       "KR": "]HeLL[ 클랜의 후원"
     }
   },
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "图片来源:Eugenio Motanum Roman",
-      "TW": "圖片來源:Eugenio Motanum Roman",
+      "CN": "--地图制作：Eugenio Motanum Roman--",
+      "TW": "--地圖製作：Eugenio Motanum Roman--",
       "US": "--Map made by Eugenio Motanum Roman--",
       "JP": "--マップ制作：Eugenio Motanum Roman--",
-      "KR": "--Eugenio Motanum Roman의 지도 -"
+      "KR": "--맵 제작: Eugenio Motanum Roman--"
     }
   },
   "--Sponsored by ]HeLL[ Clan--": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "-- 由 ]HeLL [ Clan-- 支持",
-      "TW": "-- 由 ]HeLL [ Clan-- 支援",
+      "CN": "--赞助：]HeLL[ Clan--",
+      "TW": "--贊助：]HeLL[ Clan--",
       "US": "--Sponsored by ]HeLL[ Clan--",
       "JP": "--協賛：]HeLL[ クラン--",
       "KR": "--후원: ]HeLL[ 클랜--"
