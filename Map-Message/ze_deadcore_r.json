@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "map modify by 兎RB",
-      "TW": "map modify by 兎RB",
+      "CN": "地图修改：兎RB",
+      "TW": "地圖修改：兎RB",
       "US": "map modify by  ⁇ RB",
       "JP": "マップ改修：兎RB",
-      "KR": "map modify by  ⁇ RB에 의해 수정"
+      "KR": "맵 수정: 兎RB"
     }
   },
   "map port by SIRloin": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图 港口 由 SIRloin",
-      "TW": "地圖 港口 由 SIRloin",
+      "CN": "地图移植：SIRloin",
+      "TW": "地圖移植：SIRloin",
       "US": "map port by SIRloin",
-      "JP": "地図 シルロイン港",
-      "KR": "지도 포트 SIRloin"
+      "JP": "マップ移植：SIRloin",
+      "KR": "맵 이식: SIRloin"
     }
   },
   " STAGE  A ": {
@@ -45,7 +45,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段A",
-      "TW": "階段A",
+      "TW": "A 關",
       "US": "STAGE  A",
       "JP": "ステージA",
       "KR": "단계 A"
@@ -58,7 +58,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段C",
-      "TW": "階段C",
+      "TW": "C 關",
       "US": "STAGE  C",
       "JP": "ステージC",
       "KR": "단계 C"
@@ -71,7 +71,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段B",
-      "TW": "階段B",
+      "TW": "B 關",
       "US": "STAGE  B",
       "JP": "ステージB",
       "KR": "단계 B"
@@ -97,7 +97,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段 - A",
-      "TW": "階段 - A",
+      "TW": "A 關",
       "US": "STAGE - A",
       "JP": "ステージ - A",
       "KR": "단계 - A"
@@ -110,7 +110,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段 - C",
-      "TW": "階段 - C",
+      "TW": "C 關",
       "US": "STAGE - C",
       "JP": "ステージ - C",
       "KR": "단계 - C"
@@ -123,7 +123,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段 - B",
-      "TW": "階段 - B",
+      "TW": "B 關",
       "US": "STAGE - B",
       "JP": "ステージ - B",
       "KR": "단계 - B"

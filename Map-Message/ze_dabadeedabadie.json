@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "TW": "地圖作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "CN": "地图作者：BLUE BLUE，感谢 MAPEADORES Discord 社群的协助",
+      "TW": "地圖作者：BLUE BLUE，感謝 MAPEADORES Discord 社群的協助",
       "US": "Map by BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "JP": "マップ制作：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "KR": "맵 제작: BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD"
+      "JP": "マップ制作：BLUE BLUE、協力：MAPEADORES Discord",
+      "KR": "맵 제작: BLUE BLUE, 도움: MAPEADORES Discord"
     }
   },
   " There's something strange with this place... ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守20秒,门关闭",
-      "TW": "防守20秒,門關閉",
+      "CN": "守住 20 秒，直到门关闭！",
+      "TW": "守住 20 秒，直到門關閉！",
       "US": "DEFEND 20 SECONDS FOR THE DOOR TO CLOSE",
-      "JP": "20秒間、ドアを閉じる",
-      "KR": "문을 닫기 위해 20초를 방어한다."
+      "JP": "扉が閉まるまで20秒間守れ！",
+      "KR": "문이 닫힐 때까지 20초간 방어하세요!"
     }
   }
 }

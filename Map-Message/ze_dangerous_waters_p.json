@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "(图片来自 AttenseFX)",
-      "TW": "(圖片來自 AttenseFX)",
+      "CN": "[地图制作：AttenseFX]",
+      "TW": "[地圖製作：AttenseFX]",
       "US": "[Map made by AttenseFX]",
-      "JP": "[マップ によって作成された AttenseFX]",
-      "KR": "[AttenseFX에 의해 만들어진 지도]"
+      "JP": "[マップ制作：AttenseFX]",
+      "KR": "[맵 제작: AttenseFX]"
     }
   },
   "Special Thanks to Sleepy and Neuro Toxin": {
@@ -18,10 +18,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢睡眠和神经毒素",
-      "TW": "特別感謝睡眠和神經毒素",
+      "CN": "特别感谢 Sleepy 和 Neuro Toxin",
+      "TW": "特別感謝 Sleepy 和 Neuro Toxin",
       "US": "Special Thanks to Sleepy and Neuro Toxin",
-      "JP": "睡眠と神経毒素のおかげです。",
+      "JP": "協力：Sleepy、Neuro Toxin",
       "KR": "Sleepy와 Neuro Toxin에 대한 특별한 감사"
     }
   },
@@ -34,7 +34,7 @@
       "CN": "船必须到达墙壁,以便继续",
       "TW": "船必須到達牆壁,以便繼續",
       "US": "The boat must reach the walls in order to continue",
-      "JP": "船は壁に到達し続ける。",
+      "JP": "先へ進むには、船が壁までたどり着く必要があります。",
       "KR": "배는 벽에 도달해야 합니다."
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船几乎在这里开始落后",
-      "TW": "船幾乎在這裡開始落後",
+      "CN": "船快到了，开始撤退！",
+      "TW": "船快到了，開始撤退！",
       "US": "Boat is almost here begin to FALL BACK",
-      "JP": "ボートはここで、ほぼ倒れ始める。",
-      "KR": "배는 거의 여기서 다시 떨어지기 시작합니다."
+      "JP": "船がもうすぐ来る、後退を開始せよ！",
+      "KR": "배가 거의 도착했습니다. 후퇴하세요!"
     }
   },
   "Water after waterfall is very hazardous Instantdeath": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "洪水后水是非常危险的即时死亡",
-      "TW": "洪水後水是非常危險的即時死亡",
+      "CN": "瀑布下游的水很危险，碰到即死！",
+      "TW": "瀑布下游的水很危險，碰到即死！",
       "US": "Water after waterfall is very hazardous Instantdeath",
-      "JP": "水の流れは非常に危険です。",
-      "KR": "물 후 물이 매우 위험한 즉각적인 죽음"
+      "JP": "滝の先の水に触れると即死します！",
+      "KR": "폭포 너머의 물에 닿으면 즉사합니다!"
     }
   },
   " Oh god, get out. GET OUT OF THE BOAT NOW!": {
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "神啊!你走出去吧!现在就走出去吧!",
-      "TW": "神啊!你走出去吧!現在就走出去吧!",
+      "CN": "天哪，快出去！马上下船！",
+      "TW": "天啊，快出去！馬上下船！",
       "US": "Oh god, get out. GET OUT OF THE BOAT NOW!",
       "JP": "ボートから出る! ボートから出る!",
       "KR": "이제 배를 벗어나라!"
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "射到树上,或者我们会崩溃!",
-      "TW": "射到樹上,或者我們會崩潰!",
+      "CN": "朝那棵树开枪，不然我们会撞上去！",
+      "TW": "朝那棵樹開槍，不然我們會撞上去！",
       "US": "Shoot at the tree or we will crash!",
-      "JP": "木に撃つか、崩壊するか!",
-      "KR": "나무에 총을 쏘거나 우리는 무너질 것입니다!"
+      "JP": "木を撃て！ でないと衝突する！",
+      "KR": "나무를 쏘세요! 안 그러면 충돌합니다!"
     }
   },
   "Washtub 3 will leave in 5 seconds": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Washtub 3 将在 5 秒内推出",
-      "TW": "Washtub 3 將在 5 秒內推出",
+      "CN": "3 号澡盆将在 5 秒后出发！",
+      "TW": "3 號澡盆將在 5 秒後出發！",
       "US": "Washtub 3 will leave in 5 seconds",
-      "JP": "ワシュトゥブ3は5秒で出る。",
-      "KR": "Washtub 3은 5초 만에 출시될 예정입니다."
+      "JP": "3号たらいが5秒後に出発します。",
+      "KR": "3번 빨래통이 5초 후 출발합니다."
     }
   },
   "Main Lift is leaving in 15 seconds": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "主要电梯在15秒内离开",
-      "TW": "主要電梯在15秒內離開",
+      "CN": "主升降机将在 15 秒后出发！",
+      "TW": "主升降機將在 15 秒後出發！",
       "US": "Main Lift is leaving in 15 seconds",
-      "JP": "メインエレベーターは15秒で離れる。",
-      "KR": "주요 엘리베이터는 15 초 안에 떠나고 있습니다."
+      "JP": "メインリフトが15秒後に出発します。",
+      "KR": "메인 승강기가 15초 후 출발합니다."
     }
   },
   "Main Lift has left": {
@@ -190,7 +190,7 @@
       "CN": "主要电梯已离开",
       "TW": "主要電梯已離開",
       "US": "Main Lift has left",
-      "JP": "主なエレベーターが残った。",
+      "JP": "メインリフトが出発しました。",
       "KR": "주요 엘리베이터가 떠났습니다."
     }
   },
@@ -216,7 +216,7 @@
       "CN": "第二部主升降机已经离开。",
       "TW": "第二部主升降機已經離開。",
       "US": "Second Main Lift has left",
-      "JP": "二番目のエレベーターが残った。",
+      "JP": "2基目のメインリフトが出発しました。",
       "KR": "두 번째 주요 엘리베이터가 떠났습니다."
     }
   },
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "留在这里35秒,船只燃烧",
-      "TW": "留在這裡35秒,船隻燃燒",
+      "CN": "船只正在加油，在这里守住 35 秒！",
+      "TW": "船隻正在加油，在這裡守住 35 秒！",
       "US": "Hold here for 35 seconds while the boats refuel",
-      "JP": "ボートが燃え尽きる間、ここに35秒間置いてください。",
-      "KR": "35초 동안 여기에 머무르고 배가 켜져있을 때까지"
+      "JP": "ボートが給油する間、ここで35秒間持ちこたえろ！",
+      "KR": "보트에 연료를 채우는 동안 여기서 35초간 버티세요!"
     }
   },
   "Zombies are blocked for 10 seconds. get on the boats!": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸被阻止10秒,进入船上!",
-      "TW": "殭屍被阻止10秒,進入船上!",
+      "CN": "僵尸会被挡住 10 秒，快上船！",
+      "TW": "殭屍會被擋住 10 秒，快上船！",
       "US": "Zombies are blocked for 10 seconds. get on the boats!",
-      "JP": "ゾンビは10秒間ブロックされ、ボートに乗り込む!",
-      "KR": "좀비는 10 초 동안 차단됩니다.보트에 도착!"
+      "JP": "ゾンビは10秒間足止めされる。ボートに乗れ！",
+      "KR": "좀비는 10초간 막힙니다. 어서 보트에 타세요!"
     }
   },
   "Speed Boats are leaving in 8 seconds": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "快速船在8秒内离开",
-      "TW": "快速船在8秒內離開",
+      "CN": "快艇将在 8 秒后出发！",
+      "TW": "快艇將在 8 秒後出發！",
       "US": "Speed Boats are leaving in 8 seconds",
       "JP": "スピードボートが8秒で出発",
-      "KR": "속도 보트는 8초 만에 떠나고 있다."
+      "KR": "쾌속정이 8초 후 출발합니다."
     }
   },
   "Speed Boats have left": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "速度船已离开",
-      "TW": "速度船已離開",
+      "CN": "快艇已出发。",
+      "TW": "快艇已出發。",
       "US": "Speed Boats have left",
       "JP": "スピードボートが離れました。",
-      "KR": "빠른 보트가 떠났다."
+      "KR": "쾌속정이 출발했습니다."
     }
   },
   "Hold here for 45 seconds": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Drawbridge 落下",
-      "TW": "Drawbridge 落下",
+      "CN": "吊桥已放下。",
+      "TW": "吊橋已放下。",
       "US": "Drawbridge is down",
-      "JP": "ダラブリッジ下落",
-      "KR": "Drawbridge는 아래로 떨어져 있습니다."
+      "JP": "跳ね橋が下りました。",
+      "KR": "도개교가 내려왔습니다."
     }
   },
   "Wait for the exterior doors to open, 20 seconds": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "外门开放,8秒钟,直到公园门开放。",
-      "TW": "外門開放,8秒鐘,直到公園門開放。",
+      "CN": "外门正在开启，掩体门将在 8 秒后打开。",
+      "TW": "外門正在開啟，掩體門將在 8 秒後打開。",
       "US": "Exterior doors are opening, 8 seconds till bunker door opens",
-      "JP": "外のドアが開くまで、バンカードアが開くまで8秒。",
-      "KR": "외부 문이 열리고, 8 초까지 벤커 문이 열립니다."
+      "JP": "外側の扉が開き始めた。バンカーの扉は8秒後に開く。",
+      "KR": "외부 문이 열리고 있습니다. 벙커 문은 8초 후 열립니다."
     }
   },
   "Bunker doors are opening": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "布克门开放",
-      "TW": "布克門開放",
+      "CN": "掩体门正在打开。",
+      "TW": "掩體門正在打開。",
       "US": "Bunker doors are opening",
       "JP": "バンカーのドアがオープン",
-      "KR": "Bunker 문이 열려 있습니다."
+      "KR": "벙커 문이 열리고 있습니다."
     }
   },
   "Nuclear bomb on it's way doors closing in 20 seconds": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "原子弹在它的道路门关闭20秒",
-      "TW": "原子彈在它的道路門關閉20秒",
+      "CN": "核弹正在飞来，门将在 20 秒后关闭！",
+      "TW": "核彈正在飛來，門將在 20 秒後關閉！",
       "US": "Nuclear bomb on it's way doors closing in 20 seconds",
-      "JP": "原子力爆弾が20秒でドアを閉じる",
-      "KR": "핵폭탄은 20초 만에 문을 닫는 길이다."
+      "JP": "核爆弾が接近中。扉は20秒後に閉まる！",
+      "KR": "핵폭탄이 접근 중입니다. 문이 20초 후 닫힙니다!"
     }
   },
   "Nuclear bomb has been sent": {
@@ -382,10 +382,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "原子弹被发送",
-      "TW": "原子彈被髮送",
+      "CN": "核弹已发射。",
+      "TW": "核彈已發射。",
       "US": "Nuclear bomb has been sent",
-      "JP": "原子爆弾が送られた。",
+      "JP": "核爆弾が発射されました。",
       "KR": "핵폭탄이 발사되었습니다."
     }
   },
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "爆炸3",
-      "TW": "爆炸3",
+      "CN": "3 秒后引爆！",
+      "TW": "3 秒後引爆！",
       "US": "Detonation in 3",
-      "JP": "爆発3",
-      "KR": "폭발 3"
+      "JP": "爆発まであと3秒！",
+      "KR": "폭발까지 3초!"
     }
   },
   "2": {
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "洪水后的水是非常危险的即时死亡",
-      "TW": "洪水後的水是非常危險的即時死亡",
+      "CN": "瀑布下游的水很危险，碰到即死！",
+      "TW": "瀑布下游的水很危險，碰到即死！",
       "US": "Water after waterfall is very hazardous Instant-death",
-      "JP": "水下水は非常に危険な即時死",
-      "KR": "물이 떨어진 후 물은 매우 위험한 즉각적인 죽음"
+      "JP": "滝の先の水に触れると即死します！",
+      "KR": "폭포 너머의 물에 닿으면 즉사합니다!"
     }
   }
 }

@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "CSS 端口 由 XEN",
-      "TW": "CSS 埠 由 XEN",
+      "CN": "CS:S 移植：xen",
+      "TW": "CS:S 移植：xen",
       "US": "css port by xen",
-      "JP": "CSS ポート によって XEN",
-      "KR": "CSS 포트 by XEN"
+      "JP": "CS:S移植：xen",
+      "KR": "CS:S 이식: xen"
     }
   },
   " csgo backport by koen ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "CSGO Backport 由 Koen",
-      "TW": "CSGO Backport 由 Koen",
+      "CN": "CS:GO 回移植：koen",
+      "TW": "CS:GO 回移植：koen",
       "US": "csgo backport by koen",
       "JP": "CSGO バックポート by koen",
-      "KR": "CSGO Backport 에 의해 KEN"
+      "KR": "CS:GO 백포팅: koen"
     }
   },
   " cs2 port by Tenshi. ": {
@@ -58,7 +58,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段 - B",
-      "TW": "階段 - B",
+      "TW": "B 關",
       "US": "Stage - B",
       "JP": "ステージ - B",
       "KR": "단계 - B"
@@ -71,7 +71,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段 - C",
-      "TW": "階段 - C",
+      "TW": "C 關",
       "US": "Stage - C",
       "JP": "ステージ - C",
       "KR": "단계 - C"
@@ -84,7 +84,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段 - A",
-      "TW": "階段 - A",
+      "TW": "A 關",
       "US": "Stage - A",
       "JP": "ステージ - A",
       "KR": "단계 - A"
@@ -474,7 +474,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "阶段 - D",
-      "TW": "階段 - D",
+      "TW": "D 關",
       "US": "Stage - D",
       "JP": "ステージ - D",
       "KR": "단계 - D"

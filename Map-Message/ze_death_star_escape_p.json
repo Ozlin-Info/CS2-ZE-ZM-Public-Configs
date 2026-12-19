@@ -5,10 +5,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "主持人:Fuu Belafarinrod Senne Teddy",
-      "TW": "主持人:Fuu Belafarinrod Senne Teddy",
+      "CN": "测试人员：Fuu、Belafarinrod、Senne、Teddy",
+      "TW": "測試人員：Fuu、Belafarinrod、Senne、Teddy",
       "US": "Testers: Fuu Belafarinrod Senne Teddy",
-      "JP": "タイトル:Fuu Belafarinrod Senne Teddy",
+      "JP": "テスト担当：Fuu、Belafarinrod、Senne、Teddy",
       "KR": "시험자 : Fuu Belafarinrod Senne Teddy"
     }
   },
@@ -18,10 +18,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "被发现的僵尸!试图逃离DeathStar",
-      "TW": "被發現的殭屍!試圖逃離DeathStar",
+      "CN": "发现僵尸！快逃离死星！",
+      "TW": "發現殭屍！快逃離死星！",
       "US": "Zombies detected ! Try to escape from DeathStar",
-      "JP": "ゾンビが発見! デスティーターから逃げよう!",
+      "JP": "ゾンビを確認！ デス・スターから脱出せよ！",
       "KR": "좀비 발견! 데스 스타에서 탈출하세요!"
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "60秒到空气在Spawn Sections",
-      "TW": "60秒到空氣在Spawn Sections",
+      "CN": "出生区将在 60 秒后变成真空！",
+      "TW": "重生區將在 60 秒後變成真空！",
       "US": "60 seconds until vacuum in Spawn Sections",
-      "JP": "60秒間、スパウンドセクションの空白まで",
-      "KR": "스파운 섹션에서 빈 공간까지 60초"
+      "JP": "スポーン区画は60秒後に真空になります！",
+      "KR": "시작 구역은 60초 후 진공 상태가 됩니다!"
     }
   },
   "30 seconds until vacuum": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "30秒到空气",
-      "TW": "30秒到空氣",
+      "CN": "还有 30 秒变成真空！",
+      "TW": "還有 30 秒變成真空！",
       "US": "30 seconds until vacuum",
-      "JP": "空白まで30秒",
-      "KR": "30초 빈 공간까지"
+      "JP": "真空になるまであと30秒！",
+      "KR": "진공 상태까지 30초 남았습니다!"
     }
   },
   "Spawn Sections losing air...vacuum in 10 seconds": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一篇: 空气失去空气,10秒内空气失去空气",
-      "TW": "下一篇: 空氣失去空氣,10秒內空氣失去空氣",
+      "CN": "出生区正在失压，10 秒后变成真空！",
+      "TW": "重生區正在失壓，10 秒後變成真空！",
       "US": "Spawn Sections losing air...vacuum in 10 seconds",
-      "JP": "空気を失うスパウンドセクション...10秒で真空",
-      "KR": "스파운 섹션 공기를 잃어버린 ... 10 초 만에 진공"
+      "JP": "スポーン区画の空気が抜けています。10秒後に真空になります！",
+      "KR": "시작 구역의 공기가 빠져나가고 있습니다. 10초 후 진공 상태가 됩니다!"
     }
   },
   "Zombies detected ! Try to escape from Death-Star": {
@@ -83,10 +83,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸被发现!试图逃离死亡明星",
-      "TW": "殭屍被發現!試圖逃離死亡明星",
+      "CN": "发现僵尸！快逃离死星！",
+      "TW": "發現殭屍！快逃離死星！",
       "US": "Zombies detected ! Try to escape from Death-Star",
-      "JP": "ゾンビが発見! 死の星から逃げよう!",
+      "JP": "ゾンビを確認！ デス・スターから脱出せよ！",
       "KR": "좀비 발견! 데스 스타에서 탈출하세요!"
     }
   },
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "光桥在8秒内禁用",
-      "TW": "光橋在8秒內禁用",
+      "CN": "光桥将在 8 秒后关闭！",
+      "TW": "光橋將在 8 秒後關閉！",
       "US": "Lightbridge deactivating in 8 sec",
-      "JP": "ライトブリッジ 8秒で無効化",
-      "KR": "Lightbridge 8초 만에 비활성화"
+      "JP": "ライトブリッジは8秒後に停止します。",
+      "KR": "광선 다리가 8초 후 꺼집니다!"
     }
   },
   "Generator section losing air...vacuum in 10 seconds": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "发电机部分在10秒内失去空气......空气",
-      "TW": "發電機部分在10秒內失去空氣......空氣",
+      "CN": "发电机区正在失压，10 秒后变成真空！",
+      "TW": "發電機區正在失壓，10 秒後變成真空！",
       "US": "Generator section losing air...vacuum in 10 seconds",
-      "JP": "エアコンが空気を失い、10秒で真空を失う",
-      "KR": "제너터 섹션 공기를 잃어버린 10초 만에 진공"
+      "JP": "発電機区画の空気が抜けています。10秒後に真空になります！",
+      "KR": "발전기 구역의 공기가 빠져나가고 있습니다. 10초 후 진공 상태가 됩니다!"
     }
   },
   "Hold the cantina 25 seconds": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "25秒钟保持峡谷",
-      "TW": "25秒鐘保持峽谷",
+      "CN": "守住酒吧 25 秒！",
+      "TW": "守住酒吧 25 秒！",
       "US": "Hold the cantina 25 seconds",
-      "JP": "25秒でカンティーナを保つ",
-      "KR": "칸티나를 25초 동안 유지하세요."
+      "JP": "酒場を25秒間守れ！",
+      "KR": "칸티나를 25초 동안 방어하세요!"
     }
   },
   "10 seconds left": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "左锁在10秒内关闭",
-      "TW": "左鎖在10秒內關閉",
+      "CN": "左侧气闸将在 10 秒后关闭。",
+      "TW": "左側氣閘將在 10 秒後關閉。",
       "US": "Left-Lock closing in 10 seconds",
-      "JP": "10秒で左ロック閉鎖",
-      "KR": "10초 만에 왼쪽 잠금 닫기"
+      "JP": "左側のエアロックは10秒後に閉まります。",
+      "KR": "왼쪽 에어록은 10초 후 닫힙니다."
     }
   },
   "Inner areas being cleaned in 10 seconds": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内清洁内部区域",
-      "TW": "10秒內清潔內部區域",
+      "CN": "10 秒后将清空内部区域。",
+      "TW": "10 秒後將清空內部區域。",
       "US": "Inner areas being cleaned in 10 seconds",
-      "JP": "10秒で内面を掃除する",
-      "KR": "내부 영역은 10초 만에 청소됩니다."
+      "JP": "10秒後に内部区画が一掃されます。",
+      "KR": "10초 후 내부 구역이 정리됩니다."
     }
   },
   "Right-Elevator leaving in 10 seconds": {
@@ -177,7 +177,7 @@
       "CN": "右侧电梯将在10秒后离开",
       "TW": "右側電梯將在10秒後離開",
       "US": "Right-Elevator leaving in 10 seconds",
-      "JP": "10秒で右エレベーターを出る",
+      "JP": "右側のエレベーターは10秒後に出発します。",
       "KR": "오른쪽 엘리베이터가 10초 만에 떠난다."
     }
   },
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "左电梯被关闭",
-      "TW": "左電梯被關閉",
+      "CN": "左侧电梯已解锁。",
+      "TW": "左側電梯已解鎖。",
       "US": "Left-Elevator unlocked",
-      "JP": "エレベーター 解除",
-      "KR": "왼쪽 엘리베이터가 열려 있습니다."
+      "JP": "左側のエレベーターが解錠されました。",
+      "KR": "왼쪽 엘리베이터의 잠금이 해제됐습니다."
     }
   },
   "Left-Elevator leaving in 10 seconds": {
@@ -204,7 +204,7 @@
       "TW": "左側電梯將在10秒後離開",
       "US": "Left-Elevator leaving in 10 seconds",
       "JP": "左のエレベーターが10秒後に出発します",
-      "KR": "10초 만에 왼쪽 엘리베이터를 떠난다."
+      "KR": "왼쪽 엘리베이터가 10초 후 출발합니다."
     }
   },
   "HOLD THE LOCK 30 SECONDS": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持锁 30 秒",
-      "TW": "保持鎖 30 秒",
+      "CN": "守住气闸 30 秒！",
+      "TW": "守住氣閘 30 秒！",
       "US": "HOLD THE LOCK 30 SECONDS",
-      "JP": "ロックを30秒間保管",
-      "KR": "30초 동안 닫기"
+      "JP": "エアロックを30秒間守れ！",
+      "KR": "에어록을 30초 동안 방어하세요!"
     }
   },
   "Right-Lock closing in 10 seconds": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "右锁关闭10秒",
-      "TW": "右鎖關閉10秒",
+      "CN": "右侧气闸将在 10 秒后关闭。",
+      "TW": "右側氣閘將在 10 秒後關閉。",
       "US": "Right-Lock closing in 10 seconds",
-      "JP": "10秒で右ロック閉鎖",
-      "KR": "오른쪽 닫기 10초 만에 닫기"
+      "JP": "右側のエアロックは10秒後に閉まります。",
+      "KR": "오른쪽 에어록은 10초 후 닫힙니다."
     }
   },
   "Lambda-shuttle departing in 15 seconds": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "拉姆达航母在15秒内出发",
-      "TW": "拉姆達航母在15秒內出發",
+      "CN": "兰姆达级穿梭机将在 15 秒后出发！",
+      "TW": "蘭姆達級穿梭機將在 15 秒後出發！",
       "US": "Lambda-shuttle departing in 15 seconds",
-      "JP": "ランダ・シャトルが15秒で出発",
-      "KR": "Lambda-shuttle 15초 만에 출발"
+      "JP": "ラムダ級シャトルが15秒後に出発します！",
+      "KR": "람다급 셔틀이 15초 후 출발합니다!"
     }
   },
   "!3!": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "拉姆斯关闭",
-      "TW": "拉姆斯關閉",
+      "CN": "登机坡道正在收起！",
+      "TW": "登機斜坡正在收起！",
       "US": "RAMP CLOSING",
-      "JP": "ラップ 閉鎖",
-      "KR": "램프 닫기"
+      "JP": "搭乗スロープが閉まり始めた！",
+      "KR": "탑승 경사로가 닫히고 있습니다!"
     }
   },
   "DEATH-STAR EXPLODING IN 5 SECONDS": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内爆发死亡明星",
-      "TW": "5秒內爆發死亡明星",
+      "CN": "死星将在 5 秒后爆炸！",
+      "TW": "死星將在 5 秒後爆炸！",
       "US": "DEATH-STAR EXPLODING IN 5 SECONDS",
-      "JP": "5秒で死の星が爆発",
-      "KR": "5초 만에 죽음의 별을 멸종시킨다."
+      "JP": "デス・スターは5秒後に爆発する！",
+      "KR": "데스 스타가 5초 후 폭발합니다!"
     }
   },
   "Door opening in 10 seconds": {

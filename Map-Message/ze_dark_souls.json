@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢 Brunelazo343 为自定义皮肤",
-      "TW": "特別感謝 Brunelazo343 為自定義皮膚",
+      "CN": "特别感谢 Brunelazo343 提供自定义皮肤",
+      "TW": "特別感謝 Brunelazo343 提供自訂造型",
       "US": "Special thanks to Brunelazo343 for custom skins",
-      "JP": "特別のおかげで Brunelazo343 カスタマイズされた皮膚",
-      "KR": "특별한 덕분에 Brunelazo343 사용자 지정 피부"
+      "JP": "カスタムスキンを提供してくれたBrunelazo343に感謝",
+      "KR": "커스텀 스킨을 제공한 Brunelazo343에게 감사드립니다."
     }
   },
   " The Lower Asylum gates will open in 15 seconds ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下级难民门将在15秒内开放",
-      "TW": "下級難民門將在15秒內開放",
+      "CN": "不死院下层的门将在 15 秒后开启。",
+      "TW": "不死院下層的門將在 15 秒後開啟。",
       "US": "The Lower Asylum gates will open in 15 seconds",
-      "JP": "下のアシルム門が15秒で開かれる。",
-      "KR": "낮은 난민 문은 15초 안에 열립니다."
+      "JP": "不死院下層の門は15秒後に開きます。",
+      "KR": "수용소 하층의 문이 15초 후 열립니다."
     }
   },
   " The Asylum Main gates will open will open in 25 seconds ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "难民大门将在25秒内开放",
-      "TW": "難民大門將在25秒內開放",
+      "CN": "不死院正门将在 25 秒后开启。",
+      "TW": "不死院正門將在 25 秒後開啟。",
       "US": "The Asylum Main gates will open will open in 25 seconds",
-      "JP": "アシルム・メイン・ゲートが開かれる25秒で開かれる。",
-      "KR": "난민의 주요 문은 25초 안에 열릴 예정입니다."
+      "JP": "不死院の正門は25秒後に開きます。",
+      "KR": "수용소 정문이 25초 후 열립니다."
     }
   },
   " Version 1.0.2.0 ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下级难民门将在5秒内开放",
-      "TW": "下級難民門將在5秒內開放",
+      "CN": "不死院下层的门将在 5 秒后开启。",
+      "TW": "不死院下層的門將在 5 秒後開啟。",
       "US": "The Lower Asylum gates will open in 5 seconds",
-      "JP": "5秒以内にアシルムのドアが開かれる。",
-      "KR": "5초 안에 아실 문이 열릴 예정입니다."
+      "JP": "不死院下層の門は5秒後に開きます。",
+      "KR": "수용소 하층의 문이 5초 후 열립니다."
     }
   },
   " Zombies got there before humans! You lost! ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸在人类面前!你失去了!",
-      "TW": "殭屍在人類面前!你失去了!",
+      "CN": "僵尸比人类先到！人类输了！",
+      "TW": "殭屍比人類先到！人類輸了！",
       "US": "Zombies got there before humans! You lost!",
-      "JP": "ゾンビは人間の前にやってきた! あなたは失われた!",
-      "KR": "좀비가 인간 앞에 왔습니다!당신은 잃어 버렸습니다!"
+      "JP": "人間より先にゾンビが到着した！ 敗北！",
+      "KR": "좀비가 인간보다 먼저 도착했습니다! 패배했습니다!"
     }
   },
   " The Asylum Main gates will open in 25 seconds ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "难民大门将在25秒内开放",
-      "TW": "難民大門將在25秒內開放",
+      "CN": "不死院正门将在 25 秒后开启。",
+      "TW": "不死院正門將在 25 秒後開啟。",
       "US": "The Asylum Main gates will open in 25 seconds",
-      "JP": "アシュリウム・メイン・ゲートが25秒でオープン",
-      "KR": "25초 안에 아시민의 주요 문이 열릴 예정입니다."
+      "JP": "不死院の正門は25秒後に開きます。",
+      "KR": "수용소 정문이 25초 후 열립니다."
     }
   },
   " Version 1.0.2.1 ": {
