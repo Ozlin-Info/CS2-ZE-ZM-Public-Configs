@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "TW": "地圖作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "CN": "地图作者：BLUE BLUE，感谢 Mapeadores Discord 社区协助。",
+      "TW": "地圖作者：BLUE BLUE，感謝 Mapeadores Discord 社群協助。",
       "US": "Map by BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "JP": "マップ制作：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "KR": "맵 제작: BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD"
+      "JP": "マップ制作：BLUE BLUE。協力：Mapeadores Discord。",
+      "KR": "맵 제작: BLUE BLUE. Mapeadores Discord 커뮤니티의 도움을 받았습니다."
     }
   },
   " WE WILL BE FREE IN 20 SECONDS ! ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们将在20秒内自由!",
-      "TW": "我們將在20秒內自由!",
+      "CN": "再过 20 秒就能脱困了！",
+      "TW": "再過 20 秒就能脫困了！",
       "US": "WE WILL BE FREE IN 20 SECONDS !",
       "JP": "20秒で自由になる!",
-      "KR": "우리는 20 초 안에 무료가 될 것입니다!"
+      "KR": "20초 후면 여기서 벗어날 수 있어!"
     }
   },
   " WAIT 20 SECONDS FOR THE ICE TO MELT ": {
@@ -31,8 +31,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待20秒钟,冰上会变",
-      "TW": "等待20秒鐘,冰上會變",
+      "CN": "等 20 秒，让冰融化。",
+      "TW": "等 20 秒，讓冰融化。",
       "US": "WAIT 20 SECONDS FOR THE ICE TO MELT",
       "JP": "氷が溶けるまで20秒待つ。",
       "KR": "얼음이 녹을 때까지 20초를 기다려야 한다."
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路是清晰的!走吧!",
-      "TW": "路是清晰的!走吧!",
+      "CN": "路通了！快走！",
+      "TW": "路通了！快走！",
       "US": "THE PATH IS CLEAR ! GO GO GO !",
-      "JP": "道は明るい!行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って行って",
-      "KR": "길이 맑고 가라!"
+      "JP": "道が開けた！ 急げ！",
+      "KR": "길이 열렸어! 어서 가!"
     }
   },
   " WAIT 15 SECONDS ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "太久了,雪波!",
-      "TW": "太久了,雪波!",
+      "CN": "再见啦，雪浪！",
+      "TW": "再見啦，雪浪！",
       "US": "SO LONG EH SNOW WAVES !",
-      "JP": "こんなに長い雪の波!",
-      "KR": "너무 오래 빙하가 흐른다!"
+      "JP": "さらば、雪の波！",
+      "KR": "안녕, 눈보라 파도야!"
     }
   },
   " SHOOT THE BOX ! ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巨头将在15秒内移动",
-      "TW": "巨頭將在15秒內移動",
+      "CN": "巨大的壳将在 15 秒后移动。",
+      "TW": "巨大的殼將在 15 秒後移動。",
       "US": "THE GIANT SHELL WILL MOVE IN 15 SECONDS",
-      "JP": "巨人は15秒で動く。",
-      "KR": "거대한 헬은 15초 안에 움직일 것이다."
+      "JP": "巨大な甲羅が15秒後に動く。",
+      "KR": "15초 후 거대한 껍데기가 움직입니다."
     }
   },
   " COLLECT THE 8 RED COINS TO OPEN THE DOOR ": {
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "收集8个红色角落来打开门",
-      "TW": "收集8個紅色角落來開啟門",
+      "CN": "收集 8 枚红色硬币来开门。",
+      "TW": "收集 8 枚紅色硬幣來開門。",
       "US": "COLLECT THE 8 RED COINS TO OPEN THE DOOR",
       "JP": "ドアを開くために8つの赤いコインを集める",
       "KR": "문을 열기 위해 8 개의 빨간색 코인을 수집합니다."
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸在15秒内到达企鹅",
-      "TW": "殭屍在15秒內到達企鵝",
+      "CN": "僵尸将在 15 秒后传送到企鹅处。",
+      "TW": "殭屍將在 15 秒後傳送到企鵝處。",
       "US": "ZOMBIES TP TO THE PENGUIN IN 15 SECONDS",
-      "JP": "ペンギンにゾンビが飛び込む15秒で",
-      "KR": "15초 만에 펜고인에 도달하는 좀비"
+      "JP": "15秒後にゾンビがペンギンのところへ転送される。",
+      "KR": "15초 후 좀비가 펭귄 쪽으로 순간이동합니다."
     }
   },
   " WE FOUND THE STAR ! ": {
@@ -190,8 +190,8 @@
       "CN": "寒冷将杀死下方的一切",
       "TW": "寒冷將殺死下方的一切",
       "US": "THE GREAT COLD WILL KILL EVERYTHING BELOW",
-      "JP": "寒さがすべてを殺す。",
-      "KR": "뜨거운 추위는 아래에서 모든 것을 죽일 것입니다."
+      "JP": "猛烈な寒さが下にいるものすべてを死なせる。",
+      "KR": "혹한이 아래에 있는 모든 것을 죽일 겁니다."
     }
   },
   " THE ELEVATOR WILL BE ACCESSIBLE IN 10 SECONDS ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "升降器将在10秒内可用",
-      "TW": "升降器將在10秒內可用",
+      "CN": "10 秒后可以搭乘电梯。",
+      "TW": "10 秒後可以搭乘電梯。",
       "US": "THE ELEVATOR WILL BE ACCESSIBLE IN 10 SECONDS",
-      "JP": "エレベーターは10秒でアクセスできます。",
-      "KR": "엘리베이터는 10초 안에 접근할 수 있습니다."
+      "JP": "10秒後にエレベーターに乗れる。",
+      "KR": "10초 후 엘리베이터를 탈 수 있습니다."
     }
   },
   " THE ELEVATOR WILL MOVE IN 10 SECONDS ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "花粉将在20秒内开始",
-      "TW": "花粉將在20秒內開始",
+      "CN": "花朵的推力将在 20 秒后启动。",
+      "TW": "花朵的推力將在 20 秒後啟動。",
       "US": "THE FLOWER PUSH WILL START IN 20 SECONDS",
       "JP": "フラワープッシュは20秒でスタートする。",
-      "KR": "푸쉬 꽃이 20초 안에 시작될 예정입니다."
+      "KR": "20초 후 꽃의 밀어내기 효과가 시작됩니다."
     }
   },
   " LET'S FLY ! ": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "冰山将在20秒内崩溃!",
-      "TW": "冰山將在20秒內崩潰!",
+      "CN": "冰墙将在 20 秒后碎裂！",
+      "TW": "冰牆將在 20 秒後碎裂！",
       "US": "THE ICE WALL WILL BREAK IN 20 SECONDS !",
-      "JP": "20秒で氷が崩壊する!",
-      "KR": "20초 안에 얼음이 붕괴될 것!"
+      "JP": "20秒後に氷の壁が壊れる！",
+      "KR": "20초 후 얼음벽이 무너집니다!"
     }
   },
   " LET'S A-GO ! ": {
@@ -269,7 +269,7 @@
       "TW": "讓我們去吧!",
       "US": "LET'S A-GO !",
       "JP": "行って行こう!",
-      "KR": "A-Go 를 가져 가자"
+      "KR": "자, 가자!"
     }
   },
   " DEFEND 25 SECONDS 'TILL THE SNOWMAN MELT ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守25秒,雪人 ⁇",
-      "TW": "防守25秒,雪人 ⁇",
+      "CN": "守住 25 秒，等雪人融化。",
+      "TW": "守住 25 秒，等雪人融化。",
       "US": "DEFEND 25 SECONDS 'TILL THE SNOWMAN MELT",
-      "JP": "スノーマン・メルトの25秒間の防衛",
-      "KR": "스노우맨 멜트를 위해 25초의 방어"
+      "JP": "雪だるまが溶けるまで25秒間守れ。",
+      "KR": "눈사람이 녹을 때까지 25초간 방어하세요."
     }
   },
   " FALL BACK ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防御化学品可供使用",
-      "TW": "防禦化學品可供使用",
+      "CN": "守到能抵达烟囱为止。",
+      "TW": "守到能抵達煙囪為止。",
       "US": "DEFEND UNTIL THE CHIMNEY IS REACHABLE",
-      "JP": "化学物質の防御は、利用可能",
-      "KR": "화장품에 대한 방어는 접근 가능하다"
+      "JP": "煙突まで行けるようになるまで守れ。",
+      "KR": "굴뚝에 닿을 수 있을 때까지 방어하세요."
     }
   }
 }

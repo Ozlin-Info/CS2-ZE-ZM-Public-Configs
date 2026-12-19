@@ -34,7 +34,7 @@
       "CN": "去吧!去吧!去吧!去吧!",
       "TW": "去吧!去吧!去吧!去吧!",
       "US": "GO!GO!GO!",
-      "JP": "こんにちは! こんにちは!",
+      "JP": "行け！ 行け！ 行け！",
       "KR": "어서 가!"
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "水平已完成!!!",
-      "TW": "水平已完成!!!",
+      "CN": "过关了！！",
+      "TW": "過關了！！",
       "US": "LEVEL COMPLETED!!",
       "JP": "レベルが完了!!",
-      "KR": "수준이 완성되었습니다!!"
+      "KR": "스테이지 클리어!!"
     }
   },
   "LEVEL 2": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "留在滑雪场或...",
-      "TW": "留在滑雪場或...",
+      "CN": "待在发光区域，不然……",
+      "TW": "待在發光區域，不然……",
       "US": "STAY ON GLOWING AREA OR...",
-      "JP": "空き地に立つか・・・。",
-      "KR": "지구에 앉아 있거나 ..."
+      "JP": "光っている場所にいろ。さもないと……",
+      "KR": "빛나는 구역에 있어. 아니면…"
     }
   },
   "--- YOU WILL DIE WHEN BALLOON STARTS MOVING": {
@@ -138,8 +138,8 @@
       "CN": "你会死的,当气球开始移动时",
       "TW": "你會死的,當氣球開始移動時",
       "US": "--- YOU WILL DIE WHEN BALLOON STARTS MOVING",
-      "JP": "バルソンが動き始める時、あなたは死ぬ。",
-      "KR": "- 당신은 발론이 움직이기 시작할 때 죽을 것입니다."
+      "JP": "気球が動き出したら死ぬぞ。",
+      "KR": "열기구가 움직이기 시작하면 죽습니다."
     }
   },
   "CORTEX DOESNT TAKE DAMAGE FROM BULLETS": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "科特克斯从报纸上获取数据",
-      "TW": "科特克斯從報紙上獲取資料",
+      "CN": "子弹打不伤 Cortex！",
+      "TW": "子彈打不傷 Cortex！",
       "US": "CORTEX DOESNT TAKE DAMAGE FROM BULLETS",
-      "JP": "CORTEX DOESNT ブリュッセルからダマゲを取る",
-      "KR": "CORTEX DOESNT는 뉴스 레터에서 가을을 가져옵니다."
+      "JP": "コルテックスには弾丸が効かない！",
+      "KR": "코텍스에게는 총알이 통하지 않습니다!"
     }
   },
   "TRY TO KILL IT WITH SOMETHING ELSE": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "试着和他一起杀死他",
-      "TW": "試著和他一起殺死他",
+      "CN": "试试用别的办法干掉他。",
+      "TW": "試試用別的辦法幹掉他。",
       "US": "TRY TO KILL IT WITH SOMETHING ELSE",
-      "JP": "いつかと一緒に殺そうと",
-      "KR": "한 번에 그를 죽이려고 노력하십시오."
+      "JP": "別の手段で倒してみろ。",
+      "KR": "다른 방법으로 쓰러뜨려 보세요."
     }
   }
 }
