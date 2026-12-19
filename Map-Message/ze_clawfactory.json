@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "TW": "地圖作者：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
+      "CN": "地图作者：BLUE BLUE，感谢 Mapeadores Discord 社区协助。",
+      "TW": "地圖作者：BLUE BLUE，感謝 Mapeadores Discord 社群協助。",
       "US": "Map by BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "JP": "マップ制作：BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD",
-      "KR": "맵 제작: BLUE BLUE, WITH THE HELP OF MAPEADORES DISCORD"
+      "JP": "マップ制作：BLUE BLUE。協力：Mapeadores Discord。",
+      "KR": "맵 제작: BLUE BLUE. Mapeadores Discord 커뮤니티의 도움을 받았습니다."
     }
   },
   " Ok, where are we now ? ": {
@@ -21,8 +21,8 @@
       "CN": "好吧,我们现在在哪里?",
       "TW": "好吧,我們現在在哪裡?",
       "US": "Ok, where are we now ?",
-      "JP": "いいね、今どこにいるの?",
-      "KR": "괜찮아, 우리는 지금 어디에 있습니까?"
+      "JP": "さて、ここはどこだ？",
+      "KR": "자, 여긴 어디지?"
     }
   },
   " It's so hot in here. We must get out of this place. ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸短片将在20秒内打开",
-      "TW": "殭屍短片將在20秒內開啟",
+      "CN": "僵尸的捷径将在 20 秒后开放。",
+      "TW": "殭屍的捷徑將在 20 秒後開放。",
       "US": "Zombies shortcut will open in 20 seconds",
-      "JP": "ゾンビショートカットは20秒で開きます。",
-      "KR": "좀비 짧은 짧은 20 초 안에 열릴 것입니다"
+      "JP": "ゾンビ用の近道が20秒後に開く。",
+      "KR": "20초 후 좀비 지름길이 열립니다."
     }
   },
   " Please wait 15 seconds ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这扇门将在20秒内打开。",
-      "TW": "這扇門將在20秒內開啟。",
+      "CN": "这扇门将在 20 秒后打开。",
+      "TW": "這扇門將在 20 秒後打開。",
       "US": "This door will open in 20 seconds",
       "JP": "このドアは20秒で開きます。",
-      "KR": "이 문은 20초 안에 열립니다."
+      "KR": "이 문은 20초 후에 열립니다."
     }
   },
   " Zombies TP in 10 seconds ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "它是开放的!",
-      "TW": "它是開放的!",
+      "CN": "打开了！",
+      "TW": "打開了！",
       "US": "It's open !",
-      "JP": "オープンです!",
-      "KR": "그것은 열려있다!"
+      "JP": "開いた！",
+      "KR": "열렸다!"
     }
   },
   " The fan will shut off in 20 seconds ! ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "球迷将在20秒内关闭!",
-      "TW": "球迷將在20秒內關閉!",
+      "CN": "风扇将在 20 秒后停止！",
+      "TW": "風扇將在 20 秒後停止！",
       "US": "The fan will shut off in 20 seconds !",
-      "JP": "ファンは20秒でオフになる!",
-      "KR": "팬은 20초 안에 닫을 것이다!"
+      "JP": "20秒後にファンが停止する！",
+      "KR": "20초 후 환풍기가 멈춥니다!"
     }
   },
   " Only 5 seconds left ! ": {
@@ -200,8 +200,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "看起来像我们被抓住了......",
-      "TW": "看起來像我們被抓住了......",
+      "CN": "看来我们被困在这里了……",
+      "TW": "看來我們被困在這裡了……",
       "US": "Seems like we're trapped here...",
       "JP": "まるでここに閉じ込められているようだ・・・。",
       "KR": "마치 우리가 여기서 갇혀 있는 것처럼 보인다."
@@ -216,8 +216,8 @@
       "CN": "等......这首歌是什么?",
       "TW": "等......這首歌是什麼?",
       "US": "Wait... What is this song ?",
-      "JP": "待つ...この曲は何ですか?",
-      "KR": "이 노래는 무엇인가요... 이 노래는 무엇인가요?"
+      "JP": "待て……この曲は何だ？",
+      "KR": "잠깐… 이 노래 뭐지?"
     }
   },
   " Oh no it's them !! FIRE AT SIGHT !! ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "是的,是的,是的,是的,是的,是的,是的,是的,是的!",
-      "TW": "是的,是的,是的,是的,是的,是的,是的,是的,是的!",
+      "CN": "糟了，是他们！！一看到就开火！！",
+      "TW": "糟了，是他們！！一看到就開火！！",
       "US": "Oh no it's them !! FIRE AT SIGHT !!",
-      "JP": "やっぱり、やっぱり、目に火をつけろ!!",
-      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+      "JP": "まずい、奴らだ！！ 見つけ次第撃て！！",
+      "KR": "큰일이야, 놈들이다!! 보이는 즉시 사격해!!"
     }
   },
   " We made it ! ": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们做了!",
-      "TW": "我們做了!",
+      "CN": "我们成功了！",
+      "TW": "我們成功了！",
       "US": "We made it !",
       "JP": "私たちはやった!",
-      "KR": "우리는 그것을 만들었습니다!"
+      "KR": "해냈다!"
     }
   },
   " But we are surounded by zombies, how could we leave ? ": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "但我们被僵尸淹没了,我们怎么能离开呢?",
-      "TW": "但我們被殭屍淹沒了,我們怎麼能離開呢?",
+      "CN": "但我们被僵尸包围了，怎么出去？",
+      "TW": "但我們被殭屍包圍了，怎麼出去？",
       "US": "But we are surounded by zombies, how could we leave ?",
-      "JP": "ゾンビに巻き込まれてしまいますが、どうやって離れるのでしょうか?",
-      "KR": "그러나 우리는 좀비에 의해 덮여있다, 우리는 어떻게 떠날 수 있습니까?"
+      "JP": "でもゾンビに囲まれている。どうやって脱出する？",
+      "KR": "하지만 좀비에게 포위됐어. 어떻게 빠져나가지?"
     }
   },
   " This magma rock is blocking the path ! ": {
@@ -265,8 +265,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这个马格玛岩正在阻止道路!",
-      "TW": "這個馬格瑪巖正在阻止道路!",
+      "CN": "这块熔岩岩石挡住了路！",
+      "TW": "這塊熔岩岩石擋住了路！",
       "US": "This magma rock is blocking the path !",
       "JP": "このマグマ岩は道をブロックしている!",
       "KR": "이 마그마 바위가 경로를 차단하고 있습니다!"
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "它应该在20秒内被打破。",
-      "TW": "它應該在20秒內被打破。",
+      "CN": "它应该会在 20 秒后碎掉。",
+      "TW": "它應該會在 20 秒後碎掉。",
       "US": "It should be crushed in 20 seconds",
       "JP": "20秒で壊れてしまう。",
-      "KR": "20초 안에 찢어져야 한다."
+      "KR": "20초 후에 부서질 거야."
     }
   },
   " Ok GO GO GO ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "好吧,去吧",
-      "TW": "好吧,去吧",
+      "CN": "好，快走！快走！",
+      "TW": "好，快走！快走！",
       "US": "Ok GO GO GO",
-      "JP": "いいね、いいね、いいね。",
-      "KR": "괜찮아 가라 가라 가라"
+      "JP": "よし、行け行け行け！",
+      "KR": "좋아, 가자! 빨리!"
     }
   }
 }

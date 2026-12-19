@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电信在25秒内启动。",
-      "TW": "電信在25秒內啟動。",
+      "CN": "传送装置将在 25 秒后启动。",
+      "TW": "傳送裝置將在 25 秒後啟動。",
       "US": "Teleporter activating in 25 seconds.",
-      "JP": "テレビは25秒で動作します。",
-      "KR": "25초 만에 TV를 활성화합니다."
+      "JP": "転送装置は25秒後に起動します。",
+      "KR": "25초 후 순간이동 장치가 가동됩니다."
     }
   },
   " Teleporter activating in 15 seconds. ": {
@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电信在15秒内启动。",
-      "TW": "電信在15秒內啟動。",
+      "CN": "传送装置将在 15 秒后启动。",
+      "TW": "傳送裝置將在 15 秒後啟動。",
       "US": "Teleporter activating in 15 seconds.",
-      "JP": "テレビは15秒で起動します。",
+      "JP": "転送装置は15秒後に起動します。",
       "KR": "텔레포터는 15초 만에 활성화됩니다."
     }
   },
@@ -44,10 +44,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内启动电源。",
-      "TW": "5秒內啟動電源。",
+      "CN": "传送装置将在 5 秒后启动。",
+      "TW": "傳送裝置將在 5 秒後啟動。",
       "US": "Teleporter activating in 5 seconds.",
-      "JP": "5秒でテレビを起動する。",
+      "JP": "転送装置は5秒後に起動します。",
       "KR": "텔레포터는 5초 만에 활성화됩니다."
     }
   },
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电视台活跃!",
-      "TW": "電視臺活躍!",
+      "CN": "传送装置已启动！",
+      "TW": "傳送裝置已啟動！",
       "US": "Teleporter active!",
-      "JP": "テレビ活動!",
-      "KR": "텔레비전은 활성화!"
+      "JP": "転送装置が起動しました！",
+      "KR": "순간이동 장치 가동!"
     }
   },
   " Requesting access from Zeal Palace. ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "请求从 Zeal Palace 访问。",
-      "TW": "請求從 Zeal Palace 訪問。",
+      "CN": "正在向 Zeal Palace 请求通行许可。",
+      "TW": "正在向 Zeal Palace 請求通行許可。",
       "US": "Requesting access from Zeal Palace.",
-      "JP": "Zeal Palace からアクセスをお願いします。",
-      "KR": "Zeal Palace에서 접근을 요청합니다."
+      "JP": "Zeal Palaceに通行許可を要請中。",
+      "KR": "Zeal Palace에 통행 허가를 요청 중입니다."
     }
   },
   " Access granted. ": {
@@ -83,10 +83,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "获取的。",
-      "TW": "獲取的。",
+      "CN": "已获准通行。",
+      "TW": "已獲准通行。",
       "US": "Access granted.",
-      "JP": "アクセスが与えられています。",
+      "JP": "通行が許可されました。",
       "KR": "접근이 허용되었습니다."
     }
   }
