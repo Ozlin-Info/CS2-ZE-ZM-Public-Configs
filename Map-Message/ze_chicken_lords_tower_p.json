@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "其他楼梯封锁将在15秒内破裂",
-      "TW": "其他樓梯封鎖將在15秒內破裂",
+      "CN": "另一处梯子的路障将在15秒后破开……",
+      "TW": "另一處梯子的路障將在15秒後破開……",
       "US": "The other ladder blockade will break in 15 seconds...",
       "JP": "もう一方のはしごのバリケードは 15 秒後に壊れる。",
       "KR": "다른 사다리의 바리케이드가 15초 후 무너집니다."
@@ -34,8 +34,8 @@
       "CN": "10 秒后传送底层区域内的玩家！",
       "TW": "10 秒後傳送底層區域內的玩家！",
       "US": "Teleporting bottom area in 10 seconds!",
-      "JP": "10秒で下部をテレポートする!",
-      "KR": "10초 안에 밑바닥을 텔레포트!"
+      "JP": "10秒後に下層エリアのプレイヤーを転送する！",
+      "KR": "10초 후 하층 구역의 플레이어를 순간이동시킵니다!"
     }
   },
   "Teleporting bottom area!": {
@@ -48,7 +48,7 @@
       "TW": "正在傳送底層區域內的玩家！",
       "US": "Teleporting bottom area!",
       "JP": "下のエリアにいるプレイヤーを転送中！",
-      "KR": "텔레포트 하단 지역!"
+      "KR": "하층 구역의 플레이어를 지금 순간이동시킵니다!"
     }
   },
   "Teleporter activating in 7 seconds...": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "7秒内启动电视",
-      "TW": "7秒內啟動電視",
+      "CN": "传送器将在7秒后启动……",
+      "TW": "傳送器將在7秒後啟動……",
       "US": "Teleporter activating in 7 seconds...",
-      "JP": "7秒でテレビを起動する。",
-      "KR": "7초 만에 텔레포터를 활성화하는 ..."
+      "JP": "7秒後に転送装置が起動する…",
+      "KR": "7초 후 순간이동 장치가 작동합니다…"
     }
   },
   "The quarantine platform will begin its ascent in 40 seconds!": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "四角形平台将在40秒内开始升级!",
-      "TW": "四角形平臺將在40秒內開始升級!",
+      "CN": "隔离平台将在40秒后开始上升！",
+      "TW": "隔離平台將在40秒後開始上升！",
       "US": "The quarantine platform will begin its ascent in 40 seconds!",
-      "JP": "四角形プラットフォームは40秒で上昇を開始する!",
-      "KR": "카란틴 플랫폼은 40 초 안에 상승을 시작할 것입니다!"
+      "JP": "隔離用の足場が40秒後に上昇を始める！",
+      "KR": "격리 발판이 40초 후 상승하기 시작합니다!"
     }
   },
   "The quarantine platform will begin to rise in 5 seconds!": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "四角形平台将在5秒内开始上升!",
-      "TW": "四角形平臺將在5秒內開始上升!",
+      "CN": "隔离平台将在5秒后开始上升！",
+      "TW": "隔離平台將在5秒後開始上升！",
       "US": "The quarantine platform will begin to rise in 5 seconds!",
-      "JP": "四角形のプラットフォームは5秒で上昇し始めます!",
-      "KR": "쿼렌트 플랫폼은 5 초 안에 상승하기 시작합니다!"
+      "JP": "隔離用の足場が5秒後に上昇を始める！",
+      "KR": "격리 발판이 5초 후 상승하기 시작합니다!"
     }
   },
   "Nuke has been launched!! 10 seconds until explosion": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Nuke 已推出!! 10 秒前爆炸",
-      "TW": "Nuke 已推出!! 10 秒前爆炸",
+      "CN": "核弹已发射！10秒后爆炸！",
+      "TW": "核彈已發射！10秒後爆炸！",
       "US": "Nuke has been launched!! 10 seconds until explosion",
-      "JP": "Nuke が発売されました!! 爆発まで 10 秒",
-      "KR": "Nuke는 발사되었습니다!! 10 초 폭발 전까지"
+      "JP": "核ミサイル発射！ 爆発まであと10秒！",
+      "KR": "핵미사일 발사! 폭발까지 10초!"
     }
   }
 }

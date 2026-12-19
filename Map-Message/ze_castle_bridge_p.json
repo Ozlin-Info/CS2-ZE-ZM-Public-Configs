@@ -21,8 +21,8 @@
       "CN": "特别感谢Kotya的脚本",
       "TW": "特別感謝Kotya的指令碼",
       "US": "Special thanks for scripts Kotya",
-      "JP": "コティア・スクリプトに感謝",
-      "KR": "코티아 작가에 대한 특별한 감사"
+      "JP": "スクリプト協力：Kotya",
+      "KR": "스크립트 지원: Kotya"
     }
   },
   "Special thanks for particles liroy": {
@@ -34,8 +34,8 @@
       "CN": "特别感谢Liroy粒子",
       "TW": "特別感謝Liroy粒子",
       "US": "Special thanks for particles liroy",
-      "JP": "リロイの粒子に感謝",
-      "KR": "리로이 입자에 대한 특별한 감사"
+      "JP": "パーティクル制作協力：liroy",
+      "KR": "파티클 지원: liroy"
     }
   },
   "THE GATES WILL OPEN IN 20 SECONDS": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门将在20秒内打开",
-      "TW": "門將在20秒內開啟",
+      "CN": "大门将在20秒后开启！",
+      "TW": "大門將在20秒後開啟！",
       "US": "THE GATES WILL OPEN IN 20 SECONDS",
       "JP": "ドアは20秒で開きます。",
-      "KR": "문은 20초 안에 열릴 것이다."
+      "KR": "20초 후 대문이 열립니다!"
     }
   },
   "Castle of dark": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第一城的门将在30秒内开放",
-      "TW": "第一城的門將在30秒內開放",
+      "CN": "第一座城堡的门将在30秒后开启！",
+      "TW": "第一座城堡的門將在30秒後開啟！",
       "US": "THE DOORS OF FIRST CASTLE WILL OPEN IN 30 SECONDS",
       "JP": "最初の城の扉は30秒で開かれる。",
-      "KR": "첫 번째 성의 문은 30 초 안에 열릴 것입니다."
+      "KR": "첫 번째 성의 문은 30초 후 열립니다!"
     }
   },
   "AFK TELEPORT IN 10 SECONDS": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门将在25秒内打开",
-      "TW": "門將在25秒內開啟",
+      "CN": "门将在25秒后开启！",
+      "TW": "門將在25秒後開啟！",
       "US": "THE DOORS WILL OPEN IN 25 SECONDS",
       "JP": "ドアは25秒で開きます。",
-      "KR": "문은 25초 안에 열립니다."
+      "KR": "25초 후 문이 열립니다!"
     }
   },
   "THE PLATFORM WILL LEAVE IN 30 SECONDS": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "该平台将在30秒内运行",
-      "TW": "該平臺將在30秒內執行",
+      "CN": "平台将在30秒后出发！",
+      "TW": "平台將在30秒後出發！",
       "US": "THE PLATFORM WILL LEAVE IN 30 SECONDS",
-      "JP": "プラットフォームは30秒で動く。",
-      "KR": "플랫폼은 30초 안에 지속될 예정입니다."
+      "JP": "足場は30秒後に出発する！",
+      "KR": "발판은 30초 후 출발합니다!"
     }
   },
   "AFK TELEPORT IN 15 SECONDS": {
