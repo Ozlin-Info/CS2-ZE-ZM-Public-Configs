@@ -34,8 +34,8 @@
       "CN": "添加狮子王神器.",
       "TW": "新增獅子王神器.",
       "US": "Added Santassination items.",
-      "JP": "ライオン王神器を追加します。",
-      "KR": "레오 왕의 신 장치를 추가합니다."
+      "JP": "『Santassination』のアイテムを追加。",
+      "KR": "Santassination 아이템을 추가했습니다."
     }
   },
   " Selecting Game Mode... ": {
@@ -48,7 +48,7 @@
       "TW": "選擇遊戲模式",
       "US": "Selecting Game Mode...",
       "JP": "ゲームモードの選択...",
-      "KR": "게임 모드를 선택하는 방법..."
+      "KR": "게임 모드 선택 중…"
     }
   },
   " 当前模式: 无事发生(热身) ": {
@@ -60,8 +60,8 @@
       "CN": "当前模式: 无事发生(热身)",
       "TW": "當前模式: 無事發生(熱身)",
       "US": "Current Mode: Nothing Happening (Warm-up)",
-      "JP": "現在のモード: 何も起こらない(熱い)",
-      "KR": "현재 모드 : 아무 일도 일어나지 않습니다 (열기)"
+      "JP": "現在のモード：何も起こらない（ウォームアップ）",
+      "KR": "현재 모드: 아무 일도 일어나지 않음(워밍업)"
     }
   },
   " Current Mode: Normal ": {
@@ -86,8 +86,8 @@
       "CN": "防刷传送PUSH已启用.",
       "TW": "防刷傳送PUSH已啟用.",
       "US": "Anti-spam teleport PUSH has been enabled.",
-      "JP": "防刷送信PUSHが有効です。",
-      "KR": "PUSH 전송 방지 기능이 활성화되었습니다."
+      "JP": "連続テレポート防止の押し戻しが有効になりました。",
+      "KR": "순간이동 반복 방지용 밀어내기가 활성화되었습니다."
     }
   },
   " Boat leave in 15 sec. ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在15秒内出发。",
-      "TW": "船在15秒內出發。",
+      "CN": "船将在 15 秒后出发！",
+      "TW": "船將在 15 秒後出發！",
       "US": "Boat leaves in 15 seconds.",
-      "JP": "船は15秒で出る。",
-      "KR": "배는 15초 안에 출발한다."
+      "JP": "ボートは15秒後に出発します！",
+      "KR": "보트가 15초 후 출발합니다!"
     }
   },
   " Helicopter leave in 7 sec. ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直升机在7秒内离开。",
-      "TW": "直升機在7秒內離開。",
+      "CN": "直升机将在 7 秒后起飞！",
+      "TW": "直升機將在 7 秒後起飛！",
       "US": "Helicopter leaves in 7 seconds.",
-      "JP": "ヘリコプターは7秒で出発。",
-      "KR": "헬리콥터는 7초 안에 출발한다."
+      "JP": "ヘリは7秒後に離陸します！",
+      "KR": "헬기가 7초 후 이륙합니다!"
     }
   },
   " Teleport afk player in 10 sec. ": {
@@ -126,7 +126,7 @@
       "TW": "AFK 玩家將在 10 秒後傳送！",
       "US": "Teleporting AFK player in 10 seconds.",
       "JP": "10 秒後に AFK プレイヤーを転送！",
-      "KR": "텔레포트 AFK 플레이어 10초"
+      "KR": "10초 후 잠수 중인 플레이어를 순간이동시킵니다!"
     }
   },
   " The rescue ship is on the way. ": {
@@ -138,8 +138,8 @@
       "CN": "救援船正在路上。",
       "TW": "救援船正在路上。",
       "US": "The rescue ship is on the way.",
-      "JP": "救助船が進んでいます。",
-      "KR": "구조선이 진행 중이다."
+      "JP": "救助船がこちらに向かっています。",
+      "KR": "구조선이 이쪽으로 오고 있습니다."
     }
   },
   " Iron Fence will break when ship arrive! ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船到达时,铁窗将被打破!",
-      "TW": "船到達時,鐵窗將被打破!",
+      "CN": "船抵达时铁栅栏会破开！",
+      "TW": "船抵達時鐵柵欄會破開！",
       "US": "Iron Fence will break when the ship arrives!",
-      "JP": "船が到着すると鉄の窓が壊れます!",
-      "KR": "배가 도착할 때 철 벽돌이 붕괴됩니다!"
+      "JP": "船が到着すると鉄柵が壊れます！",
+      "KR": "배가 도착하면 철제 울타리가 부서집니다!"
     }
   },
   " Assistance is on the way, Just fucking defend!! ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "援助正在路上,只是 他妈的 防守!!!",
-      "TW": "援助正在路上,只是 他媽的 防守!!!",
+      "CN": "援军正在赶来，给我守住！！",
+      "TW": "援軍正在趕來，給我守住！！",
       "US": "Assistance is on the way, just defend!!",
-      "JP": "サポートが進んでいます! クソ防衛!!",
-      "KR": "도움은 길에있다, 그냥 엉뚱한 방어!!"
+      "JP": "援軍が来るぞ、とにかく守り抜け！！",
+      "KR": "지원군이 오고 있다. 무조건 버텨!!"
     }
   },
   " Both Boat will left in 40 sec. ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "两艘船将在40秒内离开。",
-      "TW": "兩艘船將在40秒內離開。",
+      "CN": "两艘船将在 40 秒后出发！",
+      "TW": "兩艘船將在 40 秒後出發！",
       "US": "Both boats will leave in 40 seconds.",
-      "JP": "両船は40秒以内に出発する。",
-      "KR": "두 배는 40 초 안에 떠날 것입니다."
+      "JP": "2隻とも40秒後に出発します！",
+      "KR": "두 배 모두 40초 후 출발합니다!"
     }
   },
   " Warning! Nuke incoming.. ": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告!诺基亚来了。",
-      "TW": "警告!諾基亞來了。",
+      "CN": "警告！核爆即将发生！",
+      "TW": "警告！核爆即將發生！",
       "US": "Warning! Nuke incoming..",
-      "JP": "こんにちは! ノックが来る。",
-      "KR": "경고 : 니키가 들어오고 있다."
+      "JP": "警告！まもなく核爆発が起きます！",
+      "KR": "경고! 곧 핵폭발이 일어납니다!"
     }
   },
   " 5 ": {
@@ -268,8 +268,8 @@
       "CN": "当前模式: 全明星大乱斗",
       "TW": "當前模式: 全明星大亂鬥",
       "US": "Current Mode: All-Star Battle",
-      "JP": "現在のモード: 全星大闘",
-      "KR": "현재 모드 : 모든 별의 큰 싸움"
+      "JP": "現在のモード：オールスター大乱闘",
+      "KR": "현재 모드: 올스타 대난투"
     }
   },
   " Current Mode: ALL STAR BATTLE ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: ALL STAR BATTLE",
-      "TW": "此分類上一篇: ALL STAR BATTLE",
+      "CN": "当前模式：全明星大乱斗",
+      "TW": "當前模式：全明星大亂鬥",
       "US": "Current Mode: ALL STAR BATTLE",
-      "JP": "現在のモード: ALL STAR BATTLE",
-      "KR": "현재 모드: 모든 스타 전투"
+      "JP": "現在のモード：オールスター大乱闘",
+      "KR": "현재 모드: 올스타 대난투"
     }
   },
   " A player has adquired HEAL MATERIA ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家获得了健康物质",
-      "TW": "一名玩家獲得了健康物質",
+      "CN": "有玩家获得了治疗魔晶石！",
+      "TW": "有玩家獲得了治療魔晶石！",
       "US": "A player has acquired HEAL MATERIA.",
-      "JP": "プレイヤーが健康物質を取得",
-      "KR": "플레이어가 건강한 물질을 획득했습니다."
+      "JP": "プレイヤーが回復マテリアを入手しました！",
+      "KR": "플레이어가 회복 마테리아를 획득했습니다!"
     }
   },
   " TRAM LEAVES 14 SECONDS ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电车长达14秒",
-      "TW": "電車長達14秒",
+      "CN": "电车将在 14 秒后出发！",
+      "TW": "電車將在 14 秒後出發！",
       "US": "TRAM LEAVES IN 14 SECONDS",
-      "JP": "トラムは14秒。",
-      "KR": "트램은 14초가 걸린다."
+      "JP": "トラムは14秒後に出発します！",
+      "KR": "트램이 14초 후 출발합니다!"
     }
   },
   " Teleport in 20 sec. ": {
@@ -321,7 +321,7 @@
       "TW": "20 秒後啟動傳送！",
       "US": "Teleport in 20 seconds.",
       "JP": "20 秒後に転送が作動する！",
-      "KR": "텔레포트 20초"
+      "KR": "20초 후 순간이동이 시작됩니다!"
     }
   },
   " Teleport in 10 sec. ": {
@@ -334,7 +334,7 @@
       "TW": "10 秒後啟動傳送！",
       "US": "Teleport in 10 seconds.",
       "JP": "10 秒後に転送が作動する！",
-      "KR": "텔레포트 10초"
+      "KR": "10초 후 순간이동이 시작됩니다!"
     }
   },
   " RESCUE BOAT & HELI INBOUND 60 SECONDS ": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "《救船与海利》60秒",
-      "TW": "《救船與海利》60秒",
+      "CN": "救援船和直升机将在 60 秒后抵达！",
+      "TW": "救援船和直升機將在 60 秒後抵達！",
       "US": "RESCUE BOAT & HELI INBOUND IN 60 SECONDS",
-      "JP": "ボート&ヘリの救出 60秒",
-      "KR": "구조 보트 & 헬리 60초"
+      "JP": "救助艇とヘリが60秒後に到着します！",
+      "KR": "구조 보트와 헬기가 60초 후 도착합니다!"
     }
   },
   " ZOMBIE PORTAL HAS ENABLE! ": {
@@ -359,7 +359,7 @@
       "CN": "僵尸传送门已开启！",
       "TW": "殭屍傳送門已開啟！",
       "US": "ZOMBIE PORTAL HAS BEEN ENABLED!",
-      "JP": "ゾンビポータルが安い!",
+      "JP": "ゾンビ用のポータルが開きました！",
       "KR": "좀비 포털이 열렸습니다!"
     }
   },
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船长15秒",
-      "TW": "船長15秒",
+      "CN": "船将在 15 秒后出发！",
+      "TW": "船將在 15 秒後出發！",
       "US": "BOAT LEAVING IN 15 SECONDS",
-      "JP": "ボートは15秒。",
-      "KR": "배는 15초를 걷다."
+      "JP": "ボートは15秒後に出発します！",
+      "KR": "보트가 15초 후 출발합니다!"
     }
   },
   " HELI LEAVING 20 SECONDS ": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利长达20秒",
-      "TW": "哈利長達20秒",
+      "CN": "直升机将在 20 秒后起飞！",
+      "TW": "直升機將在 20 秒後起飛！",
       "US": "HELI LEAVING IN 20 SECONDS",
-      "JP": "ハリウッド20秒",
-      "KR": "엘리야 20초"
+      "JP": "ヘリは20秒後に離陸します！",
+      "KR": "헬기가 20초 후 이륙합니다!"
     }
   },
   " HELI LEAVING 10 SECONDS ": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利花了10秒",
-      "TW": "哈利花了10秒",
+      "CN": "直升机将在 10 秒后起飞！",
+      "TW": "直升機將在 10 秒後起飛！",
       "US": "HELI LEAVING IN 10 SECONDS",
-      "JP": "ハリウッド 10秒",
-      "KR": "엘리야 10초"
+      "JP": "ヘリは10秒後に離陸します！",
+      "KR": "헬기가 10초 후 이륙합니다!"
     }
   },
   " NUKE IN 10 SECONDS ": {
@@ -450,8 +450,8 @@
       "CN": "防刷传送PUSH已启用.",
       "TW": "防刷傳送PUSH已啟用.",
       "US": "Anti-spam teleport PUSH has been enabled.",
-      "JP": "防刷送信PUSHが有効です。",
-      "KR": "PUSH 전송 방지 기능이 활성화되었습니다."
+      "JP": "連続テレポート防止の押し戻しが有効になりました。",
+      "KR": "순간이동 반복 방지용 밀어내기가 활성화되었습니다."
     }
   },
   " 僵尸深渊监视者/米诺斯突进技能已被暂时锁定,防止超车. ": {
@@ -462,9 +462,9 @@
     "MultiLang": {
       "CN": "僵尸深渊监视者/米诺斯突进技能已被暂时锁定,防止超车.",
       "TW": "殭屍深淵監視者/米諾斯突進技能已被暫時鎖定,防止超車.",
-      "US": "The Zombie Abbey Monitor/Minus Advanced Skills have been temporarily locked to prevent supercar.",
-      "JP": "ゾンビの深淵監視者/ミノスの先進的なスキルは、スーパーカーを防ぐために一時的に閉鎖されました。",
-      "KR": "좀비 깊은 구멍 모니터 / 미노스 고급 기술은 슈퍼 차량을 방지하기 위해 일시적으로 잠겨있다."
+      "US": "The zombie Abyss Watchers' and Minos's dash abilities are temporarily locked to prevent them from overtaking.",
+      "JP": "ゾンビ側の深淵の監視者とミノスの突進スキルは、追い越し防止のため一時的にロックされています。",
+      "KR": "좀비 측 심연의 감시자와 미노스의 돌진 스킬이 추월 방지를 위해 잠시 잠겼습니다."
     }
   },
   "Sett is ready to have a showdown!": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "准备好展出!",
-      "TW": "準備好展出!",
+      "CN": "瑟提准备好决一胜负了！",
+      "TW": "瑟提準備好決一勝負了！",
       "US": "Sett is ready to have a showdown!",
-      "JP": "ショーダウンの準備ができています!",
-      "KR": "시트는 쇼 다운을 할 준비가되어 있습니다!"
+      "JP": "セトは勝負する気満々だ！",
+      "KR": "세트가 결전을 치를 준비를 마쳤습니다!"
     }
   },
   "新皮肤瑟提 暂为赞助者前瞻测试,待大更新后会加入正常皮肤池中": {
@@ -488,9 +488,9 @@
     "MultiLang": {
       "CN": "新皮肤瑟提 暂为赞助者前瞻测试,待大更新后会加入正常皮肤池中",
       "TW": "新皮膚瑟提 暫為贊助者前瞻測試,待大更新後會加入正常皮膚池中",
-      "US": "The new skin serum is temporarily for the sponsors to be tested in the future, and after big upgrades it will be added to the normal skin pool.",
-      "JP": "新しい皮膚セルティ 暫定的にスポンサーの前向きテスト、大更新後、正常な皮膚池に加わる",
-      "KR": "새로운 피부 세티는 잠시 후원자의 미래 시험을 위해, 대규모 업데이트 후에 정상 피부 池에 추가됩니다."
+      "US": "The new Sett skin is currently in early testing for supporters. It will join the regular skin pool after the major update.",
+      "JP": "セトの新スキンは現在、支援者向けの先行テスト中です。大型アップデート後に通常のスキン一覧に追加されます。",
+      "KR": "세트의 신규 스킨은 현재 후원자 대상 선행 테스트 중이며, 대규모 업데이트 후 일반 스킨 목록에 추가됩니다."
     }
   },
   " A player has adquired ICE MATERIA ": {
@@ -499,11 +499,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了冰材料",
-      "TW": "一名玩家收購了冰材料",
+      "CN": "有玩家获得了冰系魔晶石！",
+      "TW": "有玩家獲得了冰系魔晶石！",
       "US": "A player has adquired ICE MATERIA",
-      "JP": "プレイヤーがアイスマテリアを買収",
-      "KR": "플레이어가 얼음 물질을 획득했습니다."
+      "JP": "プレイヤーが冷気マテリアを入手しました！",
+      "KR": "플레이어가 냉기 마테리아를 획득했습니다!"
     }
   },
   " Assistance is on the way,Just fucking defend!! ": {
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "援助正走在路上,只是 他妈的 防守!!!",
-      "TW": "援助正走在路上,只是 他媽的 防守!!!",
+      "CN": "援军正在赶来，给我守住！！",
+      "TW": "援軍正在趕來，給我守住！！",
       "US": "Assistance is on the way,Just fucking defend!!",
-      "JP": "助けは進んでいます、ただのクソ防衛!!!",
-      "KR": "도움은 길에있다,그냥 빌어 먹을 방어!!"
+      "JP": "援軍が来るぞ、とにかく守り抜け！！",
+      "KR": "지원군이 오고 있다. 무조건 버텨!!"
     }
   },
   " 僵尸深渊监视者/米诺斯突进技能已解锁！ ": {
@@ -527,9 +527,9 @@
     "MultiLang": {
       "CN": "僵尸深渊监视者/米诺斯突进技能已解锁！",
       "TW": "殭屍深淵監視者/米諾斯突進技能已解鎖！",
-      "US": "The Zombie Abbey Monitor/Minus Advanced Skills has been unlocked!",
-      "JP": "ゾンビの深淵監視者/ミノス先進的なスキルがオープン!",
-      "KR": "좀비 깊은 구멍 모니터 / 미노스 진보 기술이 열려있다!"
+      "US": "The zombie Abyss Watchers' and Minos's dash abilities are now unlocked!",
+      "JP": "ゾンビ側の深淵の監視者とミノスの突進スキルが解放されました！",
+      "KR": "좀비 측 심연의 감시자와 미노스의 돌진 스킬이 해제되었습니다!"
     }
   },
   " Warning! Nuke incoming..": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告!诺基亚来了。",
-      "TW": "警告!諾基亞來了。",
+      "CN": "警告！核爆即将发生！",
+      "TW": "警告！核爆即將發生！",
       "US": "Warning! Nuke incoming..",
-      "JP": "こんにちは! ノックが来る。",
-      "KR": "경고 : 니키가 들어오고 있다."
+      "JP": "警告！まもなく核爆発が起きます！",
+      "KR": "경고! 곧 핵폭발이 일어납니다!"
     }
   },
   " 当前模式: 幸运盒挑战 ": {
@@ -553,9 +553,9 @@
     "MultiLang": {
       "CN": "当前模式: 幸运盒挑战",
       "TW": "當前模式: 幸運盒挑戰",
-      "US": "Current Module: The Lucky Box Challenge",
-      "JP": "現在のモード:運の箱の挑戦",
-      "KR": "현재 모드 : 운 상자 도전"
+      "US": "Current Mode: Lucky Box Challenge",
+      "JP": "現在のモード：ラッキーボックスチャレンジ",
+      "KR": "현재 모드: 럭키 박스 도전"
     }
   },
   " Current Mode: Luckybox ": {
@@ -579,9 +579,9 @@
     "MultiLang": {
       "CN": "用脑袋去顶幸运盒获取惊喜大奖吧.",
       "TW": "用腦袋去頂幸運盒獲取驚喜大獎吧.",
-      "US": "Go to the top of the luck box and get the surprise prize.",
-      "JP": "頭で運の箱を頂き、サプライズ・グランド賞を受賞します。",
-      "KR": "머리로 상자 위에 행운의 상자를 얻으십시오 놀라움의 큰 상을 얻으십시오."
+      "US": "Hit the lucky box with your head to claim a surprise prize!",
+      "JP": "頭でラッキーボックスを突いて、サプライズの景品を手に入れよう！",
+      "KR": "머리로 럭키 박스를 들이받아 깜짝 상품을 받아 보세요!"
     }
   },
   "PLAYER PICKED UP ITEM - MINI CANNON": {
@@ -590,11 +590,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "游戏名称:MINI CANNON",
-      "TW": "遊戲名稱:MINI CANNON",
+      "CN": "有玩家拾取了道具：迷你加农炮！",
+      "TW": "有玩家拾取了道具：迷你加農砲！",
       "US": "PLAYER PICKED UP ITEM - MINI CANNON",
       "JP": "プレイヤーがミニキャノンを拾いました。",
-      "KR": "미니 캐논 - 미니 캐논"
+      "KR": "플레이어가 아이템을 획득했습니다: 미니 캐논!"
     }
   },
   " Metal gate open in 10 sec ": {
@@ -603,11 +603,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "金属门在10秒内开放",
-      "TW": "金屬門在10秒內開放",
+      "CN": "金属门将在 10 秒后开启！",
+      "TW": "金屬門將在 10 秒後開啟！",
       "US": "Metal gate open in 10 sec",
-      "JP": "金属ゲートは10秒でオープン",
-      "KR": "금속 문은 10초 만에 열립니다."
+      "JP": "金属ゲートは10秒後に開きます！",
+      "KR": "금속 문이 10초 후 열립니다!"
     }
   },
   "绯红女皇的技能在8秒后解锁.": {
@@ -618,9 +618,9 @@
     "MultiLang": {
       "CN": "绯红女皇的技能在8秒后解锁.",
       "TW": "緋紅女皇的技能在8秒後解鎖.",
-      "US": "The Red Queen's skills opened after 8 seconds.",
-      "JP": "赤い女王のスキルは8秒後に開く。",
-      "KR": "빨간색 여왕의 기술은 8 초 후에 열립니다."
+      "US": "The Crimson Queen's ability unlocks in 8 seconds.",
+      "JP": "クリムゾンクイーンのスキルは8秒後に解放されます。",
+      "KR": "크림슨 퀸의 스킬이 8초 후 해제됩니다."
     }
   },
   "僵尸追击传送已关闭.": {
@@ -631,9 +631,9 @@
     "MultiLang": {
       "CN": "僵尸追击传送已关闭.",
       "TW": "殭屍追擊傳送已關閉.",
-      "US": "The zombie tracking transmission is closed.",
-      "JP": "ゾンビの追跡送信が閉鎖されました。",
-      "KR": "좀비 추적 전송이 닫혀있다."
+      "US": "The zombie pursuit teleport has been disabled.",
+      "JP": "ゾンビ追撃用のテレポートが無効になりました。",
+      "KR": "좀비 추격용 순간이동이 비활성화되었습니다."
     }
   },
   "检测到有僵尸在终点,核爆已锁定.": {
@@ -644,9 +644,9 @@
     "MultiLang": {
       "CN": "检测到有僵尸在终点,核爆已锁定.",
       "TW": "檢測到有殭屍在終點,核爆已鎖定.",
-      "US": "Detected there were zombies at the end, the nuclear bomb was locked.",
-      "JP": "ゾンビが発見され、核爆弾が閉鎖された。",
-      "KR": "끝에 좀비가 발견되었고, 핵 폭발은 잠겨있었습니다."
+      "US": "Zombies detected at the finish. The nuke has been locked.",
+      "JP": "ゴール地点にゾンビを検知。核爆発はロックされました。",
+      "KR": "골인 지점에서 좀비가 감지되어 핵폭발이 잠겼습니다."
     }
   }
 }
