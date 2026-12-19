@@ -411,8 +411,8 @@
       "CN": "正在破解仓库安保系统!",
       "TW": "正在破解倉庫安保系統!",
       "US": "Hacking the warehouse security system!",
-      "JP": "倉庫のセキュリティシステムを破壊!",
-      "KR": "저장소 보안 시스템을 파괴하고 있습니다!"
+      "JP": "倉庫の警備システムをハッキング中！",
+      "KR": "창고 보안 시스템을 해킹 중입니다!"
     }
   },
   "死士从另一边下来了!": {
@@ -424,8 +424,8 @@
       "CN": "死士从另一边下来了!",
       "TW": "死士從另一邊下來了!",
       "US": "Dead soldiers have come down from the other side!",
-      "JP": "死者はもう片側から降りてきた。",
-      "KR": "죽은 자는 다른 쪽에서 내려갔다!"
+      "JP": "死士が反対側から降りてきた！",
+      "KR": "망자들이 반대편에서 내려왔다!"
     }
   },
   "死士从另一边来了!": {
@@ -437,8 +437,8 @@
       "CN": "死士从另一边来了!",
       "TW": "死士從另一邊來了!",
       "US": "Dead soldiers are coming from the other side!",
-      "JP": "死者はもう一方から来た。",
-      "KR": "죽은 사람은 다른 쪽에서 온다!"
+      "JP": "死士が反対側から来た！",
+      "KR": "망자들이 반대편에서 온다!"
     }
   },
   "水中崩坏能浓度已达到安全水平!": {
@@ -449,9 +449,9 @@
     "MultiLang": {
       "CN": "水中崩坏能浓度已达到安全水平!",
       "TW": "水中崩壞能濃度已達到安全水平!",
-      "US": "The concentration of collapse energy in the water has reached a safe level!",
-      "JP": "水中崩壊能力濃度が安全レベルに達した!",
-      "KR": "물 속의 붕괴 능력 농도는 안전 수준에 도달했습니다!"
+      "US": "Honkai energy in the water has reached a safe level!",
+      "JP": "水中の崩壊エネルギー濃度が安全レベルに達した！",
+      "KR": "물속의 붕괴 에너지 농도가 안전 수준에 도달했습니다!"
     }
   },
   "汽车已移动到指定位置!": {
@@ -476,8 +476,8 @@
       "CN": "没有保护好学援长,任务失败!",
       "TW": "沒有保護好學援長,任務失敗!",
       "US": "Failed to protect the academy head, mission failed!",
-      "JP": "保護の良い学習助理、任務が失敗!",
-      "KR": "훌륭한 교육 지원이 없어, 임무는 실패!"
+      "JP": "学園長を守れなかった。任務失敗！",
+      "KR": "학원장을 지키지 못했습니다. 임무 실패!"
     }
   },
   "电梯已抵达!": {
@@ -501,9 +501,9 @@
     "MultiLang": {
       "CN": "直升机即将到达,我们撤退!",
       "TW": "直升機即將到達,我們撤退!",
-      "US": "The helicopter is about to arrive; we are retreating!",
-      "JP": "ヘリコプターが近づいて、我々は撤退する!",
-      "KR": "헬리콥터가 다가오고 우리는 뒤로 물러났다!"
+      "US": "The helicopter is almost here. Let's pull back!",
+      "JP": "ヘリがもうすぐ着く。撤退するぞ！",
+      "KR": "헬기가 곧 도착한다. 철수하자!"
     }
   },
   "等待水中崩坏能浓度下降!": {
@@ -514,9 +514,9 @@
     "MultiLang": {
       "CN": "等待水中崩坏能浓度下降!",
       "TW": "等待水中崩壞能濃度下降!",
-      "US": "Waiting for the concentration of collapse energy in the water to decrease!",
-      "JP": "水中崩壊を待つと濃度が下がる!",
-      "KR": "물에 붕괴를 기다리는 것은 농도가 떨어질 수 있습니다!"
+      "US": "Wait for the Honkai energy level in the water to drop!",
+      "JP": "水中の崩壊エネルギー濃度が下がるまで待て！",
+      "KR": "물속의 붕괴 에너지 농도가 낮아질 때까지 기다려라!"
     }
   },
   "该死!死士上直升机了,任务失败!": {
@@ -528,8 +528,8 @@
       "CN": "该死!死士上直升机了,任务失败!",
       "TW": "該死!死士上直升機了,任務失敗!",
       "US": "Damn it! The dead soldiers got on the helicopter; mission failed!",
-      "JP": "ヘリコプターに乗り、ミッションが失敗!",
-      "KR": "헬리콥터를 타고 죽은 사람, 임무는 실패!"
+      "JP": "くそっ、死士がヘリに乗り込んだ！ 任務失敗！",
+      "KR": "젠장! 망자들이 헬기에 탔다. 임무 실패!"
     }
   },
   "资料搜集完毕!": {
@@ -555,7 +555,7 @@
       "TW": "跳!",
       "US": "Jump!",
       "JP": "ジャンプ!",
-      "KR": "춤을 추세요 !"
+      "KR": "뛰어!"
     }
   },
   "这扇门坚持不了多久,从后门逃离!": {
@@ -567,8 +567,8 @@
       "CN": "这扇门坚持不了多久,从后门逃离!",
       "TW": "這扇門堅持不了多久,從後門逃離!",
       "US": "This door won't hold much longer; escape through the back door!",
-      "JP": "このドアは長く続くことがなく、後ろのドアから逃げる!",
-      "KR": "이 문은 얼마나 오래 견딜 수 없으며, 뒤쪽 문에서 도망 갔다!"
+      "JP": "この扉は長く持たない。裏口から逃げろ！",
+      "KR": "이 문은 오래 버티지 못해. 뒷문으로 탈출해!"
     }
   },
   "这辆大巴挡住了去路.守住这里,直到c4爆炸!": {
@@ -580,8 +580,8 @@
       "CN": "这辆大巴挡住了去路.守住这里,直到c4爆炸!",
       "TW": "這輛大巴擋住了去路.守住這裡,直到c4爆炸!",
       "US": "This bus is blocking the way. Hold this position until the C4 explodes!",
-      "JP": "このバスは道を止め、C4が爆発するまでここに留まる!",
-      "KR": "이 버스는 도로를 막고 C4 폭발 할 때까지 여기에 머물렀다!"
+      "JP": "バスが道を塞いでいる。C4が爆発するまでここを守れ！",
+      "KR": "버스가 길을 막고 있다. C4가 폭발할 때까지 여기를 지켜라!"
     }
   },
   "逆熵......激进派......可可利亚......": {
@@ -592,9 +592,9 @@
     "MultiLang": {
       "CN": "逆熵......激进派......可可利亚......",
       "TW": "逆熵......激進派......可可利亞......",
-      "US": "Anti-entropy...... Radicals...... Coccolia......",
-      "JP": "反 ⁇ ...激進派...コカリア...",
-      "KR": "반대  ⁇ ... 극단주의자... 콜리아..."
+      "US": "Anti-Entropy... the radicals... Cocolia...",
+      "JP": "ネゲントロピー……急進派……カカリア……",
+      "KR": "네겐트로피…… 급진파…… 쿠쿠리아……"
     }
   },
   "当前版本号码为005": {
@@ -619,8 +619,8 @@
       "CN": "BUG反馈请前往Dc频道",
       "TW": "BUG反饋請前往Dc頻道",
       "US": "For bug feedback, please go to the Discord channel",
-      "JP": "BUGのフィードバックは、DCチャンネルにアクセスしてください。",
-      "KR": "BUG 의견은 DC 채널에 가십시오."
+      "JP": "不具合はDiscordチャンネルで報告してください。",
+      "KR": "버그는 Discord 채널에 제보해 주세요."
     }
   },
   "discord.gg/eXR7xumCfP": {
@@ -629,11 +629,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "discord.gg/eXR7xumCfP 和",
-      "TW": "discord.gg/eXR7xumCfP 和",
+      "CN": "discord.gg/eXR7xumCfP",
+      "TW": "discord.gg/eXR7xumCfP",
       "US": "discord.gg/eXR7xumCfP",
-      "JP": "discord.gg/eXR7xumCfP を参照",
-      "KR": "discord.gg/eXR7xumCfP에 대한 정보"
+      "JP": "discord.gg/eXR7xumCfP",
+      "KR": "discord.gg/eXR7xumCfP"
     }
   }
 }
