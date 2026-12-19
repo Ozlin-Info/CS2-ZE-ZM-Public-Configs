@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度在60秒内结束",
-      "TW": "溫度在60秒內結束",
+      "CN": "热身将在 60 秒后结束。",
+      "TW": "暖身將在 60 秒後結束。",
       "US": "Warmup ends in 60 seconds",
-      "JP": "温暖化は60秒で終わる。",
-      "KR": "뜨거움은 60초 만에 끝납니다."
+      "JP": "ウォームアップは60秒後に終了します。",
+      "KR": "60초 후 준비 시간이 끝납니다."
     }
   },
   "Current Difficulty: Hard": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "目前的困难:硬",
-      "TW": "目前的困難:硬",
+      "CN": "当前难度：困难",
+      "TW": "目前難度：困難",
       "US": "Current Difficulty: Hard",
       "JP": "現在の難易度:ハード",
-      "KR": "현재 문제점 : 하드"
+      "KR": "현재 난이도: 어려움"
     }
   },
   "TIP #1: Big Daddy is immensely strong. Don't let him get close": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示1:大爸爸是非常强大的,不要让他接近",
-      "TW": "提示1:大爸爸是非常強大的,不要讓他接近",
+      "CN": "提示 #1：Big Daddy 非常强大，别让他靠近。",
+      "TW": "提示 #1：Big Daddy 非常強大，別讓他靠近。",
       "US": "TIP #1: Big Daddy is immensely strong. Don't let him get close",
-      "JP": "ヒント1:ビッグパパは非常に強く、近づかないでください。",
-      "KR": "팁 #1: 큰 아빠는 엄청나게 강합니다.그를 가까이 두지 마십시오."
+      "JP": "ヒント #1：ビッグダディは非常に強力だ。近づかせるな。",
+      "KR": "팁 #1: 빅 대디는 매우 강력합니다. 가까이 오지 못하게 하세요."
     }
   },
   "TIP #2: Repeated losses will make the map easier. Don't give up!": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示2:重复的损失将使地图更容易,不要放弃!",
-      "TW": "提示2:重複的損失將使地圖更容易,不要放棄!",
+      "CN": "提示 #2：连续失败会降低地图难度。别放弃！",
+      "TW": "提示 #2：連續失敗會降低地圖難度。別放棄！",
       "US": "TIP #2: Repeated losses will make the map easier. Don't give up!",
-      "JP": "ヒント2:繰り返しの損失は地図を容易にします!諦めないでください!",
-      "KR": "팁 #2: 반복적인 손실은 지도를 더 쉽게 만들 것입니다."
+      "JP": "ヒント #2：何度か負けるとマップの難易度が下がる。諦めるな！",
+      "KR": "팁 #2: 계속 패배하면 맵 난이도가 낮아집니다. 포기하지 마세요!"
     }
   },
   "TIP #3: Plasmids are limited use. Keep count!": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示 #3: 塑料是有限的使用! 保持计算!",
-      "TW": "提示 #3: 塑膠是有限的使用! 保持計算!",
+      "CN": "提示 #3：质体的使用次数有限，留意剩余次数！",
+      "TW": "提示 #3：質體的使用次數有限，留意剩餘次數！",
       "US": "TIP #3: Plasmids are limited use. Keep count!",
-      "JP": "ヒント #3:プラズミドは使用制限です! 数え続けてください!",
-      "KR": "팁 #3: 플라즈미드는 사용이 제한되어 있습니다. 계산하십시오!"
+      "JP": "ヒント #3：プラスミドには使用回数の制限がある。残り回数に注意！",
+      "KR": "팁 #3: 플라스미드는 사용 횟수가 제한됩니다. 남은 횟수를 확인하세요!"
     }
   },
   "TIP #4: Upgrade your Plasmids at Power to the People stations. Upgrades are PERMANENT. Choose carefully!": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示 #4: 升级您的Plasmids在电力到人民站. 升级是永久性的. 仔细选择!",
-      "TW": "提示 #4: 升級您的Plasmids在電力到人民站. 升級是永久性的. 仔細選擇!",
+      "CN": "提示 #4：在 Power to the People 工作站升级质体。升级永久生效，请慎重选择！",
+      "TW": "提示 #4：在 Power to the People 工作站升級質體。升級永久生效，請慎重選擇！",
       "US": "TIP #4: Upgrade your Plasmids at Power to the People stations. Upgrades are PERMANENT. Choose carefully!",
-      "JP": "ヒント #4: パワーであなたのプラズミドを人々の駅にアップグレードします. アップグレードは永続的です. 慎重に選択してください!",
-      "KR": "팁 #4 : 사람들의 역에 전력에서 플라즈미드를 업그레이드합니다. 업그레이드는 영구적입니다."
+      "JP": "ヒント #4：Power to the People ステーションでプラスミドを強化できる。強化は永続するので慎重に選ぼう！",
+      "KR": "팁 #4: Power to the People 스테이션에서 플라스미드를 강화하세요. 강화는 영구적이니 신중히 선택하세요!"
     }
   },
   "TIP #5: Little Sister can harvest corpses to buff her teammates. Search them out!": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示 #5:小姐姐可以收获尸体,让她的团队同事。",
-      "TW": "提示 #5:小姐姐可以收穫屍體,讓她的團隊同事。",
+      "CN": "提示 #5：Little Sister 能从尸体采集资源来强化队友。快找找附近的尸体！",
+      "TW": "提示 #5：Little Sister 能從屍體採集資源來強化隊友。快找找附近的屍體！",
       "US": "TIP #5: Little Sister can harvest corpses to buff her teammates. Search them out!",
-      "JP": "ヒント #5: 小さな姉妹は、彼女のチームメイトをバッグするために遺体を収穫することができます! 彼らを探す!",
-      "KR": "팁 #5 : 작은 자매는 그녀의 팀 동료를 괴롭히기 위해 시체를 수확 할 수 있습니다."
+      "JP": "ヒント #5：リトルシスターは死体から資源を採取し、味方を強化できる。死体を探そう！",
+      "KR": "팁 #5: 리틀 시스터는 시체에서 자원을 채취해 팀원을 강화할 수 있습니다. 시체를 찾아보세요!"
     }
   },
   "TIP #6: Gene Tonics take effect on death. Don't die in vain!": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示6:基因 tonics对死亡产生影响!不要浪费死亡!",
-      "TW": "提示6:基因 tonics對死亡產生影響!不要浪費死亡!",
+      "CN": "提示 #6：基因补剂在死亡时生效。别白白送命！",
+      "TW": "提示 #6：基因補劑在死亡時生效。別白白送命！",
       "US": "TIP #6: Gene Tonics take effect on death. Don't die in vain!",
-      "JP": "ヒント6:遺伝子トニックは死に影響を与えます! 無駄に死なないでください!",
-      "KR": "팁 #6 : 유전자 톤은 죽음에 영향을 미치지 마십시오!"
+      "JP": "ヒント #6：ジーントニックは死亡時に発動する。無駄死にするな！",
+      "KR": "팁 #6: 유전자 토닉은 사망 시 발동합니다. 헛되이 죽지 마세요!"
     }
   },
   "TIP #7: Lost health? Visit a health station to recover it!": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示 #7:失去健康? 访问医疗站恢复它!",
-      "TW": "提示 #7:失去健康? 訪問醫療站恢復它!",
+      "CN": "提示 #7：掉血了？去治疗站恢复生命值！",
+      "TW": "提示 #7：掉血了？去治療站恢復生命值！",
       "US": "TIP #7: Lost health? Visit a health station to recover it!",
-      "JP": "ヒント #7: 健康を失った? 回復するために医療施設を訪問する!",
-      "KR": "팁 #7 : 잃어버린 건강? 건강 역을 방문하여 회복하십시오!"
+      "JP": "ヒント #7：体力が減ったら、回復ステーションで回復しよう！",
+      "KR": "팁 #7: 체력이 줄었나요? 회복 스테이션에서 체력을 회복하세요!"
     }
   },
   "Introduction Complete": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "介绍完整",
-      "TW": "介紹完整",
+      "CN": "介绍结束",
+      "TW": "介紹結束",
       "US": "Introduction Complete",
-      "JP": "導入 完全",
-      "KR": "소개 완전"
+      "JP": "イントロ終了",
+      "KR": "소개 종료"
     }
   },
   "Chapter 1  Welcome to Rapture": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第1章 欢迎被绑架",
-      "TW": "第1章 歡迎被綁架",
+      "CN": "第一章：欢迎来到 Rapture",
+      "TW": "第一章：歡迎來到 Rapture",
       "US": "Chapter 1  Welcome to Rapture",
-      "JP": "第1章 誘拐へようこそ",
-      "KR": "제1장 납치에 오신 것을 환영합니다."
+      "JP": "第1章：ラプチャーへようこそ",
+      "KR": "제1장: 랩처에 오신 것을 환영합니다"
     }
   },
   "Current Difficulty: Easy": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "目前的困难:易于",
-      "TW": "目前的困難:易於",
+      "CN": "当前难度：简单",
+      "TW": "目前難度：簡單",
       "US": "Current Difficulty: Easy",
-      "JP": "現在の問題:簡単",
-      "KR": "현재 문제점 : 쉬운"
+      "JP": "現在の難易度：イージー",
+      "KR": "현재 난이도: 쉬움"
     }
   },
   "Wait for Bathysphere arrival  25s": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Bathysphere 正在探...",
-      "TW": "Bathysphere 正在探...",
+      "CN": "深海潜水球正在靠泊……",
+      "TW": "深海潛水球正在靠泊……",
       "US": "Bathysphere is docking...",
-      "JP": "Bathysphere は、",
-      "KR": "Bathysphere는 다가오고 있습니다."
+      "JP": "バチスフィアが接岸中…",
+      "KR": "잠수구가 접안 중입니다…"
     }
   },
   "Get in the Bathysphere  12s": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "进入Bathysphere 12s",
-      "TW": "進入Bathysphere 12s",
+      "CN": "进入深海潜水球，剩余 12 秒。",
+      "TW": "進入深海潛水球，剩餘 12 秒。",
       "US": "Get in the Bathysphere  12s",
-      "JP": "バティスファーラ12Sへ",
-      "KR": "Bathysphere 12s에 도착하십시오"
+      "JP": "バチスフィアに乗り込め。残り12秒。",
+      "KR": "잠수구에 탑승하세요. 12초 남았습니다."
     }
   },
   "Chapter 1 - Welcome to Rapture": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第1章 欢迎被绑架",
-      "TW": "第1章 歡迎被綁架",
+      "CN": "第一章：欢迎来到 Rapture",
+      "TW": "第一章：歡迎來到 Rapture",
       "US": "Chapter 1 - Welcome to Rapture",
-      "JP": "第1章 誘拐へようこそ",
-      "KR": "제 1 장 - 납치 환영"
+      "JP": "第1章：ラプチャーへようこそ",
+      "KR": "제1장: 랩처에 오신 것을 환영합니다"
     }
   },
   "Wait for Bathysphere arrival - 25s": {
@@ -252,8 +252,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待到达Bathysphere - 25s",
-      "TW": "等待到達Bathysphere - 25s",
+      "CN": "等待深海潜水球抵达：25 秒",
+      "TW": "等待深海潛水球抵達：25 秒",
       "US": "Wait for Bathysphere arrival - 25s",
       "JP": "Bathysphereの到着を待つ - 25s",
       "KR": "Bathysphere 도착을 기다리십시오 - 25s"
@@ -265,10 +265,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "到达Bathysphere - 12s",
-      "TW": "到達Bathysphere - 12s",
+      "CN": "进入深海潜水球：12 秒",
+      "TW": "進入深海潛水球：12 秒",
       "US": "Get in the Bathysphere - 12s",
-      "JP": "バティスファーに到着 - 12s",
+      "JP": "バチスフィアに乗り込め：12秒",
       "KR": "Bathysphere에 들어가십시오 - 12s"
     }
   },
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持阿特里奥 - 22s",
-      "TW": "保持阿特里奧 - 22s",
+      "CN": "守住中庭：22 秒",
+      "TW": "守住中庭：22 秒",
       "US": "Hold the Atrium - 22s",
       "JP": "アトリウムを守る - 22s",
-      "KR": "아트리오를 지키십시오 - 22s"
+      "KR": "아트리움을 지키세요: 22초"
     }
   },
   "Plasmid obtained: Sonic Boom": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "收藏此帖子: Sonic Boom",
-      "TW": "收藏此帖子: Sonic Boom",
+      "CN": "获得质体：Sonic Boom",
+      "TW": "獲得質體：Sonic Boom",
       "US": "Plasmid obtained: Sonic Boom",
       "JP": "プラズミド 取得: Sonic Boom",
-      "KR": "플라스미드 획득 : Sonic Boom"
+      "KR": "플라즈미드 획득: Sonic Boom"
     }
   },
   "Door is open": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持到封闭门释放 - 15s",
-      "TW": "保持到封閉門釋放 - 15s",
+      "CN": "坚持到安全门解锁：15 秒",
+      "TW": "撐到安全門解鎖：15 秒",
       "US": "Hold until secuity door releases - 15s",
-      "JP": "ドアリリースまで保管する - 15s",
-      "KR": "문을 닫을 때까지 유지 - 15s"
+      "JP": "セキュリティドアが解錠されるまで持ちこたえろ：15秒",
+      "KR": "보안문 잠금이 풀릴 때까지 버티세요: 15초"
     }
   },
   "Plasmid upgraded: Sonic Boom 2": {
@@ -330,8 +330,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Sonic Boom 2",
-      "TW": "此分類上一篇: Sonic Boom 2",
+      "CN": "质体已升级：Sonic Boom 2",
+      "TW": "質體已升級：Sonic Boom 2",
       "US": "Plasmid upgraded: Sonic Boom 2",
       "JP": "プラズミドアップグレード:Sonic Boom 2",
       "KR": "플라즈미드 업그레이드: Sonic Boom 2"
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "获取的塑料:昆虫Swarm",
-      "TW": "獲取的塑膠:昆蟲Swarm",
+      "CN": "获得质体：Insect Swarm",
+      "TW": "獲得質體：Insect Swarm",
       "US": "Plasmid obtained: Insect Swarm",
-      "JP": "Plasmid 取得: 昆虫 スワーム",
-      "KR": "플라즈미드 획득 : 곤충 Swarm"
+      "JP": "プラスミドを取得：Insect Swarm",
+      "KR": "플라즈미드 획득: Insect Swarm"
     }
   },
   "Wait for the elevators arrival": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯 2 离开 - 5s",
-      "TW": "電梯 2 離開 - 5s",
+      "CN": "2 号电梯将在 5 秒后出发。",
+      "TW": "2 號電梯將在 5 秒後出發。",
       "US": "Elevator 2 leaving - 5s",
-      "JP": "エレベーター 2 離脱 - 5s",
-      "KR": "엘리베이터 2 출발 - 5s"
+      "JP": "2号エレベーターは5秒後に出発。",
+      "KR": "2번 엘리베이터가 5초 후 출발합니다."
     }
   },
   "Plasmid upgraded: Insect Swarm 2": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Insect Swarm 2",
-      "TW": "此分類上一篇: Insect Swarm 2",
+      "CN": "质体已升级：Insect Swarm 2",
+      "TW": "質體已升級：Insect Swarm 2",
       "US": "Plasmid upgraded: Insect Swarm 2",
       "JP": "プラズミドアップグレード:インセクトスワーム2",
-      "KR": "플라즈미드 업그레이드 : 곤충 Swarm 2"
+      "KR": "플라즈미드 강화: Insect Swarm 2"
     }
   },
   "Hold until the security door releases": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持,直到安全门释放",
-      "TW": "保持,直到安全門釋放",
+      "CN": "坚持到安全门解锁。",
+      "TW": "撐到安全門解鎖。",
       "US": "Hold until the security door releases",
-      "JP": "セキュリティドアがリリースされるまで保管",
-      "KR": "보안 문이 풀릴 때까지 유지합니다."
+      "JP": "セキュリティドアが解錠されるまで持ちこたえろ。",
+      "KR": "보안문 잠금이 풀릴 때까지 버티세요."
     }
   },
   "Plasmid obtained: Winter Blast": {
@@ -421,11 +421,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Plasmid 获取:冬季爆炸",
-      "TW": "Plasmid 獲取:冬季爆炸",
+      "CN": "获得质体：Winter Blast",
+      "TW": "獲得質體：Winter Blast",
       "US": "Plasmid obtained: Winter Blast",
-      "JP": "Plasmid 取得: 冬の爆発",
-      "KR": "플라즈미드 획득 : 겨울 폭발"
+      "JP": "プラスミドを取得：Winter Blast",
+      "KR": "플라즈미드 획득: Winter Blast"
     }
   },
   "That's a Little Sister. Looks like she's alone...": {
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "她是个小妹妹,看起来她独自一人。",
-      "TW": "她是個小妹妹,看起來她獨自一人。",
+      "CN": "那是 Little Sister。她好像是一个人……",
+      "TW": "那是 Little Sister。她好像是一個人……",
       "US": "That's a Little Sister. Looks like she's alone...",
-      "JP": "小さな女の子が、ひとりぼっちのようだ・・・。",
-      "KR": "그녀는 작은 자매입니다.그녀는 혼자있는 것처럼 보입니다."
+      "JP": "リトルシスターだ。どうやら一人のようだ…",
+      "KR": "리틀 시스터군요. 혼자 있는 것 같습니다…"
     }
   }
 }
