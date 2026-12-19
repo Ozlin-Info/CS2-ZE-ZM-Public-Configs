@@ -8,8 +8,8 @@
       "CN": "欢迎来到我们的测试",
       "TW": "歡迎來到我們的測試",
       "US": "Welcome To Take Our Test",
-      "JP": "テストを受け入れることを歓迎します。",
-      "KR": "우리의 테스트를 받으시는 것을 환영합니다."
+      "JP": "テストにようこそ！",
+      "KR": "테스트에 오신 것을 환영합니다!"
     }
   },
   "Map By Linyan": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谢谢: 7ychu5, Hez, 尼萨",
-      "TW": "謝謝: 7ychu5, Hez, 尼薩",
+      "CN": "特别鸣谢：7ychu5、Hez、Nisa",
+      "TW": "特別鳴謝：7ychu5、Hez、Nisa",
       "US": "Thank: 7ychu5, Hez, Nisa",
-      "JP": "おかげさまで: 7ychu5, Hez, Nisa",
-      "KR": "덕분에: 7ychu5, Hez, 니사"
+      "JP": "協力：7ychu5、Hez、Nisa",
+      "KR": "도움 주신 분들: 7ychu5, Hez, Nisa"
     }
   },
   "Have A Good Time": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "有好时间",
-      "TW": "有好時間",
+      "CN": "祝你玩得开心！",
+      "TW": "祝你玩得開心！",
       "US": "Have A Good Time",
-      "JP": "良い時間を持つこと",
-      "KR": "좋은 시간을 가질 수 있어"
+      "JP": "楽しんでいってね！",
+      "KR": "즐겁게 플레이하세요!"
     }
   },
   "Casual Level": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "随机级别",
-      "TW": "隨機級別",
+      "CN": "休闲关卡",
+      "TW": "休閒關卡",
       "US": "Casual Level",
-      "JP": "偶然レベル",
-      "KR": "우연한 수준"
+      "JP": "カジュアルステージ",
+      "KR": "캐주얼 스테이지"
     }
   },
   "Defend 30 Seconds": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "严重水平",
-      "TW": "嚴重水平",
+      "CN": "高难关卡",
+      "TW": "高難關卡",
       "US": "Serious Level",
-      "JP": "真面目レベル",
-      "KR": "심각한 수준"
+      "JP": "本気のステージ",
+      "KR": "본격 스테이지"
     }
   },
   "Zombie Teleport": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "决定性水平",
-      "TW": "決定性水平",
+      "CN": "决战关卡",
+      "TW": "決戰關卡",
       "US": "Decisive Level",
-      "JP": "決定的なレベル",
-      "KR": "결정적인 수준"
+      "JP": "決戦ステージ",
+      "KR": "결전 스테이지"
     }
   },
   "Defend 60 Seconds": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "致命水平",
-      "TW": "致命水平",
+      "CN": "致命关卡",
+      "TW": "致命關卡",
       "US": "Lethality Level",
-      "JP": "死亡レベル",
-      "KR": "죽음의 수준"
+      "JP": "致死ステージ",
+      "KR": "치명적 스테이지"
     }
   },
   "Defend Until We Finish The Test": {
