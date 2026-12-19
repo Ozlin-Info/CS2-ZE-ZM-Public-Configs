@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "平台在10秒内离开",
-      "TW": "平臺在10秒內離開",
+      "CN": "平台将在 10 秒后出发！",
+      "TW": "平台將在 10 秒後出發！",
       "US": "Platforms leave in 10 seconds",
-      "JP": "プラットフォームは10秒で離れる",
-      "KR": "플랫폼은 10초 만에 떠나게 됩니다."
+      "JP": "足場は10秒後に出発する！",
+      "KR": "발판은 10초 후에 출발합니다!"
     }
   },
   " Teleports enabling in 25 seconds ": {
@@ -35,7 +35,7 @@
       "TW": "25 秒後啟動傳送！",
       "US": "Teleports enabling in 25 seconds",
       "JP": "25 秒後に転送が作動する！",
-      "KR": "텔레포트는 25초 만에 가능하다."
+      "KR": "25초 후 텔레포트가 활성화됩니다!"
     }
   },
   " Teleports are open, split up! ": {
@@ -48,7 +48,7 @@
       "TW": "傳送門開了，分頭行動！",
       "US": "Teleports are open, split up!",
       "JP": "転送ゲートが開いた。分かれて進め！",
-      "KR": "텔레포트는 열려 있고, 분열되어 있습니다!"
+      "KR": "텔레포트가 열렸습니다. 흩어져서 이동하세요!"
     }
   },
   " First blockade will break in 30 seconds ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第一封锁将在30秒内破裂",
-      "TW": "第一封鎖將在30秒內破裂",
+      "CN": "第一道障碍将在 30 秒后破碎！",
+      "TW": "第一道障礙將在 30 秒後破碎！",
       "US": "First blockade will break in 30 seconds",
-      "JP": "最初のブロックは30秒で破壊される。",
-      "KR": "첫 번째 차단은 30 초 안에 끊어질 것입니다."
+      "JP": "最初の障害物は30秒後に壊れる！",
+      "KR": "첫 번째 장애물은 30초 후에 부서집니다!"
     }
   },
   " Second blockade will break in 10 seconds ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第二次封锁将在10秒内破裂",
-      "TW": "第二次封鎖將在10秒內破裂",
+      "CN": "第二道障碍将在 10 秒后破碎！",
+      "TW": "第二道障礙將在 10 秒後破碎！",
       "US": "Second blockade will break in 10 seconds",
       "JP": "二つ目の障害物が10秒後に壊れます",
-      "KR": "두 번째 차단은 10 초 안에 끊어질 것입니다."
+      "KR": "두 번째 장애물은 10초 후에 부서집니다!"
     }
   },
   " Press all the buttons to open the door ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "1 按下按钮",
-      "TW": "1 按下按鈕",
+      "CN": "已按下 1 个按钮！",
+      "TW": "已按下 1 個按鈕！",
       "US": "1 button pressed",
-      "JP": "1 ボタンを押す",
-      "KR": "1 버튼을 눌러"
+      "JP": "ボタンが1つ押された！",
+      "KR": "버튼 1개가 눌렸습니다!"
     }
   },
   " Both bottom buttons pressed ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "按下下双按钮",
-      "TW": "按下下雙按鈕",
+      "CN": "下方两个按钮都已按下！",
+      "TW": "下方兩個按鈕都已按下！",
       "US": "Both bottom buttons pressed",
-      "JP": "両方のボタンが押されます。",
-      "KR": "두 버튼 모두 눌러서"
+      "JP": "下のボタンが2つとも押された！",
+      "KR": "아래쪽 버튼 두 개가 모두 눌렸습니다!"
     }
   },
   " Top button will be available in 10 seconds ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "顶部按钮将在10秒内可用",
-      "TW": "頂部按鈕將在10秒內可用",
+      "CN": "上方的按钮将在 10 秒后可用！",
+      "TW": "上方的按鈕將在 10 秒後可用！",
       "US": "Top button will be available in 10 seconds",
-      "JP": "トップボタンは10秒で利用できます。",
-      "KR": "상단 버튼은 10초 안에 사용할 수 있습니다."
+      "JP": "上のボタンは10秒後に押せるようになる！",
+      "KR": "위쪽 버튼은 10초 후에 누를 수 있습니다!"
     }
   },
   " Door will open in 15 seconds ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "按下所有按钮启动或防御,直到门自动破裂",
-      "TW": "按下所有按鈕啟動或防禦,直到門自動破裂",
+      "CN": "按下所有按钮触发机关，或坚守到门自动破碎！",
+      "TW": "按下所有按鈕觸發機關，或堅守到門自動破碎！",
       "US": "Press all buttons to trigger or defend until the doors to automatically break",
-      "JP": "すべてのボタンを押して、ドアが自動的に壊れるまで、起動または防御します。",
-      "KR": "모든 버튼을 눌러 문이 자동으로 깨질 때까지 시작하거나 방어합니다."
+      "JP": "すべてのボタンを押して仕掛けを作動させるか、扉が自動で壊れるまで守れ！",
+      "KR": "모든 버튼을 눌러 장치를 작동시키거나 문이 저절로 부서질 때까지 버티세요!"
     }
   },
   " This map requires ZombieReborn (github.com/Source2ZE/ZombieReborn) to be played. ": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此地图需要 ZombieReborn (github.com/Source2ZE/ZombieReborn) 播放。",
-      "TW": "此地圖需要 ZombieReborn (github.com/Source2ZE/ZombieReborn) 播放。",
+      "CN": "游玩此地图需要 ZombieReborn（github.com/Source2ZE/ZombieReborn）。",
+      "TW": "遊玩此地圖需要 ZombieReborn（github.com/Source2ZE/ZombieReborn）。",
       "US": "This map requires ZombieReborn (github.com/Source2ZE/ZombieReborn) to be played.",
-      "JP": "この地図では ZombieReborn (github.com/Source2ZE/ZombieReborn) をプレイする必要があります。",
-      "KR": "이 지도에서 ZombieReborn (github.com/Source2ZE/ZombieReborn)을 재생할 필요가 있습니다."
+      "JP": "このマップを遊ぶには ZombieReborn（github.com/Source2ZE/ZombieReborn）が必要です。",
+      "KR": "이 맵을 플레이하려면 ZombieReborn(github.com/Source2ZE/ZombieReborn)이 필요합니다."
     }
   },
   " Please join a server running the plugin to play Zombie Escape (ze_) maps ": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "按下两个按钮",
-      "TW": "按下兩個按鈕",
+      "CN": "两个按钮都已按下！",
+      "TW": "兩個按鈕都已按下！",
       "US": "Both buttons pressed",
-      "JP": "両ボタンが押す",
-      "KR": "두 버튼이 눌러"
+      "JP": "ボタンが2つとも押された！",
+      "KR": "버튼 두 개가 모두 눌렸습니다!"
     }
   },
   " Blockade breaks in 20 seconds ": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "封锁在20秒内破裂",
-      "TW": "封鎖在20秒內破裂",
+      "CN": "障碍将在 20 秒后破碎！",
+      "TW": "障礙將在 20 秒後破碎！",
       "US": "Blockade breaks in 20 seconds",
-      "JP": "ブロックは20秒で解体",
-      "KR": "20초 만에 차단이 끊어지다."
+      "JP": "障害物は20秒後に壊れる！",
+      "KR": "장애물은 20초 후에 부서집니다!"
     }
   },
   " The blockades will break in 25 seconds ": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "封锁将在25秒内崩溃",
-      "TW": "封鎖將在25秒內崩潰",
+      "CN": "路障将在 25 秒后破碎！",
+      "TW": "路障將在 25 秒後破碎！",
       "US": "The blockades will break in 25 seconds",
-      "JP": "ブロックは25秒で崩壊する。",
-      "KR": "25초 안에 차단이 끊어질 것이다."
+      "JP": "複数の障害物が25秒後に壊れる！",
+      "KR": "장애물들은 25초 후에 부서집니다!"
     }
   },
   " Red liquid will rise in 10 seconds ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "红液在10秒内会上升",
-      "TW": "紅液在10秒內會上升",
+      "CN": "红色液体将在 10 秒后上涨！",
+      "TW": "紅色液體將在 10 秒後上漲！",
       "US": "Red liquid will rise in 10 seconds",
-      "JP": "赤い液体が10秒で上昇する。",
-      "KR": "빨간색 액체가 10초 안에 상승할 것입니다."
+      "JP": "赤い液体が10秒後に上昇する！",
+      "KR": "10초 후 붉은 액체가 차오릅니다!"
     }
   },
   " The blockade will break in 25 seconds ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "封锁将在25秒内崩溃",
-      "TW": "封鎖將在25秒內崩潰",
+      "CN": "障碍将在 25 秒后破碎！",
+      "TW": "障礙將在 25 秒後破碎！",
       "US": "The blockade will break in 25 seconds",
-      "JP": "ブロックは25秒で崩壊する。",
-      "KR": "차단이 25초 안에 끊어질 것이다."
+      "JP": "障害物は25秒後に壊れる！",
+      "KR": "장애물은 25초 후에 부서집니다!"
     }
   },
   " Survive for 20 seconds! ": {
@@ -307,7 +307,7 @@
       "CN": "生存20秒!",
       "TW": "生存20秒!",
       "US": "Survive for 20 seconds!",
-      "JP": "20秒で生き残る!",
+      "JP": "20秒間生き延びろ！",
       "KR": "20초 동안 살아남아라!"
     }
   },
@@ -320,8 +320,8 @@
       "CN": "没什么地方去!我们需要杀死僵尸!",
       "TW": "沒什麼地方去!我們需要殺死殭屍!",
       "US": "There's no where left to go! We need to kill the zombies!",
-      "JP": "どこにも行かない!ゾンビを殺す必要がある!",
-      "KR": "이곳에 가야 할 곳은 없어!우리는 좀비를 죽여야합니다!"
+      "JP": "もう逃げ場はない！ ゾンビを倒すしかない！",
+      "KR": "이제 갈 곳이 없습니다! 좀비를 처치해야 합니다!"
     }
   }
 }

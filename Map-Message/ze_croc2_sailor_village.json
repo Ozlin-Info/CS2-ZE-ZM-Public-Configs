@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激进激活",
-      "TW": "激進啟用",
+      "CN": "触发器已启动！",
+      "TW": "觸發器已啟動！",
       "US": "TRIGGER ACTIVATED",
-      "JP": "トリガーアクティブ",
-      "KR": "트리거 활동"
+      "JP": "トリガーが作動した！",
+      "KR": "트리거가 작동했습니다!"
     }
   },
   " CAVE TELEPORT ACTIVATING FOR 20 SECONDS ": {
@@ -35,7 +35,7 @@
       "TW": "洞穴傳送已啟動，撤退！",
       "US": "CAVE TELEPORT ACTIVATED - FALL BACK",
       "JP": "洞窟への転送が作動した。後退しろ！",
-      "KR": "텔레포트 활성화 - 다시 떨어지는"
+      "KR": "동굴 텔레포트가 활성화됐습니다. 후퇴하세요!"
     }
   }
 }
