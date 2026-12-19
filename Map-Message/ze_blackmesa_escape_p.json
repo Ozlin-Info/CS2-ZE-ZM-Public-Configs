@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图: www.zombiemurder.com",
-      "TW": "地圖: www.zombiemurder.com",
+      "CN": "地图制作对象：www.zombiemurder.com",
+      "TW": "地圖製作對象：www.zombiemurder.com",
       "US": "Map For: www.zombiemurder.com",
-      "JP": "地図: www.zombiemurder.com",
-      "KR": "지도: www.zombiemurder.com"
+      "JP": "www.zombiemurder.com 向けに制作",
+      "KR": "www.zombiemurder.com을 위해 제작"
     }
   },
   " Bridge Activated ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "空气锁在5秒内打开",
-      "TW": "空氣鎖在5秒內開啟",
+      "CN": "气闸门将在5秒后开启",
+      "TW": "氣閘門將在5秒後開啟",
       "US": "Airlock Opens in 5 Seconds",
-      "JP": "エアロックが5秒でオープン",
-      "KR": "Airlock 5초 만에 열립니다."
+      "JP": "5秒後にエアロックが開く",
+      "KR": "5초 후 에어록이 열립니다."
     }
   }
 }

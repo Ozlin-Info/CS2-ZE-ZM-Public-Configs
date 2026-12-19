@@ -5,10 +5,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "黑狮子游泳的僵尸",
-      "TW": "黑獅子游泳的殭屍",
+      "CN": "黑狮游泳馆发现僵尸",
+      "TW": "黑獅游泳館發現殭屍",
       "US": "ZOMBIES SEEN AT BLACK LION SWIMMING POOLS",
-      "JP": "ゾンビが黒ライオンに泳いでいるのを見る",
+      "JP": "ブラックライオン・プールでゾンビを目撃",
       "KR": "블랙 라이언 수영장에서 좀비가 목격됐습니다."
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "空气中毒45秒",
-      "TW": "空氣中毒45秒",
+      "CN": "空气将在45秒后变得有毒",
+      "TW": "空氣將在45秒後變得有毒",
       "US": "45 SECONDS UNTIL AIR BECOMES TOXIC",
-      "JP": "45秒間、空気中毒",
-      "KR": "45초간 공기가 독성이 없어지기"
+      "JP": "空気が有毒になるまであと45秒",
+      "KR": "45초 후 공기가 유독해집니다."
     }
   },
   " 10 SECONDS UNTIL AIR BECOMES FULLY TOXIC ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒钟的空气充满毒性",
-      "TW": "10秒鐘的空氣充滿毒性",
+      "CN": "空气将在10秒后完全变成毒气",
+      "TW": "空氣將在10秒後完全變成毒氣",
       "US": "10 SECONDS UNTIL AIR BECOMES FULLY TOXIC",
-      "JP": "10秒間、空気は毒性に満ちています。",
-      "KR": "10초 동안 공기가 독성으로 가득 차있다."
+      "JP": "空気が完全に有毒になるまであと10秒",
+      "KR": "10초 후 공기가 완전히 유독해집니다."
     }
   },
   " GET INSIDE THE BUILDING ": {
@@ -73,8 +73,8 @@
       "CN": "进入建筑物",
       "TW": "進入建築物",
       "US": "GET INSIDE THE BUILDING",
-      "JP": "建物の中に入る",
-      "KR": "건물 안으로 들어가서"
+      "JP": "建物の中に入れ",
+      "KR": "건물 안으로 들어가세요."
     }
   },
   " 3 ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "黑狮子游泳 波尔斯污染",
-      "TW": "黑獅子游泳 波爾斯汙染",
+      "CN": "黑狮游泳馆已被污染",
+      "TW": "黑獅游泳館已被汙染",
       "US": "BLACK LION SWIMMING POOLS CONTAMINATED",
-      "JP": "ブラックライオン 水泳ポール 汚染",
-      "KR": "블랙 레온 수영 폴스 감염"
+      "JP": "ブラックライオン・プールが汚染された",
+      "KR": "블랙 라이언 수영장이 오염됐습니다."
     }
   },
   " DRAINING PUMPS ACTIVATED ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激活的吸尘器",
-      "TW": "啟用的吸塵器",
+      "CN": "排水泵已启动",
+      "TW": "排水泵已啟動",
       "US": "DRAINING PUMPS ACTIVATED",
-      "JP": "アクティベート ドライニング ポンプ",
-      "KR": "펌프 활성화"
+      "JP": "排水ポンプが起動した",
+      "KR": "배수 펌프가 작동했습니다."
     }
   },
   " PUMP FAILURE IMMINENT ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "PUMP 即时失败",
-      "TW": "PUMP 即時失敗",
+      "CN": "水泵即将失效",
+      "TW": "水泵即將失效",
       "US": "PUMP FAILURE IMMINENT",
-      "JP": "ポンポンポンポンポン",
-      "KR": "펌프 실패 즉시"
+      "JP": "ポンプがまもなく故障する",
+      "KR": "펌프가 곧 고장 납니다."
     }
   },
   " PUMPS DAMAGED ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "吸尘器 打破",
-      "TW": "吸塵器 打破",
+      "CN": "水泵已损坏",
+      "TW": "水泵已損壞",
       "US": "PUMPS DAMAGED",
-      "JP": "ポンプダマグ",
-      "KR": "펌프 망가진"
+      "JP": "ポンプが破損した",
+      "KR": "펌프가 파손됐습니다."
     }
   },
   " WARNING - INCOMING FLOODS ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告 - 降水",
-      "TW": "警告 - 降水",
+      "CN": "警告：洪水即将涌入",
+      "TW": "警告：洪水即將湧入",
       "US": "WARNING - INCOMING FLOODS",
-      "JP": "注:入流量",
-      "KR": "경고 - 수입 물"
+      "JP": "警告：洪水が迫っている",
+      "KR": "경고: 홍수가 밀려옵니다."
     }
   },
   " DOORS ARE ABOUT TO LOCK..... ": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门是关闭的......",
-      "TW": "門是關閉的......",
+      "CN": "门即将上锁……",
+      "TW": "門即將上鎖……",
       "US": "DOORS ARE ABOUT TO LOCK.....",
-      "JP": "ドアは閉じること・・・。",
-      "KR": "문을 닫는 것에 대해서는 ..."
+      "JP": "まもなくドアがロックされる…",
+      "KR": "곧 문이 잠깁니다…"
     }
   },
   " ALL DOORS LOCKED ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "所有门都关闭",
-      "TW": "所有門都關閉",
+      "CN": "所有门已上锁",
+      "TW": "所有門已上鎖",
       "US": "ALL DOORS LOCKED",
-      "JP": "すべてのドア閉鎖",
-      "KR": "모든 문이 닫혀 있습니다."
+      "JP": "すべてのドアがロックされた",
+      "KR": "모든 문이 잠겼습니다."
     }
   },
   " TOXIC AIR LEVELS RETURNING TO NORMAL ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒前,门开了。",
-      "TW": "10秒前,門開了。",
+      "CN": "逃生门将在10秒后开启",
+      "TW": "逃生門將在10秒後開啟",
       "US": "10 SECONDS BEFORE ESCAPE DOORS OPEN",
-      "JP": "10秒前 ドアが開く",
-      "KR": "도망치기 10초 전에 문이 열렸다."
+      "JP": "脱出扉が開くまであと10秒",
+      "KR": "10초 후 탈출문이 열립니다."
     }
   },
   " ESCAPE DOORS S1 & S2 OPENING ": {
@@ -243,7 +243,7 @@
       "TW": "S1 和 S2 逃生門正在開啟。",
       "US": "ESCAPE DOORS S1 & S2 OPENING",
       "JP": "S1&S2 ドアオープン",
-      "KR": "S1 & S2 문을 열어보세요"
+      "KR": "S1과 S2 탈출문이 열리고 있습니다."
     }
   },
   " ESCAPE DOORS C1 OPENING ": {
@@ -256,7 +256,7 @@
       "TW": "C1 開門",
       "US": "ESCAPE DOORS C1 OPENING",
       "JP": "C1 ドア開放",
-      "KR": "C1 문을 열기"
+      "KR": "C1 탈출문이 열리고 있습니다."
     }
   },
   " ESCAPE DOORS E1 & E3 OPENED ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "抗毒素被释放",
-      "TW": "抗毒素被釋放",
+      "CN": "解毒剂正在释放",
+      "TW": "解毒劑正在釋放",
       "US": "ANTI TOXINS BEING RELEASED",
-      "JP": "解放された抗毒剤",
-      "KR": "독소 방지 방지 방지"
+      "JP": "解毒剤を放出中",
+      "KR": "해독제가 방출되고 있습니다."
     }
   },
   " 40 SECONDS UNTIL EFFECT ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "40秒无效",
-      "TW": "40秒無效",
+      "CN": "解毒剂将在40秒后生效",
+      "TW": "解毒劑將在40秒後生效",
       "US": "40 SECONDS UNTIL EFFECT",
-      "JP": "40秒間の効果",
-      "KR": "40초 효과가 없음"
+      "JP": "解毒剤が効くまであと40秒",
+      "KR": "40초 후 해독제가 효과를 발휘합니다."
     }
   },
   " GET TO THE SAFETY ROOM ON THE ROOF ": {
@@ -304,10 +304,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走到屋顶上的安全房间",
-      "TW": "走到屋頂上的安全房間",
+      "CN": "前往屋顶的安全室",
+      "TW": "前往屋頂的安全室",
       "US": "GET TO THE SAFETY ROOM ON THE ROOF",
-      "JP": "屋根の安全な部屋へ",
+      "JP": "屋上の安全室へ向かえ",
       "KR": "지붕 위의 안전한 방으로 가세요."
     }
   },
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "30秒无效",
-      "TW": "30秒無效",
+      "CN": "解毒剂将在30秒后生效",
+      "TW": "解毒劑將在30秒後生效",
       "US": "30 SECONDS UNTIL EFFECT",
-      "JP": "30秒 無効",
-      "KR": "30초 효과가 없음"
+      "JP": "解毒剤が効くまであと30秒",
+      "KR": "30초 후 해독제가 효과를 발휘합니다."
     }
   },
   " 10 SECONDS UNTIL EFFECT ": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒无效",
-      "TW": "10秒無效",
+      "CN": "解毒剂将在10秒后生效",
+      "TW": "解毒劑將在10秒後生效",
       "US": "10 SECONDS UNTIL EFFECT",
-      "JP": "10秒間の効果",
-      "KR": "효과가 없는 10초"
+      "JP": "解毒剤が効くまであと10秒",
+      "KR": "10초 후 해독제가 효과를 발휘합니다."
     }
   },
   " 5 SECONDS UNTIL EFFECT ": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒无效",
-      "TW": "5秒無效",
+      "CN": "解毒剂将在5秒后生效",
+      "TW": "解毒劑將在5秒後生效",
       "US": "5 SECONDS UNTIL EFFECT",
-      "JP": "5秒間効果無し",
-      "KR": "효과가 없는 5초"
+      "JP": "解毒剤が効くまであと5秒",
+      "KR": "5초 후 해독제가 효과를 발휘합니다."
     }
   },
   " 4 SECONDS UNTIL EFFECT ": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "4秒无效",
-      "TW": "4秒無效",
+      "CN": "解毒剂将在4秒后生效",
+      "TW": "解毒劑將在4秒後生效",
       "US": "4 SECONDS UNTIL EFFECT",
-      "JP": "4秒間の効果",
-      "KR": "4초 효과가 없음"
+      "JP": "解毒剤が効くまであと4秒",
+      "KR": "4초 후 해독제가 효과를 발휘합니다."
     }
   },
   " 3 SECONDS UNTIL EFFECT ": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "3秒无效",
-      "TW": "3秒無效",
+      "CN": "解毒剂将在3秒后生效",
+      "TW": "解毒劑將在3秒後生效",
       "US": "3 SECONDS UNTIL EFFECT",
-      "JP": "3秒間の効果",
-      "KR": "3초 효과가 없음"
+      "JP": "解毒剤が効くまであと3秒",
+      "KR": "3초 후 해독제가 효과를 발휘합니다."
     }
   },
   " 2 SECONDS UNTIL EFFECT ": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "2秒无效",
-      "TW": "2秒無效",
+      "CN": "解毒剂将在2秒后生效",
+      "TW": "解毒劑將在2秒後生效",
       "US": "2 SECONDS UNTIL EFFECT",
-      "JP": "2秒間の効果",
-      "KR": "2초 효과가 없음"
+      "JP": "解毒剤が効くまであと2秒",
+      "KR": "2초 후 해독제가 효과를 발휘합니다."
     }
   },
   " 1 SECOND UNTIL EFFECT ": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "1 二重效应",
-      "TW": "1 二重效應",
+      "CN": "解毒剂将在1秒后生效",
+      "TW": "解毒劑將在1秒後生效",
       "US": "1 SECOND UNTIL EFFECT",
-      "JP": "1 二次元効果",
-      "KR": "1 초기 유니얼 효과"
+      "JP": "解毒剤が効くまであと1秒",
+      "KR": "1초 후 해독제가 효과를 발휘합니다."
     }
   },
   " ANTI TOXIN'S EFFECTIVE": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "抗毒素有效性",
-      "TW": "抗毒素有效性",
+      "CN": "解毒剂已生效",
+      "TW": "解毒劑已生效",
       "US": "ANTI TOXIN'S EFFECTIVE",
-      "JP": "抗毒素効果",
-      "KR": "독소에 대한 효과"
+      "JP": "解毒剤が効き始めた",
+      "KR": "해독제가 효과를 발휘했습니다."
     }
   }
 }
