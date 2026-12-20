@@ -9,7 +9,7 @@
       "TW": "快跑去 CT 的飛行艇！",
       "US": "RUN TO THE CT FLIGHING BOAT",
       "JP": "CTの飛行艇へ急げ！",
-      "KR": "CT 비행선으로 가기"
+      "KR": "CT 비행정으로 달려가라!"
     }
   },
   "FOLLOW THE BLUE LIGHT": {
@@ -21,7 +21,7 @@
       "CN": "跟随蓝光",
       "TW": "跟隨藍光",
       "US": "FOLLOW THE BLUE LIGHT",
-      "JP": "ブルーライトをフォロー",
+      "JP": "青い光をたどれ！",
       "KR": "파란 빛을 따르라"
     }
   },
@@ -48,7 +48,7 @@
       "TW": "CT 的飛船將在15秒後離開",
       "US": "CT FLIGHING BOAT LEAVING IN 15 SECONDS",
       "JP": "CTの飛行艇が15秒後に出発します",
-      "KR": "CT 비행기 15초 만에 비행"
+      "KR": "CT 비행정이 15초 후에 출발합니다."
     }
   },
   "ZOMBIES FLIGHING BOAT LEAVING IN 10 SECONDS": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸在10秒内飞行",
-      "TW": "殭屍在10秒內飛行",
+      "CN": "僵尸的飞行艇将在 10 秒后出发。",
+      "TW": "殭屍的飛行艇將在 10 秒後出發。",
       "US": "ZOMBIES FLIGHING BOAT LEAVING IN 10 SECONDS",
-      "JP": "ゾンビが10秒で飛ぶ船",
-      "KR": "10초 만에 배를 타고 날아다니는 좀비"
+      "JP": "ゾンビの飛行艇は10秒後に出発します。",
+      "KR": "좀비 비행정이 10초 후에 출발합니다."
     }
   },
   "CT FLIGHING BOAT LEAVING": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "CT 飞行船 飞行",
-      "TW": "CT 飛行船 飛行",
+      "CN": "CT 的飞行艇正在出发。",
+      "TW": "CT 的飛行艇正在出發。",
       "US": "CT FLIGHING BOAT LEAVING",
-      "JP": "CT フライトボート リビング",
-      "KR": "CT 비행 보트 운송"
+      "JP": "CTの飛行艇が出発します。",
+      "KR": "CT 비행정이 출발합니다."
     }
   },
   "ZOMBIES FLIGHING BOAT LEAVING": {
@@ -86,7 +86,7 @@
       "CN": "僵尸的飞行艇正在出发",
       "TW": "殭屍的飛行艇正在出發",
       "US": "ZOMBIES FLIGHING BOAT LEAVING",
-      "JP": "ゾンビ 飛ぶボート",
+      "JP": "ゾンビの飛行艇が出発します。",
       "KR": "좀비 비행정이 출발합니다"
     }
   },
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打破水块在顶部",
-      "TW": "打破水塊在頂部",
+      "CN": "打碎上方的木制障碍物！",
+      "TW": "打碎上方的木製障礙物！",
       "US": "BREAK THE WOODEN BLOCKER ON TOP",
       "JP": "上にある木の障害物を壊せ",
-      "KR": "위에 물 차단기를 뚫고"
+      "KR": "위에 있는 나무 장애물을 부숴라!"
     }
   },
   "THE OTHER NEED TO COVER": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "其余需要覆盖",
-      "TW": "其餘需要覆蓋",
+      "CN": "其他人负责掩护！",
+      "TW": "其他人負責掩護！",
       "US": "THE OTHER NEED TO COVER",
-      "JP": "もう一つは、カバーする必要性",
-      "KR": "덮어야 할 다른 것들"
+      "JP": "ほかの人は援護してくれ！",
+      "KR": "나머지는 엄호하라!"
     }
   },
   "DOORS CLOSING IN 25 SECONDS": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "25秒内关门",
-      "TW": "25秒內關門",
+      "CN": "门将在 25 秒后关闭。",
+      "TW": "門將在 25 秒後關閉。",
       "US": "DOORS CLOSING IN 25 SECONDS",
-      "JP": "25秒でドア閉鎖",
-      "KR": "25초 안에 문을 닫습니다."
+      "JP": "扉は25秒後に閉まります。",
+      "KR": "문이 25초 후에 닫힙니다."
     }
   },
   "DOORS CLOSING IN 5 SECONDS": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内关门",
-      "TW": "5秒內關門",
+      "CN": "门将在 5 秒后关闭。",
+      "TW": "門將在 5 秒後關閉。",
       "US": "DOORS CLOSING IN 5 SECONDS",
-      "JP": "5秒でドア閉鎖",
-      "KR": "5초 안에 문을 닫습니다."
+      "JP": "扉は5秒後に閉まります。",
+      "KR": "문이 5초 후에 닫힙니다."
     }
   },
   "RUN": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "飞船将在15秒内飞行",
-      "TW": "飛船將在15秒內飛行",
+      "CN": "飞行艇将在 15 秒后出发。",
+      "TW": "飛行艇將在 15 秒後出發。",
       "US": "FLYING BOAT WILL LEAVE IN 15 SECONDS",
-      "JP": "飛行機は15秒で飛ぶ。",
-      "KR": "비행선은 15초 안에 출발할 예정이다."
+      "JP": "飛行艇は15秒後に出発します。",
+      "KR": "비행정이 15초 후에 출발합니다."
     }
   },
   "COVER 25 SECONDS": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "覆盖25秒",
-      "TW": "覆蓋25秒",
+      "CN": "掩护 25 秒！",
+      "TW": "掩護 25 秒！",
       "US": "COVER 25 SECONDS",
-      "JP": "25秒のカバー",
-      "KR": "덮개 25초"
+      "JP": "25秒間援護しろ！",
+      "KR": "25초 동안 엄호하라!"
     }
   },
   "5 SECONDS LEFT": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "发电机打开门",
-      "TW": "發電機開啟門",
+      "CN": "启动发电机来开门！",
+      "TW": "啟動發電機來開門！",
       "US": "START THE GENERATOR TO OPEN THE DOOR",
-      "JP": "発電機がドアを開く",
-      "KR": "제너터가 문을 열기 시작합니다."
+      "JP": "発電機を起動して扉を開けろ！",
+      "KR": "발전기를 가동해 문을 열어라!"
     }
   },
   "ACTIVATE THE GENERATOR": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走到实验室",
-      "TW": "走到實驗室",
+      "CN": "快跑去实验室！",
+      "TW": "快跑去實驗室！",
       "US": "RUN TO THE LAB",
-      "JP": "ラボへ走る",
-      "KR": "실험실로 가기"
+      "JP": "研究室へ走れ！",
+      "KR": "실험실로 달려가라!"
     }
   },
   "COVER 20 SECONDS": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "覆盖20秒",
-      "TW": "覆蓋20秒",
+      "CN": "掩护 20 秒！",
+      "TW": "掩護 20 秒！",
       "US": "COVER 20 SECONDS",
-      "JP": "20秒のカバー",
-      "KR": "덮개 20초"
+      "JP": "20秒間援護しろ！",
+      "KR": "20초 동안 엄호하라!"
     }
   },
   "FLIGHING BOAT LEAVING IN 15 SECONDS": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "飞行船在15秒内飞行",
-      "TW": "飛行船在15秒內飛行",
+      "CN": "飞行艇将在 15 秒后出发。",
+      "TW": "飛行艇將在 15 秒後出發。",
       "US": "FLIGHING BOAT LEAVING IN 15 SECONDS",
-      "JP": "15秒で飛ぶ船",
-      "KR": "비행기 비행기 15초 만에 비행"
+      "JP": "飛行艇は15秒後に出発します。",
+      "KR": "비행정이 15초 후에 출발합니다."
     }
   },
   "RUN TO THE AIRPORT BUILDING": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走到机场建筑",
-      "TW": "走到機場建築",
+      "CN": "快跑去机场大楼！",
+      "TW": "快跑去機場大樓！",
       "US": "RUN TO THE AIRPORT BUILDING",
-      "JP": "空港建物へ向かう",
-      "KR": "공항 건물로 가기"
+      "JP": "空港の建物へ走れ！",
+      "KR": "공항 건물로 달려가라!"
     }
   },
   "COVER 45 SECONDS": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "覆盖 45 秒",
-      "TW": "覆蓋 45 秒",
+      "CN": "掩护 45 秒！",
+      "TW": "掩護 45 秒！",
       "US": "COVER 45 SECONDS",
-      "JP": "45秒のカバー",
-      "KR": "덮개 45초"
+      "JP": "45秒間援護しろ！",
+      "KR": "45초 동안 엄호하라!"
     }
   },
   "20 SECONDS LEFT": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "C4 爆炸",
-      "TW": "C4 爆炸",
+      "CN": "等待 C4 爆炸。",
+      "TW": "等待 C4 爆炸。",
       "US": "WAIT C4 EXPLOSION",
-      "JP": "C4 爆発",
-      "KR": "C4 폭발"
+      "JP": "C4が爆発するまで待て。",
+      "KR": "C4가 폭발할 때까지 기다려라."
     }
   },
   " WAIT FLYING BOAT AT THE TOP OF THE LIGHTHOUSE": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待飞船到灯台顶部",
-      "TW": "等待飛船到燈臺頂部",
+      "CN": "在灯塔顶上等待飞行艇。",
+      "TW": "在燈塔頂上等待飛行艇。",
       "US": "WAIT FLYING BOAT AT THE TOP OF THE LIGHTHOUSE",
-      "JP": "光屋の頂上に飛ぶ船を待つ。",
-      "KR": "빛집 꼭대기에 날아가는 배를 기다리십시오."
+      "JP": "灯台の頂上で飛行艇を待て。",
+      "KR": "등대 꼭대기에서 비행정을 기다려라."
     }
   },
   "WAIT THE FLYING BOAT 15 SECONDS": {
@@ -346,8 +346,8 @@
       "CN": "等待飞船15秒",
       "TW": "等待飛船15秒",
       "US": "WAIT THE FLYING BOAT 15 SECONDS",
-      "JP": "飛行機を待つ15秒",
-      "KR": "비행기를 기다리는 시간 15초"
+      "JP": "飛行艇を15秒間待て。",
+      "KR": "비행정을 15초 동안 기다려라."
     }
   },
   "FLYING BOAT LEAVING IN 10 SECONDS": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "飞行船在10秒内飞行",
-      "TW": "飛行船在10秒內飛行",
+      "CN": "飞行艇将在 10 秒后出发。",
+      "TW": "飛行艇將在 10 秒後出發。",
       "US": "FLYING BOAT LEAVING IN 10 SECONDS",
-      "JP": "10秒で飛ぶ船",
-      "KR": "10초 만에 비행기 탑승"
+      "JP": "飛行艇は10秒後に出発します。",
+      "KR": "비행정이 10초 후에 출발합니다."
     }
   },
   "RUN TO THE CONTROL ROOM AND ACTIVATE THE PANEL": {
@@ -385,8 +385,8 @@
       "CN": "控制面板启动",
       "TW": "控制面板啟動",
       "US": "CONTROL PANEL ACTIVATED",
-      "JP": "コントロールパネル アクティベート",
-      "KR": "컨트롤 패널 활동"
+      "JP": "コントロールパネルが起動しました。",
+      "KR": "제어판이 가동되었습니다."
     }
   },
   "TAKE THE LADDER": {
@@ -412,7 +412,7 @@
       "TW": "走到下一個控制面板",
       "US": "RUN TO THE NEXT CONTROL PANEL",
       "JP": "次のコントロールパネルへ",
-      "KR": "다음 컨트롤 패널으로 이동합니다."
+      "KR": "다음 제어판으로 달려가라!"
     }
   },
   "RUN TO THE LAST CONTROL PANEL": {
@@ -425,7 +425,7 @@
       "TW": "走到最後的控制面板",
       "US": "RUN TO THE LAST CONTROL PANEL",
       "JP": "最後のコントロールパネルへ",
-      "KR": "마지막 컨트롤 패널으로 이동"
+      "KR": "마지막 제어판으로 달려가라!"
     }
   },
   "LIFT LEAVING IN 15 SECONDS": {

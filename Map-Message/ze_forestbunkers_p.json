@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "逃跑10分钟",
-      "TW": "逃跑10分鐘",
+      "CN": "距离逃脱时限还有 10 分钟。",
+      "TW": "距離逃脫時限還有 10 分鐘。",
       "US": "10 MINUTES TO ESCAPE",
-      "JP": "逃げるのに10分",
-      "KR": "탈출하기 위한 10분"
+      "JP": "脱出まで残り10分。",
+      "KR": "탈출 시한까지 10분 남았습니다."
     }
   },
   " 5 MINUTES TO ESCAPE ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5分钟逃跑",
-      "TW": "5分鐘逃跑",
+      "CN": "距离逃脱时限还有 5 分钟。",
+      "TW": "距離逃脫時限還有 5 分鐘。",
       "US": "5 MINUTES TO ESCAPE",
-      "JP": "逃げる5分",
-      "KR": "탈출하기 5분"
+      "JP": "脱出まで残り5分。",
+      "KR": "탈출 시한까지 5분 남았습니다."
     }
   },
   " 3 MINUTES TO ESCAPE ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "逃避3分钟",
-      "TW": "逃避3分鐘",
+      "CN": "距离逃脱时限还有 3 分钟。",
+      "TW": "距離逃脫時限還有 3 分鐘。",
       "US": "3 MINUTES TO ESCAPE",
-      "JP": "逃げるのに3分",
-      "KR": "탈출을 위한 3분"
+      "JP": "脱出まで残り3分。",
+      "KR": "탈출 시한까지 3분 남았습니다."
     }
   },
   " 1 MINUTE TO ESCAPE ": {
@@ -47,8 +47,8 @@
       "CN": "还有1分钟逃生",
       "TW": "還有1分鐘逃生",
       "US": "1 MINUTE TO ESCAPE",
-      "JP": "逃げる1分",
-      "KR": "탈출하기 1분"
+      "JP": "脱出まで残り1分。",
+      "KR": "탈출 시한까지 1분 남았습니다."
     }
   },
   " THE CHOPPER MUST TAKE OFF IN THE NEXT 30 SECONDS TO AVOID ROUND LOSS ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "冠军必须在接下来的30秒内停下来,以便预测失败。",
-      "TW": "冠軍必須在接下來的30秒內停下來,以便預測失敗。",
+      "CN": "直升机必须在 30 秒内起飞，否则本回合失败！",
+      "TW": "直升機必須在 30 秒內起飛，否則本回合失敗！",
       "US": "THE CHOPPER MUST TAKE OFF IN THE NEXT 30 SECONDS TO AVOID ROUND LOSS",
-      "JP": "チャンピオンは、次の30秒で敗北を予測するために中止する必要があります。",
-      "KR": "챔피언은 다음 30초 안에 잃어버린 라운드를 전파해야 한다."
+      "JP": "ヘリが30秒以内に離陸しなければ、ラウンド敗北だ！",
+      "KR": "헬기가 30초 안에 이륙하지 않으면 라운드에서 패배합니다!"
     }
   },
   " 10 SECONDS TO ESCAPE ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "逃避的10秒",
-      "TW": "逃避的10秒",
+      "CN": "距离逃脱时限还有 10 秒。",
+      "TW": "距離逃脫時限還有 10 秒。",
       "US": "10 SECONDS TO ESCAPE",
-      "JP": "逃げるための10秒",
-      "KR": "탈출하기 위한 10초"
+      "JP": "脱出まで残り10秒。",
+      "KR": "탈출 시한까지 10초 남았습니다."
     }
   },
   " TOO LATE ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "所有 晚",
-      "TW": "所有 晚",
+      "CN": "太迟了！",
+      "TW": "太遲了！",
       "US": "TOO LATE",
-      "JP": "すべて遅い",
-      "KR": "늦은 모든"
+      "JP": "もう手遅れだ！",
+      "KR": "너무 늦었다!"
     }
   },
   " DOOR OPENING IN 25 SECONDS ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "15秒内开门",
-      "TW": "15秒內開門",
+      "CN": "地堡的门将在 15 秒后打开。",
+      "TW": "地堡的門將在 15 秒後開啟。",
       "US": "BUNKER DOORS OPENING IN 15 SECONDS",
       "JP": "バンカーのドアが15秒で開く",
-      "KR": "15초 만에 문을 열어보세요."
+      "KR": "벙커 문이 15초 후에 열립니다."
     }
   },
   " BUNKER PATH: BARRICADE AND RESIST 40 SECONDS ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇:BUNKER PATH:BARRICADE AND RESIST 40 SECONDS",
-      "TW": "上一篇:BUNKER PATH:BARRICADE AND RESIST 40 SECONDS",
+      "CN": "地堡路线：架设路障并坚守 40 秒！",
+      "TW": "地堡路線：架設路障並堅守 40 秒！",
       "US": "BUNKER PATH: BARRICADE AND RESIST 40 SECONDS",
-      "JP": "バンカー・パス:バリケードと抵抗40秒",
-      "KR": "버너 패트: 배리케드와 저항 40 초"
+      "JP": "バンカールート：バリケードを築いて40秒間持ちこたえろ！",
+      "KR": "벙커 경로: 바리케이드를 치고 40초 동안 버텨라!"
     }
   },
   " BUNKER PATH: 20 SECONDS LEFT ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "波克路:20秒",
-      "TW": "波克路:20秒",
+      "CN": "地堡路线：还剩 20 秒。",
+      "TW": "地堡路線：還剩 20 秒。",
       "US": "BUNKER PATH: 20 SECONDS LEFT",
-      "JP": "バンカーパス:20秒",
-      "KR": "벤커 경로 : 20초 왼쪽"
+      "JP": "バンカールート：残り20秒。",
+      "KR": "벙커 경로: 20초 남았습니다."
     }
   },
   " FREEZERAY PICKED UP ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "冰淇淋 点燃",
-      "TW": "冰淇淋 點燃",
+      "CN": "有人拾取了冰冻射线！",
+      "TW": "有人拾取了冰凍射線！",
       "US": "FREEZERAY PICKED UP",
-      "JP": "冷蔵庫 アップ",
-      "KR": "냉장고가 뽑혀있다"
+      "JP": "凍結ビームが拾われました！",
+      "KR": "누군가 냉동 광선 무기를 획득했습니다!"
     }
   },
   " BUNKER PATH: 5 SECONDS ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "步行时间: 5 秒",
-      "TW": "步行時間: 5 秒",
+      "CN": "地堡路线：5 秒。",
+      "TW": "地堡路線：5 秒。",
       "US": "BUNKER PATH: 5 SECONDS",
       "JP": "バンカーパス:5秒",
-      "KR": "벤커 패스 : 5 초"
+      "KR": "벙커 경로: 5초."
     }
   },
   " BUNKER PATH: FALL BACK! ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一篇:下载:下载回归!",
-      "TW": "下一篇:下載:下載迴歸!",
+      "CN": "地堡路线：后撤！",
+      "TW": "地堡路線：後撤！",
       "US": "BUNKER PATH: FALL BACK!",
-      "JP": "バンカー・パス:戻ってくる!",
-      "KR": "원래 제목: Fall Back!"
+      "JP": "バンカールート：後退しろ！",
+      "KR": "벙커 경로: 후퇴하라!"
     }
   },
   " FOREST PATH: RESIST 20 SECONDS": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "森林之路:抵抗20秒",
-      "TW": "森林之路:抵抗20秒",
+      "CN": "森林路线：坚守 20 秒！",
+      "TW": "森林路線：堅守 20 秒！",
       "US": "FOREST PATH: RESIST 20 SECONDS",
-      "JP": "森の道:抵抗20秒",
-      "KR": "숲의 길 : 저항 20 초"
+      "JP": "森林ルート：20秒間持ちこたえろ！",
+      "KR": "숲 경로: 20초 동안 버텨라!"
     }
   },
   " FOREST PATH: 5 SECONDS ": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇: 森林之路:退出!",
-      "TW": "上一篇: 森林之路:退出!",
+      "CN": "森林路线：撤退！",
+      "TW": "森林路線：撤退！",
       "US": "FOREST PATH: RETREAT!",
-      "JP": "森の道:退場!",
-      "KR": "원래 제목: Retreat!"
+      "JP": "森林ルート：撤退しろ！",
+      "KR": "숲 경로: 후퇴하라!"
     }
   }
 }
