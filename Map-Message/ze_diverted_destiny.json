@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "充电阶段1",
-      "TW": "充電階段1",
+      "CN": "正在加载第1关。",
+      "TW": "正在載入第1關。",
       "US": "Loading Stage 1",
-      "JP": "充電ステージ1",
-      "KR": "배송 단계 1"
+      "JP": "ステージ1を読み込み中。",
+      "KR": "1단계 불러오는 중"
     }
   },
   "Map by KadianS": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "管理室位于滑板顶部",
-      "TW": "管理室位於滑板頂部",
+      "CN": "管理室在出生点上方。",
+      "TW": "管理室在出生點上方。",
       "US": "Admin room is on top of spawn",
       "JP": "管理室はスパウンの上にあります。",
-      "KR": "관리자 방은 스파운드 위에 있습니다."
+      "KR": "관리자 방은 시작 지점 위에 있습니다."
     }
   },
   "Want to donate? Visit my Patreon!": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "想捐款吗?请参观我的老板!",
-      "TW": "想捐款嗎?請參觀我的老闆!",
+      "CN": "想捐助？欢迎访问我的 Patreon！",
+      "TW": "想捐助？歡迎造訪我的 Patreon！",
       "US": "Want to donate? Visit my Patreon!",
-      "JP": "寄付したいですか? 私のパトロンを訪問してください!",
-      "KR": "기부하고 싶으신가요?내 상사님을 방문하세요!"
+      "JP": "寄付したい方は私のPatreonへ！",
+      "KR": "후원하고 싶다면 제 Patreon을 방문해 주세요!"
     }
   },
   "Problems? Contact me": {
@@ -86,7 +86,7 @@
       "CN": "僵尸道具已生成。",
       "TW": "殭屍道具已生成。",
       "US": "Zombie Items have been spawned",
-      "JP": "ゾンビ アイテムがスパイダン",
+      "JP": "ゾンビ用アイテムが出現しました。",
       "KR": "좀비 아이템이 생성되었습니다."
     }
   },
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "被拉开了一条线",
-      "TW": "被拉開了一條線",
+      "CN": "有人拉动了拉杆。",
+      "TW": "有人拉動了拉桿。",
       "US": "A lever has been pulled",
-      "JP": "レイアウトが引き出された。",
-      "KR": "엘리베이터가 끌려 갔다."
+      "JP": "レバーが引かれた。",
+      "KR": "누군가 레버를 당겼습니다."
     }
   },
   "Zombie Flight has been picked up": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Cooldown: 45 秒 长度: 5 秒",
-      "TW": "Cooldown: 45 秒 長度: 5 秒",
+      "CN": "冷却：45秒；持续：5秒",
+      "TW": "冷卻：45秒；持續：5秒",
       "US": "Cooldown: 45 Seconds | Duration: 5 Seconds",
-      "JP": "Cooldown: 45 Seconds 長さ: 5 Seconds",
-      "KR": "Cooldown : 45 초 녹음 시간 : 5 초"
+      "JP": "クールダウン：45秒／効果時間：5秒",
+      "KR": "재사용 대기시간: 45초 / 지속 시간: 5초"
     }
   },
   "ZM Flight item has been used.": {
@@ -148,8 +148,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "ZM 航班项目已被使用。",
-      "TW": "ZM 航班專案已被使用。",
+      "CN": "僵尸飞行道具已使用。",
+      "TW": "殭屍飛行道具已使用。",
       "US": "ZM Flight item has been used.",
       "JP": "ZM フライト アイテムが使用されました。",
       "KR": "ZM 비행 항목이 사용되었습니다."
@@ -164,8 +164,8 @@
       "CN": "走进中间投票马拉松模式!",
       "TW": "走進中間投票馬拉松模式!",
       "US": "Step in the middle to vote for Marathon Mode!",
-      "JP": "マラソンモードに投票する中間のステップ!",
-      "KR": "마라톤 모드에 투표하기 위해 중간에 한 걸음!"
+      "JP": "中央に入ってマラソンモードに投票しよう！",
+      "KR": "중앙으로 들어가 마라톤 모드에 투표하세요!"
     }
   },
   "MARATHON stage has been set!": {
@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "马拉松赛事已经完成了!",
-      "TW": "馬拉松賽事已經完成了!",
+      "CN": "已设为马拉松关卡！",
+      "TW": "已設為馬拉松關卡！",
       "US": "MARATHON stage has been set!",
       "JP": "マラソンステージが決まりました!",
       "KR": "마라톤 단계가 정해졌다!"
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "把你的命运...",
-      "TW": "把你的命運...",
+      "CN": "正在加载你的命运……",
+      "TW": "正在載入你的命運……",
       "US": "Loading your fate...",
-      "JP": "運命を積み重ねる...",
-      "KR": "당신의 운명을 끌어내는 ..."
+      "JP": "あなたの運命を読み込み中……",
+      "KR": "당신의 운명을 불러오는 중……"
     }
   },
   "Zombie Gravity has been picked up": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Cooldown: 90 秒 时间: 5 秒",
-      "TW": "Cooldown: 90 秒 時間: 5 秒",
+      "CN": "冷却：90秒；持续：5秒",
+      "TW": "冷卻：90秒；持續：5秒",
       "US": "Cooldown: 90 Seconds | Duration: 5 Seconds",
-      "JP": "Cooldown: 90 Seconds 長さ: 5 Seconds",
-      "KR": "Cooldown : 90 초 녹음 시간 : 5 초"
+      "JP": "クールダウン：90秒／効果時間：5秒",
+      "KR": "재사용 대기시간: 90초 / 지속 시간: 5초"
     }
   }
 }

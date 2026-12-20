@@ -21,8 +21,8 @@
       "CN": "粒子效应 由 Airvulpes",
       "TW": "粒子效應 由 Airvulpes",
       "US": "Particle Effect by Airvulpes",
-      "JP": "粒子効果 エアウルペス",
-      "KR": "Airvulpes에 의한 부품 효과"
+      "JP": "パーティクルエフェクト：Airvulpes",
+      "KR": "파티클 효과: Airvulpes"
     }
   },
   "Thanks to Shizuru[idea] / uuz[model]": {
@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谢谢谢谢谢谢谢谢谢谢谢谢谢谢",
-      "TW": "謝謝謝謝謝謝謝謝謝謝謝謝謝謝",
+      "CN": "感谢 Shizuru（创意）和 uuz（模型）。",
+      "TW": "感謝 Shizuru（創意）和 uuz（模型）。",
       "US": "Thanks to Shizuru[idea] / uuz[model]",
-      "JP": "おかげさまで(アイデア) / uuz(モデル)",
+      "JP": "協力：Shizuru（アイデア）、uuz（モデル）",
       "KR": "덕분에 Shizuru[idea] / uuz[model]"
     }
   },
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "目前水平 - 1 -",
-      "TW": "目前水平 - 1 -",
+      "CN": "当前关卡 - 1 -",
+      "TW": "目前關卡 - 1 -",
       "US": "CURRENT LEVEL - 1 -",
       "JP": "レベル - 1 -",
-      "KR": "현재 수준 - 1 -"
+      "KR": "현재 레벨 - 1 -"
     }
   },
   "Zombie picked up Gravity": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸抓住重力",
-      "TW": "殭屍抓住重力",
+      "CN": "僵尸拾取了重力神器。",
+      "TW": "殭屍拾取了重力神器。",
       "US": "Zombie picked up Gravity",
-      "JP": "ゾンビが重力を取り上げた。",
-      "KR": "좀비가 중력을 끌어 올렸다."
+      "JP": "ゾンビが重力アイテムを拾った。",
+      "KR": "좀비가 중력 아이템을 획득했습니다."
     }
   },
   "Zombie picked up Nuke": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸抓住Nuke",
-      "TW": "殭屍抓住Nuke",
+      "CN": "僵尸拾取了核弹神器。",
+      "TW": "殭屍拾取了核彈神器。",
       "US": "Zombie picked up Nuke",
-      "JP": "ゾンビがヌーキーを捕まえた。",
-      "KR": "좀비가 노키를 잡았다."
+      "JP": "ゾンビが核爆弾アイテムを拾った。",
+      "KR": "좀비가 핵폭탄 아이템을 획득했습니다."
     }
   },
   "20 seconds": {

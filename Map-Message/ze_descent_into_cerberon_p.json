@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们的代理人所报告的这个位置,在那里,在这个寺院内的某个地方,应该是一个敌人的便利。",
-      "TW": "我們的代理人所報告的這個位置,在那裡,在這個寺院內的某個地方,應該是一個敵人的便利。",
+      "CN": "就是这里，我们的特工报告说神殿里应该藏有一处敌方设施。",
+      "TW": "就是這裡，我們的特工回報說神殿裡應該藏有一處敵方設施。",
       "US": "THIS THE LOCATION OUR AGENTS REPORTED. THERE SHOULD BE AN ENEMY FACILITY SOMEWHERE INSIDE THIS TEMPLE",
-      "JP": "この場所は私たちのエージェントに報告され、そこはこの神殿のどこかで敵の便利さになるべきです。",
-      "KR": "이 장소는 우리의 에이전트에 의해 보고되었습니다.이 곳은이 성전 내부의 어딘가에 적의 편안함이 될 것입니다."
+      "JP": "ここが工作員から報告のあった場所だ。この神殿のどこかに敵の施設があるはずだ。",
+      "KR": "우리 요원이 보고한 장소다. 이 신전 어딘가에 적의 시설이 있을 것이다."
     }
   },
   " WE MUST FIND AND DESTROY IT. WATCH OUT FOR ZOMBIES, THIS PLACE IS INFESTED WITH THEM": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们必须找到和摧毁它,看看僵尸,这个地方是由它包围的。",
-      "TW": "我們必須找到和摧毀它,看看殭屍,這個地方是由它包圍的。",
+      "CN": "我们得找到并摧毁它。小心，这里到处都是僵尸！",
+      "TW": "我們得找到並摧毀它。小心，這裡到處都是殭屍！",
       "US": "WE MUST FIND AND DESTROY IT. WATCH OUT FOR ZOMBIES, THIS PLACE IS INFESTED WITH THEM",
-      "JP": "ゾンビを見出して、この場所は彼らと共に埋め込まれています。",
-      "KR": "우리는 그것을 발견하고 파괴해야합니다. 좀비를 위해 밖으로 나가서,이 장소는 그것으로 덮여 있습니다."
+      "JP": "見つけて破壊するぞ。ゾンビに注意しろ。ここは奴らだらけだ。",
+      "KR": "시설을 찾아 파괴해야 한다. 이곳은 좀비 투성이니 조심해라!"
     }
   },
   "NOW LET'S MOVE ON": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打开前门......",
-      "TW": "開啟前門......",
+      "CN": "正在给正门解锁……",
+      "TW": "正在替正門解鎖……",
       "US": "UNLOCKING THE FRONT DOOR...",
-      "JP": "フロントドアを閉じる...",
-      "KR": "앞 문을 닫고 ..."
+      "JP": "正面の扉を解錠中……",
+      "KR": "정문 잠금을 해제하는 중……"
     }
   },
   " THIS IS THE ENTRANCE TO THE TEMPLE...": {
@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这就是进入寺庙的目的地......",
-      "TW": "這就是進入寺廟的目的地......",
+      "CN": "这里是神殿入口……",
+      "TW": "這裡是神殿入口……",
       "US": "THIS IS THE ENTRANCE TO THE TEMPLE...",
       "JP": "これが神殿への入り口です。",
       "KR": "이것이 성전에 들어가는 길입니다."
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "把它关掉,当我们发现如何打开它",
-      "TW": "把它關掉,當我們發現如何開啟它",
+      "CN": "我们来想办法开门，你们挡住它们！",
+      "TW": "我們來想辦法開門，你們擋住牠們！",
       "US": "HOLD THEM OFF WHILE WE FIGURE OUT HOW TO OPEN IT",
-      "JP": "オープンする方法を調べるときにそれを止めてください。",
-      "KR": "우리가 그것을 열 수있는 방법에 대해 설명 할 때 그것을 끄십시오."
+      "JP": "開け方を調べる間、奴らを食い止めてくれ！",
+      "KR": "문을 여는 방법을 찾는 동안 저놈들을 막아 줘!"
     }
   },
   "ALMOST THERE...": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "通常在那里......",
-      "TW": "通常在那裡......",
+      "CN": "就快好了……",
+      "TW": "就快好了……",
       "US": "ALMOST THERE...",
-      "JP": "いつもそこで...",
-      "KR": "보통 거기..."
+      "JP": "もう少しだ……",
+      "KR": "거의 다 됐어……"
     }
   },
   " DONE. ITS OPENING. RUN ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开启,开启,开启。",
-      "TW": "開啟,開啟,開啟。",
+      "CN": "好了，门正在开，快跑！",
+      "TW": "好了，門正在開，快跑！",
       "US": "DONE. ITS OPENING. RUN",
-      "JP": "オープン・オープン・ラウン",
-      "KR": "열려있다 - 링크"
+      "JP": "よし、開くぞ。走れ！",
+      "KR": "됐다. 문이 열리고 있어. 뛰어!"
     }
   },
   "HOLD THE LINE WHILE THE OTHERS INVESTIGATE THE AREA": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持线路,当其他人探索该地区时",
-      "TW": "保持線路,當其他人探索該地區時",
+      "CN": "其他人调查这里时，守住防线！",
+      "TW": "其他人調查這裡時，守住防線！",
       "US": "HOLD THE LINE WHILE THE OTHERS INVESTIGATE THE AREA",
-      "JP": "他の人が地域を調査するまで、ラインを保持する。",
-      "KR": "다른 사람들이 지역을 연구 할 때까지 라인을 유지하십시오."
+      "JP": "他の仲間が周辺を調べる間、防衛線を維持しろ！",
+      "KR": "다른 사람들이 주변을 조사하는 동안 방어선을 지켜!"
     }
   },
   "UNLOCKING SIDE DOOR...": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "关上门......",
-      "TW": "關上門......",
+      "CN": "正在给侧门解锁……",
+      "TW": "正在替側門解鎖……",
       "US": "UNLOCKING SIDE DOOR...",
-      "JP": "ドアの向こう側に...",
-      "KR": "문 옆에 닫힌 ..."
+      "JP": "脇の扉を解錠中……",
+      "KR": "옆문 잠금을 해제하는 중……"
     }
   },
   "THAT BUTTON ON THE FLOOR SHOULD OPEN THE DOOR": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "楼上的按钮可以打开门",
-      "TW": "樓上的按鈕可以開啟門",
+      "CN": "地板上的那个按钮应该能开门。",
+      "TW": "地板上的那個按鈕應該能開門。",
       "US": "THAT BUTTON ON THE FLOOR SHOULD OPEN THE DOOR",
-      "JP": "屋根のボタンがドアを開ける",
-      "KR": "지붕에 있는 그 버튼이 문을 열어야 한다."
+      "JP": "床のあのボタンで扉が開くはずだ。",
+      "KR": "바닥에 있는 저 버튼으로 문을 열 수 있을 거야."
     }
   },
   " WELL DONE. THAT SHOULD OPEN THE DOOR": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "是的,可以打开门。",
-      "TW": "是的,可以開啟門。",
+      "CN": "干得好，这下门应该能开了。",
+      "TW": "做得好，這下門應該能開了。",
       "US": "WELL DONE. THAT SHOULD OPEN THE DOOR",
-      "JP": "ドアを開けるべきこと",
-      "KR": "문을 열어야 하는 것, 문을 열어야 하는 것"
+      "JP": "よくやった。これで扉が開くはずだ。",
+      "KR": "잘했어. 이제 문이 열릴 거야."
     }
   },
   " WATCH OUT THE BUTTON OPENED ALL THE DOORS IN THE AREA": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "按钮外观,全域门都开放",
-      "TW": "按鈕外觀,全域門都開放",
+      "CN": "小心！那个按钮把这片区域的门全打开了。",
+      "TW": "小心！那個按鈕把這片區域的門全打開了。",
       "US": "WATCH OUT THE BUTTON OPENED ALL THE DOORS IN THE AREA",
-      "JP": "ボタンから見て、地元のすべてのドアが開いた。",
-      "KR": "버튼을 밖으로 보니 모든 문이 열렸다."
+      "JP": "気をつけろ！ ボタンで周辺の扉が全部開いた。",
+      "KR": "조심해! 그 버튼 때문에 이 구역의 문이 전부 열렸어."
     }
   },
   "5 SECONDS LEFT. PREPARE TO RUN": {
@@ -204,7 +204,7 @@
       "TW": "還剩5秒，準備撤！",
       "US": "5 SECONDS LEFT. PREPARE TO RUN",
       "JP": "5秒、走る準備。",
-      "KR": "5초가 되면 훈련을 준비한다."
+      "KR": "5초 남았다. 뛸 준비 해!"
     }
   },
   " THE DOOR IS OPENING. RUN": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门是开放的,跑步",
-      "TW": "門是開放的,跑步",
+      "CN": "门正在开，快跑！",
+      "TW": "門正在開，快跑！",
       "US": "THE DOOR IS OPENING. RUN",
-      "JP": "ドアが開いています ラウン",
-      "KR": "문이 열려있다 - 런"
+      "JP": "扉が開くぞ、走れ！",
+      "KR": "문이 열리고 있어. 뛰어!"
     }
   }
 }

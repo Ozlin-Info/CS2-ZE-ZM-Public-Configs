@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "留在这里,直到门在某个地方打开。",
-      "TW": "留在這裡,直到門在某個地方開啟。",
+      "CN": "守在这里，直到某处的门打开。",
+      "TW": "守在這裡，直到某處的門打開。",
       "US": "hold here until a door is open somewhere",
-      "JP": "どこかでドアが開くまでここに留まる。",
-      "KR": "어딘가에 문이 열릴 때까지 여기에 머무르십시오."
+      "JP": "どこかの扉が開くまで、ここを守れ。",
+      "KR": "어딘가의 문이 열릴 때까지 여기서 버텨!"
     }
   },
   "The Door is open in 25seconds": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在25秒内打开",
-      "TW": "門在25秒內開啟",
+      "CN": "门将在25秒后打开。",
+      "TW": "門將在25秒後開啟。",
       "US": "The Door is open in 25seconds",
       "JP": "ドアは25秒で開きます。",
-      "KR": "문은 25초 안에 열립니다."
+      "KR": "25초 후에 문이 열립니다."
     }
   },
   "Teleporter is open in 10seconds": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电视台在10秒内开放",
-      "TW": "電視臺在10秒內開放",
+      "CN": "传送门将在10秒后开启。",
+      "TW": "傳送門將在10秒後開啟。",
       "US": "Teleporter is open in 10seconds",
-      "JP": "テレビは10秒で開きます。",
-      "KR": "텔레비전은 10초 만에 열립니다."
+      "JP": "10秒後にテレポーターが開く。",
+      "KR": "10초 후에 순간이동기가 열립니다."
     }
   },
   "Hold here untile the rock explodes": {

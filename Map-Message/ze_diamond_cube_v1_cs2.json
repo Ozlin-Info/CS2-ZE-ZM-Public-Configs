@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "图片来源:Kuroki",
-      "TW": "圖片來源:Kuroki",
+      "CN": "地图移植：Kuroki",
+      "TW": "地圖移植：Kuroki",
       "US": "Map ported by Kuroki",
-      "JP": "マップ: クルーキー",
-      "KR": "Kuroki에 의해 지정된 지도"
+      "JP": "移植：Kuroki",
+      "KR": "맵 이식: Kuroki"
     }
   },
   " Special Thank Miceadf , Reflelia , Kizan ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "墙上拿起(冷时间: 35 )",
-      "TW": "牆上拿起(冷時間: 35 )",
+      "CN": "已拾取墙壁道具（冷却：35）",
+      "TW": "已拾取牆壁道具（冷卻：35）",
       "US": "wall picked up (Cool Time : 35 )",
-      "JP": "壁を引き上げた(冷たい時間 : 35 )",
-      "KR": "벽을 끌어 올린 (Cool Time : 35 )"
+      "JP": "壁アイテムを取得（クールダウン：35）",
+      "KR": "벽 아이템 획득 (재사용 대기시간: 35)"
     }
   },
   " door opening in 30 seconds ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门户在20秒内开放",
-      "TW": "門戶在20秒內開放",
+      "CN": "传送门将在20秒后开启。",
+      "TW": "傳送門將在20秒後開啟。",
       "US": "portal opening in 20 seconds",
-      "JP": "20秒でオープンポータル",
-      "KR": "20초 만에 포털 열기"
+      "JP": "20秒後にポータルが開く。",
+      "KR": "20초 후 포털이 열립니다."
     }
   },
   " door opening in 25 seconds ": {
