@@ -21,8 +21,8 @@
       "CN": "这是我的第一张地图,希望你喜欢。",
       "TW": "這是我的第一張地圖,希望你喜歡。",
       "US": "This is my first map,hope you like it.",
-      "JP": "これが私の最初の地図で、お気に入りです。",
-      "KR": "이것이 제 첫 번째 카드입니다, 당신이 그것을 좋아할 수 있기를 바랍니다."
+      "JP": "初めて作ったマップです。楽しんでもらえたら嬉しいです。",
+      "KR": "제가 처음 만든 맵입니다. 재미있게 즐겨 주세요."
     }
   },
   "CS2 Port by gan and lingdu": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "如果你发现背景音乐非常噪音",
-      "TW": "如果你發現背景音樂非常噪音",
+      "CN": "如果觉得背景音乐太吵",
+      "TW": "如果覺得背景音樂太吵",
       "US": "If you find the background music very noisy",
-      "JP": "もし、背景音楽が非常に騒がしいとしたら",
-      "KR": "배경 음악이 매우 소음이 있다면"
+      "JP": "BGMがうるさいと感じたら、",
+      "KR": "배경 음악이 너무 시끄럽다면"
     }
   },
   "Please enter snd_musicvolume 0~1 on the console to adjust": {

@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家拿起Flamethrower",
-      "TW": "玩家拿起Flamethrower",
+      "CN": "一名玩家捡起了喷火器。",
+      "TW": "一名玩家撿起了噴火器。",
       "US": "Player has picked up Flamethrower",
-      "JP": "プレイヤーがFlamethrowerを買った。",
+      "JP": "プレイヤーが火炎放射器を拾いました。",
       "KR": "플레이어가 Flamethrower를 획득했습니다."
     }
   },
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收集了PushGun",
-      "TW": "玩家收集了PushGun",
+      "CN": "一名玩家捡起了击退枪。",
+      "TW": "一名玩家撿起了擊退槍。",
       "US": "Player has picked up PushGun",
       "JP": "プレイヤーがPushGunを獲得",
       "KR": "플레이어는 PushGun을 획득했습니다."
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收集了爆炸矿",
-      "TW": "玩家收集了爆炸礦",
+      "CN": "一名玩家捡起了爆炸地雷。",
+      "TW": "一名玩家撿起了爆炸地雷。",
       "US": "Player has picked up Explosive Mines",
-      "JP": "プレーヤーが爆発鉱山を採掘",
-      "KR": "플레이어가 폭발 광산을 획득했다."
+      "JP": "プレイヤーが爆発地雷を拾いました。",
+      "KR": "플레이어가 폭발 지뢰를 주웠습니다."
     }
   },
   " Player has picked up HandCannon ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收拾了HandCannon",
-      "TW": "玩家收拾了HandCannon",
+      "CN": "一名玩家捡起了手炮。",
+      "TW": "一名玩家撿起了手砲。",
       "US": "Player has picked up HandCannon",
-      "JP": "プレイヤーがハンドキャノンを取り上げた。",
-      "KR": "플레이어는 HandCannon을 꺼냈습니다."
+      "JP": "プレイヤーがハンドキャノンを拾いました。",
+      "KR": "플레이어가 핸드 캐논을 주웠습니다."
     }
   },
   " Player has picked up Ammo Box ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收拾了 Ammo Box",
-      "TW": "玩家收拾了 Ammo Box",
+      "CN": "一名玩家捡起了弹药箱。",
+      "TW": "一名玩家撿起了彈藥箱。",
       "US": "Player has picked up Ammo Box",
-      "JP": "プレイヤーがアムボックスを取り上げた。",
-      "KR": "플레이어는 Ammo Box을 꺼냈습니다."
+      "JP": "プレイヤーが弾薬箱を拾いました。",
+      "KR": "플레이어가 탄약 상자를 주웠습니다."
     }
   },
   " Player has picked up Grenade Maker ": {
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收集了Grenade Maker",
-      "TW": "玩家收集了Grenade Maker",
+      "CN": "一名玩家捡起了手雷生成器。",
+      "TW": "一名玩家撿起了手榴彈產生器。",
       "US": "Player has picked up Grenade Maker",
       "JP": "プレイヤーがグレナードメーカーを獲得",
       "KR": "플레이어가 그레나드 메이커를 획득했습니다."
@@ -151,8 +151,8 @@
       "CN": "门正在打开",
       "TW": "門正在開啟",
       "US": "Door is Opening",
-      "JP": "ドアが開く",
-      "KR": "문이 열려있다"
+      "JP": "扉が開いています。",
+      "KR": "문이 열리는 중입니다."
     }
   },
   " Player has picked up Heal ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收拾了治愈",
-      "TW": "玩家收拾了治癒",
+      "CN": "一名玩家捡起了治疗道具。",
+      "TW": "一名玩家撿起了治療道具。",
       "US": "Player has picked up Heal",
-      "JP": "プレイヤーは癒しを",
-      "KR": "플레이어는 치유를 받았다."
+      "JP": "プレイヤーが回復アイテムを拾いました。",
+      "KR": "플레이어가 회복 아이템을 주웠습니다."
     }
   },
   " Gate opening ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门开放",
-      "TW": "門開放",
+      "CN": "大门正在打开。",
+      "TW": "大門正在開啟。",
       "US": "Gate opening",
-      "JP": "ドアオープン",
-      "KR": "문 열기"
+      "JP": "門が開いています。",
+      "KR": "출입문이 열리는 중입니다."
     }
   },
   " Door Opening in 25 seconds! ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持一点点更多!",
-      "TW": "保持一點點更多!",
+      "CN": "再守一会儿！",
+      "TW": "再守一會兒！",
       "US": "Hold for a bit more!",
-      "JP": "もう少し続けて!",
-      "KR": "조금 더 붙잡아 주세요!"
+      "JP": "もう少し持ちこたえろ！",
+      "KR": "조금만 더 버텨!"
     }
   },
   " Teleporter Activates in 20 Seconds ": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电视台在20秒内启动",
-      "TW": "電視臺在20秒內啟動",
+      "CN": "传送器将在20秒后启动。",
+      "TW": "傳送器將在20秒後啟動。",
       "US": "Teleporter Activates in 20 Seconds",
-      "JP": "テレビは20秒で起動します。",
-      "KR": "텔레포터는 20초 만에 활성화됩니다."
+      "JP": "テレポーターは20秒後に作動します。",
+      "KR": "순간이동 장치는 20초 후에 작동합니다."
     }
   },
   " Player has picked up Lego Maker ": {
@@ -255,7 +255,7 @@
       "CN": "玩家收集了LEGO Maker",
       "TW": "玩家收集了LEGO Maker",
       "US": "Player has picked up Lego Maker",
-      "JP": "プレイヤーがLEGO Makerを買収",
+      "JP": "プレイヤーがレゴメーカーを拾いました。",
       "KR": "플레이어가 레고 메이커를 획득했습니다."
     }
   },
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "诺伊斯",
-      "TW": "諾伊斯",
+      "CN": "糟了！",
+      "TW": "糟了！",
       "US": "OH NOOES",
-      "JP": "ノイズ",
-      "KR": "오 노아스"
+      "JP": "まずい！",
+      "KR": "이런!"
     }
   },
   " KILL RICK ASTLEY BEFORE HE RICKROLLS US! ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "杀了里克·阿斯特利,在他打败我们之前!",
-      "TW": "殺了裡克·阿斯特利,在他打敗我們之前!",
+      "CN": "在里克·阿斯特利用《Never Gonna Give You Up》整蛊我们之前打倒他！",
+      "TW": "在里克·阿斯特利用《Never Gonna Give You Up》整蠱我們之前打倒他！",
       "US": "KILL RICK ASTLEY BEFORE HE RICKROLLS US!",
-      "JP": "リック・アストリーを殺す前に、彼は私たちを追いかける!",
-      "KR": "그가 우리를 망치기 전에 Rick Astley를 죽이십시오!"
+      "JP": "リックロールされる前にリック・アストリーを倒せ！",
+      "KR": "릭롤당하기 전에 릭 애스틀리를 쓰러뜨려!"
     }
   }
 }

@@ -34,7 +34,7 @@
       "CN": "玩家收集了LEGO Maker",
       "TW": "玩家收集了LEGO Maker",
       "US": "Player has picked up Lego Maker",
-      "JP": "プレイヤーがLEGO Makerを買収",
+      "JP": "プレイヤーがレゴメーカーを拾いました。",
       "KR": "플레이어가 레고 메이커를 획득했습니다."
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "有10个用途",
-      "TW": "有10個用途",
+      "CN": "可以使用10次。",
+      "TW": "可以使用10次。",
       "US": "It has 10 uses",
-      "JP": "10 用途があります。",
-      "KR": "10 이용이 있습니다."
+      "JP": "10回使用できます。",
+      "KR": "10회 사용할 수 있습니다."
     }
   },
   " Player has picked up Pushgun ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收拾了Pushgun",
-      "TW": "玩家收拾了Pushgun",
+      "CN": "一名玩家捡起了击退枪。",
+      "TW": "一名玩家撿起了擊退槍。",
       "US": "Player has picked up Pushgun",
       "JP": "プレイヤーがPushgunを獲得",
-      "KR": "플레이어가 Pushgun을 꺼냈습니다."
+      "KR": "플레이어가 밀치기 총을 주웠습니다."
     }
   },
   " It has unlimited uses ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "有无限使用",
-      "TW": "有無限使用",
+      "CN": "可无限次使用。",
+      "TW": "可無限次使用。",
       "US": "It has unlimited uses",
-      "JP": "無制限の利用",
-      "KR": "무제한 사용이 있습니다."
+      "JP": "何度でも使えます。",
+      "KR": "횟수 제한 없이 사용할 수 있습니다."
     }
   }
 }
