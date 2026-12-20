@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打开门,走出实验室。",
-      "TW": "開啟門,走出實驗室。",
+      "CN": "破坏门，离开实验室。",
+      "TW": "破壞門，離開實驗室。",
       "US": "Break the doors to exit the laboratory.",
-      "JP": "実験室から出るためにドアを開けます。",
-      "KR": "실험실을 밖으로 나가기 위해 문을 끊어야 한다."
+      "JP": "ドアを壊して実験室から脱出せよ。",
+      "KR": "문을 부수고 실험실을 탈출하세요."
     }
   },
   "PoleRider machine leaving in 9 seconds...": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "PoleRider机器在9秒内离开",
-      "TW": "PoleRider機器在9秒內離開",
+      "CN": "PoleRider 设备将在9秒后出发。",
+      "TW": "PoleRider 裝置將在9秒後出發。",
       "US": "PoleRider machine leaving in 9 seconds...",
-      "JP": "PoleRider 機械は 9 秒で出る",
-      "KR": "PoleRider 기계는 9초 만에 출발합니다."
+      "JP": "PoleRider は9秒後に出発します。",
+      "KR": "PoleRider 장치가 9초 후 출발합니다."
     }
   },
   "Cable Car leaving in 7 seconds...": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电缆车在7秒内离开",
-      "TW": "電纜車在7秒內離開",
+      "CN": "缆车将在7秒后出发。",
+      "TW": "纜車將在7秒後出發。",
       "US": "Cable Car leaving in 7 seconds...",
-      "JP": "ケーブルカーが7秒で出る。",
-      "KR": "케이블 자동차 7초 만에 출발합니다."
+      "JP": "ケーブルカーは7秒後に出発します。",
+      "KR": "케이블카가 7초 후 출발합니다."
     }
   },
   "Boat leaving in 6 seconds!": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在6秒内出发!",
-      "TW": "船在6秒內出發!",
+      "CN": "船将在6秒后出发！",
+      "TW": "船將在6秒後出發！",
       "US": "Boat leaving in 6 seconds!",
       "JP": "船は6秒で出発!",
-      "KR": "6초 안에 배를 떠나보세요!"
+      "KR": "배가 6초 후 출발합니다!"
     }
   },
   "Truck leaving in 15 seconds!": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "卡车在15秒内出发!",
-      "TW": "卡車在15秒內出發!",
+      "CN": "卡车将在15秒后出发！",
+      "TW": "卡車將在15秒後出發！",
       "US": "Truck leaving in 15 seconds!",
       "JP": "トラックは15秒で出る!",
-      "KR": "15초 안에 트럭을 떠나보세요!"
+      "KR": "트럭이 15초 후 출발합니다!"
     }
   },
   "Station doors will open in 25 seconds.": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "车站门将在25秒内打开。",
-      "TW": "車站門將在25秒內開啟。",
+      "CN": "车站大门将在25秒后打开。",
+      "TW": "車站大門將在25秒後開啟。",
       "US": "Station doors will open in 25 seconds.",
       "JP": "駅のドアは25秒で開きます。",
-      "KR": "역 문은 25초 안에 열립니다."
+      "KR": "역 출입문이 25초 후 열립니다."
     }
   },
   "Zombie outbreak has been detected.": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸爆发已被发现。",
-      "TW": "殭屍爆發已被發現。",
+      "CN": "检测到僵尸疫情暴发。",
+      "TW": "偵測到殭屍疫情爆發。",
       "US": "Zombie outbreak has been detected.",
-      "JP": "ゾンビ発作が発見された。",
-      "KR": "좀비 폭발이 발견되었습니다."
+      "JP": "ゾンビの大量発生を検知しました。",
+      "KR": "좀비 사태가 감지되었습니다."
     }
   },
   "Emergency protection barriers activated.": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "紧急防护障碍已启动。",
-      "TW": "緊急防護障礙已啟動。",
+      "CN": "紧急防护屏障已启动。",
+      "TW": "緊急防護屏障已啟動。",
       "US": "Emergency protection barriers activated.",
-      "JP": "緊急保護障壁が活性化。",
-      "KR": "응급 보호 장벽이 활성화되었습니다."
+      "JP": "緊急防護バリアが作動しました。",
+      "KR": "비상 방어 장벽이 작동했습니다."
     }
   },
   "MASS TP IN 20 SECONDS": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内大小",
-      "TW": "20秒內大小",
+      "CN": "20秒后进行集体传送。",
+      "TW": "20秒後進行集體傳送。",
       "US": "MASS TP IN 20 SECONDS",
-      "JP": "20秒でマッサージ",
-      "KR": "20초 만에 마스 TP"
+      "JP": "20秒後に一斉テレポート。",
+      "KR": "20초 후 일제히 순간이동합니다."
     }
   },
   "Station doors have opened!": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门将在25秒内打开。",
-      "TW": "門將在25秒內開啟。",
+      "CN": "大门将在25秒后打开。",
+      "TW": "大門將在25秒後開啟。",
       "US": "The gates will open in 25 seconds.",
       "JP": "門は25秒で開きます。",
-      "KR": "문은 25초 안에 열립니다."
+      "KR": "문이 25초 후 열립니다."
     }
   },
   "Hold out the zombies at the ticket gates!": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "把僵尸放在门口!",
-      "TW": "把殭屍放在門口!",
+      "CN": "在检票闸口挡住僵尸！",
+      "TW": "在驗票閘口擋住殭屍！",
       "US": "Hold out the zombies at the ticket gates!",
-      "JP": "チケットゲートでゾンビを追いかける!",
-      "KR": "티켓 문에서 좀비를 꺼내라!"
+      "JP": "改札口でゾンビを食い止めろ！",
+      "KR": "개찰구에서 좀비를 막으세요!"
     }
   },
   "The teleporters at the spawn area are now working!": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "沙龙区的电报员现在正在工作!",
-      "TW": "沙龍區的電報員現在正在工作!",
+      "CN": "出生点区域的传送器已启动！",
+      "TW": "出生點區域的傳送器已啟動！",
       "US": "The teleporters at the spawn area are now working!",
-      "JP": "スパウン地区のテレポーターは今、働いています!",
-      "KR": "스파우나 지역의 텔레포터가 지금 작동하고 있습니다!"
+      "JP": "スポーン地点のテレポーターが起動しました！",
+      "KR": "스폰 구역의 순간이동 장치가 작동합니다!"
     }
   },
   "Activate the emergency button!!!": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "紧急按钮已启动!紧急门关闭...",
-      "TW": "緊急按鈕已啟動!緊急門關閉...",
+      "CN": "紧急按钮已启动！紧急门正在关闭……",
+      "TW": "緊急按鈕已啟動！緊急門正在關閉……",
       "US": "Emergency button has been activated! Emergency doors closing...",
       "JP": "緊急ボタンが起動しました! 緊急ドアが閉まっています。",
-      "KR": "응급 버튼이 활성화되었습니다! 응급 문 닫기..."
+      "KR": "비상 버튼이 작동했습니다! 비상문이 닫히고 있습니다..."
     }
   },
   "Train arriving in approximately 35 seconds...": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火车在35秒内到达",
-      "TW": "火車在35秒內到達",
+      "CN": "列车将在约35秒后到达。",
+      "TW": "列車將在約35秒後抵達。",
       "US": "Train arriving in approximately 35 seconds...",
-      "JP": "列車が35秒で到着する。",
-      "KR": "기차는 약 35초 안에 도착합니다."
+      "JP": "列車は約35秒後に到着します。",
+      "KR": "열차가 약 35초 후 도착합니다."
     }
   },
   "Train arriving in approximately 20 seconds...": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火车在20秒内到达",
-      "TW": "火車在20秒內到達",
+      "CN": "列车将在约20秒后到达。",
+      "TW": "列車將在約20秒後抵達。",
       "US": "Train arriving in approximately 20 seconds...",
       "JP": "電車は約20秒で到着。",
-      "KR": "기차는 약 20초 안에 도착합니다."
+      "KR": "열차가 약 20초 후 도착합니다."
     }
   },
   "Pole-Rider machine leaving in 9 seconds...": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Pole-Rider 机器在 9 秒内离开",
-      "TW": "Pole-Rider 機器在 9 秒內離開",
+      "CN": "Pole-Rider 设备将在9秒后出发。",
+      "TW": "Pole-Rider 裝置將在9秒後出發。",
       "US": "Pole-Rider machine leaving in 9 seconds...",
-      "JP": "ポールライダー機は9秒で出る。",
-      "KR": "폴리 리더 기계는 9초 만에 출발합니다."
+      "JP": "Pole-Rider は9秒後に出発します。",
+      "KR": "Pole-Rider 장치가 9초 후 출발합니다."
     }
   }
 }
