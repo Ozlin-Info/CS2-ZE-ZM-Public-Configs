@@ -9,7 +9,7 @@
       "TW": "FFXII 帕拉米納裡夫特",
       "US": "ZE FFXII PARAMINA RIFT",
       "JP": "FFXII パラミナ リフト",
-      "KR": "파라미나 리프트 파라미나 리프트"
+      "KR": "ZE FFXII 파라미나 대협곡"
     }
   },
   " [STAGE 1] PARAMINA RIFT ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "步骤1 通过 Paramina Rift 找到路径,并找到",
-      "TW": "步驟1 透過 Paramina Rift 找到路徑,並找到",
+      "CN": "第 1 关：找到穿过帕拉米纳大峡谷的路，并找到……",
+      "TW": "第 1 關：找到穿過帕拉米納大峽谷的路，並找到……",
       "US": "Stage 1  Find a way through Paramina Rift and locate the",
-      "JP": "ステージ1 パラミナリフトを通して道を見つけて、その場所を見つける",
-      "KR": "단계 1 Paramina Rift를 통해 길을 찾고"
+      "JP": "ステージ1：パラミナ大峡谷を抜ける道を探し、さらに……",
+      "KR": "1단계: 파라미나 대협곡을 지나갈 길을 찾고, 그다음에는…"
     }
   },
   " [DIFFICULTY] NORMAL ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "不同(正常)",
-      "TW": "不同(正常)",
+      "CN": "【难度】普通",
+      "TW": "【難度】普通",
       "US": "[DIFFICULTY] NORMAL",
-      "JP": "異常(異常)",
-      "KR": "[정상적인 분류] 정상적인"
+      "JP": "【難易度】ノーマル",
+      "KR": "【난이도】보통"
     }
   },
   " MAP BY SLAYERDRAGON & NOCTALI ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图 由 Asami 向 CSGO 提交",
-      "TW": "地圖 由 Asami 向 CSGO 提交",
+      "CN": "地图由 Asami 移植至 CS:GO。",
+      "TW": "地圖由 Asami 移植至 CS:GO。",
       "US": "MAP Ported To CSGO By Asami",
-      "JP": "マップがASAMIによってCSGOに送られました。",
-      "KR": "ASAMI에 의해 CSGO에 가져온 지도"
+      "JP": "AsamiがマップをCS:GOに移植。",
+      "KR": "Asami가 맵을 CS:GO로 이식했습니다."
     }
   },
   " MAP Ported To CS2 By Futues Rewrtten & Tenshi. ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "MAP 引入 CS2 由 Futues Rewrtten & Tenshi。",
-      "TW": "MAP 引入 CS2 由 Futues Rewrtten & Tenshi。",
+      "CN": "地图由 Futues Rewrtten 与 Tenshi 移植至 CS2。",
+      "TW": "地圖由 Futues Rewrtten 與 Tenshi 移植至 CS2。",
       "US": "MAP Ported To CS2 By Futues Rewrtten & Tenshi.",
-      "JP": "MAP は Futues Rewrtten & Tenshi によって CS2 に導入されました。",
-      "KR": "MAP는 Futues Rewrtten & Tenshi에 의해 CS2에 전달되었습니다."
+      "JP": "Futues RewrttenとTenshiがマップをCS2に移植。",
+      "KR": "Futues Rewrtten과 Tenshi가 맵을 CS2로 이식했습니다."
     }
   },
   "1/5 TOWERS DESTROYED!": {
@@ -99,8 +99,8 @@
       "CN": "已摧毁 1/5 座塔！",
       "TW": "已摧毀 1/5 座塔！",
       "US": "1/5 TOWERS DESTROYED!",
-      "JP": "タワーの5分の1が破壊された。",
-      "KR": "1 / 5 탑이 파괴되었습니다!"
+      "JP": "塔を1基破壊した！（1/5）",
+      "KR": "탑 1개 파괴 완료! (1/5)"
     }
   },
   "35 GIL OBTAINED BY DEACTIVATING A TOWER": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "35吉尔通过关闭塔获得",
-      "TW": "35吉爾透過關閉塔獲得",
+      "CN": "关闭一座塔，获得 35 吉尔。",
+      "TW": "關閉一座塔，獲得 35 吉爾。",
       "US": "35 GIL OBTAINED BY DEACTIVATING A TOWER",
-      "JP": "35ギル タワーを無効にすることによって得られる",
-      "KR": "35 GIL 탑을 비활성화함으로써 얻은"
+      "JP": "塔を停止させ、35ギルを獲得。",
+      "KR": "탑 하나를 비활성화해 35길을 획득했습니다."
     }
   },
   " GATE OPENS IN 15 SECONDS ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "步骤1 - 通过Paramina Rift找到路径,并找到",
-      "TW": "步驟1 - 透過Paramina Rift找到路徑,並找到",
+      "CN": "第 1 关：找到穿过帕拉米纳大峡谷的路，并找到……",
+      "TW": "第 1 關：找到穿過帕拉米納大峽谷的路，並找到……",
       "US": "Stage 1 - Find a way through Paramina Rift and locate the",
-      "JP": "ステージ1 - パラミナリフトを通して道を見つけ、その場所を見つける",
-      "KR": "단계 1 - Paramina Rift를 통해 길을 찾고 위치를 찾으십시오."
+      "JP": "ステージ1：パラミナ大峡谷を抜ける道を探し、さらに……",
+      "KR": "1단계: 파라미나 대협곡을 지나갈 길을 찾고, 그다음에는…"
     }
   },
   " Player has learned AERO (WIND MAGICK)": {
@@ -164,7 +164,7 @@
       "CN": "玩家学到了AERO(Wind Magic)",
       "TW": "玩家學到了AERO(Wind Magic)",
       "US": "Player has learned AERO (WIND MAGICK)",
-      "JP": "AERO(ウィンド・マジック)",
+      "JP": "プレイヤーがエアロ（風魔法）を習得。",
       "KR": "플레이어는 AERO (Wind Magic)를 배웠습니다."
     }
   },
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在30秒内开放",
-      "TW": "門在30秒內開放",
+      "CN": "大门将在 30 秒后打开！",
+      "TW": "大門將在 30 秒後開啟！",
       "US": "GATES OPEN IN 30 SECONDS",
-      "JP": "30秒でドアを開く",
-      "KR": "30초 만에 문을 열어보세요."
+      "JP": "30秒後にゲートが開く！",
+      "KR": "30초 후 문이 열립니다!"
     }
   },
   " GATES OPEN IN 5 SECONDS ": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内开门",
-      "TW": "5秒內開門",
+      "CN": "大门将在 5 秒后打开！",
+      "TW": "大門將在 5 秒後開啟！",
       "US": "GATES OPEN IN 5 SECONDS",
-      "JP": "5秒でドアがオープン",
-      "KR": "5초 안에 문을 열어보세요."
+      "JP": "5秒後にゲートが開く！",
+      "KR": "5초 후 문이 열립니다!"
     }
   },
   " Player has learned POISON (POISON MAGICK)": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家学到时间(时间魔法)",
-      "TW": "玩家學到時間(時間魔法)",
+      "CN": "一名玩家学会了 Poison（毒魔法）。",
+      "TW": "一名玩家學會了 Poison（毒魔法）。",
       "US": "Player has learned POISON (POISON MAGICK)",
-      "JP": "プレイヤーが学んだ時間(時間魔法)",
-      "KR": "플레이어가 배운 순간 (POISON MAGICK)"
+      "JP": "プレイヤーがポイズン（毒魔法）を習得。",
+      "KR": "플레이어가 포이즌(독 마법)을 배웠습니다."
     }
   },
   " Player has learned BLIZZARD (ICE MAGICK)": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "随机路线开启前20秒",
-      "TW": "隨機路線開啟前20秒",
+      "CN": "守住 20 秒，随机一条路线将开启！",
+      "TW": "守住 20 秒，隨機一條路線將開啟！",
       "US": "HOLD 20 SECONDS BEFORE A RANDOM PATH OPENS",
-      "JP": "ランダムパスが開く前に20秒間待つ。",
-      "KR": "우연한 경로가 열리기 전에 20초 동안 유지하십시오."
+      "JP": "20秒間守れ！ランダムに1つのルートが開く。",
+      "KR": "20초 동안 버티면 무작위로 길 하나가 열립니다!"
     }
   },
   " HOLD 5 MORE SECONDS ": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持5秒以上",
-      "TW": "保持5秒以上",
+      "CN": "再守 5 秒！",
+      "TW": "再守 5 秒！",
       "US": "HOLD 5 MORE SECONDS",
-      "JP": "5秒以上続ける",
-      "KR": "5 초 더 유지"
+      "JP": "あと5秒持ちこたえろ！",
+      "KR": "5초만 더 버텨!"
     }
   },
   " THE LEFT WAY HAS BEEN OPENED ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "交易 +71 GIL FOUND",
-      "TW": "交易 +71 GIL FOUND",
+      "CN": "找到宝藏，获得 71 吉尔！",
+      "TW": "找到寶藏，獲得 71 吉爾！",
       "US": "TREASURE +71 GIL FOUND",
-      "JP": "トレーザー +71 GIL FOUND",
-      "KR": "트레사우어 +71 GIL FOUND"
+      "JP": "宝を発見！71ギル獲得！",
+      "KR": "보물 발견! 71길을 획득했습니다!"
     }
   }
 }

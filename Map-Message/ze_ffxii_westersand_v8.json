@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "(重型时尚)",
-      "TW": "(重型時尚)",
+      "CN": "【困难模式】",
+      "TW": "【困難模式】",
       "US": "[HARD MODE]",
       "JP": "(ハードモード)",
-      "KR": "[중고 패션]"
+      "KR": "【어려움 모드】"
     }
   },
   " MAP BY SLAYERDRAGON & NOCTALI ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "请注意虚假捐赠团体和个人资料!",
-      "TW": "請注意虛假捐贈團體和個人資料!",
+      "CN": "提防冒充捐赠渠道的群组和账号！",
+      "TW": "提防冒充捐贈管道的群組和帳號！",
       "US": "Be aware of fake donations  groups and profiles !",
-      "JP": "偽の寄付グループやプロフィールに気づいてください!",
-      "KR": "가짜 기부 그룹 및 프로필에 대해 알아보십시오!"
+      "JP": "寄付を装うグループやアカウントに注意！",
+      "KR": "기부를 사칭하는 그룹과 계정을 조심하세요!"
     }
   },
   " Defend until the guards open the airport. ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守 30 秒,直到守卫开通路线。",
-      "TW": "防守 30 秒,直到守衛開通路線。",
+      "CN": "守住 30 秒，等守卫打开通道！",
+      "TW": "守住 30 秒，等守衛打開通道！",
       "US": "Defend 30 seconds until the guards open the hallway.",
-      "JP": "警備員がハリウッドを開くまで30秒間防御します。",
-      "KR": "경비원이 홀을 열 때까지 30초 동안 방어하십시오."
+      "JP": "警備員が通路を開くまで30秒間守れ！",
+      "KR": "경비병이 통로를 열 때까지 30초 동안 버티세요!"
     }
   },
   " 5 Seconds left ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "覆盖到盒子爆炸",
-      "TW": "覆蓋到盒子爆炸",
+      "CN": "守住这里，直到箱子爆炸！",
+      "TW": "守住這裡，直到箱子爆炸！",
       "US": "Cover here till the boxes explode",
-      "JP": "ボックスが爆発するまでここを覆う。",
-      "KR": "상자가 폭발할 때까지 여기를 덮으십시오."
+      "JP": "箱が爆発するまでここを守れ！",
+      "KR": "상자가 폭발할 때까지 여기서 버티세요!"
     }
   },
   " A player has learned Electro magick. ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "了解虚假捐赠 - 团体和个人资料!",
-      "TW": "瞭解虛假捐贈 - 團體和個人資料!",
+      "CN": "提防冒充捐赠渠道的群组和账号！",
+      "TW": "提防冒充捐贈管道的群組和帳號！",
       "US": "Be aware of fake donations - groups and profiles !",
-      "JP": "偽の寄付について知っておいてください - グループとプロフィール!",
-      "KR": "가짜 기부에 대해 알아보십시오 - 그룹 및 프로필!"
+      "JP": "寄付を装うグループやアカウントに注意！",
+      "KR": "기부를 사칭하는 그룹과 계정을 조심하세요!"
     }
   },
   " A player has learned Fire magick. ": {
@@ -152,7 +152,7 @@
       "TW": "一個玩家學會了火魔法。",
       "US": "A player has learned Fire magick.",
       "JP": "プレイヤーは火の魔法を学んだ。",
-      "KR": "플레이어는 화재 마법을 배웠습니다."
+      "KR": "플레이어가 불 마법을 배웠습니다."
     }
   },
   " The first door will open in 10 seconds ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第一扇门将在10秒内打开",
-      "TW": "第一扇門將在10秒內開啟",
+      "CN": "第一扇门将在 10 秒后打开。",
+      "TW": "第一扇門將在 10 秒後開啟。",
       "US": "The first door will open in 10 seconds",
       "JP": "最初のドアは10秒で開きます。",
-      "KR": "첫 번째 문은 10 초 안에 열립니다."
+      "KR": "첫 번째 문은 10초 후에 열립니다."
     }
   },
   " The second door will open in 15 seconds ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第二门将在15秒内打开",
-      "TW": "第二門將在15秒內開啟",
+      "CN": "第二扇门将在 15 秒后打开。",
+      "TW": "第二扇門將在 15 秒後開啟。",
       "US": "The second door will open in 15 seconds",
       "JP": "二つ目の扉が 15 秒後に開く！",
-      "KR": "두 번째 문은 15 초 안에 열립니다."
+      "KR": "두 번째 문은 15초 후에 열립니다."
     }
   },
   " Keep defending!! ": {

@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谢谢 Batnik_Ref.smd 为动画 TRIFACE",
-      "TW": "謝謝 Batnik_Ref.smd 為動畫 TRIFACE",
+      "CN": "感谢 Batnik_Ref.smd 提供 TRIFACE 动画。",
+      "TW": "感謝 Batnik_Ref.smd 提供 TRIFACE 動畫。",
       "US": "Thanks Batnik_Ref.smd for animation TRIFACE",
-      "JP": "アニメーション TRIFACE に感謝 Batnik_Ref.smd",
-      "KR": "애니메이션 TRIFACE에 대한 Batnik_Ref.smd 감사합니다"
+      "JP": "TRIFACEのアニメーションを提供してくれたBatnik_Ref.smdに感謝。",
+      "KR": "TRIFACE 애니메이션을 제공한 Batnik_Ref.smd에게 감사드립니다."
     }
   },
   "[AERIS] This is the Temple of the Ancients": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这是古代的神殿。",
-      "TW": "這是古代的神殿。",
+      "CN": "[AERIS] 这里就是古代种神殿。",
+      "TW": "[AERIS] 這裡就是古代種神殿。",
       "US": "[AERIS] This is the Temple of the Ancients",
-      "JP": "これが古代の神殿である。",
-      "KR": "[아레스] 이것이 고대의 성전이다"
+      "JP": "[AERIS] ここが古代種の神殿ね。",
+      "KR": "[AERIS] 여기가 고대종의 신전이야."
     }
   },
   "[AERIS] I feel it! the knowledge of the Ancients floating": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "古人云:古人云:古人云:古人云:古人云:",
-      "TW": "古人云:古人云:古人云:古人云:古人云:",
+      "CN": "[AERIS] 我感觉到了！古代种的知识在这里流动。",
+      "TW": "[AERIS] 我感覺到了！古代種的知識在這裡流動。",
       "US": "[AERIS] I feel it! the knowledge of the Ancients floating",
-      "JP": "知(し)らざる(知(し)らざる)知(し)らざる知(し)らざる知(し)らざる知(し)らざる知(し)らざる知(し)らざる",
-      "KR": "[AERIS] 나는 그것을 느낀다! 옛날의 지식이 흐르는"
+      "JP": "[AERIS] 感じるわ！古代種の知識がここに漂っている。",
+      "KR": "[AERIS] 느껴져! 고대종의 지식이 여기에 떠돌고 있어."
     }
   },
   "[AERIS] I want to go inside!": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
-      "TW": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "CN": "[AERIS] 我想进去！",
+      "TW": "[AERIS] 我想進去！",
       "US": "[AERIS] I want to go inside!",
-      "JP": "エリザベス:入りたがりたい!",
-      "KR": "[아일랜드] 내 안으로 들어가고 싶다!"
+      "JP": "[AERIS] 中に入りたい！",
+      "KR": "[AERIS] 안으로 들어가고 싶어!"
     }
   },
   "STAGE 1 [NORMAL]": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[CLOUD] 保持这个区域 10 秒!",
-      "TW": "[CLOUD] 保持這個區域 10 秒!",
+      "CN": "[CLOUD] 守住这里 10 秒！",
+      "TW": "[CLOUD] 守住這裡 10 秒！",
       "US": "[CLOUD] Hold this area for 10 seconds!",
-      "JP": "[CLOUD] この領域を10秒間保つ!",
-      "KR": "[CLOUD] 이 영역을 10 초 동안 유지하십시오!"
+      "JP": "[CLOUD] ここを10秒間守れ！",
+      "KR": "[CLOUD] 여기서 10초 동안 버텨!"
     }
   },
   "[AERIS] I know it's going to be tough": {
@@ -125,8 +125,8 @@
       "CN": "(AERIS)我知道这将是艰难的。",
       "TW": "(AERIS)我知道這將是艱難的。",
       "US": "[AERIS] I know it's going to be tough",
-      "JP": "(エリザベス) 難しいことになることを知っています。",
-      "KR": "[아일랜드] 나는 그것이 어려울 것이라는 것을 알고있다"
+      "JP": "[AERIS] 大変なのは分かってる。",
+      "KR": "[AERIS] 쉽지 않을 거란 건 알아."
     }
   },
   "[AERIS] Anyway": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "无论如何",
-      "TW": "無論如何",
+      "CN": "[AERIS] 总之……",
+      "TW": "[AERIS] 總之……",
       "US": "[AERIS] Anyway",
-      "JP": "(いずれにせよ)",
-      "KR": "[비행기] 어쨌든"
+      "JP": "[AERIS] とにかく……",
+      "KR": "[AERIS] 아무튼…"
     }
   },
   "[AERIS] Cloud has been moved to another part of temple": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[AERIS] 云已被转移到另一个寺庙部分",
-      "TW": "[AERIS] 雲已被轉移到另一個寺廟部分",
+      "CN": "[AERIS] 克劳德被传到了神殿的另一个区域。",
+      "TW": "[AERIS] 克勞德被傳到了神殿的另一個區域。",
       "US": "[AERIS] Cloud has been moved to another part of temple",
-      "JP": "雲が寺院の別の部分に移動した。",
-      "KR": "[AERIS] 구름이 다른 성전으로 옮겨졌다."
+      "JP": "[AERIS] クラウドは神殿の別の区画へ飛ばされたわ。",
+      "KR": "[AERIS] 클라우드가 신전의 다른 구역으로 옮겨졌어."
     }
   },
   "[AERIS] Find way to next part of temple": {
@@ -161,8 +161,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[AERIS] 寻找到圣殿下方的路径",
-      "TW": "[AERIS] 尋找到聖殿下方的路徑",
+      "CN": "[AERIS] 找到通往神殿下一区域的路。",
+      "TW": "[AERIS] 找到通往神殿下一區域的路。",
       "US": "[AERIS] Find way to next part of temple",
       "JP": "[AERIS] 神殿の次の部分への道を見つける",
       "KR": "[AERIS] 성전의 다음 부분으로 가는 길을 찾으십시오."
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个区域10秒!",
-      "TW": "保持這個區域10秒!",
+      "CN": "守住这里 10 秒！",
+      "TW": "守住這裡 10 秒！",
       "US": "Hold this area for 10 seconds!",
-      "JP": "このエリアを10秒間保管!",
-      "KR": "이 영역을 10 초 동안 유지하십시오!"
+      "JP": "ここを10秒間守れ！",
+      "KR": "여기서 10초 동안 버텨!"
     }
   },
   "Go Go Go": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "去去去",
-      "TW": "去去去",
+      "CN": "快走！",
+      "TW": "快走！",
       "US": "Go Go Go",
-      "JP": "行き行き",
-      "KR": "가 가 가 가 가 가 가"
+      "JP": "急げ！",
+      "KR": "빨리 가!"
     }
   }
 }

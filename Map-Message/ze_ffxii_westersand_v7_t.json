@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "(重型时尚)",
-      "TW": "(重型時尚)",
+      "CN": "【困难模式】",
+      "TW": "【困難模式】",
       "US": "[HARD MODE]",
       "JP": "(ハードモード)",
-      "KR": "[중고 패션]"
+      "KR": "【어려움 모드】"
     }
   },
   " MAP BY SLAYERDRAGON ": {
@@ -60,7 +60,7 @@
       "CN": "一个玩家已经学会了风魔法。",
       "TW": "一個玩家已經學會了風魔法。",
       "US": "A player has learned Wind magick.",
-      "JP": "ある選手が風の魔法を学んだ。",
+      "JP": "プレイヤーが風魔法を習得。",
       "KR": "플레이어는 바람 마법을 배웠습니다."
     }
   },
@@ -73,8 +73,8 @@
       "CN": "一个玩家已经学会了水的魔法。",
       "TW": "一個玩家已經學會了水的魔法。",
       "US": "A player has learned Water magick.",
-      "JP": "水の魔法を学びました。",
-      "KR": "한 선수가 물 마법을 배웠다."
+      "JP": "プレイヤーが水魔法を習得。",
+      "KR": "플레이어가 물 마법을 배웠습니다."
     }
   },
   " Defend 25 seconds untill the guards open the hallway. ": {
@@ -86,8 +86,8 @@
       "CN": "防守25秒,直到警卫开通道。",
       "TW": "防守25秒,直到警衛開通道。",
       "US": "Defend 25 seconds untill the guards open the hallway.",
-      "JP": "警備員がハリウッドを開くまで25秒間防御してください。",
-      "KR": "경비원이 홀을 열기 전까지 25초 동안 방어하십시오."
+      "JP": "警備員が通路を開くまで25秒間守れ！",
+      "KR": "경비병이 통로를 열 때까지 25초 동안 버티세요!"
     }
   },
   " 5 Seconds left ": {
@@ -113,7 +113,7 @@
       "TW": "守住這裡，讓守衛開啟城門！",
       "US": "Defend here so the guards will open the gates to the city!",
       "JP": "ここを守って、警備員が街への扉を開くように!",
-      "KR": "여기서 방어하여 경비원들이 도시의 문을 열어 주세요!"
+      "KR": "경비병이 성문을 열 수 있도록 여기서 버티세요!"
     }
   },
   " Cover here till the rock explodes ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "覆盖这里,直到岩石爆炸",
-      "TW": "覆蓋這裡,直到岩石爆炸",
+      "CN": "守住这里，直到岩石炸开！",
+      "TW": "守住這裡，直到岩石炸開！",
       "US": "Cover here till the rock explodes",
-      "JP": "岩が爆発するまでここを覆う。",
-      "KR": "돌이 폭발할 때까지 여기를 덮어라"
+      "JP": "岩が爆発するまでここを守れ！",
+      "KR": "바위가 폭발할 때까지 여기서 버티세요!"
     }
   },
   " The elevator will leave in 20 seconds ": {

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度周期等待玩家连接",
-      "TW": "溫度週期等待玩家連線",
+      "CN": "热身回合，等待玩家连接。",
+      "TW": "熱身回合，等待玩家連線。",
       "US": "WARMUP ROUND  WAITING PLAYERS TO CONNECT",
-      "JP": "ホットウォーキング プレイヤーが接続するのを待つ",
-      "KR": "뜨거운 라운드 플레이어가 연결하기를 기다리고 있습니다"
+      "JP": "ウォームアップ：プレイヤーの接続を待っています。",
+      "KR": "워밍업 라운드: 플레이어 접속을 기다리는 중입니다."
     }
   },
   "ZE_FFXII_FEYWOOD": {
@@ -57,10 +57,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢Kaisar Batnik_Ref.smd Kaem Hannibal(SPA)和Slayerdragon",
-      "TW": "特別感謝Kaisar Batnik_Ref.smd Kaem Hannibal(SPA)和Slayerdragon",
+      "CN": "特别感谢 Kaesar、Batnik_Ref.smd、Kaem、Hannibal[SPA]（使用了其地图的特效）与 Slayerdragon。",
+      "TW": "特別感謝 Kaesar、Batnik_Ref.smd、Kaem、Hannibal[SPA]（使用了其地圖的特效）與 Slayerdragon。",
       "US": "Special thanks to Kaesar Batnik_Ref.smd Kaem Hannibal[SPA] (effects from his maps) and Slayerdragon",
-      "JP": "Kaesar Batnik_Ref.smd Kaem Hannibal(彼の地図からの効果)とSlayerdragonに特別に感謝します。",
+      "JP": "Kaesar、Batnik_Ref.smd、Kaem、Hannibal[SPA]（氏のマップのエフェクトを使用）、Slayerdragonに感謝。",
       "KR": "Kaesar Batnik_Ref.smd Kaem Hannibal[SPA] (지도에서 효과) 및 Slayerdragon에 대한 특별한 감사"
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[MAP HINT MASTER] 地图有 11 个特殊项目 7 人类",
-      "TW": "[MAP HINT MASTER] 地圖有 11 個特殊專案 7 人類",
+      "CN": "[地图提示] 本图有 11 件神器，其中 7 件供人类使用。",
+      "TW": "[地圖提示] 本圖有 11 件神器，其中 7 件供人類使用。",
       "US": "[MAP HINT MASTER] THE MAP HAS 11 SPECIAL ITEMS  7 FOR HUMANS",
-      "JP": "[マップヒントマスター] 地図は人類のための11の特別なアイテム7を持っています",
-      "KR": "[MAP HINT MASTER] 지도가 11 개의 특별한 항목을 가지고있다 7 인간을위한"
+      "JP": "[マップヒント] 特殊アイテムは全11個。うち7個は人間側用。",
+      "KR": "[맵 안내] 특수 아이템은 총 11개이며, 그중 7개는 인간 전용입니다."
     }
   },
   "[MAP HINT MASTER] EVERY ITEM APART FROM BERSERK ON THIS MAP CAN ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[MAP HINT MASTER] 每件事情都可以从这个地图上分开",
-      "TW": "[MAP HINT MASTER] 每件事情都可以從這個地圖上分開",
+      "CN": "[地图提示] 本图除狂战魔法外的所有神器都可以……",
+      "TW": "[地圖提示] 本圖除狂戰魔法外的所有神器都可以……",
       "US": "[MAP HINT MASTER] EVERY ITEM APART FROM BERSERK ON THIS MAP CAN",
-      "JP": "[マップヒントマスター] この地図上のバーサークから始まるすべてのアイテム",
-      "KR": "[MAP HINT MASTER] 이 지도에 있는 모든 물건은 버스커크에서 분리될 수 있습니다."
+      "JP": "[マップヒント] このマップのアイテムは、バーサクを除いてすべて……",
+      "KR": "[맵 안내] 이 맵에서 버서크를 제외한 모든 아이템은…"
     }
   },
   "A PLAYER HAS ACQUIRED BERSERK MAGICK": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家获得了魔法",
-      "TW": "一名玩家獲得了魔法",
+      "CN": "一名玩家获得了狂战魔法。",
+      "TW": "一名玩家獲得了狂戰魔法。",
       "US": "A PLAYER HAS ACQUIRED BERSERK MAGICK",
-      "JP": "プレイヤーが魔法を獲得",
-      "KR": "플레이어가 마법을 얻었다."
+      "JP": "プレイヤーがバーサクを入手！",
+      "KR": "플레이어가 버서크 마법을 획득했습니다."
     }
   },
   "[MAP HINT MASTER] YOUR START LEVEL IS 1. ": {
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[MAP HINT MASTER] 你的初级水平是1。",
-      "TW": "[MAP HINT MASTER] 你的初級水平是1。",
+      "CN": "[地图提示] 初始等级为 1。",
+      "TW": "[地圖提示] 初始等級為 1。",
       "US": "[MAP HINT MASTER] YOUR START LEVEL IS 1.",
       "JP": "【マップヒントマスター】あなたのスタートレベルは1です。",
       "KR": "[MAP HINT MASTER] 당신의 시작 레벨은 1."
@@ -126,7 +126,7 @@
       "TW": "[地圖提示] 人類道具可以影響 Boss",
       "US": "[MAP HINT MASTER] HUMAN ITEMS CAN AFFECT ON BOSSES.",
       "JP": "[マップヒント] 人間用アイテムはボスにも効果があります",
-      "KR": "[MAP HINT MASTER] 인간의 요소가 보스에 영향을 미칠 수 있습니다."
+      "KR": "[맵 안내] 인간용 아이템은 보스에게도 효과가 있습니다."
     }
   },
   "[MAP HINT MASTER] HUMAN ITEMS THAT CAN BE LEVELED UP ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[MAP HINT MASTER] 人类可以提升的项目",
-      "TW": "[MAP HINT MASTER] 人類可以提升的專案",
+      "CN": "[地图提示] 可升级的人类道具",
+      "TW": "[地圖提示] 可升級的人類道具",
       "US": "[MAP HINT MASTER] HUMAN ITEMS THAT CAN BE LEVELED UP",
-      "JP": "[マップヒントマスター] 人間のアイテムは、上昇することができる",
-      "KR": "[MAP HINT MASTER] 인간이 높아질 수 있는 물건"
+      "JP": "[マップヒント] レベルアップ可能な人間側のアイテム",
+      "KR": "[맵 안내] 레벨을 올릴 수 있는 인간용 아이템"
     }
   },
   "[MAP HINT MASTER] YOU NEED 100 EXP TO GET LEVEL TO HUMAN ITEMS ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[MAP HINT MASTER] 你需要100个EXP来达到人体元素的水平",
-      "TW": "[MAP HINT MASTER] 你需要100個EXP來達到人體元素的水平",
+      "CN": "[地图提示] 升级人类道具需要 100 点经验。",
+      "TW": "[地圖提示] 升級人類道具需要 100 點經驗。",
       "US": "[MAP HINT MASTER] YOU NEED 100 EXP TO GET LEVEL TO HUMAN ITEMS",
-      "JP": "[マップヒントマスター] あなたは人間のアイテムにレベルを得るために100エクスプが必要です",
-      "KR": "[MAP HINT MASTER] 당신은 인간 요소에 대한 수준을 얻기 위해 100 EXP가 필요합니다"
+      "JP": "[マップヒント] 人間側のアイテムをレベルアップするには100 EXPが必要。",
+      "KR": "[맵 안내] 인간용 아이템을 레벨업하려면 경험치 100이 필요합니다."
     }
   },
   "MAP START": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到加兰航空",
-      "TW": "歡迎來到加蘭航空",
+      "CN": "欢迎登上加兰号飞空艇。",
+      "TW": "歡迎登上加蘭號飛空艇。",
       "US": "Welcome to Garland airship",
-      "JP": "ガーランド航空船へようこそ。",
-      "KR": "Garland 항공편에 오신 것을 환영합니다"
+      "JP": "飛空艇ガーランドへようこそ。",
+      "KR": "갈랜드 비공정에 오신 것을 환영합니다."
     }
   },
   "The airship is flying near Feywood. Search for some of items and get ready to set out": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "飞船正在飞近Feywood. 搜索一些物品,并准备好设置",
-      "TW": "飛船正在飛近Feywood. 搜尋一些物品,並準備好設定",
+      "CN": "飞空艇已接近幻妖之森。找些道具，准备出发。",
+      "TW": "飛空艇已接近幻妖之森。找些道具，準備出發。",
       "US": "The airship is flying near Feywood. Search for some of items and get ready to set out",
-      "JP": "航空母艦はフェイウッドの近くに飛んでいます. いくつかのアイテムを検索し、設定する準備ができています。",
-      "KR": "항공기는 Feywood 근처에서 비행하고 있습니다.일부 항목을 검색하고 배출 준비를하십시오."
+      "JP": "飛空艇は幻妖の森に接近中。アイテムを探して出発に備えよう。",
+      "KR": "비공정이 환요의 숲에 접근 중입니다. 아이템을 챙기고 출발할 준비를 하세요."
     }
   },
   "The teleporter to Feywood will be active in 30 seconds": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Feywood的电视台将在30秒内活跃",
-      "TW": "Feywood的電視臺將在30秒內活躍",
+      "CN": "通往幻妖之森的传送器将在 30 秒后启动。",
+      "TW": "通往幻妖之森的傳送器將在 30 秒後啟動。",
       "US": "The teleporter to Feywood will be active in 30 seconds",
-      "JP": "フェイウッドへのテレポーターは30秒でアクティブになる。",
-      "KR": "Feywood의 텔레포터는 30초 안에 활성화될 예정입니다."
+      "JP": "幻妖の森へのテレポーターが30秒後に起動する。",
+      "KR": "환요의 숲으로 가는 순간이동 장치가 30초 후에 활성화됩니다."
     }
   },
   "CACTUS SIDEQUEST STARTED  FIND A CACTUS TO GET A LEVELn ONLY 1 HUMAN CAN GET A LEVEL  ONLY ONCE AND ONLY ON EASY MODE": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "卡克图斯开始寻找一个卡克图斯获得一个水平,只有1人才能获得一个水平,只有一次,只有在轻松的模式下。",
-      "TW": "卡克圖斯開始尋找一個卡克圖斯獲得一個水平,只有1人才能獲得一個水平,只有一次,只有在輕鬆的模式下。",
+      "CN": "仙人掌支线开始！找到仙人掌可升一级。仅限简单模式，只有一名人类能获得一次升级。",
+      "TW": "仙人掌支線開始！找到仙人掌可升一級。僅限簡單模式，只有一名人類能獲得一次升級。",
       "US": "CACTUS SIDEQUEST STARTED  FIND A CACTUS TO GET A LEVELn ONLY 1 HUMAN CAN GET A LEVEL  ONLY ONCE AND ONLY ON EASY MODE",
       "JP": "サボテンのサブクエスト開始！サボテンを見つけてレベルアップ。イージーモード限定で、人間側の1人だけが1回レベルアップできます。",
-      "KR": "Cactus SIDEQUEST는 단지 1인간만이 단 한 번만 수준을 얻을 수 있고 단순한 모드에서만 수준을 얻을 수 있는 Cactus를 찾기 시작했습니다."
+      "KR": "선인장 숨은 퀘스트 시작! 선인장을 찾으면 레벨이 오릅니다. 쉬움 모드에서만 인간 한 명이 한 번 레벨을 올릴 수 있습니다."
     }
   },
   "GET INTO THE TELEPORTER": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "进入电报",
-      "TW": "進入電報",
+      "CN": "进入传送器！",
+      "TW": "進入傳送器！",
       "US": "GET INTO THE TELEPORTER",
       "JP": "テレポーターに入る",
-      "KR": "텔레포터에 들어가서"
+      "KR": "순간이동 장치로 들어가세요!"
     }
   },
   "A PLAYER HAS ACQUIRED CURAGA(HEAL LEVEL 1)": {
@@ -239,10 +239,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家获得了Curaga(HAL 级别1)",
-      "TW": "一名玩家獲得了Curaga(HAL 級別1)",
+      "CN": "一名玩家获得了 Curaga（治疗 Lv.1）。",
+      "TW": "一名玩家獲得了 Curaga（治療 Lv.1）。",
       "US": "A PLAYER HAS ACQUIRED CURAGA(HEAL LEVEL 1)",
-      "JP": "プレイヤーがCURAGA(ヘールレベル1)を獲得",
+      "JP": "プレイヤーがケアルガ（回復 Lv.1）を入手！",
       "KR": "플레이어가 CURAGA(HEAL 레벨 1)를 획득했습니다."
     }
   },
@@ -252,10 +252,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家获得了Blizzaga(FREEZE 级别1)",
-      "TW": "一名玩家獲得了Blizzaga(FREEZE 級別1)",
+      "CN": "一名玩家获得了 Blizzaga（冰冻 Lv.1）。",
+      "TW": "一名玩家獲得了 Blizzaga（冰凍 Lv.1）。",
       "US": "A PLAYER HAS ACQUIRED BLIZZAGA(FREEZE LEVEL 1)",
-      "JP": "プレイヤーがブリザガ(フリーレベル1)を獲得",
+      "JP": "プレイヤーがブリザガ（凍結 Lv.1）を入手！",
       "KR": "플레이어가 Blizzaga(FREEZE 레벨 1)를 획득했습니다."
     }
   },
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电报将在10秒内启动",
-      "TW": "電報將在10秒內啟動",
+      "CN": "传送器将在 10 秒后启动。",
+      "TW": "傳送器將在 10 秒後啟動。",
       "US": "THE TELEPORTER WILL BE ACTIVE IN 10 SECONDS",
-      "JP": "10秒以内に携帯電話が動作する。",
-      "KR": "텔레포터는 10초 안에 활성화될 예정입니다."
+      "JP": "テレポーターが10秒後に起動する。",
+      "KR": "순간이동 장치가 10초 후에 활성화됩니다."
     }
   },
   "DEFEND THE GROUND FOR 30 SECONDS": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守土地30秒",
-      "TW": "防守土地30秒",
+      "CN": "守住这里 30 秒！",
+      "TW": "守住這裡 30 秒！",
       "US": "DEFEND THE GROUND FOR 30 SECONDS",
-      "JP": "土地を守る30秒",
-      "KR": "30초 동안 지구를 방어한다."
+      "JP": "ここを30秒間守れ！",
+      "KR": "여기서 30초 동안 버텨!"
     }
   },
   "THE GATES WILL OPEN IN 20 SECONDS": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门将在20秒内打开",
-      "TW": "門將在20秒內開啟",
+      "CN": "大门将在 20 秒后打开。",
+      "TW": "大門將在 20 秒後開啟。",
       "US": "THE GATES WILL OPEN IN 20 SECONDS",
       "JP": "ドアは20秒で開きます。",
-      "KR": "문은 20초 안에 열릴 것이다."
+      "KR": "20초 후 문이 열립니다."
     }
   },
   "THIS IS A DRAGONWE MUST KILL HIM": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这是一个必须杀死的龙。",
-      "TW": "這是一個必須殺死的龍。",
+      "CN": "是条龙！我们必须干掉它！",
+      "TW": "是條龍！我們必須打倒牠！",
       "US": "THIS IS A DRAGONWE MUST KILL HIM",
-      "JP": "ドラゴンは殺すべき",
-      "KR": "드래곤은 그를 죽여야 한다."
+      "JP": "ドラゴンだ！倒さなきゃ！",
+      "KR": "드래곤이다! 우리가 쓰러뜨려야 해!"
     }
   },
   " Nades do more damage ": {
@@ -356,8 +356,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "龙用火",
-      "TW": "龍用火",
+      "CN": "巨龙施放了火焰！",
+      "TW": "巨龍施放了火焰！",
       "US": "THE DRAGON USED FIRE",
       "JP": "ドラゴンは火を使った。",
       "KR": "드래곤은 불을 사용했다."
@@ -382,8 +382,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "使用的龙风",
-      "TW": "使用的龍風",
+      "CN": "巨龙施放了风袭！",
+      "TW": "巨龍施放了風襲！",
       "US": "THE DRAGON USED WIND",
       "JP": "ドラゴンは風を使った。",
       "KR": "드래곤은 바람을 사용했다."
@@ -399,7 +399,7 @@
       "TW": "30% 功率",
       "US": "30% POWER",
       "JP": "30% パワー",
-      "KR": "30 % 강력한"
+      "KR": "30% 위력"
     }
   },
   "THE DRAGON USED VAMPIRE (+10 HP TO BOSS ON 1 PLAYER HIT)": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "使用吸血鬼的龙(10 HP to BOSS on 1 Player HIT)",
-      "TW": "使用吸血鬼的龍(10 HP to BOSS on 1 Player HIT)",
+      "CN": "巨龙施放了吸血！每击中一名玩家，Boss 恢复 10 点生命值。",
+      "TW": "巨龍施放了吸血！每擊中一名玩家，Boss 恢復 10 點生命值。",
       "US": "THE DRAGON USED VAMPIRE (+10 HP TO BOSS ON 1 PLAYER HIT)",
       "JP": "ドラゴンがヴァンパイアを使用！（プレイヤー1人に命中するごとにボスのHPが10回復）",
-      "KR": "드래곤 사용 뱀파이어 (+1 플레이어 히트에 10 HP TO BOSS)"
+      "KR": "드래곤이 흡혈을 사용했습니다! 플레이어를 한 명 맞힐 때마다 보스의 HP가 10 회복됩니다."
     }
   },
   "40% POWER": {
@@ -438,7 +438,7 @@
       "TW": "50% 功率",
       "US": "50% POWER",
       "JP": "50% パワー",
-      "KR": "50 % 전력"
+      "KR": "50% 위력"
     }
   },
   "THE DRAGON USED POISON": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "使用的龙",
-      "TW": "使用的龍",
+      "CN": "巨龙施放了剧毒！",
+      "TW": "巨龍施放了劇毒！",
       "US": "THE DRAGON USED POISON",
-      "JP": "ドラゴンが使ったシーズン",
-      "KR": "드래곤이 사용한 시기"
+      "JP": "ドラゴンが毒を使った！",
+      "KR": "드래곤이 독을 사용했습니다!"
     }
   },
   "WARMUP ROUND - WAITING PLAYERS TO CONNECT": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度圈 - 等待玩家连接",
-      "TW": "溫度圈 - 等待玩家連線",
+      "CN": "热身回合，等待玩家连接。",
+      "TW": "熱身回合，等待玩家連線。",
       "US": "WARMUP ROUND - WAITING PLAYERS TO CONNECT",
-      "JP": "Warmup Round - プレイヤーが接続するのを待つ",
-      "KR": "뜨거운 라운드 - 플레이어가 연결하기를 기다리는"
+      "JP": "ウォームアップ：プレイヤーの接続を待っています。",
+      "KR": "워밍업 라운드: 플레이어 접속을 기다리는 중입니다."
     }
   },
   "[MAP HINT MASTER] THE MAP HAS 11 SPECIAL ITEMS - 7 FOR HUMANS ": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[MAP HINT MASTER] 地图有 11 个特殊项目 - 7 为人",
-      "TW": "[MAP HINT MASTER] 地圖有 11 個特殊專案 - 7 為人",
+      "CN": "[地图提示] 本图有 11 件神器，其中 7 件供人类使用。",
+      "TW": "[地圖提示] 本圖有 11 件神器，其中 7 件供人類使用。",
       "US": "[MAP HINT MASTER] THE MAP HAS 11 SPECIAL ITEMS - 7 FOR HUMANS",
-      "JP": "[マップヒントマスター] マップは11の特別なアイテムを持っています - 7 人類のための",
-      "KR": "[MAP HINT MASTER] 11 개의 특별한 항목을 가진 지도 - 7 사람을위한"
+      "JP": "[マップヒント] 特殊アイテムは全11個。うち7個は人間側用。",
+      "KR": "[맵 안내] 특수 아이템은 총 11개이며, 그중 7개는 인간 전용입니다."
     }
   },
   "CACTUS SIDEQUEST STARTED - FIND A CACTUS TO GET A LEVELn ONLY 1 HUMAN CAN GET A LEVEL | ONLY ONCE AND ONLY ON EASY MODE": {
@@ -489,8 +489,8 @@
       "CN": "仙人掌支线任务开始！找到仙人掌即可升一级。仅限简单模式，人类阵营只有一人能升级，且仅限一次。",
       "TW": "仙人掌支線任務開始！找到仙人掌即可升一級。僅限簡單模式，人類陣營只有一人能升級，且僅限一次。",
       "US": "CACTUS SIDEQUEST STARTED - FIND A CACTUS TO GET A LEVELn ONLY 1 HUMAN CAN GET A LEVEL | ONLY ONCE AND ONLY ON EASY MODE",
-      "JP": "カクタスサイドキストが始まります - レベルを達成するためのカクタスを見つけるには、1人だけがレベルを達成することができるのは、単に一度だけ、そして簡単なモードで",
-      "KR": "CACTUS SIDEQUEST 시작 - 레벨을 얻을 수있는 CACTUS를 찾는 것은 단지 1 인간이 단 한 번만 레벨을 얻을 수 있으며 단지 쉬운 모드에 있습니다."
+      "JP": "サボテンのサブクエスト開始！サボテンを見つけてレベルアップ。イージーモード限定で、人間側の1人だけが1回レベルアップできます。",
+      "KR": "선인장 숨은 퀘스트 시작! 선인장을 찾으면 레벨이 오릅니다. 쉬움 모드에서만 인간 한 명이 한 번 레벨을 올릴 수 있습니다."
     }
   },
   "CHOCHOBO SIDEQUEST STRATED": {
@@ -499,11 +499,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "查理 西德克斯特",
-      "TW": "查理 西德克斯特",
+      "CN": "陆行鸟支线任务开始！",
+      "TW": "陸行鳥支線任務開始！",
       "US": "CHOCHOBO SIDEQUEST STRATED",
-      "JP": "チョコ・サイドクエスト",
-      "KR": "체코보 시드케스트 스트라테드"
+      "JP": "チョコボのサブクエスト開始！",
+      "KR": "초코보 숨은 퀘스트 시작!"
     }
   },
   "FIND 300 GIL TO UNLOCK CHOCOBOS ON SPAWN": {
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "查找300吉尔在斯波恩的巧克力",
-      "TW": "查詢300吉爾在斯波恩的巧克力",
+      "CN": "找到 300 吉尔，解锁出生点的陆行鸟。",
+      "TW": "找到 300 吉爾，解鎖出生點的陸行鳥。",
       "US": "FIND 300 GIL TO UNLOCK CHOCOBOS ON SPAWN",
-      "JP": "スパウンのチョコブを解体するための300ギルを見つける",
-      "KR": "스파운에서 초콜릿을 꺼내기 위해 300g를 찾으십시오."
+      "JP": "300ギルを集めて、スタート地点のチョコボを解放しよう。",
+      "KR": "300길을 찾아 시작 지점의 초코보를 해금하세요."
     }
   },
   "A PLAYER HAS ACQUIRED FIRAGA(FIRE LEVEL 1)": {
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了Firaga(Fire Level 1)",
-      "TW": "一名玩家收購了Firaga(Fire Level 1)",
+      "CN": "一名玩家获得了 Firaga（火焰 Lv.1）。",
+      "TW": "一名玩家獲得了 Firaga（火焰 Lv.1）。",
       "US": "A PLAYER HAS ACQUIRED FIRAGA(FIRE LEVEL 1)",
-      "JP": "ファイラガ(ファイラレベル1)を獲得した選手",
-      "KR": "플레이어가 파라가를 구입했습니다(Fire Level 1)"
+      "JP": "プレイヤーがファイガ（炎 Lv.1）を入手！",
+      "KR": "플레이어가 파이가(불 Lv.1)를 획득했습니다."
     }
   },
   "A PLAYER HAS ACQUIRED AEROGA(WIND LEVEL 1)": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家获得了空气(风格级别1)",
-      "TW": "一名玩家獲得了空氣(風格級別1)",
+      "CN": "一名玩家获得了 Aeroga（疾风 Lv.1）。",
+      "TW": "一名玩家獲得了 Aeroga（疾風 Lv.1）。",
       "US": "A PLAYER HAS ACQUIRED AEROGA(WIND LEVEL 1)",
       "JP": "プレイヤーがエアロガ(ウィンドレベル1)を取得",
-      "KR": "플레이어가 에로가를 구입했습니다(윈드 레벨 1)"
+      "KR": "플레이어가 에어로가(바람 Lv.1)를 획득했습니다."
     }
   },
   "A PLAYER HAS ACQUIRED THUNDAGA(ELECTRO LEVEL 1)": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了Tundaga(电气级别1)",
-      "TW": "一名玩家收購了Tundaga(電氣級別1)",
+      "CN": "一名玩家获得了 Thundaga（雷电 Lv.1）。",
+      "TW": "一名玩家獲得了 Thundaga（雷電 Lv.1）。",
       "US": "A PLAYER HAS ACQUIRED THUNDAGA(ELECTRO LEVEL 1)",
-      "JP": "プレイヤーがトンダガ(電気レベル1)を獲得",
-      "KR": "플레이어가 톤다가를 구입했습니다(전기 레벨 1)"
+      "JP": "プレイヤーがサンダガ（雷 Lv.1）を入手！",
+      "KR": "플레이어가 선더가(번개 Lv.1)를 획득했습니다."
     }
   }
 }
