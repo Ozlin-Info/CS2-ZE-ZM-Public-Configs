@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "服务器设置启动",
-      "TW": "伺服器設定啟動",
+      "CN": "服务器设置已初始化。",
+      "TW": "伺服器設定已初始化。",
       "US": "Server settings initialized",
-      "JP": "サーバー設定開始",
-      "KR": "서버 설정 시작"
+      "JP": "サーバー設定を初期化しました。",
+      "KR": "서버 설정을 초기화했습니다."
     }
   },
   " Tips and Adjustements: Maese Danielot ": {
@@ -44,10 +44,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "优化与帮助:卡门",
-      "TW": "最佳化與幫助:卡門",
+      "CN": "优化与协助：Kaemon",
+      "TW": "最佳化與協助：Kaemon",
       "US": "Optimization and Helping: Kaemon",
-      "JP": "最適化とサポート:カエモン",
+      "JP": "最適化と協力：Kaemon",
       "KR": "최적화 및 도움말 : Kaemon"
     }
   },
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "常见差异 正常差异",
-      "TW": "常見差異 正常差異",
+      "CN": "当前难度：普通",
+      "TW": "目前難度：普通",
       "US": "CURRENT DIFFICULTY   NORMAL",
-      "JP": "異常の正常性",
-      "KR": "정상적인 흐름의 차이"
+      "JP": "現在の難易度：ノーマル",
+      "KR": "현재 난이도: 일반"
     }
   },
   " MATERIAS AT LVL 1 ": {
@@ -70,10 +70,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "LVL 1 中的材料",
-      "TW": "LVL 1 中的材料",
+      "CN": "魔晶石等级：1",
+      "TW": "魔晶石等級：1",
       "US": "MATERIAS AT LVL 1",
-      "JP": "LVL1の物質",
+      "JP": "マテリアレベル：1",
       "KR": "마테리아 레벨: 1"
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在7秒内打开",
-      "TW": "門在7秒內開啟",
+      "CN": "门将在7秒后打开。",
+      "TW": "門將在7秒後開啟。",
       "US": "Door is opening in 7 seconds",
-      "JP": "ドアは7秒で開きます。",
-      "KR": "문은 7초 만에 열립니다."
+      "JP": "扉は7秒後に開きます。",
+      "KR": "7초 후 문이 열립니다."
     }
   },
   " A player has adquired FIRE MATERIA ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了火物质",
-      "TW": "一名玩家收購了火物質",
+      "CN": "有玩家拾取了火焰魔晶石。",
+      "TW": "有玩家拾取了火焰魔晶石。",
       "US": "A player has adquired FIRE MATERIA",
-      "JP": "プレイヤーがFIRE MATERIALを取得",
-      "KR": "플레이어가 화재 물질을 획득했다."
+      "JP": "プレイヤーがファイアのマテリアを入手しました。",
+      "KR": "플레이어가 파이어 마테리아를 획득했습니다."
     }
   },
   " A player has adquired ELECTRO MATERIA ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了电力",
-      "TW": "一名玩家收購了電力",
+      "CN": "有玩家拾取了雷电魔晶石。",
+      "TW": "有玩家拾取了雷電魔晶石。",
       "US": "A player has adquired ELECTRO MATERIA",
-      "JP": "プレイヤーが電気物質を買収",
-      "KR": "플레이어가 전기 물질을 획득했다."
+      "JP": "プレイヤーがサンダーのマテリアを入手しました。",
+      "KR": "플레이어가 선더 마테리아를 획득했습니다."
     }
   },
   "Superior door opening in 30 seconds": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "超级门在30秒内开放",
-      "TW": "超級門在30秒內開放",
+      "CN": "上层的门将在30秒后打开。",
+      "TW": "上層的門將在30秒後開啟。",
       "US": "Superior door opening in 30 seconds",
-      "JP": "30秒でドアオープン",
-      "KR": "30초 만에 더 높은 문 열기"
+      "JP": "上階の扉は30秒後に開きます。",
+      "KR": "30초 후 위층 문이 열립니다."
     }
   },
   " DOOR OPENS IN 5 s ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了冰材料",
-      "TW": "一名玩家收購了冰材料",
+      "CN": "有玩家拾取了寒冰魔晶石。",
+      "TW": "有玩家拾取了寒冰魔晶石。",
       "US": "A player has adquired ICE MATERIA",
-      "JP": "プレイヤーがアイスマテリアを買収",
-      "KR": "플레이어가 얼음 물질을 획득했습니다."
+      "JP": "プレイヤーがブリザドのマテリアを入手しました。",
+      "KR": "플레이어가 블리자드 마테리아를 획득했습니다."
     }
   },
   " A player has adquired WIND MATERIA ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了WIND MATERIA。",
-      "TW": "一名玩家收購了WIND MATERIA。",
+      "CN": "有玩家拾取了疾风魔晶石。",
+      "TW": "有玩家拾取了疾風魔晶石。",
       "US": "A player has adquired WIND MATERIA",
-      "JP": "プレイヤーがWIND MATERIAを取得",
-      "KR": "플레이어가 WIND MATERIA를 획득했습니다."
+      "JP": "プレイヤーが風のマテリアを入手しました。",
+      "KR": "플레이어가 바람 마테리아를 획득했습니다."
     }
   },
   "Door opening in 10 seconds": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家获得了重量物质",
-      "TW": "一名玩家獲得了重量物質",
+      "CN": "有玩家拾取了重力魔晶石。",
+      "TW": "有玩家拾取了重力魔晶石。",
       "US": "A player has adquired GRAVITY MATERIA",
-      "JP": "プレーヤーが重力物質を獲得",
-      "KR": "한 플레이어가 무게를 획득했습니다."
+      "JP": "プレイヤーが重力のマテリアを入手しました。",
+      "KR": "플레이어가 중력 마테리아를 획득했습니다."
     }
   },
   "Door is opening in 10 seconds": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在10秒内打开",
-      "TW": "門在10秒內開啟",
+      "CN": "门将在10秒后打开。",
+      "TW": "門將在10秒後開啟。",
       "US": "Door is opening in 10 seconds",
-      "JP": "ドアは10秒で開きます。",
-      "KR": "문은 10초 만에 열립니다."
+      "JP": "扉は10秒後に開きます。",
+      "KR": "10초 후 문이 열립니다."
     }
   },
   "Door is opening in 5": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在5点开放",
-      "TW": "門在5點開放",
+      "CN": "门将在5秒后打开。",
+      "TW": "門將在5秒後開啟。",
       "US": "Door is opening in 5",
-      "JP": "ドアは5で開きます。",
-      "KR": "문이 열리면 5"
+      "JP": "扉は5秒後に開きます。",
+      "KR": "5초 후 문이 열립니다."
     }
   },
   "Door is open": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在10年代离开",
-      "TW": "電梯在10年代離開",
+      "CN": "电梯将在10秒后出发。",
+      "TW": "電梯將在10秒後出發。",
       "US": "Elevator is leaving in 10s",
-      "JP": "エレベーターは10年で離れる。",
-      "KR": "엘리베이터가 10년 안에 떠나고 있다."
+      "JP": "エレベーターは10秒後に出発します。",
+      "KR": "엘리베이터가 10초 후 출발합니다."
     }
   },
   " We have reached the core  ...": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "云正在种植炸弹",
-      "TW": "雲正在種植炸彈",
+      "CN": "……克劳德正在安放炸弹。",
+      "TW": "……克勞德正在安放炸彈。",
       "US": "... Cloud is planting the bomb",
-      "JP": "雲が爆弾を植える",
-      "KR": "구름이 폭탄을 심고 있다."
+      "JP": "……クラウドが爆弾を仕掛けています。",
+      "KR": "…클라우드가 폭탄을 설치하고 있습니다."
     }
   },
   " Bomb has been planted    Run ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "爆炸被种植 跑步",
-      "TW": "爆炸被種植 跑步",
+      "CN": "炸弹已安放，快跑！",
+      "TW": "炸彈已安放，快跑！",
       "US": "Bomb has been planted    Run",
-      "JP": "爆弾が植えられました 走る",
-      "KR": "폭탄이 던져졌습니다."
+      "JP": "爆弾を仕掛けた。逃げろ！",
+      "KR": "폭탄을 설치했다. 달려!"
     }
   },
   "Keep shooting ! We dont know what it can do ": {
@@ -294,8 +294,8 @@
       "CN": "继续射击!我们不知道它能做什么",
       "TW": "繼續射擊!我們不知道它能做什麼",
       "US": "Keep shooting ! We dont know what it can do",
-      "JP": "ショットを止めろ!何ができるかわからない。",
-      "KR": "촬영을 계속하십시오!우리는 그것이 무엇을 할 수 있는지 모릅니다."
+      "JP": "撃ち続けろ！何をしてくるかわからないぞ！",
+      "KR": "계속 쏴! 무슨 짓을 할지 몰라!"
     }
   },
   " The monster is going to attack ! ": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "他的死去吧!跑上楼!",
-      "TW": "他的死去吧!跑上樓!",
+      "CN": "它死了！快，跑上楼！",
+      "TW": "它死了！快，跑上樓！",
       "US": "Its dead  Go go! Run upstairs !",
-      "JP": "死んで行け!上昇!",
-      "KR": "그들의 죽은 자가 가라!하나님을 위로 올라가라!"
+      "JP": "倒したぞ！急いで階段を上れ！",
+      "KR": "놈을 쓰러뜨렸다! 어서 위층으로 뛰어!"
     }
   },
   " EXPLOSION IN 145 SECONDS ": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "145秒内爆炸",
-      "TW": "145秒內爆炸",
+      "CN": "145秒后爆炸！",
+      "TW": "145秒後爆炸！",
       "US": "EXPLOSION IN 145 SECONDS",
-      "JP": "145秒で爆発",
-      "KR": "145초 만에 폭발"
+      "JP": "145秒後に爆発！",
+      "KR": "145초 후 폭발!"
     }
   },
   "  110 SECONDS LEFT ": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家获得了健康物质",
-      "TW": "一名玩家獲得了健康物質",
+      "CN": "有玩家拾取了治疗魔晶石。",
+      "TW": "有玩家拾取了治療魔晶石。",
       "US": "A player has adquired HEAL MATERIA",
-      "JP": "プレイヤーが健康物質を取得",
-      "KR": "플레이어가 건강한 물질을 획득했습니다."
+      "JP": "プレイヤーが回復のマテリアを入手しました。",
+      "KR": "플레이어가 회복 마테리아를 획득했습니다."
     }
   },
   "  100 SECONDS LEFT ": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇:门在10秒内打开",
-      "TW": "上一篇:門在10秒內開啟",
+      "CN": "干得好！门将在10秒后打开。",
+      "TW": "做得好！門將在10秒後開啟。",
       "US": "Well done! Door is opening in 10 seconds",
-      "JP": "オープン!10秒でドアが開きます。",
-      "KR": "문이 열리면 10초 안에 열립니다."
+      "JP": "よくやった！扉は10秒後に開く。",
+      "KR": "잘했어! 10초 후 문이 열린다."
     }
   },
   "  60 SECONDS LEFT ": {
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "恭喜!你打败了正常模式!挑战开始于硬模式!",
-      "TW": "恭喜!你打敗了正常模式!挑戰開始於硬模式!",
+      "CN": "恭喜通关普通模式！真正的挑战从困难模式开始！",
+      "TW": "恭喜通關普通模式！真正的挑戰從困難模式開始！",
       "US": "Congratulations ! You beat NORMAL mode ! The challenge begins at HARD mode !",
-      "JP": "こんにちは! ノーマルモードで勝ちました! 挑戦はハードモードで始まります!",
-      "KR": "축하합니다!NORMAL 모드를 이겼습니다!이 도전은 하드 모드에서 시작됩니다!"
+      "JP": "おめでとう！ノーマルモードをクリアしました！本番はハードモードからです！",
+      "KR": "축하합니다! 일반 모드를 클리어했습니다! 도전은 어려움 모드부터 시작입니다!"
     }
   },
   "CURRENT DIFFICULTY   HARD  ": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "常见差异 硬",
-      "TW": "常見差異 硬",
+      "CN": "当前难度：困难",
+      "TW": "目前難度：困難",
       "US": "CURRENT DIFFICULTY   HARD",
-      "JP": "急激な差異",
-      "KR": "빈번한 차이점이 힘든"
+      "JP": "現在の難易度：ハード",
+      "KR": "현재 난이도: 어려움"
     }
   },
   " MATERIAS AT LVL 2 ": {
@@ -551,10 +551,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "物品在LVL2",
-      "TW": "物品在LVL2",
+      "CN": "魔晶石等级：2",
+      "TW": "魔晶石等級：2",
       "US": "MATERIAS AT LVL 2",
-      "JP": "LVL2の物質",
+      "JP": "マテリアレベル：2",
       "KR": "마테리아 레벨: 2"
     }
   },
@@ -564,11 +564,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示:格雷纳德使很多女士使用它",
-      "TW": "提示:格雷納德使很多女士使用它",
+      "CN": "提示：手榴弹伤害很高，记得用！",
+      "TW": "提示：手榴彈傷害很高，記得用！",
       "US": "TIP: GRENADES MAKE A LOT OF DAMAGE  USE IT",
-      "JP": "タグ : グラナードは多くの女性がそれを使用する",
-      "KR": "팁: 그레나데스는 그것을 많이 사용합니다."
+      "JP": "ヒント：グレネードは大ダメージを与えられる。活用しよう！",
+      "KR": "팁: 수류탄은 피해량이 높습니다. 적극적으로 사용하세요!"
     }
   },
   " Dont stop shooting ! Dont let him attack !": {
@@ -580,8 +580,8 @@
       "CN": "不要停止射击!不要让他攻击!",
       "TW": "不要停止射擊!不要讓他攻擊!",
       "US": "Dont stop shooting ! Dont let him attack !",
-      "JP": "射撃を止めないで!攻撃を止めないで!",
-      "KR": "총격을 멈추지 마세요!그를 공격하지 마세요!"
+      "JP": "撃ち続けろ！攻撃させるな！",
+      "KR": "계속 쏴! 놈이 공격하게 두지 마!"
     }
   },
   " Bahamut is in attack position  Keep firing !! ": {
@@ -590,11 +590,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴哈穆特处于攻击位置 保持射击!!!",
-      "TW": "巴哈穆特處於攻擊位置 保持射擊!!!",
+      "CN": "巴哈姆特摆出了攻击姿态，继续开火！",
+      "TW": "巴哈姆特擺出了攻擊姿態，繼續開火！",
       "US": "Bahamut is in attack position  Keep firing !!",
-      "JP": "バハムトは攻撃の位置にあります 停戦!!",
-      "KR": "Bahamut는 공격 위치에 있습니다 화재를 계속하십시오 !!"
+      "JP": "バハムトが攻撃態勢に入った。撃ち続けろ！",
+      "KR": "바하무트가 공격 태세에 들어갔다. 계속 쏴!"
     }
   },
   " Bahamut is going to cast Mega Flare !! Shoot !! ": {
@@ -603,11 +603,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴哈穆特将播放Mega Flare !! 射击 !!",
-      "TW": "巴哈穆特將播放Mega Flare !! 射擊 !!",
+      "CN": "巴哈姆特即将施放 Mega Flare！开火！",
+      "TW": "巴哈姆特即將施放 Mega Flare！開火！",
       "US": "Bahamut is going to cast Mega Flare !! Shoot !!",
-      "JP": "バハムトはメガフラアを演奏するつもりです!!ショット!!",
-      "KR": "Bahamut은 Mega Flare를 촬영 할 것입니다 !!"
+      "JP": "バハムトがメガフレアを放つぞ！撃て！",
+      "KR": "바하무트가 메가 플레어를 시전한다! 쏴!"
     }
   },
   " BAHAMUT IS GOING TO EXTERMINATE ALL US ! DONT STOP SHOOTING ": {
@@ -619,8 +619,8 @@
       "CN": "巴哈穆特要消灭我们所有人!不要停止射击",
       "TW": "巴哈穆特要消滅我們所有人!不要停止射擊",
       "US": "BAHAMUT IS GOING TO EXTERMINATE ALL US ! DONT STOP SHOOTING",
-      "JP": "バハムトは私たち全員を滅ぼすつもりだ! ショットを止めないで!",
-      "KR": "바하무트는 우리 모두를 멸망시키려고 노력하고 있습니다! 멈추지 마세요!"
+      "JP": "バハムトが全員を消し去る気だ！撃ち続けろ！",
+      "KR": "바하무트가 우리 모두를 쓸어버리려 한다! 계속 쏴!"
     }
   },
   "Bahamut has been defeated !  Go go! Run upstairs ! ": {
@@ -632,8 +632,8 @@
       "CN": "巴哈穆特被打败了!走吧!跑上楼!",
       "TW": "巴哈穆特被打敗了!走吧!跑上樓!",
       "US": "Bahamut has been defeated !  Go go! Run upstairs !",
-      "JP": "バハムトが敗北! 行って!上昇!",
-      "KR": "바하무트가 패배했습니다!가 가라!위로 올라가라!"
+      "JP": "バハムトを倒した！急いで階段を上れ！",
+      "KR": "바하무트를 쓰러뜨렸다! 어서 위층으로 뛰어!"
     }
   },
   " EXPLOSION IN 120 SECONDS ": {
@@ -642,11 +642,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "120秒内爆炸",
-      "TW": "120秒內爆炸",
+      "CN": "120秒后爆炸！",
+      "TW": "120秒後爆炸！",
       "US": "EXPLOSION IN 120 SECONDS",
-      "JP": "120秒で爆発",
-      "KR": "120초에 폭발"
+      "JP": "120秒後に爆発！",
+      "KR": "120초 후 폭발!"
     }
   },
   " RUN! ": {
@@ -681,11 +681,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收购了地球物质",
-      "TW": "一名玩家收購了地球物質",
+      "CN": "有玩家拾取了大地魔晶石。",
+      "TW": "有玩家拾取了大地魔晶石。",
       "US": "A player has adquired EARTH MATERIA",
-      "JP": "プレイヤーが地球物質を買収",
-      "KR": "한 플레이어가 지구 물질을 획득했습니다."
+      "JP": "プレイヤーが大地のマテリアを入手しました。",
+      "KR": "플레이어가 대지 마테리아를 획득했습니다."
     }
   },
   " A player has adquired ULTIMA MATERIA ": {
@@ -694,11 +694,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家收到了最后的物质",
-      "TW": "玩家收到了最後的物質",
+      "CN": "有玩家拾取了究极魔晶石。",
+      "TW": "有玩家拾取了究極魔晶石。",
       "US": "A player has adquired ULTIMA MATERIA",
-      "JP": "プレイヤーが最後の物質を獲得",
-      "KR": "플레이어가 최종 물질을 획득했습니다."
+      "JP": "プレイヤーがアルテマのマテリアを入手しました。",
+      "KR": "플레이어가 알테마 마테리아를 획득했습니다."
     }
   },
   " ZOMBIES HAVE INFECTED THE BUNKER ": {
@@ -707,11 +707,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸感染了银行家",
-      "TW": "殭屍感染了銀行家",
+      "CN": "僵尸已感染地堡！",
+      "TW": "殭屍已感染地堡！",
       "US": "ZOMBIES HAVE INFECTED THE BUNKER",
-      "JP": "ゾンビがバンカーに感染",
-      "KR": "좀비가 뱅커를 감염시켰다."
+      "JP": "バンカーがゾンビに侵された！",
+      "KR": "벙커가 좀비에게 감염됐다!"
     }
   },
   "CURRENT DIFFICULTY   EXTREME II  ": {
@@ -720,11 +720,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "极端差异 II",
-      "TW": "極端差異 II",
+      "CN": "当前难度：极限 II",
+      "TW": "目前難度：極限 II",
       "US": "CURRENT DIFFICULTY   EXTREME II",
-      "JP": "極端な差異 II",
-      "KR": "흐름의 차이점 II"
+      "JP": "現在の難易度：エクストリーム II",
+      "KR": "현재 난이도: 익스트림 II"
     }
   },
   " MATERIAS AT LVL 3 ": {
@@ -733,10 +733,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "物品在LVL3",
-      "TW": "物品在LVL3",
+      "CN": "魔晶石等级：3",
+      "TW": "魔晶石等級：3",
       "US": "MATERIAS AT LVL 3",
-      "JP": "LVL3の物質",
+      "JP": "マテリアレベル：3",
       "KR": "마테리아 레벨: 3"
     }
   },
@@ -746,11 +746,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "色彩差异极大",
-      "TW": "色彩差異極大",
+      "CN": "当前配色是极限难度的效果。",
+      "TW": "目前配色是極限難度的效果。",
       "US": "COLOR DUE TO EXTREME DIFFICULTY",
-      "JP": "色は極端な差異を引き起こす",
-      "KR": "색상은 극단적 인 차이를 가져옵니다."
+      "JP": "この配色はエクストリーム難易度の演出です。",
+      "KR": "이 색상은 익스트림 난이도 연출입니다."
     }
   },
   " BAHAMUT IS CASTING  PREPARE YOURSELF ": {
@@ -759,11 +759,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴哈穆特正在准备自己",
-      "TW": "巴哈穆特正在準備自己",
+      "CN": "巴哈姆特正在施法，做好准备！",
+      "TW": "巴哈姆特正在施法，做好準備！",
       "US": "BAHAMUT IS CASTING  PREPARE YOURSELF",
-      "JP": "バハムトは自分自身を準備する。",
-      "KR": "바하무트가 자기 자신을 준비하고 있다."
+      "JP": "バハムトが詠唱中だ。備えろ！",
+      "KR": "바하무트가 시전 중이다. 대비해!"
     }
   },
   " BAHAMUT HAS CAST WIND ": {
@@ -772,11 +772,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴哈穆特城堡风",
-      "TW": "巴哈穆特城堡風",
+      "CN": "巴哈姆特施放了风系魔法！",
+      "TW": "巴哈姆特施放了風系魔法！",
       "US": "BAHAMUT HAS CAST WIND",
-      "JP": "バハムト・ハス・カスト・ウィンド",
-      "KR": "바하무트의 잔디 윈드"
+      "JP": "バハムトが風の魔法を放った！",
+      "KR": "바하무트가 바람 마법을 시전했다!"
     }
   },
   " EXPLOSION IN 130 SECONDS ": {
@@ -785,11 +785,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "130秒内爆炸",
-      "TW": "130秒內爆炸",
+      "CN": "130秒后爆炸！",
+      "TW": "130秒後爆炸！",
       "US": "EXPLOSION IN 130 SECONDS",
-      "JP": "130秒で爆発",
-      "KR": "130초 만에 폭발"
+      "JP": "130秒後に爆発！",
+      "KR": "130초 후 폭발!"
     }
   },
   "  120 SECONDS LEFT ": {
@@ -850,11 +850,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴哈穆特是死头跑步",
-      "TW": "巴哈穆特是死頭跑步",
+      "CN": "巴哈姆特死了，继续跑！",
+      "TW": "巴哈姆特死了，繼續跑！",
       "US": "BAHAMUT IS DEAD  KEEP RUNNING",
-      "JP": "バハムトは死んだ頭を走る。",
-      "KR": "바하무트는 죽은 머리 달리기"
+      "JP": "バハムトを倒した。走り続けろ！",
+      "KR": "바하무트를 쓰러뜨렸다. 계속 달려!"
     }
   },
   " BAHAMUT HAS CAST GRAVITY ": {
@@ -863,11 +863,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴哈穆特的痛苦",
-      "TW": "巴哈穆特的痛苦",
+      "CN": "巴哈姆特施放了重力魔法！",
+      "TW": "巴哈姆特施放了重力魔法！",
       "US": "BAHAMUT HAS CAST GRAVITY",
-      "JP": "バハムトは重さが低い。",
-      "KR": "바하무트는 무거운 무게를 가지고 있다."
+      "JP": "バハムトが重力魔法を放った！",
+      "KR": "바하무트가 중력 마법을 시전했다!"
     }
   },
   " BAHAMUT HAS HEALED 300 HIT POINTS": {
@@ -876,11 +876,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴哈穆特治愈了300点",
-      "TW": "巴哈穆特治癒了300點",
+      "CN": "巴哈姆特恢复了300点生命值。",
+      "TW": "巴哈姆特恢復了300點生命值。",
       "US": "BAHAMUT HAS HEALED 300 HIT POINTS",
-      "JP": "バハムトは300ヒットポイントを回復",
-      "KR": "바하무트는 300 히트 포인트를 치유했다."
+      "JP": "バハムトのHPが300回復した。",
+      "KR": "바하무트가 체력을 300 회복했다."
     }
   }
 }

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "方便",
-      "TW": "方便",
+      "CN": "简单",
+      "TW": "簡單",
       "US": "EASY",
-      "JP": "簡単",
-      "KR": "쉬운"
+      "JP": "イージー",
+      "KR": "쉬움"
     }
   },
   " BLAST DOORS OPEN IN 40 SECONDS ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "40秒内开启布莱斯门",
-      "TW": "40秒內開啟布萊斯門",
+      "CN": "防爆门将在40秒后打开。",
+      "TW": "防爆門將在40秒後開啟。",
       "US": "BLAST DOORS OPEN IN 40 SECONDS",
-      "JP": "ブラストドアは40秒で開きます。",
-      "KR": "블라스트 문은 40초 만에 열립니다."
+      "JP": "防爆扉は40秒後に開きます。",
+      "KR": "방폭문이 40초 후 열립니다."
     }
   },
   " BLAST DOORS OPEN IN 5 SECONDS ": {
@@ -34,8 +34,8 @@
       "CN": "防爆门将在 5 秒后打开！",
       "TW": "防爆門將在 5 秒後打開！",
       "US": "BLAST DOORS OPEN IN 5 SECONDS",
-      "JP": "ブラストドアは5秒で開きます。",
-      "KR": "5초 만에 문을 열어보세요."
+      "JP": "防爆扉は5秒後に開きます。",
+      "KR": "방폭문이 5초 후 열립니다."
     }
   },
   " ELECTRO Materia has been found. ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电气物质已被发现",
-      "TW": "電氣物質已被發現",
+      "CN": "找到了雷电魔晶石。",
+      "TW": "找到了雷電魔晶石。",
       "US": "ELECTRO Materia has been found.",
-      "JP": "電気物質が発見された。",
-      "KR": "전기 물질이 발견되었습니다."
+      "JP": "雷のマテリアが見つかりました。",
+      "KR": "번개 마테리아를 발견했습니다."
     }
   },
   " WIND Materia has been found. ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "WIND Materia 已被发现。",
-      "TW": "WIND Materia 已被發現。",
+      "CN": "找到了疾风魔晶石。",
+      "TW": "找到了疾風魔晶石。",
       "US": "WIND Materia has been found.",
       "JP": "ウィンド・マテリアが見つかりました。",
-      "KR": "윈드 물질이 발견되었습니다."
+      "KR": "바람 마테리아를 발견했습니다."
     }
   },
   "ELEVATOR DOORS: 5 SECONDS": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "升降门:5秒",
-      "TW": "升降門:5秒",
+      "CN": "电梯门：5秒",
+      "TW": "電梯門：5秒",
       "US": "ELEVATOR DOORS: 5 SECONDS",
       "JP": "エレベータードア: 5秒",
       "KR": "엘리베이터 문 : 5초"
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "升降时间:10秒",
-      "TW": "升降時間:10秒",
+      "CN": "电梯将在10秒后出发。",
+      "TW": "電梯將在10秒後出發。",
       "US": "ELEVATOR LEAVING: 10 SECONDS",
-      "JP": "エレベーター: 10秒",
-      "KR": "엘리베이터 탑승 시간 : 10초"
+      "JP": "エレベーターは10秒後に出発します。",
+      "KR": "엘리베이터가 10초 후 출발합니다."
     }
   },
   "MANUAL OVERRIDE: 5 SECONDS": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "手动交付:5秒",
-      "TW": "手動交付:5秒",
+      "CN": "手动接管：5秒",
+      "TW": "手動接管：5秒",
       "US": "MANUAL OVERRIDE: 5 SECONDS",
-      "JP": "手動回収:5秒",
-      "KR": "매뉴얼 오버리드 : 5초"
+      "JP": "手動操作への切り替え：5秒",
+      "KR": "수동 전환: 5초"
     }
   },
   " Congratulations! You have beaten [EASY] ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "恭喜!你打了(EASY)",
-      "TW": "恭喜!你打了(EASY)",
+      "CN": "恭喜通关［简单］难度！",
+      "TW": "恭喜通關［簡單］難度！",
       "US": "Congratulations! You have beaten [EASY]",
-      "JP": "こんにちは! 打ち負かされました(EASY)",
-      "KR": "축하드려요 ᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒᄒ"
+      "JP": "おめでとう！［イージー］をクリアしました！",
+      "KR": "축하합니다! [쉬움] 난이도를 클리어했습니다!"
     }
   },
   " CARGO LIFT STARTS IN 5 SECONDS ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Barrier Materia 已被发现",
-      "TW": "Barrier Materia 已被發現",
+      "CN": "找到了屏障魔晶石。",
+      "TW": "找到了屏障魔晶石。",
       "US": "BARRIER Materia has been found.",
-      "JP": "物質の障壁が見つかりました。",
-      "KR": "배리어 물질이 발견되었습니다."
+      "JP": "バリアのマテリアが見つかりました。",
+      "KR": "배리어 마테리아를 발견했습니다."
     }
   },
   " Round failed! Zombies have reached the objective! ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "MIMIC Materia 已被发现。",
-      "TW": "MIMIC Materia 已被發現。",
+      "CN": "找到了模仿魔晶石。",
+      "TW": "找到了模仿魔晶石。",
       "US": "MIMIC Materia has been found.",
       "JP": "ミミック・マテリアが見つかりました。",
-      "KR": "미미크 물질이 발견되었습니다."
+      "KR": "모방 마테리아를 발견했습니다."
     }
   },
   " FIRE Materia has been found. ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火物被发现了。",
-      "TW": "火物被發現了。",
+      "CN": "找到了火焰魔晶石。",
+      "TW": "找到了火焰魔晶石。",
       "US": "FIRE Materia has been found.",
-      "JP": "火の物質が見つかりました。",
-      "KR": "화재 물질이 발견되었습니다."
+      "JP": "ファイアのマテリアが見つかりました。",
+      "KR": "파이어 마테리아를 발견했습니다."
     }
   }
 }
