@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收集了消防队员",
-      "TW": "一名玩家收集了消防隊員",
+      "CN": "有玩家捡起了火焰法杖。",
+      "TW": "有玩家撿起了火焰法杖。",
       "US": "A player has picked up Fire Staff",
-      "JP": "プレイヤーが消防士を募集",
-      "KR": "플레이어가 화재 직원들을 끌어들였다."
+      "JP": "プレイヤーが炎の杖を拾った。",
+      "KR": "플레이어가 불꽃 지팡이를 주웠습니다."
     }
   },
   " Hold for 30 seconds ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收集了Freeze Staff。",
-      "TW": "一名玩家收集了Freeze Staff。",
+      "CN": "有玩家捡起了冰冻法杖。",
+      "TW": "有玩家撿起了冰凍法杖。",
       "US": "A player has picked up Freeze Staff",
-      "JP": "プレイヤーがフリーズ・スタッフを募集",
-      "KR": "플레이어가 Freeze Staff을 뽑았다."
+      "JP": "プレイヤーが凍結の杖を拾った。",
+      "KR": "플레이어가 빙결 지팡이를 주웠습니다."
     }
   },
   " 5 seconds left ": {
@@ -126,7 +126,7 @@
       "TW": "30 秒後啟動傳送！",
       "US": "Teleport will open in 30 seconds",
       "JP": "30 秒後に転送が作動する！",
-      "KR": "텔레포트는 30초 안에 열립니다."
+      "KR": "30초 후 순간이동이 활성화됩니다."
     }
   },
   " 5 seconds left": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门将在25秒内打开",
-      "TW": "門將在25秒內開啟",
+      "CN": "门将在25秒后打开。",
+      "TW": "門將在25秒後開啟。",
       "US": "The doors will open in 25 seconds",
       "JP": "ドアは25秒で開きます。",
-      "KR": "문은 25초 안에 열립니다."
+      "KR": "25초 후 문이 열립니다."
     }
   }
 }

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "查看进展...",
-      "TW": "檢視進展...",
+      "CN": "正在检查……",
+      "TW": "正在檢查……",
       "US": "VERIFICAÇÃO EM PROGRESSO...",
-      "JP": "進歩を確認する...",
-      "KR": "진보에 대한 검토..."
+      "JP": "確認中……",
+      "KR": "검사 중……"
     }
   },
   "SCANNER IN PROGRESS...": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "进展中的扫描...",
-      "TW": "進展中的掃描...",
+      "CN": "正在扫描……",
+      "TW": "正在掃描……",
       "US": "SCANNER IN PROGRESS...",
-      "JP": "スキャンダル進歩...",
-      "KR": "스캐너가 진행되고 있다."
+      "JP": "スキャン中……",
+      "KR": "스캔 중……"
     }
   },
   "NÍVEL DE INFECÇÃO: DESCONHECIDO": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "感染率:未知",
-      "TW": "感染率:未知",
+      "CN": "感染程度：未知",
+      "TW": "感染程度：未知",
       "US": "NÍVEL DE INFECÇÃO: DESCONHECIDO",
-      "JP": "感染率:未知",
-      "KR": "감염의 수준 : 알려지지 않은"
+      "JP": "感染レベル：不明",
+      "KR": "감염 수준: 알 수 없음"
     }
   },
   "ATENÇÃO: ARMAS DETECTADAS": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "标签: 探测器",
-      "TW": "標籤: 探測器",
+      "CN": "警告：检测到武器",
+      "TW": "警告：偵測到武器",
       "US": "ATENÇÃO: ARMAS DETECTADAS",
-      "JP": "タグ : 探検兵器",
-      "KR": "원제 : ARMAS DETECTADAS"
+      "JP": "警告：武器を検知",
+      "KR": "경고: 무기 감지"
     }
   },
   "LEVEL OF INFECTION: UNKNOWN": {
@@ -60,7 +60,7 @@
       "CN": "感染程度:未知",
       "TW": "感染程度:未知",
       "US": "LEVEL OF INFECTION: UNKNOWN",
-      "JP": "感染率:未知",
+      "JP": "感染レベル：不明",
       "KR": "감염의 수준 : 알려지지 않은"
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "标签: 武装探测",
-      "TW": "標籤: 武裝探測",
+      "CN": "警告：检测到武器",
+      "TW": "警告：偵測到武器",
       "US": "ATTENTION: WEAPONS DETECTED",
-      "JP": "タグ : 武器検出",
-      "KR": "상품명 : 무기 발견"
+      "JP": "警告：武器を検知",
+      "KR": "경고: 무기 감지"
     }
   },
   "MAP MADE BY N!kO  NickMaps": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "图片来源:N!KO 图片来源:NickMaps",
-      "TW": "圖片來源:N!KO 圖片來源:NickMaps",
+      "CN": "地图作者：N!kO、NickMaps",
+      "TW": "地圖作者：N!kO、NickMaps",
       "US": "MAP MADE BY N!kO | NickMaps",
-      "JP": "MAP MADE BY N!KO ニックマップ",
-      "KR": "MAP MADE BY N!KO  ⁇  NickMaps에 의해 만들어진"
+      "JP": "マップ制作：N!kO、NickMaps",
+      "KR": "맵 제작: N!kO, NickMaps"
     }
   },
   "ATENÇÃO - O PORTÃO IRÁ ABRIR EM 20 SEGUNDOS": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉O PORTÃO IRÁ ABRIR IN 20 SECONDS",
-      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉O PORTÃO IRÁ ABRIR IN 20 SECONDS",
+      "CN": "注意：大门将在20秒后打开！",
+      "TW": "注意：大門將在20秒後開啟！",
       "US": "ATENÇÃO - O PORTÃO IRÁ ABRIR EM 20 SEGUNDOS",
-      "JP": "オ・ポルタン・イラが20秒で開放",
-      "KR": "포르투아나 이라가 20초 안에 열리다"
+      "JP": "注意：ゲートは20秒後に開く！",
+      "KR": "주의: 20초 후 정문이 열립니다!"
     }
   },
   "WARNING - BLASTDOOR WILL OPEN IN 20 SECONDS": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告:Blastdoor将在20秒内打开",
-      "TW": "警告:Blastdoor將在20秒內開啟",
+      "CN": "警告：防爆门将在20秒后开启。",
+      "TW": "警告：防爆門將在20秒後開啟。",
       "US": "WARNING - BLASTDOOR WILL OPEN IN 20 SECONDS",
       "JP": "ブラストドアは20秒で開きます。",
-      "KR": "경고 - 블라스트도어는 20 초 안에 열릴 것입니다."
+      "KR": "경고: 방폭문이 20초 후 열립니다."
     }
   },
   "ATENÇÃO - O PORTÃO IRÁ ABRIR EM 10 SEGUNDOS": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉O PORTÃO IRÁ ABRIR IN 10 SECONDS",
-      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉O PORTÃO IRÁ ABRIR IN 10 SECONDS",
+      "CN": "注意：大门将在10秒后打开！",
+      "TW": "注意：大門將在10秒後開啟！",
       "US": "ATENÇÃO - O PORTÃO IRÁ ABRIR EM 10 SEGUNDOS",
-      "JP": "オ・ポルタン・イラが10秒で始まる",
-      "KR": "오 포르투아 이라가 10초 안에 열립니다."
+      "JP": "注意：ゲートは10秒後に開く！",
+      "KR": "주의: 10초 후 정문이 열립니다!"
     }
   },
   "WARNING - BLASTDOOR WILL OPEN IN 10 SECONDS": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告:Blastdoor将在10秒内打开",
-      "TW": "警告:Blastdoor將在10秒內開啟",
+      "CN": "警告：防爆门将在10秒后开启。",
+      "TW": "警告：防爆門將在10秒後開啟。",
       "US": "WARNING - BLASTDOOR WILL OPEN IN 10 SECONDS",
       "JP": "ブラストドアは10秒で開きます。",
-      "KR": "경고 - 블라스트도어는 10 초 안에 열릴 것입니다."
+      "KR": "경고: 방폭문이 10초 후 열립니다."
     }
   },
   "ATENÇÃO - O PORTÃO IRÁ ABRIR EM 30 SEGUNDOS": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首页 〉外文书 〉文学 〉西洋文学 〉O PORTÃO IRÁ ABRIR IN 30 SECONDS",
-      "TW": "首頁 〉外文書 〉文學 〉西洋文學 〉O PORTÃO IRÁ ABRIR IN 30 SECONDS",
+      "CN": "注意：大门将在30秒后打开！",
+      "TW": "注意：大門將在30秒後開啟！",
       "US": "ATENÇÃO - O PORTÃO IRÁ ABRIR EM 30 SEGUNDOS",
-      "JP": "オ・ポルタン・イラが30秒で開放",
-      "KR": "푸르타노 이라가 30초 안에 열리다."
+      "JP": "注意：ゲートは30秒後に開く！",
+      "KR": "주의: 30초 후 정문이 열립니다!"
     }
   },
   "WARNING - BLASTDOOR WILL OPEN IN 30 SECONDS": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告:布拉斯特门将在30秒内打开",
-      "TW": "警告:布拉斯特門將在30秒內開啟",
+      "CN": "警告：防爆门将在30秒后开启。",
+      "TW": "警告：防爆門將在30秒後開啟。",
       "US": "WARNING - BLASTDOOR WILL OPEN IN 30 SECONDS",
       "JP": "ブラストドアは30秒で開きます。",
-      "KR": "경고 - 블라스트도어는 30 초 안에 열릴 것입니다."
+      "KR": "경고: 방폭문이 30초 후 열립니다."
     }
   },
   "ATENÇÃO - O ELEVADOR IRÁ SUBIR EM 10 SEGUNDOS": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇:伊拉克升降者在10秒内降落",
-      "TW": "上一篇:伊拉克升降者在10秒內降落",
+      "CN": "注意：电梯将在10秒后上升！",
+      "TW": "注意：電梯將在10秒後上升！",
       "US": "ATENÇÃO - O ELEVADOR IRÁ SUBIR EM 10 SEGUNDOS",
-      "JP": "エレベーター・イラ・スービー 10秒で",
-      "KR": "엘리바도르 이라가 10초 안에 떨어진다."
+      "JP": "注意：エレベーターは10秒後に上昇する！",
+      "KR": "주의: 10초 후 엘리베이터가 올라갑니다!"
     }
   },
   "WARNING - ELEVATOR WILL START IN 10 SECONDS": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告:电梯将在10秒内启动",
-      "TW": "警告:電梯將在10秒內啟動",
+      "CN": "警告：电梯将在10秒后启动。",
+      "TW": "警告：電梯將在10秒後啟動。",
       "US": "WARNING - ELEVATOR WILL START IN 10 SECONDS",
       "JP": "エレベーターは10秒でスタートします。",
-      "KR": "엘리베이터가 10초 안에 시작될 예정입니다."
+      "KR": "경고: 엘리베이터가 10초 후 움직이기 시작합니다."
     }
   },
   "VOCÊ CHEGOU NA TORRE DE RÁDIO !": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你在广播电台上!",
-      "TW": "你在廣播電臺上!",
+      "CN": "你们到达无线电塔了！",
+      "TW": "你們到達無線電塔了！",
       "US": "VOCÊ CHEGOU NA TORRE DE RÁDIO !",
-      "JP": "ラジオのトーレで選ぶ!",
-      "KR": "라디오의 거리에서 당신을 찾으십시오!"
+      "JP": "無線塔に到着した！",
+      "KR": "무선탑에 도착했습니다!"
     }
   },
   "OS BARCOS IRÃO PARTIR EM 30 SEGUNDOS !": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "伊朗巴科斯将在30秒内出场!",
-      "TW": "伊朗巴科斯將在30秒內出場!",
+      "CN": "船只将在30秒后出发！",
+      "TW": "船隻將在30秒後出發！",
       "US": "OS BARCOS IRÃO PARTIR EM 30 SEGUNDOS !",
-      "JP": "バルコス・イランは30秒で出発!",
-      "KR": "바르코스 이란은 30초 안에 출발한다!"
+      "JP": "船は30秒後に出発する！",
+      "KR": "배가 30초 후 출발합니다!"
     }
   },
   "YOU REACHED THE RADIO TOWER !": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "收到了广播电台!",
-      "TW": "收到了廣播電臺!",
+      "CN": "你们到达无线电塔了！",
+      "TW": "你們到達無線電塔了！",
       "US": "YOU REACHED THE RADIO TOWER !",
-      "JP": "ラジオタワーを訪れた!",
-      "KR": "라디오 타워를 찾아보세요!"
+      "JP": "無線塔に到着した！",
+      "KR": "무선탑에 도착했습니다!"
     }
   },
   "BOATS WILL LEAVE IN 30 SECONDS !": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船只将在30秒内飞行!",
-      "TW": "船隻將在30秒內飛行!",
+      "CN": "船只将在30秒后出发！",
+      "TW": "船隻將在30秒後出發！",
       "US": "BOATS WILL LEAVE IN 30 SECONDS !",
-      "JP": "船は30秒で降りる!",
-      "KR": "배는 30초 안에 출발할 예정입니다!"
+      "JP": "船は30秒後に出発する！",
+      "KR": "배가 30초 후 출발합니다!"
     }
   },
   "O MUNDO ESTARÁ PERDIDO": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "失去的世界",
-      "TW": "失去的世界",
+      "CN": "世界将走向毁灭。",
+      "TW": "世界將走向毀滅。",
       "US": "O MUNDO ESTARÁ PERDIDO",
-      "JP": "失われた世界",
-      "KR": "잃어버린 세상"
+      "JP": "世界は滅びる。",
+      "KR": "세상은 멸망할 것이다."
     }
   },
   "THE WORLD WILL BE LOST": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "世界将失去",
-      "TW": "世界將失去",
+      "CN": "世界将走向毁灭。",
+      "TW": "世界將走向毀滅。",
       "US": "THE WORLD WILL BE LOST",
       "JP": "世界が失われる",
-      "KR": "세상은 잃어버린다"
+      "KR": "세상은 멸망할 것이다."
     }
   },
   "MODO DESTRUIÇÃO FOI ATIVADO": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "福亚特的破坏模式",
-      "TW": "福亞特的破壞模式",
+      "CN": "毁灭模式已启动。",
+      "TW": "毀滅模式已啟動。",
       "US": "MODO DESTRUIÇÃO FOI ATIVADO",
-      "JP": "モード 破壊 フォイ・アティバド",
-      "KR": "모드 파괴 포이 아티바도"
+      "JP": "破壊モードが起動した。",
+      "KR": "파괴 모드가 활성화됐습니다."
     }
   },
   "EXPLOSION OVERRIDE MODE ACTIVATED": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "爆炸转动模式启动",
-      "TW": "爆炸轉動模式啟動",
+      "CN": "爆破强制模式已启动。",
+      "TW": "爆破強制模式已啟動。",
       "US": "EXPLOSION OVERRIDE MODE ACTIVATED",
-      "JP": "エクスペリエンスモード アクティベートモード",
-      "KR": "폭발 전환 모드 활성화"
+      "JP": "爆破オーバーライドモードが起動した。",
+      "KR": "폭발 오버라이드 모드가 활성화됐습니다."
     }
   },
   "ATENÇÃO - O ELEVADOR IRÁ SUBIR EM 30 SEGUNDOS": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇:伊拉克升降30秒内",
-      "TW": "上一篇:伊拉克升降30秒內",
+      "CN": "注意：电梯将在30秒后上升！",
+      "TW": "注意：電梯將在30秒後上升！",
       "US": "ATENÇÃO - O ELEVADOR IRÁ SUBIR EM 30 SEGUNDOS",
-      "JP": "エレベーター・イラ・サビール 30秒で",
-      "KR": "엘리베이터 이라가 30초 안에 굴복한다."
+      "JP": "注意：エレベーターは30秒後に上昇する！",
+      "KR": "주의: 30초 후 엘리베이터가 올라갑니다!"
     }
   },
   "WARNING - ELEVATOR WILL START IN 30 SECONDS": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告:电梯将在30秒内启动",
-      "TW": "警告:電梯將在30秒內啟動",
+      "CN": "警告：电梯将在30秒后启动。",
+      "TW": "警告：電梯將在30秒後啟動。",
       "US": "WARNING - ELEVATOR WILL START IN 30 SECONDS",
       "JP": "エレベーターは30秒でスタートします。",
-      "KR": "엘리베이터는 30초 안에 시작될 예정입니다."
+      "KR": "경고: 엘리베이터가 30초 후 움직이기 시작합니다."
     }
   },
   "ATENÇÃO - A PORTA IRÁ ABRIR EM 15 SEGUNDOS": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一篇: 伊拉的门在15秒内打开",
-      "TW": "下一篇: 伊拉的門在15秒內開啟",
+      "CN": "注意：门将在15秒后打开！",
+      "TW": "注意：門將在15秒後開啟！",
       "US": "ATENÇÃO - A PORTA IRÁ ABRIR EM 15 SEGUNDOS",
-      "JP": "イラクの扉が15秒で開かれる",
-      "KR": "이라크의 포트가 15초 안에 열립니다."
+      "JP": "注意：扉は15秒後に開く！",
+      "KR": "주의: 15초 후 문이 열립니다!"
     }
   },
   "WARNING - DOOR WILL OPEN IN 15 SECONDS": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告 - 门将在15秒内打开",
-      "TW": "警告 - 門將在15秒內開啟",
+      "CN": "警告：门将在15秒后打开。",
+      "TW": "警告：門將在15秒後開啟。",
       "US": "WARNING - DOOR WILL OPEN IN 15 SECONDS",
       "JP": "ドアは15秒で開きます。",
-      "KR": "경고 - 문은 15 초 안에 열립니다."
+      "KR": "경고: 문이 15초 후 열립니다."
     }
   },
   "ATENÇÃO - A GRADE IRÁ ABRIR EM 30 SEGUNDOS": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇:伊拉克一级在30秒内开启",
-      "TW": "上一篇:伊拉克一級在30秒內開啟",
+      "CN": "注意：铁栅门将在30秒后打开！",
+      "TW": "注意：鐵柵門將在30秒後開啟！",
       "US": "ATENÇÃO - A GRADE IRÁ ABRIR EM 30 SEGUNDOS",
-      "JP": "イラクのグレードが30秒で始まる。",
-      "KR": "[중고] 30초 만에 이라크의 한계가 열립니다."
+      "JP": "注意：格子扉は30秒後に開く！",
+      "KR": "주의: 30초 후 철창문이 열립니다!"
     }
   },
   "WARNING - GRATE WILL OPEN IN 30 SECONDS": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告:格雷特将在30秒内打开",
-      "TW": "警告:格雷特將在30秒內開啟",
+      "CN": "警告：铁栅门将在30秒后打开。",
+      "TW": "警告：鐵柵門將在30秒後開啟。",
       "US": "WARNING - GRATE WILL OPEN IN 30 SECONDS",
-      "JP": "グレートは30秒で開きます。",
-      "KR": "경고 - 그레이트는 30 초 안에 열립니다."
+      "JP": "警告：格子扉は30秒後に開く。",
+      "KR": "경고: 철창문이 30초 후 열립니다."
     }
   }
 }
