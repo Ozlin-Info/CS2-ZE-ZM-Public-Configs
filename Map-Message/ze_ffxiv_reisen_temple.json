@@ -7,9 +7,9 @@
     "MultiLang": {
       "CN": "最终幻想14:醴泉神社  Ver 1.0",
       "TW": "最終幻想14:醴泉神社  Ver 1.0",
-      "US": "The Final Fantasy 14:  ⁇ 泉神社 Ver 1.0",
-      "JP": "最終幻想14: ⁇ 泉神社 Ver 1.0",
-      "KR": "최종 환상 14:  ⁇ 泉神社 Ver 1.0"
+      "US": "Final Fantasy XIV: Reisen Temple Ver 1.0",
+      "JP": "ファイナルファンタジーXIV：醴泉神社 Ver 1.0",
+      "KR": "파이널판타지14: 레이센 신사 Ver 1.0"
     }
   },
   " FFXIV_Reisen_Temple  Ver 1.0": {
@@ -22,7 +22,7 @@
       "TW": "FFXIV_Reisen_Temple 版本 1.0",
       "US": "FFXIV_Reisen_Temple  Ver 1.0",
       "JP": "FFXIV_Reisen_Temple バージョン 1.0",
-      "KR": "FFXIV_Reisen_Temple 참조 1.0"
+      "KR": "FFXIV_Reisen_Temple 버전 1.0"
     }
   },
   "Map by @Seth.": {
@@ -46,9 +46,9 @@
     "MultiLang": {
       "CN": "该版本为部分流程前瞻,不代表最终品质.",
       "TW": "該版本為部分流程前瞻,不代表最終品質.",
-      "US": "This version is a preview of some processes and does not represent the final quality.",
-      "JP": "このバージョンは一部のプロセスの前向きであり、最終的な品質を表すものではありません。",
-      "KR": "이 버전은 일부 프로세스의 미래를 나타내고 최종 품질을 나타내지 않습니다."
+      "US": "This build previews part of the map route and does not represent the final quality.",
+      "JP": "このバージョンは攻略ルートの一部を先行公開したもので、最終版の品質を示すものではありません。",
+      "KR": "이 버전은 진행 구간 일부를 미리 공개한 것으로, 최종 품질을 나타내지 않습니다."
     }
   },
   " Hard Mode ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "标签: 光明 第一寺",
-      "TW": "標籤: 光明 第一寺",
+      "CN": "目标：点亮第一座神殿",
+      "TW": "目標：點亮第一座神殿",
       "US": "Objective : Light up the First Temple",
-      "JP": "目標:第一寺を照らす",
-      "KR": "목표 : 첫 번째 성전을 밝히기"
+      "JP": "目標：最初の神殿に明かりを灯す",
+      "KR": "목표: 첫 번째 신전에 불을 밝히세요."
     }
   }
 }

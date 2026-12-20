@@ -18,10 +18,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "从 ze_FFXIV_Wanderers_Palace_v4 升级,由 Altima 创建",
-      "TW": "從 ze_FFXIV_Wanderers_Palace_v4 升級,由 Altima 建立",
+      "CN": "基于 Altima 制作的 ze_FFXIV_Wanderers_Palace_v4 改进",
+      "TW": "基於 Altima 製作的 ze_FFXIV_Wanderers_Palace_v4 改良",
       "US": "Upgrade from ze_FFXIV_Wanderers_Palace_v4 created by Altima",
-      "JP": "ze_FFXIV_Wanderers_Palace_v4 からアップグレードする Altima によって作成された",
+      "JP": "Altima が制作した ze_FFXIV_Wanderers_Palace_v4 の改良版",
       "KR": "Altima가 제작한 ze_FFXIV_Wanderers_Palace_v4의 개량판입니다."
     }
   },
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图由 Runa & Tenshi 引导和修复。",
-      "TW": "地圖由 Runa & Tenshi 引導和修復。",
+      "CN": "地图由 Runa 和 Tenshi 移植并重制。",
+      "TW": "地圖由 Runa 和 Tenshi 移植並重製。",
       "US": "Map ported and remade by Runa & Tenshi.",
-      "JP": "地図は、Runa & Tenshiによってポートされ、修正されています。",
-      "KR": "지도는 Runa & Tenshi에 의해 포트 및 수정되었습니다."
+      "JP": "マップの移植・リメイク：Runa & Tenshi",
+      "KR": "맵 이식 및 리메이크: Runa & Tenshi."
     }
   },
   "Boat will leave in 15 seconds": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船将在15秒内离开",
-      "TW": "船將在15秒內離開",
+      "CN": "船将在 15 秒后出发。",
+      "TW": "船將在 15 秒後出發。",
       "US": "Boat will leave in 15 seconds",
       "JP": "船は15秒で出発する。",
-      "KR": "배는 15초 안에 떠날 것이다."
+      "KR": "배는 15초 후에 출발합니다."
     }
   },
   " Normal ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "正常",
-      "TW": "正常",
+      "CN": "普通",
+      "TW": "普通",
       "US": "Normal",
-      "JP": "正常",
-      "KR": "정상적인"
+      "JP": "ノーマル",
+      "KR": "일반"
     }
   },
   "A player has picked up Radiant Finale(Ammo)": {
@@ -100,7 +100,7 @@
       "TW": "一名玩家收到了Doton(Dirt)",
       "US": "A player has picked up Doton(Dirt)",
       "JP": "プレイヤーがDoton(Dirt)を獲得",
-      "KR": "한 플레이어가 Doton(Dirt)을 뽑았습니다."
+      "KR": "플레이어 한 명이 Doton(Dirt)을 획득했습니다."
     }
   },
   "A player has picked up High Thunder Ⅱ(Thunder)": {
@@ -112,7 +112,7 @@
       "CN": "玩家收集了High Thunder II(Thunder)",
       "TW": "玩家收集了High Thunder II(Thunder)",
       "US": "A player has picked up High Thunder Ⅱ(Thunder)",
-      "JP": "プレイヤーがハイ・トゥンダーII(Thunder)を獲得",
+      "JP": "プレイヤーが High Thunder Ⅱ(Thunder) を獲得！",
       "KR": "한 플레이어가 High Thunder II(Thunder)를 획득했습니다."
     }
   },
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Lalafel:请把我带到冒险中!!!",
-      "TW": "Lalafel:請把我帶到冒險中!!!",
+      "CN": "拉拉菲尔：请带我一起去冒险吧！！！",
+      "TW": "拉拉菲爾：請帶我一起去冒險吧！！！",
       "US": "Lalafel: Please take me on the adventure together!!!",
       "JP": "ララフェル:私を冒険に連れて行ってください!!!",
-      "KR": "Lalafel : 저를 함께 모험에 데려가 주시기 바랍니다!!!"
+      "KR": "라라펠: 저도 모험에 데려가 주세요!!!"
     }
   }
 }

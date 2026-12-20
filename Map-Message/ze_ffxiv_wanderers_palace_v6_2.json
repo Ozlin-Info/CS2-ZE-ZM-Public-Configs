@@ -44,10 +44,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢 - 蒂安利",
-      "TW": "特別感謝 - 蒂安利",
+      "CN": "特别感谢 Tianli",
+      "TW": "特別感謝 Tianli",
       "US": "Special thanks - Tianli",
-      "JP": "特別感謝 - ティアニー",
+      "JP": "スペシャルサンクス：Tianli",
       "KR": "특별한 감사 - 티안리"
     }
   },
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图由 Waffel 提供. 感谢 NiceShot, koen 和 jaek 为帮助。",
-      "TW": "地圖由 Waffel 提供. 感謝 NiceShot, koen 和 jaek 為幫助。",
+      "CN": "由 Waffel 移植。感谢 NiceShot、koen 和 jaek 的帮助。",
+      "TW": "由 Waffel 移植。感謝 NiceShot、koen 和 jaek 的協助。",
       "US": "Map ported by Waffel. Thanks to NiceShot, koen and jaek for helping.",
-      "JP": "マップはワフェルによって提供され、NiceShotのおかげで、コインとジャックは助けを求めてきました。",
-      "KR": "덕분에 NiceShot, koen 및 jaek 도움."
+      "JP": "マップ移植：Waffel。協力してくれた NiceShot、koen、jaek に感謝。",
+      "KR": "맵 이식: Waffel. 도와주신 NiceShot, koen, jaek에게 감사드립니다."
     }
   },
   " Map Update: 24/04/25 ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "奥普斯",
-      "TW": "奧普斯",
+      "CN": "哎呀",
+      "TW": "哎呀",
       "US": "Oops",
-      "JP": "オープン",
-      "KR": "오프스"
+      "JP": "おっと",
+      "KR": "앗"
     }
   },
   "and i m tired too ": {
@@ -125,7 +125,7 @@
       "CN": "我为我的谎言道歉",
       "TW": "我為我的謊言道歉",
       "US": "I apologize for my lie",
-      "JP": "わたしの嘘に謝る。",
+      "JP": "嘘をついてごめんなさい。",
       "KR": "내 거짓말에 대해 사과한다."
     }
   },
@@ -138,8 +138,8 @@
       "CN": "此版本是 v6_2 而不是 v7 xD",
       "TW": "此版本是 v6_2 而不是 v7 xD",
       "US": "cuz this version is v6_2 instead of v7 xD",
-      "JP": "このバージョンは v6_2 ではなく v7 xD です。",
-      "KR": "이 버전은 v6_2 대신 v7 xD입니다."
+      "JP": "だって、このバージョンは v7 じゃなくて v6_2 だから xD",
+      "KR": "이 버전은 v7이 아니라 v6_2거든요 xD"
     }
   },
   "Good luck wanderers.": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "祝你好运,行人。",
-      "TW": "祝你好運,行人。",
+      "CN": "冒险者们，祝你们好运。",
+      "TW": "冒險者們，祝你們好運。",
       "US": "Good luck wanderers.",
-      "JP": "おめでとう、ウォーター。",
-      "KR": "행운의 걷기사들"
+      "JP": "旅人たちよ、幸運を！",
+      "KR": "방랑자 여러분, 행운을 빕니다."
     }
   },
   "!daniel": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "丹尼尔",
-      "TW": "丹尼爾",
+      "CN": "!daniel",
+      "TW": "!daniel",
       "US": "!daniel",
-      "JP": "ダニエル",
-      "KR": "다니엘"
+      "JP": "!daniel",
+      "KR": "!daniel"
     }
   },
   "Slay goober": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "滑雪谷歌",
-      "TW": "滑雪谷歌",
+      "CN": "击杀 goober",
+      "TW": "擊殺 goober",
       "US": "Slay goober",
-      "JP": "スライ・ゴーバー",
-      "KR": "슬라이 고버"
+      "JP": "goober を倒せ",
+      "KR": "goober를 처치하세요"
     }
   }
 }
