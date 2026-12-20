@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到NEO EXUYAN的城市",
-      "TW": "歡迎來到NEO EXUYAN的城市",
+      "CN": "欢迎来到 NEO EXUYAN。",
+      "TW": "歡迎來到 NEO EXUYAN。",
       "US": "Welcome to the city of  NEO EXUYAN",
       "JP": "NEO EXUYAN へようこそ。",
       "KR": "NEO EXUYAN에 오신 것을 환영합니다."
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这个城市里有一个致命不可见的气体,看起来很危险,快速移动!",
-      "TW": "這個城市裡有一個致命不可見的氣體,看起來很危險,快速移動!",
+      "CN": "城里有看不见的致命毒气，快走！",
+      "TW": "城裡有看不見的致命毒氣，快走！",
       "US": "There is a deadly invisible gas in this city, it seems dangerous, move quickly!",
-      "JP": "この街には、致命的に見えないガスがあり、危険に見えるので、急速に移動します!",
-      "KR": "이 도시에는 치명적으로 보이지 않는 가스가 있습니다, 그것은 위험한 것처럼 보입니다, 빠르게 이동!"
+      "JP": "この街には目に見えない致死性のガスがある。急げ！",
+      "KR": "이 도시에는 눈에 보이지 않는 치명적인 가스가 있어. 서둘러!"
     }
   },
   "The gas has turned some of our squad into ZOMBIES": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这个门很快就打开了,抓住这个桥!",
-      "TW": "這個門很快就開啟了,抓住這個橋!",
+      "CN": "大门快开了，守住这座桥！",
+      "TW": "大門快開了，守住這座橋！",
       "US": "This gate will open soon, hold this bridge!",
-      "JP": "この門はすぐに開く、この橋を握りなさい!",
-      "KR": "이 문은 곧 열릴 것입니다, 이 다리를 붙잡으십시오!"
+      "JP": "もうすぐ門が開く。この橋を守れ！",
+      "KR": "곧 문이 열린다. 이 다리를 지켜!"
     }
   },
   "Call the elevator, we can hack the console over there to make it faster": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "呼叫电梯,我们可以攻击控制台,让它更快。",
-      "TW": "呼叫電梯,我們可以攻擊控制檯,讓它更快。",
+      "CN": "呼叫电梯，破解那边的控制台可以让它快点到。",
+      "TW": "呼叫電梯，破解那邊的控制台可以讓它快點到。",
       "US": "Call the elevator, we can hack the console over there to make it faster",
       "JP": "エレベーターを呼び、そこでコンソールをハッキングして、より速くする。",
       "KR": "엘리베이터를 호출, 우리는 더 빠르게 만들기 위해 콘솔을 해킹 할 수 있습니다"
@@ -99,8 +99,8 @@
       "CN": "时间减少10秒",
       "TW": "時間減少10秒",
       "US": "TIME REDUCED BY 10 SECONDS",
-      "JP": "時間は10秒で短縮",
-      "KR": "시간은 10초로 줄어든다."
+      "JP": "待ち時間が10秒短縮された。",
+      "KR": "대기 시간이 10초 줄었습니다."
     }
   },
   "Elevator has been called, hold here!": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯已被召回,请留在这里!",
-      "TW": "電梯已被召回,請留在這裡!",
+      "CN": "已呼叫电梯，守在这里！",
+      "TW": "已呼叫電梯，守在這裡！",
       "US": "Elevator has been called, hold here!",
-      "JP": "エレベーターが呼ばれ、ここにいてください!",
-      "KR": "엘리베이터가 전화를 받았습니다, 여기에 머무르십시오!"
+      "JP": "エレベーターを呼んだ。ここを守れ！",
+      "KR": "엘리베이터를 불렀다. 여기서 버텨!"
     }
   },
   "Hold the upper walkway, the door should open soon": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持上步道,门应该很快打开",
-      "TW": "保持上步道,門應該很快開啟",
+      "CN": "守住上层通道，门应该快开了。",
+      "TW": "守住上層通道，門應該快開了。",
       "US": "Hold the upper walkway, the door should open soon",
-      "JP": "上の歩道を保持し、ドアはすぐに開くべきです。",
-      "KR": "상단 도로를 유지하십시오, 문은 곧 열어야합니다."
+      "JP": "上層通路を守れ。扉はもうすぐ開くはずだ。",
+      "KR": "상층 통로를 지켜. 곧 문이 열릴 거야."
     }
   },
   "Exit door opens soon, hold them off here": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "外出门即将开放,请在这里关闭",
-      "TW": "外出門即將開放,請在這裡關閉",
+      "CN": "出口快开了，在这里挡住它们！",
+      "TW": "出口快開了，在這裡擋住牠們！",
       "US": "Exit door opens soon, hold them off here",
       "JP": "出口の扉がもうすぐ開く。ここで敵を食い止めろ！",
-      "KR": "출구 문이 곧 열리니 여기서 닫으세요."
+      "KR": "곧 출구가 열린다. 여기서 저놈들을 막아!"
     }
   },
   "Some of you must split off into the vents, maybe we can open the door from there!": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你们中的一些人必须分裂到风中,也许我们可以从那里打开门!",
-      "TW": "你們中的一些人必須分裂到風中,也許我們可以從那裡開啟門!",
+      "CN": "分几个人进通风管，或许能从那边开门！",
+      "TW": "分幾個人進通風管，或許能從那邊開門！",
       "US": "Some of you must split off into the vents, maybe we can open the door from there!",
-      "JP": "あなたがたの一部は風に分裂しなければならない、おそらく私たちはそこから扉を開くことができます!",
-      "KR": "여러분 중 일부는 바람에 흩어져 있어야합니다, 어쩌면 우리는 거기에서 문을 열 수 있습니다!"
+      "JP": "何人かは通気ダクトへ回れ。向こうから扉を開けられるかもしれない！",
+      "KR": "몇 명은 환기구로 들어가. 거기서 문을 열 수 있을지도 몰라!"
     }
   },
   "It should regroup us after this door...": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "快点开门!快点开门!",
-      "TW": "快點開門!快點開門!",
+      "CN": "搞定了！门应该快开了。",
+      "TW": "搞定了！門應該快開了。",
       "US": "We got it! Door should open soon",
-      "JP": "あっという間にドアが開かれる!",
-      "KR": "곧 문을 열어야 할 것 같아요~"
+      "JP": "やった！ もうすぐ扉が開くはずだ。",
+      "KR": "됐다! 곧 문이 열릴 거야."
     }
   },
   "This should lead us into the parking lot, and into the greater downtown district!": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这应该引导我们到停车场,以及更大的中心区!",
-      "TW": "這應該引導我們到停車場,以及更大的中心區!",
+      "CN": "这条路应该通往停车场，然后进入市中心！",
+      "TW": "這條路應該通往停車場，然後進入市中心！",
       "US": "This should lead us into the parking lot, and into the greater downtown district!",
-      "JP": "これは、駐車場に、そしてより大きな中心部地区に私たちを導くべきです!",
-      "KR": "이것은 우리를 주차장으로, 그리고 더 큰 중앙 지역으로 이끌어야합니다!"
+      "JP": "この先は駐車場、その先は中心街に通じているはずだ！",
+      "KR": "이쪽으로 가면 주차장을 지나 도심으로 갈 수 있을 거야!"
     }
   },
   "The sewers should be right behind this door": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "出门门在我们面前应该很快打开,抵抗!",
-      "TW": "出門門在我們面前應該很快開啟,抵抗!",
+      "CN": "前面的出口快开了，守住！",
+      "TW": "前面的出口快開了，守住！",
       "US": "Exit door ahead of us should open soon, resist!",
-      "JP": "私たちの前で出口ドアはすぐに開くべきです、抵抗!",
-      "KR": "우리 앞의 출구 문은 곧 열려 있어야합니다, 저항!"
+      "JP": "正面の出口はもうすぐ開く。持ちこたえろ！",
+      "KR": "앞쪽 출구가 곧 열릴 거야. 버텨!"
     }
   },
   "This small side door should take us into a maintenance area": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "又一扇门?保持一点时间!",
-      "TW": "又一扇門?保持一點時間!",
+      "CN": "又一道门？再守一会儿！",
+      "TW": "又一道門？再守一會兒！",
       "US": "Another door? Hold a bit longer!",
-      "JP": "もう一つのドア? もう少し長く続ける!",
-      "KR": "또 하나의 문을 두드리며 조금 더 오래 걸리세요!"
+      "JP": "また扉か？ もう少し持ちこたえろ！",
+      "KR": "또 문이야? 조금만 더 버텨!"
     }
   },
   "The next door seems to be jammed, perhaps we can open it faster?": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一扇门似乎被打破了,也许我们可以更快地打开它吗?",
-      "TW": "下一扇門似乎被打破了,也許我們可以更快地開啟它嗎?",
+      "CN": "下一道门好像卡住了，能想办法快点打开吗？",
+      "TW": "下一道門好像卡住了，能想辦法快點打開嗎？",
       "US": "The next door seems to be jammed, perhaps we can open it faster?",
-      "JP": "次のドアが閉まっているように見えますが、もっと早く開けることができますか?",
-      "KR": "다음 문이 흔들리는 것처럼 보인다, 아마도 우리는 더 빨리 열 수 있습니까?"
+      "JP": "次の扉が引っかかっているようだ。早く開ける方法はないか？",
+      "KR": "다음 문이 걸린 것 같아. 더 빨리 열 방법 없을까?"
     }
   },
   "The canals! NeoKowloon should be close by": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "通道!新科隆应该靠近",
-      "TW": "通道!新科隆應該靠近",
+      "CN": "是运河！NeoKowloon 应该就在附近。",
+      "TW": "是運河！NeoKowloon 應該就在附近。",
       "US": "The canals! NeoKowloon should be close by",
-      "JP": "チャンネル! ニューコウロンは近づくべき",
-      "KR": "채널!NeoKowloon은 가까이 있어야합니다"
+      "JP": "運河だ！ NeoKowloonは近いはずだ。",
+      "KR": "운하다! NeoKowloon이 가까울 거야."
     }
   },
   "The back entrance to NeoKowloon! Resist until it opens": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "背部入口到 NeoKowloon! 抵抗,直到它打开",
-      "TW": "背部入口到 NeoKowloon! 抵抗,直到它開啟",
+      "CN": "NeoKowloon 的后门！守到门开。",
+      "TW": "NeoKowloon 的後門！守到門開。",
       "US": "The back entrance to NeoKowloon! Resist until it opens",
-      "JP": "NeoKowloonへの裏入り口!開くまで抵抗します。",
-      "KR": "NeoKowloon의 뒤쪽 입구! 열릴 때까지 저항"
+      "JP": "NeoKowloonの裏口だ！ 開くまで持ちこたえろ。",
+      "KR": "NeoKowloon의 뒷문이다! 열릴 때까지 버텨."
     }
   },
   "There is a high concentration of toxicgas here, move quickly!": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这里有高浓度的毒素,快速移动!",
-      "TW": "這裡有高濃度的毒素,快速移動!",
+      "CN": "这里的毒气浓度很高，快走！",
+      "TW": "這裡的毒氣濃度很高，快走！",
       "US": "There is a high concentration of toxicgas here, move quickly!",
-      "JP": "ここでは毒素の濃度が高いので、急いで動きましょう!",
-      "KR": "여기에 독소의 높은 농도가 있습니다, 빠르게 이동!"
+      "JP": "ここは有毒ガスが濃い。急げ！",
+      "KR": "여긴 유독가스 농도가 높아. 서둘러!"
     }
   },
   "The navigation algorithm is scrambled in here, we must keep moving": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "导航算法在这里被打破,我们必须继续移动",
-      "TW": "導航演算法在這裡被打破,我們必須繼續移動",
+      "CN": "这里的导航算法被干扰了，我们得继续前进。",
+      "TW": "這裡的導航演算法被干擾了，我們得繼續前進。",
       "US": "The navigation algorithm is scrambled in here, we must keep moving",
-      "JP": "ナビゲーションアルゴリズムがここにスキャンダルされているので、動き続ける必要があります。",
-      "KR": "탐색 알고리즘은 여기에서 흔들리고, 우리는 계속 이동해야합니다."
+      "JP": "ここではナビゲーションが乱れている。先へ進むぞ。",
+      "KR": "여기선 내비게이션이 교란됐어. 계속 움직여."
     }
   },
   "The exit should be on our left, climb through the wires!": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "通道的桥梁应该很快开放。",
-      "TW": "通道的橋樑應該很快開放。",
+      "CN": "跨过运河的桥应该快开放了。",
+      "TW": "跨過運河的橋應該快開放了。",
       "US": "The bridge across the canals should open shortly",
-      "JP": "チャンネルを越える橋は、すぐに開くべきです。",
-      "KR": "채널을 통한 다리가 곧 열려 있어야 합니다."
+      "JP": "運河に架かる橋はもうすぐ通れるはずだ。",
+      "KR": "운하를 건너는 다리가 곧 열릴 거야."
     }
   },
   "The bridge's exit doors should be opening soon": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这条漫长的步行路应该带我们到Prey Plaza的侧入口",
-      "TW": "這條漫長的步行路應該帶我們到Prey Plaza的側入口",
+      "CN": "沿这条长走道上去，应该能到 Prey Plaza 的侧门。",
+      "TW": "沿這條長走道上去，應該能到 Prey Plaza 的側門。",
       "US": "This long walkway should take us up to the side entrance of Prey Plaza",
       "JP": "この長い歩道は、Prey Plazaのサイド入り口に私たちを連れて行くべきです。",
-      "KR": "이 긴 산책은 Prey Plaza의 측면 입구까지 우리를 데려 갈 것입니다."
+      "KR": "이 긴 통로를 따라 올라가면 Prey Plaza의 옆문에 닿을 거야."
     }
   },
   "Hold this wide walkway! The door will open soon": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个宽阔的步行路线!门很快就会打开",
-      "TW": "保持這個寬闊的步行路線!門很快就會開啟",
+      "CN": "守住这条宽走道！门快开了。",
+      "TW": "守住這條寬走道！門快開了。",
       "US": "Hold this wide walkway! The door will open soon",
-      "JP": "長い道を歩いてください! ドアはすぐに開きます。",
-      "KR": "이 넓은 도로를 유지하십시오!문은 곧 열릴 것입니다"
+      "JP": "この広い通路を守れ！ 扉はもうすぐ開く。",
+      "KR": "이 넓은 통로를 지켜! 곧 문이 열린다."
     }
   },
   "The gate should open soon!": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "酒吧应该很快打开,抵抗!",
-      "TW": "酒吧應該很快開啟,抵抗!",
+      "CN": "酒吧应该快开门了，守住！",
+      "TW": "酒吧應該快開門了，守住！",
       "US": "The Bar should open shortly, resist!",
-      "JP": "バーはすぐにオープンし、抵抗する!",
-      "KR": "술집은 곧 열려 있어야 하며, 저항해야 합니다!"
+      "JP": "バーはもうすぐ開くはずだ。持ちこたえろ！",
+      "KR": "술집 문이 곧 열릴 거야. 버텨!"
     }
   },
   "We have to hold both entrances to the bar! We cannot let them it at any cost!": {
@@ -421,11 +421,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们必须保留两个入口到酒吧!我们不能让他们付出任何代价!",
-      "TW": "我們必須保留兩個入口到酒吧!我們不能讓他們付出任何代價!",
+      "CN": "守住酒吧的两个入口！不惜一切代价，别让它们进来！",
+      "TW": "守住酒吧的兩個入口！不惜一切代價，別讓牠們進來！",
       "US": "We have to hold both entrances to the bar! We cannot let them it at any cost!",
-      "JP": "バーへの入り口を両方保有しなければならない! 何の費用も許せない!",
-      "KR": "우리는 바에 두 개의 입구를 유지해야합니다!우리는 그들에게 아무런 비용으로 그것을 허용 할 수 없습니다!"
+      "JP": "バーの入口を両方守れ！ 何があっても奴らを入れるな！",
+      "KR": "술집 입구 두 곳을 모두 지켜! 무슨 일이 있어도 저놈들을 들이지 마!"
     }
   },
   "Back room is opening soon": {
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "房间即将开放",
-      "TW": "房間即將開放",
+      "CN": "里间快开了。",
+      "TW": "裡間快開了。",
       "US": "Back room is opening soon",
-      "JP": "部屋はすぐに開きます。",
-      "KR": "방은 곧 열립니다."
+      "JP": "奥の部屋はもうすぐ開く。",
+      "KR": "안쪽 방이 곧 열립니다."
     }
   },
   "The bar's exit hatch should be opening shortly, this should lead us to the upper walkway!": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "酒吧的出门帽子应该很快开放,这应该引导我们到上步道!",
-      "TW": "酒吧的出門帽子應該很快開放,這應該引導我們到上步道!",
+      "CN": "酒吧的出口舱门快开了，应该能通往上层走道！",
+      "TW": "酒吧的出口艙門快開了，應該能通往上層走道！",
       "US": "The bar's exit hatch should be opening shortly, this should lead us to the upper walkway!",
       "JP": "バーの出口ハッチはすぐに開くべきであり、これは上歩道へと導くべきです!",
-      "KR": "바의 출구 헬멧은 짧은 시간에 열려 있어야합니다, 이것은 우리를 위로 걸어 가야합니다!"
+      "KR": "술집의 출구 해치가 곧 열릴 거야. 상층 통로로 이어질 거야!"
     }
   },
   "Be careful about these sidedoors, they look like shortcuts!": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "要小心这些侧门,它们看起来像短片!",
-      "TW": "要小心這些側門,它們看起來像短片!",
+      "CN": "小心这些侧门，看起来像是近路！",
+      "TW": "小心這些側門，看起來像是近路！",
       "US": "Be careful about these sidedoors, they look like shortcuts!",
-      "JP": "これらのサイドドアに気をつけて、彼らは短縮のように見える!",
-      "KR": "이 측면에 조심하십시오, 그들은 짧은 것처럼 보입니다!"
+      "JP": "脇の扉に気をつけろ。近道みたいだ！",
+      "KR": "옆문을 조심해. 지름길처럼 보여!"
     }
   },
   "Aha! This vent! It should take us back outside": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
-      "TW": "啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊",
+      "CN": "找到了！这条通风管应该能通回室外。",
+      "TW": "找到了！這條通風管應該能通回室外。",
       "US": "Aha! This vent! It should take us back outside",
-      "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
-      "KR": "ᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏᄏ"
+      "JP": "あったぞ！ この通気ダクトから外へ戻れそうだ。",
+      "KR": "찾았다! 이 환기구로 다시 밖에 나갈 수 있겠어."
     }
   },
   "The upper walkway door should open soon": {
@@ -486,11 +486,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路径门将很快开放",
-      "TW": "路徑門將很快開放",
+      "CN": "上层走道的门应该快开了。",
+      "TW": "上層走道的門應該快開了。",
       "US": "The upper walkway door should open soon",
       "JP": "上の通路ドアは、すぐに開くべきです。",
-      "KR": "곧 상단 도로 문이 열려 있어야 합니다."
+      "KR": "상층 통로의 문이 곧 열릴 거야."
     }
   },
   "Watch out the for that vent! It's looking a bit suspicious": {
@@ -499,11 +499,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "看吧!这看起来有点可疑。",
-      "TW": "看吧!這看起來有點可疑。",
+      "CN": "小心那个通风口！看起来有点可疑。",
+      "TW": "小心那個通風口！看起來有點可疑。",
       "US": "Watch out the for that vent! It's looking a bit suspicious",
-      "JP": "見て見て見て見て見て見て見て見て見て見て見て",
-      "KR": "그 밖으로 나가보세요!그것은 조금 의심스러운 보인다!"
+      "JP": "あの通気口に気をつけろ！ 何か怪しい。",
+      "KR": "저 환기구를 조심해! 뭔가 수상해."
     }
   },
   "The second upper walkway door should open soon": {
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "二楼上门即将开放",
-      "TW": "二樓上門即將開放",
+      "CN": "上层走道的第二道门应该快开了。",
+      "TW": "上層走道的第二道門應該快開了。",
       "US": "The second upper walkway door should open soon",
       "JP": "上層通路の二つ目の扉はまもなく開くはずだ。",
-      "KR": "두 번째 상단 도로 문은 곧 열릴 것입니다."
+      "KR": "상층 통로의 두 번째 문이 곧 열릴 거야."
     }
   },
   "The door should open shortly, this should take to the Apartment Complex": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯被召回,应该很快到达",
-      "TW": "電梯被召回,應該很快到達",
+      "CN": "已经叫了电梯，应该快到了。",
+      "TW": "已經叫了電梯，應該快到了。",
       "US": "The elevator has been called, it should arrive shortly",
       "JP": "エレベーターが呼ばれ、すぐに到着する。",
-      "KR": "엘리베이터가 전화를 받았고, 곧 도착해야합니다."
+      "KR": "엘리베이터를 불렀어. 곧 도착할 거야."
     }
   },
   "This... isn't the correct floor?": {
@@ -564,11 +564,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这个......不是正确的地板吗?",
-      "TW": "這個......不是正確的地板嗎?",
+      "CN": "这里……不是我们要去的楼层？",
+      "TW": "這裡……不是我們要去的樓層？",
       "US": "This... isn't the correct floor?",
-      "JP": "これ...正しい床じゃないの?",
-      "KR": "이 ... 올바른 바닥이 아닌가요?"
+      "JP": "ここは……目的の階じゃないのか？",
+      "KR": "여기…… 우리가 갈 층이 아닌가?"
     }
   },
   "WATCH OUT! HOLD THE ELEVATOR!": {
@@ -580,8 +580,8 @@
       "CN": "小心！守住电梯！",
       "TW": "小心！守住電梯！",
       "US": "WATCH OUT! HOLD THE ELEVATOR!",
-      "JP": "エレベーターを守って!",
-      "KR": "엘리베이터를 지켜보세요! 엘리베이터를 지켜보세요!"
+      "JP": "気をつけろ！ エレベーターを守れ！",
+      "KR": "조심해! 엘리베이터를 지켜!"
     }
   },
   "This floor is the right floor, but be careful of more zombies from the same side!": {
@@ -590,11 +590,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这个楼是正确的楼,但要小心更多的僵尸从同一侧!",
-      "TW": "這個樓是正確的樓,但要小心更多的殭屍從同一側!",
+      "CN": "这次楼层对了，但小心同一侧还有僵尸过来！",
+      "TW": "這次樓層對了，但小心同一側還有殭屍過來！",
       "US": "This floor is the right floor, but be careful of more zombies from the same side!",
-      "JP": "この床は正しい床ですが、同じ側のゾンビをもっと気をつけてください!",
-      "KR": "이 바닥은 올바른 바닥이지만 동일한 측면에서 더 많은 좀비에 대해 조심하십시오!"
+      "JP": "この階で合っているが、同じ側からさらにゾンビが来るぞ。気をつけろ！",
+      "KR": "이번 층은 맞아. 하지만 같은 쪽에서 좀비가 더 오니 조심해!"
     }
   },
   "The doors behind us are opening! Get out quickly!": {
@@ -606,7 +606,7 @@
       "CN": "我们背后的门已经开了!快走吧!",
       "TW": "我們背後的門已經開了!快走吧!",
       "US": "The doors behind us are opening! Get out quickly!",
-      "JP": "ドアがオープン!早く出る!",
+      "JP": "後ろの扉が開くぞ！ 急いで出ろ！",
       "KR": "우리 뒤의 문이 열려있다! 빠르게 나가라!"
     }
   },
@@ -629,11 +629,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个房间!这应该直接引导我们进入工业部门",
-      "TW": "保持這個房間!這應該直接引導我們進入工業部門",
+      "CN": "守住这个房间！这条路应该直通工业区。",
+      "TW": "守住這個房間！這條路應該直通工業區。",
       "US": "Hold this room! This should lead us directly into the Industrial Sector",
-      "JP": "この部屋を保つ!これは私たちを直接産業部門に導くべきです。",
-      "KR": "이 방을 지키십시오!이것은 우리를 직접 산업 부문으로 이끌어야합니다."
+      "JP": "この部屋を守れ！ ここから工業地区に直行できるはずだ。",
+      "KR": "이 방을 지켜! 여기서 바로 산업 지구로 갈 수 있을 거야."
     }
   },
   "We have no time to visit the lab, but we can use these corridors to reach the Industrial Sector": {
@@ -655,10 +655,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "穿越这条路应该帮助我们,抵抗,直到门打开!",
-      "TW": "穿越這條路應該幫助我們,抵抗,直到門開啟!",
+      "CN": "从这条走道过去应该能前进，守到门开！",
+      "TW": "從這條走道過去應該能前進，守到門開！",
       "US": "Crossing this walkway should help us, resist until the door opens!",
-      "JP": "この歩道を渡ることは、ドアが開くまで、我々を助けるべきだ!",
+      "JP": "この通路を渡れば先へ進めるはずだ。扉が開くまで持ちこたえろ！",
       "KR": "이 도로를 건너면 문이 열릴 때까지 저항해야합니다!"
     }
   },
@@ -668,11 +668,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "继续保持它们!我们在我们的目的地有兴趣",
-      "TW": "繼續保持它們!我們在我們的目的地有興趣",
+      "CN": "继续挡住它们！我们快到目的地了。",
+      "TW": "繼續擋住牠們！我們快到目的地了。",
       "US": "Keep holding them off! We're nearly at our destination",
-      "JP": "こんにちは! こんにちは! こんにちは! こんにちは! こんにちは!",
-      "KR": "그들을 멈추게하십시오!우리는 우리의 목적지에 대해 확신합니다."
+      "JP": "奴らを食い止めろ！ 目的地はもうすぐだ。",
+      "KR": "저놈들을 계속 막아! 목적지에 거의 왔어."
     }
   },
   "These doors will take a long time to open, hold 'em off!": {
@@ -681,11 +681,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这些门需要很长时间才能打开,保持“开门”!",
-      "TW": "這些門需要很長時間才能開啟,保持“開門”!",
+      "CN": "这几道门要很久才开，挡住它们！",
+      "TW": "這幾道門要很久才開，擋住牠們！",
       "US": "These doors will take a long time to open, hold 'em off!",
-      "JP": "これらのドアは開くのに長い時間がかかるでしょう、それを止めてください!",
-      "KR": "이 문은 오래 걸릴 것입니다 열기, 멈추십시오!"
+      "JP": "扉が開くまで時間がかかる。奴らを食い止めろ！",
+      "KR": "문이 열리려면 오래 걸려. 저놈들을 막아!"
     }
   },
   "A skilled hacker may be able to reduce the timer using that console!": {
@@ -694,8 +694,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "熟练的黑客可能能够使用该控制台减少时间表!",
-      "TW": "熟練的駭客可能能夠使用該控制檯減少時間表!",
+      "CN": "熟练的黑客也许能用那台控制台缩短倒计时！",
+      "TW": "熟練的駭客也許能用那台控制台縮短倒數！",
       "US": "A skilled hacker may be able to reduce the timer using that console!",
       "JP": "熟練したハッカーは、そのコンソールを使用してタイマーを減らすことができます!",
       "KR": "숙련 된 해커가 그 콘솔을 사용하여 타이머를 줄일 수 있습니다!"
@@ -710,8 +710,8 @@
       "CN": "时间减少15秒",
       "TW": "時間減少15秒",
       "US": "TIME REDUCED BY 15 SECONDS",
-      "JP": "時間は15秒で短縮",
-      "KR": "시간은 15초로 줄어든다."
+      "JP": "待ち時間が15秒短縮された。",
+      "KR": "대기 시간이 15초 줄었습니다."
     }
   },
   "The glass doors will open soon! Be careful of those big metal doors!": {
@@ -733,11 +733,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "破坏发电机!它被推到那个封闭的玻璃门!",
-      "TW": "破壞發電機!它被推到那個封閉的玻璃門!",
+      "CN": "摧毁发电机！它连着那道锁住的玻璃门！",
+      "TW": "摧毀發電機！它連著那道鎖住的玻璃門！",
       "US": "Destroy the generator! It's hooked up to that locked glass door!",
-      "JP": "ガラスドアを破壊! 閉じたガラスドアに押し付けられています!",
-      "KR": "제너터를 파괴하십시오!그것은 그 잠겨있는 유리 문까지 굴려 있습니다!"
+      "JP": "発電機を壊せ！ あの施錠されたガラス扉につながっているぞ！",
+      "KR": "발전기를 파괴해! 잠긴 유리문에 연결돼 있어!"
     }
   },
   "Generator has exploded! The doors should open soon": {
@@ -749,8 +749,8 @@
       "CN": "发电机爆炸了!门应该很快打开",
       "TW": "發電機爆炸了!門應該很快開啟",
       "US": "Generator has exploded! The doors should open soon",
-      "JP": "電源が爆発! ドアはすぐに開く",
-      "KR": "공기 폭발이 발생했는데, 문이 곧 열려있다."
+      "JP": "発電機が爆発した！ 扉はもうすぐ開くはずだ。",
+      "KR": "발전기가 폭발했어! 곧 문이 열릴 거야."
     }
   },
   "We are nearly at the Railway Control Room, keep it up!": {
@@ -759,11 +759,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们在铁路控制室的消息,保持它!",
-      "TW": "我們在鐵路控制室的訊息,保持它!",
+      "CN": "快到铁路控制室了，再坚持一下！",
+      "TW": "快到鐵路控制室了，再撐一下！",
       "US": "We are nearly at the Railway Control Room, keep it up!",
-      "JP": "鉄道のコントロールルームで知り合ってます!",
-      "KR": "우리는 철도 컨트롤 룸에 알려져있다, 그것을 유지!"
+      "JP": "鉄道管制室までもう少しだ。その調子だ！",
+      "KR": "철도 관제실에 거의 다 왔어. 조금만 더 힘내!"
     }
   },
   "Maintenance corridoors should lead us to the control room!": {
@@ -785,8 +785,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "控制室!我们需要攻击控制台来打电话列车! 防御黑客!",
-      "TW": "控制室!我們需要攻擊控制檯來打電話列車! 防禦駭客!",
+      "CN": "到控制室了！破解控制台呼叫列车，保护正在操作的人！",
+      "TW": "到控制室了！破解控制台呼叫列車，保護正在操作的人！",
       "US": "The control room! We need to hack the console to call the train! Defend the hacker!",
       "JP": "コントロールルーム! 電車を呼ぶためにコンソールをハッキングする必要がある! ハッカーを守る!",
       "KR": "컨트롤 룸!우리는 기차를 호출하기 위해 콘솔을 해킹해야합니다!해커를 방어!"
@@ -798,11 +798,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线前的最后一扇门应该很快打开!保持它!",
-      "TW": "路線前的最後一扇門應該很快開啟!保持它!",
+      "CN": "铁轨前最后一道门马上就开了！守住！",
+      "TW": "鐵軌前最後一道門馬上就開了！守住！",
       "US": "The last door before the tracks should open very soon! HOLD IT!",
-      "JP": "トラックの前の最後のドアは、すぐに開くべきです!それを保持!",
-      "KR": "마지막 문을 열기 전에 트랙은 매우 빨리 열어야합니다!"
+      "JP": "線路手前の最後の扉がまもなく開く！ 持ちこたえろ！",
+      "KR": "선로 앞 마지막 문이 곧 열릴 거야! 버텨!"
     }
   },
   "The trains are leaving for the UpperEchelon District! JUMP ON!!!": {
@@ -811,11 +811,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火车正在出发到UpperEchelon区! JUMP ON!!!",
-      "TW": "火車正在出發到UpperEchelon區! JUMP ON!!!",
+      "CN": "列车就要开往 UpperEchelon 区了！快跳上车！",
+      "TW": "列車就要開往 UpperEchelon 區了！快跳上車！",
       "US": "The trains are leaving for the UpperEchelon District! JUMP ON!!!",
-      "JP": "列車は、UpperEchelon Districtへ出発しています! JUMP ON!!!",
-      "KR": "기차는 UpperEchelon District로 출발합니다! JUMP ON!!!"
+      "JP": "列車がUpperEchelon地区へ出発するぞ！ 飛び乗れ！",
+      "KR": "열차가 UpperEchelon 지구로 출발한다! 뛰어올라 타!"
     }
   },
   "TO BE CONTINUED IN PART 2": {
@@ -837,11 +837,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "通道!新科隆应该靠近",
-      "TW": "通道!新科隆應該靠近",
+      "CN": "是运河！Neo-Kowloon 应该就在附近。",
+      "TW": "是運河！Neo-Kowloon 應該就在附近。",
       "US": "The canals! Neo-Kowloon should be close by",
-      "JP": "ニュージーランド!ニュージーランドが近づくべき",
-      "KR": "채널!Neo-Kowloon은 가까이 있어야합니다"
+      "JP": "運河だ！ Neo-Kowloonは近いはずだ。",
+      "KR": "운하다! Neo-Kowloon이 가까울 거야."
     }
   },
   "The back entrance to Neo-Kowloon! Resist until it opens": {
@@ -850,11 +850,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "背部入口到新科隆!抵抗,直到它打开",
-      "TW": "背部入口到新科隆!抵抗,直到它開啟",
+      "CN": "Neo-Kowloon 的后门！守到门开。",
+      "TW": "Neo-Kowloon 的後門！守到門開。",
       "US": "The back entrance to Neo-Kowloon! Resist until it opens",
-      "JP": "ネオコウロンの後ろ入り口!開くまで抵抗する",
-      "KR": "Neo-Kowloon의 뒤쪽 입구! 열릴 때까지 저항"
+      "JP": "Neo-Kowloonの裏口だ！ 開くまで持ちこたえろ。",
+      "KR": "Neo-Kowloon의 뒷문이다! 열릴 때까지 버텨."
     }
   },
   "There is a high concentration of toxic-gas here, move quickly!": {

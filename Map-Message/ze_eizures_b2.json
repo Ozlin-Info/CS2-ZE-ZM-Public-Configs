@@ -47,8 +47,8 @@
       "CN": "谢谢你玩,祝你好运!",
       "TW": "謝謝你玩,祝你好運!",
       "US": "Thanks for playing, good luck!",
-      "JP": "遊んでくれてありがとう、おめでとう!",
-      "KR": "게임을 해주셔서 감사합니다, 행운이 좋습니다!"
+      "JP": "プレイしてくれてありがとう。健闘を祈ります！",
+      "KR": "플레이해 주셔서 감사합니다. 행운을 빌어요!"
     }
   },
   "Door open in 25s": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "现在玩",
-      "TW": "現在玩",
+      "CN": "正在播放",
+      "TW": "正在播放",
       "US": "Now Playing",
-      "JP": "今は遊ぶ",
-      "KR": "지금 놀고 있는"
+      "JP": "再生中",
+      "KR": "재생 중"
     }
   },
   "Donbor  Smoke": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "唐布尔烟",
-      "TW": "唐布林煙",
+      "CN": "Donbor：Smoke",
+      "TW": "Donbor：Smoke",
       "US": "Donbor  Smoke",
-      "JP": "ドンボール煙",
-      "KR": "도니어 흡연"
+      "JP": "Donbor：Smoke",
+      "KR": "Donbor: Smoke"
     }
   },
   "Keep defend 30s": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持防守30年代",
-      "TW": "保持防守30年代",
+      "CN": "继续守住30秒！",
+      "TW": "繼續守住30秒！",
       "US": "Keep defend 30s",
-      "JP": "防衛30年",
-      "KR": "30년생 방어를 계속하라"
+      "JP": "あと30秒守れ！",
+      "KR": "30초 더 버텨!"
     }
   },
   "Gate open in 30s": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持 15s",
-      "TW": "保持 15s",
+      "CN": "再守15秒！",
+      "TW": "再守15秒！",
       "US": "Keep hold 15s",
-      "JP": "続けて15",
-      "KR": "15S를 유지하십시오"
+      "JP": "あと15秒持ちこたえろ！",
+      "KR": "15초 더 버텨!"
     }
   },
   "Hold the defense 30s": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持防御30s",
-      "TW": "保持防禦30s",
+      "CN": "守住防线30秒！",
+      "TW": "守住防線30秒！",
       "US": "Hold the defense 30s",
-      "JP": "防衛30年",
-      "KR": "방어를 유지하십시오 30s"
+      "JP": "30秒間、防衛線を守れ！",
+      "KR": "30초 동안 방어선을 지켜!"
     }
   },
   "Door open in 20s": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持30s",
-      "TW": "保持30s",
+      "CN": "再守30秒！",
+      "TW": "再守30秒！",
       "US": "Keep hold 30s",
-      "JP": "続けて30",
-      "KR": "30세를 지키는 것"
+      "JP": "あと30秒持ちこたえろ！",
+      "KR": "30초 더 버텨!"
     }
   },
   "Door open 15s": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门15",
-      "TW": "開門15",
+      "CN": "门将在15秒后打开！",
+      "TW": "門將在15秒後開啟！",
       "US": "Door open 15s",
-      "JP": "オープンドア 15",
-      "KR": "열려 있는 문 15"
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열려!"
     }
   },
   "Donbor  Against The Law": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "唐布尔反对法律",
-      "TW": "唐布林反對法律",
+      "CN": "Donbor：Against The Law",
+      "TW": "Donbor：Against The Law",
       "US": "Donbor  Against The Law",
-      "JP": "ドンボール対法",
-      "KR": "Donbor 법에 반대"
+      "JP": "Donbor：Against The Law",
+      "KR": "Donbor: Against The Law"
     }
   }
 }
