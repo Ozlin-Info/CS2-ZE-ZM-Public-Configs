@@ -47,8 +47,8 @@
       "CN": "联系大陆，叫他们赶紧派直升机来！",
       "TW": "聯絡本土，叫他們趕緊派直升機來！",
       "US": "Call the mainland  Tell them to send the damn helicopters!",
-      "JP": "大陸を呼び出し、呪われたヘリコプターを送ってください!",
-      "KR": "대륙을 부르라 그들에게 저주받은 헬리콥터를 보내라고 말하라!"
+      "JP": "本土に連絡しろ！早くヘリをよこせと伝えろ！",
+      "KR": "본토에 연락해! 당장 헬기를 보내 달라고 해!"
     }
   },
   " SECURE THE LZ  ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "安全的LZ",
-      "TW": "安全的LZ",
+      "CN": "守住着陆区！",
+      "TW": "守住降落區！",
       "US": "SECURE THE LZ",
-      "JP": "セキュリティ LZ",
-      "KR": "안전한 LZ"
+      "JP": "着陸地点を確保しろ！",
+      "KR": "착륙 지점을 확보해!"
     }
   },
   " Biosyn Huey inbound  ETA 15 seconds ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Biosyn Huey 进入 ETA 15 秒",
-      "TW": "Biosyn Huey 進入 ETA 15 秒",
+      "CN": "Biosyn 的休伊直升机正在接近，预计 15 秒后抵达。",
+      "TW": "Biosyn 的休伊直升機正在接近，預計 15 秒後抵達。",
       "US": "Biosyn Huey inbound  ETA 15 seconds",
-      "JP": "ビオシン・ヒューイ ETA 15秒",
-      "KR": "Biosyn Huey, ETA 15초에 출전"
+      "JP": "Biosynのヒューイが接近中。到着まで15秒。",
+      "KR": "Biosyn의 휴이 헬기가 접근 중입니다. 도착까지 15초."
     }
   },
   " Nerve gas released  ": {
@@ -87,7 +87,7 @@
       "TW": "神經氣體釋放",
       "US": "Nerve gas released",
       "JP": "神経ガス放出",
-      "KR": "신경 가스가 풀려나"
+      "KR": "신경가스가 방출됐어!"
     }
   }
 }

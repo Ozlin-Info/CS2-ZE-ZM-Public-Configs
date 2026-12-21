@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "把你的路走到抽象点",
-      "TW": "把你的路走到抽象點",
+      "CN": "前往撤离点！",
+      "TW": "前往撤離點！",
       "US": "MAKE YOUR WAY TO THE EXTRACTION POINT",
-      "JP": "エクストラクションポイントへ向かう方法",
-      "KR": "추출 지점으로 가는 길을 만들어라."
+      "JP": "脱出地点へ向かえ！",
+      "KR": "탈출 지점으로 가!"
     }
   },
   "TRUCK LEAVING 8 SECONDS": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "拖延8秒",
-      "TW": "拖延8秒",
+      "CN": "卡车将在 8 秒后出发！",
+      "TW": "卡車將在 8 秒後出發！",
       "US": "TRUCK LEAVING 8 SECONDS",
-      "JP": "トラックは8秒。",
-      "KR": "트랙은 8초 정도 떨어진다"
+      "JP": "トラックは8秒後に出発！",
+      "KR": "트럭은 8초 후 출발합니다!"
     }
   },
   "C4 EXPLOING IN 10 SECONDS": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "C4在10秒内爆发",
-      "TW": "C4在10秒內爆發",
+      "CN": "C4 将在 10 秒后爆炸！",
+      "TW": "C4 將在 10 秒後爆炸！",
       "US": "C4 EXPLOING IN 10 SECONDS",
-      "JP": "C4 10秒で爆発",
-      "KR": "C4 10초 만에 발생"
+      "JP": "C4は10秒後に爆発！",
+      "KR": "C4는 10초 후 폭발합니다!"
     }
   },
   "C4 EXPLODING IN 5 SECONDS": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "C4在5秒内爆发",
-      "TW": "C4在5秒內爆發",
+      "CN": "C4 将在 5 秒后爆炸！",
+      "TW": "C4 將在 5 秒後爆炸！",
       "US": "C4 EXPLODING IN 5 SECONDS",
-      "JP": "C4 5秒で爆発",
-      "KR": "C4 5초 만에 발사"
+      "JP": "C4は5秒後に爆発！",
+      "KR": "C4는 5초 후 폭발합니다!"
     }
   },
   "LOADING BAY GATE CLOSING IN 20 SECONDS": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "充电门在20秒内关闭",
-      "TW": "充電門在20秒內關閉",
+      "CN": "装卸区的大门将在 20 秒后关闭！",
+      "TW": "裝卸區的大門將在 20 秒後關閉！",
       "US": "LOADING BAY GATE CLOSING IN 20 SECONDS",
-      "JP": "ダウンロードゲートは20秒で閉鎖",
-      "KR": "로딩 베이 게이트는 20초 만에 닫습니다."
+      "JP": "積み込み場のゲートは20秒後に閉まる！",
+      "KR": "하역장 문은 20초 후 닫힙니다!"
     }
   },
   "DEFEND THE LOADING BAY 40 SECONDS": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防御充电40秒",
-      "TW": "防禦充電40秒",
+      "CN": "守住装卸区 40 秒！",
+      "TW": "守住裝卸區 40 秒！",
       "US": "DEFEND THE LOADING BAY 40 SECONDS",
-      "JP": "負荷を防衛する40秒",
-      "KR": "40초간의 충전을 방어한다."
+      "JP": "積み込み場を40秒間守れ！",
+      "KR": "하역장을 40초 동안 지켜!"
     }
   },
   "YOU MUST NOW DEFEND THE BOXES": {
@@ -113,7 +113,7 @@
       "TW": "走吧!門已經開放了!!!",
       "US": "GO GO! GATE IS NOW OPEN!!",
       "JP": "急げ！ ゲートが開いた！",
-      "KR": "이제 문이 열려있어!!"
+      "KR": "서둘러! 문이 열렸어!"
     }
   },
   "DINO TRANSPORTER LEAVING IN 10 SECONDS": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "迪诺运输器在10秒内开车",
-      "TW": "迪諾運輸器在10秒內開車",
+      "CN": "恐龙运输车将在 10 秒后出发！",
+      "TW": "恐龍運輸車將在 10 秒後出發！",
       "US": "DINO TRANSPORTER LEAVING IN 10 SECONDS",
-      "JP": "ディノ・トランスポーターが10秒で運行",
-      "KR": "디노 트랜스포터 10초 만에 운전"
+      "JP": "恐竜輸送車は10秒後に出発！",
+      "KR": "공룡 수송차는 10초 후 출발합니다!"
     }
   },
   "CALL THE MAIN LAND...... TELL THEM TO SEND THE DAMN HELICOPTERS": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "呼叫大地......告诉他发送大地直升机",
-      "TW": "呼叫大地......告訴他傳送大地直升機",
+      "CN": "联系大陆，叫他们赶紧派直升机来！",
+      "TW": "聯絡本土，叫他們趕緊派直升機來！",
       "US": "CALL THE MAIN LAND...... TELL THEM TO SEND THE DAMN HELICOPTERS",
-      "JP": "主国を呼び出し、ヘリコプターを送るように言ってください。",
-      "KR": "헬리콥터를 보내라고 말해 주세요."
+      "JP": "本土に連絡しろ！早くヘリをよこせと伝えろ！",
+      "KR": "본토에 연락해! 당장 헬기를 보내 달라고 해!"
     }
   },
   "DEFEND THE HELI PAD": {
@@ -148,8 +148,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守英雄之地",
-      "TW": "防守英雄之地",
+      "CN": "守住直升机停机坪！",
+      "TW": "守住直升機停機坪！",
       "US": "DEFEND THE HELI PAD",
       "JP": "ヘリパッドを守る",
       "KR": "헬리 패드를 방어하라"
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利 60 秒",
-      "TW": "哈利 60 秒",
+      "CN": "直升机将在 60 秒后抵达！",
+      "TW": "直升機將在 60 秒後抵達！",
       "US": "HELI INBOUND 60 SECONDS",
-      "JP": "ヘリ・インボンド 60秒",
-      "KR": "헬리 삽입 60초"
+      "JP": "ヘリ到着まで60秒！",
+      "KR": "헬기 도착까지 60초!"
     }
   },
   "HELI INBOUND 30 SECONDS": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利 30 秒",
-      "TW": "哈利 30 秒",
+      "CN": "直升机将在 30 秒后抵达！",
+      "TW": "直升機將在 30 秒後抵達！",
       "US": "HELI INBOUND 30 SECONDS",
-      "JP": "ヘリ・インボンド 30秒",
-      "KR": "헬리 잉보드 30초"
+      "JP": "ヘリ到着まで30秒！",
+      "KR": "헬기 도착까지 30초!"
     }
   },
   "HELI INBOUND 15 SECONDS": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利·内博德15秒",
-      "TW": "哈利·內博德15秒",
+      "CN": "直升机将在 15 秒后抵达！",
+      "TW": "直升機將在 15 秒後抵達！",
       "US": "HELI INBOUND 15 SECONDS",
-      "JP": "ハリウッド 15秒",
-      "KR": "헬리 잉보드 15초"
+      "JP": "ヘリ到着まで15秒！",
+      "KR": "헬기 도착까지 15초!"
     }
   },
   "HELI INBOUND": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "英雄入口",
-      "TW": "英雄入口",
+      "CN": "直升机正在接近！",
+      "TW": "直升機正在接近！",
       "US": "HELI INBOUND",
-      "JP": "ヘリ・インボンド",
-      "KR": "헬리 삽입"
+      "JP": "ヘリが接近中！",
+      "KR": "헬기가 접근 중이야!"
     }
   },
   "WIPE OUT GAS INBOUND!": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "放出气体!",
-      "TW": "放出氣體!",
+      "CN": "致命毒气即将袭来！",
+      "TW": "致命毒氣即將襲來！",
       "US": "WIPE OUT GAS INBOUND!",
-      "JP": "ガス入り口を放出!",
-      "KR": "가스 밖으로 가스 밖으로 가스!"
+      "JP": "致死性ガスが迫っている！",
+      "KR": "치명적인 가스가 다가오고 있어!"
     }
   }
 }

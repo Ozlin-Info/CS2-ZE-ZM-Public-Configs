@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "ZE 旅行",
-      "TW": "ZE 旅行",
+      "CN": "ZE 旅程",
+      "TW": "ZE 旅程",
       "US": "ZE Journey",
-      "JP": "ツアー",
-      "KR": "여행을 위한"
+      "JP": "ZE ジャーニー",
+      "KR": "ZE 여정"
     }
   },
   "Created by Soft Serve": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "由 Soft Serve 创建",
-      "TW": "由 Soft Serve 建立",
+      "CN": "作者：Soft Serve",
+      "TW": "作者：Soft Serve",
       "US": "Created by Soft Serve",
-      "JP": "ソフトサーバーによって作成",
-      "KR": "소프트 서버에 의해 만들어진"
+      "JP": "制作：Soft Serve",
+      "KR": "제작: Soft Serve"
     }
   },
   " Door opening in 20 seconds ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在20秒内出发",
-      "TW": "船在20秒內出發",
+      "CN": "船将在 20 秒后出发！",
+      "TW": "船將在 20 秒後出發！",
       "US": "Boats departing in 20 seconds",
-      "JP": "船は20秒で出発。",
-      "KR": "20초 만에 배를 떠나다."
+      "JP": "船は20秒後に出発！",
+      "KR": "20초 후 배가 출발합니다!"
     }
   },
   " Boats departing in 5 seconds ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在5秒内出发",
-      "TW": "船在5秒內出發",
+      "CN": "船将在 5 秒后出发！",
+      "TW": "船將在 5 秒後出發！",
       "US": "Boats departing in 5 seconds",
-      "JP": "船は5秒で出発。",
-      "KR": "배가 5초 만에 출발한다."
+      "JP": "船は5秒後に出発！",
+      "KR": "5초 후 배가 출발합니다!"
     }
   },
   " Gust Orb has been acquired ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Gust Orb 已被收购",
-      "TW": "Gust Orb 已被收購",
+      "CN": "已拾取疾风宝珠！",
+      "TW": "已拾取疾風寶珠！",
       "US": "Gust Orb has been acquired",
-      "JP": "Gust Orb が買収されました。",
-      "KR": "Gust Orb는 구입되었습니다."
+      "JP": "疾風のオーブを入手しました！",
+      "KR": "질풍의 오브를 획득했습니다!"
     }
   },
   " Gate opening in 10 seconds ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Lightning Orb 已被收购",
-      "TW": "Lightning Orb 已被收購",
+      "CN": "已拾取雷电宝珠！",
+      "TW": "已拾取雷電寶珠！",
       "US": "Lightning Orb has been acquired",
-      "JP": "ライトニング・オーブが買収されました。",
-      "KR": "Lightning Orb는 구입되었습니다."
+      "JP": "雷のオーブを入手しました！",
+      "KR": "번개의 오브를 획득했습니다!"
     }
   },
   " Round failed! Zombies have reached the objective! ": {
