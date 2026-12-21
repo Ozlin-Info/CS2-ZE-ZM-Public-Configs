@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员拿起了阿姆斯",
-      "TW": "一名球員拿起了阿姆斯",
+      "CN": "有玩家捡起了弹药神器！",
+      "TW": "有玩家撿起了彈藥神器！",
       "US": "A player has picked up Ammo",
-      "JP": "プレイヤーがアムモを引き上げた。",
-      "KR": "플레이어가 아마추어를 뽑았습니다."
+      "JP": "プレイヤーが弾薬アイテムを拾いました！",
+      "KR": "플레이어가 탄약 아이템을 주웠습니다!"
     }
   },
   "infinite Ammo Remaining: 10seconds": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "无限的阿姆留下:10秒",
-      "TW": "無限的阿姆留下:10秒",
+      "CN": "无限弹药剩余：10 秒",
+      "TW": "無限彈藥剩餘：10 秒",
       "US": "infinite Ammo Remaining: 10seconds",
-      "JP": "無限のアムム 残り: 10秒",
-      "KR": "무한한 암모 남아있다 : 10초"
+      "JP": "無限弾薬：残り10秒",
+      "KR": "무한 탄약: 10초 남음"
     }
   },
   "Hold For 35seconds": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在20秒内关闭",
-      "TW": "門在20秒內關閉",
+      "CN": "门将在 20 秒后关闭！",
+      "TW": "門將在 20 秒後關閉！",
       "US": "Door is closing in 20seconds",
       "JP": "ドアは20秒で閉まります。",
-      "KR": "20초 안에 문이 닫혀있다."
+      "KR": "20초 후 문이 닫힙니다!"
     }
   },
   "Teleport all players outside the door in 5seconds": {
@@ -87,7 +87,7 @@
       "TW": "5 秒後傳送門外的所有玩家。",
       "US": "Teleport all players outside the door in 5seconds",
       "JP": "5 秒後、扉の外にいる全員を転送する。",
-      "KR": "모든 플레이어를 5초 안에 문 밖으로 전송합니다."
+      "KR": "5초 후 문 밖에 있는 모든 플레이어가 순간이동합니다!"
     }
   },
   "Hold For 20seconds": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在10秒内关闭",
-      "TW": "門在10秒內關閉",
+      "CN": "门将在 10 秒后关闭！",
+      "TW": "門將在 10 秒後關閉！",
       "US": "The Door is closing in 10seconds",
       "JP": "ドアは10秒で閉まります。",
-      "KR": "문은 10초 안에 닫습니다."
+      "KR": "10초 후 문이 닫힙니다!"
     }
   },
   "Boss approaching": {
@@ -126,7 +126,7 @@
       "TW": "Boss 正在靠近！",
       "US": "Boss approaching",
       "JP": "ボスが近づく",
-      "KR": "보스가 가까이 다가오는"
+      "KR": "보스가 접근 중입니다!"
     }
   },
   "Boss is dead,Fall Back!!!": {
@@ -152,7 +152,7 @@
       "TW": "守住25秒。5秒後，不在發光範圍內的玩家都會被傳送",
       "US": "Hold For 25seconds,Teleport all players not in the glowing range in 5seconds",
       "JP": "25秒間守れ。5秒後、発光範囲の外にいるプレイヤーは全員転送される",
-      "KR": "25초 동안 유지, 5초 안에 빛나는 범위에 있지 않은 모든 플레이어를 전송"
+      "KR": "25초 동안 버티세요! 5초 후 빛이 비치는 범위 밖의 모든 플레이어가 순간이동합니다."
     }
   }
 }

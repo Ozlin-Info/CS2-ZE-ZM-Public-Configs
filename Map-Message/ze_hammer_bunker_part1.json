@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在35秒内下降",
-      "TW": "電梯在35秒內下降",
+      "CN": "电梯下降需 35 秒。",
+      "TW": "電梯下降需 35 秒。",
       "US": "Elevator going down through 35 seconds",
-      "JP": "エレベーターが35秒で降りる。",
-      "KR": "엘리베이터가 35초 내려가고 있다."
+      "JP": "エレベーターの下降に35秒かかる。",
+      "KR": "엘리베이터가 내려가는 데 35초 걸립니다."
     }
   },
   "Elevator will leave after 30 seconds": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在40秒内下降",
-      "TW": "電梯在40秒內下降",
+      "CN": "电梯下降需 40 秒。",
+      "TW": "電梯下降需 40 秒。",
       "US": "Elevator going down through 40 seconds",
-      "JP": "エレベーターは40秒で降りる。",
-      "KR": "엘리베이터가 40초 안에 내려간다."
+      "JP": "エレベーターの下降に40秒かかる。",
+      "KR": "엘리베이터가 내려가는 데 40초 걸립니다."
     }
   },
   "35 seconds to opening the door": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "35秒,打开门。",
-      "TW": "35秒,開啟門。",
+      "CN": "门将在 35 秒后开启。",
+      "TW": "門將在 35 秒後開啟。",
       "US": "35 seconds to opening the door",
-      "JP": "35秒でドアを開ける。",
-      "KR": "문을 열기 위해 35초"
+      "JP": "扉が開くまであと35秒。",
+      "KR": "문이 열리기까지 35초 남았습니다."
     }
   },
   "15 seconds to opening the door": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "15秒开门",
-      "TW": "15秒開門",
+      "CN": "门将在 15 秒后开启。",
+      "TW": "門將在 15 秒後開啟。",
       "US": "15 seconds to opening the door",
-      "JP": "ドアを開けるのに15秒",
-      "KR": "문을 열기 위해 15초"
+      "JP": "扉が開くまであと15秒。",
+      "KR": "문이 열리기까지 15초 남았습니다."
     }
   },
   "60 seconds to opening the door": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "60秒,打开门。",
-      "TW": "60秒,開啟門。",
+      "CN": "门将在 60 秒后开启。",
+      "TW": "門將在 60 秒後開啟。",
       "US": "60 seconds to opening the door",
-      "JP": "ドアを開けるのに60秒",
-      "KR": "문을 열기 위해 60초"
+      "JP": "扉が開くまであと60秒。",
+      "KR": "문이 열리기까지 60초 남았습니다."
     }
   },
   "DESTROY wire for start nuke!!!": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打破线路开始 nuke!!!",
-      "TW": "打破線路開始 nuke!!!",
+      "CN": "破坏电线，启动核爆！",
+      "TW": "破壞電線，啟動核爆！",
       "US": "DESTROY wire for start nuke!!!",
-      "JP": "デストロイヤーの電線をスタートさせる!!!",
-      "KR": "파괴 케이블을 시작하기 위해 nuke!!!"
+      "JP": "配線を破壊して核爆発を起動しろ！",
+      "KR": "전선을 파괴해 핵폭발을 작동시키세요!"
     }
   },
   "10 seconds to closing the door": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒关门",
-      "TW": "10秒關門",
+      "CN": "门将在 10 秒后关闭。",
+      "TW": "門將在 10 秒後關閉。",
       "US": "10 seconds to closing the door",
-      "JP": "ドアを閉めるのに10秒。",
-      "KR": "문을 닫기 위해 10초"
+      "JP": "扉が閉まるまであと10秒。",
+      "KR": "문이 닫히기까지 10초 남았습니다."
     }
   },
   "!!!5!!!": {

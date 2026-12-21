@@ -20,9 +20,9 @@
     "MultiLang": {
       "CN": "第一关",
       "TW": "第一關",
-      "US": "The first link",
-      "JP": "第一関連",
-      "KR": "첫 번째 링크"
+      "US": "Stage 1",
+      "JP": "ステージ1",
+      "KR": "1단계"
     }
   },
   "防守30秒": {
@@ -46,9 +46,9 @@
     "MultiLang": {
       "CN": "撤退,想办法到床上去。",
       "TW": "撤退,想辦法到床上去。",
-      "US": "Returning and looking for a way to go to bed.",
-      "JP": "帰り、ベッドに行こうとする。",
-      "KR": "퇴근하고 침대에 가는 방법을 찾는다."
+      "US": "Fall back and find a way onto the bed.",
+      "JP": "後退しろ。何とかしてベッドの上へ行け。",
+      "KR": "후퇴하세요. 어떻게든 침대 위로 올라가세요."
     }
   },
   "路被该死的乐事薯片挡住了，防守30秒。": {
@@ -59,9 +59,9 @@
     "MultiLang": {
       "CN": "路被该死的乐事薯片挡住了，防守30秒。",
       "TW": "路被該死的樂事薯片擋住了，防守30秒。",
-      "US": "The road was blocked by the crazy fun potatoes, defending for 30 seconds.",
-      "JP": "道は呪われた楽楽のポテトに閉じ込められ、30秒間防衛した。",
-      "KR": "길은 미친 기쁨의 감자에 의해 막혀, 30 초 방어."
+      "US": "Those damn Lay’s chips are blocking the way. Defend for 30 seconds.",
+      "JP": "あの厄介なLay'sのポテトチップスが道を塞いでいる。30秒間守れ。",
+      "KR": "빌어먹을 레이즈 감자칩이 길을 막고 있습니다. 30초 동안 방어하세요."
     }
   }
 }

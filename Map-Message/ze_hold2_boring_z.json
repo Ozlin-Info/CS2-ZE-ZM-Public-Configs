@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "模型 K。",
-      "TW": "模型 K。",
+      "CN": "模型制作：K.",
+      "TW": "模型製作：K.",
       "US": "Model by K.",
-      "JP": "モデル K",
-      "KR": "모델은 K"
+      "JP": "モデル制作：K.",
+      "KR": "모델 제작: K."
     }
   },
   " Music by MapleStory ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "音乐 由 MapleStory",
-      "TW": "音樂 由 MapleStory",
+      "CN": "音乐来自 MapleStory",
+      "TW": "音樂來自 MapleStory",
       "US": "Music by MapleStory",
-      "JP": "ミュージカル MapleStory",
-      "KR": "뮤지컬 MapleStory"
+      "JP": "音楽：MapleStory",
+      "KR": "음악: MapleStory"
     }
   },
   " Welcome to this shit map ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到这个丑陋的地图",
-      "TW": "歡迎來到這個醜陋的地圖",
+      "CN": "欢迎来到这张烂图！",
+      "TW": "歡迎來到這張爛圖！",
       "US": "Welcome to this shit map",
-      "JP": "こんにちはこのクソマップへ",
-      "KR": "이 거친지도에 오신 것을 환영합니다."
+      "JP": "このクソマップへようこそ！",
+      "KR": "이 형편없는 맵에 오신 걸 환영합니다!"
     }
   },
   " Its very boring and very hard , but end is funny .": {
@@ -113,7 +113,7 @@
       "TW": "殭屍強化：隱身",
       "US": "Zombie Buff : INVIS",
       "JP": "ゾンビ強化：透明化",
-      "KR": "좀비 버프 : INVIS"
+      "KR": "좀비 강화: 은신"
     }
   },
   " Zombie Buff : GODMODE ": {
@@ -125,8 +125,8 @@
       "CN": "僵尸强化：无敌",
       "TW": "殭屍強化：無敵",
       "US": "Zombie Buff : GODMODE",
-      "JP": "ゾンビ・バッフ:神様",
-      "KR": "좀비 버프 : 신성한"
+      "JP": "ゾンビ強化：無敵",
+      "KR": "좀비 강화: 무적"
     }
   },
   " Door 1# will be opened in 90 seconds ! ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门1#将在90秒内打开!",
-      "TW": "門1#將在90秒內開啟!",
+      "CN": "1 号门将在 90 秒后打开！",
+      "TW": "1 號門將在 90 秒後開啟！",
       "US": "Door 1# will be opened in 90 seconds !",
       "JP": "ドア1#は90秒で開きます!",
-      "KR": "문 1#은 90 초 안에 열릴 것입니다!"
+      "KR": "90초 후 1번 문이 열립니다!"
     }
   },
   " Musicbox picker up ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Musicbox 播放",
-      "TW": "Musicbox 播放",
+      "CN": "有人捡起了音乐盒",
+      "TW": "有人撿起了音樂盒",
       "US": "Musicbox picker up",
-      "JP": "ミュージカルボックスピッカーアップ",
-      "KR": "음악 박스 피커"
+      "JP": "オルゴールが拾われました",
+      "KR": "누군가 오르골을 주웠습니다"
     }
   },
   " Sound Playing  Snowdrop ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "音频播放 Snowdrop",
-      "TW": "音訊播放 Snowdrop",
+      "CN": "正在播放：Snowdrop",
+      "TW": "正在播放：Snowdrop",
       "US": "Sound Playing  Snowdrop",
-      "JP": "スノードロップの演奏音",
-      "KR": "스노우 드로프 스노우 드로프"
+      "JP": "再生中：Snowdrop",
+      "KR": "재생 중: Snowdrop"
     }
   },
   " Sound Playing  Subway ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "音频播放地铁",
-      "TW": "音訊播放地鐵",
+      "CN": "正在播放：Subway",
+      "TW": "正在播放：Subway",
       "US": "Sound Playing  Subway",
-      "JP": "サウンド・プレイ・メトロ",
-      "KR": "소음 놀이 지하철"
+      "JP": "再生中：Subway",
+      "KR": "재생 중: Subway"
     }
   },
   " Door 1# will be opened in 60 seconds ! ": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门1#将在60秒内打开!",
-      "TW": "門1#將在60秒內開啟!",
+      "CN": "1 号门将在 60 秒后打开！",
+      "TW": "1 號門將在 60 秒後開啟！",
       "US": "Door 1# will be opened in 60 seconds !",
       "JP": "ドア1#は60秒で開きます!",
-      "KR": "문 1#은 60초 안에 열립니다!"
+      "KR": "60초 후 1번 문이 열립니다!"
     }
   },
   " Door 1# will be opened in 30 seconds ! ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门1#将在30秒内打开!",
-      "TW": "門1#將在30秒內開啟!",
+      "CN": "1 号门将在 30 秒后打开！",
+      "TW": "1 號門將在 30 秒後開啟！",
       "US": "Door 1# will be opened in 30 seconds !",
       "JP": "ドア1#は30秒で開きます!",
-      "KR": "문 1#은 30초 안에 열립니다!"
+      "KR": "30초 후 1번 문이 열립니다!"
     }
   },
   " Door 1# will be opened in 10 seconds ! ": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门1#将在10秒内打开!",
-      "TW": "門1#將在10秒內開啟!",
+      "CN": "1 号门将在 10 秒后打开！",
+      "TW": "1 號門將在 10 秒後開啟！",
       "US": "Door 1# will be opened in 10 seconds !",
       "JP": "ドア1#は10秒で開きます!",
-      "KR": "문 1#은 10초 안에 열립니다!"
+      "KR": "10초 후 1번 문이 열립니다!"
     }
   },
   " Door 2# will be opened in 90 seconds ! ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门2#将在90秒内打开!",
-      "TW": "門2#將在90秒內開啟!",
+      "CN": "2 号门将在 90 秒后打开！",
+      "TW": "2 號門將在 90 秒後開啟！",
       "US": "Door 2# will be opened in 90 seconds !",
       "JP": "ドア2#は90秒で開きます!",
-      "KR": "문 2#은 90초 안에 열릴 예정입니다!"
+      "KR": "90초 후 2번 문이 열립니다!"
     }
   },
   " Door 2# will be opened in 60 seconds ! ": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门2#将在60秒内打开!",
-      "TW": "門2#將在60秒內開啟!",
+      "CN": "2 号门将在 60 秒后打开！",
+      "TW": "2 號門將在 60 秒後開啟！",
       "US": "Door 2# will be opened in 60 seconds !",
       "JP": "ドア2#は60秒で開きます!",
-      "KR": "문 2#는 60 초 안에 열릴 것입니다!"
+      "KR": "60초 후 2번 문이 열립니다!"
     }
   },
   " Door 2# will be opened in 30 seconds ! ": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门2#将在30秒内打开!",
-      "TW": "門2#將在30秒內開啟!",
+      "CN": "2 号门将在 30 秒后打开！",
+      "TW": "2 號門將在 30 秒後開啟！",
       "US": "Door 2# will be opened in 30 seconds !",
       "JP": "ドア2#は30秒で開きます!",
-      "KR": "문 2#는 30 초 안에 열릴 것입니다!"
+      "KR": "30초 후 2번 문이 열립니다!"
     }
   },
   " Door 2# will be opened in 10 seconds ! ": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门2#将在10秒内打开!",
-      "TW": "門2#將在10秒內開啟!",
+      "CN": "2 号门将在 10 秒后打开！",
+      "TW": "2 號門將在 10 秒後開啟！",
       "US": "Door 2# will be opened in 10 seconds !",
       "JP": "ドア2#は10秒で開きます!",
-      "KR": "문 2#는 10초 안에 열립니다!"
+      "KR": "10초 후 2번 문이 열립니다!"
     }
   },
   " Door 3# will be opened in 90 seconds ! ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门3#将在90秒内打开!",
-      "TW": "門3#將在90秒內開啟!",
+      "CN": "3 号门将在 90 秒后打开！",
+      "TW": "3 號門將在 90 秒後開啟！",
       "US": "Door 3# will be opened in 90 seconds !",
       "JP": "ドア3#は90秒で開きます!",
-      "KR": "문 3#은 90 초 안에 열릴 것입니다!"
+      "KR": "90초 후 3번 문이 열립니다!"
     }
   },
   " Door 3# will be opened in 60 seconds ! ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门3#将在60秒内打开!",
-      "TW": "門3#將在60秒內開啟!",
+      "CN": "3 号门将在 60 秒后打开！",
+      "TW": "3 號門將在 60 秒後開啟！",
       "US": "Door 3# will be opened in 60 seconds !",
       "JP": "ドア3#は60秒で開きます!",
-      "KR": "문 3#는 60초 안에 열립니다!"
+      "KR": "60초 후 3번 문이 열립니다!"
     }
   },
   " Door 3# will be opened in 30 seconds ! ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门3#将在30秒内打开!",
-      "TW": "門3#將在30秒內開啟!",
+      "CN": "3 号门将在 30 秒后打开！",
+      "TW": "3 號門將在 30 秒後開啟！",
       "US": "Door 3# will be opened in 30 seconds !",
       "JP": "ドア3#は30秒で開きます!",
-      "KR": "문 3#은 30초 안에 열립니다!"
+      "KR": "30초 후 3번 문이 열립니다!"
     }
   },
   " Door 3# will be opened in 10 seconds ! ": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门3#将在10秒内打开!",
-      "TW": "門3#將在10秒內開啟!",
+      "CN": "3 号门将在 10 秒后打开！",
+      "TW": "3 號門將在 10 秒後開啟！",
       "US": "Door 3# will be opened in 10 seconds !",
       "JP": "ドア3#は10秒で開きます!",
-      "KR": "문 3# 10초 안에 열릴 예정입니다!"
+      "KR": "10초 후 3번 문이 열립니다!"
     }
   },
   " Door 4# will be opened in 90 seconds ! ": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门4#将在90秒内打开!",
-      "TW": "門4#將在90秒內開啟!",
+      "CN": "4 号门将在 90 秒后打开！",
+      "TW": "4 號門將在 90 秒後開啟！",
       "US": "Door 4# will be opened in 90 seconds !",
       "JP": "ドア4#は90秒で開きます!",
-      "KR": "문 4#는 90초 안에 열릴 예정입니다!"
+      "KR": "90초 후 4번 문이 열립니다!"
     }
   },
   " Door 4# will be opened in 60 seconds ! ": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门4#将在60秒内打开!",
-      "TW": "門4#將在60秒內開啟!",
+      "CN": "4 号门将在 60 秒后打开！",
+      "TW": "4 號門將在 60 秒後開啟！",
       "US": "Door 4# will be opened in 60 seconds !",
       "JP": "ドア4#は60秒で開きます!",
-      "KR": "문 4#는 60 초 안에 열릴 것입니다!"
+      "KR": "60초 후 4번 문이 열립니다!"
     }
   },
   " Door 4# will be opened in 30 seconds ! ": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门4#将在30秒内打开!",
-      "TW": "門4#將在30秒內開啟!",
+      "CN": "4 号门将在 30 秒后打开！",
+      "TW": "4 號門將在 30 秒後開啟！",
       "US": "Door 4# will be opened in 30 seconds !",
       "JP": "ドア4#は30秒で開きます!",
-      "KR": "4# 문은 30초 안에 열립니다!"
+      "KR": "30초 후 4번 문이 열립니다!"
     }
   },
   " Door 4# will be opened in 10 seconds ! ": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门4#将在10秒内打开!",
-      "TW": "門4#將在10秒內開啟!",
+      "CN": "4 号门将在 10 秒后打开！",
+      "TW": "4 號門將在 10 秒後開啟！",
       "US": "Door 4# will be opened in 10 seconds !",
       "JP": "ドア4#は10秒で開きます!",
-      "KR": "4# 문은 10초 안에 열립니다!"
+      "KR": "10초 후 4번 문이 열립니다!"
     }
   },
   " Hold here 20s ! ": {
