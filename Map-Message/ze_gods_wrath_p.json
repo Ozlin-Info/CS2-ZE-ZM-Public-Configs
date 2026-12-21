@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在20秒内打破",
-      "TW": "門在20秒內打破",
+      "CN": "门将在 20 秒后破裂。",
+      "TW": "門將在 20 秒後破裂。",
       "US": "Doors will break in 20 secounds",
-      "JP": "ドアは20秒で壊れる。",
-      "KR": "문이 20초 안에 깨질 것이다."
+      "JP": "20秒後に扉が壊れる。",
+      "KR": "20초 후 문이 부서진다."
     }
   },
   "We must get into the Other its is where the god heart lies": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们必须进入另一个它是上帝的心脏在哪里",
-      "TW": "我們必須進入另一個它是上帝的心臟在哪裡",
+      "CN": "我们必须进入异界，神的心脏就在那里。",
+      "TW": "我們必須進入異界，神的心臟就在那裡。",
       "US": "We must get into the Other its is where the god heart lies",
-      "JP": "私たちは、神の心が横たわっている場所に進む必要があります。",
-      "KR": "우리는 다른 곳에 들어가야 한다 그것은 하느님의 마음이 앉아 있는 곳이다."
+      "JP": "異界に入らなければ。神の心臓はそこにある。",
+      "KR": "이계로 들어가야 해. 신의 심장이 거기에 있어."
     }
   },
   "We can get into the Other by takeing the portal outside these doors": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们可以通过在这些门外的门口进入另一个门口。",
-      "TW": "我們可以透過在這些門外的門口進入另一個門口。",
+      "CN": "穿过这些门外的传送门，就能进入异界。",
+      "TW": "穿過這些門外的傳送門，就能進入異界。",
       "US": "We can get into the Other by takeing the portal outside these doors",
-      "JP": "私たちは、これらのドアの外のポータルを取ることによって、他者に入ることができます。",
-      "KR": "우리는 이러한 문 밖에서 포털을 가져 가서 다른 문에 도달 할 수 있습니다."
+      "JP": "扉の外にあるポータルを通れば、異界に入れる。",
+      "KR": "이 문들 밖에 있는 포털을 지나면 이계로 갈 수 있어."
     }
   },
   "Map created by GrandOp": {
@@ -60,7 +60,7 @@
       "CN": "僵尸灼烧枪／人类治疗枪",
       "TW": "殭屍灼燒槍／人類治療槍",
       "US": "Zombie burner gun/Human healer gun",
-      "JP": "ゾンビ燃焼兵器 / ヒューマンヘラー兵器",
+      "JP": "ゾンビを焼く銃／人間を回復する銃",
       "KR": "좀비 소각총 / 인간 치료총"
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "找到下一个门户,跳进它",
-      "TW": "找到下一個門戶,跳進它",
+      "CN": "找到下一个传送门，跳进去！",
+      "TW": "找到下一個傳送門，跳進去！",
       "US": "Find the next portal and jump into it",
       "JP": "次のポータルを見つけて、そこに飛び込む。",
-      "KR": "다음 포털을 찾고 그 안으로 뛰어다니세요."
+      "KR": "다음 포털을 찾아 뛰어들어!"
     }
   }
 }

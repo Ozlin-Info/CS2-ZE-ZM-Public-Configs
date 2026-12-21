@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "(重定向自50秒)",
-      "TW": "(重定向自50秒)",
+      "CN": "【热身回合：50 秒】",
+      "TW": "【熱身回合：50 秒】",
       "US": "[WARM-UP ROUND 50SECONDS]",
-      "JP": "[WARM-UP ラウンド 50 秒]",
-      "KR": "[위기 50세기 전망]"
+      "JP": "【ウォームアップ：50秒】",
+      "KR": "【준비 라운드: 50초】"
     }
   },
   " ze_genso_of_last_v3 ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[正常时尚 - 欢迎来到Genso]",
-      "TW": "[正常時尚 - 歡迎來到Genso]",
+      "CN": "【普通模式：欢迎来到 Genso】",
+      "TW": "【普通模式：歡迎來到 Genso】",
       "US": "[NORMAL MODE - Welcome to the Genso]",
       "JP": "[NORMAL MODE - Gensoへようこそ]",
-      "KR": "[정상적인 패션 - 젠소에 오신 것을 환영합니다]"
+      "KR": "【일반 모드: Genso에 오신 것을 환영합니다】"
     }
   },
   "[Normal Mode]": {
@@ -74,7 +74,7 @@
       "TW": "(正常模式)",
       "US": "[Normal Mode]",
       "JP": "(通常のモード)",
-      "KR": "[정상적인 모드]"
+      "KR": "【일반 모드】"
     }
   }
 }
