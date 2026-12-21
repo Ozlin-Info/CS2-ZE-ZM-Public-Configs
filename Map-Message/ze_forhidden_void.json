@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图:Blackrock制作的预防版",
-      "TW": "地圖:Blackrock製作的預防版",
+      "CN": "地图：Forhidden Void，原作：Blackrock",
+      "TW": "地圖：Forhidden Void，原作：Blackrock",
       "US": "map:forhidden voidoriginal made by Blackrock",
-      "JP": "地図:ブラックロックによって作成された予防されたヴォイドリギナル",
-      "KR": "지도:Blackrock에 의해 만들어진 금지된 voidoriginal"
+      "JP": "マップ：Forhidden Void、原作：Blackrock",
+      "KR": "맵: Forhidden Void, 원작: Blackrock"
     }
   },
   "port by lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "移植者：lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
-      "TW": "移植者：lopb to cs2Thanks fong,Tenshi,x1aOFu and 氣流 for offering help",
+      "CN": "lopb 移植至 CS2，感谢 fong、Tenshi、x1aOFu 和气流的协助",
+      "TW": "lopb 移植至 CS2，感謝 fong、Tenshi、x1aOFu 和氣流的協助",
       "US": "Port by lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
-      "JP": "移植：lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
-      "KR": "포팅: lopb to cs2Thanks fong,Tenshi,x1aOFu and 气流 for offering help"
+      "JP": "CS2移植：lopb。協力：fong、Tenshi、x1aOFu、气流",
+      "KR": "CS2 이식: lopb. 도움을 준 fong, Tenshi, x1aOFu, 气流에게 감사드립니다."
     }
   },
   " Warm Up Time ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "加热时间",
-      "TW": "加熱時間",
+      "CN": "热身时间",
+      "TW": "熱身時間",
       "US": "Warm Up Time",
-      "JP": "暖かい時間",
-      "KR": "뜨거운 시간"
+      "JP": "ウォームアップ",
+      "KR": "준비 시간"
     }
   },
   "We have to take back our devices,Search the missing devices around the crash site!!!": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们必须恢复我们的设备,寻找失踪的设备周围的事故网站!!!",
-      "TW": "我們必須恢復我們的裝置,尋找失蹤的裝置周圍的事故網站!!!",
+      "CN": "我们得取回设备！在坠机地点附近寻找遗失的设备！",
+      "TW": "我們得取回裝置！在墜機地點附近尋找遺失的裝置！",
       "US": "We have to take back our devices,Search the missing devices around the crash site!!!",
-      "JP": "私たちは、私たちのデバイスを取り戻す必要があります、事故サイトの周りに欠けているデバイスを検索!!!",
-      "KR": "우리는 우리의 장치를 복구해야합니다,사고 사이트 주위에 실종 된 장치를 검색!!!"
+      "JP": "装置を取り戻せ！墜落現場の周辺で、なくなった装置を探せ！",
+      "KR": "장비를 되찾아야 한다! 추락 지점 주변에서 잃어버린 장비를 찾아라!"
     }
   },
   "Human_Ammo is picked!": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "阿姆斯特丹人被选中了!",
-      "TW": "阿姆斯特丹人被選中了!",
+      "CN": "有人拾取了人类弹药道具！",
+      "TW": "有人撿起了人類彈藥道具！",
       "US": "Human_Ammo is picked!",
-      "JP": "ヒューマン・アムーが選ばれた!",
-      "KR": "인간_아모가 선택되었습니다!"
+      "JP": "人間側の弾薬アイテムが拾われた！",
+      "KR": "인간 측 탄약 아이템을 획득했습니다!"
     }
   },
   "1/7": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "人文 - 医学被选中!",
-      "TW": "人文 - 醫學被選中!",
+      "CN": "有人拾取了人类医疗道具！",
+      "TW": "有人撿起了人類醫療道具！",
       "US": "Human_Medical is picked!",
-      "JP": "医師が選ばれました!",
-      "KR": "인간의 의학이 선택되었습니다!"
+      "JP": "人間側の医療アイテムが拾われた！",
+      "KR": "인간 측 의료 아이템을 획득했습니다!"
     }
   },
   "C4 is going to explode [5 sec] !!!": {
@@ -190,8 +190,8 @@
       "CN": "C4将爆炸(5秒)!!!",
       "TW": "C4將爆炸(5秒)!!!",
       "US": "C4 is going to explode [5 sec] !!!",
-      "JP": "C4は爆発するつもりです(5秒)!!!",
-      "KR": "C4는 폭발 할 것입니다 [5 초] !!!"
+      "JP": "C4は5秒後に爆発する！",
+      "KR": "C4가 5초 후에 폭발합니다!"
     }
   },
   "why there are so many dragons at this island?": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "根据雷达之前我们的直升机坠毁,似乎有一个巨大的建筑附近,我们需要看看",
-      "TW": "根據雷達之前我們的直升機墜毀,似乎有一個巨大的建築附近,我們需要看看",
+      "CN": "直升机坠毁前的雷达显示附近似乎有一座大型建筑，我们得去看看。",
+      "TW": "直升機墜毀前的雷達顯示附近似乎有一座大型建築，我們得去看看。",
       "US": "According to radar before our helicopter crashed,There seems to be a huge building nearby,We need to take a look",
-      "JP": "私たちのヘリコプターが墜落する前にレーダーによると、近くに巨大な建物があるように見える、私たちは見る必要があります。",
-      "KR": "우리의 헬리콥터가 추락하기 전에 레이더에 따르면, 근처에 거대한 건물이있는 것처럼 보인다,우리는 한 번 보아야합니다"
+      "JP": "ヘリが墜落する前、レーダーに近くの巨大な建物らしきものが映っていた。調べに行こう。",
+      "KR": "헬기가 추락하기 직전 레이더에 근처의 거대한 건물로 보이는 것이 잡혔다. 확인하러 가자."
     }
   },
   "The gate is opening [6 sec] ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门是开放的(6秒)",
-      "TW": "門是開放的(6秒)",
+      "CN": "大门将在 6 秒后打开。",
+      "TW": "大門將在 6 秒後開啟。",
       "US": "The gate is opening [6 sec]",
-      "JP": "ドアが開いている(6秒)",
-      "KR": "문이 열려있다 [6 sec]"
+      "JP": "門は6秒後に開く。",
+      "KR": "6초 후에 문이 열립니다."
     }
   },
   "fence is ready to open": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "城堡准备开门",
-      "TW": "城堡準備開門",
+      "CN": "栅门即将打开。",
+      "TW": "柵門即將開啟。",
       "US": "fence is ready to open",
-      "JP": "オープンする準備が整った",
-      "KR": "옥수수는 열릴 준비가 되어있다."
+      "JP": "柵のゲートがまもなく開く。",
+      "KR": "철책 문이 곧 열립니다."
     }
   },
   "It looks like a church, we need to get in": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "人类的健康被取消了!",
-      "TW": "人類的健康被取消了!",
+      "CN": "有人拾取了人类治疗道具！",
+      "TW": "有人撿起了人類治療道具！",
       "US": "Human_Heal is picked!",
-      "JP": "ヒューマン・ヘルが選ばれました!",
-      "KR": "인간의 치유는 선택되었습니다!"
+      "JP": "人間側の回復アイテムが拾われた！",
+      "KR": "인간 측 회복 아이템을 획득했습니다!"
     }
   },
   "map:forhidden void||original made by Blackrock": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图:预防的空白 由 Blackrock 创建的原创",
-      "TW": "地圖:預防的空白 由 Blackrock 建立的原創",
+      "CN": "地图：Forhidden Void。原作：Blackrock",
+      "TW": "地圖：Forhidden Void。原作：Blackrock",
       "US": "map:forhidden void||original made by Blackrock",
-      "JP": "地図:ブラックロックによって作られたオリジナル:Forgotten Voyage オリジナル",
-      "KR": "지도:예방된 헛된 헛된 헛된 헛된 헛된 헛된 헛된 헛된 헛된"
+      "JP": "マップ：Forhidden Void。原作：Blackrock",
+      "KR": "맵: Forhidden Void. 원작: Blackrock"
     }
   },
   "port by lopb to cs2||Thanks fong,Tenshi,x1aOFu and 气流 for offering help": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "port by lopb to cs2||Thanks fong,Tenshi,x1aOFu and 气流 for offering help",
-      "TW": "port by lopb to cs2||Thanks fong,Tenshi,x1aOFu and 氣流 for offering help",
+      "CN": "lopb 移植至 CS2♰感谢 fong、Tenshi、x1aOFu 和气流的协助",
+      "TW": "lopb 移植至 CS2♰感謝 fong、Tenshi、x1aOFu 和氣流的協助",
       "US": "port by lopb to cs2♰Thanks fong, Tenshi, x1aOFu and airflow for offering help",
-      "JP": "port by lopb to cs2♰Thanks fong, Tenshi, x1aOFu and エアストリーム for offering help",
-      "KR": "port by lopb to cs2♰Thanks fong,Tenshi,x1aOFu and 에어 스트림 for offering help"
+      "JP": "CS2移植：lopb♰協力：fong、Tenshi、x1aOFu、气流",
+      "KR": "CS2 이식: lopb♰도움을 준 fong, Tenshi, x1aOFu, 气流에게 감사드립니다."
     }
   }
 }
