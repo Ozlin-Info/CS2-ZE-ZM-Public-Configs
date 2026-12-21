@@ -18,10 +18,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谢谢你,谢谢你,谢谢你,谢谢你,谢谢你,谢谢你。",
-      "TW": "謝謝你,謝謝你,謝謝你,謝謝你,謝謝你,謝謝你。",
+      "CN": "感谢 Struppi、Jenz、Soft Serve、Moltard 和 Luffaren。",
+      "TW": "感謝 Struppi、Jenz、Soft Serve、Moltard 和 Luffaren。",
       "US": "THANKS TO STRUPPI. JENZ. SOFT SERVE. MOLTARD. AND LUFFAREN",
-      "JP": "おかげさまで、おかげさまで、おかげさまで、おかげさまで、おかげさまで。",
+      "JP": "Struppi、Jenz、Soft Serve、Moltard、Luffarenに感謝。",
       "KR": "Struppi, Jenz, Soft Serve, Moltard, Luffaren에게 감사드립니다."
     }
   },
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "圣殿在5秒内开放",
-      "TW": "聖殿在5秒內開放",
+      "CN": "神殿将在 5 秒后开启！",
+      "TW": "神殿將在 5 秒後開啟！",
       "US": "TEMPLE OPENS IN 5 SECONDS",
-      "JP": "神殿が5秒で開かれる。",
-      "KR": "5초 만에 성전이 열립니다."
+      "JP": "5秒後に神殿が開く！",
+      "KR": "5초 후 신전이 열립니다!"
     }
   },
   " WELL DONE! DOOR OPENS IN 20 SECONDS ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内打开门!",
-      "TW": "20秒內開啟門!",
+      "CN": "干得好！门将在 20 秒后打开！",
+      "TW": "做得好！門將在 20 秒後開啟！",
       "US": "WELL DONE! DOOR OPENS IN 20 SECONDS",
-      "JP": "ドアは20秒で開きます。",
-      "KR": "20초 안에 문을 열어주세요~"
+      "JP": "よくやった！20秒後に扉が開く！",
+      "KR": "잘했어! 20초 후 문이 열립니다!"
     }
   },
   " DOORS OPEN IN 20 SECONDS ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内打开门",
-      "TW": "20秒內開啟門",
+      "CN": "门将在 20 秒后打开！",
+      "TW": "門將在 20 秒後開啟！",
       "US": "DOORS OPEN IN 20 SECONDS",
-      "JP": "20秒でドアを開く",
-      "KR": "20초 안에 문이 열립니다."
+      "JP": "20秒後に扉が開く！",
+      "KR": "20초 후 문이 열립니다!"
     }
   },
   " DOOR OPENS IN 40 SECONDS ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "它看起来像冰冷的左",
-      "TW": "它看起來像冰冷的左",
+      "CN": "拉杆好像被冻住了。",
+      "TW": "拉桿好像被凍住了。",
       "US": "IT LOOKS LIKE THE LEVER HAS FROZEN SOLID",
-      "JP": "左は冷凍したように見える。",
-      "KR": "얼어붙은 것처럼 보인다."
+      "JP": "レバーが凍りついているようだ。",
+      "KR": "레버가 꽁꽁 얼어붙은 것 같아."
     }
   },
   " WE CAN LIGHT THIS BRAZIER TO HELP THAW IT OUT ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们可以照亮这条线路来帮助它出来。",
-      "TW": "我們可以照亮這條線路來幫助它出來。",
+      "CN": "点燃这个火盆，给拉杆解冻。",
+      "TW": "點燃這個火盆，給拉桿解凍。",
       "US": "WE CAN LIGHT THIS BRAZIER TO HELP THAW IT OUT",
-      "JP": "このブレーキを照らして外に出るのを助けることができます。",
-      "KR": "우리는 그것을 꺼내는 데 도움을 줄 수있는이 브레이저를 빛낼 수 있습니다."
+      "JP": "この火鉢に火をつければ、レバーの氷を溶かせる。",
+      "KR": "이 화로에 불을 붙여 레버를 녹이자."
     }
   },
   " WE HAVE TO HOLD OUT 1 MINUTE UNTIL IT THAWS. ": {
@@ -126,7 +126,7 @@
       "TW": "還得守1分鐘，等冰融化",
       "US": "WE HAVE TO HOLD OUT 1 MINUTE UNTIL IT THAWS.",
       "JP": "氷が解けるまで1分間持ちこたえろ",
-      "KR": "우리는 1 분 이내에 그것을 지켜야합니다."
+      "KR": "얼음이 녹을 때까지 1분 동안 버텨야 해!"
     }
   },
   " IT SHOULD BE THAWED OUT BY NOW. LETS GO! ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "它应该从现在开始,让我们走吧!",
-      "TW": "它應該從現在開始,讓我們走吧!",
+      "CN": "应该已经解冻了，走！",
+      "TW": "應該已經解凍了，走！",
       "US": "IT SHOULD BE THAWED OUT BY NOW. LETS GO!",
-      "JP": "やっぱり、今はやっぱりやっぱりやっぱりやっぱり!",
-      "KR": "지금부터 벗어날 수 있어요, 이제 가자!"
+      "JP": "もう氷は溶けたはずだ。行こう！",
+      "KR": "이제 얼음이 녹았을 거야. 가자!"
     }
   },
   " WHAT IS THIS PLACE? ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "看起来像没有外面",
-      "TW": "看起來像沒有外面",
+      "CN": "这里好像没有出口。",
+      "TW": "這裡好像沒有出口。",
       "US": "IT SEEMS LIKE THERE IS NO WAY OUT",
-      "JP": "見た目は、外に出ない。",
-      "KR": "밖으로 나갈 길이 없어 보이는 것처럼 보인다."
+      "JP": "出口がないようだ。",
+      "KR": "출구가 없는 것 같아."
     }
   },
   " RESIST UNTIL SOMETHING HAPPENS ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "反抗某个时刻的出现",
-      "TW": "反抗某個時刻的出現",
+      "CN": "先守住，等有动静再说！",
+      "TW": "先守住，等有動靜再說！",
       "US": "RESIST UNTIL SOMETHING HAPPENS",
-      "JP": "いつかはハッペンに抵抗する",
-      "KR": "한 번의  ⁇ 에 저항하기"
+      "JP": "何か起こるまで持ちこたえろ！",
+      "KR": "무슨 일이 일어날 때까지 버텨!"
     }
   },
   " CRYSTALLIZE ": {
@@ -187,10 +187,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "水晶",
-      "TW": "水晶",
+      "CN": "结晶化",
+      "TW": "結晶化",
       "US": "CRYSTALLIZE",
-      "JP": "クリスタル",
+      "JP": "結晶化",
       "KR": "크리스탈화"
     }
   },
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "伊西·威恩",
-      "TW": "伊西·威恩",
+      "CN": "冰风",
+      "TW": "冰風",
       "US": "ICY WIND",
-      "JP": "アイシー・ウィンド",
-      "KR": "아이키 윈드"
+      "JP": "氷の風",
+      "KR": "얼음 바람"
     }
   },
   " CRYSTAL RAIN ": {
@@ -216,7 +216,7 @@
       "CN": "水晶雨",
       "TW": "水晶雨",
       "US": "CRYSTAL RAIN",
-      "JP": "クリスタル雨",
+      "JP": "水晶の雨",
       "KR": "크리스탈 비"
     }
   },
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "热烈的海滩",
-      "TW": "熱烈的海灘",
+      "CN": "寒冰射线",
+      "TW": "寒冰射線",
       "US": "FROSTY BEAM",
-      "JP": "フロスティ・ビーム",
-      "KR": "프로스티 베임"
+      "JP": "氷結ビーム",
+      "KR": "빙결 광선"
     }
   }
 }
