@@ -48,7 +48,7 @@
       "TW": "殭屍加速：使周圍的殭屍加速 3 秒。冷卻 60 秒。",
       "US": "Zombie Speed Speed up zombie around you for 3 sec. 60 cd",
       "JP": "ゾンビ加速：周囲のゾンビを3秒間加速させる。クールダウン：60秒。",
-      "KR": "좀비 속도 속도 당신 주위에 좀비 3 초 60 CD"
+      "KR": "좀비 가속: 주변 좀비의 이동 속도를 3초간 높입니다. 재사용 대기시간 60초."
     }
   },
   "Human Fire Freeze zombie 9 sec. 50 cd.": {
@@ -61,7 +61,7 @@
       "TW": "人類火焰：凍結殭屍9秒，冷卻50秒",
       "US": "Human Fire Freeze zombie 9 sec. 50 cd.",
       "JP": "人間側のファイア：ゾンビを9秒間凍らせる。再使用まで50秒",
-      "KR": "인간 화재 냉동 좀비 9 초 50 CD."
+      "KR": "인간 화염: 좀비를 9초 동안 얼립니다. 재사용 대기시간 50초."
     }
   },
   "Open the hole in 40 seconds": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "40秒内打开洞",
-      "TW": "40秒內開啟洞",
+      "CN": "洞口将在 40 秒后打开。",
+      "TW": "洞口將在 40 秒後開啟。",
       "US": "Open the hole in 40 seconds",
-      "JP": "40秒で穴を開ける",
-      "KR": "40초 만에 구멍을 열어라."
+      "JP": "40秒後に穴が開きます。",
+      "KR": "40초 후 구멍이 열립니다."
     }
   },
   "Transfer AFK player in 10 seconds": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内转换 AFK 玩家",
-      "TW": "10秒內轉換 AFK 玩家",
+      "CN": "10 秒后传送挂机玩家。",
+      "TW": "10 秒後傳送掛機玩家。",
       "US": "Transfer AFK player in 10 seconds",
       "JP": "放置中のプレイヤーは10秒後にテレポートします。",
-      "KR": "AFK 플레이어를 10초 만에 전송"
+      "KR": "10초 후 자리 비움 상태인 플레이어를 순간이동시킵니다."
     }
   },
   "Human Heal Heal 200 hp,speed up 3 sec and Immune infection 5 sec. 65 cd.": {
@@ -100,7 +100,7 @@
       "TW": "人類治療：回復 200 HP，加速 3 秒，免疫感染 5 秒。冷卻 65 秒。",
       "US": "Human Heal Heal 200 hp,speed up 3 sec and Immune infection 5 sec. 65 cd.",
       "JP": "人間の回復：HPを200回復し、3秒間加速、5秒間感染を無効化。クールダウン：65秒。",
-      "KR": "인간 치유 치유 200 hp,속도 3 초 및 면역 감염 5 초 65 cd."
+      "KR": "인간 치유: 체력 200 회복, 3초간 가속, 5초간 감염 면역. 재사용 대기시간 65초."
     }
   },
   "Zombie Snow Slow human around you for 3 sec. 30 cd": {
@@ -113,7 +113,7 @@
       "TW": "殭屍冰雪：使周圍的人類減速 3 秒。冷卻 30 秒。",
       "US": "Zombie Snow Slow human around you for 3 sec. 30 cd",
       "JP": "ゾンビの雪：周囲の人間を3秒間減速させる。クールダウン：30秒。",
-      "KR": "좀비 스노우 천천히 당신 주위에 사람 3 초 30 CD"
+      "KR": "좀비 눈: 주변 인간의 이동 속도를 3초간 낮춥니다. 재사용 대기시간 30초."
     }
   },
   "Zombie Speed -Speed up zombie around you for 3 sec. 60 cd": {
@@ -125,8 +125,8 @@
       "CN": "僵尸加速：使周围的僵尸加速 3 秒。冷却 60 秒。",
       "TW": "殭屍加速：使周圍的殭屍加速 3 秒。冷卻 60 秒。",
       "US": "Zombie Speed -Speed up zombie around you for 3 sec. 60 cd",
-      "JP": "ゾンビスピード - あなたの周りのゾンビをスピードアップ 3 秒 60 CD",
-      "KR": "좀비 속도 - 3 초 동안 주위에 좀비를 가속화 60 CD"
+      "JP": "ゾンビ加速：周囲のゾンビを3秒間加速させる。クールダウン60秒。",
+      "KR": "좀비 가속: 주변 좀비의 이동 속도를 3초간 높입니다. 재사용 대기시간 60초."
     }
   }
 }

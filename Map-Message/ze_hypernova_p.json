@@ -9,7 +9,7 @@
       "TW": "紅色巨星不穩定",
       "US": "Giant red star is unstable",
       "JP": "赤い巨星が不安定",
-      "KR": "붉은 별은 불안정하다."
+      "KR": "적색거성이 불안정합니다."
     }
   },
   "Go to the top of the station and find scape pods": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走到火车站的顶部,寻找逃避地板",
-      "TW": "走到火車站的頂部,尋找逃避地板",
+      "CN": "前往空间站顶部，寻找逃生舱！",
+      "TW": "前往太空站頂部，尋找逃生艙！",
       "US": "Go to the top of the station and find scape pods",
-      "JP": "駅の頂点へ行って、逃げ出しのポストを見つける。",
-      "KR": "스테이션의 꼭대기에 가서 탈출 포드를 찾으십시오."
+      "JP": "宇宙ステーションの上部へ向かい、脱出ポッドを探せ！",
+      "KR": "우주 정거장 꼭대기로 가서 탈출 포드를 찾으세요!"
     }
   },
   "Map by Eddie": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢卡门和汉尼巴尔(SPA)",
-      "TW": "特別感謝卡門和漢尼巴爾(SPA)",
+      "CN": "特别感谢 Kaemon 和 Hannibal (SPA)。",
+      "TW": "特別感謝 Kaemon 和 Hannibal (SPA)。",
       "US": "Special thanks to Kaemon and Hannibal (SPA)",
-      "JP": "カエモンとハニバル(SPA)に特別のおかげ",
-      "KR": "카이몬과 하니발 (SPA)에 대한 특별한 감사"
+      "JP": "Kaemon と Hannibal (SPA) に特別な感謝を。",
+      "KR": "Kaemon과 Hannibal (SPA)에게 특별히 감사드립니다."
     }
   },
   "And also thanks to i3D Community and Supreme Elite Community": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此外,也感谢i3D社区和最高精英社区",
-      "TW": "此外,也感謝i3D社群和最高精英社群",
+      "CN": "也感谢 i3D Community 和 Supreme Elite Community。",
+      "TW": "也感謝 i3D Community 和 Supreme Elite Community。",
       "US": "And also thanks to i3D Community and Supreme Elite Community",
-      "JP": "また、i3DコミュニティとSupreme Eliteコミュニティのおかげです。",
-      "KR": "또한 i3D 커뮤니티와 Supreme Elite 커뮤니티 덕분에"
+      "JP": "i3D Community と Supreme Elite Community にも感謝します。",
+      "KR": "i3D Community와 Supreme Elite Community에도 감사드립니다."
     }
   }
 }
