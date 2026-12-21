@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇: 工业化工厂在一天内创建",
-      "TW": "上一篇: 工業化工廠在一天內建立",
+      "CN": "ZE INDUSTRIAL DEJAVU：原版仅用一天制作",
+      "TW": "ZE INDUSTRIAL DEJAVU：原版僅用一天製作",
       "US": "ZE INDUSTRIAL DEJAVU  ORIGINALY MADE IN ONE DAY",
       "JP": "ZE INDUSTRIAL DEJAVU：オリジナル版は1日で制作",
       "KR": "ZE INDUSTRIAL DEJAVU: 원본은 하루 만에 제작"
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "时尚:Easy",
-      "TW": "時尚:Easy",
+      "CN": "当前模式：简单",
+      "TW": "目前模式：簡單",
       "US": "CURRENT MODE: EASY",
       "JP": "モード:EASY",
-      "KR": "모델 번호:Easy"
+      "KR": "현재 모드: 쉬움"
     }
   },
   " NO ZOMBIE WEAPONS & REGULAR HEALTH ": {
@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "无僵尸武器和正常健康",
-      "TW": "無殭屍武器和正常健康",
+      "CN": "无僵尸武器，生命值为默认值",
+      "TW": "無殭屍武器，生命值為預設值",
       "US": "NO ZOMBIE WEAPONS & REGULAR HEALTH",
-      "JP": "無ゾンビの武器と健康規則",
+      "JP": "ゾンビ武器なし・体力は通常どおり",
       "KR": "좀비 무기 없음 / 기본 체력"
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "助理洗衣机在轻松模式下启动",
-      "TW": "助理洗衣機在輕鬆模式下啟動",
+      "CN": "简单模式已启用辅助推力",
+      "TW": "簡單模式已啟用輔助推力",
       "US": "HELPING PUSHES ACTIVATED ON EASY MODE",
-      "JP": "シンプルなモードでアクティベートされたアシスタントシャワー",
-      "KR": "쉬운 모드에서 활성화된 샤워 도움말"
+      "JP": "イージーモードでは補助の押し出しが有効",
+      "KR": "쉬움 모드에서 이동 보조 밀어내기가 활성화되었습니다."
     }
   },
   " Door opens in 20 seconds! ": {
@@ -73,8 +73,8 @@
       "CN": "抵抗30秒!",
       "TW": "抵抗30秒!",
       "US": "Resist for 30 seconds!",
-      "JP": "30秒間抵抗する!",
-      "KR": "30초 동안 저항하라!"
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
     }
   },
   " Resist for 10 more seconds! ": {
@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待10秒!",
-      "TW": "等待10秒!",
+      "CN": "再守住 10 秒！",
+      "TW": "再守住 10 秒！",
       "US": "Resist for 10 more seconds!",
       "JP": "さらに10秒も耐えましょう!",
       "KR": "10 초 더 저항하십시오!"
@@ -96,10 +96,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走",
-      "TW": "走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走吧!走",
+      "CN": "快！快！快！撤离！",
+      "TW": "快！快！快！撤離！",
       "US": "GO! GO! GO! MOVE OUT!",
-      "JP": "出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出る!出",
+      "JP": "急げ！急げ！ここから離れろ！",
       "KR": "가자! 가자! 출발!"
     }
   },
@@ -109,10 +109,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "奇怪的接近门在12秒内打开。",
-      "TW": "奇怪的接近門在12秒內開啟。",
+      "CN": "这扇近得出奇的门将在 12 秒后打开。",
+      "TW": "這扇近得出奇的門將在 12 秒後開啟。",
       "US": "Strangely near door opens in 12 seconds.",
-      "JP": "ドアが12秒で開きます。",
+      "JP": "妙に近くにある扉が12秒後に開きます。",
       "KR": "이상하게 가까운 문은 12 초 안에 열립니다."
     }
   },
@@ -122,10 +122,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首页 〉外文书 〉西洋文学 〉ZE INDUSTRIAL DEJAVU - ORIGINAL MADE IN ONE DAY",
-      "TW": "首頁 〉外文書 〉西洋文學 〉ZE INDUSTRIAL DEJAVU - ORIGINAL MADE IN ONE DAY",
+      "CN": "ZE INDUSTRIAL DEJAVU：原版仅用一天制作",
+      "TW": "ZE INDUSTRIAL DEJAVU：原版僅用一天製作",
       "US": "ZE INDUSTRIAL DEJAVU - ORIGINALY MADE IN ONE DAY",
-      "JP": "オリジナルタイトル:MADE IN ONE DAY",
+      "JP": "ZE INDUSTRIAL DEJAVU：オリジナル版は1日で制作",
       "KR": "ZE INDUSTRIAL DEJAVU: 원본은 하루 만에 제작"
     }
   }

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内打开复杂门",
-      "TW": "20秒內開啟復雜門",
+      "CN": "设施大门将在 20 秒后打开！",
+      "TW": "設施大門將在 20 秒後開啟！",
       "US": "COMPLEX GATE OPENING IN 20 SECONDS",
-      "JP": "コンプレックスゲートが20秒でオープン",
-      "KR": "20초 만에 복잡한 문이 열립니다."
+      "JP": "施設のゲートは20秒後に開く！",
+      "KR": "시설 정문이 20초 후 열립니다!"
     }
   },
   "COMPLEX GATE OPENING IN 5 SECONDS": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内打开复杂门",
-      "TW": "5秒內開啟復雜門",
+      "CN": "设施大门将在 5 秒后打开！",
+      "TW": "設施大門將在 5 秒後開啟！",
       "US": "COMPLEX GATE OPENING IN 5 SECONDS",
-      "JP": "コンプレックスゲートが5秒でオープン",
-      "KR": "5초 만에 복잡한 문이 열립니다."
+      "JP": "施設のゲートは5秒後に開く！",
+      "KR": "시설 정문이 5초 후 열립니다!"
     }
   },
   "SEWER OPENING IN 20 SECONDS": {

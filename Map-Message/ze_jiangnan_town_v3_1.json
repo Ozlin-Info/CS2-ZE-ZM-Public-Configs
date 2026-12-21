@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持25S",
-      "TW": "保持25S",
+      "CN": "守住 25 秒！",
+      "TW": "守住 25 秒！",
       "US": "keep 25S",
-      "JP": "25S 続く",
-      "KR": "25S를 유지하기"
+      "JP": "25秒間持ちこたえろ！",
+      "KR": "25초 동안 버텨!"
     }
   },
   "keep 30S": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持30S",
-      "TW": "保持30S",
+      "CN": "守住 30 秒！",
+      "TW": "守住 30 秒！",
       "US": "keep 30S",
-      "JP": "30S 続く",
-      "KR": "30S를 유지하기"
+      "JP": "30秒間持ちこたえろ！",
+      "KR": "30초 동안 버텨!"
     }
   },
   "we can get on the bridge in 30S": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们可以在30S中到达桥梁。",
-      "TW": "我們可以在30S中到達橋樑。",
+      "CN": "30 秒后就能上桥。",
+      "TW": "30 秒後就能上橋。",
       "US": "we can get on the bridge in 30S",
-      "JP": "橋に到着できるのは30年。",
-      "KR": "우리는 30S에서 다리에 도달 할 수 있습니다."
+      "JP": "30秒後に橋に上がれる。",
+      "KR": "30초 후 다리에 올라갈 수 있습니다."
     }
   },
   "we can get out in 30S": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们可以在30S中获取",
-      "TW": "我們可以在30S中獲取",
+      "CN": "30 秒后就能出去。",
+      "TW": "30 秒後就能出去。",
       "US": "we can get out in 30S",
-      "JP": "30Sで出ることができます。",
-      "KR": "우리는 30S에서 나올 수 있습니다."
+      "JP": "30秒後に外へ出られる。",
+      "KR": "30초 후 밖으로 나갈 수 있습니다."
     }
   },
   "we should keep 30S": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们应该保持30S。",
-      "TW": "我們應該保持30S。",
+      "CN": "再守 30 秒。",
+      "TW": "再守 30 秒。",
       "US": "we should keep 30S",
-      "JP": "30Sを維持する",
-      "KR": "우리는 30S를 유지해야합니다."
+      "JP": "30秒間持ちこたえよう。",
+      "KR": "30초 동안 버팁시다."
     }
   },
   "boat wil leave in 10S": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船要离开10S",
-      "TW": "船要離開10S",
+      "CN": "船将在 10 秒后出发。",
+      "TW": "船將在 10 秒後出發。",
       "US": "boat wil leave in 10S",
-      "JP": "ボートは10Sで離れる。",
-      "KR": "배는 10S에서 떠나고 싶어합니다."
+      "JP": "船は10秒後に出発する。",
+      "KR": "배가 10초 후 출발합니다."
     }
   },
   "we can get in to the garden 30S": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们可以进入30S花园。",
-      "TW": "我們可以進入30S花園。",
+      "CN": "30 秒后就能进园林。",
+      "TW": "30 秒後就能進園林。",
       "US": "we can get in to the garden 30S",
-      "JP": "30Sの庭園に入ることができます。",
-      "KR": "우리는 정원 30S에 들어갈 수 있습니다."
+      "JP": "30秒後に庭園へ入れる。",
+      "KR": "30초 후 정원에 들어갈 수 있습니다."
     }
   },
   "we should keep 45S": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们必须保持45S",
-      "TW": "我們必須保持45S",
+      "CN": "守住 45 秒。",
+      "TW": "守住 45 秒。",
       "US": "we should keep 45S",
-      "JP": "45Sを維持する",
-      "KR": "우리는 45S를 유지해야합니다."
+      "JP": "45秒間持ちこたえよう。",
+      "KR": "45초 동안 버팁시다."
     }
   },
   "nuke in 60s": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图作者：zombielandsaga,hope you like this map of Chinese style.",
-      "TW": "地圖作者：zombielandsaga,hope you like this map of Chinese style.",
+      "CN": "地图作者：zombielandsaga。希望你喜欢这张中国风地图。",
+      "TW": "地圖作者：zombielandsaga。希望你喜歡這張中式風格的地圖。",
       "US": "Map by zombielandsaga,hope you like this map of Chinese style.",
-      "JP": "マップ制作：zombielandsaga,hope you like this map of Chinese style.",
-      "KR": "맵 제작: zombielandsaga,hope you like this map of Chinese style."
+      "JP": "マップ制作：zombielandsaga。この中国風のマップを楽しんでください。",
+      "KR": "맵 제작: zombielandsaga. 중국풍 맵을 재미있게 즐겨 주세요."
     }
   }
 }
