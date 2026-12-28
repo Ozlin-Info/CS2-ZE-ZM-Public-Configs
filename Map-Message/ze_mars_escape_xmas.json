@@ -9,7 +9,7 @@
       "TW": "經過漫長的火星之旅,你終於登陸了,但奇怪的事情發生了......",
       "US": "After a long trip to mars you finally land but something strange has happened...",
       "JP": "火星への長い旅の後、あなたはようやく着陸しますが、何か不思議なことが起こりました。",
-      "KR": "긴 여행 후에 마침내 당신은 착륙하지만 이상한 일이 일어났다 ..."
+      "KR": "오랜 화성 여행 끝에 마침내 착륙했지만, 이상한 일이 일어났다…"
     }
   },
   "IT'S CHRISTMAS!!!!!!!!!!!": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这是圣诞节!!!",
-      "TW": "這是聖誕節!!!",
+      "CN": "是圣诞节啦！！！",
+      "TW": "是聖誕節啦！！！",
       "US": "IT'S CHRISTMAS!!!!!!!!!!!",
-      "JP": "クリスマスは・・・!!!",
-      "KR": "크리스마스가 될 것 같아요!!!"
+      "JP": "クリスマスだ！！！",
+      "KR": "크리스마스다!!!"
     }
   },
   "Map made by Xquality, remixed by Santa, models from Luffaren": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图作者：Xquality, remixed by Santa, models from Luffaren",
-      "TW": "地圖作者：Xquality, remixed by Santa, models from Luffaren",
+      "CN": "地图作者：Xquality；Santa 改编，Luffaren 提供模型。",
+      "TW": "地圖作者：Xquality；Santa 改編，Luffaren 提供模型。",
       "US": "Map by Xquality, remixed by Santa, models from Luffaren",
-      "JP": "マップ制作：Xquality, remixed by Santa, models from Luffaren",
-      "KR": "맵 제작: Xquality, remixed by Santa, models from Luffaren"
+      "JP": "マップ制作：Xquality、リミックス：Santa、モデル：Luffaren",
+      "KR": "맵 제작: Xquality, 리믹스: Santa, 모델: Luffaren"
     }
   },
   "You are starting to feel uneasy about Christmas this year...": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你今年开始对圣诞节感到不舒服......",
-      "TW": "你今年開始對聖誕節感到不舒服......",
+      "CN": "你开始对今年的圣诞节感到不安……",
+      "TW": "你開始對今年的聖誕節感到不安……",
       "US": "You are starting to feel uneasy about Christmas this year...",
-      "JP": "今年のクリスマスに不快感を感じようとしている...",
-      "KR": "올해 크리스마스에 대해 불편함을 느끼기 시작합니다."
+      "JP": "今年のクリスマスに不安を覚え始めた……",
+      "KR": "올해 크리스마스가 불안하게 느껴지기 시작한다…"
     }
   },
   "Maybe you shouldn't open your presents...": {
@@ -60,7 +60,7 @@
       "CN": "也许你不应该打开你的礼物......",
       "TW": "也許你不應該開啟你的禮物......",
       "US": "Maybe you shouldn't open your presents...",
-      "JP": "おそらく、プレゼントを開く必要はないでしょう・・・。",
+      "JP": "プレゼントは開けないほうがいいかもしれない……",
       "KR": "당신은 당신의 선물을 열지 않아야 할지도 모른다."
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "可怕的男孩只能用刀来保护自己。",
-      "TW": "可怕的男孩只能用刀來保護自己。",
+      "CN": "呵呵呵，淘气的孩子只能用刀自卫……",
+      "TW": "呵呵呵，淘氣的孩子只能用刀自衛……",
       "US": "HO HO HO  naughty boys can only defend themselves with their knives...",
-      "JP": "ひどい男の子は、自分のナイフで自分自身を守ることができる。",
-      "KR": "호 호 호 무지한 소년은 자신의 칼로 자신을 방어 할 수 있습니다 ..."
+      "JP": "ホッホッホ、悪い子はナイフでしか身を守れないぞ……",
+      "KR": "호호호, 말썽꾸러기들은 칼로만 자신을 지킬 수 있지…"
     }
   },
   " MATERIALS AT LVL 3 ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "HO HO HO - 无奈的男孩只能用刀来自卫。",
-      "TW": "HO HO HO - 無奈的男孩只能用刀來自衛。",
+      "CN": "呵呵呵，淘气的孩子只能用刀自卫……",
+      "TW": "呵呵呵，淘氣的孩子只能用刀自衛……",
       "US": "HO HO HO - naughty boys can only defend themselves with their knives...",
-      "JP": "ホホホ - 裸の男の子は、自分のナイフで自分自身を守ることができるだけです。",
-      "KR": "호 호 호 - 무지한 소년은 자신의 칼로 자신을 방어 할 수 있습니다."
+      "JP": "ホッホッホ、悪い子はナイフでしか身を守れないぞ……",
+      "KR": "호호호, 말썽꾸러기들은 칼로만 자신을 지킬 수 있지…"
     }
   }
 }
