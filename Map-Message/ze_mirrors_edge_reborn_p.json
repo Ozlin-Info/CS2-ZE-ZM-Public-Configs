@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "差异级别:方便",
-      "TW": "差異級別:方便",
+      "CN": "难度：简单",
+      "TW": "難度：簡單",
       "US": "DIFFICULTY LEVEL : EASY",
-      "JP": "レベル: 簡単",
-      "KR": "차이점 수준 : 쉬운"
+      "JP": "難易度：イージー",
+      "KR": "난이도: 쉬움"
     }
   },
   " THE FIRST TO PRESS THE BUTTON IN HELICOPTER WINS ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直升机上的第一张按钮获胜",
-      "TW": "直升機上的第一張按鈕獲勝",
+      "CN": "第一个按下直升机内按钮的人获胜！",
+      "TW": "第一個按下直昇機內按鈕的人獲勝！",
       "US": "THE FIRST TO PRESS THE BUTTON IN HELICOPTER WINS",
-      "JP": "ヘリコプターでボタンを押す最初の勝利",
-      "KR": "헬리콥터에서 버튼을 누르는 첫 번째 우승자"
+      "JP": "ヘリの中のボタンを最初に押した人が勝利！",
+      "KR": "헬기 안의 버튼을 가장 먼저 누른 사람이 승리!"
     }
   },
   "Map created by Dark Arrow": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首先编辑 由 [pF]Detonator",
-      "TW": "首先編輯 由 [pF]Detonator",
+      "CN": "最初由 [pF]Detonator 编辑",
+      "TW": "最初由 [pF]Detonator 編輯",
       "US": "Edited first by [pF]Detonator",
-      "JP": "最初に編集した [pF]Detonator",
-      "KR": "처음 편집됨 [pF]Detonator"
+      "JP": "最初の編集：[pF]Detonator",
+      "KR": "최초 편집: [pF]Detonator"
     }
   },
   "Finished by Hallucinogenic Troll": {
@@ -60,7 +60,7 @@
       "CN": "由Hallucinogenic Troll完成",
       "TW": "由Hallucinogenic Troll完成",
       "US": "Finished by Hallucinogenic Troll",
-      "JP": "ハルシノゲン・トロールで完成",
+      "JP": "仕上げ：Hallucinogenic Troll",
       "KR": "Hallucinogenic Troll에 의해 완성"
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "时间出去了!你失去了!",
-      "TW": "時間出去了!你失去了!",
+      "CN": "时间到！！你们输了！",
+      "TW": "時間到！！你們輸了！",
       "US": "TIME'S OUT!! YOU LOSE",
-      "JP": "タイムズ・アウト!! あなたは失う!",
-      "KR": "시간은 잃어버린다!!"
+      "JP": "時間切れ！！敗北！",
+      "KR": "시간 초과!! 패배했습니다!"
     }
   },
   " Nuke launched": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "诺基亚启动",
-      "TW": "諾基亞啟動",
+      "CN": "核弹已发射！",
+      "TW": "核彈已發射！",
       "US": "Nuke launched",
-      "JP": "NUKE 発売",
-      "KR": "NUKE 출시"
+      "JP": "核爆弾が発射された！",
+      "KR": "핵폭탄이 발사되었습니다!"
     }
   },
   " 4 ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "差异级别:正常",
-      "TW": "差異級別:正常",
+      "CN": "难度：普通",
+      "TW": "難度：普通",
       "US": "DIFFICULTY LEVEL : NORMAL",
-      "JP": "異常レベル:正常",
-      "KR": "차이점 수준 : 정상"
+      "JP": "難易度：ノーマル",
+      "KR": "난이도: 보통"
     }
   },
   " ADJUST THE MUSIC VOLUME IN AUDIO SETTINGS ": {
@@ -161,10 +161,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "在音频设置中调整音乐容量",
-      "TW": "在音訊設定中調整音樂容量",
+      "CN": "在音频设置中调整音乐音量。",
+      "TW": "在音訊設定中調整音樂音量。",
       "US": "ADJUST THE MUSIC VOLUME IN AUDIO SETTINGS",
-      "JP": "音声セットに音楽の量を調整する",
+      "JP": "オーディオ設定で音楽の音量を調整できます。",
       "KR": "오디오 설정에 음악 볼륨을 조정"
     }
   },
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "主条目:走向老板",
-      "TW": "主條目:走向老闆",
+      "CN": "目标：跑向直升机！",
+      "TW": "目標：跑向直昇機！",
       "US": "OBJECTIVE : RUN TO THE CHOPPER",
-      "JP": "目標: チャップへ走る",
-      "KR": "원제 : RUN TO THE CHOPPER"
+      "JP": "目標：ヘリまで走れ！",
+      "KR": "목표: 헬기까지 뛰어가세요!"
     }
   },
   " Door Opens In 15 sec ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利在30秒内离开",
-      "TW": "哈利在30秒內離開",
+      "CN": "直升机将在30秒后起飞。",
+      "TW": "直昇機將在30秒後起飛。",
       "US": "Heli leaves in 30 seconds",
-      "JP": "ヘリは30秒で脱出する。",
-      "KR": "30초 만에 헬리가 떠나다."
+      "JP": "ヘリは30秒後に出発する。",
+      "KR": "헬기가 30초 후 출발합니다."
     }
   },
   " Heli leaves in 20 seconds ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利在20秒内离开",
-      "TW": "哈利在20秒內離開",
+      "CN": "直升机将在20秒后起飞。",
+      "TW": "直昇機將在20秒後起飛。",
       "US": "Heli leaves in 20 seconds",
-      "JP": "ヘリは20秒で離れる。",
-      "KR": "헬리 20초 만에 떠나다"
+      "JP": "ヘリは20秒後に出発する。",
+      "KR": "헬기가 20초 후 출발합니다."
     }
   },
   " Heli leaves in 10 seconds ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利在10秒内离开",
-      "TW": "哈利在10秒內離開",
+      "CN": "直升机将在10秒后起飞。",
+      "TW": "直昇機將在10秒後起飛。",
       "US": "Heli leaves in 10 seconds",
-      "JP": "ヘリは10秒で脱出する。",
-      "KR": "헬리 10초 만에 떠나다"
+      "JP": "ヘリは10秒後に出発する。",
+      "KR": "헬기가 10초 후 출발합니다."
     }
   },
   " Heli is leaving hop on ": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈利离开了Hop",
-      "TW": "哈利離開了Hop",
+      "CN": "直升机即将起飞，快登机！",
+      "TW": "直昇機即將起飛，快登機！",
       "US": "Heli is leaving hop on",
-      "JP": "ヘリはハップを残す。",
-      "KR": "Heli는 hop 를 떠나고 있습니다."
+      "JP": "ヘリが出発するぞ、乗り込め！",
+      "KR": "헬기가 출발한다, 빨리 타세요!"
     }
   },
   " WELL DONE YOU WIN ": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你得到了胜利",
-      "TW": "你得到了勝利",
+      "CN": "干得好，你们赢了！",
+      "TW": "做得好，你們贏了！",
       "US": "WELL DONE YOU WIN",
-      "JP": "あなたが勝ち取った",
-      "KR": "당신이 승리할 수 있는"
+      "JP": "よくやった、勝利だ！",
+      "KR": "잘했어요, 승리했습니다!"
     }
   },
   " DIFFICULTY LEVEL : HARD ": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "差异级别:硬",
-      "TW": "差異級別:硬",
+      "CN": "难度：困难",
+      "TW": "難度：困難",
       "US": "DIFFICULTY LEVEL : HARD",
-      "JP": "レベル:ハード",
-      "KR": "차이점 : 하드"
+      "JP": "難易度：ハード",
+      "KR": "난이도: 어려움"
     }
   },
   " OBJECTIVE : COLLECT 1 SUITCASE ": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首页 〉外文书 〉文学 〉西洋文学 1",
-      "TW": "首頁 〉外文書 〉文學 〉西洋文學 1",
+      "CN": "目标：收集1个手提箱",
+      "TW": "目標：收集1個手提箱",
       "US": "OBJECTIVE : COLLECT 1 SUITCASE",
-      "JP": "目標:コレクション1 スイッチ",
-      "KR": "원제 : COLLECT 1 SUITCASE"
+      "JP": "目標：スーツケースを1個回収しろ",
+      "KR": "목표: 가방 1개를 회수하세요"
     }
   },
   " Unlimited ammo has been picked ": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "无限的弹药被收获",
-      "TW": "無限的彈藥被收穫",
+      "CN": "无限弹药已被拾取。",
+      "TW": "無限彈藥已被拾取。",
       "US": "Unlimited ammo has been picked",
-      "JP": "無制限の弾薬が採取された。",
-      "KR": "무제한 탄약이 빼앗겨졌다."
+      "JP": "無限弾薬アイテムが拾われた。",
+      "KR": "무한 탄약 아이템을 획득했습니다."
     }
   },
   " Door Opens In 20 sec ": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内开门",
-      "TW": "10秒內開門",
+      "CN": "存放手提箱的门将在10秒后打开。",
+      "TW": "存放手提箱的門將在10秒後開啟。",
       "US": "SUITCASE DOOR OPENS IN 10 SECONDS",
-      "JP": "ドアは10秒で開きます。",
-      "KR": "10초 안에 문을 열어보세요."
+      "JP": "スーツケースのある部屋の扉が10秒後に開く。",
+      "KR": "가방이 있는 방의 문이 10초 후 열립니다."
     }
   },
   " SUITCASE DOOR IS OPENING!": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "附近的门已经开放了!",
-      "TW": "附近的門已經開放了!",
+      "CN": "存放手提箱的门正在打开！",
+      "TW": "存放手提箱的門正在開啟！",
       "US": "SUITCASE DOOR IS OPENING!",
-      "JP": "ドアはオープン!",
-      "KR": "주차장 문이 열려 있습니다!"
+      "JP": "スーツケースのある部屋の扉が開き始めた！",
+      "KR": "가방이 있는 방의 문이 열리고 있습니다!"
     }
   },
   " SUITCASE COLLECTED! RUN! ": {
@@ -421,10 +421,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一篇: 收集!跑步!",
-      "TW": "下一篇: 收集!跑步!",
+      "CN": "手提箱已收集！快跑！",
+      "TW": "手提箱已收集！快跑！",
       "US": "SUITCASE COLLECTED! RUN!",
-      "JP": "コレクションコレクションコレクションコレクションコレクション!",
+      "JP": "スーツケースを回収した！走れ！",
       "KR": "가방을 회수했다! 뛰어!"
     }
   },
@@ -434,10 +434,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: 下一篇: 将获得你",
-      "TW": "此分類上一篇: 下一篇: 將獲得你",
+      "CN": "手提箱已运上直升机，干得好！你们赢了！",
+      "TW": "手提箱已運上直昇機，做得好！你們贏了！",
       "US": "SUITCASE MADE IT ON TO CHOPPER. WELL DONE YOU WIN",
-      "JP": "スイーツは勝ち取るために作った! 勝ち取る",
+      "JP": "スーツケースをヘリに載せた。よくやった、勝利だ！",
       "KR": "가방을 헬기에 실었다. 잘했어, 승리야!"
     }
   },
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "差异级别:极端",
-      "TW": "差異級別:極端",
+      "CN": "难度：极限",
+      "TW": "難度：極限",
       "US": "DIFFICULTY LEVEL : EXTREME",
-      "JP": "レベル:極端",
-      "KR": "차이점 수준 : 극단적"
+      "JP": "難易度：エクストリーム",
+      "KR": "난이도: 극한"
     }
   },
   " OBJECTIVE: COLLECT 2 SUITCASES ": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "主条目:收集2个补贴",
-      "TW": "主條目:收集2個補貼",
+      "CN": "目标：收集2个手提箱",
+      "TW": "目標：收集2個手提箱",
       "US": "OBJECTIVE: COLLECT 2 SUITCASES",
-      "JP": "目標:コレクション2 スイーツ",
-      "KR": "목표 : 2개의 상품을 수집합니다."
+      "JP": "目標：スーツケースを2個回収しろ",
+      "KR": "목표: 가방 2개를 회수하세요"
     }
   },
   " ZOMBIES ARE FASTER AND HAVE MORE HEALTH ": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸更快,更健康",
-      "TW": "殭屍更快,更健康",
+      "CN": "僵尸移动更快，生命值更高！",
+      "TW": "殭屍移動更快，生命值更高！",
       "US": "ZOMBIES ARE FASTER AND HAVE MORE HEALTH",
-      "JP": "ゾンビが速くなり、健康が良くなります。",
-      "KR": "좀비는 더 빠르고 건강이 더 많습니다."
+      "JP": "ゾンビの移動速度と体力が上昇する！",
+      "KR": "좀비의 이동 속도와 체력이 증가합니다!"
     }
   },
   " Door Opens In 30 sec ": {
@@ -499,11 +499,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "周边大门将在10秒内打开",
-      "TW": "周邊大門將在10秒內開啟",
+      "CN": "存放手提箱的门将在10秒后打开。",
+      "TW": "存放手提箱的門將在10秒後開啟。",
       "US": "SUITCASE DOOR WILL OPEN IN 10 SECONDS",
-      "JP": "ドアは10秒で開きます。",
-      "KR": "10초 안에 문이 열리게 됩니다."
+      "JP": "スーツケースのある部屋の扉が10秒後に開く。",
+      "KR": "가방이 있는 방의 문이 10초 후 열립니다."
     }
   },
   "SUITCASE DOOR IS OPENING! PRESS THE BUTTON": {
@@ -515,8 +515,8 @@
       "CN": "存放手提箱的门正在打开！按下按钮！",
       "TW": "存放手提箱的門正在開啟！按下按鈕！",
       "US": "SUITCASE DOOR IS OPENING! PRESS THE BUTTON",
-      "JP": "ドアが開きます! ボタンを押す",
-      "KR": "주방 문이 열려있다! - 버튼을 눌러주세요"
+      "JP": "スーツケースのある部屋の扉が開き始めた！ボタンを押せ！",
+      "KR": "가방이 있는 방의 문이 열리고 있다! 버튼을 누르세요!"
     }
   },
   "Hold more 25 seconds": {
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持25秒以上",
-      "TW": "保持25秒以上",
+      "CN": "再守25秒！",
+      "TW": "再守25秒！",
       "US": "Hold more 25 seconds",
-      "JP": "さらに25秒続ける。",
-      "KR": "25초 더 유지하기"
+      "JP": "あと25秒間持ちこたえろ！",
+      "KR": "25초 더 버티세요!"
     }
   },
   " SUITCASES MADE IT ON TO CHOPPER. WELL DONE YOU WIN ": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "赛事是为了赢得,你会赢得。",
-      "TW": "賽事是為了贏得,你會贏得。",
+      "CN": "手提箱已全部运上直升机。干得好，你们赢了！",
+      "TW": "手提箱已全部運上直昇機。做得好，你們贏了！",
       "US": "SUITCASES MADE IT ON TO CHOPPER. WELL DONE YOU WIN",
-      "JP": "スイーツは勝ち取るために作られた! あなたが勝ち取る",
-      "KR": "혜택을 받으려면 승리해야 합니다."
+      "JP": "スーツケースをすべてヘリに載せた。よくやった、勝利だ！",
+      "KR": "가방을 모두 헬기에 실었다. 잘했어요, 승리했습니다!"
     }
   },
   " DIFFICULTY LEVEL : GOD / IMPOSSIBLE": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "差异级别:上帝 / 不可能",
-      "TW": "差異級別:上帝 / 不可能",
+      "CN": "难度：神级 / 不可能",
+      "TW": "難度：神級 / 不可能",
       "US": "DIFFICULTY LEVEL : GOD / IMPOSSIBLE",
-      "JP": "異なるレベル:神 / 不可能",
-      "KR": "차이점 수준 : 하나님 / 불가능"
+      "JP": "難易度：ゴッド / インポッシブル",
+      "KR": "난이도: 신급 / 불가능"
     }
   },
   " YOU DONT HAVE WALLS OR PROPS TO HELP WITH COVER ": {
@@ -564,11 +564,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你不需要墙壁或准备用覆盖器来帮助。",
-      "TW": "你不需要牆壁或準備用覆蓋器來幫助。",
+      "CN": "没有墙壁或道具可作为掩体！",
+      "TW": "沒有牆壁或道具可作為掩體！",
       "US": "YOU DONT HAVE WALLS OR PROPS TO HELP WITH COVER",
-      "JP": "あなたは、カバーで助けるための壁や準備ができていません",
-      "KR": "당신은 덮개로 도움을 줄 수있는 벽이나 기회가 없습니다."
+      "JP": "身を隠せる壁も遮蔽物もないぞ！",
+      "KR": "엄폐할 벽이나 물체가 없습니다!"
     }
   },
   " DOOR WILL BREAK IN 20 SECONDS ": {
@@ -645,7 +645,7 @@
       "CN": "路已被封锁!!!我们必须按下按钮!!!",
       "TW": "路已被封鎖!!!我們必須按下按鈕!!!",
       "US": "THE PATH IS BLOCKED!! WE NEED TO PRESS THE BUTTON!!",
-      "JP": "ボタンを押さえなければいけない!!",
+      "JP": "道が塞がれている！！ボタンを押さなければ！！",
       "KR": "도로가 차단되었습니다!!우리는 버튼을 눌러야합니다!!"
     }
   },
@@ -655,10 +655,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "全门开放!! 按下按钮",
-      "TW": "全門開放!! 按下按鈕",
+      "CN": "门已完全打开！！按按钮！",
+      "TW": "門已完全開啟！！按按鈕！",
       "US": "DOOR IS FULLY OPENED!! PRESS THE BUTTON",
-      "JP": "ドアは完全にオープン!!プレスボタン",
+      "JP": "扉が完全に開いた！！ボタンを押せ！",
       "KR": "문이 완전히 열려있다! - 버튼을 눌러"
     }
   },
@@ -668,11 +668,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "按下按钮! 跑步!!",
-      "TW": "按下按鈕! 跑步!!",
+      "CN": "按钮已按下！快跑！！",
+      "TW": "按鈕已按下！快跑！！",
       "US": "BUTTON IS PRESSED! RUN!!",
-      "JP": "ボタンが押しつつある!!",
-      "KR": "버튼이 눌러서 움직이세요!!"
+      "JP": "ボタンが押された！走れ！！",
+      "KR": "버튼을 눌렀다! 뛰어!!"
     }
   },
   "YOU BEAT THE MAP!!! AMAZING!!!": {
@@ -681,11 +681,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你打了地图!!! 令人惊叹!!!",
-      "TW": "你打了地圖!!! 令人驚歎!!!",
+      "CN": "你们通关了！！！太棒了！！！",
+      "TW": "你們通關了！！！太棒了！！！",
       "US": "YOU BEAT THE MAP!!! AMAZING!!!",
-      "JP": "地図を打ち上げる!!!",
-      "KR": "당신은 지도를 쳐다보았습니다!!"
+      "JP": "マップクリア！！！お見事！！！",
+      "KR": "맵을 클리어했다!!! 대단해요!!!"
     }
   }
 }
