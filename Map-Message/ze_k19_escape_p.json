@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "墙在20秒内将崩溃",
-      "TW": "牆在20秒內將崩潰",
+      "CN": "墙将在20秒后破裂！",
+      "TW": "牆將在20秒後破裂！",
       "US": "Wall will break in 20 sec",
-      "JP": "20秒で壁が壊れる。",
-      "KR": "벽은 20초 안에 붕괴될 것이다."
+      "JP": "壁は20秒後に壊れる！",
+      "KR": "벽이 20초 후 무너집니다!"
     }
   },
   "Doors will opens in 20 sec": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在20秒内打开",
-      "TW": "門在20秒內開啟",
+      "CN": "门将在20秒后打开！",
+      "TW": "門將在20秒後開啟！",
       "US": "Doors will opens in 20 sec",
-      "JP": "ドアは20秒で開きます。",
-      "KR": "문은 20초 안에 열립니다."
+      "JP": "扉は20秒後に開く！",
+      "KR": "문이 20초 후 열립니다!"
     }
   },
   "Shit ! the door is blocked ! Hold this position": {
@@ -60,8 +60,8 @@
       "CN": "糟了，门被堵住了！守住这里！",
       "TW": "糟了，門被堵住了！守住這裡！",
       "US": "Shit ! the door is blocked ! Hold this position",
-      "JP": "ドアが閉まっている!この位置を保持する!",
-      "KR": "문이 닫혀 있습니다!이 위치를 유지하세요!"
+      "JP": "くそっ！扉が塞がれている！ここを守れ！",
+      "KR": "젠장! 문이 막혔어! 여기를 지켜!"
     }
   },
   "Hold this position for 20 sec": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个位置20秒",
-      "TW": "保持這個位置20秒",
+      "CN": "守住这里20秒！",
+      "TW": "守住這裡20秒！",
       "US": "Hold this position for 20 sec",
-      "JP": "このポジションを20秒間保持する",
-      "KR": "이 위치를 20초 동안 유지하십시오."
+      "JP": "ここを20秒間守れ！",
+      "KR": "여기를 20초 동안 지켜!"
     }
   },
   "Defend this position for 20 sec": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个位置20秒",
-      "TW": "保持這個位置20秒",
+      "CN": "守住这里20秒！",
+      "TW": "守住這裡20秒！",
       "US": "Defend this position for 20 sec",
-      "JP": "このポジションを20秒間守る。",
-      "KR": "이 위치를 20초 동안 방어하십시오."
+      "JP": "ここを20秒間守れ！",
+      "KR": "여기를 20초 동안 지켜!"
     }
   },
   "Defend this position 20 sec": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保守这个位置20秒",
-      "TW": "保守這個位置20秒",
+      "CN": "守住这里20秒！",
+      "TW": "守住這裡20秒！",
       "US": "Defend this position 20 sec",
-      "JP": "このポジションを守る20秒",
-      "KR": "이 위치를 지키십시오 20 sec"
+      "JP": "ここを20秒間守れ！",
+      "KR": "여기를 20초 동안 지켜!"
     }
   },
   "Defend this position for 15 sec": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保守此位置15秒",
-      "TW": "保守此位置15秒",
+      "CN": "守住这里15秒！",
+      "TW": "守住這裡15秒！",
       "US": "Defend this position for 15 sec",
-      "JP": "このポジションを15秒間守る。",
-      "KR": "이 위치를 15초 동안 방어하십시오."
+      "JP": "ここを15秒間守れ！",
+      "KR": "여기를 15초 동안 지켜!"
     }
   },
   "Team Fall Back to the reactor room": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "团队落后回到反应堆室",
-      "TW": "團隊落後回到反應堆室",
+      "CN": "全队撤回反应堆室！",
+      "TW": "全隊撤回反應爐室！",
       "US": "Team Fall Back to the reactor room",
-      "JP": "チームが反応器室に戻る。",
-      "KR": "팀은 반응기 방으로 돌아갔다."
+      "JP": "全員、原子炉室まで後退しろ！",
+      "KR": "전원 원자로실로 후퇴해!"
     }
   },
   "Defend the reactor for 20 sec": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防御反应堆20秒",
-      "TW": "防禦反應堆20秒",
+      "CN": "守住反应堆20秒！",
+      "TW": "守住反應爐20秒！",
       "US": "Defend the reactor for 20 sec",
-      "JP": "反応器を20秒間防御する",
-      "KR": "20초 동안 반응기를 방어한다."
+      "JP": "原子炉を20秒間守れ！",
+      "KR": "원자로를 20초 동안 지켜!"
     }
   },
   "Fuck! the reactor is uncontrollable, exit the K-19": {
@@ -148,10 +148,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "原子炉不受控制,K-19出发",
-      "TW": "原子爐不受控制,K-19出發",
+      "CN": "糟了！反应堆失控，撤离 K-19！",
+      "TW": "糟了！反應爐失控，撤離 K-19！",
       "US": "Fuck! the reactor is uncontrollable, exit the K-19",
-      "JP": "原子炉はコントロールできない、K-19が出る",
+      "JP": "くそっ！原子炉が制御不能だ、K-19から脱出しろ！",
       "KR": "젠장! 원자로가 제어 불능이다. K-19에서 탈출해!"
     }
   },
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "克拉特将在25秒内破裂",
-      "TW": "克拉特將在25秒內破裂",
+      "CN": "箱子将在25秒后破裂！",
+      "TW": "箱子將在25秒後破裂！",
       "US": "Crate will break in 25 sec",
-      "JP": "クラテは25秒で崩壊する。",
-      "KR": "크레이트는 25초 안에 붕괴될 것이다."
+      "JP": "箱は25秒後に壊れる！",
+      "KR": "상자가 25초 후 부서집니다!"
     }
   },
   "Defend the exit for 25 sec": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守出路25秒",
-      "TW": "防守出路25秒",
+      "CN": "守住出口25秒！",
+      "TW": "守住出口25秒！",
       "US": "Defend the exit for 25 sec",
-      "JP": "25秒間の出口を守る。",
-      "KR": "출구를 25초 동안 방어하십시오."
+      "JP": "出口を25秒間守れ！",
+      "KR": "출구를 25초 동안 지켜!"
     }
   }
 }

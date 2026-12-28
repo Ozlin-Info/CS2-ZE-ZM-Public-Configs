@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[ 地图 由 Nostar ]",
-      "TW": "[ 地圖 由 Nostar ]",
+      "CN": "[ 地图作者：Nostar ]",
+      "TW": "[ 地圖作者：Nostar ]",
       "US": "[ Map By Nostar ]",
-      "JP": "[ 地図 によって Nostar ]",
-      "KR": "[ 지도에 의해 우리]"
+      "JP": "[ マップ制作：Nostar ]",
+      "KR": "[ 맵 제작: Nostar ]"
     }
   },
   "[ SHOTGUN item has been picked ]": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[ 射击项目已被选中 ]",
-      "TW": "[ 射擊專案已被選中 ]",
+      "CN": "[ 霰弹枪道具已被拾取 ]",
+      "TW": "[ 散彈槍道具已被拾取 ]",
       "US": "[ SHOTGUN item has been picked ]",
-      "JP": "[ショットゴールデンが選ばれました]",
-      "KR": "[ 총기 촬영이 진행되었습니다 ]"
+      "JP": "[ ショットガンアイテムが拾われた ]",
+      "KR": "[ 산탄총 아이템을 획득했습니다 ]"
     }
   },
   "[ HEAL item has been picked ]": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[ 已收取健康元素 ]",
-      "TW": "[ 已收取健康元素 ]",
+      "CN": "[ 治疗道具已被拾取 ]",
+      "TW": "[ 治療道具已被拾取 ]",
       "US": "[ HEAL item has been picked ]",
-      "JP": "[ 健康項目が選ばれました ]",
-      "KR": "[건강 항목은 선택되었습니다]"
+      "JP": "[ 回復アイテムが拾われた ]",
+      "KR": "[ 회복 아이템을 획득했습니다 ]"
     }
   },
   "[ Bridge coming in 20 SECONDS ]": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[20秒内到达的桥梁]",
-      "TW": "[20秒內到達的橋樑]",
+      "CN": "[ 桥将在20秒后抵达 ]",
+      "TW": "[ 橋將在20秒後抵達 ]",
       "US": "[ Bridge coming in 20 SECONDS ]",
-      "JP": "[20秒で到着する橋]",
-      "KR": "[ 20 초 안에 도착하는 다리]"
+      "JP": "[ 橋は20秒後に到着する ]",
+      "KR": "[ 다리가 20초 후 도착합니다 ]"
     }
   },
   "[ AMMO item has been picked ]": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[ AMMO 项目已被采取 ]",
-      "TW": "[ AMMO 專案已被採取 ]",
+      "CN": "[ 弹药道具已被拾取 ]",
+      "TW": "[ 彈藥道具已被拾取 ]",
       "US": "[ AMMO item has been picked ]",
-      "JP": "[ AMMO アイテムが選ばれました ]",
-      "KR": "[ AMMO 항목은 선택되었습니다 ]"
+      "JP": "[ 弾薬アイテムが拾われた ]",
+      "KR": "[ 탄약 아이템을 획득했습니다 ]"
     }
   },
   "[ The bridges are on the way ]": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "(路上的桥梁)",
-      "TW": "(路上的橋樑)",
+      "CN": "[ 桥正在移过来 ]",
+      "TW": "[ 橋正在移過來 ]",
       "US": "[ The bridges are on the way ]",
-      "JP": "(橋が進んでいます)",
-      "KR": "[중고는 다리로 가는 길을 걷다]"
+      "JP": "[ 橋がこちらへ向かっている ]",
+      "KR": "[ 다리가 다가오고 있습니다 ]"
     }
   },
   "[ FALL BACK ]": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "(重返 )",
-      "TW": "(重返 )",
+      "CN": "[ 撤退！ ]",
+      "TW": "[ 撤退！ ]",
       "US": "[ FALL BACK ]",
-      "JP": "(戻ってくる)",
-      "KR": "[ 반환 후 퇴원]"
+      "JP": "[ 後退しろ！ ]",
+      "KR": "[ 후퇴해! ]"
     }
   },
   "[ Door open in 20 SECONDS ]": {

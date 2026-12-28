@@ -9,7 +9,7 @@
       "TW": "第 1 關：花園模式",
       "US": "STAGE 1 : GARDEN MODE",
       "JP": "ステージ1:ガーデン・モード",
-      "KR": "단계 1 : 정원 패션"
+      "KR": "스테이지 1: 정원 모드"
     }
   },
   " Map made by Moray ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢霍比特",
-      "TW": "特別感謝霍位元",
+      "CN": "特别感谢 hobbit",
+      "TW": "特別感謝 hobbit",
       "US": "Special thanks to hobbit",
-      "JP": "ハビットのおかげで",
-      "KR": "덕분에 하비트"
+      "JP": "hobbit に特別な感謝を",
+      "KR": "hobbit에게 특별히 감사드립니다."
     }
   },
   " HOLD 20 SECONDS ": {
@@ -61,7 +61,7 @@
       "TW": "有玩家拾取了殭屍重力道具。",
       "US": "PLAYER HAS PICKED UP ZOMBIE GRAVITY",
       "JP": "プレイヤーがゾンビ用重力アイテムを拾いました。",
-      "KR": "플레이어가 좀비 무게를 잡았습니다."
+      "KR": "플레이어가 좀비 중력 아이템을 획득했습니다."
     }
   },
   " PLAYER HAS PICKED UP ZOMBIE HEAL ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路1:保持20秒",
-      "TW": "路1:保持20秒",
+      "CN": "路线1：守住20秒！",
+      "TW": "路線1：守住20秒！",
       "US": "ROUTE1 : HOLD 20 SECONDS",
-      "JP": "ルート1：20秒間持ちこたえろ。",
-      "KR": "경로 1 : 20 초 동안 유지"
+      "JP": "ルート1：20秒間持ちこたえろ！",
+      "KR": "경로 1: 20초 동안 버텨!"
     }
   }
 }
