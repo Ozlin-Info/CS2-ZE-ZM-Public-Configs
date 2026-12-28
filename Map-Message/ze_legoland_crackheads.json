@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感恩 爱因斯坦",
-      "TW": "特別感恩 愛因斯坦",
+      "CN": "特别感谢 ENVIOLINADOR",
+      "TW": "特別感謝 ENVIOLINADOR",
       "US": "SPECIAL THANKS TO ENVIOLINADOR",
-      "JP": "エヴィオリンダーに感謝",
-      "KR": "에피소드에 대한 특별한 감사"
+      "JP": "ENVIOLINADOR に特別感謝",
+      "KR": "ENVIOLINADOR에게 특별히 감사드립니다."
     }
   },
   " WHITE BLOCKS = PRO WAY  NOOBS HAVE LADDER ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个区域60秒",
-      "TW": "保持這個區域60秒",
+      "CN": "守住这个区域60秒！",
+      "TW": "守住這個區域60秒！",
       "US": "HOLD THIS AREA FOR 60 SECONDS",
-      "JP": "この領域を60秒間保つ。",
-      "KR": "이 영역을 60초 동안 유지하십시오."
+      "JP": "このエリアを60秒間守れ！",
+      "KR": "이 구역을 60초 동안 지켜!"
     }
   },
   " 5 SECONDS LEFT ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持僵尸45秒",
-      "TW": "保持殭屍45秒",
+      "CN": "阻挡僵尸45秒！",
+      "TW": "阻擋殭屍45秒！",
       "US": "HOLD ZOMBIES FOR 45 SECONDS",
-      "JP": "ゾンビを45秒間保管",
-      "KR": "좀비를 45초 동안 유지하라."
+      "JP": "45秒間ゾンビを食い止めろ！",
+      "KR": "45초 동안 좀비를 막아!"
     }
   },
   " WALL BREAKING IN 5 SECONDS ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内破裂",
-      "TW": "5秒內破裂",
+      "CN": "墙将在5秒后破裂！",
+      "TW": "牆將在5秒後破裂！",
       "US": "WALL BREAKING IN 5 SECONDS",
-      "JP": "壁が5秒で崩壊",
-      "KR": "5초 만에 벽이 붕괴"
+      "JP": "5秒後に壁が崩れる！",
+      "KR": "5초 후 벽이 무너집니다!"
     }
   },
   " HOLD THIS PLATFORM FOR 37 SECONDS ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个平台37秒",
-      "TW": "保持這個平臺37秒",
+      "CN": "在平台上坚守37秒！",
+      "TW": "在平台上堅守37秒！",
       "US": "HOLD THIS PLATFORM FOR 37 SECONDS",
-      "JP": "このプラットフォームを37秒間保管する",
-      "KR": "이 플랫폼을 37초 동안 유지하십시오."
+      "JP": "この足場を37秒間守れ！",
+      "KR": "이 발판을 37초 동안 지켜!"
     }
   },
   " HOLD THIS AREA FOR 30 SECONDS! ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个空间30秒!",
-      "TW": "保持這個空間30秒!",
+      "CN": "守住这个区域30秒！",
+      "TW": "守住這個區域30秒！",
       "US": "HOLD THIS AREA FOR 30 SECONDS!",
-      "JP": "この領域を30秒間保つ!",
-      "KR": "이 공간을 30초 동안 유지하십시오!"
+      "JP": "このエリアを30秒間守れ！",
+      "KR": "이 구역을 30초 동안 지켜!"
     }
   },
   " 5 MORE SECONDS ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个空间33秒!",
-      "TW": "保持這個空間33秒!",
+      "CN": "守住这个区域33秒！",
+      "TW": "守住這個區域33秒！",
       "US": "HOLD THIS AREA FOR 33 SECONDS!",
-      "JP": "この領域を33秒間保つ!",
-      "KR": "이 영역을 33 초 동안 유지하십시오!"
+      "JP": "このエリアを33秒間守れ！",
+      "KR": "이 구역을 33초 동안 지켜!"
     }
   },
   " TELEPORT CHARGING  ": {
@@ -187,10 +187,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持僵尸,直到它充电",
-      "TW": "保持殭屍,直到它充電",
+      "CN": "传送门充能完成前挡住僵尸！",
+      "TW": "傳送門充能完成前擋住殭屍！",
       "US": "HOLD ZOMBIES UNTILL IT IS FULLY CHARGED",
-      "JP": "ゾンビは、充電されない限り",
+      "JP": "充填が完了するまでゾンビを食い止めろ！",
       "KR": "충전이 끝날 때까지 좀비를 막아!"
     }
   },
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "25% 收费",
-      "TW": "25% 收費",
+      "CN": "已充能 25%",
+      "TW": "已充能 25%",
       "US": "25 % CHARGED",
-      "JP": "25% 充電",
-      "KR": "25 % 수수료"
+      "JP": "充填 25%",
+      "KR": "25% 충전 완료"
     }
   },
   " 50 % CHARGED ": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "50% 收费",
-      "TW": "50% 收費",
+      "CN": "已充能 50%",
+      "TW": "已充能 50%",
       "US": "50 % CHARGED",
-      "JP": "50% 充電",
-      "KR": "50 % 충전"
+      "JP": "充填 50%",
+      "KR": "50% 충전 완료"
     }
   },
   " 75% CHARGED ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "75% 收费",
-      "TW": "75% 收費",
+      "CN": "已充能 75%",
+      "TW": "已充能 75%",
       "US": "75% CHARGED",
-      "JP": "75% 充電",
-      "KR": "75 % 납부"
+      "JP": "充填 75%",
+      "KR": "75% 충전 완료"
     }
   },
   " 100 %! GO GO GO!!! ": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Cool'R Gun 已被收集. 点击 +USE (E) 以激活。",
-      "TW": "Cool'R Gun 已被收集. 點選 +USE (E) 以啟用。",
+      "CN": "Cool'R Gun 已被拾取。按 +USE (E) 激活。",
+      "TW": "Cool'R Gun 已被拾取。按 +USE (E) 啟用。",
       "US": "Cool'R Gun has been picked up. Press +USE (E) to activate.",
-      "JP": "Cool'R Gun はアップしました. アクティベートするには、圧力 +USE (E) を押します。",
-      "KR": "Cool'R Gun 를 눌러 +USE (E)를 활성화합니다."
+      "JP": "Cool'R Gun が拾われた。+USE (E) キーで発動。",
+      "KR": "Cool'R Gun을 주웠습니다. +USE (E) 키를 눌러 사용하세요."
     }
   },
   " It has a 75 seconds cooldown. ": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "它有一个75秒的冷却。",
-      "TW": "它有一個75秒的冷卻。",
+      "CN": "冷却时间为75秒。",
+      "TW": "冷卻時間為75秒。",
       "US": "It has a 75 seconds cooldown.",
-      "JP": "75秒の冷凍状態です。",
-      "KR": "75초 정도의 차가운 곳이 있습니다."
+      "JP": "クールダウンは75秒。",
+      "KR": "재사용 대기시간은 75초입니다."
     }
   }
 }

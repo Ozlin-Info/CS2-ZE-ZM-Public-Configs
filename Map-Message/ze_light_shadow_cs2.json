@@ -5,10 +5,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: [Ring]",
-      "TW": "此分類上一篇: [Ring]",
+      "CN": "关卡已设为 [Ring]",
+      "TW": "關卡已設為 [Ring]",
       "US": "stage set to [Ring]",
-      "JP": "ステージを設定する [リング]",
+      "JP": "ステージを [Ring] に設定しました。",
       "KR": "스테이지가 [Ring]으로 설정되었습니다."
     }
   },
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "图片来源:Lopb,Port by linyan",
-      "TW": "圖片來源:Lopb,Port by linyan",
+      "CN": "地图作者：lopb，移植：linyan",
+      "TW": "地圖作者：lopb，移植：linyan",
       "US": "Map creat by lopb,Port by linyan",
-      "JP": "地図 によって作成された lopb,Port by linyan",
-      "KR": "지도에 의해 만들어진 lopb,Port by linyan"
+      "JP": "マップ制作：lopb、移植：linyan",
+      "KR": "맵 제작: lopb, 포팅: linyan"
     }
   },
   " Map is currently being tested ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: [Core]",
-      "TW": "此分類上一篇: [Core]",
+      "CN": "关卡已设为 [Core]",
+      "TW": "關卡已設為 [Core]",
       "US": "stage set to [Core]",
-      "JP": "ステージを設定する [Core]",
-      "KR": "[중고] [중고] [중고] [중고] [중고] [중고]"
+      "JP": "ステージを [Core] に設定しました。",
+      "KR": "스테이지가 [Core]로 설정되었습니다."
     }
   },
   " Shadow ruled the world a long time ago ": {
@@ -70,10 +70,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "影子统治了世界很久以前",
-      "TW": "影子統治了世界很久以前",
+      "CN": "很久以前，影子曾统治世界。",
+      "TW": "很久以前，影子曾統治世界。",
       "US": "Shadow ruled the world a long time ago",
-      "JP": "久しぶりに世界を支配した影。",
+      "JP": "はるか昔、影は世界を支配していた。",
       "KR": "그림자는 오래 전에 세상을 지배했습니다."
     }
   },
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "黑暗削弱阴影",
-      "TW": "黑暗削弱陰影",
+      "CN": "伪装削弱影子。",
+      "TW": "偽裝削弱影子。",
       "US": "Camouflage weakens shadow",
       "JP": "カムフラージュは影を弱める",
       "KR": "카모플레이가 그림자를 약화시킨다."
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "影子描绘光",
-      "TW": "影子描繪光",
+      "CN": "影子伪装光。",
+      "TW": "影子偽裝光。",
       "US": "Shadow disguises light",
-      "JP": "影は光を描く",
-      "KR": "그림자는 빛을 묘사한다"
+      "JP": "影は光を偽装する。",
+      "KR": "그림자는 빛을 위장한다."
     }
   },
   " A zombie get Gravity ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一个僵尸被冻结",
-      "TW": "一個殭屍被凍結",
+      "CN": "一只僵尸获得了冻结能力。",
+      "TW": "一隻殭屍獲得了凍結能力。",
       "US": "A zombie get Freeze",
-      "JP": "ゾンビが冷凍する",
-      "KR": "좀비가 얼어붙어"
+      "JP": "ゾンビが Freeze（凍結能力）を獲得した。",
+      "KR": "좀비가 Freeze(빙결 능력)를 획득했습니다."
     }
   }
 }
