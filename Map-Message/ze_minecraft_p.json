@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在20秒内降落",
-      "TW": "船在20秒內降落",
+      "CN": "船将在20秒后出发。",
+      "TW": "船將在20秒後出發。",
       "US": "BOAT LEAVES IN 20 SECONDS",
-      "JP": "船は20秒で降りる",
-      "KR": "20초 안에 배가 떨어진다"
+      "JP": "船は20秒後に出発する。",
+      "KR": "배가 20초 후 출발합니다."
     }
   },
   "BOAT LEAVES IN 10 SECONDS": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在10秒内降落",
-      "TW": "船在10秒內降落",
+      "CN": "船将在10秒后出发。",
+      "TW": "船將在10秒後出發。",
       "US": "BOAT LEAVES IN 10 SECONDS",
-      "JP": "船は10秒で降りる",
-      "KR": "배가 10초 안에 떨어진다"
+      "JP": "船は10秒後に出発する。",
+      "KR": "배가 10초 후 출발합니다."
     }
   },
   "PATH BLOCKERS BREAK IN 5 SECONDS": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线阻断器在5秒内爆炸",
-      "TW": "路線阻斷器在5秒內爆炸",
+      "CN": "路障将在5秒后破裂。",
+      "TW": "路障將在5秒後破裂。",
       "US": "PATH BLOCKERS BREAK IN 5 SECONDS",
       "JP": "パスブロッカーが5秒で崩壊",
-      "KR": "5초 만에 파트 블록이 붕괴"
+      "KR": "5초 후 길을 막는 장애물이 부서집니다."
     }
   },
   "TNT EXPLODING IN 30 SECONDS": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "TNT在30秒内爆发",
-      "TW": "TNT在30秒內爆發",
+      "CN": "TNT 将在30秒后爆炸。",
+      "TW": "TNT 將在30秒後爆炸。",
       "US": "TNT EXPLODING IN 30 SECONDS",
       "JP": "TNTが30秒で爆発",
       "KR": "TNT 30초 만에 폭발"
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持杯子!!!",
-      "TW": "保持杯子!!!",
+      "CN": "守住洞穴！！！",
+      "TW": "守住洞穴！！！",
       "US": "HOLD THE CAVE!!!!",
-      "JP": "コーヒーを守ってください!!!",
-      "KR": "그 잔을 지켜보세요!!"
+      "JP": "洞窟を守れ！！！",
+      "KR": "동굴을 지켜라!!!"
     }
   },
   "TNT EXPLODING IN 20 SECONDS": {
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "TNT在20秒内爆发",
-      "TW": "TNT在20秒內爆發",
+      "CN": "TNT 将在20秒后爆炸。",
+      "TW": "TNT 將在20秒後爆炸。",
       "US": "TNT EXPLODING IN 20 SECONDS",
       "JP": "TNTが20秒で爆発",
       "KR": "TNT 20초 만에 폭발"
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "TNT在10秒内爆发",
-      "TW": "TNT在10秒內爆發",
+      "CN": "TNT 将在10秒后爆炸。",
+      "TW": "TNT 將在10秒後爆炸。",
       "US": "TNT EXPLODING IN 10 SECONDS",
       "JP": "TNTが10秒で爆発",
       "KR": "TNT 10초 만에 폭발"
@@ -122,8 +122,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "TNT在5秒内爆发",
-      "TW": "TNT在5秒內爆發",
+      "CN": "TNT 将在5秒后爆炸。",
+      "TW": "TNT 將在5秒後爆炸。",
       "US": "TNT EXPLODING IN 5 SECONDS",
       "JP": "TNTが5秒で爆発",
       "KR": "TNT 5초 만에 폭발"
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "GOGO:走到滑门",
-      "TW": "GOGO:走到滑門",
+      "CN": "快走，到 Slip Gate 去！",
+      "TW": "快走，到 Slip Gate 去！",
       "US": "GOGO.. GET TO THE SLIP GATE",
       "JP": "ゴゴーゴー、スリップゲートへ",
-      "KR": "고고 - 슬리프 게이트로 가기"
+      "KR": "어서 슬립 게이트로 가세요!"
     }
   },
   "AFK TELE TO CAGE IN 15 SECONDS": {
@@ -165,7 +165,7 @@
       "TW": "2 號 AFK 傳送將在 20 秒後觸發。",
       "US": "AFK TELE 2 TELEPORTING IN 20 SECONDS",
       "JP": "AFKテレポート2の作動まで20秒。",
-      "KR": "20초 만에 텔레포트를 통한 AFK TV 2"
+      "KR": "2번 AFK 텔레포트가 20초 후 작동합니다."
     }
   }
 }
