@@ -8,8 +8,8 @@
       "CN": "[FOREST] 地图作者：ODM",
       "TW": "[FOREST] 地圖作者：ODM",
       "US": "[FOREST] MAP MADE BY: ODM",
-      "JP": "[フォレスト] MAP MADE BY: ODM",
-      "KR": "[포스트] MAP MADE BY: ODM"
+      "JP": "[FOREST] マップ制作：ODM",
+      "KR": "[FOREST] 맵 제작: ODM"
     }
   },
   "[FOREST] JUST SURVIVAL IN HOUSE FOR 40 MINUTES": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "只剩下40分钟在家中",
-      "TW": "只剩下40分鐘在家中",
+      "CN": "[FOREST] 只需在屋内生存40分钟！",
+      "TW": "[FOREST] 只需在屋內生存40分鐘！",
       "US": "[FOREST] JUST SURVIVAL IN HOUSE FOR 40 MINUTES",
       "JP": "[FOREST] 家の中で40分間生き延びろ",
-      "KR": "[강] 단지 40 분 동안 집에서 생존"
+      "KR": "[FOREST] 집 안에서 40분간 살아남아라!"
     }
   },
   ":UJEL:  Be Careful | Dont Edge | Use Negev | Use Molotov ": {
@@ -47,8 +47,8 @@
       "CN": "[FOREST] 最后10秒……僵尸正在传送……门正在打开……",
       "TW": "[FOREST] 最後10秒……殭屍正在傳送……門正在開啟……",
       "US": "[FOREST] LAST 10 SECONDS... / Zombies is Teleporting... / Door is Opening...",
-      "JP": "最後の10秒... / ゾンビがテレポートしている... / ドアが開いている...",
-      "KR": "[FOREST] 지난 10 초 ... / 좀비가 텔레포트하고있다 ... / 문이 열리고있다 ..."
+      "JP": "[FOREST] 残り10秒… / ゾンビがテレポート中… / 扉が開く…",
+      "KR": "[FOREST] 마지막 10초… / 좀비 순간이동 중… / 문이 열리는 중…"
     }
   },
   "[FOREST] GO! GO! GO!": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走吧!走吧!走吧!走吧!",
-      "TW": "走吧!走吧!走吧!走吧!",
+      "CN": "[FOREST] 快走！快走！快走！",
+      "TW": "[FOREST] 快走！快走！快走！",
       "US": "[FOREST] GO! GO! GO!",
-      "JP": "こんにちは! こんにちは! こんにちは! こんにちは!",
-      "KR": "숲을 가라! 가라! 가라!"
+      "JP": "[FOREST] 行け！行け！行け！",
+      "KR": "[FOREST] 가! 가! 가!"
     }
   },
   ":Jason:  Don't worry, I called the fire department. ": {
@@ -73,8 +73,8 @@
       "CN": "杰森:不要担心,我打电话给消防局。",
       "TW": "傑森:不要擔心,我打電話給消防局。",
       "US": ":Jason:  Don't worry, I called the fire department.",
-      "JP": "心配しないで、消防署に電話した。",
-      "KR": "걱정하지 마세요, 나는 화재 부서를 불렀다."
+      "JP": ":Jason: 心配するな、消防署に連絡した。",
+      "KR": ":Jason: 걱정 마, 소방서에 연락했어."
     }
   }
 }
