@@ -8,7 +8,7 @@
       "CN": "由 Reflelia 修改",
       "TW": "由 Reflelia 修改",
       "US": "Modified by Reflelia",
-      "JP": "改正 Reflelia",
+      "JP": "Refleliaによる改変",
       "KR": "Reflelia에 의해 수정"
     }
   },
@@ -22,7 +22,7 @@
       "TW": "特別感謝Mentalspin",
       "US": "Special Thanks to Mentalspin",
       "JP": "Mentalspinのおかげで",
-      "KR": "정신적 스핀에 대한 특별한 감사"
+      "KR": "Mentalspin에게 특별한 감사"
     }
   },
   "50 SECONDS LEFT": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖周围",
-      "TW": "溫暖周圍",
+      "CN": "热身回合",
+      "TW": "熱身回合",
       "US": "WARM UP ROUIND",
-      "JP": "温暖化 ルーインド",
-      "KR": "뜨거운 링크"
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
     }
   },
   "40 SECONDS LEFT": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖 周末",
-      "TW": "溫暖 週末",
+      "CN": "热身回合结束",
+      "TW": "熱身回合結束",
       "US": "WARM UP ROUND END",
-      "JP": "温暖化 ラウンド・エンド",
-      "KR": "뜨거운 뜨거운 끝"
+      "JP": "ウォームアップラウンド終了",
+      "KR": "워밍업 라운드 종료"
     }
   },
   "CURRENT MODE NORMAL": {
@@ -122,10 +122,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "正常时尚",
-      "TW": "正常時尚",
+      "CN": "当前模式：普通",
+      "TW": "目前模式：普通",
       "US": "CURRENT MODE NORMAL",
-      "JP": "現状モード 正常",
+      "JP": "現在のモード：ノーマル",
       "KR": "현재 모드 정상"
     }
   },
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "现行时尚客户端",
-      "TW": "現行時尚客戶端",
+      "CN": "当前模式：自定义",
+      "TW": "目前模式：自訂",
       "US": "CURRENT MODE CUSTOM",
-      "JP": "現時点のお客様",
-      "KR": "현재의 고객 모드"
+      "JP": "現在のモード：カスタム",
+      "KR": "현재 모드: 커스텀"
     }
   },
   "grenade picked up": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火箭被抓获",
-      "TW": "火箭被抓獲",
+      "CN": "手雷已拾取",
+      "TW": "手榴彈已拾取",
       "US": "grenade picked up",
-      "JP": "グラナダが取り上げられた。",
-      "KR": "그레나다가 끌려갔다."
+      "JP": "グレネードが拾われた",
+      "KR": "수류탄을 주웠다"
     }
   },
   "Nuke launched": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "诺基亚启动",
-      "TW": "諾基亞啟動",
+      "CN": "核弹已发射",
+      "TW": "核彈已發射",
       "US": "Nuke launched",
-      "JP": "NUKE 発売",
-      "KR": "NUKE 출시"
+      "JP": "核ミサイル発射",
+      "KR": "핵미사일 발사"
     }
   },
   "Jump portal opened": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Jump 门户开放",
-      "TW": "Jump 門戶開放",
+      "CN": "跳跃传送门已开启",
+      "TW": "跳躍傳送門已開啟",
       "US": "Jump portal opened",
       "JP": "ジャンプポータル開設",
-      "KR": "Jump 포털 개방"
+      "KR": "점프 포털 개방"
     }
   },
   "5": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "康复 收拾",
-      "TW": "康復 收拾",
+      "CN": "治疗道具已拾取",
+      "TW": "治療道具已拾取",
       "US": "Heal picked up",
-      "JP": "癒しを上げる",
-      "KR": "치유가 올라온다"
+      "JP": "回復アイテムが拾われた",
+      "KR": "회복 아이템을 주웠다"
     }
   },
   "2": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "NUKE 影响",
-      "TW": "NUKE 影響",
+      "CN": "核弹命中",
+      "TW": "核彈命中",
       "US": "Nuke impact",
-      "JP": "NUKE 影響",
-      "KR": "NUKE 영향"
+      "JP": "核弾頭着弾",
+      "KR": "핵탄두 명중"
     }
   },
   "bunnyhopping enable": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "⁇   ⁇  允许",
-      "TW": "⁇   ⁇  允許",
+      "CN": "已启用连跳",
+      "TW": "已啟用連跳",
       "US": "bunnyhopping enable",
       "JP": "ブンニーハッピング可能",
-      "KR": "BUNNYHOPP는 가능하다"
+      "KR": "버니홉 활성화"
     }
   }
 }
