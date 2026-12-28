@@ -5,10 +5,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到Minas Tirith - 国王之城",
-      "TW": "歡迎來到Minas Tirith - 國王之城",
+      "CN": "欢迎来到米那斯提力斯——王者之城。",
+      "TW": "歡迎來到米那斯提力斯——王者之城。",
       "US": "Welcome to Minas Tirith - City of Kings",
-      "JP": "ミナス・ティリス(Minas Tirith) - City of Kings",
+      "JP": "ミナス・ティリス、王たちの都へようこそ。",
       "KR": "Minas Tirith - 왕의 도시에 오신 것을 환영합니다."
     }
   },
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你的使命:不要让僵尸抓住整个城市",
-      "TW": "你的使命:不要讓殭屍抓住整個城市",
+      "CN": "你的任务：不要让僵尸占领整座城市。",
+      "TW": "你的任務：不要讓殭屍佔領整座城市。",
       "US": "Your mission: don't let zombies capture all city",
-      "JP": "あなたの使命:ゾンビがすべての都市を捕まえることを許さないでください。",
-      "KR": "당신의 임무 : 좀비가 도시 전체를 잡지 않도록하십시오."
+      "JP": "任務：ゾンビに街全体を占領させるな。",
+      "KR": "임무: 좀비가 도시 전체를 점령하지 못하게 하세요."
     }
   },
   "Gate will open in 35 seconds": {

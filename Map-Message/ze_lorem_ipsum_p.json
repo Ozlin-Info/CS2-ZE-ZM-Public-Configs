@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Lorem Ipsum 或《我做什么》",
-      "TW": "Lorem Ipsum 或《我做什麼》",
+      "CN": "Lorem Ipsum 或《我他妈在干什么？》",
+      "TW": "Lorem Ipsum 或《我他媽在幹什麼？》",
       "US": "Lorem Ipsum or 'What the fuck am I doing?'",
       "JP": "ローレム・イプスム「何をやっているの?」",
-      "KR": "Lorem Ipsum 또는 '내가 하는 엉덩이는 무엇입니까?'"
+      "KR": "Lorem Ipsum 또는 '내가 대체 뭘 하고 있는 거지?'"
     }
   },
   " Map by sTc ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路径在25秒内开启",
-      "TW": "路徑在25秒內開啟",
+      "CN": "通道将在25秒后打开。",
+      "TW": "通道將在25秒後開啟。",
       "US": "Path opens up in 25 seconds",
-      "JP": "道は25秒で開きます。",
-      "KR": "길이 25초 안에 열립니다."
+      "JP": "25秒後に通路が開きます。",
+      "KR": "25초 후 길이 열립니다."
     }
   },
   " Room Two: Ah yes, the classic... ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "生存120秒",
-      "TW": "生存120秒",
+      "CN": "存活120秒！",
+      "TW": "存活120秒！",
       "US": "Survive for 120 seconds",
-      "JP": "120秒で生き残る",
-      "KR": "120초 동안 살아남기"
+      "JP": "120秒間生き残れ！",
+      "KR": "120초 동안 살아남으세요!"
     }
   },
   " Zombies arrive in 20 seconds ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸在20秒内到达",
-      "TW": "殭屍在20秒內到達",
+      "CN": "僵尸将在20秒后抵达。",
+      "TW": "殭屍將在20秒後抵達。",
       "US": "Zombies arrive in 20 seconds",
-      "JP": "ゾンビが20秒で到着",
-      "KR": "좀비가 20초 안에 도착한다."
+      "JP": "20秒後にゾンビが到着する。",
+      "KR": "20초 후 좀비가 도착합니다."
     }
   },
   " 10 seconds left ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸被抓住了!跑到门户!",
-      "TW": "殭屍被抓住了!跑到門戶!",
+      "CN": "僵尸被困住了！快跑向传送门！",
+      "TW": "殭屍被困住了！快跑向傳送門！",
       "US": "Zombies are trapped! Run to the portal!",
-      "JP": "ゾンビは捕まえられている! ポータルに走る!",
-      "KR": "좀비가 잡혀있다!포털로 달려가세요!"
+      "JP": "ゾンビが閉じ込められた！ポータルへ走れ！",
+      "KR": "좀비가 갇혔다! 포털로 달려가세요!"
     }
   },
   " Zombies have been released! ": {

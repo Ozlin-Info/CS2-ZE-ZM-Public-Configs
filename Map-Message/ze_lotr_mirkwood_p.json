@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "甘道夫:这是米尔库德的森林......请确保你站在路上......",
-      "TW": "甘道夫:這是米爾庫德的森林......請確保你站在路上......",
+      "CN": "甘道夫：这里是幽暗密林……务必沿着小路走……",
+      "TW": "甘道夫：這裡是幽暗密林……務必沿著小路走……",
       "US": "Gandalf: This is the forest of Mirkwood.... Be sure to stick to the path...",
-      "JP": "ガンダルフ:これはミルクウッドの森です...その道に立ち向かうことを確実にしてください。",
-      "KR": "Gandalf : 이것은 Mirkwood의 숲입니다....길에 붙어 있어야합니다."
+      "JP": "ガンダルフ：ここは闇の森だ……必ず道から外れないように……",
+      "KR": "간달프: 이곳은 어둠숲이다… 반드시 길을 따라가라…"
     }
   },
   "Gandalf: There are plants that grow off the path that will kill you!!!!.": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "甘道夫:有植物在路上生长,会杀死你!!!!。",
-      "TW": "甘道夫:有植物在路上生長,會殺死你!!!!。",
+      "CN": "甘道夫：小路之外的植物会杀死你们！！！！",
+      "TW": "甘道夫：小路之外的植物會殺死你們！！！！",
       "US": "Gandalf: There are plants that grow off the path that will kill you!!!!.",
-      "JP": "ガンダルフ:道から成長する植物があなたを殺す!!!。",
-      "KR": "Gandalf : 길에서 자라는 식물이 당신을 죽일 것입니다!!!!"
+      "JP": "ガンダルフ：道の外に生えている植物に触れると死ぬぞ！！！！",
+      "KR": "간달프: 길 바깥에서 자라는 식물은 너희를 죽일 것이다!!!!"
     }
   },
   "Gandalf: Orcs are coming... RUN!!!!!": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Gandalf:Orcs即将到来......RUN!!!",
-      "TW": "Gandalf:Orcs即將到來......RUN!!!",
+      "CN": "甘道夫：兽人来了……快跑！！！！！",
+      "TW": "甘道夫：半獸人來了……快跑！！！！！",
       "US": "Gandalf: Orcs are coming... RUN!!!!!",
-      "JP": "オルクがやってくる・・・走る!!!",
-      "KR": "가난스 : 오르크가 오고 있습니다 ... RUN!!!"
+      "JP": "ガンダルフ：オークが来るぞ……走れ！！！！！",
+      "KR": "간달프: 오크가 온다… 달려!!!!!"
     }
   },
   "Thorin: The Path Is Overgrown... We must break our way through before it is too late": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "托林:路已过大......我们必须在太晚之前打破我们的路。",
-      "TW": "託林:路已過大......我們必須在太晚之前打破我們的路。",
+      "CN": "索林：道路杂草丛生……必须趁还来得及破开一条路。",
+      "TW": "索林：道路雜草叢生……必須趁還來得及破開一條路。",
       "US": "Thorin: The Path Is Overgrown... We must break our way through before it is too late",
-      "JP": "トーリン: 道は過剰に成長している... 遅すぎる前に、私たちの道を断ち切らなければならない。",
-      "KR": "토린: 길이 과장되었습니다... 너무 늦기 전에 우리는 길을 끊어야합니다."
+      "JP": "トーリン：道は草木に覆われている……手遅れになる前に切り開こう。",
+      "KR": "소린: 길이 초목으로 뒤덮였다… 너무 늦기 전에 길을 뚫어야 한다."
     }
   },
   "Thorin: Something Has Knocked Over These Trees, Quickly Now, Climb Over Them!": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "托林:有些东西在这些树上跳动,现在快点,爬上它们!",
-      "TW": "託林:有些東西在這些樹上跳動,現在快點,爬上它們!",
+      "CN": "索林：有东西撞倒了这些树，快，从上面翻过去！",
+      "TW": "索林：有東西撞倒了這些樹，快，從上面翻過去！",
       "US": "Thorin: Something Has Knocked Over These Trees, Quickly Now, Climb Over Them!",
-      "JP": "トーリン: 何かがこれらの木の上にひっくり返した、今すぐ、それらの木の上に登る!",
-      "KR": "토론: 무언가가 이 나무들 위에 흔들렸는데, 이제 빨리, 그 위에 올라가라!"
+      "JP": "トーリン：何かがこの木々をなぎ倒した。急げ、乗り越えるんだ！",
+      "KR": "소린: 무언가 이 나무들을 쓰러뜨렸다. 서둘러 넘어가라!"
     }
   }
 }
