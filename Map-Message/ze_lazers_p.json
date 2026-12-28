@@ -9,7 +9,7 @@
       "TW": "鐳射",
       "US": "ZE LAZERS",
       "JP": "レーザーズ",
-      "KR": "라저스"
+      "KR": "레이저"
     }
   },
   "MAP BY POLYNATION": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "蓝龙优化",
-      "TW": "藍龍最佳化",
+      "CN": "优化：BLUE DRAGON",
+      "TW": "最佳化：BLUE DRAGON",
       "US": "OPTIMIZATION BY BLUE DRAGON",
-      "JP": "ブルードラゴンによる最適化",
-      "KR": "블루 드래곤의 최적화"
+      "JP": "最適化：BLUE DRAGON",
+      "KR": "최적화: BLUE DRAGON"
     }
   },
   "Now Playing: On The Floor  IceJJFish": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "15秒内破墙",
-      "TW": "15秒內破牆",
+      "CN": "墙壁将在15秒后破裂",
+      "TW": "牆壁將在15秒後破裂",
       "US": "Wall Breaking in 15 Seconds",
-      "JP": "15秒で壁を壊す",
-      "KR": "15초 만에 벽을 깨는 것"
+      "JP": "15秒後に壁が壊れる",
+      "KR": "15초 후 벽이 무너집니다"
     }
   },
   "Wall Breaking in 5 Seconds": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内破墙",
-      "TW": "5秒內破牆",
+      "CN": "墙壁将在5秒后破裂",
+      "TW": "牆壁將在5秒後破裂",
       "US": "Wall Breaking in 5 Seconds",
-      "JP": "5秒で壁を破る",
-      "KR": "5초 만에 벽을 깨는 것"
+      "JP": "5秒後に壁が壊れる",
+      "KR": "5초 후 벽이 무너집니다"
     }
   },
   "Now Playing: Little Girls  Oingo Boingo": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内墙破裂",
-      "TW": "10秒內牆破裂",
+      "CN": "墙壁将在10秒后破裂",
+      "TW": "牆壁將在10秒後破裂",
       "US": "Wall Breaks in 10 Seconds",
-      "JP": "10秒で壁が壊れる。",
-      "KR": "10초 만에 벽이 붕괴"
+      "JP": "10秒後に壁が壊れる",
+      "KR": "10초 후 벽이 무너집니다"
     }
   },
   "Doorhuggers Will Be Rewarded": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门徒将得到奖励",
-      "TW": "門徒將得到獎勵",
+      "CN": "贴门等候的玩家将获得奖励",
+      "TW": "貼門等候的玩家將獲得獎勵",
       "US": "Doorhuggers Will Be Rewarded",
-      "JP": "ドアハンガーが報酬",
-      "KR": "도어 도어는 보상받을 것이다."
+      "JP": "ドアの前で待つプレイヤーには報酬がある",
+      "KR": "문 앞에 붙어서 기다리는 플레이어에게 보상이 주어집니다"
     }
   },
   "Now Playing: Slam  Pendulum": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火车在15秒内离开",
-      "TW": "火車在15秒內離開",
+      "CN": "火车将在15秒后出发",
+      "TW": "列車將在15秒後出發",
       "US": "Train Leaving in 15 Seconds",
-      "JP": "15秒で列車を離れる。",
-      "KR": "15초 만에 열차를 떠나다."
+      "JP": "列車は15秒後に出発する",
+      "KR": "기차가 15초 후 출발합니다"
     }
   },
   "Train Leaving": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这首歌是由vauff亲自请求的。",
-      "TW": "這首歌是由vauff親自請求的。",
+      "CN": "这首歌是 vauff 点的。",
+      "TW": "這首歌是 vauff 點的。",
       "US": "this song was personally requested by vauff",
-      "JP": "この曲は、個人的にワフによって要求されました。",
-      "KR": "이 노래는 개인적으로 Vauff에 의해 요청되었습니다."
+      "JP": "この曲は vauff 本人のリクエストです。",
+      "KR": "이 곡은 vauff가 직접 신청했습니다."
     }
   },
   "Now Playing: The Fountain  Pendulum": {
@@ -603,11 +603,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内开车",
-      "TW": "10秒內開車",
+      "CN": "传送装置将在10秒后开启",
+      "TW": "傳送裝置將在10秒後開啟",
       "US": "Transporters Open in 10 Seconds",
-      "JP": "10秒でオープン運送",
-      "KR": "10초 만에 열려 있는 교통사고"
+      "JP": "転送装置は10秒後に開く",
+      "KR": "10초 후 이동 장치가 열립니다"
     }
   },
   "Helicopter Leaves in 40 Seconds": {
@@ -616,11 +616,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直升机在40秒内飞行",
-      "TW": "直升機在40秒內飛行",
+      "CN": "直升机将在40秒后起飞",
+      "TW": "直升機將在40秒後起飛",
       "US": "Helicopter Leaves in 40 Seconds",
-      "JP": "ヘリコプターが40秒で出発",
-      "KR": "헬리콥터가 40초 만에 떠나다."
+      "JP": "ヘリコプターは40秒後に出発する",
+      "KR": "헬리콥터가 40초 후 출발합니다"
     }
   },
   "Now Playing: 3 Big Balls - DigBar": {
@@ -642,11 +642,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直升机在10秒内离开",
-      "TW": "直升機在10秒內離開",
+      "CN": "直升机将在10秒后起飞",
+      "TW": "直升機將在10秒後起飛",
       "US": "Helicopter Leaves in 10 Seconds",
-      "JP": "ヘリコプターが10秒で降りる。",
-      "KR": "헬리콥터가 10초 만에 떠나다."
+      "JP": "ヘリコプターは10秒後に出発する",
+      "KR": "헬리콥터가 10초 후 출발합니다"
     }
   },
   "Doors Opening in 35 Seconds": {
@@ -655,11 +655,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在35秒内打开",
-      "TW": "門在35秒內開啟",
+      "CN": "门将在35秒后开启",
+      "TW": "門將在35秒後開啟",
       "US": "Doors Opening in 35 Seconds",
-      "JP": "35秒でドアを開く",
-      "KR": "문은 35초 만에 열립니다."
+      "JP": "35秒後にドアが開く",
+      "KR": "35초 후 문이 열립니다"
     }
   },
   "Doors Opening in 5 Seconds": {
@@ -668,11 +668,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内打开门",
-      "TW": "5秒內開啟門",
+      "CN": "门将在5秒后开启",
+      "TW": "門將在5秒後開啟",
       "US": "Doors Opening in 5 Seconds",
-      "JP": "5秒でドアを開く",
-      "KR": "5초 만에 문을 열어보세요."
+      "JP": "5秒後にドアが開く",
+      "KR": "5초 후 문이 열립니다"
     }
   },
   "Bridge Breaking in 10 Seconds": {
@@ -681,11 +681,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内打破桥梁",
-      "TW": "10秒內打破橋樑",
+      "CN": "桥梁将在10秒后断裂",
+      "TW": "橋樑將在10秒後斷裂",
       "US": "Bridge Breaking in 10 Seconds",
-      "JP": "10秒でブリッジ破壊",
-      "KR": "10초 만에 다리를 깨뜨린다."
+      "JP": "橋が10秒後に崩れる",
+      "KR": "10초 후 다리가 무너집니다"
     }
   },
   "Now Playing: 4 DA TRAP - 645AR": {
