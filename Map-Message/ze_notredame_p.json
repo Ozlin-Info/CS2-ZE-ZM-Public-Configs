@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "### 打印 E 使用项目##",
-      "TW": "### 列印 E 使用專案##",
+      "CN": "按 E 使用道具",
+      "TW": "按 E 使用道具",
       "US": "###Press E to use items###",
       "JP": "Eキーでアイテムを使えます",
       "KR": "E 키를 눌러 아이템을 사용하세요"
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "###所有项目都有1分钟冷却###",
-      "TW": "###所有專案都有1分鐘冷卻###",
+      "CN": "所有道具的冷却时间均为1分钟",
+      "TW": "所有道具的冷卻時間均為1分鐘",
       "US": "###All items have 1 Minute Cooldown###",
-      "JP": "###すべてのアイテムは1分間の冷却を有する###",
-      "KR": "###모든 항목은 1 분의 냉각을 가지고 있습니다##"
+      "JP": "すべてのアイテムのクールダウンは1分間",
+      "KR": "모든 아이템의 재사용 대기시간은 1분입니다"
     }
   },
   "###Doors will Open in 20 Seconds...Survive###": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "##门将在20秒内打开......Survive##",
-      "TW": "##門將在20秒內開啟......Survive##",
+      "CN": "大门将在20秒后打开……活下去！",
+      "TW": "大門將在20秒後開啟……活下去！",
       "US": "###Doors will Open in 20 Seconds...Survive###",
-      "JP": "ドアは20秒以内に開きます・・・Survive##",
-      "KR": "### 문은 20초 안에 열릴 것입니다."
+      "JP": "扉は20秒後に開く……生き延びろ！",
+      "KR": "문이 20초 후 열린다… 살아남아!"
     }
   },
   "###Gutter Gate Will Open in 30 Seconds...Survive###": {
@@ -73,7 +73,7 @@
       "CN": "排水通道大门开了……快跑！",
       "TW": "排水通道大門開了……快跑！",
       "US": "###Gutter Gate Open...Run!###",
-      "JP": "ガッター・ゲート・オープン(ガッター・ゲート・オープン)",
+      "JP": "排水路の門が開いた……走れ！",
       "KR": "배수로 문이 열렸다… 뛰어!"
     }
   },
@@ -83,10 +83,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Undead Priest Active: Flame Thrower",
-      "TW": "此分類上一篇: Undead Priest Active: Flame Thrower",
+      "CN": "亡灵祭司已激活：火焰喷射器",
+      "TW": "亡靈祭司已啟動：火焰噴射器",
       "US": "### Undead Priest Active: Flame Thrower###",
-      "JP": "オリジナルタイトル: Undead Priest Active: Flame Thrower",
+      "JP": "アンデッド司祭が起動：火炎放射器",
       "KR": "언데드 사제 활성화: 화염방사기"
     }
   },
@@ -113,7 +113,7 @@
       "TW": "火焰充能完成。",
       "US": "### Flame Charged ###",
       "JP": "火炎のチャージが完了しました。",
-      "KR": "## 불이 켜져있다 ##"
+      "KR": "화염 충전 완료"
     }
   }
 }

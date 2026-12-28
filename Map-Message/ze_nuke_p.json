@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到! 由 Valve 创建的地图,由 Obscuri 编辑",
-      "TW": "歡迎來到! 由 Valve 建立的地圖,由 Obscuri 編輯",
+      "CN": "欢迎！原图由 Valve 制作，Obscuri 改编为僵尸模式",
+      "TW": "歡迎！原圖由 Valve 製作，Obscuri 改編為殭屍模式",
       "US": "Welcome ! Map made by Valve and zombified by Obscuri",
       "JP": "こんにちは! Valve によって作成され、Obscuri によってゾンビ化された地図",
       "KR": "오신 것을 환영합니다! Valve가 만든 지도와 Obscuri가 좀비화한 지도"
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特别感谢中心和LeGrem",
-      "TW": "特別感謝中心和LeGrem",
+      "CN": "特别感谢 centran 和 LeGrem",
+      "TW": "特別感謝 centran 和 LeGrem",
       "US": "Special thanks to centran and LeGrem",
-      "JP": "特別のおかげでセンターとレグレム",
-      "KR": "센터와 레그림에 대한 특별한 감사"
+      "JP": "centran と LeGrem に特別感謝",
+      "KR": "centran과 LeGrem에게 특별히 감사드립니다"
     }
   },
   "RESIST 30 SECONDS BEHIND THE BOXES": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "盒子背后抵抗30秒",
-      "TW": "盒子背後抵抗30秒",
+      "CN": "在箱子后面坚守30秒",
+      "TW": "在箱子後方堅守30秒",
       "US": "RESIST 30 SECONDS BEHIND THE BOXES",
-      "JP": "ボックスの後で30秒",
-      "KR": "상자 뒤에 30초의 저항"
+      "JP": "木箱の後ろで30秒間持ちこたえろ",
+      "KR": "상자 뒤에서 30초 동안 버텨라"
     }
   },
   "5 SECONDS": {
@@ -73,7 +73,7 @@
       "CN": "僵尸传送点将在 15 秒后前移。",
       "TW": "殭屍傳送點將在 15 秒後前移。",
       "US": "ZOMBIE TP ADVANCING IN 15 SECONDS",
-      "JP": "ゾンビは15秒で進む",
+      "JP": "ゾンビのテレポート地点が15秒後に前進する",
       "KR": "좀비 순간이동 지점이 15초 후 전진합니다."
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "抵抗20秒",
-      "TW": "抵抗20秒",
+      "CN": "坚守20秒",
+      "TW": "堅守20秒",
       "US": "RESIST 20 SECONDS",
-      "JP": "20秒の抵抗",
-      "KR": "저항 20초"
+      "JP": "20秒間持ちこたえろ",
+      "KR": "20초 동안 버텨라"
     }
   },
   "RUN": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒,直到洞穴破裂",
-      "TW": "10秒,直到洞穴破裂",
+      "CN": "栅栏将在10秒后破裂",
+      "TW": "柵欄將在10秒後破裂",
       "US": "10 seconds until the fence break",
-      "JP": "10秒、穴が壊れるまで。",
-      "KR": "벽돌이 깨질 때까지 10초"
+      "JP": "柵が壊れるまであと10秒",
+      "KR": "울타리가 부서지기까지 10초"
     }
   },
   "20 SECONDS FOR TELEPORT": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "1 留下",
-      "TW": "1 留下",
+      "CN": "还剩1个",
+      "TW": "還剩1個",
       "US": "1 REMAINING",
-      "JP": "1 続く",
-      "KR": "1 남아있는"
+      "JP": "残り1つ",
+      "KR": "1개 남았다"
     }
   },
   " WELL DONE": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "被授予",
-      "TW": "被授予",
+      "CN": "干得好！",
+      "TW": "幹得好！",
       "US": "WELL DONE",
-      "JP": "ダンダ",
-      "KR": "주어진 것"
+      "JP": "よくやった！",
+      "KR": "잘했다!"
     }
   },
   "Escape through the tunnel!!": {
@@ -200,8 +200,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走过隧道吧!!!",
-      "TW": "走過隧道吧!!!",
+      "CN": "从隧道逃出去！！",
+      "TW": "從隧道逃出去！！",
       "US": "Escape through the tunnel!!",
       "JP": "トンネルを通して逃げる!!",
       "KR": "터널을 통해 도망 가라!!"
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告!反射器的过充。",
-      "TW": "警告!反射器的過充。",
+      "CN": "警告！反应堆过载！",
+      "TW": "警告！反應爐過載！",
       "US": "Warning! Overloading of reactor.",
-      "JP": "警告!反応器の充電",
-      "KR": "경고 : 반응기 충전"
+      "JP": "警告！ 原子炉が過負荷状態だ！",
+      "KR": "경고! 원자로 과부하!"
     }
   },
   "Explosion of the nuclear plant imminent !": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守这些队伍,最终保持",
-      "TW": "防守這些隊伍,最終保持",
+      "CN": "守住这些箱子，最后一次防守！",
+      "TW": "守住這些箱子，最後一次防守！",
       "US": "DEFEND THESE CRATES, FINAL HOLD",
-      "JP": "最後にこれを守り、最後に守る。",
-      "KR": "그 잔치들을 지키고, 마지막으로"
+      "JP": "この木箱を守れ、最後の防衛だ！",
+      "KR": "이 상자들을 지켜라, 최후의 방어다!"
     }
   },
   "Contact me at obscuri@obsmail.tk": {
