@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "找到了修道院的入口,然后找到并摧毁它的幽灵电源!",
-      "TW": "找到了修道院的入口,然後找到並摧毀它的幽靈電源!",
+      "CN": "找到鬼屋入口，再寻找并摧毁其幽灵能量源！",
+      "TW": "找到鬼屋入口，再尋找並摧毀其幽靈能量源！",
       "US": "Find the entrance to the Mansion and then locate and Destroy its ghostly power source!",
-      "JP": "修道院への入り口を見つけ、その後、その幽霊的なパワーソースを発見し、破壊します!",
-      "KR": "맨션 입구를 찾고 그 후에 그것의 유령 전원을 찾고 파괴하십시오!"
+      "JP": "屋敷の入口を探し、幽霊のエネルギー源を見つけて破壊せよ！",
+      "KR": "저택 입구를 찾은 뒤 유령의 에너지원을 찾아 파괴하세요!"
     }
   },
   " Hold Off Zombies for 20 seconds ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持僵尸20秒",
-      "TW": "保持殭屍20秒",
+      "CN": "抵挡僵尸20秒",
+      "TW": "抵擋殭屍20秒",
       "US": "Hold Off Zombies for 20 seconds",
       "JP": "ゾンビを20秒間止める",
-      "KR": "20초 동안 좀비를 꺼내라."
+      "KR": "20초 동안 좀비를 막아내세요!"
     }
   },
   " Gate Open!!! ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "黑暗森林中的所有人,将在30秒内被禁止到井里。",
-      "TW": "黑暗森林中的所有人,將在30秒內被禁止到井裡。",
+      "CN": "30秒后，仍在黑暗森林中的人将被放逐到深坑！",
+      "TW": "30秒後，仍在黑暗森林中的人將被放逐到深坑！",
       "US": "All those still in the dark forest will be banished to the pit in 30 seconds",
-      "JP": "暗い森に残っているすべての人は、30秒以内に井戸に投げ込まれます。",
-      "KR": "어두운 숲에 남아있는 모든 사람들은 30 초 안에 굴에 갇혀있을 것입니다."
+      "JP": "暗い森に残っている者は30秒後に穴へ追放される。",
+      "KR": "어두운 숲에 남아 있는 자는 30초 후 구덩이로 추방됩니다."
     }
   },
   " Locate 1 of the 4 hidden Safe Zones and Hold off til the way to the tower is open ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "放置 4 个隐藏的安全区中的 1 个,并停留,直到通往塔的道路开放。",
-      "TW": "放置 4 個隱藏的安全區中的 1 個,並停留,直到通往塔的道路開放。",
+      "CN": "找到4个隐藏安全区中的一个，坚持防守，直到通往塔的道路开放！",
+      "TW": "找到4個隱藏安全區中的一個，堅持防守，直到通往塔的道路開放！",
       "US": "Locate 1 of the 4 hidden Safe Zones and Hold off til the way to the tower is open",
-      "JP": "4つの隠れた安全なゾーンのうち1つを置き、タワーへの道が開くまで止めましょう。",
-      "KR": "숨겨진 4 개의 안전한 영역 중 1 개를 위치하고 타워로 가는 길이 열려있을 때까지 멈추십시오."
+      "JP": "隠された4か所の安全地帯のうち1つを見つけ、塔への道が開くまで持ちこたえろ！",
+      "KR": "숨겨진 안전 구역 4곳 중 하나를 찾아 탑으로 가는 길이 열릴 때까지 버티세요!"
     }
   },
   " Safe zone exits will open in 60 seconds ": {
@@ -73,7 +73,7 @@
       "CN": "安全区出口将在60秒内开放",
       "TW": "安全區出口將在60秒內開放",
       "US": "Safe zone exits will open in 60 seconds",
-      "JP": "セキュアゾーン出力は60秒で開きます。",
+      "JP": "安全地帯の出口は60秒後に開きます。",
       "KR": "안전한 영역 출구는 60초 안에 열립니다."
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "所有在游乐场的人将在30秒内被禁止到门口!",
-      "TW": "所有在遊樂場的人將在30秒內被禁止到門口!",
+      "CN": "30秒后，仍在大厅内的人将被放逐到深坑！",
+      "TW": "30秒後，仍在大廳內的人將被放逐到深坑！",
       "US": "All those in the Lobby will be banished to the pit in 30 seconds!",
-      "JP": "ロビーのすべての人々は30秒以内にピットに投げ込まれます!",
-      "KR": "로비에 있는 모든 사람들은 30초 안에 피트에 갇혀있을 것입니다!"
+      "JP": "ロビーに残っている者は30秒後に穴へ追放される！",
+      "KR": "로비에 남아 있는 자는 30초 후 구덩이로 추방됩니다!"
     }
   },
   " Destroy the Rouge Luma ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "被打破的尺寸变得不稳定",
-      "TW": "被打破的尺寸變得不穩定",
+      "CN": "闹鬼的异次元空间变得不稳定！",
+      "TW": "鬧鬼的異次元空間變得不穩定！",
       "US": "The Haunted Dimension has become unstable",
-      "JP": "安定したサイズが不安定になった。",
-      "KR": "안정적인 차원이 불안정해지고 있다."
+      "JP": "幽霊の次元が不安定になった。",
+      "KR": "유령의 차원이 불안정해졌습니다."
     }
   },
   " We must escape the mansion before it take us with it! ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们必须逃避这座修道院,直到它带我们去。",
-      "TW": "我們必須逃避這座修道院,直到它帶我們去。",
+      "CN": "必须在鬼屋连我们一起吞没之前逃出去！",
+      "TW": "必須在鬼屋連我們一起吞沒之前逃出去！",
       "US": "We must escape the mansion before it take us with it!",
-      "JP": "私たちは、それが私たちを連れて行く前に、家から逃げなければなりません!",
-      "KR": "우리는 그것이 우리를 데리고 가기 전에 거주지에서 탈출해야합니다!"
+      "JP": "屋敷に巻き込まれる前に脱出しなければならない！",
+      "KR": "저택에 휘말리기 전에 탈출해야 합니다!"
     }
   },
   " All those in the tower will be banished to the pit in 15 seconds! ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "所有在塔的所有人将在15秒内被禁止到地板上!",
-      "TW": "所有在塔的所有人將在15秒內被禁止到地板上!",
+      "CN": "15秒后，仍在塔内的人将被放逐到深坑！",
+      "TW": "15秒後，仍在塔內的人將被放逐到深坑！",
       "US": "All those in the tower will be banished to the pit in 15 seconds!",
       "JP": "タワーのすべての人々は15秒でピットに打ち込まれます!",
-      "KR": "탑에 있는 모든 사람들은 15초 안에 탑에 갇혀있을 것이다!"
+      "KR": "탑에 남아 있는 자는 15초 후 구덩이로 추방됩니다!"
     }
   },
   " All those still in the courtyard will be banished to the pit in 30 seconds! ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "所有仍在院子里的人,将在30秒内被禁止到门口!",
-      "TW": "所有仍在院子裡的人,將在30秒內被禁止到門口!",
+      "CN": "30秒后，仍在庭院中的人将被放逐到深坑！",
+      "TW": "30秒後，仍在庭院中的人將被放逐到深坑！",
       "US": "All those still in the courtyard will be banished to the pit in 30 seconds!",
-      "JP": "庭に残っているすべての人は、30秒以内にピットに閉じ込められます!",
-      "KR": "정원에 남아있는 모든 사람들은 30 초 안에 피트에 배제됩니다!"
+      "JP": "庭に残っている者は30秒後に穴へ追放される！",
+      "KR": "정원에 남아 있는 자는 30초 후 구덩이로 추방됩니다!"
     }
   },
   " Bowser has ambushed and cut you all off from the exit! ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Bowser 已经打破了,把你全部从出口中切断了!",
-      "TW": "Bowser 已經打破了,把你全部從出口中切斷了!",
+      "CN": "库巴发动了伏击，切断了你们通往出口的道路！",
+      "TW": "庫巴發動了伏擊，切斷了你們通往出口的道路！",
       "US": "Bowser has ambushed and cut you all off from the exit!",
-      "JP": "ボーサーは、あなたをすべての出口から切り落としました!",
-      "KR": "Bowser는 당신을  ⁇ 고 당신의 출구에서 모두 끊어 버렸습니다!"
+      "JP": "クッパの待ち伏せだ！出口への道を塞がれた！",
+      "KR": "쿠파가 매복해 여러분의 탈출로를 차단했습니다!"
     }
   },
   " Defend yourselfs and hope that Luigi can rescue you in time ! ": {
@@ -190,7 +190,7 @@
       "CN": "保护自己,希望路易吉能及时拯救你!",
       "TW": "保護自己,希望路易吉能及時拯救你!",
       "US": "Defend yourselfs and hope that Luigi can rescue you in time !",
-      "JP": "自分を守って、ルイジがあなたを時間に救うことを願ってください!",
+      "JP": "身を守り、ルイージが間に合うことを祈れ！",
       "KR": "자신을 지키고 루이지가 당신을 시간에 맞춰 구할 수 있기를 바랍니다!"
     }
   },
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "注意Bowser的火呼吸!",
-      "TW": "注意Bowser的火呼吸!",
+      "CN": "小心库巴的火焰吐息！",
+      "TW": "小心庫巴的火焰吐息！",
       "US": "Beware of Bowser's Fire Breath!",
-      "JP": "ボウサーの火の呼吸に気をつけましょう!",
-      "KR": "Bowser의 화재 호흡을 조심하십시오!"
+      "JP": "クッパの火炎ブレスに注意！",
+      "KR": "쿠파의 화염 브레스를 조심하세요!"
     }
   },
   " Luigi has arrived ": {
@@ -226,8 +226,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路易吉将通过下载桥梁来帮助",
-      "TW": "路易吉將透過下載橋樑來幫助",
+      "CN": "路易吉现在会放下吊桥来帮助我们！",
+      "TW": "路易吉現在會放下吊橋來幫助我們！",
       "US": "Luigi will now help by lowering the bridge",
       "JP": "ルイジは橋を下げるのを助ける。",
       "KR": "루이지는 이제 다리를 낮추는 데 도움을 줄 것입니다."
@@ -252,8 +252,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "穿越桥梁之前,它会崩溃!",
-      "TW": "穿越橋樑之前,它會崩潰!",
+      "CN": "趁桥还没断赶紧过桥！",
+      "TW": "趁橋還沒斷趕緊過橋！",
       "US": "Get across the bridge before it breaks!",
       "JP": "ブリッジが壊れる前に橋を渡る!",
       "KR": "다리가 붕괴되기 전에 다리를 건너라!"
@@ -265,10 +265,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走出现在",
-      "TW": "走出現在",
+      "CN": "立即撤离！",
+      "TW": "立即撤離！",
       "US": "GET OUT NOW",
-      "JP": "今から出る",
+      "JP": "今すぐ脱出しろ！",
       "KR": "지금 밖으로 나가라"
     }
   }

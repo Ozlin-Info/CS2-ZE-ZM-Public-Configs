@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "愤怒的阳光和链条打击 恨 AFKS",
-      "TW": "憤怒的陽光和鏈條打擊 恨 AFKS",
+      "CN": "愤怒太阳和汪汪讨厌挂机玩家！",
+      "TW": "憤怒太陽和汪汪討厭掛機玩家！",
       "US": "Angry sun and chainchomps hate AFKS",
-      "JP": "怒る太陽とチェーンチャンプは憎む AFKS",
-      "KR": "분노한 태양과 쇠사슬 쇠사슬 혐오 AFKS"
+      "JP": "太陽とワンワンはAFKプレイヤーが嫌いだ！",
+      "KR": "화난 태양과 멍멍이는 AFK 플레이어를 싫어합니다!"
     }
   },
   " Bowser and his minions are attacking!! ": {
@@ -18,10 +18,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "波塞和他的小兵正在攻击!!!",
-      "TW": "波塞和他的小兵正在攻擊!!!",
+      "CN": "库巴和他的部下正在攻击！",
+      "TW": "庫巴和他的部下正在攻擊！",
       "US": "Bowser and his minions are attacking!!",
-      "JP": "ボーサーと彼のミニオンが攻撃している!!!",
+      "JP": "クッパと手下たちが攻撃してくる！",
       "KR": "Bowser와 그의 미니온이 공격하고 있습니다!!"
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "BlockWall在30秒内打破!",
-      "TW": "BlockWall在30秒內打破!",
+      "CN": "方块墙将在30秒后破裂！",
+      "TW": "方塊牆將在30秒後破裂！",
       "US": "BlockWall Breaks in 30 seconds!",
       "JP": "ブロックウォールが30秒で崩壊!",
-      "KR": "블록홀이 30초 만에 끊어지게 됩니다!"
+      "KR": "블록 벽이 30초 후 부서집니다!"
     }
   },
   "BlockWall is open": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "BlockWall 开放",
-      "TW": "BlockWall 開放",
+      "CN": "方块墙已打开",
+      "TW": "方塊牆已開啟",
       "US": "BlockWall is open",
       "JP": "ブロックウォールがオープン",
-      "KR": "블록홀이 열려있다."
+      "KR": "블록 벽이 열렸습니다."
     }
   },
   " Thomp will open in 20 seconds!!": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "西门子将在20秒内打开!!!",
-      "TW": "西門子將在20秒內開啟!!!",
+      "CN": "咚咚将在20秒后打开！",
+      "TW": "咚咚將在20秒後開啟！",
       "US": "Thomp will open in 20 seconds!!",
-      "JP": "20秒でオープン!!",
-      "KR": "20초 안에 열리게 될 것 같아요!!"
+      "JP": "ドッスンが20秒後に開く！",
+      "KR": "쿵쿵이 20초 후 열립니다!"
     }
   },
   " Star Door opens in 20 seconds ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "明星之门开放",
-      "TW": "明星之門開放",
+      "CN": "星门已打开",
+      "TW": "星門已開啟",
       "US": "Star Door open",
       "JP": "スタードアオープン",
-      "KR": "별 문 열기"
+      "KR": "별의 문이 열렸습니다."
     }
   },
   " Angry Sun will scorch everything in his reach in 90 seconds!! ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "愤怒的太阳将在90秒内完成一切!!!",
-      "TW": "憤怒的太陽將在90秒內完成一切!!!",
+      "CN": "愤怒太阳将在90秒后烧毁其范围内的一切！",
+      "TW": "憤怒太陽將在90秒後燒毀其範圍內的一切！",
       "US": "Angry Sun will scorch everything in his reach in 90 seconds!!",
-      "JP": "怒りの太陽は90秒で全てを打ち上げる!!!",
-      "KR": "Angry Sun은 90 초 안에 모든 것을  ⁇ 니다!!"
+      "JP": "太陽が90秒後に範囲内のすべてを焼き尽くす！",
+      "KR": "화난 태양이 90초 후 범위 안의 모든 것을 태웁니다!"
     }
   },
   " Clouds will raise in 30 seconds ": {
@@ -152,7 +152,7 @@
       "TW": "雲彩將在10秒內升起",
       "US": "Clouds will raise in 10 seconds",
       "JP": "雲は10秒で上昇する",
-      "KR": "구름이 10초 안에 올라갈 수 있다."
+      "KR": "구름이 10초 후 올라갑니다."
     }
   },
   " Get to the top of the tower before it is too late!! ": {
@@ -161,8 +161,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "到达塔顶之前,太晚了!!!",
-      "TW": "到達塔頂之前,太晚了!!!",
+      "CN": "趁还来得及，快登上塔顶！",
+      "TW": "趁還來得及，快登上塔頂！",
       "US": "Get to the top of the tower before it is too late!!",
       "JP": "遅すぎる前に塔の頂点に到着する!!!",
       "KR": "너무 늦기 전에 타워의 꼭대기에 도달하십시오!!"
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "以30秒内打破!!",
-      "TW": "以30秒內打破!!",
+      "CN": "30秒后将被烈焰灼烧！",
+      "TW": "30秒後將被烈焰灼燒！",
       "US": "Scorch in 30 seconds!!",
-      "JP": "30秒でスコア!!",
-      "KR": "30초만에  ⁇ 을  ⁇ 다!!"
+      "JP": "30秒後に焼き尽くされる！",
+      "KR": "30초 후 불타버립니다!"
     }
   },
   " Left Ladder wall opens in 5 seconds": {

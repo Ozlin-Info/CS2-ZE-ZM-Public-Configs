@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线将在15秒内开放。",
-      "TW": "路線將在15秒內開放。",
+      "CN": "侧路将在15秒后开放。",
+      "TW": "側路將在15秒後開放。",
       "US": "Side Path will be open in 15 seconds .",
       "JP": "サイドパスは15秒で開きます。",
       "KR": "측면 경로는 15초 안에 열립니다."
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线将在5秒内打开。",
-      "TW": "路線將在5秒內開啟。",
+      "CN": "侧路将在5秒后开放。",
+      "TW": "側路將在5秒後開放。",
       "US": "SIDE PATH WILL BE OPEN IN 5 SECONDS .",
       "JP": "サイドパスは5秒で開きます。",
-      "KR": "이 길은 5초 안에 열릴 것이다."
+      "KR": "측면 경로는 5초 후 열립니다."
     }
   },
   "Paths will be open in 15 seconds .": {
@@ -35,7 +35,7 @@
       "TW": "路線將在15秒內開放。",
       "US": "Paths will be open in 15 seconds .",
       "JP": "道は15秒で開きます。",
-      "KR": "도로는 15초 안에 열려 있습니다."
+      "KR": "길은 15초 후 열립니다."
     }
   },
   "PATHS WILL BE OPEN IN 5 SECONDS .": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在20秒内打开。",
-      "TW": "門在20秒內開啟。",
+      "CN": "侧门将在20秒后打开。",
+      "TW": "側門將在20秒後開啟。",
       "US": "Side Doors open in 20 seconds .",
       "JP": "サイドドアは20秒で開きます。",
-      "KR": "20초 안에 문이 열립니다."
+      "KR": "측면 문은 20초 후 열립니다."
     }
   },
   "Ladder for zombies will be open in 5 seconds .": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在5秒内打开。",
-      "TW": "門在5秒內開啟。",
+      "CN": "侧门将在5秒后打开。",
+      "TW": "側門將在5秒後開啟。",
       "US": "SIDE DOORS OPEN IN 5 SECONDS .",
-      "JP": "ドアは5秒で開きます。",
-      "KR": "5초 안에 문이 열립니다."
+      "JP": "サイドドアは5秒後に開きます。",
+      "KR": "측면 문은 5초 후 열립니다."
     }
   },
   "DOOR CLOSES IN 5 SECONDS .": {
@@ -113,7 +113,7 @@
       "TW": "路線將在10秒內開放。",
       "US": "Paths will be open in 10 seconds .",
       "JP": "道は10秒で開きます。",
-      "KR": "도로는 10초 안에 열려 있습니다."
+      "KR": "길은 10초 후 열립니다."
     }
   },
   "Paths will be open in 20 seconds .": {

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "(地图转到 CS:GO 由 Henry)",
-      "TW": "(地圖轉到 CS:GO 由 Henry)",
+      "CN": "（Henry移植至CS:GO）",
+      "TW": "（Henry移植至CS:GO）",
       "US": "(Map Ported to CS:GO by Henry)",
-      "JP": "(地図は、HenryによってCS:GOに移行されました)",
-      "KR": "(Henry의 CS:GO에 게재된 지도)"
+      "JP": "（HenryがCS:GOに移植）",
+      "KR": "(Henry가 CS:GO로 이식)"
     }
   },
   " Ending has been modified ": {
@@ -31,8 +31,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "了解更多关于此事,在研讨会上",
-      "TW": "瞭解更多關於此事,在研討會上",
+      "CN": "更多详情请查看创意工坊。",
+      "TW": "更多詳情請查看工作坊。",
       "US": "Learn more about it, in the workshop",
       "JP": "詳しくは、ワークショップでご覧ください。",
       "KR": "워크샵에서 그에 대해 더 알아보세요."
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "按下三口,打开门。",
-      "TW": "按下三口,開啟門。",
+      "CN": "操作三个拉杆，打开大门。",
+      "TW": "操作三個拉桿，開啟大門。",
       "US": "Press the three levers to open the door",
       "JP": "三つのレバーを操作して扉を開けろ。",
-      "KR": "문을 열기 위해 세 개의 잎을 누르십시오."
+      "KR": "레버 세 개를 조작해 문을 여세요."
     }
   },
   " PLAYER HAS PICKED UP WIND ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家打得胜",
-      "TW": "玩家打得勝",
+      "CN": "玩家拾取了风系神器",
+      "TW": "玩家拾取了風系神器",
       "US": "PLAYER HAS PICKED UP WIND",
-      "JP": "プレイヤーが勝利を獲得",
-      "KR": "플레이어가 승리했다."
+      "JP": "プレイヤーが風のアイテムを拾った！",
+      "KR": "플레이어가 바람 아이템을 획득했습니다!"
     }
   },
   " PLAYER HAS PICKED UP HEAL ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家已恢复健康",
-      "TW": "玩家已恢復健康",
+      "CN": "玩家拾取了治疗神器",
+      "TW": "玩家拾取了治療神器",
       "US": "PLAYER HAS PICKED UP HEAL",
-      "JP": "プレーヤーが元気になった。",
-      "KR": "플레이어가 건강을 얻었다."
+      "JP": "プレイヤーが回復アイテムを拾った！",
+      "KR": "플레이어가 회복 아이템을 획득했습니다!"
     }
   }
 }

@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒,门开门。",
-      "TW": "20秒,門開門。",
+      "CN": "20秒后大门开启",
+      "TW": "20秒後大門開啟",
       "US": "20 seconds until the gate opens",
       "JP": "門が開くまで20秒。",
       "KR": "문이 열리기 전까지 20초"
@@ -31,8 +31,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "55秒,门开门。",
-      "TW": "55秒,門開門。",
+      "CN": "55秒后大门开启",
+      "TW": "55秒後大門開啟",
       "US": "55 seconds until the gate opens",
       "JP": "門が開くまで55秒。",
       "KR": "문이 열리기 전까지 55초"
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒钟,门开门",
-      "TW": "10秒鐘,門開門",
+      "CN": "10秒后大门开启",
+      "TW": "10秒後大門開啟",
       "US": "10 seconds until the gate opens",
       "JP": "ドアが開くまで10秒。",
       "KR": "문이 열릴 때까지 10초"
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "30秒,门开门。",
-      "TW": "30秒,門開門。",
+      "CN": "30秒后大门开启",
+      "TW": "30秒後大門開啟",
       "US": "30 seconds until the gate opens",
       "JP": "門が開くまで30秒。",
       "KR": "문이 열릴 때까지 30초"
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "15秒,门开门。",
-      "TW": "15秒,門開門。",
+      "CN": "15秒后大门开启",
+      "TW": "15秒後大門開啟",
       "US": "15 seconds until the gate opens",
       "JP": "門が開くまで15秒。",
       "KR": "문이 열리기 전까지 15초"

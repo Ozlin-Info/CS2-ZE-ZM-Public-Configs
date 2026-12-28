@@ -7,8 +7,8 @@
     "MultiLang": {
       "CN": "普通模式",
       "TW": "普通模式",
-      "US": "The ordinary model.",
-      "JP": "普通のモデル",
+      "US": "Normal mode.",
+      "JP": "ノーマルモード",
       "KR": "일반 모드"
     }
   },
@@ -59,9 +59,9 @@
     "MultiLang": {
       "CN": "DIO在朝你扔压路机",
       "TW": "DIO在朝你扔壓路機",
-      "US": "God is throwing the road to you.",
-      "JP": "神はあなたに向かってマッサージを投げる。",
-      "KR": "하느님께서 당신에게 던져 주시는 길을 던져 주십니다."
+      "US": "DIO is throwing a road roller at you!",
+      "JP": "DIOが君にロードローラーを投げつけている！",
+      "KR": "DIO가 당신에게 로드롤러를 던지고 있다!"
     }
   },
   "那是什么....": {
@@ -85,9 +85,9 @@
     "MultiLang": {
       "CN": "地图出现了大飞板",
       "TW": "地圖出現了大飛板",
-      "US": "The map appears a big board.",
+      "US": "A huge flying platform has appeared on the map!",
       "JP": "地図に大きな飛行板が現れました。",
-      "KR": "지도에 큰 플레이트가 나타났다."
+      "KR": "맵에 거대한 비행 발판이 나타났다!"
     }
   },
   "黑雾四起": {
@@ -98,7 +98,7 @@
     "MultiLang": {
       "CN": "黑雾四起",
       "TW": "黑霧四起",
-      "US": "The dark clouds four.",
+      "US": "Black fog is spreading everywhere.",
       "JP": "黒い霧が立ち込める",
       "KR": "검은 안개가 사방에 퍼진다"
     }
@@ -111,9 +111,9 @@
     "MultiLang": {
       "CN": "雾气消失",
       "TW": "霧氣消失",
-      "US": "The clouds disappear.",
+      "US": "The fog disappears.",
       "JP": "霧が消える。",
-      "KR": "구름이 사라진다."
+      "KR": "안개가 사라진다."
     }
   },
   "3": {
@@ -163,9 +163,9 @@
     "MultiLang": {
       "CN": "雾气再起",
       "TW": "霧氣再起",
-      "US": "The cloud again.",
-      "JP": "霧が再び",
-      "KR": "다시 구름이 흐른다."
+      "US": "The fog returns.",
+      "JP": "霧が再び立ち込める。",
+      "KR": "안개가 다시 퍼진다."
     }
   }
 }
