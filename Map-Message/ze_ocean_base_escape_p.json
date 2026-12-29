@@ -8,7 +8,7 @@
       "CN": "海洋基地开始爆炸!",
       "TW": "海洋基地開始爆炸!",
       "US": "The Ocean Base is starting to explode!",
-      "JP": "海底が爆発し始める!",
+      "JP": "海洋基地が爆発し始めた！",
       "KR": "바다 기지가 폭발하기 시작하고 있습니다!"
     }
   },
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "找一个隐藏的地方,并在这里保持45秒,直到一条路线是清晰的!!!",
-      "TW": "找一個隱藏的地方,並在這裡保持45秒,直到一條路線是清晰的!!!",
+      "CN": "找个掩护处，在这里防守45秒，直到通道畅通！！",
+      "TW": "找個掩護處，在這裡防守45秒，直到通道暢通！！",
       "US": "Find a place to hide and hold here for 45secs until a path is clear!!",
-      "JP": "隠れる場所を見つけ、道が明るくなるまで45秒間ここに留まる!!!",
-      "KR": "숨길 곳을 찾고 경로가 명확해질 때까지 45초 동안 여기에 머무르십시오!!"
+      "JP": "隠れる場所を探し、通路が開くまでここで45秒間防衛しろ！！",
+      "KR": "숨을 곳을 찾아 통로가 확보될 때까지 여기서 45초간 방어하라!!"
     }
   },
   "Path clear. Make your way to the other end of the base before it's too late!": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路是清晰的! 走到基地的另一端,直到太晚了!",
-      "TW": "路是清晰的! 走到基地的另一端,直到太晚了!",
+      "CN": "通道畅通了！趁还来得及，赶到基地的另一端！",
+      "TW": "通道暢通了！趁還來得及，趕到基地的另一端！",
       "US": "Path clear. Make your way to the other end of the base before it's too late!",
-      "JP": "道は明るい! 遅すぎる前にベースの反対端へ向かう!",
-      "KR": "길은 명확합니다. 너무 늦기 전에 기지의 다른 끝으로 가십시오!"
+      "JP": "通路が開いた。手遅れになる前に基地の反対側へ向かえ！",
+      "KR": "길이 열렸다. 늦기 전에 기지 반대편으로 이동하라!"
     }
   },
   "Modern Lab path opening in 5secs. RUN!!": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "现代实验室路线开幕式在5秒钟!RUN!!",
-      "TW": "現代實驗室路線開幕式在5秒鐘!RUN!!",
+      "CN": "现代实验室通道将在5秒后开启。快跑！！",
+      "TW": "現代實驗室通道將在5秒後開啟。快跑！！",
       "US": "Modern Lab path opening in 5secs. RUN!!",
-      "JP": "5秒で現代のラボパスオープン!!",
-      "KR": "현대 실험실 경로 개방 5초.RUN!!"
+      "JP": "新しい研究室への通路は5秒後に開く。走れ！！",
+      "KR": "신형 실험실 통로가 5초 후 열린다. 뛰어!!"
     }
   },
   "Research path opening in 7secs. RUN!!": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "研究路径在7秒内开启!RUN!!",
-      "TW": "研究路徑在7秒內開啟!RUN!!",
+      "CN": "研究区通道将在7秒后开启。快跑！！",
+      "TW": "研究區通道將在7秒後開啟。快跑！！",
       "US": "Research path opening in 7secs. RUN!!",
-      "JP": "調査コースの開幕は7秒で行きます!!",
-      "KR": "연구 경로 개방 7secs. RUN!!"
+      "JP": "研究区画への通路は7秒後に開く。走れ！！",
+      "KR": "연구 구역 통로가 7초 후 열린다. 뛰어!!"
     }
   },
   "Swim to the wrecked ship. We'll have to go through the hole in the hull.": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "游泳到破碎的船上,我们必须穿过洞穴的洞穴。",
-      "TW": "游泳到破碎的船上,我們必須穿過洞穴的洞穴。",
+      "CN": "游向沉船，我们得从船体上的破洞穿过去。",
+      "TW": "游向沉船，我們得從船體上的破洞穿過去。",
       "US": "Swim to the wrecked ship. We'll have to go through the hole in the hull.",
-      "JP": "浮かび上がった船に泳いで、穴の中の穴を通り抜けなければならない。",
-      "KR": "수영을 망가진 배에.우리는 구멍을 통해 갈 필요가있을 것입니다."
+      "JP": "沈没船まで泳げ。船体に開いた穴を通る必要がある。",
+      "KR": "난파선까지 헤엄쳐 가라. 선체에 난 구멍을 통과해야 한다."
     }
   },
   "Old Lab path opening in 5secs. RUN!!": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "老实验室路线开幕5秒钟!RUN!!",
-      "TW": "老實驗室路線開幕5秒鐘!RUN!!",
+      "CN": "旧实验室通道将在5秒后开启。快跑！！",
+      "TW": "舊實驗室通道將在5秒後開啟。快跑！！",
       "US": "Old Lab path opening in 5secs. RUN!!",
-      "JP": "5秒でオープンする古いラボパス!!",
-      "KR": "오래된 실험실 경로 개방 5secs. RUN!!"
+      "JP": "古い研究室への通路は5秒後に開く。走れ！！",
+      "KR": "구형 실험실 통로가 5초 후 열린다. 뛰어!!"
     }
   },
   "Use the pipes along the wall to get across the pit of fire!": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "使用沿墙的管道,穿越火箭!",
-      "TW": "使用沿牆的管道,穿越火箭!",
+      "CN": "利用墙边的管道跨过火坑！",
+      "TW": "利用牆邊的管道跨過火坑！",
       "US": "Use the pipes along the wall to get across the pit of fire!",
-      "JP": "壁に沿って管を使用して火の穴を渡る!",
-      "KR": "벽을 따라 튜브를 사용하여 화재의 지붕을 통과하십시오!"
+      "JP": "壁沿いのパイプを使って火の穴を渡れ！",
+      "KR": "벽을 따라 놓인 파이프를 이용해 불구덩이를 건너라!"
     }
   },
   "Make your way to the other end of the ballroom! There's a hole in the railing to can use to make it to the second floor!": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走到球室的另一端! 铁路里有一个洞可以用来把它带到二楼!",
-      "TW": "走到球室的另一端! 鐵路里有一個洞可以用來把它帶到二樓!",
+      "CN": "赶到舞厅另一端！栏杆有个缺口，可以从那里到二楼！",
+      "TW": "趕到舞廳另一端！欄杆有個缺口，可以從那裡到二樓！",
       "US": "Make your way to the other end of the ballroom! There's a hole in the railing to can use to make it to the second floor!",
       "JP": "舞踏室の反対側へ向かえ！ 手すりの切れ目を使って2階へ上がれる！",
-      "KR": "공실의 다른 끝으로 당신의 길을 만들기!그것을 두 번째 층으로 만들기 위해 사용할 수있는 라일링에 구멍이 있습니다!"
+      "KR": "연회장 반대편으로 가라! 난간의 틈을 통해 2층으로 올라갈 수 있다!"
     }
   },
   "Jump and slide down to use the ladders to get off the ceiling!": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "海洋基地状态关键!",
-      "TW": "海洋基地狀態關鍵!",
+      "CN": "海洋基地情况危急！",
+      "TW": "海洋基地情況危急！",
       "US": "Ocean Base status critical!",
-      "JP": "海洋ベースの状態は重要です!",
-      "KR": "바다 기지 상태는 중요합니다!"
+      "JP": "海洋基地は危機的状況だ！",
+      "KR": "해양 기지 상태가 위급하다!"
     }
   }
 }
