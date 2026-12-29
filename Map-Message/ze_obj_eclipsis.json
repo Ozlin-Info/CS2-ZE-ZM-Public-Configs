@@ -60,8 +60,8 @@
       "CN": "f16:收到，01，天空已经安全了，祝你们好运！",
       "TW": "f16:收到，01，天空已經安全了，祝你們好運！",
       "US": "F16: Get,01, the sky is safe, good luck to you!",
-      "JP": "f16:受け取った、01,天はすでに安全です、おめでとうございます!",
-      "KR": "f16: 받았습니다,01, 하늘은 이미 안전하고, 여러분에게 행운을 축하합니다!"
+      "JP": "f16：了解、01。制空の安全は確保した。健闘を祈る！",
+      "KR": "f16: 알겠다, 01. 상공은 이제 안전하다. 행운을 빈다!"
     }
   },
   "总部:切记，你们和Redemption小队是唯一能执行这个任务的力量，一切行动以自保为主，优先确保队员的安全！": {
@@ -72,9 +72,9 @@
     "MultiLang": {
       "CN": "总部:切记，你们和Redemption小队是唯一能执行这个任务的力量，一切行动以自保为主，优先确保队员的安全！",
       "TW": "總部:切記，你們和Redemption小隊是唯一能執行這個任務的力量，一切行動以自保為主，優先確保隊員的安全！",
-      "US": "Headquarters: Remember, you and the Redemption team are the only force to perform this task, all actions are dominated by self-sufficiency, priority to ensure the safety of the team members!",
-      "JP": "本部:あなたとレダンプションは、この任務を遂行できる唯一の力であり、すべての行動は自衛の主導であり、優先順位はチームメンバーの安全を確保することです!",
-      "KR": "본부 : 기억하십시오, 당신과 Redemption 팀은이 임무를 수행 할 수있는 유일한 힘이며, 모든 행동은 자기 보안을 주도하고, 우선적으로 팀 구성원의 안전을 보장합니다!"
+      "US": "HQ: Remember, you and Redemption squad are the only forces capable of this mission. Focus on self-preservation and prioritize the safety of squad members!",
+      "JP": "本部：忘れるな。君たちとRedemption小隊だけがこの任務を遂行できる。自衛を最優先し、隊員の安全を確保せよ！",
+      "KR": "본부: 명심해라. 너희와 Redemption 분대만이 이 임무를 수행할 수 있다. 자기 방어를 우선하고 대원의 안전을 최우선으로 확보해라!"
     }
   },
   "f16:收到，搜索该区域。": {
@@ -86,8 +86,8 @@
       "CN": "f16:收到，搜索该区域。",
       "TW": "f16:收到，搜尋該區域。",
       "US": "f16: receiving, search for the area.",
-      "JP": "f16:受信、その地域を検索する。",
-      "KR": "f16: 받았고, 그 지역을 검색합니다."
+      "JP": "f16：了解。その区域を捜索する。",
+      "KR": "f16: 알겠다. 해당 지역을 수색하겠다."
     }
   }
 }

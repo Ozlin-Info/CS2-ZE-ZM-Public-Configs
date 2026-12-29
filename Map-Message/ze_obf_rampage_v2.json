@@ -8,8 +8,8 @@
       "CN": "【NPST】…这是什么地方？",
       "TW": "【NPST】…這是什麼地方？",
       "US": "NPST: What is this place?",
-      "JP": "NPST・・・これはどこですか?",
-      "KR": "[NPST] 이 곳은 어디에 있습니까?"
+      "JP": "【NPST】…ここはどこだ？",
+      "KR": "【NPST】…여긴 어디지?"
     }
   },
   "【NPST】这绝对不是XEN星...我们还在地球上!": {
@@ -20,9 +20,9 @@
     "MultiLang": {
       "CN": "【NPST】这绝对不是XEN星...我们还在地球上!",
       "TW": "【NPST】這絕對不是XEN星...我們還在地球上!",
-      "US": "It’s no XEN star, we’re still on Earth!",
-      "JP": "これは絶対にXENスターではない...私たちはまだ地球にいる!",
-      "KR": "이것은 확실히 XEN 별이 아닙니다...우리는 여전히 지구에 있습니다!"
+      "US": "[NPST] This definitely isn't Xen... We're still on Earth!",
+      "JP": "【NPST】ここは絶対にXenじゃない…まだ地球にいる！",
+      "KR": "【NPST】여긴 절대 Xen이 아니야... 우린 아직 지구에 있어!"
     }
   },
   "【NPST】..该死的尼赫伦斯，转移了我们的坐标吗…": {
@@ -33,9 +33,9 @@
     "MultiLang": {
       "CN": "【NPST】..该死的尼赫伦斯，转移了我们的坐标吗…",
       "TW": "【NPST】..該死的尼赫倫斯，轉移了我們的座標嗎…",
-      "US": "The wicked Nihelens, have we transferred our coordinates?",
-      "JP": "悪魔ニーヘルネス、私たちのコーディネートを転送したのか?",
-      "KR": "[NPST] 미친 니헬렌스, 우리의 좌표를 옮겼습니까?"
+      "US": "[NPST] Damn Nihilanth... Did it change our coordinates?",
+      "JP": "【NPST】…忌々しいニヒランスめ、俺たちの座標をずらしたのか…",
+      "KR": "【NPST】...빌어먹을 니힐란스, 우리 좌표를 바꾼 건가…"
     }
   },
   "【NPST】总部,这里是NPST小队,传送受到了尼赫伦斯的干扰,接收到请立即回复.": {
@@ -46,9 +46,9 @@
     "MultiLang": {
       "CN": "【NPST】总部,这里是NPST小队,传送受到了尼赫伦斯的干扰,接收到请立即回复.",
       "TW": "【NPST】總部,這裡是NPST小隊,傳送受到了尼赫倫斯的干擾,接收到請立即回覆.",
-      "US": "[NPST] Headquarters, here is the NPST team, transferred to Nihrens interfered, receiving please reply immediately.",
-      "JP": "【NPST】本部、ここはNPST小隊、送信はニーヘルンスによって干渉され、受信はすぐに返信してください。",
-      "KR": "[NPST] 본부, 여기에 NPST 팀, 전송은 니헬렌스에 의해 방해, 수신 즉시 응답하십시오."
+      "US": "[NPST] HQ, this is NPST squad. Nihilanth disrupted our teleportation. Respond immediately if you receive this.",
+      "JP": "【NPST】本部、こちらNPST小隊。転送がニヒランスの妨害を受けた。受信したら直ちに応答せよ。",
+      "KR": "【NPST】본부, 여기는 NPST 분대. 니힐란스가 전송을 방해했다. 수신하면 즉시 응답 바란다."
     }
   },
   "【Aurora】这里是Aurora基地,你们为什么会有这个频段?战斗序列中根本没有NPST小队..": {
@@ -59,9 +59,9 @@
     "MultiLang": {
       "CN": "【Aurora】这里是Aurora基地,你们为什么会有这个频段?战斗序列中根本没有NPST小队..",
       "TW": "【Aurora】這裡是Aurora基地,你們為什麼會有這個頻段?戰鬥序列中根本沒有NPST小隊..",
-      "US": "[Aurora] here is the base of Aurora, why do you have this frequency? there is no NPST squad in the battle series.",
-      "JP": "【Aurora】ここはAurora基地、なぜあなたがたはこの周波数帯を持っているのですか? 戦闘連続にはNPST小隊が全くありません。",
-      "KR": "[Aurora] 이곳은 아우로라 기지, 왜 여러분은 이 빈도를 가지고 있습니까? 전투 시리즈에는 NPST 밴드가 전혀 없습니다.."
+      "US": "[Aurora] This is Aurora Base. How do you have this radio frequency? There is no NPST squad in our order of battle...",
+      "JP": "【Aurora】こちらAurora基地。なぜその周波数を使えるんだ？ 戦闘序列にNPST小隊など存在しない…",
+      "KR": "【Aurora】여기는 Aurora 기지. 어떻게 이 주파수를 알고 있지? 전투 서열에는 NPST 분대가 없는데…"
     }
   },
   "【Aurora】根据历史记录识别...不...这不可能,Rescape计划根本没有通过.": {
@@ -71,10 +71,10 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "【Aurora】根据历史记录识别...不...这不可能,Rescape计划根本没有通过.",
-      "TW": "【Aurora】根據歷史記錄識別...不...這不可能,Rescape計劃根本沒有透過.",
+      "TW": "【Aurora】根據歷史記錄識別...不...這不可能,Rescape計劃根本沒有通過.",
       "US": "[Aurora] According to historical record identification...no...it’s impossible, the Rescape plan has not passed at all.",
-      "JP": "【Aurora】歴史記録に基づいて識別...いや...それは不可能だ、Rescapeプログラムは全く通過されていない。",
-      "KR": "[Aurora] 역사 기록에 따라 인식... 아니... 그것은 불가능하다, 구조 계획은 전혀 통과하지 않았다."
+      "JP": "【Aurora】過去の記録と照合中…いや…あり得ない。Rescape計画は承認されなかったはずだ。",
+      "KR": "【Aurora】과거 기록과 대조 중... 아니, 말도 안 돼. Rescape 계획은 승인조차 되지 않았어."
     }
   },
   "【Aurora】Pharos的运行可能引发了引力波混乱,让我们阴差阳错接收到了另一个时间的波段.”": {
@@ -85,9 +85,9 @@
     "MultiLang": {
       "CN": "【Aurora】Pharos的运行可能引发了引力波混乱,让我们阴差阳错接收到了另一个时间的波段.”",
       "TW": "【Aurora】Pharos的執行可能引發了引力波混亂,讓我們陰差陽錯接收到了另一個時間的波段.”",
-      "US": "[Aurora] The operation of Pharos may cause gravity wave confusion, allowing us to receive the error of the shadow to another time range.”",
-      "JP": "【Aurora】Pharosの動作は、重力波の混乱を引き起こし、私達の間違った太陽が別の時間の波範囲に接続する可能性があります。",
-      "KR": "[Aurora] 파로스의 작동은 중력 파도의 혼란을 일으킬 수 있으며, 이로 인해 파도 오류가 다른 시간의 주파수로 전달될 수 있습니다.”"
+      "US": "[Aurora] Pharos may have disrupted gravitational waves, causing us to accidentally receive a frequency from another time.",
+      "JP": "【Aurora】Pharosの稼働で重力波が乱れ、偶然別の時代の周波数を受信したのかもしれない。",
+      "KR": "【Aurora】Pharos의 가동으로 중력파가 교란되어 우연히 다른 시간대의 주파수를 수신했을지도 몰라."
     }
   },
   "【Aurora】等会,尼赫伦斯?它不是已经从Aurora逃走三个月了吗.": {
@@ -98,7 +98,7 @@
     "MultiLang": {
       "CN": "【Aurora】等会,尼赫伦斯?它不是已经从Aurora逃走三个月了吗.",
       "TW": "【Aurora】等會,尼赫倫斯?它不是已經從Aurora逃走三個月了嗎.",
-      "US": "It’s not been running out of Aurora for three months.",
+      "US": "[Aurora] Wait, Nihilanth? Didn't it escape from Aurora three months ago?",
       "JP": "【Aurora】待って、ニヒランス？ あいつがAuroraから逃げ出して、もう3か月だろ？",
       "KR": "【Aurora】잠깐, 니힐란스라고? 녀석이 Aurora에서 탈출한 지 벌써 석 달 됐잖아?"
     }
@@ -111,7 +111,7 @@
     "MultiLang": {
       "CN": "【NPST】三个月?我们刚刚还在追击它!",
       "TW": "【NPST】三個月?我們剛剛還在追擊它!",
-      "US": "We are just tracking it!",
+      "US": "[NPST] Three months? We were chasing it just moments ago!",
       "JP": "【NPST】3か月？ ついさっきまで追いかけていたんだぞ！",
       "KR": "【NPST】3개월이라고? 우린 방금까지 놈을 쫓고 있었어!"
     }
@@ -125,8 +125,8 @@
       "CN": "【Aurora】我们需要详细谈谈,你们所在的位置附近有叛军活动,我们正计划摧毁那里.",
       "TW": "【Aurora】我們需要詳細談談,你們所在的位置附近有叛軍活動,我們正計劃摧毀那裡.",
       "US": "[Aurora] We need to discuss in detail, there is rebellion activity near your location, and we are planning to destroy there.",
-      "JP": "【アウロラ】私たちは詳細に話し合う必要があり、あなた方の場所の近くに反乱活動があり、私たちはそこを破壊する計画を立てています。",
-      "KR": "[아우로라] 우리는 여러분의 위치 근처에 반란 활동이 있었고, 우리는 그곳을 파괴 할 계획입니다."
+      "JP": "【Aurora】詳しく話す必要がある。君たちの近くに反乱軍がいる。我々はそこを破壊する予定だ。",
+      "KR": "【Aurora】자세히 이야기해야겠어. 너희 위치 근처에서 반란군이 활동 중이다. 그곳을 파괴할 계획이다."
     }
   },
   "【Aurora】你们需要穿过基地,我们会在基地外安排支援.": {
@@ -138,7 +138,7 @@
       "CN": "【Aurora】你们需要穿过基地,我们会在基地外安排支援.",
       "TW": "【Aurora】你們需要穿過基地,我們會在基地外安排支援.",
       "US": "[Aurora] You need to cross the base, we will arrange support outside the base.",
-      "JP": "基地を渡る必要があるので、基地の外で支援を整理します。",
+      "JP": "【Aurora】基地を通り抜けてくれ。基地の外で支援を手配する。",
       "KR": "[Aurora] 당신은 기지를 통과해야합니다, 우리는 기지 밖에서 지원을 준비 할 것입니다."
     }
   },
@@ -151,8 +151,8 @@
       "CN": "【Aurora】让莱恩先生给AOH总部发一封邮件,申请再次派遣OUROBOROS小队.",
       "TW": "【Aurora】讓萊恩先生給AOH總部發一封郵件,申請再次派遣OUROBOROS小隊.",
       "US": "[Aurora] Let Mr. Ryan send an email to the AOH headquarters, requesting to send the OUROBOROS team again.",
-      "JP": "【Aurora】レイン氏がAOH本部にメールを送り、再びOUROBOROSチームを派遣するよう求める。",
-      "KR": "[Aurora] 라인 씨가 AOH 본부에 메일을 보내서 OUROBOROS 팀을 다시 보내달라고 요청했습니다."
+      "JP": "【Aurora】レイン氏にAOH本部へメールを送ってもらい、OUROBOROS小隊の再派遣を要請してくれ。",
+      "KR": "【Aurora】라인 씨에게 AOH 본부로 메일을 보내 OUROBOROS 분대의 재파견을 요청하라고 해."
     }
   },
   "【Aurora】我知道他们执行Pharos计划时已经受到重创,但他们是我们所信任的最可靠的雇佣兵组织…": {
@@ -164,8 +164,8 @@
       "CN": "【Aurora】我知道他们执行Pharos计划时已经受到重创,但他们是我们所信任的最可靠的雇佣兵组织…",
       "TW": "【Aurora】我知道他們執行Pharos計劃時已經受到重創,但他們是我們所信任的最可靠的僱傭兵組織…",
       "US": "[Aurora] I know they’ve been seriously injured when they implemented the Pharos plan, but they’re the most reliable mercenary organization we trust.",
-      "JP": "彼らがファロス計画を実行する際に重傷を負っていることを知っているが、彼らは我々が信頼している最も信頼できる傭兵団体だ。",
-      "KR": "[아우로라] 나는 그들이 파로스 계획을 실행하는 동안 심각한 부상을 입었음을 알고 있지만, 그들은 우리가 신뢰할 수있는 가장 신뢰할 수있는 봉사자 조직입니다."
+      "JP": "【Aurora】Pharos計画で彼らが甚大な損害を受けたのは知っている。だが、我々が最も信頼する傭兵組織だ…",
+      "KR": "【Aurora】Pharos 계획 수행 중 큰 피해를 입은 건 알고 있다. 하지만 그들은 우리가 가장 신뢰하는 용병 조직이다…"
     }
   },
   "Map release November 2016": {
@@ -217,7 +217,7 @@
       "TW": "【NPST】聯絡不上總部.......但是為什麼這裡會變成這樣？",
       "US": "[NPST] No contact to the headquarters... but why is this happening here?",
       "JP": "【NPST】本部に連絡が取れない・・・しかし、なぜここでこんなことが起こるのか?",
-      "KR": "[NPST] 연락처는 본부에 없지만 왜 여기서 이런 일이 일어나는가?"
+      "KR": "【NPST】본부와 연락이 안 돼....... 그런데 여긴 왜 이렇게 된 거지?"
     }
   },
   "【NPST】我们需要更多的情报,先按他们说的,等待Ouroboros小队的接应吧.": {
@@ -228,9 +228,9 @@
     "MultiLang": {
       "CN": "【NPST】我们需要更多的情报,先按他们说的,等待Ouroboros小队的接应吧.",
       "TW": "【NPST】我們需要更多的情報,先按他們說的,等待Ouroboros小隊的接應吧.",
-      "US": "We need more intelligence, first, as they say, wait for the reception of the Euroboros team.",
-      "JP": "【NPST】私たちはより多くの情報が必要で、まず彼らが言ったように、ウロボロスチームの受付を待ってください。",
-      "KR": "[NPST] 우리는 더 많은 정보가 필요합니다, 먼저 그들이 말한 대로, 오로보로스 팀의 수신을 기다리십시오."
+      "US": "[NPST] We need more intel. For now, let's do as they say and wait for the Ouroboros squad to meet us.",
+      "JP": "【NPST】もっと情報が必要だ。まずは指示どおり、Ouroboros小隊の迎えを待とう。",
+      "KR": "【NPST】정보가 더 필요해. 우선 지시대로 Ouroboros 분대의 지원을 기다리자."
     }
   },
   "Darksynth and MetalSynth album has been selected ": {
@@ -255,8 +255,8 @@
       "CN": "【Aurora】时间紧迫,情报显示叛军也发现了你们的存在,正在调集力量前往你们的位置!",
       "TW": "【Aurora】時間緊迫,情報顯示叛軍也發現了你們的存在,正在調集力量前往你們的位置!",
       "US": "The time is urgent, the intelligence shows that the rebels have also discovered your existence and are moving forces to your place!",
-      "JP": "【Aurora】時間は緊急で、情報によると、反乱軍もあなた方の存在を発見し、あなた方の場所に力を集めている!",
-      "KR": "[Aurora] 시간은 긴급하고 정보는 반란군이 여러분의 존재를 발견하고 여러분의 위치로 힘을 옮기고 있다는 것을 보여줍니다!"
+      "JP": "【Aurora】時間がない。情報によると、反乱軍も君たちの存在に気付き、そちらへ部隊を集めている！",
+      "KR": "【Aurora】시간이 없다. 정보에 따르면 반란군도 너희의 존재를 알아채고 그쪽으로 병력을 집결시키고 있다!"
     }
   },
   "【Aurora】基地内部的地图已经发送到你们的终端,总部已经接收到我们的请求.": {
@@ -280,9 +280,9 @@
     "MultiLang": {
       "CN": "【Aurora】请你们务必小心,希望在山崖的另一处还能见到你们.",
       "TW": "【Aurora】請你們務必小心,希望在山崖的另一處還能見到你們.",
-      "US": "Please be careful and hope to see you elsewhere on the roof.",
-      "JP": "気をつけて、岩の向こう側にあなたがたを見ることを願ってください。",
-      "KR": "[아우로라] 너희는 조심하라, 바위의 다른 곳에서 너희를 볼 수 있기를 바란다."
+      "US": "[Aurora] Be careful. I hope to see you on the other side of the cliff.",
+      "JP": "【Aurora】くれぐれも気をつけて。崖の向こう側でまた会えることを願っている。",
+      "KR": "【Aurora】부디 조심해. 절벽 반대편에서 다시 만나길 바란다."
     }
   },
   "【NPST】地图就用不上了,我们有曾经在这战斗过的记忆,经历早已烙印脑中.": {
@@ -294,8 +294,8 @@
       "CN": "【NPST】地图就用不上了,我们有曾经在这战斗过的记忆,经历早已烙印脑中.",
       "TW": "【NPST】地圖就用不上了,我們有曾經在這戰鬥過的記憶,經歷早已烙印腦中.",
       "US": "The map is unnecessary, we have the memories that we have once fought in this battle, the experience has long been sealed in the mind.",
-      "JP": "【NPST】地図は使えない、私たちはかつてこの戦いを経験した記憶があり、すでに脳に印刷されている経験があります。",
-      "KR": "[NPST]지도는 필요하지 않습니다, 우리는 한때 이 싸움에서 경험 한 기억, 오래 전에 뇌에 흔들렸다."
+      "JP": "【NPST】地図は必要ない。昔ここで戦った記憶がある。あの経験は脳裏に焼き付いている。",
+      "KR": "【NPST】지도는 필요 없어. 예전에 여기서 싸운 기억이 있어. 그 경험은 이미 머릿속에 새겨져 있지."
     }
   },
   "【Aurora】那好，整装待发，你们本次行动代号命名为......": {
@@ -308,7 +308,7 @@
       "TW": "【Aurora】那好，整裝待發，你們本次行動代號命名為......",
       "US": "Well, you are ready to go, your code is named...",
       "JP": "【Aurora】 さて、準備が整った、あなたがたのこの行動コード名は・・・",
-      "KR": "[Aurora] 잘, 준비가 기다리고 있습니다, 당신이 이 행동 코드 이름은 ..."
+      "KR": "【Aurora】좋아, 출발 준비를 해라. 이번 작전의 코드명은......"
     }
   },
   "RAMPAGE": {
