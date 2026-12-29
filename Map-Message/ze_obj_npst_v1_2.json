@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "黄色之门即将开放",
-      "TW": "黃色之門即將開放",
+      "CN": "通往HUB的黄色门即将打开。",
+      "TW": "通往HUB的黃色門即將開啟。",
       "US": "The yellow door leading to the HUB will open soon",
       "JP": "HUBへの黄色いドアがすぐに開きます。",
       "KR": "HUB로 가는 노란 문은 곧 열릴 것입니다."
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "黄门9区将在10秒内打开",
-      "TW": "黃門9區將在10秒內開啟",
+      "CN": "9区的黄色门将在10秒后打开。",
+      "TW": "9區的黃色門將在10秒後開啟。",
       "US": "The yellow door Area 9 will open in 10 seconds",
-      "JP": "黄色いドアエリア9は10秒で開きます。",
-      "KR": "노란 문 9 구역은 10 초 안에 열립니다."
+      "JP": "エリア9の黄色い扉が10秒後に開く。",
+      "KR": "9구역의 노란 문이 10초 후에 열린다."
     }
   },
   " Get out of here !!! ": {
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "从这里出来!!!",
-      "TW": "從這裡出來!!!",
+      "CN": "快离开这里！！！",
+      "TW": "快離開這裡！！！",
       "US": "Get out of here !!!",
       "JP": "ここから抜け出せよ!!!",
       "KR": "여기서 벗어나라!!"
@@ -112,8 +112,8 @@
       "CN": "门即将打开......",
       "TW": "門即將開啟......",
       "US": "The door is about to open..",
-      "JP": "ドアが開くようになった・・・。",
-      "KR": "문이 열려있을 것 같아요.."
+      "JP": "扉がまもなく開く……",
+      "KR": "곧 문이 열릴 것이다……"
     }
   },
   " The door is opening get inside !": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门是打开,进去吧!",
-      "TW": "門是開啟,進去吧!",
+      "CN": "门正在打开，快进去！",
+      "TW": "門正在開啟，快進去！",
       "US": "The door is opening get inside !",
-      "JP": "ドアが開いて入り込む!",
-      "KR": "문이 열려있어 내부로 들어가라!"
+      "JP": "扉が開いているぞ、中へ入れ！",
+      "KR": "문이 열리고 있다, 안으로 들어가!"
     }
   },
   "The blue door opened !": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电力在几秒钟内要切断。",
-      "TW": "電力在幾秒鐘內要切斷。",
+      "CN": "预计几秒后电力就会切断。",
+      "TW": "預計幾秒後電力就會切斷。",
       "US": "The electricity should be cut off in a few seconds",
-      "JP": "電気は数秒で切断する。",
-      "KR": "몇 초 안에 전기를 끊어야 합니다."
+      "JP": "数秒後には電力が遮断されるはずだ。",
+      "KR": "몇 초 후면 전원이 차단될 것이다."
     }
   },
   " Electricity is OFF ": {
@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激光阻止了道路",
-      "TW": "鐳射阻止了道路",
+      "CN": "激光挡住了去路。",
+      "TW": "雷射擋住了去路。",
       "US": "Lasers are blocking the way",
       "JP": "レーザーが道をブロック",
       "KR": "레이저가 길을 막고 있다."
@@ -188,7 +188,7 @@
     "Timer": -1,
     "MultiLang": {
       "CN": "不要触摸激光",
-      "TW": "不要觸控鐳射",
+      "TW": "別碰雷射！",
       "US": "DON'T TOUCH THE LASERS",
       "JP": "レーザーに触れないで",
       "KR": "레이저를 터치하지 마십시오."
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "风将爆炸......",
-      "TW": "風將爆炸......",
+      "CN": "通风管道即将爆炸……",
+      "TW": "通風管道即將爆炸……",
       "US": "The vent is going to explode...",
-      "JP": "風が爆発する・・・",
-      "KR": "바람이 폭발할 것이다."
+      "JP": "通気ダクトが爆発するぞ……",
+      "KR": "환기 덕트가 폭발할 거야……"
     }
   },
   " The door is going to open in 10 sec ": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门将在10秒内打开",
-      "TW": "門將在10秒內開啟",
+      "CN": "门将在10秒后打开。",
+      "TW": "門將在10秒後開啟。",
       "US": "The door is going to open in 10 sec",
-      "JP": "ドアは10秒で開きます。",
-      "KR": "문은 10초 안에 열릴 예정입니다."
+      "JP": "扉が10秒後に開く。",
+      "KR": "문이 10초 후에 열린다."
     }
   },
   "The door will open in 10 seconds": {
@@ -265,8 +265,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "通往电梯的门已经开放了!",
-      "TW": "通往電梯的門已經開放了!",
+      "CN": "通往电梯的门开了！",
+      "TW": "通往電梯的門開了！",
       "US": "The door leading to the elevator are open!",
       "JP": "エレベーターに向かうドアがオープン!",
       "KR": "엘리베이터로 가는 문이 열려 있습니다!"
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "洞被打破了",
-      "TW": "洞被打破了",
+      "CN": "围栏已经破了。",
+      "TW": "圍欄已經破了。",
       "US": "The fence has broken",
-      "JP": "穴が壊れてしまいました。",
-      "KR": "구멍이 깨진다"
+      "JP": "フェンスが壊れた。",
+      "KR": "울타리가 부서졌다."
     }
   },
   "The fire will burn out in a few seconds": {
@@ -308,7 +308,7 @@
       "TW": "火將在幾秒鐘內消失。",
       "US": "The fire will burn out in a few seconds",
       "JP": "火は数秒で消える。",
-      "KR": "화재는 몇 초 안에 불을 붙일 것이다."
+      "KR": "불은 몇 초 후에 꺼질 것이다."
     }
   },
   " The Flames is going to burn out in 10 sec ": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火焰将在10秒内燃烧",
-      "TW": "火焰將在10秒內燃燒",
+      "CN": "火焰将在10秒后熄灭。",
+      "TW": "火焰將在10秒後熄滅。",
       "US": "The Flames is going to burn out in 10 sec",
-      "JP": "花火は10秒で焼き尽くす。",
-      "KR": "불꽃은 10초 안에 불타고 있다."
+      "JP": "炎が10秒後に消える。",
+      "KR": "불길이 10초 후에 꺼진다."
     }
   },
   "RUNNNNN !!!!": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "跑了!!!",
-      "TW": "跑了!!!",
+      "CN": "快跑啊！！！",
+      "TW": "快跑啊！！！",
       "US": "RUNNNNN !!!!",
-      "JP": "走る!!",
-      "KR": "런던을 가져다 주세요!!"
+      "JP": "走れー！！！",
+      "KR": "뛰어！！！"
     }
   },
   " The vent is going to open in 10 sec ": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "风将在10秒内打开",
-      "TW": "風將在10秒內開啟",
+      "CN": "通风管道将在10秒后打开。",
+      "TW": "通風管道將在10秒後開啟。",
       "US": "The vent is going to open in 10 sec",
-      "JP": "風は10秒で開きます。",
-      "KR": "바람은 10초 안에 열릴 것이다."
+      "JP": "通気ダクトが10秒後に開く。",
+      "KR": "환기구가 10초 후에 열린다."
     }
   },
   "Climb up the ladder": {
@@ -356,8 +356,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "爬上楼梯",
-      "TW": "爬上樓梯",
+      "CN": "爬上梯子。",
+      "TW": "爬上梯子。",
       "US": "Climb up the ladder",
       "JP": "はしごを登れ！",
       "KR": "사다리를 타고 올라가세요!"
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "准备跑步。",
-      "TW": "準備跑步。",
+      "CN": "准备跑！",
+      "TW": "準備跑！",
       "US": "Prepare to run.",
-      "JP": "走る準備。",
-      "KR": "달리기 위해 준비하십시오."
+      "JP": "走る準備をしろ。",
+      "KR": "뛸 준비를 해."
     }
   },
   " The door is going to open ": {
@@ -438,7 +438,7 @@
       "TW": "準備開槍",
       "US": "Prepare to shoot",
       "JP": "射撃の準備",
-      "KR": "촬영 준비"
+      "KR": "사격 준비"
     }
   },
   "THE DOOR OPENED RIGHT SIDE": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "右边开放的门",
-      "TW": "右邊開放的門",
+      "CN": "右侧的门打开了！",
+      "TW": "右側的門開了！",
       "US": "THE DOOR OPENED RIGHT SIDE",
-      "JP": "右側のドアがオープン",
-      "KR": "오른쪽에 열려 있는 문"
+      "JP": "右側の扉が開いた！",
+      "KR": "오른쪽 문이 열렸다!"
     }
   },
   "THE DOOR IS OPENING": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门是开放的",
-      "TW": "門是開放的",
+      "CN": "门正在打开。",
+      "TW": "門正在開啟。",
       "US": "THE DOOR IS OPENING",
-      "JP": "ドアが開いている",
-      "KR": "문이 열려있다"
+      "JP": "扉が開き始めている。",
+      "KR": "문이 열리고 있다."
     }
   },
   " We are not giving thanks to Waffel for hepling ": {
@@ -473,11 +473,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们不感谢瓦菲尔为催眠。",
-      "TW": "我們不感謝瓦菲爾為催眠。",
+      "CN": "我们可不会感谢 Waffel 的帮忙。",
+      "TW": "我們可不會感謝 Waffel 的幫忙。",
       "US": "We are not giving thanks to Waffel for hepling",
-      "JP": "ウォーフェルに感謝するわけではない。",
-      "KR": "우리는  ⁇ 에 대해 와펠에게 감사하지 않습니다."
+      "JP": "手伝ってくれたWaffelには感謝しないぞ。",
+      "KR": "도와준 Waffel에게는 감사하지 않는다."
     }
   },
   " The water level is increasing ": {
@@ -490,7 +490,7 @@
       "TW": "水位正在上升",
       "US": "The water level is increasing",
       "JP": "水位が上昇している。",
-      "KR": "물 수준이 늘어나고 있다."
+      "KR": "수위가 올라가고 있다."
     }
   },
   "THE DOOR HAS OPENED": {
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "准备好为你的生命而战!!!",
-      "TW": "準備好為你的生命而戰!!!",
+      "CN": "准备为生存而战！！！",
+      "TW": "準備為生存而戰！！！",
       "US": "Prepare to fight for your life!!!",
-      "JP": "人生のために戦う準備をしよう!!!",
-      "KR": "당신의 삶을 위해 싸울 준비가 되십시오!!!"
+      "JP": "生き残るために戦う準備をしろ！！！",
+      "KR": "살아남기 위해 싸울 준비를 해!!!"
     }
   },
   " Prepare for the Battle of Your Life ": {
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "准备好为你的生命的战斗",
-      "TW": "準備好為你的生命的戰鬥",
+      "CN": "准备迎接生死之战。",
+      "TW": "準備迎接生死之戰。",
       "US": "Prepare for the Battle of Your Life",
-      "JP": "人生の戦いに備えて",
-      "KR": "당신의 삶의 전투를 준비하십시오."
+      "JP": "命を懸けた戦いに備えろ。",
+      "KR": "목숨을 건 싸움에 대비해."
     }
   },
   " They are coming... ": {
@@ -590,11 +590,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "它没有完成",
-      "TW": "它沒有完成",
+      "CN": "还没结束。",
+      "TW": "還沒結束。",
       "US": "It's not finished",
-      "JP": "終わらない",
-      "KR": "끝나지 않았다"
+      "JP": "まだ終わっていない。",
+      "KR": "아직 끝나지 않았다."
     }
   },
   "5": {
@@ -668,8 +668,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "去 GoGoGo",
-      "TW": "去 GoGoGo",
+      "CN": "快走快走！！！",
+      "TW": "快走快走！！！",
       "US": "GO GO GOOOO",
       "JP": "進め！",
       "KR": "어서 가!"
