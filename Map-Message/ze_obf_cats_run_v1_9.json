@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "禁止使用此地图",
-      "TW": "禁止使用此地圖",
+      "CN": "禁止 fys 使用此地图",
+      "TW": "禁止 fys 使用此地圖",
       "US": "ban fys using this map",
-      "JP": "ban fys この地図を使用して",
-      "KR": "이 지도를 사용하여 금지"
+      "JP": "fysによるこのマップの使用禁止",
+      "KR": "fys에서 이 맵 사용 금지"
     }
   },
   "ban uploading to fys ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "禁止上传到物理",
-      "TW": "禁止上傳到物理",
+      "CN": "禁止上传到 fys",
+      "TW": "禁止上傳到 fys",
       "US": "ban uploading to fys",
-      "JP": "フィックスへのアップロード禁止",
-      "KR": "FIS에 업로드하는 금지"
+      "JP": "fysへのアップロード禁止",
+      "KR": "fys에 업로드 금지"
     }
   },
   "This is an interesting map": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谷歌!",
-      "TW": "谷歌!",
+      "CN": "冲冲冲！",
+      "TW": "衝衝衝！",
       "US": "GOGOGO!",
-      "JP": "ゴゴゴ!",
-      "KR": "그리고 고고고!"
+      "JP": "行け行け行け！",
+      "KR": "가자 가자 가자!"
     }
   }
 }

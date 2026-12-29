@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "标签: 尼诺",
-      "TW": "標籤: 尼諾",
+      "CN": "地图作者：Nino",
+      "TW": "地圖作者：Nino",
       "US": "Mapper: Nino",
-      "JP": "タグ : ニノ",
-      "KR": "카테고리 : 니노"
+      "JP": "マップ制作：Nino",
+      "KR": "맵 제작: Nino"
     }
   },
   "CS2 Port by @Seth": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "编辑: 7ychu5",
-      "TW": "編輯: 7ychu5",
+      "CN": "脚本：7ychu5",
+      "TW": "腳本：7ychu5",
       "US": "Script: 7ychu5",
-      "JP": "編集: 7ychu5",
-      "KR": "작성자 : 7ychu5"
+      "JP": "スクリプト：7ychu5",
+      "KR": "스크립트: 7ychu5"
     }
   },
   "Music: Trazix": {
@@ -47,7 +47,7 @@
       "CN": "音乐:Trazix",
       "TW": "音樂:Trazix",
       "US": "Music: Trazix",
-      "JP": "音楽:トラジックス",
+      "JP": "音楽：Trazix",
       "KR": "음악 : Trazix"
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们从更高的水平获得了命令。",
-      "TW": "我們從更高的水平獲得了命令。",
+      "CN": "我们接到了上级命令。",
+      "TW": "我們接到了上級命令。",
       "US": "We got the order from the higher level",
-      "JP": "高いレベルから命令が届きました。",
-      "KR": "우리는 높은 수준에서 주문을 받았습니다."
+      "JP": "上層部から命令を受けた。",
+      "KR": "상부로부터 명령을 받았다."
     }
   },
   "move to the X13 facility and wait for the next command": {
@@ -112,8 +112,8 @@
       "CN": "好运",
       "TW": "好運",
       "US": "goodluck",
-      "JP": "こんにちは",
-      "KR": "Goodluck 좋은"
+      "JP": "幸運を祈る！",
+      "KR": "행운을 빈다!"
     }
   },
   "move to the X-13 facility and wait for the next command": {
