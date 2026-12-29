@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "大家好,这是我的第一张地图(请不要紧张)",
-      "TW": "大家好,這是我的第一張地圖(請不要緊張)",
+      "CN": "欢迎大家。这是我的第一张地图（请手下留情）",
+      "TW": "歡迎大家。這是我的第一張地圖（請手下留情）",
       "US": "Welcome everyone. this is my first map (don't be harsh please)",
-      "JP": "みなさんおめでとうございます!これは私の最初の地図です(おめでとうございます)",
-      "KR": "모두를 환영합니다.이것은 내 첫 번째 지도입니다 (무거운하지 마십시오 부탁드립니다)"
+      "JP": "ようこそ。これが初めて作ったマップです（どうかお手柔らかに）",
+      "KR": "모두 환영합니다. 제 첫 번째 맵입니다(너무 엄하게 평가하지 말아 주세요)."
     }
   },
   "If you find any bugs or whatsoever that makes this map unplayable, do not hesitate to contact me.": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "如果你发现任何错误或任何使这个地图不可播放的任何东西,请不要犹豫地联系我。",
-      "TW": "如果你發現任何錯誤或任何使這個地圖不可播放的任何東西,請不要猶豫地聯絡我。",
+      "CN": "如果发现任何导致地图无法游玩的BUG或问题，请随时联系我。",
+      "TW": "如果發現任何導致地圖無法遊玩的BUG或問題，請隨時聯絡我。",
       "US": "If you find any bugs or whatsoever that makes this map unplayable, do not hesitate to contact me.",
-      "JP": "この地図を再生できないバグや何かを見つけたら、私に連絡することを躊躇しないでください。",
-      "KR": "이 지도를 재생할 수 없게 만드는 오류 또는 어떤 것을 발견하면, 저에게 연락하는 것을 망설이지 마십시오."
+      "JP": "プレイできなくなるバグや問題を見つけたら、遠慮なく連絡してください。",
+      "KR": "맵을 플레이할 수 없게 만드는 버그나 문제가 있다면 언제든 연락해 주세요."
     }
   },
   "You can find my info on the left side at spawn.": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谢谢香槟,NiceShot和记忆帮助我",
-      "TW": "謝謝香檳,NiceShot和記憶幫助我",
+      "CN": "感谢Champagne、NiceShot和memories的帮助",
+      "TW": "感謝Champagne、NiceShot和memories的幫助",
       "US": "Thanks to Champagne, NiceShot and memories for helping me",
-      "JP": "シャンパン、ニッツショット、そして私を助けてくれた思い出に感謝します。",
-      "KR": "샴페인, NiceShot 및 저를 도와주신 추억에 감사드립니다."
+      "JP": "手伝ってくれた Champagne、NiceShot、memories に感謝します",
+      "KR": "도와준 Champagne, NiceShot, memories에게 감사합니다"
     }
   },
   "Special thanks to Kotya for helping me with the most parts.": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "那是怎么回事呢?我怎么回事呢?",
-      "TW": "那是怎麼回事呢?我怎麼回事呢?",
+      "CN": "到底发生了什么鬼事？我怎么会到这里来的？",
+      "TW": "到底發生了什麼鬼事？我怎麼會到這裡來的？",
       "US": "What the fuck happened? How did I even get here?",
       "JP": "何が起こったのか?どうやってここまで来たのか?",
       "KR": "이게 무슨 일인가?내가 어떻게 이곳에 도착했을까?"

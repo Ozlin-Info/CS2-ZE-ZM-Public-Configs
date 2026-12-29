@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "发现了一轮。",
-      "TW": "發現了一輪。",
+      "CN": "找到一个车轮了。",
+      "TW": "找到一個車輪了。",
       "US": "One wheel has been found.",
       "JP": "一つの車輪が見つかりました。",
-      "KR": "한 바퀴가 발견되었습니다."
+      "KR": "바퀴 하나를 찾았다."
     }
   },
   "Our popkart will be ready in 25 seconds.": {
@@ -21,8 +21,8 @@
       "CN": "我们的Popkart将在25秒内准备好。",
       "TW": "我們的Popkart將在25秒內準備好。",
       "US": "Our popkart will be ready in 25 seconds.",
-      "JP": "私たちのポップカードは25秒で準備が整っています。",
-      "KR": "우리의 팝카드는 25 초 안에 준비됩니다."
+      "JP": "ポップカートは25秒後に準備が整う。",
+      "KR": "우리 팝카트는 25초 후에 준비된다."
     }
   },
   "Our popkart is ready!Let's go!": {
@@ -35,7 +35,7 @@
       "TW": "我們的Popkart已經準備好了!讓我們去吧!",
       "US": "Our popkart is ready!Let's go!",
       "JP": "ポップカートは準備が整った! 行こう!",
-      "KR": "우리의 팝 카드 준비가되어 있습니다!우리 가자!"
+      "KR": "우리 팝카트가 준비됐다! 가자!"
     }
   },
   "The door will be open in 30 seconds.": {
@@ -57,8 +57,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们可以在30秒内到达这里。",
-      "TW": "我們可以在30秒內到達這裡。",
+      "CN": "30秒后我们就能通过这里。",
+      "TW": "30秒後我們就能通過這裡。",
       "US": "We can pass here in 30 seconds.",
       "JP": "30秒でここを渡ることができます。",
       "KR": "우리는 30 초 안에 이곳을 통과 할 수 있습니다."
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "街道将在8秒内清晰。",
-      "TW": "街道將在8秒內清晰。",
+      "CN": "街道将在8秒后畅通。",
+      "TW": "街道將在8秒後暢通。",
       "US": "The street will be clear in 8 seconds.",
-      "JP": "街は8秒で明るくなります。",
-      "KR": "거리가 8초 안에 깨끗해질 것이다."
+      "JP": "8秒後に通りを通れるようになる。",
+      "KR": "8초 후 거리를 통과할 수 있다."
     }
   },
   "The popkart will leave in 45 seconds.": {
@@ -86,8 +86,8 @@
       "CN": "波克卡将在45秒内离开。",
       "TW": "波克卡將在45秒內離開。",
       "US": "The popkart will leave in 45 seconds.",
-      "JP": "ポップカードは45秒で出る。",
-      "KR": "팝카드는 45초 안에 떠날 것입니다."
+      "JP": "ポップカートは45秒後に出発する。",
+      "KR": "팝카트가 45초 후에 출발한다."
     }
   },
   "Get in the kart now!": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "现在就进入卡片吧!",
-      "TW": "現在就進入卡片吧!",
+      "CN": "现在就上卡丁车！",
+      "TW": "現在就上卡丁車！",
       "US": "Get in the kart now!",
-      "JP": "今すぐカードに入ります!",
-      "KR": "이제 카드에 들어가세요!"
+      "JP": "今すぐカートに乗れ！",
+      "KR": "지금 카트에 타라!"
     }
   },
   "Look out the zombies on the street.": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "看看街上的僵尸。",
-      "TW": "看看街上的殭屍。",
+      "CN": "小心街上的僵尸。",
+      "TW": "小心街上的殭屍。",
       "US": "Look out the zombies on the street.",
-      "JP": "街中のゾンビを見る。",
-      "KR": "거리에서 좀비를 보세요."
+      "JP": "通りのゾンビに気をつけろ。",
+      "KR": "거리에 있는 좀비를 조심해."
     }
   },
   "Please wait another 25 seconds": {
@@ -122,8 +122,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "请等待25秒。",
-      "TW": "請等待25秒。",
+      "CN": "请再等25秒。",
+      "TW": "請再等25秒。",
       "US": "Please wait another 25 seconds",
       "JP": "もう25秒待ってください。",
       "KR": "25초 더 기다려주세요."
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "诺基亚!",
-      "TW": "諾基亞!",
+      "CN": "核爆！",
+      "TW": "核爆！",
       "US": "NUKE!",
-      "JP": "ノッキー!",
-      "KR": "니키 니키"
+      "JP": "核爆発！",
+      "KR": "핵폭발!"
     }
   },
   "Mission compelet.": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "任务强制。",
-      "TW": "任務強制。",
+      "CN": "任务完成。",
+      "TW": "任務完成。",
       "US": "Mission compelet.",
-      "JP": "ミッション強制",
-      "KR": "임무를 강요한다."
+      "JP": "ミッション完了。",
+      "KR": "임무 완료."
     }
   },
   "The door will open in 15 seconds.": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "盒子将在20秒内清理。",
-      "TW": "盒子將在20秒內清理。",
+      "CN": "箱子将在20秒后被清除。",
+      "TW": "箱子將在20秒後被清除。",
       "US": "The box will be cleared in 20 seconds.",
-      "JP": "箱は20秒で掃除されます。",
-      "KR": "상자는 20초 안에 청소됩니다."
+      "JP": "20秒後に箱が撤去される。",
+      "KR": "20초 후 상자가 제거된다."
     }
   },
   "The airship will come in 40 seconds.": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "飞机将在40秒内到达。",
-      "TW": "飛機將在40秒內到達。",
+      "CN": "飞艇将在40秒后到达。",
+      "TW": "飛船將在40秒後抵達。",
       "US": "The airship will come in 40 seconds.",
-      "JP": "航空機は40秒で到着する。",
-      "KR": "항공기는 40초 안에 도착한다."
+      "JP": "飛行船は40秒後に到着する。",
+      "KR": "비행선이 40초 후에 도착한다."
     }
   },
   "Get on the airship now!": {
@@ -242,8 +242,8 @@
       "CN": "现在就去飞船吧!",
       "TW": "現在就去飛船吧!",
       "US": "Get on the airship now!",
-      "JP": "空港に到着!",
-      "KR": "이제 공항에 가서 가세요!"
+      "JP": "今すぐ飛行船に乗れ！",
+      "KR": "지금 비행선에 타라!"
     }
   },
   "We have 45 seconds to find the items in the squre.": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们有45秒的时间去找到圆圈中的物品。",
-      "TW": "我們有45秒的時間去找到圓圈中的物品。",
+      "CN": "我们有45秒去广场上寻找物品。",
+      "TW": "我們有45秒去廣場上尋找物品。",
       "US": "We have 45 seconds to find the items in the squre.",
-      "JP": "45秒で、スケールのアイテムを見つけることができます。",
-      "KR": "우리는 45 초 동안 쿼드에있는 항목을 찾을 수 있습니다."
+      "JP": "広場のアイテムを探す時間は45秒だ。",
+      "KR": "광장에서 아이템을 찾을 시간은 45초다."
     }
   },
   "5": {

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "正常差异",
-      "TW": "正常差異",
+      "CN": "难度：普通",
+      "TW": "難度：普通",
       "US": "DIFFICULTY  NORMAL",
-      "JP": "異常正常",
-      "KR": "정상적인 차이점"
+      "JP": "難易度：ノーマル",
+      "KR": "난이도: 보통"
     }
   },
   "THE NUKE HAS EXPLODED": {
@@ -21,8 +21,8 @@
       "CN": "核弹已爆炸！",
       "TW": "核彈已爆炸！",
       "US": "THE NUKE HAS EXPLODED",
-      "JP": "ノックが爆発した。",
-      "KR": "노크가 망가졌다."
+      "JP": "核爆弾が爆発した！",
+      "KR": "핵폭탄이 폭발했다!"
     }
   },
   "OH NO! THE NUKE EXPLODED!": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "是的,是的,是的,是的,是的,是的!",
-      "TW": "是的,是的,是的,是的,是的,是的!",
+      "CN": "糟了！核弹爆炸了！",
+      "TW": "糟了！核彈爆炸了！",
       "US": "OH NO! THE NUKE EXPLODED!",
-      "JP": "やっぱり、ノックが吹き飛ばされた!",
-      "KR": "아니요,  ⁇ 은  ⁇ 을  ⁇ 다!"
+      "JP": "まずい！核爆弾が爆発した！",
+      "KR": "안 돼! 핵폭탄이 폭발했다!"
     }
   },
   "INFILTRATE AND DEFEND THE GUERILLA COMPOUND": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "入侵和捍卫Guerilla组合",
-      "TW": "入侵和捍衛Guerilla組合",
+      "CN": "潜入并守住游击队基地",
+      "TW": "潛入並守住游擊隊基地",
       "US": "INFILTRATE AND DEFEND THE GUERILLA COMPOUND",
-      "JP": "ギャラリーラ・コンポーネントの侵入と防衛",
-      "KR": "전쟁을 억제하고 방어하라"
+      "JP": "ゲリラの拠点に潜入し、防衛せよ",
+      "KR": "게릴라 기지에 침투하고 방어하라"
     }
   },
   "HOLD FOR 50 SECONDS": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持这个空间10秒",
-      "TW": "保持這個空間10秒",
+      "CN": "守住这片区域10秒",
+      "TW": "守住這片區域10秒",
       "US": "HOLD THIS AREA FOR 10 SECONDS",
-      "JP": "この領域を10秒間保つ。",
-      "KR": "이 공간을 10초 동안 유지하십시오."
+      "JP": "このエリアを10秒間守れ",
+      "KR": "이 구역을 10초 동안 지켜라"
     }
   },
   "MOVE IT": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这是一个骗子!",
-      "TW": "這是一個騙子!",
+      "CN": "是铁血战士！",
+      "TW": "是終極戰士！",
       "US": "ITS A PREDATOR!",
-      "JP": "奴隷だよ!",
-      "KR": "이건 사기꾼이야!"
+      "JP": "プレデターだ！",
+      "KR": "프레데터다!"
     }
   },
   "KILL IT": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "DODGE 激光",
-      "TW": "DODGE 鐳射",
+      "CN": "躲避激光",
+      "TW": "躲避雷射",
       "US": "DODGE THE LASERS",
-      "JP": "ドッグ・ザ・レーザー",
-      "KR": "레이저를 던져라"
+      "JP": "レーザーを避けろ",
+      "KR": "레이저를 피해라"
     }
   },
   "ZOMBIES ARE RELEASED!": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你打了很长时间!",
-      "TW": "你打了很長時間!",
+      "CN": "你们花的时间太久了！",
+      "TW": "你們花的時間太久了！",
       "US": "YOU TOOK TOO LONG!",
-      "JP": "長く触れる!",
-      "KR": "당신은 오랫동안 닿았습니다!"
+      "JP": "時間がかかりすぎた！",
+      "KR": "너무 오래 걸렸어!"
     }
   },
   "FIRST AID PICKED UP": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第一援助 提交",
-      "TW": "第一援助 提交",
+      "CN": "已拾取急救包",
+      "TW": "已拾取急救包",
       "US": "FIRST AID PICKED UP",
-      "JP": "ファーストアシスタントアップ",
-      "KR": "첫 번째 도움을 받았습니다."
+      "JP": "救急キットを拾った",
+      "KR": "구급 키트를 획득했다"
     }
   },
   "DIFFICULTY --- NORMAL": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "差异 - 正常",
-      "TW": "差異 - 正常",
+      "CN": "难度 --- 普通",
+      "TW": "難度 --- 普通",
       "US": "DIFFICULTY --- NORMAL",
-      "JP": "異常 - 正常",
-      "KR": "분류 - 정상"
+      "JP": "難易度 --- ノーマル",
+      "KR": "난이도 --- 보통"
     }
   }
 }
