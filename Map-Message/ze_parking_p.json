@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度: 120 秒",
-      "TW": "溫度: 120 秒",
+      "CN": "热身回合：120秒",
+      "TW": "熱身回合：120秒",
       "US": "WARMUP ROUND: 120 SECONDS",
-      "JP": "温度:120秒",
-      "KR": "뜨거운 회로 : 120 초"
+      "JP": "ウォームアップラウンド：120秒",
+      "KR": "워밍업 라운드: 120초"
     }
   },
   "LEVEL 1 : EVACUATION POINT : ELEVATORS": {
@@ -21,7 +21,7 @@
       "CN": "第 1 关：撤离点：电梯",
       "TW": "第 1 關：撤離點：電梯",
       "US": "LEVEL 1 : EVACUATION POINT : ELEVATORS",
-      "JP": "レベル1:エレベーター:エレベーター",
+      "JP": "レベル1：避難地点：エレベーター",
       "KR": "레벨 1 : 탈출 포인트 : 엘리베이터"
     }
   },
@@ -73,7 +73,7 @@
       "CN": "我们去吧!但要小心!我们周围仍然有一些僵尸。",
       "TW": "我們去吧!但要小心!我們周圍仍然有一些殭屍。",
       "US": "Let's go ! but be carefull ! there are still some zombies around us",
-      "JP": "気をつけよう! 周りにはゾンビがいくつかあります。",
+      "JP": "行こう！ でも注意しろ！ まだ周囲にゾンビがいる。",
       "KR": "가자!하지만 조심하십시오!우리 주위에 좀비가 여전히 있습니다."
     }
   },
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Thx 向 JorisCeoen 求助与模型",
-      "TW": "Thx 向 JorisCeoen 求助與模型",
+      "CN": "感谢 JorisCeoen 协助模型制作",
+      "TW": "感謝 JorisCeoen 協助模型製作",
       "US": "Thx to JorisCeoen for help with models",
-      "JP": "Thx to JorisCeoen for モデルによるサポート",
-      "KR": "Thx to JorisCeoen 모델에 대한 도움을 받기 위해"
+      "JP": "モデル制作に協力してくれたJorisCeoenに感謝！",
+      "KR": "모델 작업을 도와준 JorisCeoen에게 감사드립니다."
     }
   },
   "WARMUP ROUND: 60 SECONDS": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度: 60 秒",
-      "TW": "溫度: 60 秒",
+      "CN": "热身回合：60秒",
+      "TW": "熱身回合：60秒",
       "US": "WARMUP ROUND: 60 SECONDS",
-      "JP": "温度回数:60秒",
-      "KR": "뜨거운 회로 : 60 초"
+      "JP": "ウォームアップラウンド：60秒",
+      "KR": "워밍업 라운드: 60초"
     }
   },
   "WARMUP ROUND: 30 SECONDS": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度: 30 秒",
-      "TW": "溫度: 30 秒",
+      "CN": "热身回合：30秒",
+      "TW": "熱身回合：30秒",
       "US": "WARMUP ROUND: 30 SECONDS",
-      "JP": "温度回数:30秒",
-      "KR": "뜨거운 회로 : 30 초"
+      "JP": "ウォームアップラウンド：30秒",
+      "KR": "워밍업 라운드: 30초"
     }
   },
   "WARMUP ROUND: 5 SECONDS": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度周期:5秒",
-      "TW": "溫度週期:5秒",
+      "CN": "热身回合：5秒",
+      "TW": "熱身回合：5秒",
       "US": "WARMUP ROUND: 5 SECONDS",
-      "JP": "温度回数:5秒",
-      "KR": "뜨거움 회전 : 5 초"
+      "JP": "ウォームアップラウンド：5秒",
+      "KR": "워밍업 라운드: 5초"
     }
   },
   "WARMUP ROUND: 4 SECONDS": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度周期:4秒",
-      "TW": "溫度週期:4秒",
+      "CN": "热身回合：4秒",
+      "TW": "熱身回合：4秒",
       "US": "WARMUP ROUND: 4 SECONDS",
-      "JP": "温度回数:4秒",
-      "KR": "뜨거운 회전 : 4 초"
+      "JP": "ウォームアップラウンド：4秒",
+      "KR": "워밍업 라운드: 4초"
     }
   },
   "WARMUP ROUND: 3 SECONDS": {
@@ -164,8 +164,8 @@
       "CN": "热身回合：3秒",
       "TW": "熱身回合：3秒",
       "US": "WARMUP ROUND: 3 SECONDS",
-      "JP": "温度回数:3秒",
-      "KR": "뜨거운 회로 : 3 초"
+      "JP": "ウォームアップラウンド：3秒",
+      "KR": "워밍업 라운드: 3초"
     }
   },
   "WARMUP ROUND: 2 SECONDS": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度: 2 秒",
-      "TW": "溫度: 2 秒",
+      "CN": "热身回合：2秒",
+      "TW": "熱身回合：2秒",
       "US": "WARMUP ROUND: 2 SECONDS",
-      "JP": "温度回数:2秒",
-      "KR": "뜨거운 회전 : 2 초"
+      "JP": "ウォームアップラウンド：2秒",
+      "KR": "워밍업 라운드: 2초"
     }
   },
   "WARMUP ROUND: 1 SECOND": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度: 1 秒",
-      "TW": "溫度: 1 秒",
+      "CN": "热身回合：1秒",
+      "TW": "熱身回合：1秒",
       "US": "WARMUP ROUND: 1 SECOND",
-      "JP": "温度回数:1秒",
-      "KR": "뜨거운 회전 : 1 초"
+      "JP": "ウォームアップラウンド：1秒",
+      "KR": "워밍업 라운드: 1초"
     }
   },
   "FLAMETHROWER PICKED UP": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "FLAMETHROWER 被打破",
-      "TW": "FLAMETHROWER 被打破",
+      "CN": "火焰喷射器已被拾取",
+      "TW": "火焰噴射器已被拾取",
       "US": "FLAMETHROWER PICKED UP",
-      "JP": "FLAMETHROWER アップ",
-      "KR": "플라메트로버가 올라가고 있다"
+      "JP": "火炎放射器が拾われた。",
+      "KR": "화염방사기를 획득했습니다."
     }
   },
   "COVER 30 SECONDS UNTIL C4 EXPLOSION": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "覆盖30秒C4爆炸",
-      "TW": "覆蓋30秒C4爆炸",
+      "CN": "防守30秒，直到C4爆炸！",
+      "TW": "防守30秒，直到C4爆炸！",
       "US": "COVER 30 SECONDS UNTIL C4 EXPLOSION",
-      "JP": "・C4爆発30秒",
-      "KR": "C4 폭발 30초 덮개"
+      "JP": "C4が爆発するまで30秒間守れ！",
+      "KR": "C4 폭발까지 30초간 방어해!"
     }
   },
   " RETURN TO COVER THE DOOR ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "回到门口。",
-      "TW": "回到門口。",
+      "CN": "返回防守大门！",
+      "TW": "返回防守大門！",
       "US": "RETURN TO COVER THE DOOR",
-      "JP": "ドアを覆うために戻る",
-      "KR": "문을 닫기 위해 다시"
+      "JP": "扉を守るために戻れ！",
+      "KR": "문으로 돌아가 방어해!"
     }
   },
   "PREPARE TO RUN IN 5 SECONDS": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "准备在5秒内运行",
-      "TW": "準備在5秒內執行",
+      "CN": "准备在5秒后跑！",
+      "TW": "準備在5秒後跑！",
       "US": "PREPARE TO RUN IN 5 SECONDS",
-      "JP": "5秒で走る準備",
-      "KR": "5초 만에 실행할 준비가 되어 있습니다."
+      "JP": "5秒後に走り出す準備をしろ！",
+      "KR": "5초 후 달릴 준비를 해!"
     }
   },
   "RUN": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "多不稳定!要小心!",
-      "TW": "多不穩定!要小心!",
+      "CN": "地板不稳定！小心！",
+      "TW": "地板不穩定！小心！",
       "US": "FLOOR UNSTABLE ! TAKE CARE !",
-      "JP": "不安定!気をつけろ!",
-      "KR": "안정적인 빛을  ⁇ 다!더 보기"
+      "JP": "床が不安定だ！ 気をつけろ！",
+      "KR": "바닥이 불안정하다! 조심해!"
     }
   }
 }
