@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们已经种植了足够的TNT来破坏整个矿井。",
-      "TW": "我們已經種植了足夠的TNT來破壞整個礦井。",
+      "CN": "我们已安放足够的TNT，足以炸塌整座矿井。",
+      "TW": "我們已安放足夠的TNT，足以炸塌整座礦井。",
       "US": "We have planted enough TNT to collapse this whole mine",
-      "JP": "この鉱山全体を崩壊させるために十分にTNTを植えました。",
-      "KR": "우리는 TNT를 충분히 심어 이 모든 광산을 붕괴 할 수 있습니다."
+      "JP": "この坑道全体を崩壊させるのに十分なTNTを仕掛けた。",
+      "KR": "광산 전체를 무너뜨리기에 충분한 TNT를 설치했다."
     }
   },
   "Now we have to run from this place and into the extraction point": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "现在我们必须从这个地方跑到抽取点。",
-      "TW": "現在我們必須從這個地方跑到抽取點。",
+      "CN": "现在必须逃离这里，赶往撤离点。",
+      "TW": "現在必須逃離這裡，趕往撤離點。",
       "US": "Now we have to run from this place and into the extraction point",
-      "JP": "今、我々はこの場所から、抽出点へ逃げなければならない。",
-      "KR": "이제 우리는 이 곳에서 그리고 추출 지점으로 달려가야합니다."
+      "JP": "今すぐここから脱出し、撤収地点へ向かおう。",
+      "KR": "이제 이곳에서 탈출해 철수 지점으로 달려가야 한다."
     }
   },
   "We cannot let the zombies reach the outside world or there will be chaos": {
@@ -35,7 +35,7 @@
       "TW": "我們不能讓殭屍進入外部世界,或者會出現混亂。",
       "US": "We cannot let the zombies reach the outside world or there will be chaos",
       "JP": "ゾンビが外部世界に到達することを許すことはできず、混沌が起こるだろう。",
-      "KR": "우리는 좀비가 외부 세계에 도달 할 수 없거나 혼란이있을 것입니다."
+      "KR": "좀비가 외부 세계로 나가게 두면 안 된다. 그러면 혼란이 벌어질 것이다."
     }
   },
   "   D U C K   ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "休假 休假2",
-      "TW": "休假 休假2",
+      "CN": "PauseChamp Ujel2",
+      "TW": "PauseChamp Ujel2",
       "US": "PauseChamp Ujel2",
-      "JP": "パウスチャンプ Ujel2",
-      "KR": "파우스 챔피언스 2"
+      "JP": "PauseChamp Ujel2",
+      "KR": "PauseChamp Ujel2"
     }
   },
   "Damn, looks like the electricity flow has been disrupted from the explosions occuring from other tunnel systems": {
@@ -112,8 +112,8 @@
       "CN": "灯光闪烁,不是一个好迹象",
       "TW": "燈光閃爍,不是一個好跡象",
       "US": "The lights are flickering, not a good sign",
-      "JP": "光が輝く、良い兆候ではない。",
-      "KR": "빛이 빛나고 좋은 신호가 아닙니다."
+      "JP": "照明がちらついている。嫌な予感がする。",
+      "KR": "조명이 깜빡인다. 좋은 징조가 아니다."
     }
   },
   "We'll have to rely on our flashlight more": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Damn!看起来像已经崩溃的矿井的一部分",
-      "TW": "Damn!看起來像已經崩潰的礦井的一部分",
+      "CN": "糟糕！看来矿井的一部分已经开始坍塌了。",
+      "TW": "糟糕！看來礦井的一部分已經開始坍塌了。",
       "US": "Damn! Looks like part of the mine's already collapsing",
-      "JP": "すでに崩壊している鉱山の一部のように見える。",
-      "KR": "Damn!이것은 이미 붕괴 된 광산의 일부처럼 보입니다."
+      "JP": "まずい！坑道の一部がもう崩れ始めているようだ。",
+      "KR": "젠장! 광산의 일부가 벌써 무너지고 있는 것 같다."
     }
   },
   "Get some men to shoot these damn rocks to destroy it!": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "让一些人射击这些可怜的岩石,摧毁它!",
-      "TW": "讓一些人射擊這些可憐的岩石,摧毀它!",
+      "CN": "找几个人开枪打碎这些该死的岩石！",
+      "TW": "找幾個人開槍打碎這些該死的岩石！",
       "US": "Get some men to shoot these damn rocks to destroy it!",
-      "JP": "何人かの人々がこれらの呪われた岩を撃ち落とし、それを破壊しよう!",
-      "KR": "몇 명의 남자를 쏘아 그 저주받은 바위를 파괴하십시오!"
+      "JP": "何人かでこの厄介な岩を撃ち壊してくれ！",
+      "KR": "몇 명이서 이 망할 바위를 쏴서 부숴!"
     }
   }
 }

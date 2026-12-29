@@ -18,10 +18,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第2章 有人听我的声音吗?",
-      "TW": "第2章 有人聽我的聲音嗎?",
+      "CN": "[S2ZE] 第一章：有人听见我的声音吗？",
+      "TW": "[S2ZE] 第一章：有人聽見我的聲音嗎？",
       "US": "[S2ZE] CHAPTER I - DOES ANYONE HEAR MY VOICE?",
-      "JP": "第2章 誰か私の声を聞く?",
+      "JP": "[S2ZE] 第1章：誰か私の声が聞こえますか？",
       "KR": "[S2ZE] 제1장: 제 목소리가 들리는 사람 있나요?"
     }
   },
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "敌人Mapea Soldier: Pull the Trigger。",
-      "TW": "敵人Mapea Soldier: Pull the Trigger。",
+      "CN": "敌方Mapea士兵：扣动扳机。",
+      "TW": "敵方Mapea士兵：扣動扳機。",
       "US": "Enemy Mapea Soldier: Pull The Trigger.",
-      "JP": "敵マペア・ソルディエ:プール・ザ・トリガー",
-      "KR": "원래 제목: Enemy Mapea Soldier: Pull the Trigger"
+      "JP": "敵のMapea兵士：引き金を引け。",
+      "KR": "적 Mapea 병사: 방아쇠를 당겨."
     }
   },
   "Enemy Mapea Soldier: Come On Mr Fr.": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "敌人Mapea士兵:来吧先生。",
-      "TW": "敵人Mapea士兵:來吧先生。",
+      "CN": "敌方Mapea士兵：来吧，Fr先生。",
+      "TW": "敵方Mapea士兵：來吧，Fr先生。",
       "US": "Enemy Mapea Soldier: Come On Mr Fr.",
-      "JP": "敵マペア兵士:来て先生に。",
-      "KR": "원제 : Enemy Mapea Soldier : Come On Mr. Fr."
+      "JP": "敵のMapea兵士：さあ、Frさん。",
+      "KR": "적 Mapea 병사: 어서, Fr 씨."
     }
   },
   "Enemy Mapea Soldier: Pull The Trigger!": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "敌人Mapea Soldier: Pull The Trigger!",
-      "TW": "敵人Mapea Soldier: Pull The Trigger!",
+      "CN": "敌方Mapea士兵：扣动扳机！",
+      "TW": "敵方Mapea士兵：扣動扳機！",
       "US": "Enemy Mapea Soldier: Pull The Trigger!",
-      "JP": "敵マペア・ソルディア: トリガーを吹き飛ばす!",
-      "KR": "원제 : Enemy Mapea Soldier : Pull the Trigger!"
+      "JP": "敵のMapea兵士：引き金を引け！",
+      "KR": "적 Mapea 병사: 방아쇠를 당겨!"
     }
   },
   "Enemy Mapea Soldier: Lets Go Shoot Me!": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "敌人马佩亚士兵:让我们开枪!",
-      "TW": "敵人馬佩亞士兵:讓我們開槍!",
+      "CN": "敌方Mapea士兵：来吧，开枪打我！",
+      "TW": "敵方Mapea士兵：來吧，開槍打我！",
       "US": "Enemy Mapea Soldier: Lets Go Shoot Me!",
-      "JP": "敵マペア兵士:私を撃ち去ろう!",
-      "KR": "원래 제목: Enemy Mapea Soldier: Let's Go Shoot Me!"
+      "JP": "敵のMapea兵士：さあ、俺を撃て！",
+      "KR": "적 Mapea 병사: 어서, 나를 쏴!"
     }
   },
   "Enemy Mapea Soldier: Shoot Me!": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "敌人Mapea Soldier:射我!",
-      "TW": "敵人Mapea Soldier:射我!",
+      "CN": "敌方Mapea士兵：开枪打我！",
+      "TW": "敵方Mapea士兵：開槍打我！",
       "US": "Enemy Mapea Soldier: Shoot Me!",
-      "JP": "敵マペア兵士:私を撃つ!",
-      "KR": "원래 제목: Enemy Mapea Soldier: Shoot Me!"
+      "JP": "敵のMapea兵士：俺を撃て！",
+      "KR": "적 Mapea 병사: 나를 쏴!"
     }
   },
   "Zombies Coming...": {
@@ -126,7 +126,7 @@
       "TW": "殭屍來了......",
       "US": "Zombies Coming...",
       "JP": "ゾンビが来る...",
-      "KR": "좀비가 와서..."
+      "KR": "좀비가 온다..."
     }
   }
 }

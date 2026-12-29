@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "模型UUZ",
-      "TW": "模型UUZ",
+      "CN": "模型作者：uuz",
+      "TW": "模型作者：uuz",
       "US": "Model by uuz",
-      "JP": "モデル UUZ",
-      "KR": "모델 번호 UUZ"
+      "JP": "モデル制作：uuz",
+      "KR": "모델 제작: uuz"
     }
   },
   "Special Thanks:GemaYue , uuz , 银月筱瑶, 兎RB": {
@@ -60,8 +60,8 @@
       "CN": "Special Thanks:GemaYue , uuz , 银月筱瑶, 兎RB",
       "TW": "Special Thanks:GemaYue , uuz , 銀月筱瑤, 兎RB",
       "US": "Special Thanks: GemaYue , uuz , Silk Moon,  ⁇ RB",
-      "JP": "特別感謝:GemaYue , uuz , 銀月 ⁇ 岡,  ⁇ RB",
-      "KR": "특별 감사: GemaYue , uuz , 은달  ⁇ 구,  ⁇ RB"
+      "JP": "スペシャルサンクス：GemaYue、uuz、银月筱瑶、兎RB",
+      "KR": "특별 감사: GemaYue, uuz, 银月筱瑶, 兎RB"
     }
   },
   "It's my first map , thanks for playing": {
@@ -73,8 +73,8 @@
       "CN": "这是我的第一张地图,谢谢你玩。",
       "TW": "這是我的第一張地圖,謝謝你玩。",
       "US": "It's my first map , thanks for playing",
-      "JP": "初めての地図です、遊んでくれてありがとう。",
-      "KR": "이게 내 첫 카드, 놀이 감사합니다."
+      "JP": "初めて作ったマップです。プレイしてくれてありがとう。",
+      "KR": "제가 처음 만든 맵입니다. 플레이해 주셔서 감사합니다."
     }
   },
   "Version: CS2 v1.2.1": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持20秒",
-      "TW": "保持20秒",
+      "CN": "守住20秒",
+      "TW": "守住20秒",
       "US": "Hold on for 20 seconds",
-      "JP": "20秒間続ける",
-      "KR": "20초 동안 계속하라."
+      "JP": "20秒間持ちこたえろ",
+      "KR": "20초 동안 버텨!"
     }
   },
   "5 seconds": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "纸张飞机将在10秒内起飞",
-      "TW": "紙張飛機將在10秒內起飛",
+      "CN": "纸飞机将在10秒后起飞",
+      "TW": "紙飛機將在10秒後起飛",
       "US": "The paper plane will take off in 10 seconds",
-      "JP": "紙飛行機が10秒で起動する。",
-      "KR": "종이 비행기는 10초 안에 출발한다."
+      "JP": "紙飛行機は10秒後に離陸する。",
+      "KR": "종이비행기가 10초 후에 이륙합니다."
     }
   },
   "Survive for 30 seconds": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "垃圾可以粘贴将在15秒内打开",
-      "TW": "垃圾可以貼上將在15秒內開啟",
+      "CN": "垃圾桶盖将在15秒后打开",
+      "TW": "垃圾桶蓋將在15秒後打開",
       "US": "The trash can lid will open in 15 seconds",
-      "JP": "ゴミは15秒で開きます。",
-      "KR": "쓰레기가 15초 안에 열릴 수 있다."
+      "JP": "ゴミ箱のふたが15秒後に開く。",
+      "KR": "쓰레기통 뚜껑이 15초 후에 열립니다."
     }
   },
   "Jump into the trash can": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "跳进垃圾可以",
-      "TW": "跳進垃圾可以",
+      "CN": "跳进垃圾桶",
+      "TW": "跳進垃圾桶",
       "US": "Jump into the trash can",
-      "JP": "ゴミに飛び込むと、",
-      "KR": "쓰레기통에 들어갈 수 있다."
+      "JP": "ゴミ箱に飛び込め",
+      "KR": "쓰레기통 안으로 뛰어들어!"
     }
   },
   "Hold 10 seconds": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "图书馆将在30秒内开放",
-      "TW": "圖書館將在30秒內開放",
+      "CN": "抽屉将在30秒后打开",
+      "TW": "抽屜將在30秒後打開",
       "US": "The drawer will open in 30 seconds",
-      "JP": "30秒以内にオープンします。",
-      "KR": "30초 안에 드라이버가 열립니다."
+      "JP": "引き出しが30秒後に開く。",
+      "KR": "서랍이 30초 후에 열립니다."
     }
   },
   "Wait for 20 seconds": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "机器人将在35秒内离开",
-      "TW": "機器人將在35秒內離開",
+      "CN": "扫地机器人将在35秒后出发",
+      "TW": "掃地機器人將在35秒後出發",
       "US": "The sweeping robot will leave in 35 seconds",
-      "JP": "ロボットは35秒で離れる。",
-      "KR": "로봇은 35초 안에 떠날 것이다."
+      "JP": "ロボット掃除機は35秒後に出発する。",
+      "KR": "로봇청소기가 35초 후에 출발합니다."
     }
   },
   "ClearRobot leaving in 10 seconds": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "ClearRobot 在 10 秒内离开",
-      "TW": "ClearRobot 在 10 秒內離開",
+      "CN": "ClearRobot将在10秒后出发",
+      "TW": "ClearRobot將在10秒後出發",
       "US": "ClearRobot leaving in 10 seconds",
-      "JP": "クリアロボットが10秒で離脱",
-      "KR": "클리어로봇은 10초 만에 출발한다."
+      "JP": "ClearRobotは10秒後に出発する。",
+      "KR": "ClearRobot이 10초 후에 출발합니다."
     }
   },
   "Version: CS2 v1.2.2": {

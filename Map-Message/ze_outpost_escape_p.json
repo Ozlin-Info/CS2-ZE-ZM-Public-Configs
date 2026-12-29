@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "收费,在15秒内爆发",
-      "TW": "收費,在15秒內爆發",
+      "CN": "炸药已安放，15秒后爆炸",
+      "TW": "炸藥已安放，15秒後爆炸",
       "US": "CHARGES ARE SET, EXPLODING IN 15 SECONDS",
-      "JP": "負荷が設定され、15秒以内に発生します。",
-      "KR": "짐은 15초 만에 쏟아져 나온다."
+      "JP": "爆薬設置完了、15秒後に爆発する。",
+      "KR": "폭약 설치 완료, 15초 후 폭발합니다."
     }
   },
   " CHARGES ARE SET, EXPLODING IN 45 SECONDS ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "负载已设置,在45秒内爆发",
-      "TW": "負載已設定,在45秒內爆發",
+      "CN": "炸药已安放，45秒后爆炸",
+      "TW": "炸藥已安放，45秒後爆炸",
       "US": "CHARGES ARE SET, EXPLODING IN 45 SECONDS",
-      "JP": "負荷が設定され、45秒以内に発生します。",
-      "KR": "짐이 쌓여 45초 안에 팽창"
+      "JP": "爆薬設置完了、45秒後に爆発する。",
+      "KR": "폭약 설치 완료, 45초 후 폭발합니다."
     }
   },
   " OR FIND ANOTHER WAY TO OPEN IT FASTER! ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持覆盖",
-      "TW": "保持覆蓋",
+      "CN": "继续掩护",
+      "TW": "繼續掩護",
       "US": "keep covering",
-      "JP": "覆い続ける",
-      "KR": "덮개를 유지"
+      "JP": "援護を続けろ",
+      "KR": "계속 엄호해!"
     }
   },
   " CHARGES ARE SET, EXPLODING IN 20 SECONDS ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "负载已安装,在20秒内爆发",
-      "TW": "負載已安裝,在20秒內爆發",
+      "CN": "炸药已安放，20秒后爆炸",
+      "TW": "炸藥已安放，20秒後爆炸",
       "US": "CHARGES ARE SET, EXPLODING IN 20 SECONDS",
-      "JP": "負荷が設定され、20秒以内に発生します。",
-      "KR": "짐은 20초 만에 쏟아져 나온다."
+      "JP": "爆薬設置完了、20秒後に爆発する。",
+      "KR": "폭약 설치 완료, 20초 후 폭발합니다."
     }
   },
   " THE HELICOPTER NEEDS TO BE COMPLETELY FUELED! ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直升机必须完全被击落!",
-      "TW": "直升機必須完全被擊落!",
+      "CN": "直升机需要加满燃料！",
+      "TW": "直升機需要加滿燃料！",
       "US": "THE HELICOPTER NEEDS TO BE COMPLETELY FUELED!",
-      "JP": "ヘリコプターは完全に打ち上げられなければならない。",
-      "KR": "헬리콥터는 완전히 격리되어야합니다!"
+      "JP": "ヘリコプターに燃料を満タンまで補給しなければならない！",
+      "KR": "헬리콥터에 연료를 가득 채워야 한다!"
     }
   },
   " WAIT FOR 60 SECONDS UNTIL IT'S DONE ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待 60 秒,而不需要",
-      "TW": "等待 60 秒,而不需要",
+      "CN": "等待60秒，直到加油完成",
+      "TW": "等待60秒，直到加油完成",
       "US": "WAIT FOR 60 SECONDS UNTIL IT'S DONE",
-      "JP": "60秒間待つと、",
-      "KR": "60초까지 기다리면 안되네요."
+      "JP": "給油が終わるまで60秒待て",
+      "KR": "급유가 끝날 때까지 60초 기다려!"
     }
   }
 }
