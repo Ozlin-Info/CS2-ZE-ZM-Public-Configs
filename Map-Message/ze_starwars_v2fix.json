@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一篇: 桥梁开放",
-      "TW": "下一篇: 橋樑開放",
+      "CN": "撤退！桥已打开！",
+      "TW": "撤退！橋已開啟！",
       "US": "Fall back! The bridge open",
-      "JP": "橋が開かれる! 橋が開かれる!",
-      "KR": "다시 돌아와서 다리가 열려있다!"
+      "JP": "後退しろ！橋が開いた！",
+      "KR": "후퇴하라! 다리가 열렸다!"
     }
   },
   "A player picked up Force Push": {
@@ -83,8 +83,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员获取了强烈流感",
-      "TW": "一名球員獲取了強烈流感",
+      "CN": "一名玩家拾取了原力抓握（Force Grip）。",
+      "TW": "一名玩家拾取了原力抓握（Force Grip）。",
       "US": "A player picked up Force Grip",
       "JP": "プレイヤーがフォースグリップを獲得",
       "KR": "플레이어가 포스 그립을 잡았다."
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "回归!门打开了!",
-      "TW": "迴歸!門開啟了!",
+      "CN": "撤退！门已打开！",
+      "TW": "撤退！門已開啟！",
       "US": "Fall back! The doors are open",
-      "JP": "オープン!ドアがオープン!",
-      "KR": "다시 가져오세요~ 문이 열려 있습니다~"
+      "JP": "後退しろ！扉が開いた！",
+      "KR": "후퇴하라! 문이 열렸다!"
     }
   },
   "The barricade will explode in 10 seconds": {
@@ -135,10 +135,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴里卡德将在10秒内爆炸",
-      "TW": "巴里卡德將在10秒內爆炸",
+      "CN": "路障将在10秒后爆炸。",
+      "TW": "路障將在10秒後爆炸。",
       "US": "The barricade will explode in 10 seconds",
-      "JP": "バリカドが10秒で爆発",
+      "JP": "バリケードは10秒後に爆発します。",
       "KR": "바리케이드는 10초 안에 폭발할 것이다."
     }
   },
@@ -148,8 +148,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "巴里卡德爆炸",
-      "TW": "巴里卡德爆炸",
+      "CN": "路障已爆炸。",
+      "TW": "路障已爆炸。",
       "US": "barricade exploded",
       "JP": "バリケード爆発",
       "KR": "바리케이드 폭발"

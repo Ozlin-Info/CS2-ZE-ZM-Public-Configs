@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "天下之夜,天下之夜,",
-      "TW": "天下之夜,天下之夜,",
+      "CN": "AraneaHighwind：夜幕降临。",
+      "TW": "AraneaHighwind：夜幕降臨。",
       "US": "AraneaHighwind  Night falls,",
-      "JP": "夜の安息日が降り、",
-      "KR": "밤이 흐르고, 밤이 흐르고,"
+      "JP": "アラネア・ハイウィンド：夜が訪れる。",
+      "KR": "아라네아 하이윈드: 밤이 내려앉는다."
     }
   },
   "AraneaHighwind  Wait quietly for the maze gate to open. ": {
@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "AraneaHighwind 静静地等待露台门打开。",
-      "TW": "AraneaHighwind 靜靜地等待露臺門開啟。",
+      "CN": "AraneaHighwind：静静等待迷宫大门打开。",
+      "TW": "AraneaHighwind：靜靜等待迷宮大門開啟。",
       "US": "AraneaHighwind  Wait quietly for the maze gate to open.",
-      "JP": "アランヤハイウィンド 静かに、マジの門が開くのを待つ。",
+      "JP": "アラネア・ハイウィンド：迷路の門が開くまで静かに待て。",
       "KR": "아라네아 하이윈드: 미로의 문이 열릴 때까지 조용히 기다려."
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "魔术师(魔术师)的教导,",
-      "TW": "魔術師(魔術師)的教導,",
+      "CN": "一名玩家学会了 [治愈] 魔法。",
+      "TW": "一名玩家學會了 [治癒] 魔法。",
       "US": "A player has learned [ Cure ] magic,",
-      "JP": "魔法を学び、",
-      "KR": "마법을 배우는 사람은 마법을 배우는 사람이다."
+      "JP": "プレイヤーが [ケアル] の魔法を習得しました。",
+      "KR": "플레이어가 [큐어] 마법을 배웠습니다."
     }
   },
   " A player has learned [ Fire ] magic, ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "魔术师(魔术师)是魔术师(魔术师)。",
-      "TW": "魔術師(魔術師)是魔術師(魔術師)。",
+      "CN": "一名玩家学会了 [火焰] 魔法。",
+      "TW": "一名玩家學會了 [火焰] 魔法。",
       "US": "A player has learned [ Fire ] magic,",
-      "JP": "魔法を学び、魔法を学び、",
-      "KR": "마법을 배운 사람은 마법을 배운 사람이다."
+      "JP": "プレイヤーが [ファイア] の魔法を習得しました。",
+      "KR": "플레이어가 [파이어] 마법을 배웠습니다."
     }
   },
   " A player has learned [ HolySword ] magic, ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "魔术师(魔术师)的教训,",
-      "TW": "魔術師(魔術師)的教訓,",
+      "CN": "一名玩家学会了 [圣剑] 魔法。",
+      "TW": "一名玩家學會了 [聖劍] 魔法。",
       "US": "A player has learned [ HolySword ] magic,",
-      "JP": "魔法を学び、",
-      "KR": "마법을 배우는 사람은 마법을 배우는 사람이다."
+      "JP": "プレイヤーが [HolySword] の魔法を習得しました。",
+      "KR": "플레이어가 [홀리 소드] 마법을 배웠습니다."
     }
   },
   " A player has learned [ Dia ] magic, ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "魔术师(魔术师)是魔术师(魔术师)。",
-      "TW": "魔術師(魔術師)是魔術師(魔術師)。",
+      "CN": "一名玩家学会了 [Dia] 魔法。",
+      "TW": "一名玩家學會了 [Dia] 魔法。",
       "US": "A player has learned [ Dia ] magic,",
-      "JP": "魔法を学び、",
-      "KR": "마법을 배우는 사람은 마법을 배우는 사람이다."
+      "JP": "プレイヤーが [ディア] の魔法を習得しました。",
+      "KR": "플레이어가 [디아] 마법을 배웠습니다."
     }
   },
   " Switch has been triggered, ": {
@@ -99,8 +99,8 @@
       "CN": "Switch 已启动",
       "TW": "Switch 已啟動",
       "US": "Switch has been triggered,",
-      "JP": "スイッチがリリースされ、",
-      "KR": "스위치가 시작되었고,"
+      "JP": "スイッチが作動しました。",
+      "KR": "스위치가 작동했습니다."
     }
   },
   " Defend until the gates open. ": {
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直到门打开。",
-      "TW": "直到門開啟。",
+      "CN": "防守直到大门打开。",
+      "TW": "防守直到大門開啟。",
       "US": "Defend until the gates open.",
       "JP": "ドアが開くまで守ってください。",
       "KR": "문이 열릴 때까지 방어하십시오."
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "魔术师(魔术师)的魔术师。",
-      "TW": "魔術師(魔術師)的魔術師。",
+      "CN": "一名玩家学会了 [水] 魔法。",
+      "TW": "一名玩家學會了 [水] 魔法。",
       "US": "A player has learned [ Water ] magic,",
-      "JP": "魔法を学び、",
-      "KR": "마법을 배운 사람은 마법을 배운 사람이다."
+      "JP": "プレイヤーが [ウォーター] の魔法を習得しました。",
+      "KR": "플레이어가 [워터] 마법을 배웠습니다."
     }
   },
   " The door will open in 10 seconds. ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "魔术师(魔术师)先知(魔术师)",
-      "TW": "魔術師(魔術師)先知(魔術師)",
+      "CN": "一名玩家学会了 [Avant] 魔法。",
+      "TW": "一名玩家學會了 [Avant] 魔法。",
       "US": "A player has learned [ Avant ] magic,",
-      "JP": "魔法を学び、魔法を学び、",
-      "KR": "마법을 배우기 전에 한 선수가 마법을 배웠다."
+      "JP": "プレイヤーが [Avant] の魔法を習得しました。",
+      "KR": "플레이어가 [Avant] 마법을 배웠습니다."
     }
   },
   " The door will open in 15 seconds. ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "魔术师(魔术师)的教训,",
-      "TW": "魔術師(魔術師)的教訓,",
+      "CN": "一名玩家学会了 [Elusive] 魔法。",
+      "TW": "一名玩家學會了 [Elusive] 魔法。",
       "US": "A player has learned [ Elusive ] magic,",
-      "JP": "魔法を学び、",
-      "KR": "마법을 배운 사람은 마법을 배운 사람이다."
+      "JP": "プレイヤーが [Elusive] の魔法を習得しました。",
+      "KR": "플레이어가 [Elusive] 마법을 배웠습니다."
     }
   }
 }

@@ -8,8 +8,8 @@
       "CN": "第1关：潜入",
       "TW": "第1關：潛入",
       "US": "STAGE 1  Infiltration",
-      "JP": "ステージ1 インフィルタリング",
-      "KR": "단계 1 인플레이션"
+      "JP": "ステージ1 潜入",
+      "KR": "스테이지 1 잠입"
     }
   },
   "[Comms]: Seems like the power is out, try looking for a switch.": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Comms]: 看起来电力已经消失,试着寻找一个交换器。",
-      "TW": "[Comms]: 看起來電力已經消失,試著尋找一個交換器。",
+      "CN": "[通讯] 看来停电了，找找电源开关。",
+      "TW": "[通訊] 看來停電了，找找電源開關。",
       "US": "[Comms]: Seems like the power is out, try looking for a switch.",
-      "JP": "[Comms]: 電力が消えたように見えるので、スイッチを探してみてください。",
-      "KR": "[Comms] : 전원이 나오는 것처럼 보이면 스위치를 찾으십시오."
+      "JP": "[Comms] 停電しているようだ。スイッチを探してくれ。",
+      "KR": "[Comms] 전원이 나간 것 같다. 스위치를 찾아봐."
     }
   },
   "[Comms]: Ok, the power should be on, the gate button should be active.": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Comms]: 好吧,电源应该在运行,门按钮应该是活跃的。",
-      "TW": "[Comms]: 好吧,電源應該在執行,門按鈕應該是活躍的。",
+      "CN": "[通讯] 电源应该已接通，大门按钮应该可以使用了。",
+      "TW": "[通訊] 電源應該已接通，大門按鈕應該可以使用了。",
       "US": "[Comms]: Ok, the power should be on, the gate button should be active.",
-      "JP": "[Comms]: いいえ、電源は起動し、ゲートボタンはアクティブでなければなりません。",
-      "KR": "[Comms] : 괜찮아, 전원이 켜져 있어야합니다, 문 버튼이 활성화되어야합니다."
+      "JP": "[Comms] よし、電源が入ったはずだ。ゲートのボタンが使えるはずだ。",
+      "KR": "[Comms] 좋아, 전원이 켜졌을 테니 게이트 버튼을 사용할 수 있을 거야."
     }
   },
   "[Comms]: Gate will open in 15 seconds.": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "答:门是开放的。",
-      "TW": "答:門是開放的。",
+      "CN": "[通讯] 大门正在开启。",
+      "TW": "[通訊] 大門正在開啟。",
       "US": "[Comms]: Gate is opening.",
-      "JP": "ドアが開いています。",
-      "KR": "[중고] 문이 열려 있음"
+      "JP": "[Comms] ゲートが開いているところだ。",
+      "KR": "[Comms] 게이트가 열리고 있다."
     }
   },
   "[Item]: Human picked up Bear Trap. (30s CD)": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: 人类拿起熊陷阱(30s CD)",
-      "TW": "此分類上一篇: 人類拿起熊陷阱(30s CD)",
+      "CN": "[道具] 人类玩家捡到了捕熊夹。（冷却30秒）",
+      "TW": "[道具] 人類玩家撿到了捕熊夾。（冷卻30秒）",
       "US": "[Item]: Human picked up Bear Trap. (30s CD)",
       "JP": "【アイテム】人間がトラバサミを拾いました。（クールダウン：30秒）",
-      "KR": "[이토마] 인간이 곰 트랩을 잡았습니다 (30s CD)"
+      "KR": "[아이템] 인간 플레이어가 곰 덫을 획득했습니다. (쿨타임 30초)"
     }
   },
   "[Comms]: C4 has been armed.": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "C4 已被武装。",
-      "TW": "C4 已被武裝。",
+      "CN": "[通讯] C4 已启动。",
+      "TW": "[通訊] C4 已啟動。",
       "US": "[Comms]: C4 has been armed.",
-      "JP": "C4は武装している。",
-      "KR": "C4는 무장되어 있다."
+      "JP": "[Comms] C4が起動した。",
+      "KR": "[Comms] C4가 작동을 시작했다."
     }
   },
   "[Comms]: C4 will explode in 25 seconds.": {
@@ -164,8 +164,8 @@
       "CN": "C4即将爆炸。",
       "TW": "C4即將爆炸。",
       "US": "[Comms]: C4 is about to explode.",
-      "JP": "C4が爆発する。",
-      "KR": "C4는 폭발할 예정이다."
+      "JP": "[Comms] C4がまもなく爆発する。",
+      "KR": "[Comms] C4가 곧 폭발한다."
     }
   },
   "[Comms]: Gate will open in 35 seconds.": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Breach Charge 已被武装",
-      "TW": "此分類上一篇: Breach Charge 已被武裝",
+      "CN": "[通讯] 破门炸药已启动。",
+      "TW": "[通訊] 破門炸藥已啟動。",
       "US": "[Comms]: Breach Charge has been armed.",
-      "JP": "タグ : 武装 武装 武装",
-      "KR": "[Comms] : 위반 짐은 무장되었습니다."
+      "JP": "[Comms] 突破用爆薬が起動した。",
+      "KR": "[Comms] 돌파용 폭약이 작동을 시작했다."
     }
   },
   "[Comms]: Breach Charge will explode in 40 seconds.": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Breach Charge 将在 40 秒内爆炸",
-      "TW": "此分類上一篇: Breach Charge 將在 40 秒內爆炸",
+      "CN": "[通讯] 破门炸药将在40秒后爆炸。",
+      "TW": "[通訊] 破門炸藥將在40秒後爆炸。",
       "US": "[Comms]: Breach Charge will explode in 40 seconds.",
-      "JP": "ブレイク・チャージは40秒で爆発する。",
-      "KR": "[Comms] 브레이크 충전은 40 초 안에 폭발할 것입니다."
+      "JP": "[Comms] 突破用爆薬は40秒後に爆発する。",
+      "KR": "[Comms] 돌파용 폭약은 40초 후 폭발한다."
     }
   },
   "[Comms]: Breach Charge will explode in 30 seconds.": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Breach Charge 将在 30 秒内爆炸",
-      "TW": "此分類上一篇: Breach Charge 將在 30 秒內爆炸",
+      "CN": "[通讯] 破门炸药将在30秒后爆炸。",
+      "TW": "[通訊] 破門炸藥將在30秒後爆炸。",
       "US": "[Comms]: Breach Charge will explode in 30 seconds.",
-      "JP": "ブレイク・チャージは30秒で爆発する。",
-      "KR": "[Comms] 브레이크 충전은 30 초 안에 폭발 할 것입니다."
+      "JP": "[Comms] 突破用爆薬は30秒後に爆発する。",
+      "KR": "[Comms] 돌파용 폭약은 30초 후 폭발한다."
     }
   },
   "[Comms]: Breach Charge will explode in 20 seconds.": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Breach Charge 将在 20 秒内爆炸",
-      "TW": "此分類上一篇: Breach Charge 將在 20 秒內爆炸",
+      "CN": "[通讯] 破门炸药将在20秒后爆炸。",
+      "TW": "[通訊] 破門炸藥將在20秒後爆炸。",
       "US": "[Comms]: Breach Charge will explode in 20 seconds.",
-      "JP": "ブレイク・チャージは20秒で爆発する。",
-      "KR": "[Comms] 브레이크 충전은 20 초 안에 폭발 할 것입니다."
+      "JP": "[Comms] 突破用爆薬は20秒後に爆発する。",
+      "KR": "[Comms] 돌파용 폭약은 20초 후 폭발한다."
     }
   },
   "[Comms]: Breach Charge will explode in 10 seconds.": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Breach Charge 将在 10 秒内爆炸",
-      "TW": "此分類上一篇: Breach Charge 將在 10 秒內爆炸",
+      "CN": "[通讯] 破门炸药将在10秒后爆炸。",
+      "TW": "[通訊] 破門炸藥將在10秒後爆炸。",
       "US": "[Comms]: Breach Charge will explode in 10 seconds.",
-      "JP": "ブレイク充電は10秒で爆発する。",
-      "KR": "[Comms] 브레이크 충전은 10 초 안에 폭발합니다."
+      "JP": "[Comms] 突破用爆薬は10秒後に爆発する。",
+      "KR": "[Comms] 돌파용 폭약은 10초 후 폭발한다."
     }
   },
   "[Comms]: Breach Charge will explode in 5 seconds.": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Breach Charge 将在 5 秒内爆炸",
-      "TW": "此分類上一篇: Breach Charge 將在 5 秒內爆炸",
+      "CN": "[通讯] 破门炸药将在5秒后爆炸。",
+      "TW": "[通訊] 破門炸藥將在5秒後爆炸。",
       "US": "[Comms]: Breach Charge will explode in 5 seconds.",
-      "JP": "ブレイク充電は5秒で爆発する。",
-      "KR": "[Comms] 브레이크 충전은 5 초 안에 폭발합니다."
+      "JP": "[Comms] 突破用爆薬は5秒後に爆発する。",
+      "KR": "[Comms] 돌파용 폭약은 5초 후 폭발한다."
     }
   },
   "[Comms]: Breach Charge is about to explode.": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Breach Charge 即将爆炸",
-      "TW": "此分類上一篇: Breach Charge 即將爆炸",
+      "CN": "[通讯] 破门炸药即将爆炸。",
+      "TW": "[通訊] 破門炸藥即將爆炸。",
       "US": "[Comms]: Breach Charge is about to explode.",
-      "JP": "ブレイク・ロードが爆発する。",
-      "KR": "[Comms] 브레이크 충전은 폭발할 준비가 되어 있습니다."
+      "JP": "[Comms] 突破用爆薬がまもなく爆発する。",
+      "KR": "[Comms] 돌파용 폭약이 곧 폭발한다."
     }
   },
   "[Comms]: Find the keycard to get access to the elevator.": {
@@ -291,8 +291,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Comms]: 查找电梯的密钥卡。",
-      "TW": "[Comms]: 查詢電梯的金鑰卡。",
+      "CN": "[通讯] 找到可以使用电梯的门禁卡。",
+      "TW": "[通訊] 找到可以使用電梯的門禁卡。",
       "US": "[Comms]: Find the keycard to get access to the elevator.",
       "JP": "[Comms]: エレベーターにアクセスするためにキーカードを見つける。",
       "KR": "[Comms] : 엘리베이터에 접근하기 위해 키 카드를 찾으십시오."
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Comms]:我已经放置了密钥卡,收回它。",
-      "TW": "[Comms]:我已經放置了金鑰卡,收回它。",
+      "CN": "[通讯] 我已找到门禁卡的位置，去拿回来。",
+      "TW": "[通訊] 我已找到門禁卡的位置，去拿回來。",
       "US": "[Comms]: I've located the keycard, retrieve it.",
-      "JP": "タイトル(英名):I have placed the keycard, retrieve it.",
-      "KR": "[Comms] : 나는 키 카드를 배치하고, 그것을 복구합니다."
+      "JP": "[Comms] キーカードの場所が分かった。回収してくれ。",
+      "KR": "[Comms] 키 카드 위치를 확인했다. 회수해."
     }
   },
   "[Comms]: You've got the keycard, now call the elevator asap.": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Comms]:你已经拿到了密钥卡,现在叫电梯烟雾。",
-      "TW": "[Comms]:你已經拿到了金鑰卡,現在叫電梯煙霧。",
+      "CN": "[通讯] 门禁卡已拿到，现在尽快呼叫电梯。",
+      "TW": "[通訊] 門禁卡已拿到，現在儘快呼叫電梯。",
       "US": "[Comms]: You've got the keycard, now call the elevator asap.",
-      "JP": "[コムズ]: キーカードを手に入れたので、今、エレベーターの煙を呼びます。",
-      "KR": "[Comms] : 키 카드를 받았습니다, 이제 엘리베이터 흡연을 호출합니다."
+      "JP": "[Comms] キーカードを手に入れたな。すぐにエレベーターを呼べ。",
+      "KR": "[Comms] 키 카드를 확보했군. 최대한 빨리 엘리베이터를 호출해."
     }
   },
   "[Comms]: Elevator should arrive soon.": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在20秒内离开。",
-      "TW": "電梯在20秒內離開。",
+      "CN": "[通讯] 电梯将在20秒后离开。",
+      "TW": "[通訊] 電梯將在20秒後離開。",
       "US": "[Comms]: Elevator is leaving in 20 seconds.",
-      "JP": "エレベーターは20秒で離れる。",
-      "KR": "엘리베이터는 20초 만에 떠나고 있다."
+      "JP": "[Comms] エレベーターは20秒後に出発する。",
+      "KR": "[Comms] 엘리베이터는 20초 후 출발한다."
     }
   },
   "[Comms]: Elevator is leaving in 10 seconds.": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在10秒内离开。",
-      "TW": "電梯在10秒內離開。",
+      "CN": "[通讯] 电梯将在10秒后离开。",
+      "TW": "[通訊] 電梯將在10秒後離開。",
       "US": "[Comms]: Elevator is leaving in 10 seconds.",
-      "JP": "エレベーターは10秒で離れる。",
-      "KR": "엘리베이터는 10초 안에 떠나고 있다."
+      "JP": "[Comms] エレベーターは10秒後に出発する。",
+      "KR": "[Comms] 엘리베이터는 10초 후 출발한다."
     }
   },
   "[Comms]: Elevator is leaving in 5 seconds.": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在5秒内离开。",
-      "TW": "電梯在5秒內離開。",
+      "CN": "[通讯] 电梯将在5秒后离开。",
+      "TW": "[通訊] 電梯將在5秒後離開。",
       "US": "[Comms]: Elevator is leaving in 5 seconds.",
-      "JP": "エレベーターは5秒で離れる。",
-      "KR": "엘리베이터는 5초 안에 떠나고 있다."
+      "JP": "[Comms] エレベーターは5秒後に出発する。",
+      "KR": "[Comms] 엘리베이터는 5초 후 출발한다."
     }
   },
   "[Comms]: Find a control panel to move the platform.": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Comms]:平台正走在自己的道路上。",
-      "TW": "[Comms]:平臺正走在自己的道路上。",
+      "CN": "[通讯] 平台正在移动。",
+      "TW": "[通訊] 平臺正在移動。",
       "US": "[Comms]: Platform is on its way.",
       "JP": "プラットフォームが進んでいます。",
-      "KR": "[Comms] 플랫폼은 그 길을 가고 있습니다."
+      "KR": "[Comms] 플랫폼이 이동 중이다."
     }
   },
   "[Comms]: Platform has arrived.": {
@@ -486,11 +486,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: 医疗包(150s cd)",
-      "TW": "此分類上一篇: 醫療包(150s cd)",
+      "CN": "[道具] 人类玩家捡到了医疗包。（冷却150秒）",
+      "TW": "[道具] 人類玩家撿到了醫療包。（冷卻150秒）",
       "US": "[Item]: Human picked up Medic Bag. (150s cd)",
       "JP": "【アイテム】人間が救急バッグを拾いました。（クールダウン：150秒）",
-      "KR": "[이제] 인간이 의학 가방을 빼앗아갔다 (150년대 CD)"
+      "KR": "[아이템] 인간 플레이어가 의료 가방을 획득했습니다. (쿨타임 150초)"
     }
   },
   "[Comms]: Gate will open in 30 seconds.": {
@@ -525,11 +525,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[通讯] 电梯将在45秒后离开",
-      "TW": "[通訊] 電梯將在45秒後離開",
+      "CN": "[通讯] 电梯将在45秒后离开。",
+      "TW": "[通訊] 電梯將在45秒後離開。",
       "US": "[Comms]: Elevator is leaving in 45 seconds.",
-      "JP": "エレベーターは45秒で離れる。",
-      "KR": "엘리베이터는 45초 만에 떠나고 있다."
+      "JP": "[Comms] エレベーターは45秒後に出発する。",
+      "KR": "[Comms] 엘리베이터는 45초 후 출발한다."
     }
   },
   "[Comms]: Elevator is leaving in 35 seconds.": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[通讯] 电梯将在35秒后离开",
-      "TW": "[通訊] 電梯將在35秒後離開",
+      "CN": "[通讯] 电梯将在35秒后离开。",
+      "TW": "[通訊] 電梯將在35秒後離開。",
       "US": "[Comms]: Elevator is leaving in 35 seconds.",
-      "JP": "エレベーターは35秒で離れる。",
-      "KR": "엘리베이터는 35초 만에 떠난다."
+      "JP": "[Comms] エレベーターは35秒後に出発する。",
+      "KR": "[Comms] 엘리베이터는 35초 후 출발한다."
     }
   },
   "[Comms]: Elevator is leaving in 25 seconds.": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在25秒内离开。",
-      "TW": "電梯在25秒內離開。",
+      "CN": "[通讯] 电梯将在25秒后离开。",
+      "TW": "[通訊] 電梯將在25秒後離開。",
       "US": "[Comms]: Elevator is leaving in 25 seconds.",
-      "JP": "エレベーターは25秒で離れる。",
-      "KR": "엘리베이터는 25초 안에 떠나고 있다."
+      "JP": "[Comms] エレベーターは25秒後に出発する。",
+      "KR": "[Comms] 엘리베이터는 25초 후 출발한다."
     }
   },
   "[Comms]: Elevator is leaving in 15 seconds.": {
@@ -564,11 +564,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在15秒内离开。",
-      "TW": "電梯在15秒內離開。",
+      "CN": "[通讯] 电梯将在15秒后离开。",
+      "TW": "[通訊] 電梯將在15秒後離開。",
       "US": "[Comms]: Elevator is leaving in 15 seconds.",
-      "JP": "エレベーターは15秒で離れる。",
-      "KR": "엘리베이터는 15초 만에 떠나고 있다."
+      "JP": "[Comms] エレベーターは15秒後に出発する。",
+      "KR": "[Comms] 엘리베이터는 15초 후 출발한다."
     }
   },
   "[Comms]: Infiltration squad has successfully escaped.": {
@@ -577,11 +577,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[Comms]:通道队成功逃脱。",
-      "TW": "[Comms]:通道隊成功逃脫。",
+      "CN": "[通讯] 潜入小队已成功逃脱。",
+      "TW": "[通訊] 潛入小隊已成功逃脫。",
       "US": "[Comms]: Infiltration squad has successfully escaped.",
-      "JP": "[コムズ]:インフィルタリングチームは成功して逃げた。",
-      "KR": "[Comms] : 침입 팀은 성공적으로 탈출했습니다."
+      "JP": "[Comms] 潜入部隊は無事脱出した。",
+      "KR": "[Comms] 잠입 분대는 성공적으로 탈출했다."
     }
   },
   "STAGE 1 - Infiltration": {
@@ -593,8 +593,8 @@
       "CN": "第1关：潜入",
       "TW": "第1關：潛入",
       "US": "STAGE 1 - Infiltration",
-      "JP": "ステージ1 - インフィルタリング",
-      "KR": "단계 1 - 인플레이션"
+      "JP": "ステージ1 - 潜入",
+      "KR": "스테이지 1 - 잠입"
     }
   }
 }

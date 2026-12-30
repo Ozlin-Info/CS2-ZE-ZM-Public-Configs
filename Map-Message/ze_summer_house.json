@@ -21,8 +21,8 @@
       "CN": "Thanks to Darivan、 Geraral、打酱油的企鹅",
       "TW": "Thanks to Darivan、 Geraral、打醬油的企鵝",
       "US": "Thanks to Darivan, Geraral, the Pinguins of Salt",
-      "JP": "Thanks to Darivan, Geraral, ソースのペンギン",
-      "KR": "덕분에 다리반, 제라랄, 소스 핑크"
+      "JP": "Darivan、Geraral、打酱油的企鹅 に感謝します。",
+      "KR": "Darivan, Geraral, 打酱油的企鹅 님께 감사드립니다."
     }
   },
   "Wait here for 35 seconds": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到夏季,享受自己!",
-      "TW": "歡迎來到夏季,享受自己!",
+      "CN": "欢迎来到夏日小屋，祝你玩得愉快！",
+      "TW": "歡迎來到夏日小屋，祝你玩得愉快！",
       "US": "welcome to the summer house，enjoy yourself！",
       "JP": "夏の家へようこそ、お楽しみください!",
-      "KR": "여름 집에 오신 것을 환영합니다, 자신을 즐기십시오!"
+      "KR": "여름 별장에 오신 것을 환영합니다. 즐겁게 플레이하세요!"
     }
   },
   "The road will open in 30 seconds": {
@@ -73,8 +73,8 @@
       "CN": "随机选择一条路",
       "TW": "隨機選擇一條路",
       "US": "soon randomly select a road",
-      "JP": "間もなく道を選ぶ。",
-      "KR": "곧 우연히 길을 선택합니다."
+      "JP": "まもなく道がランダムに選ばれます。",
+      "KR": "곧 무작위로 길이 선택됩니다."
     }
   },
   "AFK players has been teleported": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打破这些眼镜!",
-      "TW": "打破這些眼鏡!",
+      "CN": "打碎这些玻璃！",
+      "TW": "打碎這些玻璃！",
       "US": "break these glasses!",
       "JP": "これらのガラスを壊す!",
-      "KR": "이 안경을 찢어 버리세요!"
+      "KR": "이 유리들을 부숴라!"
     }
   },
   "Oh, I forgot to retrieve my storybook. Can you help me retrieve it？": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哦,我忘了拿回我的小说书,你能帮我拿回吗?",
-      "TW": "哦,我忘了拿回我的小說書,你能幫我拿回嗎?",
+      "CN": "哦，我忘了取回我的故事书。能帮我拿回来吗？",
+      "TW": "哦，我忘了取回我的故事書。能幫我拿回來嗎？",
       "US": "Oh, I forgot to retrieve my storybook. Can you help me retrieve it？",
-      "JP": "忘れてしまいましたが、手伝ってくれますか?手伝ってくれますか?",
-      "KR": "오, 나는 내 스토리브록을 복구하는 것을 잊어 버렸다.그것을 복구하는 데 도움을 줄 수 있습니까?"
+      "JP": "あっ、絵本を取ってくるのを忘れた。取ってきてくれない？",
+      "KR": "아, 내 이야기책을 가져오는 걸 깜빡했어. 가져다줄래?"
     }
   },
   "AFK players will teleport in 5 seconds": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "请点击此处35秒",
-      "TW": "請點選此處35秒",
+      "CN": "请在此等待35秒。",
+      "TW": "請在此等待35秒。",
       "US": "Please here for 35 seconds",
-      "JP": "35秒間、ここに来てください。",
-      "KR": "35초 동안 여기에 오세요."
+      "JP": "ここで35秒待ってください。",
+      "KR": "여기서 35초간 기다려 주세요."
     }
   },
   "The wall that blocks the spirit will be lifted in 8 seconds": {
@@ -229,7 +229,7 @@
       "CN": "阻止灵魂的墙将在8秒内升起",
       "TW": "阻止靈魂的牆將在8秒內升起",
       "US": "The wall that blocks the spirit will be lifted in 8 seconds",
-      "JP": "精神を封鎖する壁は8秒で取り上げられる。",
+      "JP": "霊を遮る壁は8秒後に持ち上がります。",
       "KR": "영혼을 막는 벽은 8초 안에 올려질 것이다."
     }
   },
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "请等待5秒,然后通过前方照明门返回家。",
-      "TW": "請等待5秒,然後透過前方照明門返回家。",
+      "CN": "请等待5秒，然后穿过前方发光的门回到屋里。",
+      "TW": "請等待5秒，然後穿過前方發光的門回到屋裡。",
       "US": "Please wait for 5 seconds and return to the house through the front illuminated door",
-      "JP": "5秒待って、前面照明のドアを通して家に戻ってください。",
-      "KR": "5 초를 기다리고 전면 조명 문을 통해 집으로 돌아갑니다."
+      "JP": "5秒待って、正面の光る扉を通って家に戻ってください。",
+      "KR": "5초 기다린 뒤 앞쪽의 빛나는 문을 지나 집으로 돌아가세요."
     }
   },
   "Soon, a random road will open": {
@@ -268,8 +268,8 @@
       "CN": "很快,一条随机的道路将开启。",
       "TW": "很快,一條隨機的道路將開啟。",
       "US": "Soon, a random road will open",
-      "JP": "まもなく、偶然の道が開かれる。",
-      "KR": "곧 우연한 도로가 열릴 것이다."
+      "JP": "まもなくランダムに道が開きます。",
+      "KR": "곧 무작위로 길 하나가 열립니다."
     }
   },
   "Please defend here for 40 seconds": {
