@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "在15秒内将所有球员转向西伯利亚。",
-      "TW": "在15秒內將所有球員轉向西伯利亞。",
+      "CN": "15秒后将所有玩家传送到西伯利亚。",
+      "TW": "15秒後將所有玩家傳送到西伯利亞。",
       "US": "Warping all players to Siberia in 15 seconds.",
-      "JP": "15秒でシベリアにすべての選手を打ち上げる。",
-      "KR": "15초 만에 시베리아에 있는 모든 선수들을 격리한다."
+      "JP": "15秒後に全プレイヤーをシベリアへ転送します。",
+      "KR": "15초 후 모든 플레이어를 시베리아로 이동시킵니다."
     }
   },
   "Objective. Find and destroy the source of the outbreak.": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "目标:寻找和摧毁爆发的来源。",
-      "TW": "目標:尋找和摧毀爆發的來源。",
+      "CN": "目标：找到并摧毁疫情爆发的源头。",
+      "TW": "目標：找到並摧毀疫情爆發的源頭。",
       "US": "Objective. Find and destroy the source of the outbreak.",
-      "JP": "目的:発見と爆発の源を破壊する。",
-      "KR": "목표 : 폭발의 원인을 찾고 파괴합니다."
+      "JP": "目標：感染拡大の源を見つけて破壊せよ。",
+      "KR": "목표: 감염 사태의 근원을 찾아 파괴하라."
     }
   },
   "Proximity mine obtained!": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "接近的矿产!",
-      "TW": "接近的礦產!",
+      "CN": "已获得感应地雷！",
+      "TW": "已獲得感應地雷！",
       "US": "Proximity mine obtained!",
-      "JP": "近くのミネが得られた!",
-      "KR": "근접성 미네가 얻은!"
+      "JP": "近接地雷を入手！",
+      "KR": "근접 지뢰 획득!"
     }
   },
   "The promixity mine can be used every 24 seconds.": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "可每24秒使用的可靠性矿。",
-      "TW": "可每24秒使用的可靠性礦。",
+      "CN": "感应地雷每24秒可使用一次。",
+      "TW": "感應地雷每24秒可使用一次。",
       "US": "The promixity mine can be used every 24 seconds.",
-      "JP": "約束力鉱は24秒ごとに使用できます。",
-      "KR": "Promixity 광산은 24 초마다 사용할 수 있습니다."
+      "JP": "近接地雷は24秒ごとに使用できます。",
+      "KR": "근접 지뢰는 24초마다 사용할 수 있습니다."
     }
   },
   "Overriding security breach 30 seconds": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "超级安全漏洞30秒",
-      "TW": "超級安全漏洞30秒",
+      "CN": "正在解除安全封锁，需30秒",
+      "TW": "正在解除安全封鎖，需30秒",
       "US": "Overriding security breach 30 seconds",
-      "JP": "セキュリティ・クライアント 30秒",
-      "KR": "보안 위반 30초"
+      "JP": "セキュリティの解除に30秒",
+      "KR": "보안 해제에 30초"
     }
   },
   "10 seconds left": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门已经开了,进去吧!",
-      "TW": "門已經開了,進去吧!",
+      "CN": "门已打开，进入水坝！",
+      "TW": "門已打開，進入水壩！",
       "US": "Door is now open. Get inside the dam!",
-      "JP": "ドアがオープン!入り口へ!",
-      "KR": "이제 문이 열려 있습니다.내부에 들어가라!"
+      "JP": "扉が開いた。ダムの中へ！",
+      "KR": "문이 열렸다. 댐 안으로 들어가!"
     }
   },
   "Dam door closing in 10 seconds": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内关门",
-      "TW": "10秒內關門",
+      "CN": "水坝的门将在10秒后关闭",
+      "TW": "水壩的門將在10秒後關閉",
       "US": "Dam door closing in 10 seconds",
-      "JP": "10秒でドアを閉じる",
-      "KR": "10초 만에 문을 닫습니다."
+      "JP": "ダムの扉は10秒後に閉まる",
+      "KR": "댐 문이 10초 후 닫힙니다"
     }
   },
   "Zombie spawns are advancing in 20 seconds": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸蜘蛛在20秒内进展",
-      "TW": "殭屍蜘蛛在20秒內進展",
+      "CN": "僵尸出生点将在20秒后前移",
+      "TW": "殭屍出生點將在20秒後前移",
       "US": "Zombie spawns are advancing in 20 seconds",
-      "JP": "ゾンビスパウンが20秒で進む",
-      "KR": "좀비 스파이는 20초 만에 진전한다."
+      "JP": "ゾンビのスポーン地点が20秒後に前進する",
+      "KR": "좀비 스폰 지점이 20초 후 전진합니다"
     }
   },
   "Reducing steam pressure 10 seconds": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "蒸汽压力下降10秒",
-      "TW": "蒸汽壓力下降10秒",
+      "CN": "正在降低蒸汽压力，需10秒",
+      "TW": "正在降低蒸汽壓力，需10秒",
       "US": "Reducing steam pressure 10 seconds",
-      "JP": "蒸気圧を減らす10秒",
-      "KR": "흡연 압력 감소 10초"
+      "JP": "蒸気圧の低下に10秒",
+      "KR": "증기 압력을 낮추는 데 10초"
     }
   },
   "Steam pressure at 66%": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "66% 的 Steam 压力",
-      "TW": "66% 的 Steam 壓力",
+      "CN": "蒸汽压力为66%",
+      "TW": "蒸汽壓力為66%",
       "US": "Steam pressure at 66%",
-      "JP": "スティーブ圧力 66%",
-      "KR": "스테임 압력 66%"
+      "JP": "蒸気圧66%",
+      "KR": "증기 압력 66%"
     }
   },
   "Steam pressure at 33%": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "33% 的 Steam 压力",
-      "TW": "33% 的 Steam 壓力",
+      "CN": "蒸汽压力为33%",
+      "TW": "蒸汽壓力為33%",
       "US": "Steam pressure at 33%",
-      "JP": "ステーム圧力 33%",
-      "KR": "스테임 압력 33%"
+      "JP": "蒸気圧33%",
+      "KR": "증기 압력 33%"
     }
   },
   "Steam pressure at 0%": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "压力率为0%",
-      "TW": "壓力率為0%",
+      "CN": "蒸汽压力为0%",
+      "TW": "蒸汽壓力為0%",
       "US": "Steam pressure at 0%",
-      "JP": "ステイム圧力 0%",
-      "KR": "스테임 압력 0 %"
+      "JP": "蒸気圧0%",
+      "KR": "증기 압력 0%"
     }
   },
   "Zombie spawns advancing in 15 seconds": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸在15秒内进展",
-      "TW": "殭屍在15秒內進展",
+      "CN": "僵尸出生点将在15秒后前移",
+      "TW": "殭屍出生點將在15秒後前移",
       "US": "Zombie spawns advancing in 15 seconds",
-      "JP": "ゾンビは15秒で前進する。",
-      "KR": "좀비 스파이 15초 만에 진전한다."
+      "JP": "ゾンビのスポーン地点が15秒後に前進する",
+      "KR": "좀비 스폰 지점이 15초 후 전진합니다"
     }
   },
   "Dam door opening in 20 seconds": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内打开门",
-      "TW": "20秒內開啟門",
+      "CN": "水坝的门将在20秒后打开",
+      "TW": "水壩的門將在20秒後打開",
       "US": "Dam door opening in 20 seconds",
-      "JP": "20秒でドアを開ける",
-      "KR": "20초 만에 문을 열어보세요."
+      "JP": "ダムの扉は20秒後に開く",
+      "KR": "댐 문이 20초 후 열립니다"
     }
   },
   "Dam door closing in 5 seconds": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内关门",
-      "TW": "5秒內關門",
+      "CN": "水坝的门将在5秒后关闭",
+      "TW": "水壩的門將在5秒後關閉",
       "US": "Dam door closing in 5 seconds",
-      "JP": "5秒でドアを閉じる",
-      "KR": "5초 만에 문을 닫습니다."
+      "JP": "ダムの扉は5秒後に閉まる",
+      "KR": "댐 문이 5초 후 닫힙니다"
     }
   }
 }

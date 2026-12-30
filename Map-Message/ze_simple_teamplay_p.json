@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "# 逃避门开放 #",
-      "TW": "# 逃避門開放 #",
+      "CN": "# 逃生门已打开 #",
+      "TW": "# 逃生門已打開 #",
       "US": "~# Escape doors open #~",
       "JP": "脱出用の扉が開いた",
       "KR": "# 탈출 문 열려 #"
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Prop Removers Activated",
-      "TW": "此分類上一篇: Prop Removers Activated",
+      "CN": "# 道具清除装置已启动 #",
+      "TW": "# 道具清除裝置已啟動 #",
       "US": "~# Prop Removers Activated #~",
-      "JP": "♪# Prop Removers アクティベート",
-      "KR": "~# Prop Removers 활성화 #~"
+      "JP": "# プロップ除去装置が作動しました #",
+      "KR": "# 프롭 제거 장치 작동 # "
     }
   },
   "~# Hold this position #~": {
@@ -31,8 +31,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: 保持这个位置",
-      "TW": "此分類上一篇: 保持這個位置",
+      "CN": "# 守住这个位置 #",
+      "TW": "# 守住這個位置 #",
       "US": "~# Hold this position #~",
       "JP": "「このポジションを守りなさい」",
       "KR": "*이 위치를 유지하십시오 *"
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "“去吧!”",
-      "TW": "“去吧!”",
+      "CN": "快走！",
+      "TW": "快走！",
       "US": "~# GO! #~",
-      "JP": "「行って!」",
-      "KR": "# 가서 가서 가서 가서"
+      "JP": "行け！",
+      "KR": "가!"
     }
   },
   "~# Nuke Has Been Launched #~": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Nuke Has Been Launched",
-      "TW": "此分類上一篇: Nuke Has Been Launched",
+      "CN": "# 核弹已发射 #",
+      "TW": "# 核彈已發射 #",
       "US": "~# Nuke Has Been Launched #~",
       "JP": "核ミサイルが発射されました。",
       "KR": "핵미사일이 발사됐습니다."
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "#15秒以影响 #",
-      "TW": "#15秒以影響 #",
+      "CN": "# 距命中还有15秒 #",
+      "TW": "# 距命中還有15秒 #",
       "US": "~# 15 Seconds To Impact #~",
-      "JP": "～#15秒 影響する～",
-      "KR": "~# 15 초 영향을 미치는 #~"
+      "JP": "# 着弾まで15秒 #",
+      "KR": "# 충돌까지 15초 #"
     }
   },
   "~# 5 Seconds To Impact #~": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "#5秒以影响",
-      "TW": "#5秒以影響",
+      "CN": "# 距命中还有5秒 #",
+      "TW": "# 距命中還有5秒 #",
       "US": "~# 5 Seconds To Impact #~",
-      "JP": "#5 影響するための秒",
-      "KR": "~# 5 초 영향을 미치는 #~"
+      "JP": "# 着弾まで5秒 #",
+      "KR": "# 충돌까지 5초 #"
     }
   }
 }

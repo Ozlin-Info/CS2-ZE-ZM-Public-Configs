@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: 1 级",
-      "TW": "此分類上一篇: 1 級",
+      "CN": "[SKIBIDI] 当前：第1关",
+      "TW": "[SKIBIDI] 目前：第1關",
       "US": "[SKIBIDI] CURRENT: LEVEL 1",
       "JP": "[SKIBIDI] 現在：ステージ1",
       "KR": "[스키비디] 현재 : 레벨 1"
@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: SKIBIDI Drivers",
-      "TW": "此分類上一篇: SKIBIDI Drivers",
+      "CN": "[SKIBIDI] 危险：SKIBIDI 司机",
+      "TW": "[SKIBIDI] 危險：SKIBIDI 司機",
       "US": "[SKIBIDI] DANGER: SKIBIDI DRIVERS",
       "JP": "【スキービディ】危険:スキービディドライバー",
       "KR": "[스키비디] 위험 : 스키비디 드라이버"
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[SKIBIDI] 穿越街道时要小心,这些司机非常无关心。",
-      "TW": "[SKIBIDI] 穿越街道時要小心,這些司機非常無關心。",
+      "CN": "[SKIBIDI] 过马路要小心。这些司机开车很不小心。",
+      "TW": "[SKIBIDI] 過馬路要小心。這些司機開車很不小心。",
       "US": "[SKIBIDI] Be careful when crossing the street. These drivers are very careless.",
-      "JP": "[SKIBIDI] 通りを渡るときに気をつけましょう. これらのドライバーは非常に無関心です。",
-      "KR": "[SKIBIDI] 거리를 건너면 조심하십시오.이 운전자는 매우 무관심합니다."
+      "JP": "[SKIBIDI] 道を渡る時は気をつけろ。ここの運転手はとても不注意だ。",
+      "KR": "[SKIBIDI] 길을 건널 때 조심하세요. 이 운전자들은 매우 부주의합니다."
     }
   },
   "[SKIBIDI] Go To Location: PARK": {
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "[SKIBIDI] 去位置: 公园",
-      "TW": "[SKIBIDI] 去位置: 公園",
+      "CN": "[SKIBIDI] 前往：公园",
+      "TW": "[SKIBIDI] 前往：公園",
       "US": "[SKIBIDI] Go To Location: PARK",
       "JP": "[SKIBIDI] 場所へ行く: 公園",
       "KR": "[스키비디] 위치로 가기 : 공원"
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: 无入口",
-      "TW": "此分類上一篇: 無入口",
+      "CN": "[SKIBIDI] 禁止入内",
+      "TW": "[SKIBIDI] 禁止進入",
       "US": "[SKIBIDI] GİRİLMEZ: No Entry",
-      "JP": "タイトル(英名):No Entry",
-      "KR": "[스카이비디] GİRILMEZ : No Entry"
+      "JP": "[SKIBIDI] 立入禁止",
+      "KR": "[스키비디] 출입 금지"
     }
   }
 }

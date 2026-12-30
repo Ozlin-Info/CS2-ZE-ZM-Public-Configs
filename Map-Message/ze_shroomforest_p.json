@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "标签:Sienestaja",
-      "TW": "標籤:Sienestaja",
+      "CN": "创意：Sienestaja",
+      "TW": "創意：Sienestaja",
       "US": "IDEA: Sienestaja",
       "JP": "アイデア:Sienestaja",
-      "KR": "원제 : Sienestaja"
+      "KR": "아이디어: Sienestaja"
     }
   },
   " Map by TaskuVaras ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "由 Moltard 编辑",
-      "TW": "由 Moltard 編輯",
+      "CN": "由 Moltard 修复",
+      "TW": "由 Moltard 修復",
       "US": "Fixed by Moltard",
       "JP": "モルタードによる修正",
-      "KR": "Moltard에 의해 고정"
+      "KR": "Moltard가 수정"
     }
   },
   "[Special Thanks to: Muro#[A] FT]": {
@@ -47,8 +47,8 @@
       "CN": "[特别感谢:Muro#[A] FT]",
       "TW": "[特別感謝:Muro#[A] FT]",
       "US": "[Special Thanks to: Muro#[A] FT]",
-      "JP": "[特別のおかげ: Muro#[A] FT]",
-      "KR": "[특별 감사합니다 : Muro#[A] FT]"
+      "JP": "[特別協力：Muro#[A] FT]",
+      "KR": "[특별히 감사드립니다: Muro#[A] FT]"
     }
   },
   " WARMUP ROUND ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "标签: 草 草",
-      "TW": "標籤: 草 草",
+      "CN": "关卡：平坦草地",
+      "TW": "關卡：平坦草地",
       "US": "LEVEL: FLAT GRASS",
-      "JP": "レベル:フラットグラス",
-      "KR": "레벨 : 플래트 풀"
+      "JP": "ステージ：平らな草原",
+      "KR": "스테이지: 평평한 초원"
     }
   },
   " WAIT TILL THAT WALL BREAKS ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等到瓦尔爆炸",
-      "TW": "等到瓦爾爆炸",
+      "CN": "等那堵墙破开",
+      "TW": "等那堵牆破開",
       "US": "WAIT TILL THAT WALL BREAKS",
-      "JP": "ウォール・ブレイクを待つ",
-      "KR": "벽이 끊어지는 것을 기다리십시오."
+      "JP": "あの壁が壊れるまで待て",
+      "KR": "저 벽이 부서질 때까지 기다려!"
     }
   },
   " WALL IS BROKEN RUUUUUUN!! ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "威尔被打破了!!!",
-      "TW": "威爾被打破了!!!",
+      "CN": "墙破了，快跑！！",
+      "TW": "牆破了，快跑！！",
       "US": "WALL IS BROKEN RUUUUUUN!!",
-      "JP": "ウォールはブロック!!",
-      "KR": "⁇ 은  ⁇ 은  ⁇ 은  ⁇ 은!!"
+      "JP": "壁が壊れた、走れー！！",
+      "KR": "벽이 부서졌다, 뛰어!!"
     }
   },
   " WAIT TILL BOMB BREAKS THOSE BOARDS ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待炸弹打破这些船只",
-      "TW": "等待炸彈打破這些船隻",
+      "CN": "等炸弹炸开那些木板",
+      "TW": "等炸彈炸開那些木板",
       "US": "WAIT TILL BOMB BREAKS THOSE BOARDS",
-      "JP": "爆弾がこれらの船を打ち破るのを待つ。",
-      "KR": "폭탄이 이 배를 파괴하는 것을 기다리십시오."
+      "JP": "爆弾であの板が吹き飛ぶまで待て",
+      "KR": "폭탄이 저 판자를 부술 때까지 기다려!"
     }
   },
   " BOARDS ARE BROKEN RUUUUUUN!! ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船只是被打破的!!!",
-      "TW": "船隻是被打破的!!!",
+      "CN": "木板破了，快跑！！",
+      "TW": "木板破了，快跑！！",
       "US": "BOARDS ARE BROKEN RUUUUUUN!!",
-      "JP": "ブロック・ラウナウン!!",
-      "KR": "망원경은 망원경이 망원경이 망원경!!"
+      "JP": "板が壊れた、走れー！！",
+      "KR": "판자가 부서졌다, 뛰어!!"
     }
   },
   " Leaf 1 leaving in 7 seconds ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第1章 离开7秒",
-      "TW": "第1章 離開7秒",
+      "CN": "1号叶子将在7秒后出发",
+      "TW": "1號葉子將在7秒後出發",
       "US": "Leaf 1 leaving in 7 seconds",
-      "JP": "レイフ1は7秒で離れる。",
-      "KR": "7초 만에 1회 출발"
+      "JP": "葉っぱ1号は7秒後に出発",
+      "KR": "1번 나뭇잎이 7초 후 출발합니다"
     }
   },
   " HOLD FOR 30 seconds ": {
@@ -177,7 +177,7 @@
       "CN": "去吧!去吧!去吧!去吧!",
       "TW": "去吧!去吧!去吧!去吧!",
       "US": "GO! GO! GO!",
-      "JP": "こんにちは! こんにちは! こんにちは!",
+      "JP": "行け！行け！行け！",
       "KR": "어서 가!"
     }
   },
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哦,不是一个邪恶的混乱。",
-      "TW": "哦,不是一個邪惡的混亂。",
+      "CN": "糟了，是一只邪恶的蝴蝶！",
+      "TW": "糟了，是一隻邪惡的蝴蝶！",
       "US": "OH NO Its an EVIL BUTTERFLY",
-      "JP": "悪のバターフリーではない。",
-      "KR": "오 아니, 그것은 나쁜 엉덩이입니다"
+      "JP": "しまった、邪悪な蝶だ！",
+      "KR": "이런, 사악한 나비다!"
     }
   },
   " SHOOT IT BEFORE ITS TOO LATE!! ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "早到晚就开枪了!!!",
-      "TW": "早到晚就開槍了!!!",
+      "CN": "趁还来得及，快开枪！！",
+      "TW": "趁還來得及，快開槍！！",
       "US": "SHOOT IT BEFORE ITS TOO LATE!!",
       "JP": "早めに撃ち落とす!!!",
-      "KR": "늦게 촬영하기 전에 촬영!!"
+      "KR": "늦기 전에 쏴!!"
     }
   },
   " 40 SECONDS LEFT ": {
