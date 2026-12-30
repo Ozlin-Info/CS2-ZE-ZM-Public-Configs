@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到测试室 lab.Turn 右,打开第一间测试室",
-      "TW": "歡迎來到測試室 lab.Turn 右,開啟第一間測試室",
+      "CN": "欢迎！欢迎来到ROOMs测试实验室。向右转，打开第一间测试室。",
+      "TW": "歡迎！歡迎來到ROOMs測試實驗室。向右轉，開啟第一間測試室。",
       "US": "Welcome.Welcome to the ROOMs testing lab.Turn right and open the first test room",
-      "JP": "Welcome.Welcome to the ROOMs testing lab.Turn right and open the first test room. テストルームへようこそ。",
-      "KR": "Welcome.Welcome to the ROOMs testing lab.Turn 오른쪽에 오신 것을 환영합니다 첫 번째 테스트 방을 열어"
+      "JP": "ようこそ！ROOMs試験ラボへようこそ。右に曲がって最初の試験室を開けてください。",
+      "KR": "환영합니다! ROOMs 테스트 실험실입니다. 오른쪽으로 돌아 첫 번째 테스트실을 열어 주세요."
     }
   },
   "Today's task : follow the prompts of the lights to enter the room, turn on the machine, collect energy balls through the portal, and then return": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "今天的任务:跟随灯的速度进入房间,打开机器,通过门户收集能量球,然后返回。",
-      "TW": "今天的任務:跟隨燈的速度進入房間,開啟機器,透過門戶收集能量球,然後返回。",
+      "CN": "今天的任务：按照灯光提示进入房间，启动机器，穿过传送门收集能量球，然后返回。",
+      "TW": "今天的任務：按照燈光提示進入房間，啟動機器，穿過傳送門收集能量球，然後返回。",
       "US": "Today's task : follow the prompts of the lights to enter the room, turn on the machine, collect energy balls through the portal, and then return",
-      "JP": "今日の課題 : 部屋に入るためのライトのスピードに従い、機械を起動し、ポータルを通してエネルギーボールを収集し、その後戻ります。",
-      "KR": "오늘의 임무 : 방에 들어가기 위해 빛의 속도를 따르고, 기계를 켜고, 포털을 통해 에너지 공을 수집하고, 그 다음으로 돌아갑니다."
+      "JP": "今日の課題：ライトの指示に従って部屋に入り、装置を起動し、ポータルを通ってエネルギーボールを集め、戻ってきてください。",
+      "KR": "오늘의 임무: 불빛의 안내를 따라 방에 들어가 장치를 켜고, 포털을 통과해 에너지 구슬을 모은 뒤 돌아오세요."
     }
   },
   "Before starting the test, we would like to remind you of the following points:": {
@@ -47,7 +47,7 @@
       "CN": "在开始测试之前,我们想提醒你以下几点:",
       "TW": "在開始測試之前,我們想提醒你以下幾點:",
       "US": "Before starting the test, we would like to remind you of the following points:",
-      "JP": "テストを開始する前に、以下の点を思い出したいと思います。",
+      "JP": "試験を始める前に、次の点に注意してください。",
       "KR": "테스트를 시작하기 전에, 우리는 다음과 같은 점을 상기시키고 싶습니다 :"
     }
   },
@@ -61,7 +61,7 @@
       "TW": "首先,要注意雨和雪天造成的自然災害。",
       "US": "Firstly, pay attention to natural disasters caused by rainy and snowy weather",
       "JP": "まず、雨や雪の天気による自然災害に注意してください。",
-      "KR": "첫째, 비와 빙하 날씨로 인한 자연 재해에주의를 기울이십시오."
+      "KR": "첫째, 비와 눈으로 인해 발생하는 자연재해에 주의하세요."
     }
   },
   "Secondly, our former experimenters dropped some equipment across from the portal.They can use ONLY ONE TIME .We encourage you to use them to get out of trouble, but some equipment can also be harmful to you. Please be careful to distinguish between them": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "其次,我们的前实验人员从门户中放下了一些设备,他们可以使用一个时间,我们鼓励你使用它们来摆脱麻烦,但一些设备也可能对你有害。",
-      "TW": "其次,我們的前實驗人員從門戶中放下了一些裝置,他們可以使用一個時間,我們鼓勵你使用它們來擺脫麻煩,但一些裝置也可能對你有害。",
+      "CN": "其次，之前的实验人员在传送门另一端留下了一些装备。这些装备只能使用一次。鼓励你们用它们摆脱困境，但有些装备也可能伤害你们，请仔细辨别。",
+      "TW": "其次，之前的實驗人員在傳送門另一端留下了一些裝備。這些裝備只能使用一次。鼓勵你們用它們擺脫困境，但有些裝備也可能傷害你們，請仔細辨別。",
       "US": "Secondly, our former experimenters dropped some equipment across from the portal.They can use ONLY ONE TIME .We encourage you to use them to get out of trouble, but some equipment can also be harmful to you. Please be careful to distinguish between them",
       "JP": "次に、以前の実験参加者がポータルの向こう側に装備を残しました。装備は一度しか使えません。ピンチを切り抜けるのに役立ちますが、使うと危険なものもあるので、よく見分けてください。",
-      "KR": "둘째, 우리의 전 실험가들이 포털에서 일부 장비를 떨어 뜨렸습니다.그들은 단지 한 번만 사용할 수 있습니다.우리는 문제에서 벗어나기 위해 그들을 사용하도록 권장하지만 일부 장비는 또한 당신에게 해를 끼칠 수 있습니다."
+      "KR": "둘째, 이전 실험 참가자들이 포털 너머에 장비를 남겼습니다. 장비는 단 한 번만 사용할 수 있습니다. 위기에서 벗어나는 데 도움이 되지만 일부는 해로울 수 있으니 잘 구별하세요."
     }
   },
   "Thirdly, we understand that you may feel fearful of the unknown and refuse to pass through the portal, but please be prepared to face even more terrifying unknowns": {
@@ -87,7 +87,7 @@
       "TW": "第三,我們明白,你可能對未知感到害怕,拒絕透過門戶,但請準備面對更可怕的未知。",
       "US": "Thirdly, we understand that you may feel fearful of the unknown and refuse to pass through the portal, but please be prepared to face even more terrifying unknowns",
       "JP": "第三に、あなたは未知のことを恐れ、ポータルを通過することを拒否するかもしれないが、さらに恐ろしい未知に直面する準備をしてください。",
-      "KR": "셋째, 우리는 당신이 알려지지 않은 것을 두려워하고 포털을 통과하는 것을 거부 할 수 있다는 것을 이해하지만, 더 무서운 무지에 직면 할 준비를하십시오."
+      "KR": "셋째, 미지의 세계가 두려워 포털을 통과하기 싫을 수 있다는 것을 이해합니다. 하지만 더 두려운 미지의 세계에 맞설 준비를 하세요."
     }
   },
   "Fourthly, we do not object to you deceiving the portal with your cleverness, but please be Prepare for unforeseen consequences.": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "3个房间已经准备好了!",
-      "TW": "3個房間已經準備好了!",
+      "CN": "3号房间已就绪！",
+      "TW": "3號房間已就緒！",
       "US": "3 room is ready!",
-      "JP": "3部屋は準備が整いました!",
-      "KR": "3개의 객실이 준비되어 있습니다!"
+      "JP": "3番の部屋は準備完了！",
+      "KR": "3번 방이 준비됐습니다!"
     }
   },
   "After collecting enough energy balls and completing the mission, we will use the portal to send you safely out of here. Have a nice,safe day.": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "收集足够的能量球并完成任务后,我们将使用门户安全地将您从这里发送。",
-      "TW": "收集足夠的能量球並完成任務後,我們將使用門戶安全地將您從這裡傳送。",
+      "CN": "收集足够的能量球并完成任务后，我们将通过传送门把你们安全送离此处。祝你们平安愉快。",
+      "TW": "收集足夠的能量球並完成任務後，我們將透過傳送門把你們安全送離此處。祝你們平安愉快。",
       "US": "After collecting enough energy balls and completing the mission, we will use the portal to send you safely out of here. Have a nice,safe day.",
-      "JP": "十分なエネルギーボールを収集し、ミッションを完了した後、我々はポータルを使用して、ここから安全にあなたを送ります。",
-      "KR": "충분한 에너지 공을 수집하고 임무를 완료 한 후, 우리는 여기에서 안전하게 당신을 보내기 위해 포털을 사용할 것입니다."
+      "JP": "十分なエネルギーボールを集めて任務を完了すれば、ポータルで安全にここから送り出します。どうぞご無事で。",
+      "KR": "에너지 구슬을 충분히 모으고 임무를 완수하면 포털을 통해 안전하게 이곳에서 보내 드리겠습니다. 즐겁고 안전한 하루 되세요."
     }
   },
   "2 room is ready!": {
@@ -138,8 +138,8 @@
       "CN": "2 号房间已就绪！",
       "TW": "2 號房間已就緒！",
       "US": "2 room is ready!",
-      "JP": "2部屋は準備が整いました!",
-      "KR": "2개의 객실이 준비되어 있습니다!"
+      "JP": "2番の部屋は準備完了！",
+      "KR": "2번 방이 준비됐습니다!"
     }
   },
   "v0.6 - update - 2024.4.26": {
@@ -164,8 +164,8 @@
       "CN": "门户已经开放,这个空间将在15秒内崩溃,请尽快撤离",
       "TW": "門戶已經開放,這個空間將在15秒內崩潰,請儘快撤離",
       "US": "The portal has been opened and this space will collapse in 15 seconds. Please evacuate as soon as possible",
-      "JP": "ポータルがオープンし、このスペースは15秒で崩壊します。",
-      "KR": "포털이 열렸고 이 공간은 15 초 안에 붕괴됩니다."
+      "JP": "ポータルが開きました。この空間は15秒後に崩壊します。速やかに避難してください。",
+      "KR": "포털이 열렸습니다. 이 공간은 15초 후 붕괴하니 최대한 빨리 대피하세요."
     }
   },
   "10": {
@@ -255,8 +255,8 @@
       "CN": "6 号房间已就绪！",
       "TW": "6 號房間已就緒！",
       "US": "6 room is ready!",
-      "JP": "6部屋は準備が整いました!",
-      "KR": "6개의 객실이 준비되어 있습니다!"
+      "JP": "6番の部屋は準備完了！",
+      "KR": "6번 방이 준비됐습니다!"
     }
   },
   "4 room is ready!": {
@@ -268,8 +268,8 @@
       "CN": "4 号房间已就绪！",
       "TW": "4 號房間已就緒！",
       "US": "4 room is ready!",
-      "JP": "4部屋は準備が整いました!",
-      "KR": "4개의 객실이 준비되어 있습니다!"
+      "JP": "4番の部屋は準備完了！",
+      "KR": "4번 방이 준비됐습니다!"
     }
   },
   "5 room is ready!": {
@@ -281,8 +281,8 @@
       "CN": "5 号房间已就绪！",
       "TW": "5 號房間已就緒！",
       "US": "5 room is ready!",
-      "JP": "5部屋は準備が整いました!",
-      "KR": "5개의 객실이 준비되어 있습니다!"
+      "JP": "5番の部屋は準備完了！",
+      "KR": "5번 방이 준비됐습니다!"
     }
   },
   "Well done! you have collected enough energy balls, and the organization greatly appreciates your contribution. Please pass through the next portal and we will send you safely away": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你收集了足够的能量球,组织非常欣赏你的贡献,请通过下一个门户,我们会安全地送你去。",
-      "TW": "你收集了足夠的能量球,組織非常欣賞你的貢獻,請透過下一個門戶,我們會安全地送你去。",
+      "CN": "干得好！你们已收集足够的能量球，组织非常感谢你们的贡献。请穿过下一道传送门，我们会安全送你们离开。",
+      "TW": "做得好！你們已收集足夠的能量球，組織非常感謝你們的貢獻。請穿過下一道傳送門，我們會安全送你們離開。",
       "US": "Well done! you have collected enough energy balls, and the organization greatly appreciates your contribution. Please pass through the next portal and we will send you safely away",
-      "JP": "あなたは十分なエネルギーボールを収集し、組織はあなたの貢献を非常に評価します。",
-      "KR": "당신은 충분한 에너지 공을 수집하고, 조직은 당신의 기여를 매우 감사합니다. 다음 포털을 통과하시기 바랍니다 우리는 안전하게 당신을 보낼 것입니다"
+      "JP": "よくできました！十分なエネルギーボールが集まりました。組織は皆さんの貢献に感謝します。次のポータルを通ってください。安全に送り出します。",
+      "KR": "잘했습니다! 에너지 구슬을 충분히 모았습니다. 조직은 여러분의 기여에 깊이 감사드립니다. 다음 포털을 통과하면 안전하게 보내 드리겠습니다."
     }
   },
   "Warning, lab will undergo disinfection to kill potential contamination. Please leave as soon as possible": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "警告,实验室将遭到消毒,以杀死潜在的污染,请尽快离开",
-      "TW": "警告,實驗室將遭到消毒,以殺死潛在的汙染,請儘快離開",
+      "CN": "警告：实验室即将进行消毒，以消除潜在污染。请尽快离开。",
+      "TW": "警告：實驗室即將進行消毒，以消除潛在汙染。請儘快離開。",
       "US": "Warning, lab will undergo disinfection to kill potential contamination. Please leave as soon as possible",
-      "JP": "警告、研究室は潜在的な汚染を殺すために消毒を受けるでしょう。",
-      "KR": "경고, 실험실은 잠재적 인 오염을 죽이기 위해 소독을받을 것입니다."
+      "JP": "警告：潜在的な汚染を除去するため、実験室を消毒します。速やかに退出してください。",
+      "KR": "경고: 잠재적 오염을 제거하기 위해 실험실을 소독합니다. 최대한 빨리 나가세요."
     }
   },
   "30 Sec to exit": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "30秒出门",
-      "TW": "30秒出門",
+      "CN": "距离撤离还有30秒。",
+      "TW": "距離撤離還有30秒。",
       "US": "30 Sec to exit",
-      "JP": "30セクション出場",
-      "KR": "30 세트 출발"
+      "JP": "退出まで30秒。",
+      "KR": "탈출까지 30초."
     }
   },
   "8 room is ready!": {
@@ -333,8 +333,8 @@
       "CN": "8 号房间已就绪！",
       "TW": "8 號房間已就緒！",
       "US": "8 room is ready!",
-      "JP": "8部屋は準備が整いました!",
-      "KR": "8개의 객실이 준비되어 있습니다!"
+      "JP": "8番の部屋は準備完了！",
+      "KR": "8번 방이 준비됐습니다!"
     }
   },
   "7 room is ready!": {
@@ -346,8 +346,8 @@
       "CN": "7 房间准备好了!",
       "TW": "7 房間準備好了!",
       "US": "7 room is ready!",
-      "JP": "7部屋は準備が整いました!",
-      "KR": "7개의 객실이 준비되어 있습니다!"
+      "JP": "7番の部屋は準備完了！",
+      "KR": "7번 방이 준비됐습니다!"
     }
   }
 }
