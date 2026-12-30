@@ -5,8 +5,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "ze_S_A_M 见:2.1.3",
-      "TW": "ze_S_A_M 見:2.1.3",
+      "CN": "ze_S_A_M 版本：2.1.3",
+      "TW": "ze_S_A_M 版本：2.1.3",
       "US": "ze_S_A_M ver:2.1.3",
       "JP": "ze_S_A_M バージョン 2.1.3",
       "KR": "ze_S_A_M 버전 2.1.3"
@@ -34,7 +34,7 @@
       "CN": "特别感谢:Lopb, @Seth, Kxnrl",
       "TW": "特別感謝:Lopb, @Seth, Kxnrl",
       "US": "Special Thanks: Lopb, @Seth, Kxnrl",
-      "JP": "特別感謝: ロップ、 @Seth、 Kxnrl",
+      "JP": "特別感謝: Lopb、@Seth、Kxnrl",
       "KR": "특별 감사: Lopb, @Seth, Kxnrl"
     }
   },
@@ -57,8 +57,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "ze_S_A_M 见:2.2.8",
-      "TW": "ze_S_A_M 見:2.2.8",
+      "CN": "ze_S_A_M 版本：2.2.8",
+      "TW": "ze_S_A_M 版本：2.2.8",
       "US": "ze_S_A_M ver:2.2.8",
       "JP": "ze_S_A_M バージョン 2.2.8",
       "KR": "ze_S_A_M 버전 2.2.8"
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "城门将在15秒内开放",
-      "TW": "城門將在15秒內開放",
+      "CN": "城门将在15秒后打开。",
+      "TW": "城門將在15秒後開啟。",
       "US": "The town gate will open in 15 seconds",
-      "JP": "市の門は15秒で開きます。",
-      "KR": "도시 문은 15초 안에 열립니다."
+      "JP": "町の門は15秒後に開く。",
+      "KR": "마을 대문이 15초 후에 열린다."
     }
   },
   "The door will open in 30 seconds": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "德拉",
-      "TW": "德拉",
+      "CN": "牵引",
+      "TW": "牽引",
       "US": "DRAW",
-      "JP": "ドライブ",
-      "KR": "드래곤"
+      "JP": "引き寄せ",
+      "KR": "끌어당기기"
     }
   },
   "TRAMPLE": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "特朗普",
-      "TW": "特朗普",
+      "CN": "践踏",
+      "TW": "踐踏",
       "US": "TRAMPLE",
-      "JP": "トランプ",
-      "KR": "트럼프"
+      "JP": "踏みつけ",
+      "KR": "짓밟기"
     }
   },
   "SHAKE WAVE": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "沙克波",
-      "TW": "沙克波",
+      "CN": "震荡波",
+      "TW": "震盪波",
       "US": "SHAKE WAVE",
-      "JP": "シェイクワイ",
-      "KR": "셰이크 와이브"
+      "JP": "振動波",
+      "KR": "진동파"
     }
   },
   "ze_S_A_M ver:2.2.9": {
@@ -135,8 +135,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "ze_S_A_M 参见:2.2.9",
-      "TW": "ze_S_A_M 參見:2.2.9",
+      "CN": "ze_S_A_M 版本：2.2.9",
+      "TW": "ze_S_A_M 版本：2.2.9",
       "US": "ze_S_A_M ver:2.2.9",
       "JP": "ze_S_A_M バージョン 2.2.9",
       "KR": "ze_S_A_M 버전 2.2.9"
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家拿起地球魔法",
-      "TW": "玩家拿起地球魔法",
+      "CN": "一名玩家获得了大地魔法",
+      "TW": "一名玩家獲得了大地魔法",
       "US": "A player has picked up Earth Magic",
-      "JP": "プレイヤーが地球の魔法を取り上げた。",
-      "KR": "플레이어가 지구 마법을 획득했다."
+      "JP": "プレイヤーが大地の魔法を獲得した。",
+      "KR": "플레이어가 대지 마법을 획득했다."
     }
   },
   "ze_S_A_M ver:2.3.1": {
@@ -187,8 +187,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "ze_S_A_M 见:2.3.1",
-      "TW": "ze_S_A_M 見:2.3.1",
+      "CN": "ze_S_A_M 版本：2.3.1",
+      "TW": "ze_S_A_M 版本：2.3.1",
       "US": "ze_S_A_M ver:2.3.1",
       "JP": "ze_S_A_M バージョン 2.3.1",
       "KR": "ze_S_A_M 버전 2.3.1"
