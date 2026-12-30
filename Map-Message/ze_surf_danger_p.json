@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "修复墙壁破裂20秒",
-      "TW": "修復牆壁破裂20秒",
+      "CN": "重生区的墙将在20秒后碎裂",
+      "TW": "重生區的牆將在20秒後碎裂",
       "US": "Respawn wall break in 20 sec",
-      "JP": "20秒で壁を壊す",
-      "KR": "벽이 20초 만에 붕괴되었습니다."
+      "JP": "リスポーン地点の壁が20秒後に壊れます",
+      "KR": "리스폰 지역의 벽이 20초 후 무너집니다"
     }
   },
   "Map by Explay": {
@@ -74,7 +74,7 @@
       "TW": "正在將所有人類傳送到 ZM 防守區……",
       "US": "Teleporting all humans to ZM defend...",
       "JP": "人間全員をZMの防衛エリアへテレポート中……",
-      "KR": "모든 사람을 ZM 방어에 전송 ..."
+      "KR": "모든 인간을 ZM 방어 구역으로 순간이동 중..."
     }
   },
   "Teleporting all Zombies": {
@@ -100,7 +100,7 @@
       "TW": "所有玩家將在30秒後傳送",
       "US": "Teleporting everyone in 30 sec",
       "JP": "30秒で全員をテレポートする",
-      "KR": "모든 사람을 30초 안에 전송합니다."
+      "KR": "30초 후 모든 플레이어가 순간이동합니다"
     }
   },
   "Teleporting everyone in 5 sec": {
@@ -113,7 +113,7 @@
       "TW": "所有玩家將在5秒後傳送",
       "US": "Teleporting everyone in 5 sec",
       "JP": "5秒で全員をテレポートする",
-      "KR": "모든 사람을 5초 안에 전송"
+      "KR": "5초 후 모든 플레이어가 순간이동합니다"
     }
   },
   "If you cant pass SURF try to pass XC level": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "如果你可以通过SURF,试着通过XC水平。",
-      "TW": "如果你可以透過SURF,試著透過XC水平。",
+      "CN": "如果无法通过SURF关卡，请尝试XC关卡",
+      "TW": "如果無法通過SURF關卡，請嘗試XC關卡",
       "US": "If you cant pass SURF try to pass XC level",
-      "JP": "もしあなたがSURFを通過するなら、XCレベルを通過してみてください。",
-      "KR": "만약 당신이 산트를 통과한다면, XC 레벨을 통과하십시오."
+      "JP": "SURFをクリアできない場合は、XCコースに挑戦してください",
+      "KR": "SURF 구간을 통과하지 못하면 XC 구간을 시도하세요"
     }
   },
   "TIP: If you will pass XC level You receive 5 frags": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示:如果您将通过XC级别,您将获得5个问题",
-      "TW": "提示:如果您將透過XC級別,您將獲得5個問題",
+      "CN": "提示：通过XC关卡可获得5个击杀积分",
+      "TW": "提示：通過XC關卡可獲得5個擊殺積分",
       "US": "TIP: If you will pass XC level You receive 5 frags",
-      "JP": "ヒント: XC レベルを通過すると、5 つの質問が得られます。",
-      "KR": "팁: XC 레벨을 통과하면 5 질문을 받게됩니다."
+      "JP": "ヒント：XCコースをクリアすると5キル分のスコアを獲得できます",
+      "KR": "팁: XC 구간을 통과하면 킬 점수 5점을 받습니다"
     }
   },
   "TIP: If you will pass SURF level You receive 10 frags": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示:如果您将通过SURF水平,您将获得10个请求",
-      "TW": "提示:如果您將透過SURF水平,您將獲得10個請求",
+      "CN": "提示：通过SURF关卡可获得10个击杀积分",
+      "TW": "提示：通過SURF關卡可獲得10個擊殺積分",
       "US": "TIP: If you will pass SURF level You receive 10 frags",
-      "JP": "アドバイス:SURFレベルを通過すると、10の質問を受け取ります。",
-      "KR": "팁: 당신이 SURF 레벨을 통과한다면 당신은 10 개의 질문을 받게됩니다."
+      "JP": "ヒント：SURFコースをクリアすると10キル分のスコアを獲得できます",
+      "KR": "팁: SURF 구간을 통과하면 킬 점수 10점을 받습니다"
     }
   },
   "Door will open in 30 sec": {
@@ -178,7 +178,7 @@
       "TW": "正在傳送所有人類……",
       "US": "Teleporting all humans...",
       "JP": "すべての人間をテレポートする...",
-      "KR": "모든 인간을 전송하는 ..."
+      "KR": "모든 인간을 순간이동 중..."
     }
   },
   "Teleporting all Zombies...": {
@@ -191,7 +191,7 @@
       "TW": "正在傳送所有殭屍……",
       "US": "Teleporting all Zombies...",
       "JP": "ゾンビ側全員を転送中……",
-      "KR": "모든 좀비를 전송하는 ..."
+      "KR": "모든 좀비를 순간이동 중..."
     }
   },
   "Door will Open in 3 sec. PREPARE TO RUN": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门将在3秒内打开,准备开车",
-      "TW": "門將在3秒內開啟,準備開車",
+      "CN": "门将在3秒后打开，准备撤退！",
+      "TW": "門將在3秒後開啟，準備撤退！",
       "US": "Door will Open in 3 sec. PREPARE TO RUN",
-      "JP": "ドアは3秒で開きますので、走る準備が整います。",
-      "KR": "3초 안에 문이 열리며 움직일 준비가 되어 있습니다."
+      "JP": "3秒後にドアが開きます。走る準備を！",
+      "KR": "3초 후 문이 열립니다. 달릴 준비를 하세요!"
     }
   },
   "This song is Two step from hell Dragon Rider": {
@@ -213,8 +213,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此歌曲《Double Step From Hell Dragon Rider》",
-      "TW": "此歌曲《Double Step From Hell Dragon Rider》",
+      "CN": "本曲：Two Steps from Hell《Dragon Rider》",
+      "TW": "本曲：Two Steps from Hell《Dragon Rider》",
       "US": "This song is Two step from hell Dragon Rider",
       "JP": "使用曲：Two Steps from Hell「Dragon Rider」",
       "KR": "사용곡: Two Steps from Hell의 ‘Dragon Rider’"
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "如果你可以通过最终的SURF水平,你会得到10个问题。",
-      "TW": "如果你可以透過最終的SURF水平,你會得到10個問題。",
+      "CN": "通过最终SURF关卡可获得10个击杀积分",
+      "TW": "通過最終SURF關卡可獲得10個擊殺積分",
       "US": "If you can pass final SURF level you receive 10 of frags",
-      "JP": "最終SURFレベルを通過できるなら、10の質問を受ける。",
-      "KR": "최종 SURF 레벨을 통과할 수 있다면 10개의 질문을 받게 됩니다."
+      "JP": "最後のSURFコースをクリアすると10キル分のスコアを獲得できます",
+      "KR": "마지막 SURF 구간을 통과하면 킬 점수 10점을 받습니다"
     }
   },
   "Final Door open in 20 sec": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "OK 最终门开放: 1 名玩家必须进入控制室并启动 nuke",
-      "TW": "OK 最終門開放: 1 名玩家必須進入控制室並啟動 nuke",
+      "CN": "最终大门已开启：一名玩家必须前往控制室启动核弹",
+      "TW": "最終大門已開啟：一名玩家必須前往控制室啟動核彈",
       "US": "OK Final door is open : 1 player must go to control room and launch nuke",
-      "JP": "OK 最終ドアが開いている: 1 プレイヤーはコントロールルームに行き、ノックを打ち上げる必要があります。",
-      "KR": "OK 최종 문이 열려있다 : 1 플레이어는 컨트롤 룸에 가서 노크를 시작해야합니다."
+      "JP": "最終ゲートが開きました。1人は制御室に行き、核爆弾を起動してください",
+      "KR": "최종 문이 열렸습니다. 플레이어 한 명이 제어실로 가서 핵폭탄을 작동시키세요"
     }
   },
   "Self Destruction Actived": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "自我破坏活动",
-      "TW": "自我破壞活動",
+      "CN": "自毁程序已启动",
+      "TW": "自毀程序已啟動",
       "US": "Self Destruction Actived",
-      "JP": "自己破壊活動",
-      "KR": "자기 파괴 활동"
+      "JP": "自爆システムが作動しました",
+      "KR": "자폭 시스템이 작동했습니다"
     }
   },
   "Helidoor is opening": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直升机开启",
-      "TW": "直升機開啟",
+      "CN": "直升机舱门正在开启",
+      "TW": "直升機艙門正在開啟",
       "US": "Helidoor is opening",
-      "JP": "ヘリドアが開かれる。",
-      "KR": "헬리콥터가 열립니다."
+      "JP": "ヘリのドアが開き始めています",
+      "KR": "헬기 문이 열리고 있습니다"
     }
   },
   "TIP:Cargo is open : you can defend in the helicopter": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示:货物开放:你可以在直升机上防御",
-      "TW": "提示:貨物開放:你可以在直升機上防禦",
+      "CN": "提示：货舱已开启，可在直升机上防守",
+      "TW": "提示：貨艙已開啟，可在直升機上防守",
       "US": "TIP:Cargo is open : you can defend in the helicopter",
-      "JP": "タイトル:トラックがオープン:ヘリコプターで防御できます",
-      "KR": "팁 : 트럭이 열려있다 : 헬리콥터에서 방어 할 수 있습니다."
+      "JP": "ヒント：貨物室が開きました。ヘリの中で防衛できます",
+      "KR": "팁: 화물칸이 열렸습니다. 헬기 안에서 방어할 수 있습니다"
     }
   },
   "Heli Leaving in 12 sec. Hurry!!!": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "12秒内离开,快点!!!",
-      "TW": "12秒內離開,快點!!!",
+      "CN": "直升机将在12秒后离开，快点！",
+      "TW": "直升機將在12秒後離開，快點！",
       "US": "Heli Leaving in 12 sec. Hurry!!!",
-      "JP": "12秒で出るハリ!!!",
-      "KR": "12세기 후에 출발하라 빨리!!"
+      "JP": "ヘリは12秒後に出発します。急げ！",
+      "KR": "헬기가 12초 후 출발합니다. 서두르세요!"
     }
   },
   "Oh NO! Barrels with explosive is BURN! Its Will blow up it is Some seconds!": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哦,不! 爆炸物的泡沫是燃烧的! 它的意愿爆炸它是几秒钟!",
-      "TW": "哦,不! 爆炸物的泡沫是燃燒的! 它的意願爆炸它是幾秒鐘!",
+      "CN": "糟了！炸药桶着火了，几秒后就会爆炸！",
+      "TW": "糟了！炸藥桶著火了，幾秒後就會爆炸！",
       "US": "Oh NO! Barrels with explosive is BURN! Its Will blow up it is Some seconds!",
-      "JP": "爆発物のバレルは燃え尽きる!その意志が吹き飛ばす!それは数秒!",
-      "KR": "오 아니오! 폭발물이있는 벽돌이 불타고있다!그것의 뜻이 폭발하는 것은 몇 초입니다!"
+      "JP": "まずい！爆薬入りの樽が燃えている！数秒後に爆発するぞ！",
+      "KR": "큰일이다! 폭발물 통에 불이 붙었다! 몇 초 후 폭발한다!"
     }
   },
   "Door open in 5 sec": {

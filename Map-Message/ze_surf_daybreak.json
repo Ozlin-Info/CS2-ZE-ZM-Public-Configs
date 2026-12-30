@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇:Surf Daybreak",
-      "TW": "上一篇:Surf Daybreak",
+      "CN": "ze surf 黎明",
+      "TW": "ze surf 黎明",
       "US": "ze surf daybreak",
       "JP": "サーフ・デイブレイク",
-      "KR": "날이 흐르고 날이 흐른다"
+      "KR": "서프 데이브레이크"
     }
   },
   "Map by Chartapilus": {
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "“门户开放”",
-      "TW": "“門戶開放”",
+      "CN": "传送门已开启",
+      "TW": "傳送門已開啟",
       "US": "~ The portal is open ~",
       "JP": "■ポータルがオープン♪",
       "KR": "~ 포털이 열려있다 ~"
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "《僵尸在20秒内来了》",
-      "TW": "《殭屍在20秒內來了》",
+      "CN": "僵尸将在20秒后到来",
+      "TW": "殭屍將在20秒後到來",
       "US": "~ Zombies come in 20sec ~",
-      "JP": "ゾンビは20秒で来る",
-      "KR": "좀비가 20초 안에 올 것~"
+      "JP": "20秒後にゾンビが来る",
+      "KR": "20초 후 좀비가 도착합니다"
     }
   },
   "~ Touch the light to open the portal ~": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "触摸灯,打开门户",
-      "TW": "觸控燈,開啟門戶",
+      "CN": "触碰光源开启传送门",
+      "TW": "觸碰光源開啟傳送門",
       "US": "~ Touch the light to open the portal ~",
       "JP": "● ポータルを開くために光に触れる",
       "KR": "~ 포털을 열기 위해 빛을 만지십시오 ~"
@@ -87,7 +87,7 @@
       "TW": "AFK 玩家將在 20 秒後傳送！",
       "US": "~ Afk tele in 20sec ~",
       "JP": "20 秒後に AFK 転送！",
-      "KR": "~ Afk 텔레 에 20sec ~"
+      "KR": "AFK 순간이동까지 20초"
     }
   },
   "~ Zombies come in 15sec ~": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "~ 25sec 到平台打破 ~",
-      "TW": "~ 25sec 到平臺打破 ~",
+      "CN": "平台将在25秒后破碎",
+      "TW": "平台將在25秒後破碎",
       "US": "~ 25sec until platform break ~",
       "JP": "プラットフォームが壊れるまで25秒",
-      "KR": "~ 25sec 플랫폼 파괴까지 ~"
+      "KR": "발판이 무너지기까지 25초"
     }
   },
   "~ Breaking the platform ~": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "“打破平台”",
-      "TW": "“打破平臺”",
+      "CN": "平台正在碎裂",
+      "TW": "平台正在碎裂",
       "US": "~ Breaking the platform ~",
-      "JP": "■「プラットフォームを破る」",
-      "KR": "* 플랫폼을 깨뜨리기"
+      "JP": "足場が崩れています",
+      "KR": "발판이 무너지고 있습니다"
     }
   },
   "ze_surf_daybreak": {

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "LFG 索引",
-      "TW": "LFG 索引",
+      "CN": "LFG 沉没神庙",
+      "TW": "LFG 沉沒神廟",
       "US": "LFG SUNKENTEMPLE",
       "JP": "LFG サンケンテンプル",
-      "KR": "LFG 사운드"
+      "KR": "LFG 선큰 템플"
     }
   },
   " Zombies will teleport in 10 seconds ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Push 已被取消",
-      "TW": "Push 已被取消",
+      "CN": "推力神器已被拾取",
+      "TW": "推力神器已被拾取",
       "US": "Push has been picked",
-      "JP": "Push が選ばれた。",
-      "KR": "푸시가 선택되었습니다."
+      "JP": "プッシュアイテムが拾われました",
+      "KR": "밀치기 아이템을 획득했습니다"
     }
   },
   " Fall pit will break in 20 seconds ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下跌皮特将在20秒内破裂",
-      "TW": "下跌皮特將在20秒內破裂",
+      "CN": "落坑地板将在20秒后碎裂",
+      "TW": "落坑地板將在20秒後碎裂",
       "US": "Fall pit will break in 20 seconds",
-      "JP": "ダウンピットは20秒で壊れる",
-      "KR": "Fall pit은 20초 안에 깨질 것이다."
+      "JP": "落下穴の床が20秒後に崩れます",
+      "KR": "낙하 구덩이의 바닥이 20초 후 무너집니다"
     }
   },
   " Fall pit will break in 5 seconds ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下跌皮特将在5秒内破裂",
-      "TW": "下跌皮特將在5秒內破裂",
+      "CN": "落坑地板将在5秒后碎裂",
+      "TW": "落坑地板將在5秒後碎裂",
       "US": "Fall pit will break in 5 seconds",
-      "JP": "落下ピットが5秒で壊れる",
-      "KR": "Fall pit은 5초 안에 깨질 것이다."
+      "JP": "落下穴の床が5秒後に崩れます",
+      "KR": "낙하 구덩이의 바닥이 5초 후 무너집니다"
     }
   },
   " Gate is opening ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门已开放",
-      "TW": "門已開放",
+      "CN": "大门正在开启",
+      "TW": "大門正在開啟",
       "US": "Gate is opening",
-      "JP": "門が開かれている",
-      "KR": "문이 열려있다"
+      "JP": "ゲートが開き始めています",
+      "KR": "문이 열리고 있습니다"
     }
   },
   " Wall has been picked ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "墙被抓获",
-      "TW": "牆被抓獲",
+      "CN": "墙壁神器已被拾取",
+      "TW": "牆壁神器已被拾取",
       "US": "Wall has been picked",
-      "JP": "壁が選ばれました。",
-      "KR": "벽이 뽑혀있다"
+      "JP": "ウォールアイテムが拾われました",
+      "KR": "벽 아이템을 획득했습니다"
     }
   },
   " Zombies will teleport in 20 seconds ": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "分手,继续捍卫",
-      "TW": "分手,繼續捍衛",
+      "CN": "分头继续防守",
+      "TW": "分頭繼續防守",
       "US": "Split up and keep defending",
-      "JP": "分裂して守り続ける。",
-      "KR": "분리하고 계속 방어하라"
+      "JP": "手分けして防衛を続けろ",
+      "KR": "나뉘어서 계속 방어하세요"
     }
   },
   " Lower gate will open in 40 seconds ": {
@@ -200,8 +200,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下门将在40秒内打开",
-      "TW": "下門將在40秒內開啟",
+      "CN": "下方大门将在40秒后开启",
+      "TW": "下方大門將在40秒後開啟",
       "US": "Lower gate will open in 40 seconds",
       "JP": "下門は40秒で開きます。",
       "KR": "아래 문은 40초 안에 열립니다."
@@ -213,8 +213,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下门将在10秒内打开",
-      "TW": "下門將在10秒內開啟",
+      "CN": "下方大门将在10秒后开启",
+      "TW": "下方大門將在10秒後開啟",
       "US": "Lower gate will open in 10 seconds",
       "JP": "下門は10秒で開きます。",
       "KR": "아래 문은 10초 안에 열립니다."
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "治愈已被选中",
-      "TW": "治癒已被選中",
+      "CN": "治疗神器已被拾取",
+      "TW": "治療神器已被拾取",
       "US": "Heal has been picked",
-      "JP": "癒しが選ばれました。",
-      "KR": "치유가 선택되었습니다."
+      "JP": "回復アイテムが拾われました",
+      "KR": "회복 아이템을 획득했습니다"
     }
   },
   " Upper gate will open in 25 seconds ": {
@@ -239,8 +239,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上门将在25秒内开放",
-      "TW": "上門將在25秒內開放",
+      "CN": "上方大门将在25秒后开启",
+      "TW": "上方大門將在25秒後開啟",
       "US": "Upper gate will open in 25 seconds",
       "JP": "上門は25秒で開きます。",
       "KR": "상단 문은 25초 안에 열립니다."
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "寻找快速之路",
-      "TW": "尋找快速之路",
+      "CN": "快找另一条路！",
+      "TW": "快找另一條路！",
       "US": "FIND ANOTHER WAY  FAST",
-      "JP": "速い道を探す",
-      "KR": "빠른 길을 찾아라"
+      "JP": "急いで別の道を探せ！",
+      "KR": "빨리 다른 길을 찾아라!"
     }
   },
   " Try shooting the walls ": {
@@ -281,8 +281,8 @@
       "CN": "试着射击墙",
       "TW": "試著射擊牆",
       "US": "Try shooting the walls",
-      "JP": "壁を撃つように。",
-      "KR": "벽을 촬영하려고 합니다."
+      "JP": "壁を撃ってみろ",
+      "KR": "벽을 쏴 보세요"
     }
   }
 }
