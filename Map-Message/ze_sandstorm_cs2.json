@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收集了消防队员",
-      "TW": "一名玩家收集了消防隊員",
+      "CN": "一名玩家拾取了火焰法杖！",
+      "TW": "一名玩家拾取了火焰法杖！",
       "US": "A player has picked up Fire Staff",
-      "JP": "プレイヤーが消防士を募集",
-      "KR": "플레이어가 화재 직원들을 끌어들였다."
+      "JP": "プレイヤーが炎の杖を拾った！",
+      "KR": "플레이어가 불의 지팡이를 획득했다!"
     }
   },
   " The doors will open in 20 seconds ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员收集了Tornado队员",
-      "TW": "一名球員收集了Tornado隊員",
+      "CN": "一名玩家拾取了龙卷风法杖！",
+      "TW": "一名玩家拾取了龍捲風法杖！",
       "US": "A player has picked up Tornado Staff",
-      "JP": "プレイヤーがトルナド・スタッフを募集",
-      "KR": "플레이어가 Tornado Staff을 뽑았다."
+      "JP": "プレイヤーが竜巻の杖を拾った！",
+      "KR": "플레이어가 회오리바람 지팡이를 획득했다!"
     }
   },
   " A player has picked up Earth Staff ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收集了地球工作人员",
-      "TW": "一名玩家收集了地球工作人員",
+      "CN": "一名玩家拾取了大地法杖！",
+      "TW": "一名玩家拾取了大地法杖！",
       "US": "A player has picked up Earth Staff",
-      "JP": "プレイヤーが地球のスタッフを募集",
-      "KR": "플레이어가 지구 직원들을 끌어들였습니다."
+      "JP": "プレイヤーが大地の杖を拾った！",
+      "KR": "플레이어가 대지의 지팡이를 획득했다!"
     }
   },
   " The doors will open in 25 seconds ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收集了Quicksand工作人员",
-      "TW": "一名玩家收集了Quicksand工作人員",
+      "CN": "一名玩家拾取了流沙法杖！",
+      "TW": "一名玩家拾取了流沙法杖！",
       "US": "A player has picked up Quicksand Staff",
-      "JP": "プレイヤーがクイクサンドスタッフを募集",
-      "KR": "플레이어가 Quicksand Staff을 뽑았다."
+      "JP": "プレイヤーが流砂の杖を拾った！",
+      "KR": "플레이어가 유사 지팡이를 획득했다!"
     }
   },
   " The door will open in 30 seconds ": {
@@ -174,8 +174,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内爆炸",
-      "TW": "20秒內爆炸",
+      "CN": "炸弹将在 20 秒后爆炸！",
+      "TW": "炸彈將在 20 秒後爆炸！",
       "US": "Bomb explodes in 20 seconds",
       "JP": "20秒で爆弾爆発",
       "KR": "폭탄이 20초 만에 폭발한다."
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家收集了康复人员",
-      "TW": "一名玩家收集了康復人員",
+      "CN": "一名玩家拾取了治疗法杖！",
+      "TW": "一名玩家拾取了治療法杖！",
       "US": "A player has picked up Heal Staff",
-      "JP": "プレイヤーがヘルススタッフを募集",
-      "KR": "한 선수가 치유 직원을 뽑았다."
+      "JP": "プレイヤーが回復の杖を拾った！",
+      "KR": "플레이어가 치유의 지팡이를 획득했다!"
     }
   }
 }

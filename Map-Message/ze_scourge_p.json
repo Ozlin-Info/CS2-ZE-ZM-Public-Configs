@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内开放强固入口",
-      "TW": "20秒內開放強固入口",
+      "CN": "要塞入口将在 20 秒后打开！",
+      "TW": "要塞入口將在 20 秒後開啟！",
       "US": "STRONGHOLD ENTRANCE OPENS IN 20 SECONDS",
-      "JP": "20秒で開放する「強力な入り口」",
-      "KR": "20초 안에 열리는 강력한 입구"
+      "JP": "20秒後に要塞の入口が開く！",
+      "KR": "20초 후 요새 입구가 열린다!"
     }
   },
   "DOOR OPENS IN 10 SECONDS": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家投票FlametHrower",
-      "TW": "玩家投票FlametHrower",
+      "CN": "玩家拾取了火焰喷射器！",
+      "TW": "玩家拾取了火焰噴射器！",
       "US": "PLAYER PICKED UP FLAMETHROWER",
-      "JP": "プレイヤーがFlametHrowerにアップ",
-      "KR": "플레이어가 플라메트로버를 뽑았다."
+      "JP": "プレイヤーが火炎放射器を拾った！",
+      "KR": "플레이어가 화염방사기를 획득했다!"
     }
   },
   "DOORS OPENS IN 20 SECONDS": {
