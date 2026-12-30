@@ -8,8 +8,8 @@
       "CN": "地图由爱莉希雅的大护法所制作，地图是我第一张地图，主要作为技术积累，可能存在很多问题请反馈让我知道。特别感谢7ychu5，seth特效支持，并且感谢CSZEMAPPER的各位大佬的指导！",
       "TW": "地圖由愛莉希雅的大護法所製作，地圖是我第一張地圖，主要作為技術積累，可能存在很多問題請反饋讓我知道。特別感謝7ychu5，seth特效支援，並且感謝CSZEMAPPER的各位大佬的指導！",
       "US": "Map by 爱莉希雅的大护法. This is my first map, mainly for technical accumulation. There may be many problems, please let me know. Special thanks to 7ychu5, seth for special effects support, and thanks to the big guys of CSZEMAPPER for their guidance! EN Translation: Allenw @ Ozlin server",
-      "JP": "地図はエリシアの大護法によって作成され、地図は私の最初の地図であり、主に技術の積み重ねとして、多くの問題が存在する可能性があります 返信は私に知らせてください。特に7ychu5、Sethの特別効果のサポートに感謝し、CSZEMAPPERの大人の指導に感謝します!",
-      "KR": "지도는 엘리시야 대보법에 의해 제작되었으며, 지도는 기술 축적으로 주로 내 첫 번째 지도이며, 많은 질문이있을 수 있습니다. 특히 7ychu5, Seth 특수 효과 지원에 감사하고 CSZEMAPPER의 모든 대보자의 지침에 감사드립니다!"
+      "JP": "マップ制作は爱莉希雅的大护法です。初めてのマップで、主に技術習得のために制作したため、不具合があるかもしれません。ぜひご報告ください。エフェクトを支援してくれた7ychu5、seth、そして指導してくださったCSZEMAPPERの皆さんに感謝します！",
+      "KR": "맵은 爱莉希雅的大护法가 제작했습니다. 기술을 익히기 위해 만든 첫 번째 맵이라 문제가 있을 수 있으니 알려 주세요. 효과 제작을 지원해 준 7ychu5, seth와 지도해 준 CSZEMAPPER 여러분에게 감사드립니다!"
     }
   },
   "Door open in 10S": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "夏威夷在10S开幕",
-      "TW": "夏威夷在10S開幕",
+      "CN": "僵尸通道将在10秒后打开！",
+      "TW": "殭屍通道將在10秒後打開！",
       "US": "zomvbieway open in 10S",
-      "JP": "オープン オープン オープン 10S",
-      "KR": "Zombie 10S에서 열립니다."
+      "JP": "10秒後にゾンビ用通路が開く！",
+      "KR": "10초 후 좀비 통로가 열립니다!"
     }
   },
   "door open in 20S": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门 op in 15s",
-      "TW": "門 op in 15s",
+      "CN": "门将在15秒后打开！",
+      "TW": "門將在15秒後打開！",
       "US": "Door op in 15S",
-      "JP": "ドアオープ 15S",
-      "KR": "문 오프 15S"
+      "JP": "15秒後に扉が開く！",
+      "KR": "15초 후 문이 열립니다!"
     }
   },
   "zmobie will TP in here in 20S": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "莫比将在20S中进入这里",
-      "TW": "莫比將在20S中進入這裡",
+      "CN": "僵尸将在20秒后传送到这里！",
+      "TW": "殭屍將在20秒後傳送到這裡！",
       "US": "zmobie will TP in here in 20S",
-      "JP": "モビーは20Sでここに入る。",
-      "KR": "MOMOBIE는 20S에서 여기에서 TP를 얻을 것입니다."
+      "JP": "20秒後にゾンビがここへ転送される！",
+      "KR": "20초 후 좀비가 이곳으로 순간이동합니다!"
     }
   },
   "zmobie  TP enable in 10S": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "zmobie TP 可在 10S 中",
-      "TW": "zmobie TP 可在 10S 中",
+      "CN": "僵尸传送将在10秒后启用！",
+      "TW": "殭屍傳送將在10秒後啟用！",
       "US": "zmobie  TP enable in 10S",
-      "JP": "モビー TP 10S で有効",
-      "KR": "MOBIE TP 10S에서 사용할 수 있습니다."
+      "JP": "10秒後にゾンビ用テレポートが有効になる！",
+      "KR": "10초 후 좀비 순간이동이 활성화됩니다!"
     }
   },
   "The other wall has disappeared": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "“BOSS 可在 30S 中”",
-      "TW": "“BOSS 可在 30S 中”",
+      "CN": "Boss将在30秒后激活！",
+      "TW": "Boss將在30秒後啟動！",
       "US": "“BOSS enable in 30S”",
-      "JP": "「BOSS 30Sで有効」",
-      "KR": "“BOSS 30S에서 가능”"
+      "JP": "30秒後にボスが有効になる！",
+      "KR": "30초 후 보스가 활성화됩니다!"
     }
   },
   "“Teleport in 5S”": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激光在接口",
-      "TW": "鐳射在介面",
+      "CN": "激光来了！",
+      "TW": "雷射來了！",
       "US": "laser in comming",
-      "JP": "レーザー コミング",
-      "KR": "코밍에 있는 레이저"
+      "JP": "レーザーが来る！",
+      "KR": "레이저가 다가옵니다!"
     }
   }
 }

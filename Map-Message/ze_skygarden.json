@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "古代的疫情爆发",
-      "TW": "古代的疫情爆發",
+      "CN": "远古瘟疫爆发了。",
+      "TW": "遠古瘟疫爆發了。",
       "US": "The plague from ancient times broke out",
-      "JP": "古代の疫病が崩壊した。",
-      "KR": "고대의 전염병이 끊어졌다."
+      "JP": "古代の疫病が発生した。",
+      "KR": "고대의 전염병이 발생했다."
     }
   },
   " Infected undead can only be purified by sky tree ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "受感染的无水只能用天树清洁。",
-      "TW": "受感染的無水只能用天樹清潔。",
+      "CN": "被感染的亡灵只能由天空之树净化。",
+      "TW": "被感染的亡靈只能由天空之樹淨化。",
       "US": "Infected undead can only be purified by sky tree",
-      "JP": "汚染されたウナダは、天の木によってのみ浄化することができます。",
-      "KR": "감염된 불멸은 하늘 나무에 의해만 정화될 수 있다."
+      "JP": "感染したアンデッドは天空の樹でしか浄化できない。",
+      "KR": "감염된 언데드는 하늘의 나무로만 정화할 수 있다."
     }
   },
   " However, the sacred tree needs energy to release purification magic ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持30秒,清理岩石",
-      "TW": "保持30秒,清理岩石",
+      "CN": "坚守30秒，清除岩石。",
+      "TW": "堅守30秒，清除岩石。",
       "US": "Hold 30 second to clear the rock",
-      "JP": "岩を清めるために30秒間続ける。",
-      "KR": "바위를 닦기 위해 30초를 두십시오."
+      "JP": "岩を取り除くまで30秒間持ちこたえろ。",
+      "KR": "바위를 제거할 때까지 30초 동안 버티세요."
     }
   },
   " Hold 30 second to destroy the fence": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持30秒,破坏洞穴",
-      "TW": "保持30秒,破壞洞穴",
+      "CN": "坚守30秒，摧毁栅栏。",
+      "TW": "堅守30秒，摧毀柵欄。",
       "US": "Hold 30 second to destroy the fence",
-      "JP": "30秒間、穴を破壊する。",
-      "KR": "30 초 동안 벽돌을 파괴하십시오."
+      "JP": "柵を破壊するまで30秒間持ちこたえろ。",
+      "KR": "울타리를 파괴할 때까지 30초 동안 버티세요."
     }
   },
   " A player has picked up fire magic ": {
@@ -87,7 +87,7 @@
       "TW": "玩家拿起火魔法",
       "US": "A player has picked up fire magic",
       "JP": "プレイヤーが火の魔法を手に入れた。",
-      "KR": "플레이어가 화재 마법을 잡았습니다."
+      "KR": "플레이어가 불의 마법을 획득했습니다."
     }
   },
   " An undead learned wind magic ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "未知的风魔法",
-      "TW": "未知的風魔法",
+      "CN": "一名亡灵学会了风系魔法。",
+      "TW": "一名亡靈學會了風系魔法。",
       "US": "An undead learned wind magic",
-      "JP": "風の魔法を学んだ不思議な",
-      "KR": "바람의 마법을 배운 무지한"
+      "JP": "アンデッドが風の魔法を習得した。",
+      "KR": "언데드가 바람의 마법을 익혔다."
     }
   },
   " The wind is rising ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "风正在上升",
-      "TW": "風正在上升",
+      "CN": "起风了。",
+      "TW": "起風了。",
       "US": "The wind is rising",
-      "JP": "風が上がる",
-      "KR": "바람이 올라가고 있다"
+      "JP": "風が吹き始めた。",
+      "KR": "바람이 불기 시작했다."
     }
   },
   " A player has picked up earth magic ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家拿起地球魔法",
-      "TW": "玩家拿起地球魔法",
+      "CN": "一名玩家拾取了土系魔法。",
+      "TW": "一名玩家拾取了土系魔法。",
       "US": "A player has picked up earth magic",
-      "JP": "プレイヤーが地球の魔法を取り上げた。",
-      "KR": "플레이어가 지구 마법을 잡았습니다."
+      "JP": "プレイヤーが土の魔法を手に入れた。",
+      "KR": "플레이어가 대지의 마법을 획득했습니다."
     }
   }
 }
