@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "CS2 版本 由 Shana 携带",
-      "TW": "CS2 版本 由 Shana 攜帶",
+      "CN": "CS2 版本由 Shana 移植",
+      "TW": "CS2 版本由 Shana 移植",
       "US": "CS2 Version ported by Shana",
-      "JP": "CS2 バージョン シャナ によってポート",
-      "KR": "CS2 버전 Shana에 의해 포트"
+      "JP": "CS2版移植：Shana",
+      "KR": "CS2 버전 포팅: Shana"
     }
   },
   " Special thanks to Lishang,Koyomaple ": {
@@ -47,7 +47,7 @@
       "CN": "特别感谢Lishang,Koyomaple",
       "TW": "特別感謝Lishang,Koyomaple",
       "US": "Special thanks to Lishang,Koyomaple",
-      "JP": "特別のおかげでLishang,Koyomaple",
+      "JP": "Lishang、Koyomaple に感謝！",
       "KR": "특별 감사 Lishang,Koyomaple"
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线将在20秒内清晰",
-      "TW": "路線將在20秒內清晰",
+      "CN": "道路将在20秒后畅通",
+      "TW": "道路將在20秒後暢通",
       "US": "The path will clear in 20 seconds",
-      "JP": "20秒で道が明るくなる。",
-      "KR": "20초 안에 길이 밝아질 것이다."
+      "JP": "20秒後に道が通れるようになります。",
+      "KR": "20초 후 길이 열립니다."
     }
   }
 }

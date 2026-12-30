@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "缺点:不使用",
-      "TW": "缺點:不使用",
+      "CN": "难度：Disuse（废弃）",
+      "TW": "難度：Disuse（廢棄）",
       "US": "Difficulty : Disuse",
-      "JP": "難易度:無用",
-      "KR": "문제점 : 사용 중지"
+      "JP": "難易度：Disuse（廃棄）",
+      "KR": "난이도: Disuse (폐기)"
     }
   },
   " Door Opens in 15 seconds ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "20秒内关门",
-      "TW": "20秒內關門",
+      "CN": "门将在20秒后关闭",
+      "TW": "門將在20秒後關閉",
       "US": "Door Closes in 20 seconds",
-      "JP": "20秒でドアを閉じる",
-      "KR": "20초 안에 문을 닫습니다."
+      "JP": "20秒後に扉が閉まります。",
+      "KR": "20초 후 문이 닫힙니다."
     }
   },
   " STAGE COMPLETED ": {

@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Lordaeron,Stormwind Keep",
-      "TW": "此分類上一篇: Lordaeron,Stormwind Keep",
+      "CN": "这里是洛丹伦西南部的前哨站，暴风城要塞",
+      "TW": "這裡是洛丹倫西南部的前哨站，暴風城要塞",
       "US": "This is the southwest outpost in Lordaeron,Stormwind Keep",
-      "JP": "これは、Lordaeron,Stormwind Keepの南西端です。",
-      "KR": "이것은 Lordaeron,Stormwind Keep의 남서쪽 지점입니다."
+      "JP": "ここはローデロン南西部の前哨拠点、ストームウィンド砦だ。",
+      "KR": "이곳은 로데론 남서부의 전초기지, 스톰윈드 요새입니다."
     }
   },
   " The Ministry has completely collapsed and needs to be reported to Lordaeron urgently ": {
@@ -22,7 +22,7 @@
       "TW": "該部已經完全崩潰,需要緊急通知Lordaeron。",
       "US": "The Ministry has completely collapsed and needs to be reported to Lordaeron urgently",
       "JP": "部門は完全に崩壊し、Lordaeronに緊急に報告する必要がある。",
-      "KR": "장관은 완전히 붕괴되었고 긴급히 Lordaeron에게 통보해야합니다."
+      "KR": "부처가 완전히 붕괴했습니다. 로데론에 긴급히 보고해야 합니다."
     }
   },
   " A player picked up the zombie health ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家抓住了僵尸健康",
-      "TW": "一名玩家抓住了殭屍健康",
+      "CN": "一名玩家捡起了僵尸回血道具",
+      "TW": "一名玩家撿起了殭屍回血道具",
       "US": "A player picked up the zombie health",
-      "JP": "プレイヤーがゾンビの健康を奪った。",
-      "KR": "플레이어가 좀비 건강을 잡았습니다."
+      "JP": "プレイヤーがゾンビ回復アイテムを拾った。",
+      "KR": "플레이어가 좀비 회복 아이템을 획득했습니다."
     }
   },
   " Hold on for 20s ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保持20年代",
-      "TW": "保持20年代",
+      "CN": "坚持20秒",
+      "TW": "堅持20秒",
       "US": "Hold on for 20s",
-      "JP": "20年代に続く",
-      "KR": "20년 동안 계속  ⁇ 니다."
+      "JP": "20秒間持ちこたえろ。",
+      "KR": "20초 동안 버티세요."
     }
   },
   " Defend zombies for 20 seconds and wait for the door to open ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守僵尸20秒,等待门打开",
-      "TW": "防守殭屍20秒,等待門開啟",
+      "CN": "抵挡僵尸20秒，等待门打开",
+      "TW": "抵擋殭屍20秒，等待門開啟",
       "US": "Defend zombies for 20 seconds and wait for the door to open",
-      "JP": "ゾンビを20秒間守り、ドアが開くのを待つ。",
-      "KR": "좀비를 20초 동안 방어하고 문이 열리기를 기다리십시오."
+      "JP": "20秒間ゾンビを食い止め、扉が開くのを待て。",
+      "KR": "20초 동안 좀비를 막고 문이 열릴 때까지 기다리세요."
     }
   },
   " Don't let zombies break through the line of defense. Wait for the gate to close ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员拿起地面",
-      "TW": "一名球員拿起地面",
+      "CN": "一名玩家捡起了土属性道具",
+      "TW": "一名玩家撿起了土屬性道具",
       "US": "A player picked up soil",
-      "JP": "プレイヤーが土地を引き上げた。",
-      "KR": "플레이어가 땅을 잡았다."
+      "JP": "プレイヤーが土のアイテムを拾った。",
+      "KR": "플레이어가 흙 아이템을 획득했습니다."
     }
   },
   "A zombie has speed item": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一个僵尸有速度点",
-      "TW": "一個殭屍有速度點",
+      "CN": "一只僵尸获得了加速道具",
+      "TW": "一隻殭屍獲得了加速道具",
       "US": "A zombie has speed item",
-      "JP": "ゾンビにはスピードポイントがある。",
-      "KR": "좀비는 속도 항목을 가지고 있습니다."
+      "JP": "ゾンビが加速アイテムを取得した。",
+      "KR": "좀비가 속도 증가 아이템을 획득했습니다."
     }
   },
   " A player picked up lightning ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家拿起灯光",
-      "TW": "一名玩家拿起燈光",
+      "CN": "一名玩家捡起了雷电道具",
+      "TW": "一名玩家撿起了雷電道具",
       "US": "A player picked up lightning",
-      "JP": "プレイヤーがランプを上げた。",
-      "KR": "플레이어가 빛을 꺼냈다."
+      "JP": "プレイヤーが雷のアイテムを拾った。",
+      "KR": "플레이어가 번개 아이템을 획득했습니다."
     }
   },
   " A player has picked up healing ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员得到了治愈",
-      "TW": "一名球員得到了治癒",
+      "CN": "一名玩家捡起了治疗道具",
+      "TW": "一名玩家撿起了治療道具",
       "US": "A player has picked up healing",
-      "JP": "プレイヤーが癒しを得た。",
-      "KR": "한 선수가 치유를 받았다."
+      "JP": "プレイヤーが回復アイテムを拾った。",
+      "KR": "플레이어가 치유 아이템을 획득했습니다."
     }
   },
   "One player picked up the wind": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员拿起风。",
-      "TW": "一名球員拿起風。",
+      "CN": "一名玩家捡起了风属性道具",
+      "TW": "一名玩家撿起了風屬性道具",
       "US": "One player picked up the wind",
-      "JP": "ある選手が風を吹き上げた。",
-      "KR": "한 선수가 바람을 끌어 올렸다."
+      "JP": "プレイヤーが風のアイテムを拾った。",
+      "KR": "플레이어가 바람 아이템을 획득했습니다."
     }
   },
   " A player picked up the Incendiary Feather Immortal  ": {
@@ -148,10 +148,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名玩家拿起火焰不朽的火焰",
-      "TW": "一名玩家拿起火焰不朽的火焰",
+      "CN": "一名玩家获得了「Incendiary Feather Immortal」",
+      "TW": "一名玩家獲得了「Incendiary Feather Immortal」",
       "US": "A player picked up the Incendiary Feather Immortal",
-      "JP": "プレイヤーが消防火災の不死身を取り上げた。",
+      "JP": "プレイヤーが「Incendiary Feather Immortal」を取得した。",
       "KR": "플레이어가 ‘Incendiary Feather Immortal’을 획득했습니다."
     }
   },
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员拿起Gao Da",
-      "TW": "一名球員拿起Gao Da",
+      "CN": "一名玩家获得了 Gao Da",
+      "TW": "一名玩家獲得了 Gao Da",
       "US": "A player picked up the gao da",
-      "JP": "プレイヤーがガオを引き上げた。",
-      "KR": "한 플레이어가 가오 다를 잡았다."
+      "JP": "プレイヤーが「Gao Da」を取得した。",
+      "KR": "플레이어가 Gao Da를 획득했습니다."
     }
   },
   " 30s ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员拿起圆风",
-      "TW": "一名球員拿起圓風",
+      "CN": "一名玩家捡起了环形风道具",
+      "TW": "一名玩家撿起了環形風道具",
       "US": "A player picked up the circular wind",
-      "JP": "プレイヤーがサークル風を引き上げた。",
-      "KR": "플레이어가 서클 바람을 잡았다."
+      "JP": "プレイヤーが円環の風アイテムを取得した。",
+      "KR": "플레이어가 원형 바람 아이템을 획득했습니다."
     }
   },
   " Open the road in 25 seconds and hold your ground! ": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "25秒内打开路,保持你的地面!",
-      "TW": "25秒內開啟路,保持你的地面!",
+      "CN": "道路将在25秒后打开，守住阵地！",
+      "TW": "道路將在25秒後開啟，守住陣地！",
       "US": "Open the road in 25 seconds and hold your ground!",
-      "JP": "25秒で道を開け、地面を握りなさい!",
-      "KR": "25초 안에 길을 열고 땅을 잡으십시오!"
+      "JP": "25秒後に道が開く。持ち場を守れ！",
+      "KR": "25초 후 길이 열립니다. 위치를 사수하세요!"
     }
   },
   "10s": {
@@ -255,8 +255,8 @@
       "CN": "玩家拿起书",
       "TW": "玩家拿起書",
       "US": "A player has picked up the book",
-      "JP": "プレイヤーが本を取り上げた。",
-      "KR": "한 선수가 책을 꺼냈다."
+      "JP": "プレイヤーが本を拾った。",
+      "KR": "플레이어가 책을 획득했습니다."
     }
   },
   "say  good job! This book records how to unlock the switch and protect it ": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "说好工作!这本书记录了如何打开交换器并保护它",
-      "TW": "說好工作!這本書記錄瞭如何開啟交換器並保護它",
+      "CN": "干得好！这本书记载了如何解锁并保护开关。",
+      "TW": "幹得好！這本書記載了如何解鎖並保護開關。",
       "US": "say  good job! This book records how to unlock the switch and protect it",
-      "JP": "この本は、スイッチを解除し、それを保護する方法を記録します。",
-      "KR": "이 책은 스위치를 끄고 보호하는 방법을 기록합니다."
+      "JP": "よくやった！ この本にはスイッチを解除し、守る方法が記されている。",
+      "KR": "잘했습니다! 이 책에는 스위치를 잠금 해제하고 보호하는 방법이 기록되어 있습니다."
     }
   },
   " You need to throw it on the designated altar ": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "25秒内打开小门",
-      "TW": "25秒內開啟小門",
+      "CN": "小门将在25秒后打开",
+      "TW": "小門將在25秒後開啟",
       "US": "Open the small door in 25 seconds",
-      "JP": "25秒で小さなドアを開ける",
-      "KR": "25초 만에 작은 문을 열어보세요."
+      "JP": "小さな扉が25秒後に開きます。",
+      "KR": "25초 후 작은 문이 열립니다."
     }
   },
   " Break the small door, please wait ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打开小门,请等。",
-      "TW": "開啟小門,請等。",
+      "CN": "破坏小门，请等待",
+      "TW": "破壞小門，請等待",
       "US": "Break the small door, please wait",
-      "JP": "小さなドアを開けて、待ってください。",
-      "KR": "작은 문을 닫으십시오, 기다리십시오"
+      "JP": "小さな扉を壊せ。少し待て。",
+      "KR": "작은 문을 부수세요. 기다려 주세요."
     }
   },
   " Resist zombies for 30 seconds ": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一个球员拿起加奥的......",
-      "TW": "一個球員拿起加奧的......",
+      "CN": "-- 一名玩家获得了 Gao Da --",
+      "TW": "-- 一名玩家獲得了 Gao Da --",
       "US": "--A player picked up the gao da--",
-      "JP": "あるプレイヤーがガオを引き上げた・・・。",
-      "KR": "- 플레이어가 가오를 뽑았습니다-"
+      "JP": "-- プレイヤーが「Gao Da」を取得した --",
+      "KR": "-- 플레이어가 Gao Da를 획득했습니다 --"
     }
   },
   "-- A player picked up the Incendiary Feather Immortal -- ": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一个玩家拿起火焰不朽的火焰",
-      "TW": "一個玩家拿起火焰不朽的火焰",
+      "CN": "-- 一名玩家获得了「Incendiary Feather Immortal」 --",
+      "TW": "-- 一名玩家獲得了「Incendiary Feather Immortal」 --",
       "US": "-- A player picked up the Incendiary Feather Immortal --",
-      "JP": "あるプレイヤーが、消防火の不死身を引き取った。",
-      "KR": "- 플레이어가 불타는 불꽃 불멸을 잡았다 -"
+      "JP": "-- プレイヤーが「Incendiary Feather Immortal」を取得した --",
+      "KR": "-- 플레이어가 Incendiary Feather Immortal을 획득했습니다 --"
     }
   }
 }
