@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到大逃亡",
-      "TW": "歡迎來到大逃亡",
+      "CN": "欢迎来到 STARK ESCAPE",
+      "TW": "歡迎來到 STARK ESCAPE",
       "US": "WELCOME TO STARK ESCAPE",
-      "JP": "明るい脱出へようこそ。",
-      "KR": "큰 탈출을 환영합니다."
+      "JP": "STARK ESCAPEへようこそ！",
+      "KR": "STARK ESCAPE에 오신 것을 환영합니다!"
     }
   },
   "Map Creator Platin": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图 创作者 柏拉图",
-      "TW": "地圖 創作者 柏拉圖",
+      "CN": "地图作者：Platin",
+      "TW": "地圖作者：Platin",
       "US": "Map Creator Platin",
-      "JP": "マップ クリエイター プラチナ",
-      "KR": "지도 창조자 플라틴"
+      "JP": "マップ制作：Platin",
+      "KR": "맵 제작: Platin"
     }
   },
   "Test Server :  Mapeadores  GFL": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "拿起电梯之前,它离开。",
-      "TW": "拿起電梯之前,它離開。",
+      "CN": "赶在电梯离开前进入电梯！快跑！",
+      "TW": "趕在電梯離開前進入電梯！快跑！",
       "US": "Catch the elevator before it leaves. RUN",
-      "JP": "エレベーターを捕まえ、出る前にエレベーターを捕まえる。",
-      "KR": "엘리베이터를 잡고 떠나기 전에.RUN"
+      "JP": "エレベーターが出発する前に乗れ！走れ！",
+      "KR": "엘리베이터가 떠나기 전에 탑승해! 뛰어!"
     }
   },
   "The elevator door is opening. It will close in 15 seconds!!!": {
@@ -86,8 +86,8 @@
       "CN": "将在 5 秒后关闭！",
       "TW": "將在 5 秒後關閉！",
       "US": "It will close in 5 seconds!!!",
-      "JP": "5秒で終わります!!!",
-      "KR": "5초 안에 닫을 것 같아요!!"
+      "JP": "あと5秒で閉まります！",
+      "KR": "5초 후 닫힙니다!"
     }
   },
   "The elevator door is closing.": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门打开回来",
-      "TW": "門開啟回來",
+      "CN": "门已打开，快回去！",
+      "TW": "門已開啟，快回去！",
       "US": "Door opened GO BACK",
-      "JP": "ドアが開いて戻ってくる",
-      "KR": "문을 열고 다시 가라"
+      "JP": "ドアが開いた！戻れ！",
+      "KR": "문이 열렸어! 돌아가!"
     }
   },
   "Zombie tp 10 sec. RUN": {
@@ -190,7 +190,7 @@
       "CN": "僵尸将在10秒后传送，快跑！",
       "TW": "殭屍將在10秒後傳送，快跑！",
       "US": "Zombie tp 10 sec. RUN",
-      "JP": "ゾンビ tp 10 sec. RUN",
+      "JP": "ゾンビのテレポートまで10秒。走れ！",
       "KR": "좀비 순간이동까지 10초. 뛰어!"
     }
   },
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "到达电梯,它将在15秒内关闭。",
-      "TW": "到達電梯,它將在15秒內關閉。",
+      "CN": "进入电梯，15秒后将关闭！",
+      "TW": "進入電梯，15秒後將關閉！",
       "US": "Get in the elevator, it'll close in 15 seconds.",
-      "JP": "エレベーターに入ると、15秒で閉まります。",
-      "KR": "엘리베이터에 들어가면 15초 안에 닫습니다."
+      "JP": "エレベーターに乗れ！15秒後に閉まる！",
+      "KR": "엘리베이터에 타세요! 15초 후 문이 닫힙니다."
     }
   },
   "Run, run, run. 5 seconds left.": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "跑步,跑步,跑步5秒。",
-      "TW": "跑步,跑步,跑步5秒。",
+      "CN": "快跑快跑！只剩5秒！",
+      "TW": "快跑快跑！只剩5秒！",
       "US": "Run, run, run. 5 seconds left.",
-      "JP": "走り、走り、走り、残り5秒。",
-      "KR": "달리기, 달리기, 달리기 5초 남았습니다."
+      "JP": "走れ、走れ！残り5秒！",
+      "KR": "뛰어, 뛰어! 5초 남았어!"
     }
   },
   "to the next floor.": {
@@ -265,8 +265,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "到下层。",
-      "TW": "到下層。",
+      "CN": "前往下一层。",
+      "TW": "前往下一層。",
       "US": "to the next floor.",
       "JP": "次の階まで。",
       "KR": "다음 층에 가서."
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "完成Parkur",
-      "TW": "完成Parkur",
+      "CN": "完成跑酷。",
+      "TW": "完成跑酷。",
       "US": "Complete the parkour",
-      "JP": "パークアウトを完了",
-      "KR": "Parkour 완성"
+      "JP": "パルクールをクリアしろ！",
+      "KR": "파쿠르를 완료하세요."
     }
   },
   "After 10 seconds, the zombie gates will open.": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "快速完成停车。",
-      "TW": "快速完成停車。",
+      "CN": "快速完成跑酷！",
+      "TW": "快速完成跑酷！",
       "US": "Finish the parkour quickly.",
-      "JP": "パルコールをすぐに完成させます。",
-      "KR": "빠르게 파크를 마무리하십시오."
+      "JP": "急いでパルクールをクリアしろ！",
+      "KR": "신속히 파쿠르를 완료하세요!"
     }
   },
   "The easy way has been opened.": {
@@ -343,11 +343,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "不要防守跑步",
-      "TW": "不要防守跑步",
+      "CN": "别防守，快跑！",
+      "TW": "別防守，快跑！",
       "US": "don't defend run run",
-      "JP": "走るのを守らないで",
-      "KR": "달리기를 방어하지 마라"
+      "JP": "防衛するな！走れ！",
+      "KR": "방어하지 말고 뛰어!"
     }
   },
   "20 seconds left until the zombie teleports. RUN": {
@@ -359,8 +359,8 @@
       "CN": "还剩20秒僵尸就会传送，快跑！",
       "TW": "還剩20秒殭屍就會傳送，快跑！",
       "US": "20 seconds left until the zombie teleports. RUN",
-      "JP": "ゾンビのテレポートまで残る20秒。",
-      "KR": "좀비 텔레포트까지 20초 남았습니다."
+      "JP": "ゾンビのテレポートまで残り20秒。走れ！",
+      "KR": "좀비 순간이동까지 20초 남았습니다. 뛰어!"
     }
   },
   "Zombie tp 20 sec !": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在20秒内打开,点击点击。",
-      "TW": "門在20秒內開啟,點選點選。",
+      "CN": "门将在20秒后打开，走完迷宫！",
+      "TW": "門將在20秒後開啟，走完迷宮！",
       "US": "The door will open in 20 seconds. Finish the maze.",
-      "JP": "ドアは20秒で開きますので、閉じます。",
-      "KR": "문이 열리면 20초 안에 문을 열고 마무리합니다."
+      "JP": "ドアは20秒後に開く。迷路を抜けろ！",
+      "KR": "문은 20초 후 열립니다. 미로를 통과하세요!"
     }
   },
   "Door open, RUN RUN": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门,走路",
-      "TW": "開門,走路",
+      "CN": "门开了，快跑！",
+      "TW": "門開了，快跑！",
       "US": "Door open, RUN RUN",
-      "JP": "ドア開け、走る。",
-      "KR": "문이 열려 있고, 달리기"
+      "JP": "ドアが開いた！走れ！",
+      "KR": "문이 열렸어! 뛰어!"
     }
   },
   "Zombie tp 10 sec ! RUN": {
@@ -424,8 +424,8 @@
       "CN": "僵尸将在10秒后传送，快跑！",
       "TW": "殭屍將在10秒後傳送，快跑！",
       "US": "Zombie tp 10 sec ! RUN",
-      "JP": "ゾンビ トップ 10 秒! RUN",
-      "KR": "좀비 tp 10 초!"
+      "JP": "ゾンビのテレポートまで10秒。走れ！",
+      "KR": "좀비 순간이동까지 10초. 뛰어!"
     }
   },
   "The barrier will break in 15 seconds.": {
@@ -460,11 +460,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "无防御,跑步",
-      "TW": "無防禦,跑步",
+      "CN": "别防守，快跑！",
+      "TW": "別防守，快跑！",
       "US": "DONT DEFEND, RUN RUN RUN",
-      "JP": "無防備、走り回る",
-      "KR": "도전하지 말고, 도전하지 말고"
+      "JP": "防衛するな！走れ！",
+      "KR": "방어하지 말고 뛰어!"
     }
   },
   "zombie tp 10 sec, RUN RUN": {
@@ -476,8 +476,8 @@
       "CN": "僵尸将在10秒后传送，快跑！",
       "TW": "殭屍將在10秒後傳送，快跑！",
       "US": "zombie tp 10 sec, RUN RUN",
-      "JP": "ゾンビ tp 10 sec, RUN RUN",
-      "KR": "좀비 tp 10 sec, RUN RUN"
+      "JP": "ゾンビのテレポートまで10秒。走れ！",
+      "KR": "좀비 순간이동까지 10초. 뛰어!"
     }
   },
   "DONT DEFEND! RUN RUN": {
@@ -486,11 +486,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "不要走路!走路!",
-      "TW": "不要走路!走路!",
+      "CN": "别防守，快跑！",
+      "TW": "別防守，快跑！",
       "US": "DONT DEFEND! RUN RUN",
-      "JP": "走らない! 走らない! 走らない!",
-      "KR": "도전하지 마세요! 링크"
+      "JP": "防衛するな！走れ！",
+      "KR": "방어하지 말고 뛰어!"
     }
   },
   "The zombie barrier will break after 5 seconds.": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "到达电梯,它将在10秒内关闭。",
-      "TW": "到達電梯,它將在10秒內關閉。",
+      "CN": "进入电梯，10秒后将关闭！",
+      "TW": "進入電梯，10秒後將關閉！",
       "US": "Get in the elevator, it'll close in 10 seconds.",
-      "JP": "エレベーターに入ると、10秒で閉まります。",
-      "KR": "엘리베이터에 들어가면 10초 안에 닫습니다."
+      "JP": "エレベーターに乗れ！10秒後に閉まる！",
+      "KR": "엘리베이터에 타세요! 10초 후 문이 닫힙니다."
     }
   },
   "Run Run, The elevator will close in 10 seconds.": {
@@ -564,10 +564,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "跑步,电梯将在10秒内关闭。",
-      "TW": "跑步,電梯將在10秒內關閉。",
+      "CN": "快跑，电梯将在10秒后关闭！",
+      "TW": "快跑，電梯將在10秒後關閉！",
       "US": "Run Run, The elevator will close in 10 seconds.",
-      "JP": "エレベーターは10秒で閉まります。",
+      "JP": "走れ！エレベーターは10秒後に閉まる！",
       "KR": "어서 뛰어! 엘리베이터 문이 10초 후 닫힌다"
     }
   },
@@ -619,7 +619,7 @@
       "CN": "测试服务器:Mapeadores 和 GFL",
       "TW": "測試伺服器:Mapeadores 和 GFL",
       "US": "Test Server :  Mapeadores | GFL",
-      "JP": "テストサーバー : Mapeadores ワイン GFL",
+      "JP": "テストサーバー：Mapeadores | GFL",
       "KR": "테스트 서버: Mapeadores | GFL"
     }
   }

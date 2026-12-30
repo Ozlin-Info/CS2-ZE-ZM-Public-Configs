@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谢谢:卡门和斯特鲁基和爵士人",
-      "TW": "謝謝:卡門和斯特魯基和爵士人",
+      "CN": "感谢：Kaemon、Struki 和 Jazzman",
+      "TW": "感謝：Kaemon、Struki 和 Jazzman",
       "US": "Thanks: Kaemon and Struki and Jazzman",
-      "JP": "ありがとう:カエモンとストルキとジャズマン",
-      "KR": "감사: 카몬과 스트루키와 재즈맨"
+      "JP": "感謝：Kaemon、Struki、Jazzman",
+      "KR": "감사: Kaemon, Struki, Jazzman"
     }
   },
   "Thanks To: The SteamGamers Community": {
@@ -57,10 +57,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内升降",
-      "TW": "5秒內升降",
+      "CN": "升降机将在5秒后出发",
+      "TW": "升降機將在5秒後出發",
       "US": "Lift Departing in 5 Seconds",
-      "JP": "エレベーターが5秒で離れる",
+      "JP": "リフトは5秒後に出発します。",
       "KR": "엘리베이터가 5초 만에 출발합니다."
     }
   },
@@ -99,8 +99,8 @@
       "CN": "APC在5秒内启动",
       "TW": "APC在5秒內啟動",
       "US": "APC Starting in 5 Seconds",
-      "JP": "APCは5秒で始まる。",
-      "KR": "APC 5초 만에 시작"
+      "JP": "APCは5秒後に発進します。",
+      "KR": "APC는 5초 후 출발합니다."
     }
   },
   "Stay Within the APC's Interior": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "12秒进入外部",
-      "TW": "12秒進入外部",
+      "CN": "请在12秒内进入前哨站",
+      "TW": "請在12秒內進入前哨站",
       "US": "12 Seconds to Enter the Outpost",
-      "JP": "12秒間入り出し",
-      "KR": "12초가 밖으로 들어가기"
+      "JP": "12秒以内に前哨基地に入れ！",
+      "KR": "12초 안에 전초 기지에 들어가세요."
     }
   }
 }

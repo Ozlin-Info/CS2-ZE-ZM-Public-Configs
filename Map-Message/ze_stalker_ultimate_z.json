@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图不太可爱,需要良好的ZE技能和良好的团队游戏",
-      "TW": "地圖不太可愛,需要良好的ZE技能和良好的團隊遊戲",
+      "CN": "这张地图并不简单，需要良好的 ZE 技巧和团队配合。",
+      "TW": "這張地圖並不簡單，需要良好的 ZE 技巧和團隊配合。",
       "US": "The map isn't eazy. It needs good ZE skills and good teamplay",
-      "JP": "地図はエアジではありません.それは良いZEスキルと良いチームプレイが必要です。",
-      "KR": "지도는 흥미롭지 않습니다.그것은 좋은 ZE 기술과 좋은 팀 플레이가 필요합니다."
+      "JP": "このマップは簡単ではありません。ZEの技術とチームワークが必要です。",
+      "KR": "이 맵은 쉽지 않습니다. ZE 실력과 팀워크가 필요합니다."
     }
   },
   "Gate 3 will open in 8 seconds": {
@@ -60,8 +60,8 @@
       "CN": "有玩家拾取了肉块。",
       "TW": "有玩家拾取了肉塊。",
       "US": "A player picked up meatchunk",
-      "JP": "プレーヤーがメイチンクを引き上げた",
-      "KR": "플레이어가 Meatchunk을 뽑았다."
+      "JP": "プレイヤーがMeatchunkを拾いました。",
+      "KR": "플레이어가 Meatchunk를 획득했습니다."
     }
   },
   "Gate 2 will open in 8 seconds": {
@@ -151,8 +151,8 @@
       "CN": "玩家拿起一块肉",
       "TW": "玩家拿起一塊肉",
       "US": "A player picked up a piece of flesh",
-      "JP": "プレイヤーが肉の一部を取り出した。",
-      "KR": "한 선수가 고기 한 조각을 잡았다."
+      "JP": "プレイヤーが肉片を拾いました。",
+      "KR": "플레이어가 살점 하나를 획득했습니다."
     }
   },
   "A player picked up spikeball": {
@@ -164,8 +164,8 @@
       "CN": "玩家拿起Spikeball",
       "TW": "玩家拿起Spikeball",
       "US": "A player picked up spikeball",
-      "JP": "プレイヤーがスピックボールを獲得",
-      "KR": "플레이어가 스파이볼을 잡았다."
+      "JP": "プレイヤーがSpikeballを拾いました。",
+      "KR": "플레이어가 Spikeball을 획득했습니다."
     }
   },
   "The electricity in on. You can push the panels to open the gates": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电力在上,你可以推板打开门",
-      "TW": "電力在上,你可以推板開啟門",
+      "CN": "电源已接通，可以按控制面板打开大门。",
+      "TW": "電源已接通，可以按控制面板開啟大門。",
       "US": "The electricity in on. You can push the panels to open the gates",
-      "JP": "電気入り:パネルを押してドアを開ける",
-      "KR": "전기가 켜져 있습니다.당신은 문을 열기 위해 패널을 밀어"
+      "JP": "電源が入りました。操作パネルを押すとゲートを開けられます。",
+      "KR": "전원이 켜졌습니다. 제어 패널을 눌러 게이트를 열 수 있습니다."
     }
   },
   "The gate 1 will open in 30 seconds": {
@@ -203,8 +203,8 @@
       "CN": "保持这个位置5秒",
       "TW": "保持這個位置5秒",
       "US": "Hold this position for 5 seconds",
-      "JP": "このポジションを5秒間保つ。",
-      "KR": "이 위치를 5 초 동안 유지하십시오."
+      "JP": "この場所を5秒間守れ！",
+      "KR": "이 위치를 5초 동안 방어하세요!"
     }
   },
   "AFK players will teleport to the grass in ten seconds": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "关门开门前保持10秒",
-      "TW": "關門開門前保持10秒",
+      "CN": "守住10秒，等待大门打开。",
+      "TW": "守住10秒，等待大門開啟。",
       "US": "Hold for 10 seconds before the gates open",
-      "JP": "ドアが開く前に10秒間保管する。",
-      "KR": "문이 열리기 전에 10초 동안 유지하세요."
+      "JP": "ゲートが開くまで10秒間持ちこたえろ！",
+      "KR": "게이트가 열릴 때까지 10초 동안 버텨!"
     }
   },
   "Let's go. The zombie will be blocked for ten seconds": {
@@ -268,8 +268,8 @@
       "CN": "地图授权来自Ruby",
       "TW": "地圖授權來自Ruby",
       "US": "Map port authorised by Ruby",
-      "JP": "地図はRubyから許可されています",
-      "KR": "지도에서 허가 Ruby"
+      "JP": "Rubyからマップの使用許可を得ています。",
+      "KR": "Ruby의 허가를 받은 맵입니다."
     }
   },
   "地图更改意见出自Ruby": {
@@ -281,8 +281,8 @@
       "CN": "地图更改意见出自Ruby",
       "TW": "地圖更改意見出自Ruby",
       "US": "Map update suggestions from Ruby",
-      "JP": "地図の変更はRubyから",
-      "KR": "지도 변경 의견에서 Ruby"
+      "JP": "マップの変更に関する提案はRubyによるものです。",
+      "KR": "맵 변경 제안은 Ruby가 제공했습니다."
     }
   }
 }

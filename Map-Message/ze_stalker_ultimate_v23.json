@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图不太可爱,需要良好的ZE技能和良好的团队游戏",
-      "TW": "地圖不太可愛,需要良好的ZE技能和良好的團隊遊戲",
+      "CN": "这张地图并不简单，需要良好的 ZE 技巧和团队配合。",
+      "TW": "這張地圖並不簡單，需要良好的 ZE 技巧和團隊配合。",
       "US": "The map isn't eazy. It needs good ZE skills and good teamplay",
-      "JP": "地図はエアジではありません.それは良いZEスキルと良いチームプレイが必要です。",
-      "KR": "지도는 흥미롭지 않습니다.그것은 좋은 ZE 기술과 좋은 팀 플레이가 필요합니다."
+      "JP": "このマップは簡単ではありません。ZEの技術とチームワークが必要です。",
+      "KR": "이 맵은 쉽지 않습니다. ZE 실력과 팀워크가 필요합니다."
     }
   },
   "Map by gleb_erilov(Headshooter.SC) Special thanks to HaRyDe POMKA Said Z-O-M-B-I-E": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "以容器中输入 mat_colorcorrection 1 以获得动态效应!!!",
-      "TW": "以容器中輸入 mat_colorcorrection 1 以獲得動態效應!!!",
+      "CN": "在控制台输入 mat_colorcorrection 1 以获得动态效果！",
+      "TW": "在主控台輸入 mat_colorcorrection 1 以獲得動態效果！",
       "US": "Type in console mat_colorcorrection 1 for dynamic effects!!",
-      "JP": "ダイナミックエフェクトのためのコンソールのマット_colorcorrection 1 タイプ!!",
-      "KR": "동적 효과를 위한 mat_colorcorrection 1 컨솔의 타입!!"
+      "JP": "動的なエフェクトを有効にするにはコンソールに mat_colorcorrection 1 と入力してください！",
+      "KR": "동적 효과를 사용하려면 콘솔에 mat_colorcorrection 1을 입력하세요!"
     }
   },
   "A player picked up fireball": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一名球员拿起火球",
-      "TW": "一名球員拿起火球",
+      "CN": "有玩家拾取了火球。",
+      "TW": "有玩家拾取了火球。",
       "US": "A player picked up fireball",
-      "JP": "プレイヤーがファイアボールを引き上げた。",
-      "KR": "플레이어가 화재 공을 잡았다."
+      "JP": "プレイヤーがファイアボールを拾いました。",
+      "KR": "플레이어가 파이어볼을 획득했습니다."
     }
   },
   "Lab door 1 will open in 11 seconds": {
