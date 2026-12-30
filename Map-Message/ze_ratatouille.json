@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第1级村庄",
-      "TW": "第1級村莊",
+      "CN": "第1关：村庄",
+      "TW": "第1關：村莊",
       "US": "Level 1  Village",
-      "JP": "レベル1 村",
-      "KR": "레벨 1 마을"
+      "JP": "ステージ1：村",
+      "KR": "1단계: 마을"
     }
   },
   "Map By R1cko27": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你需要到达阿特克。",
-      "TW": "你需要到達阿特克。",
+      "CN": "你们需要前往阁楼。",
+      "TW": "你們需要前往閣樓。",
       "US": "You need to get to the attic",
-      "JP": "あなたはアティクスに到達する必要があります。",
-      "KR": "당신은 아티크에 도달해야합니다."
+      "JP": "屋根裏部屋まで行く必要がある。",
+      "KR": "다락방으로 가야 한다."
     }
   },
   "Take the stairs carefully": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "把楼梯小心",
-      "TW": "把樓梯小心",
+      "CN": "小心走楼梯。",
+      "TW": "小心走樓梯。",
       "US": "Take the stairs carefully",
-      "JP": "階段を慎重に",
-      "KR": "계단을 조심스럽게 밟으십시오."
+      "JP": "階段は慎重に進め。",
+      "KR": "계단을 조심해서 이동해."
     }
   },
   "Need to knock a nail out of the wall to go further": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "需要从墙上打一个指甲,才能走得更远。",
-      "TW": "需要從牆上打一個指甲,才能走得更遠。",
+      "CN": "需要把墙上的一颗钉子敲出来才能继续前进。",
+      "TW": "需要把牆上的一顆釘子敲出來才能繼續前進。",
       "US": "Need to knock a nail out of the wall to go further",
-      "JP": "壁からナイフを叩き、さらに進む必要がある。",
-      "KR": "더 나아가기 위해 벽에서 손톱을 떨어 뜨릴 필요가 있습니다."
+      "JP": "先へ進むには壁の釘を叩いて抜く必要がある。",
+      "KR": "더 나아가려면 벽에 박힌 못을 쳐서 빼야 한다."
     }
   },
   "Give me a few seconds.": {
@@ -86,7 +86,7 @@
       "CN": "给我几秒钟。",
       "TW": "給我幾秒鐘。",
       "US": "Give me a few seconds.",
-      "JP": "数秒をあげてくれ。",
+      "JP": "少し待ってくれ。",
       "KR": "나에게 몇 초를 주세요."
     }
   },
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "快速放下",
-      "TW": "快速放下",
+      "CN": "快离开！",
+      "TW": "快離開！",
       "US": "Leave quickly",
-      "JP": "早速放置",
-      "KR": "빠르게 떠나"
+      "JP": "急いで離れろ！",
+      "KR": "빨리 떠나!"
     }
   },
   "Be careful, you can easily fall here": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "要小心,你可以轻松地掉下来。",
-      "TW": "要小心,你可以輕鬆地掉下來。",
+      "CN": "小心，这里很容易掉下去。",
+      "TW": "小心，這裡很容易掉下去。",
       "US": "Be careful, you can easily fall here",
-      "JP": "気をつけて、簡単にここに落ちる。",
-      "KR": "조심하십시오, 당신은 쉽게 여기에 떨어질 수 있습니다."
+      "JP": "気をつけろ。ここは落ちやすい。",
+      "KR": "조심해. 여기서 쉽게 떨어질 수 있어."
     }
   },
   "We probably won't be able to get into the attic.": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "也许我们不会进入阿特克。",
-      "TW": "也許我們不會進入阿特克。",
+      "CN": "我们可能进不了阁楼。",
+      "TW": "我們可能進不了閣樓。",
       "US": "We probably won't be able to get into the attic.",
-      "JP": "おそらく、我々はアトリックに入ることはできません。",
-      "KR": "아마도 우리는 아테네에 들어갈 수 없을 것입니다."
+      "JP": "おそらく屋根裏部屋には入れない。",
+      "KR": "아마 다락방에는 들어갈 수 없을 거야."
     }
   },
   "Just give me a few seconds, maybe I can break the bars.": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "给我几秒钟,也许我可以打破酒吧。",
-      "TW": "給我幾秒鐘,也許我可以打破酒吧。",
+      "CN": "给我几秒钟，也许我能打破栅栏。",
+      "TW": "給我幾秒鐘，也許我能打破柵欄。",
       "US": "Just give me a few seconds, maybe I can break the bars.",
-      "JP": "数秒も渡して、バーを壊すかもしれない。",
-      "KR": "그냥 몇 초만 주고, 어쩌면 나는 바를 깨뜨릴 수 있을지도 모른다."
+      "JP": "少し待ってくれ。柵を壊せるかもしれない。",
+      "KR": "몇 초만 줘. 철창을 부술 수 있을지도 몰라."
     }
   },
   "Wait a couple more seconds, everything is almost ready": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待几秒钟,一切都准备好了。",
-      "TW": "等待幾秒鐘,一切都準備好了。",
+      "CN": "再等几秒，一切就快准备好了。",
+      "TW": "再等幾秒，一切就快準備好了。",
       "US": "Wait a couple more seconds, everything is almost ready",
-      "JP": "数秒待って、ほぼすべてが準備が整った。",
-      "KR": "몇 초 더 기다리면 모든 것이 거의 준비되어 있습니다."
+      "JP": "あと数秒待ってくれ。準備はもう少しで整う。",
+      "KR": "몇 초만 더 기다려. 거의 준비됐어."
     }
   },
   "The gate is broken, jump into the attic!": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门被打破,跳进了火箭!",
-      "TW": "門被打破,跳進了火箭!",
+      "CN": "栅门已破坏，跳进阁楼！",
+      "TW": "柵門已破壞，跳進閣樓！",
       "US": "The gate is broken, jump into the attic!",
-      "JP": "ゲートが壊れて、アティックに飛び込む!",
-      "KR": "문이 찢어지고, 아티크에 뛰어들어!"
+      "JP": "柵が壊れた。屋根裏部屋へ飛び込め！",
+      "KR": "문이 부서졌다. 다락방으로 뛰어들어!"
     }
   },
   "It's quite dusty here": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这里很脏",
-      "TW": "這裡很髒",
+      "CN": "这里灰尘挺多。",
+      "TW": "這裡灰塵挺多。",
       "US": "It's quite dusty here",
-      "JP": "ここはかなり汚い。",
-      "KR": "여기서 꽤 먼지입니다."
+      "JP": "ここはかなりほこりっぽい。",
+      "KR": "여긴 먼지가 꽤 많군."
     }
   },
   "Drop the cans on your way": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "把盒子扔在你的路上",
-      "TW": "把盒子扔在你的路上",
+      "CN": "沿途把罐子放下来。",
+      "TW": "沿途把罐子放下來。",
       "US": "Drop the cans on your way",
-      "JP": "あなたの道に箱を投げ込む",
-      "KR": "당신의 길에 상자를 던져라"
+      "JP": "途中の缶を落としていけ。",
+      "KR": "가는 길에 깡통을 떨어뜨려."
     }
   },
   "Need to get this piece of wood out of the way": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "需要把这块木材从路上拿出来。",
-      "TW": "需要把這塊木材從路上拿出來。",
+      "CN": "需要移开这块挡路的木头。",
+      "TW": "需要移開這塊擋路的木頭。",
       "US": "Need to get this piece of wood out of the way",
-      "JP": "この木を道から抜け出す必要がある。",
-      "KR": "이 나무 조각을 길에서 벗어나야 한다."
+      "JP": "道を塞いでいるこの木片をどける必要がある。",
+      "KR": "길을 막고 있는 나무 조각을 치워야 한다."
     }
   },
   "Give me 29 seconds.": {
@@ -229,7 +229,7 @@
       "CN": "给我29秒。",
       "TW": "給我29秒。",
       "US": "Give me 29 seconds.",
-      "JP": "29秒を渡す。",
+      "JP": "29秒待ってくれ。",
       "KR": "29초를 주세요."
     }
   },
@@ -242,8 +242,8 @@
       "CN": "你可以继续前进。",
       "TW": "你可以繼續前進。",
       "US": "You can move on.",
-      "JP": "動くことができる。",
-      "KR": "계속 움직일 수 있습니다."
+      "JP": "先へ進める。",
+      "KR": "계속 전진해도 돼."
     }
   },
   "This box is too high, you won't be able to climb it just like that": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这个盒子太高了,你不会像那样爬上它。",
-      "TW": "這個盒子太高了,你不會像那樣爬上它。",
+      "CN": "这个箱子太高了，直接爬不上去。",
+      "TW": "這個箱子太高了，直接爬不上去。",
       "US": "This box is too high, you won't be able to climb it just like that",
-      "JP": "このボックスは高すぎて、あなたはそれと同じように登ることができません。",
-      "KR": "이 상자는 너무 높습니다, 당신은 그것처럼 올라갈 수 없습니다."
+      "JP": "この箱は高すぎて、そのままでは登れない。",
+      "KR": "이 상자는 너무 높아서 그냥 올라갈 수 없어."
     }
   },
   "You need to move the book lying on the table to this box": {
@@ -268,8 +268,8 @@
       "CN": "你需要将桌子上的书移动到这个盒子。",
       "TW": "你需要將桌子上的書移動到這個盒子。",
       "US": "You need to move the book lying on the table to this box",
-      "JP": "テーブルに横たわる本をこのボックスに移動する必要があります。",
-      "KR": "이 상자에 테이블 위에있는 책을 이동해야합니다."
+      "JP": "テーブルの上にある本をこの箱のところまで移動させる必要がある。",
+      "KR": "탁자 위에 놓인 책을 이 상자로 옮겨야 한다."
     }
   },
   "Great job, get out of the attic!": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "很棒的工作,走出火箭!",
-      "TW": "很棒的工作,走出火箭!",
+      "CN": "干得好，离开阁楼！",
+      "TW": "做得好，離開閣樓！",
       "US": "Great job, get out of the attic!",
-      "JP": "素晴らしい仕事で、アトリックから抜け出せ!",
-      "KR": "훌륭한 작업, 아티스트에서 벗어나십시오!"
+      "JP": "よくやった、屋根裏部屋から出ろ！",
+      "KR": "잘했어, 다락방에서 나가!"
     }
   },
   "Go down carefully on the black wire": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "仔细下载黑线",
-      "TW": "仔細下載黑線",
+      "CN": "沿着黑色电线小心下去。",
+      "TW": "沿著黑色電線小心下去。",
       "US": "Go down carefully on the black wire",
-      "JP": "ブラックワイヤーに注意深く降りて",
-      "KR": "검은 끈에 조심스럽게 내려가십시오."
+      "JP": "黒いワイヤーを伝って慎重に降りろ。",
+      "KR": "검은 전선을 타고 조심해서 내려가."
     }
   },
   "We need to get to the red gazebo": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我们必须到达红色加西博",
-      "TW": "我們必須到達紅色加西博",
+      "CN": "我们需要前往红色凉亭。",
+      "TW": "我們需要前往紅色涼亭。",
       "US": "We need to get to the red gazebo",
-      "JP": "赤いガゼボに到達する必要がある。",
-      "KR": "우리는 붉은 가제보에 도달해야합니다."
+      "JP": "赤い東屋まで行く必要がある。",
+      "KR": "빨간 정자로 가야 한다."
     }
   },
   "Give me 29 seconds, I'll stretch the rope": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "给我29秒,我会伸出绳子。",
-      "TW": "給我29秒,我會伸出繩子。",
+      "CN": "给我29秒，我会把绳子拉开。",
+      "TW": "給我29秒，我會把繩子拉開。",
       "US": "Give me 29 seconds, I'll stretch the rope",
-      "JP": "29秒もあげて、僕は ⁇ を伸ばす。",
-      "KR": "나에게 29초를 주고, 나는 꼬리를 뻗을 것이다."
+      "JP": "29秒待ってくれ。ロープを張る。",
+      "KR": "29초만 기다려. 밧줄을 팽팽하게 당길게."
     }
   },
   "Run away": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "跑步",
-      "TW": "跑步",
+      "CN": "快逃！",
+      "TW": "快逃！",
       "US": "Run away",
-      "JP": "逃げる",
-      "KR": "달리기"
+      "JP": "逃げろ！",
+      "KR": "도망쳐!"
     }
   },
   "This nut is stuck in the pipe": {
@@ -346,8 +346,8 @@
       "CN": "这颗坚果卡在管道里了",
       "TW": "這顆堅果卡在管道里了",
       "US": "This nut is stuck in the pipe",
-      "JP": "このノートはパイプに閉じ込められている。",
-      "KR": "이 노트는 파이프에 갇혀있다"
+      "JP": "この木の実がパイプに詰まっている。",
+      "KR": "이 견과류가 파이프에 끼어 있다."
     }
   },
   "It's going to take me a while to get him out of there.": {
@@ -356,11 +356,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我需要一段时间才能把他从那里拿出来。",
-      "TW": "我需要一段時間才能把他從那裡拿出來。",
+      "CN": "我得花点时间才能把它弄出来。",
+      "TW": "我得花點時間才能把它弄出來。",
       "US": "It's going to take me a while to get him out of there.",
-      "JP": "そこから彼を引き出すのにしばらくかかります。",
-      "KR": "나는 그를 그곳에서 벗어나기 위해 잠시 걸릴 것이다."
+      "JP": "これを引き抜くには少し時間がかかる。",
+      "KR": "그걸 빼내려면 시간이 좀 걸려."
     }
   },
   "Hold 28 seconds": {
@@ -382,11 +382,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "好,管道开放,跳下!",
-      "TW": "好,管道開放,跳下!",
+      "CN": "太好了，管道打开了，跳下去！",
+      "TW": "太好了，管道打開了，跳下去！",
       "US": "Great, the pipe is open, jump down!",
-      "JP": "パイプがオープン、ジャンプ!",
-      "KR": "좋은, 파이프는 열려있다, 점프!"
+      "JP": "よし、パイプが開いた。飛び降りろ！",
+      "KR": "좋아, 파이프가 열렸다. 뛰어내려!"
     }
   },
   "You need to go right into the barn": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你需要直接进入小孩。",
-      "TW": "你需要直接進入小孩。",
+      "CN": "你们需要直接进入谷仓。",
+      "TW": "你們需要直接進入穀倉。",
       "US": "You need to go right into the barn",
-      "JP": "赤ちゃんに直接入る必要がある。",
-      "KR": "당신은 바로 아이 안으로 들어가야합니다."
+      "JP": "そのまま納屋に入る必要がある。",
+      "KR": "곧장 헛간으로 들어가야 한다."
     }
   },
   "There is a box on your way, you need to move it forward to pass": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "有一盒在你的路上,你需要把它移动到前面,通过",
-      "TW": "有一盒在你的路上,你需要把它移動到前面,透過",
+      "CN": "前面有个箱子，需要把它往前推才能通过。",
+      "TW": "前面有個箱子，需要把它往前推才能通過。",
       "US": "There is a box on your way, you need to move it forward to pass",
-      "JP": "あなたの道には箱があり、あなたはそれを前進させる必要があります。",
-      "KR": "당신의 길에 상자가 있고, 당신은 그것을 앞으로 움직여야합니다."
+      "JP": "道を塞ぐ箱を前に押せば通れる。",
+      "KR": "길을 막는 상자를 앞으로 밀어야 지나갈 수 있다."
     }
   },
   "The passage is open, leave through the hole in the wall and go right": {
@@ -421,8 +421,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "通道是开放的,离开墙上的洞,走向右边。",
-      "TW": "通道是開放的,離開牆上的洞,走向右邊。",
+      "CN": "通道打开了，穿过墙上的洞后向右走。",
+      "TW": "通道打開了，穿過牆上的洞後向右走。",
       "US": "The passage is open, leave through the hole in the wall and go right",
       "JP": "通路が開いて、壁の穴を通り抜け、右に進む。",
       "KR": "통로가 열려 있고, 벽에 있는 구멍을 통과하고 오른쪽으로 가십시오."
@@ -451,7 +451,7 @@
       "TW": "殭屍將在 10 秒後傳送！",
       "US": "Zombie tp at 10 seconds",
       "JP": "10 秒後にゾンビが転送される！",
-      "KR": "10초 만에 좀비 tp"
+      "KR": "10초 후 좀비가 순간이동합니다!"
     }
   },
   "This pipe is closed, give me 20 seconds to open it": {
@@ -463,8 +463,8 @@
       "CN": "这个管是关闭的,给我20秒打开它",
       "TW": "這個管是關閉的,給我20秒開啟它",
       "US": "This pipe is closed, give me 20 seconds to open it",
-      "JP": "このパイプは閉じられ、開けるのに20秒を与える。",
-      "KR": "이 파이프는 닫혀있다, 그것을 열기 위해 20 초를 주십시오"
+      "JP": "このパイプは閉じている。開けるまで20秒待ってくれ。",
+      "KR": "파이프가 닫혀 있어. 여는 데 20초만 줘."
     }
   },
   "Level 1 passed!": {
@@ -476,8 +476,8 @@
       "CN": "第 1 关已通过！",
       "TW": "第 1 關已通過！",
       "US": "Level 1 passed!",
-      "JP": "レベル1が終了!",
-      "KR": "레벨 1이 지나갔다!"
+      "JP": "ステージ1クリア！",
+      "KR": "1단계 클리어!"
     }
   },
   "Level 2  Sewerage": {
@@ -489,8 +489,8 @@
       "CN": "第 2 关：下水道",
       "TW": "第 2 關：下水道",
       "US": "Level 2  Sewerage",
-      "JP": "レベル2 シェアリング",
-      "KR": "레벨 2 수영장"
+      "JP": "ステージ2：下水道",
+      "KR": "2단계: 하수도"
     }
   },
   "Welcome to the sewers!": {
@@ -512,11 +512,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你需要进入管道右边,在水下。",
-      "TW": "你需要進入管道右邊,在水下。",
+      "CN": "你们需要进入右侧水下的管道。",
+      "TW": "你們需要進入右側水下的管道。",
       "US": "You need to get into the pipe on the right, which is under water",
-      "JP": "右側に水の下にある管に入る必要があります。",
-      "KR": "당신은 물 아래에있는 오른쪽에있는 파이프에 들어가야합니다."
+      "JP": "右側の水中にあるパイプに入る必要がある。",
+      "KR": "오른쪽 물속에 있는 파이프로 들어가야 한다."
     }
   },
   "To do this, you will have to lower the water level": {
@@ -528,8 +528,8 @@
       "CN": "要做到这一点,你将不得不降低水位。",
       "TW": "要做到這一點,你將不得不降低水位。",
       "US": "To do this, you will have to lower the water level",
-      "JP": "これを行うには、水分を下げる必要があります。",
-      "KR": "이 작업을 수행하려면 물 수준을 낮추어야합니다."
+      "JP": "そのためには水位を下げる必要がある。",
+      "KR": "그러려면 수위를 낮춰야 한다."
     }
   },
   "Let's get started. First, break the pipe that glows blue": {
@@ -541,8 +541,8 @@
       "CN": "首先,打破闪烁蓝色的管道。",
       "TW": "首先,打破閃爍藍色的管道。",
       "US": "Let's get started. First, break the pipe that glows blue",
-      "JP": "まずは、青い光を輝かせるパイプを壊す。",
-      "KR": "먼저, 파란색을 빛나는 파이프를 깨뜨리십시오."
+      "JP": "まず青く光るパイプを壊せ。",
+      "KR": "먼저 파란빛이 나는 파이프를 부숴."
     }
   },
   "Good job, the water level has started to decrease": {
@@ -551,11 +551,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "好工作,水水平开始下降",
-      "TW": "好工作,水水平開始下降",
+      "CN": "干得好，水位开始下降了。",
+      "TW": "做得好，水位開始下降了。",
       "US": "Good job, the water level has started to decrease",
-      "JP": "良い仕事、水位が下がり始めました。",
-      "KR": "좋은 일, 물 수준이 떨어지기 시작했습니다."
+      "JP": "よくやった。水位が下がり始めた。",
+      "KR": "잘했어. 수위가 내려가기 시작했어."
     }
   },
   "Now go up the ladder on the right": {
@@ -564,8 +564,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走上楼梯右边",
-      "TW": "走上樓梯右邊",
+      "CN": "现在爬上右边的梯子。",
+      "TW": "現在爬上右邊的梯子。",
       "US": "Now go up the ladder on the right",
       "JP": "右側のはしごを登れ。",
       "KR": "이제 오른쪽 사다리로 올라가세요."
@@ -577,11 +577,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "现在你需要打破两个持有者,它们被标记为蓝色",
-      "TW": "現在你需要打破兩個持有者,它們被標記為藍色",
+      "CN": "现在需要打破两个标为蓝色的固定件。",
+      "TW": "現在需要打破兩個標為藍色的固定件。",
       "US": "Now you need to break two holders, they are marked in blue",
-      "JP": "二つのハンドルを壊す必要があるので、ブルーでマークされています。",
-      "KR": "이제 두 개의 소유자를 깨야합니다, 그들은 파란색으로 표시됩니다"
+      "JP": "次は青く印が付いた二つの固定具を壊せ。",
+      "KR": "이제 파란색으로 표시된 고정 장치 두 개를 부숴야 한다."
     }
   },
   "Level 1 - Village": {
@@ -590,8 +590,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第1章 村子",
-      "TW": "第1章 村子",
+      "CN": "第1关：村庄",
+      "TW": "第1關：村莊",
       "US": "Level 1 - Village",
       "JP": "レベル1 - 村",
       "KR": "레벨 1 - 마을"
