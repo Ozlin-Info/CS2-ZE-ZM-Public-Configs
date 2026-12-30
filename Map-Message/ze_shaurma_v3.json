@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "=== 地图故障模式是 Harmonious 模式 ===",
-      "TW": "=== 地圖故障模式是 Harmonious 模式 ===",
+      "CN": "=== 地图默认模式为和谐模式 ===",
+      "TW": "=== 地圖預設模式為和諧模式 ===",
       "US": "=== The map defult mode is Harmonious mode ===",
       "JP": "=== 地図デフルトモードはハーモニーモード===",
-      "KR": "=== 지도의 변동 모드는 Harmonious 모드 ==="
+      "KR": "=== 맵의 기본 모드는 조화 모드입니다. ==="
     }
   },
   "=== If you want to play Original Mode,you can Find Choose area and stand there ===": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "=== 如果你想播放原始模式,你可以找到选择区域并站在那里 ===",
-      "TW": "=== 如果你想播放原始模式,你可以找到選擇區域並站在那裡 ===",
+      "CN": "=== 若想游玩原版模式，请找到模式选择区并站在其中 ===",
+      "TW": "=== 若想遊玩原版模式，請找到模式選擇區並站在其中 ===",
       "US": "=== If you want to play Original Mode,you can Find Choose area and stand there ===",
-      "JP": "=== オリジナルモードをプレイしたい場合は、エリアを選択してそこに立つことができます ===",
-      "KR": "=== 원본 모드를 재생하고 싶다면 선택 영역을 찾고 거기에 서있을 수 있습니다 ==="
+      "JP": "=== オリジナルモードで遊ぶには、モード選択エリアに立ってください。 ===",
+      "KR": "=== 오리지널 모드를 플레이하려면 모드 선택 구역에 서세요. ==="
     }
   },
   "=== If the number of players choosing Original Mode more than Harmonious mode.The Game will start with Choose Original Mode ===": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "=== 如果玩家选择原始模式的数量超过 Harmonious 模式,游戏将以选择原始模式开始 ===",
-      "TW": "=== 如果玩家選擇原始模式的數量超過 Harmonious 模式,遊戲將以選擇原始模式開始 ===",
+      "CN": "=== 若选择原版模式的玩家多于和谐模式，游戏将以原版模式开始 ===",
+      "TW": "=== 若選擇原版模式的玩家多於和諧模式，遊戲將以原版模式開始 ===",
       "US": "=== If the number of players choosing Original Mode more than Harmonious mode.The Game will start with Choose Original Mode ===",
       "JP": "=== オリジナルモードを選択するプレイヤーの数がハーモニウスモードよりも多い場合、ゲームはオリジナルモードを選択して始まります。",
-      "KR": "=== 원본 모드를 선택하는 플레이어의 수가 Harmonious 모드보다 더 많은 경우.게임은 원본 모드를 선택하여 시작됩니다 ==="
+      "KR": "=== 오리지널 모드를 선택한 플레이어가 더 많으면 오리지널 모드로 시작합니다. ==="
     }
   },
   "=== WARMUP ROUND COMRADE! ===": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖的周围友人!",
-      "TW": "溫暖的周圍友人!",
+      "CN": "=== 热身回合，同志！ ===",
+      "TW": "=== 熱身回合，同志！ ===",
       "US": "=== WARMUP ROUND COMRADE! ===",
-      "JP": "温かい友だち!",
-      "KR": "=== 뜨거운 둥근 동료! ==="
+      "JP": "=== ウォームアップラウンドだ、同志！ ===",
+      "KR": "=== 워밍업 라운드다, 동지! ==="
     }
   },
   " Map By [CygaPb] RoadRunner ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "CS2 版本 Port By Shana",
-      "TW": "CS2 版本 Port By Shana",
+      "CN": "CS2 版本移植：Shana",
+      "TW": "CS2 版本移植：Shana",
       "US": "CS2 Version Port By Shana",
-      "JP": "CS2 バージョン Port By Shana",
-      "KR": "CS2 버전 포트 By Shana"
+      "JP": "CS2版移植：Shana",
+      "KR": "CS2 버전 이식: Shana"
     }
   },
   " NO WESTERN SPIES ALLOWED ON THIS MAP! ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "没有西方食物在地图上放弃!",
-      "TW": "沒有西方食物在地圖上放棄!",
+      "CN": "西方间谍不得进入这张地图！",
+      "TW": "西方間諜不得進入這張地圖！",
       "US": "NO WESTERN SPIES ALLOWED ON THIS MAP!",
-      "JP": "この地図に西洋のスパイが残っていない!",
-      "KR": "이 지도에 서양 돼지가 허용되지 않습니다!"
+      "JP": "このマップに西側のスパイは立ち入り禁止だ！",
+      "KR": "이 맵에 서방 스파이는 출입 금지다!"
     }
   },
   "=== You have 5 seconds to choosing to stand if you want to choose Mode ===": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "=== 您有 5 秒才能选择站立,如果您想选择模式 ===",
-      "TW": "=== 您有 5 秒才能選擇站立,如果您想選擇模式 ===",
+      "CN": "=== 若要选择模式，你们有 5 秒时间进入选择区 ===",
+      "TW": "=== 若要選擇模式，你們有 5 秒時間進入選擇區 ===",
       "US": "=== You have 5 seconds to choosing to stand if you want to choose Mode ===",
-      "JP": "=== あなたは5秒で立ち止まることを選択する場合、モードを選択します ===",
-      "KR": "=== 당신은 모드를 선택하고 싶다면 서있는 것을 선택할 5 초가 있습니다 ==="
+      "JP": "=== モードを選ぶなら、選択エリアに立つまであと5秒。 ===",
+      "KR": "=== 모드를 선택하려면 5초 안에 선택 구역에 서세요. ==="
     }
   },
   "The Game Mode will become Harmonious Mode": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "正好把时间拿走!",
-      "TW": "正好把時間拿走!",
+      "CN": "好了兄弟们，时间到了！",
+      "TW": "好了兄弟們，時間到了！",
       "US": "Alright bois its time!",
-      "JP": "正直、時間の流れ!",
-      "KR": "오른쪽은 시간을  ⁇ 니다!"
+      "JP": "よし皆、時間だ！",
+      "KR": "좋아, 친구들, 시간이 됐다!"
     }
   },
   "=== LEVEL 1: Sewers and Bridge ===": {
@@ -191,7 +191,7 @@
       "TW": "跟隨Vanya,他會引導我們到安全。",
       "US": "Follow Vanya. He will lead us to safety",
       "JP": "ヴァンヤに従って、彼は私たちを安全に導くでしょう。",
-      "KR": "그가 우리를 안전하게 이끌어 주실 것이다."
+      "KR": "Vanya를 따라가라. 안전한 곳으로 안내할 것이다."
     }
   },
   " Defend in the sewers for 40 seconds ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "外面遇见Vanya",
-      "TW": "外面遇見Vanya",
+      "CN": "到外面与 Vanya 会合",
+      "TW": "到外面與 Vanya 會合",
       "US": "Meet Vanya outside",
-      "JP": "外でバンコクに出会う",
-      "KR": "바나나 밖에서 만난다"
+      "JP": "外で Vanya と合流しろ。",
+      "KR": "밖에서 Vanya와 만나자."
     }
   },
   " Defend near the garage for 25 seconds! ": {
@@ -239,8 +239,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保守25秒的车库附近!",
-      "TW": "保守25秒的車庫附近!",
+      "CN": "在车库附近坚守 25 秒！",
+      "TW": "在車庫附近堅守 25 秒！",
       "US": "Defend near the garage for 25 seconds!",
       "JP": "ガレージの近くで25秒間防御!",
       "KR": "차고 근처에서 25초 동안 방어하십시오!"
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "停车场! 停车场! 停车场",
-      "TW": "停車場! 停車場! 停車場",
+      "CN": "撤退！前往停车场！",
+      "TW": "撤退！前往停車場！",
       "US": "Fall back! Get to the parking lot.",
-      "JP": "駐車場に戻る! 駐車場に戻る!",
-      "KR": "주차장에 가서 다시 가서 주차장에 가서"
+      "JP": "後退しろ！駐車場へ向かえ！",
+      "KR": "후퇴해! 주차장으로 가!"
     }
   },
   " Teleporting everyone to the parking lot in 15 seconds! ": {
@@ -282,7 +282,7 @@
       "TW": "所有玩家將在15秒後傳送到停車場！",
       "US": "Teleporting everyone to the parking lot in 15 seconds!",
       "JP": "15秒後に全員を駐車場へ転送します！",
-      "KR": "모든 사람을 15초 안에 주차장으로 전송합니다!"
+      "KR": "15초 후 전원을 주차장으로 순간이동시킵니다!"
     }
   },
   " Hold for 30 seconds ! ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走吧!走到仓库吧!",
-      "TW": "走吧!走到倉庫吧!",
+      "CN": "快跑！前往仓库！",
+      "TW": "快跑！前往倉庫！",
       "US": "Run! Get to the warehouse!",
-      "JP": "走り!倉庫へ!",
-      "KR": "가서 가서 가서 가서 가서 가서 가서!"
+      "JP": "走れ！倉庫へ向かえ！",
+      "KR": "달려! 창고로 가!"
     }
   },
   " Teleporting everyone to the warehouse in 15 seconds! ": {
@@ -330,8 +330,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "保守仓库10秒!",
-      "TW": "保守倉庫10秒!",
+      "CN": "守住仓库 10 秒！",
+      "TW": "守住倉庫 10 秒！",
       "US": "Defend the warehouse for 10 seconds!",
       "JP": "倉庫を10秒間守ってください!",
       "KR": "10초 동안 창고를 지키십시오!"
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "放下他的射击!",
-      "TW": "放下他的射擊!",
+      "CN": "躲开它的射击！",
+      "TW": "躲開它的射擊！",
       "US": "Dodge its shots!",
-      "JP": "ショットを投げる!",
-      "KR": "그들의 샷을 던져라!"
+      "JP": "敵の射撃を避けろ！",
+      "KR": "녀석의 사격을 피해!"
     }
   },
   "TIP: Nades do NOT do extra damage on this boss! ": {
@@ -411,8 +411,8 @@
       "CN": "提示：手雷不会对这个 Boss 造成额外伤害！",
       "TW": "提示：手雷不會對這個 Boss 造成額外傷害！",
       "US": "TIP: Nades do NOT do extra damage on this boss!",
-      "JP": "ヒント: ナードはこのボスに追加の損害を与えない!",
-      "KR": "팁: Nades는이 보스에 추가 손상을하지 않습니다!"
+      "JP": "ヒント：このボスにグレネードは追加ダメージを与えない！",
+      "KR": "팁: 이 보스에게 수류탄은 추가 피해를 주지 않습니다!"
     }
   },
   " It's dead! Run across the bridge to safety! ": {
@@ -421,10 +421,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "是死了!走在桥上安全!",
-      "TW": "是死了!走在橋上安全!",
+      "CN": "它死了！快跑过桥，到安全地带！",
+      "TW": "牠死了！快跑過橋，到安全地帶！",
       "US": "It's dead! Run across the bridge to safety!",
-      "JP": "橋を渡って安全に走る!",
+      "JP": "倒したぞ！橋を渡って安全な場所へ走れ！",
       "KR": "그것은 죽었다!안전을 위해 다리를 건너 달리십시오!"
     }
   },
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "桥梁将在25秒内被摧毁",
-      "TW": "橋樑將在25秒內被摧毀",
+      "CN": "桥将在 25 秒后被摧毁",
+      "TW": "橋將在 25 秒後被摧毀",
       "US": "Bridge will be destroyed in 25 seconds",
-      "JP": "橋は25秒で破壊される。",
-      "KR": "25초 안에 다리가 파괴될 예정이다."
+      "JP": "25秒後に橋が破壊される。",
+      "KR": "25초 후 다리가 파괴됩니다."
     }
   },
   " Break the railing on the sides for easier defence! ": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "打破边缘的线路,以便更轻松的防御!",
-      "TW": "打破邊緣的線路,以便更輕鬆的防禦!",
+      "CN": "打破两侧的栏杆以便防守！",
+      "TW": "打破兩側的欄杆以便防守！",
       "US": "Break the railing on the sides for easier defence!",
-      "JP": "防御を容易にするために、側面の線路を破る!",
-      "KR": "더 쉬운 방어를 위해 측면의 끈을 찢어!"
+      "JP": "防衛しやすいように両側の手すりを壊せ！",
+      "KR": "방어하기 쉽도록 양옆의 난간을 부숴라!"
     }
   },
   " 5 Seconds left! Get back! ": {
@@ -460,10 +460,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒后!回来吧!",
-      "TW": "5秒後!回來吧!",
+      "CN": "还剩 5 秒！撤退！",
+      "TW": "還剩 5 秒！撤退！",
       "US": "5 Seconds left! Get back!",
-      "JP": "5分後!戻ってくる!",
+      "JP": "残り5秒！後退しろ！",
       "KR": "5초 남았다! 뒤로 빠져!"
     }
   },

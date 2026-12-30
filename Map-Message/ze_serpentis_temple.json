@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度周围(60秒)",
-      "TW": "溫度周圍(60秒)",
+      "CN": "热身回合（60 秒）",
+      "TW": "熱身回合（60 秒）",
       "US": "WARMUP ROUND (60 sec)",
-      "JP": "温泉(60秒)",
-      "KR": "뜨거운 회로 (60 초)"
+      "JP": "ウォームアップラウンド（60秒）",
+      "KR": "워밍업 라운드 (60초)"
     }
   },
   " Map By Nostar & Moltard ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此地图是基于 mg_Serpentis_Temple 由 Kaemon 和 Luffaren",
-      "TW": "此地圖是基於 mg_Serpentis_Temple 由 Kaemon 和 Luffaren",
+      "CN": "本地图基于 Kaemon 和 Luffaren 制作的 mg_Serpentis_Temple",
+      "TW": "本地圖基於 Kaemon 和 Luffaren 製作的 mg_Serpentis_Temple",
       "US": "This map is based on mg_Serpentis_Temple by Kaemon and Luffaren",
-      "JP": "この地図は mg_Serpentis_Temple by Kaemon and Luffaren に基づいています。",
-      "KR": "이 지도는 mg_Serpentis_Temple by Kaemon and Luffaren을 기반으로 합니다."
+      "JP": "Kaemon と Luffaren 制作の mg_Serpentis_Temple をベースにしたマップです。",
+      "KR": "Kaemon과 Luffaren이 제작한 mg_Serpentis_Temple을 기반으로 한 맵입니다."
     }
   },
   " Many assets from the original map were used ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "原始地图中的许多资产被使用",
-      "TW": "原始地圖中的許多資產被使用",
+      "CN": "使用了原地图中的许多资源",
+      "TW": "使用了原地圖中的許多資源",
       "US": "Many assets from the original map were used",
-      "JP": "オリジナルの地図から多くの資産が使用されました。",
-      "KR": "원래 지도에서 많은 자산이 사용되었습니다."
+      "JP": "元のマップの素材を多数使用しています。",
+      "KR": "원본 맵의 여러 에셋을 사용했습니다."
     }
   },
   " WARMUP ROUND (50 sec) ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖周围(50秒)",
-      "TW": "溫暖周圍(50秒)",
+      "CN": "热身回合（50 秒）",
+      "TW": "熱身回合（50 秒）",
       "US": "WARMUP ROUND (50 sec)",
-      "JP": "ホットラウンド(50秒)",
-      "KR": "뜨거운 회로 (50 초)"
+      "JP": "ウォームアップラウンド（50秒）",
+      "KR": "워밍업 라운드 (50초)"
     }
   },
   " WARMUP ROUND (40 sec) ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温度周围(40秒)",
-      "TW": "溫度周圍(40秒)",
+      "CN": "热身回合（40 秒）",
+      "TW": "熱身回合（40 秒）",
       "US": "WARMUP ROUND (40 sec)",
-      "JP": "温泉(40秒)",
-      "KR": "뜨거운 회로 (40 초)"
+      "JP": "ウォームアップラウンド（40秒）",
+      "KR": "워밍업 라운드 (40초)"
     }
   },
   " WARMUP ROUND (30 sec) ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖周围(30秒)",
-      "TW": "溫暖周圍(30秒)",
+      "CN": "热身回合（30 秒）",
+      "TW": "熱身回合（30 秒）",
       "US": "WARMUP ROUND (30 sec)",
-      "JP": "温泉(30秒)",
-      "KR": "뜨거운 회로 (30 초)"
+      "JP": "ウォームアップラウンド（30秒）",
+      "KR": "워밍업 라운드 (30초)"
     }
   },
   " WARMUP ROUND (20 sec) ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖周围(20秒)",
-      "TW": "溫暖周圍(20秒)",
+      "CN": "热身回合（20 秒）",
+      "TW": "熱身回合（20 秒）",
       "US": "WARMUP ROUND (20 sec)",
-      "JP": "温泉(20秒)",
-      "KR": "뜨거운 회로 (20 초)"
+      "JP": "ウォームアップラウンド（20秒）",
+      "KR": "워밍업 라운드 (20초)"
     }
   },
   " WARMUP ROUND (10 sec) ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖圈(10秒)",
-      "TW": "溫暖圈(10秒)",
+      "CN": "热身回合（10 秒）",
+      "TW": "熱身回合（10 秒）",
       "US": "WARMUP ROUND (10 sec)",
-      "JP": "温泉(10秒)",
-      "KR": "뜨거운 회로 (10 초)"
+      "JP": "ウォームアップラウンド（10秒）",
+      "KR": "워밍업 라운드 (10초)"
     }
   },
   " Stage 1 loaded ": {
@@ -125,8 +125,8 @@
       "CN": "第1关已加载",
       "TW": "第1關已載入",
       "US": "Stage 1 loaded",
-      "JP": "ステージ1 充電",
-      "KR": "1단계 충전"
+      "JP": "ステージ1を読み込みました。",
+      "KR": "스테이지 1 로드 완료."
     }
   },
   " STAGE 1 ": {
@@ -135,8 +135,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "阶段 1",
-      "TW": "階段 1",
+      "CN": "第 1 关",
+      "TW": "第 1 關",
       "US": "Stage 1",
       "JP": "ステージ 1",
       "KR": "스테이지 1"
@@ -148,8 +148,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "找到了到达寺庙的方式",
-      "TW": "找到了到達寺廟的方式",
+      "CN": "寻找通往神殿的道路",
+      "TW": "尋找通往神殿的道路",
       "US": "Find a way to reach the temple",
       "JP": "神殿に到達する方法を見つける",
       "KR": "성전에 도달하는 방법을 찾으십시오."
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "毒蛇被抓获",
-      "TW": "毒蛇被抓獲",
+      "CN": "有玩家拾取了毒蛇神器",
+      "TW": "有玩家拾取了毒蛇神器",
       "US": "Poison Snake has been picked",
-      "JP": "毒の蛇が捕まえた。",
-      "KR": "독성 뱀이 빼앗겨졌다."
+      "JP": "毒蛇のアイテムが拾われた。",
+      "KR": "독사 아이템을 획득했습니다."
     }
   },
   " DOOR OPEN IN 25 SECONDS ": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火蛇被抓获",
-      "TW": "火蛇被抓獲",
+      "CN": "有玩家拾取了火蛇神器",
+      "TW": "有玩家拾取了火蛇神器",
       "US": "Fire Snake has been picked",
-      "JP": "火の蛇が捕らえられた。",
-      "KR": "화재 뱀이 빼앗겨졌다."
+      "JP": "火蛇のアイテムが拾われた。",
+      "KR": "불뱀 아이템을 획득했습니다."
     }
   },
   " AFK TELEPORT IN 15 SECONDS ": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Heal/Ammo Snake 已被提交",
-      "TW": "Heal/Ammo Snake 已被提交",
+      "CN": "有玩家拾取了治疗／弹药蛇神器",
+      "TW": "有玩家拾取了治療／彈藥蛇神器",
       "US": "Heal/Ammo Snake has been picked",
-      "JP": "Heal/Ammo Snake が選ばれた。",
-      "KR": "Heal/Ammo Snake 는 선택되었습니다."
+      "JP": "回復／弾薬の蛇アイテムが拾われた。",
+      "KR": "회복/탄약 뱀 아이템을 획득했습니다."
     }
   },
   " DOORS OPEN IN 30 SECONDS ": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在30秒内开放",
-      "TW": "門在30秒內開放",
+      "CN": "门将在 30 秒后打开！",
+      "TW": "門將在 30 秒後開啟！",
       "US": "DOORS OPEN IN 30 SECONDS",
-      "JP": "30秒でドアを開く",
-      "KR": "30초 안에 문을 열어보세요."
+      "JP": "30秒後に扉が開く！",
+      "KR": "30초 후 문이 열립니다!"
     }
   },
   " TELEPORT IN 30 SECONDS ": {
@@ -282,7 +282,7 @@
       "TW": "殭屍將在 10 秒後傳送！",
       "US": "ZM TELEPORT IN 10 SECONDS",
       "JP": "10 秒後にゾンビが転送される！",
-      "KR": "10초 만에 텔레포트"
+      "KR": "10초 후 좀비가 순간이동합니다!"
     }
   },
   " A sacrifice is necessary to open this passage ": {
@@ -294,8 +294,8 @@
       "CN": "要开启这个通道,就需要牺牲。",
       "TW": "要開啟這個通道,就需要犧牲。",
       "US": "A sacrifice is necessary to open this passage",
-      "JP": "この段落を開くために、犠牲は必要です。",
-      "KR": "이 단계를 열기 위해서는 희생이 필요하다."
+      "JP": "この通路を開くには犠牲が必要だ。",
+      "KR": "이 통로를 열려면 희생이 필요하다."
     }
   },
   " The passage will be open in 10 seconds ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "通道将在10秒内开放",
-      "TW": "通道將在10秒內開放",
+      "CN": "通道将在 10 秒后打开",
+      "TW": "通道將在 10 秒後開啟",
       "US": "The passage will be open in 10 seconds",
-      "JP": "通路は10秒で開きます。",
-      "KR": "10초 안에 개방될 예정입니다."
+      "JP": "10秒後に通路が開く。",
+      "KR": "10초 후 통로가 열립니다."
     }
   },
   " ZM TELEPORT IN 5 SECONDS ": {
@@ -321,7 +321,7 @@
       "TW": "殭屍將在 5 秒後傳送！",
       "US": "ZM TELEPORT IN 5 SECONDS",
       "JP": "5 秒後にゾンビが転送される！",
-      "KR": "5초 만에 텔레포트"
+      "KR": "5초 후 좀비가 순간이동합니다!"
     }
   }
 }

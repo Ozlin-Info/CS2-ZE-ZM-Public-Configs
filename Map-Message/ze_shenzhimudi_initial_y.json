@@ -21,8 +21,8 @@
       "CN": "Map help:玫瑰少年海苔，Linyan",
       "TW": "Map help:玫瑰少年海苔，Linyan",
       "US": "Map help: Roses Teen Sea Tree, Linyan",
-      "JP": "Map help: ピンク 青少年 海の ミツバチ, リニアン",
-      "KR": "Map help: 핑크 소년 바다, 리니안"
+      "JP": "マップ制作協力：玫瑰少年海苔、Linyan",
+      "KR": "맵 제작 도움: 玫瑰少年海苔, Linyan"
     }
   },
   "The road opens in 35 seconds": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线在35秒内开通",
-      "TW": "路線在35秒內開通",
+      "CN": "道路将在 35 秒后开启",
+      "TW": "道路將在 35 秒後開啟",
       "US": "The road opens in 35 seconds",
-      "JP": "道路は35秒で開きます。",
-      "KR": "길이 35초 만에 열립니다."
+      "JP": "35秒後に道が開く。",
+      "KR": "35초 후 길이 열립니다."
     }
   },
   "The stairs will open in 20 seconds": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "楼梯将在20秒内开放",
-      "TW": "樓梯將在20秒內開放",
+      "CN": "楼梯将在 20 秒后开启",
+      "TW": "樓梯將在 20 秒後開啟",
       "US": "The stairs will open in 20 seconds",
-      "JP": "階段は20秒で開きます。",
-      "KR": "계단은 20초 안에 열립니다."
+      "JP": "20秒後に階段が開く。",
+      "KR": "20초 후 계단이 열립니다."
     }
   },
   "Map help:玫瑰少年-海苔，Linyan": {
@@ -60,8 +60,8 @@
       "CN": "Map help:玫瑰少年-海苔，Linyan",
       "TW": "Map help:玫瑰少年-海苔，Linyan",
       "US": "Map help: Roses Boy - Sea Tree, Linyan",
-      "JP": "Map help: バラの少年 - 海の毛、Linyan",
-      "KR": "Map help: 핑크 소년 - 바다 꼬리, 리니안"
+      "JP": "マップ制作協力：玫瑰少年-海苔、Linyan",
+      "KR": "맵 제작 도움: 玫瑰少年-海苔, Linyan"
     }
   },
   "The road opens in 20 seconds": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线在20秒内开通",
-      "TW": "路線在20秒內開通",
+      "CN": "道路将在 20 秒后开启",
+      "TW": "道路將在 20 秒後開啟",
       "US": "The road opens in 20 seconds",
-      "JP": "20秒で道が開きます。",
-      "KR": "20초 안에 도로가 열립니다."
+      "JP": "20秒後に道が開く。",
+      "KR": "20초 후 길이 열립니다."
     }
   }
 }
