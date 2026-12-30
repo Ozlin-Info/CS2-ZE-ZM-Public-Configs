@@ -22,7 +22,7 @@
       "TW": "人類物品可以在藍色容器中找到",
       "US": "Human items can be found in blue containers",
       "JP": "人間のアイテムは、青いコンテナで見つけることができます。",
-      "KR": "인간 물건은 파란색 컨테이너에서 찾을 수 있습니다."
+      "KR": "인간 아이템은 파란색 컨테이너에서 찾을 수 있습니다."
     }
   },
   " Zombie items unlocking in 5 seconds ": {
@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸物品在5秒内解锁",
-      "TW": "殭屍物品在5秒內解鎖",
+      "CN": "僵尸道具将在5秒后解锁",
+      "TW": "殭屍道具將在5秒後解鎖",
       "US": "Zombie items unlocking in 5 seconds",
-      "JP": "ゾンビのアイテムが5秒で解除",
+      "JP": "ゾンビ用アイテムは5秒後に解放",
       "KR": "좀비 아이템은 5초 후 해금됩니다."
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "增强器在60秒内解锁",
-      "TW": "增強器在60秒內解鎖",
+      "CN": "助推器将在60秒后解锁",
+      "TW": "助推器將在60秒後解鎖",
       "US": "Boosters unlocking in 60 seconds",
-      "JP": "ブースターが60秒で解除",
-      "KR": "60초 만에 잠금을 해제하는 보스터"
+      "JP": "ブースターは60秒後に解放",
+      "KR": "부스터는 60초 후 해제됩니다."
     }
   },
   " Boosters unlocking in 30 seconds ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "增强器在30秒内解锁",
-      "TW": "增強器在30秒內解鎖",
+      "CN": "助推器将在30秒后解锁",
+      "TW": "助推器將在30秒後解鎖",
       "US": "Boosters unlocking in 30 seconds",
-      "JP": "ブースターが30秒で解除",
-      "KR": "30초 만에 잠금을 꺼내는 부스터"
+      "JP": "ブースターは30秒後に解放",
+      "KR": "부스터는 30초 후 해제됩니다."
     }
   },
   " Boosters unlocking in 10 seconds ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "增强器在10秒内解锁",
-      "TW": "增強器在10秒內解鎖",
+      "CN": "助推器将在10秒后解锁",
+      "TW": "助推器將在10秒後解鎖",
       "US": "Boosters unlocking in 10 seconds",
-      "JP": "10秒でブロックするブースター",
-      "KR": "10초 만에 잠금을 해제하는 보스터"
+      "JP": "ブースターは10秒後に解放",
+      "KR": "부스터는 10초 후 해제됩니다."
     }
   },
   " UFO leaving in 5 seconds ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "UFO在5秒内离开",
-      "TW": "UFO在5秒內離開",
+      "CN": "UFO将在5秒后出发",
+      "TW": "UFO將在5秒後出發",
       "US": "UFO leaving in 5 seconds",
-      "JP": "UFOが5秒で出る",
-      "KR": "UFO가 5초 만에 출발한다."
+      "JP": "UFOは5秒後に出発",
+      "KR": "UFO가 5초 후 출발합니다."
     }
   },
   " Pool leaving in 5 seconds ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "游泳池在5秒内离开",
-      "TW": "游泳池在5秒內離開",
+      "CN": "游泳池将在5秒后出发",
+      "TW": "游泳池將在5秒後出發",
       "US": "Pool leaving in 5 seconds",
-      "JP": "5秒でプールを離れる",
-      "KR": "수영장은 5초 만에 떠나고 있다."
+      "JP": "プールは5秒後に出発",
+      "KR": "수영장이 5초 후 출발합니다."
     }
   },
   " Cabin leaving in 5 seconds ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内离开客舱",
-      "TW": "5秒內離開客艙",
+      "CN": "小屋将在5秒后出发",
+      "TW": "小屋將在5秒後出發",
       "US": "Cabin leaving in 5 seconds",
-      "JP": "5秒でキャビン出発",
-      "KR": "5초 만에 탑승을 떠나다"
+      "JP": "キャビンは5秒後に出発",
+      "KR": "오두막이 5초 후 출발합니다."
     }
   },
   " Porch leaving in 5 seconds ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "波奇在5秒内离开",
-      "TW": "波奇在5秒內離開",
+      "CN": "门廊将在5秒后出发",
+      "TW": "門廊將在5秒後出發",
       "US": "Porch leaving in 5 seconds",
-      "JP": "ポルシェは5秒で離れる。",
-      "KR": "포치가 5초 만에 떠나다."
+      "JP": "ポーチは5秒後に出発",
+      "KR": "현관이 5초 후 출발합니다."
     }
   },
   " Lawn leaving in 5 seconds ": {
@@ -138,8 +138,8 @@
       "CN": "草坪将在5秒后离开",
       "TW": "草坪將在5秒後離開",
       "US": "Lawn leaving in 5 seconds",
-      "JP": "5秒で離脱",
-      "KR": "5초 만에 퇴근하는 법"
+      "JP": "芝生は5秒後に出発",
+      "KR": "잔디밭이 5초 후 출발합니다."
     }
   }
 }

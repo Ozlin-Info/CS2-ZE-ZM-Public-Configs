@@ -9,7 +9,7 @@
       "TW": "出生點的大門將在 10 秒後破開？？？",
       "US": "spwanpoint door break in 10s ???",
       "JP": "スポーン地点の扉が10秒後に壊れる？？？",
-      "KR": "스파이 포인트 문 붕괴 10s ???"
+      "KR": "스폰 지점의 문이 10초 후 파괴됩니다???"
     }
   },
   "Version 24.9.30 01": {
@@ -48,7 +48,7 @@
       "TW": "門怎麼還在？擋住殭屍！",
       "US": "why door still here ? hold zombie!",
       "JP": "なんでまだ扉があるんだ？ ゾンビを食い止めろ！",
-      "KR": "왜 여전히 여기에 문을 두고 있습니까? 좀비를 잡으십시오!"
+      "KR": "문이 왜 아직도 여기 있지? 좀비를 막아!"
     }
   },
   " spawnpoint push close in 5s ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "spawnpoint push 接近 5s",
-      "TW": "spawnpoint push 接近 5s",
+      "CN": "出生点的推力将在5秒后关闭",
+      "TW": "出生點的推力將在5秒後關閉",
       "US": "spawnpoint push close in 5s",
-      "JP": "スパウノポイント 押しつつ 5s",
-      "KR": "스파이 포인트 5S에서 가까이 눌러"
+      "JP": "スポーン地点の押し出し効果は5秒後に停止",
+      "KR": "스폰 지점의 밀어내기 효과가 5초 후 종료됩니다."
     }
   },
   " Top E and SAWDL could make more damage ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "顶 E 和 SAWDL 可能造成更多损害",
-      "TW": "頂 E 和 SAWDL 可能造成更多損害",
+      "CN": "Top E 和 SAWDL 可造成更高伤害",
+      "TW": "Top E 和 SAWDL 可造成更高傷害",
       "US": "Top E and SAWDL could make more damage",
-      "JP": "トップ E と SAWDL は、より多くの損害を引き起こす可能性があります。",
-      "KR": "Top E 및 SAWDL은 더 많은 손상을 초래할 수 있습니다."
+      "JP": "Top E と SAWDL はより大きなダメージを与えられる",
+      "KR": "Top E와 SAWDL로 더 큰 피해를 줄 수 있습니다."
     }
   },
   " knight has strong strength and powerful skill ": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Rclike 和 S+Lclike 将使僵尸移除更快的速度",
-      "TW": "Rclike 和 S+Lclike 將使殭屍移除更快的速度",
+      "CN": "右键和 S+左键可进一步降低僵尸速度",
+      "TW": "右鍵和 S+左鍵可進一步降低殭屍速度",
       "US": "Rclike and S+Lclike will make zombie remove more speed",
-      "JP": "RclikeとS+Lclikeはゾンビをより速く取り除く",
-      "KR": "Rclike와 S+Lclike는 좀비를 더 빨리 제거 할 것입니다."
+      "JP": "右クリックとS＋左クリックでゾンビの移動速度をさらに低下させる",
+      "KR": "우클릭과 S+좌클릭으로 좀비의 이동 속도를 더 낮춥니다."
     }
   },
   " blademaster good at stop muti zombie ": {
@@ -122,10 +122,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇: 好玩的停留 僵尸",
-      "TW": "上一篇: 好玩的停留 殭屍",
+      "CN": "剑圣擅长阻挡多个僵尸",
+      "TW": "劍聖擅長阻擋多個殭屍",
       "US": "blademaster good at stop muti zombie",
-      "JP": "ミュティ・ゾンビを止めるための良いブレイク",
+      "JP": "ブレードマスターは複数のゾンビを足止めするのが得意",
       "KR": "검술사는 여러 좀비의 진격을 막는 데 능합니다."
     }
   },
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "布莱德马斯特",
-      "TW": "布萊德馬斯特",
+      "CN": "剑圣",
+      "TW": "劍聖",
       "US": "Blademaster",
-      "JP": "ブラッドマスター",
-      "KR": "블라드마스터"
+      "JP": "ブレードマスター",
+      "KR": "블레이드마스터"
     }
   },
   " surround wind ": {
@@ -164,8 +164,8 @@
       "CN": "25s后处死还在出生点的人类",
       "TW": "25s後處死還在出生點的人類",
       "US": "25s slaying humans at the spawnpoint",
-      "JP": "25年後の死はまだ生まれた場所の人間。",
-      "KR": "25세 이후의 죽음은 아직 태어난 인간이다."
+      "JP": "25秒後、スポーン地点に残っている人間を処刑する",
+      "KR": "25초 후 스폰 지점에 남아 있는 인간을 처치합니다."
     }
   },
   " 你待的太久了 ": {
@@ -177,7 +177,7 @@
       "CN": "你待的太久了",
       "TW": "你待的太久了",
       "US": "You stayed for too long",
-      "JP": "久しぶりに滞在。",
+      "JP": "長居しすぎた。",
       "KR": "당신은 너무 오래 머물렀다."
     }
   },
