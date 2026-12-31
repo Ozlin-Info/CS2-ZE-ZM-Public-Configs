@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "酒吧将在30秒内破裂",
-      "TW": "酒吧將在30秒內破裂",
+      "CN": "栏杆将在30秒后破裂",
+      "TW": "欄杆將在30秒後破裂",
       "US": "Bars will break in 30 sec",
-      "JP": "30秒でバラが壊れる。",
-      "KR": "30초 안에 바가 붕괴될 것이다."
+      "JP": "鉄格子は30秒後に壊れます",
+      "KR": "철창이 30초 후 부서집니다"
     }
   },
   "Boat leaving in 60 sec": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船出发60秒",
-      "TW": "船出發60秒",
+      "CN": "船将在60秒后出发",
+      "TW": "船將在60秒後出發",
       "US": "Boat leaving in 60 sec",
       "JP": "船は60秒で出る。",
-      "KR": "60초 안에 배를 떠나다"
+      "KR": "배가 60초 후 출발합니다"
     }
   },
   "Get in the boat!!!": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走进船上!!!",
-      "TW": "走進船上!!!",
+      "CN": "快上船！！！",
+      "TW": "快上船！！！",
       "US": "Get in the boat!!!",
       "JP": "ボートに乗り込む!!!",
-      "KR": "배에 들어가야 할 것 같아요!!"
+      "KR": "어서 배에 타세요!!!"
     }
   },
   " Use the console to launch nuke ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "使用控制台启动 nuke",
-      "TW": "使用控制檯啟動 nuke",
+      "CN": "使用控制台发射核弹",
+      "TW": "使用控制臺發射核彈",
       "US": "Use the console to launch nuke",
-      "JP": "コンソールを使用してNUKEを起動する",
-      "KR": "Nuke를 시작하기 위해 콘솔을 사용하십시오."
+      "JP": "コンソールを使って核爆弾を発射せよ",
+      "KR": "콘솔을 사용해 핵폭탄을 발사하세요"
     }
   },
   " NUKE exploding in 50 sec": {
@@ -99,8 +99,8 @@
       "CN": "NUKE在50秒内爆炸",
       "TW": "NUKE在50秒內爆炸",
       "US": "NUKE exploding in 50 sec",
-      "JP": "50秒で爆発",
-      "KR": "50초 만에 폭발"
+      "JP": "50秒後に核爆発",
+      "KR": "50초 후 핵폭발"
     }
   },
   " NUKE exploding in 10 sec": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内爆炸",
-      "TW": "10秒內爆炸",
+      "CN": "核爆将在10秒后发生",
+      "TW": "核爆將在10秒後發生",
       "US": "NUKE exploding in 10 sec",
-      "JP": "10秒で爆発",
-      "KR": "10초 만에 폭발"
+      "JP": "10秒後に核爆発",
+      "KR": "10초 후 핵폭발"
     }
   }
 }

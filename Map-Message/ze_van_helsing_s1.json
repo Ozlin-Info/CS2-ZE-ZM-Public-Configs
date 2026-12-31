@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "饰 Van Helsing",
-      "TW": "飾 Van Helsing",
+      "CN": "# VAN HELSING #",
+      "TW": "# VAN HELSING #",
       "US": "# VAN HELSING #",
       "JP": "ヴァン・ヘルシング",
       "KR": "# 밴 헬싱 #"
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "找出你的路",
-      "TW": "找出你的路",
+      "CN": "找到逃生路线",
+      "TW": "找到逃生路線",
       "US": "Find your way out.",
-      "JP": "あなたの道を見つけて。",
-      "KR": "당신의 길을 찾아라."
+      "JP": "脱出路を見つけろ",
+      "KR": "탈출로를 찾으세요"
     }
   },
   "Stay away from dark tunnels.": {
@@ -74,7 +74,7 @@
       "TW": "遠離黑暗隧道。",
       "US": "Stay away from dark tunnels.",
       "JP": "暗いトンネルから遠ざかる。",
-      "KR": "어두운 터널에서 멀리 떨어져 있습니다."
+      "KR": "어두운 터널을 피하세요."
     }
   },
   "Zombie TP 5 SEC!": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "毛巾覆盖器将在25秒内打开。",
-      "TW": "毛巾覆蓋器將在25秒內開啟。",
+      "CN": "井盖将在25秒后打开",
+      "TW": "井蓋將在25秒後開啟",
       "US": "The manhole cover will open in 25 seconds.",
-      "JP": "マニュアルカバーは25秒で開きます。",
-      "KR": "벽돌 덮개는 25 초 안에 열립니다."
+      "JP": "マンホールの蓋は25秒後に開きます",
+      "KR": "맨홀 뚜껑이 25초 후 열립니다"
     }
   },
   "10 seconds to go.": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走10秒。",
-      "TW": "走10秒。",
+      "CN": "还剩10秒",
+      "TW": "還剩10秒",
       "US": "10 seconds to go.",
-      "JP": "10秒で行きます。",
-      "KR": "10초가 지나가야 합니다."
+      "JP": "残り10秒",
+      "KR": "10초 남았습니다"
     }
   },
   "OPENING. RUN RUN": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开口 开口 开口",
-      "TW": "開口 開口 開口",
+      "CN": "正在打开，快跑！",
+      "TW": "正在開啟，快跑！",
       "US": "OPENING. RUN RUN",
-      "JP": "オープン・ルーン",
-      "KR": "원제 : Run Run"
+      "JP": "開いている、走れ！",
+      "KR": "열리고 있습니다. 뛰세요!"
     }
   },
   "Zombie TP 10 sec!": {
@@ -165,7 +165,7 @@
       "TW": "最後10秒!",
       "US": "Last 10 sec!",
       "JP": "最後の10秒!",
-      "KR": "지난 10초!"
+      "KR": "마지막 10초!"
     }
   },
   "Door Opening RUN !": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门开门!",
-      "TW": "開門開門!",
+      "CN": "门正在打开，快跑！",
+      "TW": "門正在開啟，快跑！",
       "US": "Door Opening RUN !",
-      "JP": "ドアを開け!",
-      "KR": "문을 열어 주세요!"
+      "JP": "扉が開いている、走れ！",
+      "KR": "문이 열리고 있습니다. 뛰세요!"
     }
   }
 }

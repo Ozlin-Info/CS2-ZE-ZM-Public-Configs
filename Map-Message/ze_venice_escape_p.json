@@ -18,8 +18,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "SteamGamers 地图竞赛",
-      "TW": "SteamGamers 地圖競賽",
+      "CN": "为 SteamGamers 地图竞赛制作",
+      "TW": "為 SteamGamers 地圖競賽製作",
       "US": "Map made for SteamGamers Mapping Competition",
       "JP": "SteamGamers Mapping Competition で作成された地図",
       "KR": "SteamGamers Mapping Competition에 대한 지도"
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "左桥的负载设置为15秒!",
-      "TW": "左橋的負載設定為15秒!",
+      "CN": "左桥的炸药已设定15秒倒计时！",
+      "TW": "左橋的炸藥已設定15秒倒計時！",
       "US": "Left bridge charges set for 15secs!",
-      "JP": "左の橋の料金は15秒!",
-      "KR": "왼쪽 다리 충전은 15secs로 설정됩니다!"
+      "JP": "左の橋の爆薬は15秒後に爆発します！",
+      "KR": "왼쪽 다리 폭약이 15초 후 폭발하도록 설정됐습니다!"
     }
   },
   "Helicopter leaving in 75secs!": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "诺基亚准备发射!",
-      "TW": "諾基亞準備發射!",
+      "CN": "核弹已准备发射！",
+      "TW": "核彈已準備發射！",
       "US": "Nukes ready for launch!",
-      "JP": "原子力発射の準備が整った!",
-      "KR": "노트북이 발사할 준비가 되었습니다!"
+      "JP": "核ミサイル発射準備完了！",
+      "KR": "핵미사일 발사 준비 완료!"
     }
   },
   "Nuke in 10secs!": {
