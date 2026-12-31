@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "注意!这些眼镜是脆弱的!",
-      "TW": "注意!這些眼鏡是脆弱的!",
+      "CN": "小心！这些玻璃易碎！",
+      "TW": "小心！這些玻璃易碎！",
       "US": "Be careful! These glasses are fragile!",
       "JP": "気をつけてください!このガラスは脆弱です!",
-      "KR": "조심하세요!이 안경은 부드럽습니다!"
+      "KR": "조심하세요! 이 유리는 쉽게 깨집니다!"
     }
   },
   "The water will cause damage to everyone！": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "球迷会引起一些推力在T",
-      "TW": "球迷會引起一些推力在T",
+      "CN": "风扇会对 T 阵营产生一定的推力。",
+      "TW": "風扇會對 T 陣營產生一定的推力。",
       "US": "The fan will cause some pushing force on T",
-      "JP": "ファンは、Tに圧力をかける力を引き起こすだろう。",
-      "KR": "팬은 T에 약간의 압박 힘을 일으킬 것입니다."
+      "JP": "ファンがT側のプレイヤーに一定の押し出し力を加える。",
+      "KR": "선풍기가 T 진영 플레이어를 밀어낸다."
     }
   },
   "Be careful！ The water can cause hurt to T": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "要小心! 水可以造成伤害",
-      "TW": "要小心! 水可以造成傷害",
+      "CN": "小心！水会对 T 阵营造成伤害。",
+      "TW": "小心！水會對 T 陣營造成傷害。",
       "US": "Be careful！ The water can cause hurt to T",
       "JP": "気をつけてください! 水はTを傷つける可能性があります。",
-      "KR": "조심하십시오!물이 T를 손상시킬 수 있습니다."
+      "KR": "조심하세요! 물은 T 진영 플레이어에게 피해를 줄 수 있습니다."
     }
   }
 }

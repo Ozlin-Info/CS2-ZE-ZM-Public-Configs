@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖环",
-      "TW": "溫暖環",
+      "CN": "热身回合",
+      "TW": "暖身回合",
       "US": "Warm Round",
-      "JP": "温かい回転",
-      "KR": "따뜻한 라운드"
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
     }
   },
   " Map By Runa ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖结束......",
-      "TW": "溫暖結束......",
+      "CN": "热身结束……",
+      "TW": "暖身結束……",
       "US": "Warm End...",
-      "JP": "温かい終わり...",
-      "KR": "따뜻한 끝..."
+      "JP": "ウォームアップ終了…",
+      "KR": "워밍업 종료…"
     }
   },
   "10 seconds remaining": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "法官伯根入侵BurOmisace后,我们决定去德拉克洛实验室,摧毁内蒂西特。",
-      "TW": "法官伯根入侵BurOmisace後,我們決定去德拉克洛實驗室,摧毀內蒂西特。",
+      "CN": "裁判长伯根入侵 Mt.BurOmisace 后，我们决定前往 Draklor 实验室摧毁 Nethicite。",
+      "TW": "裁判長伯根入侵 Mt.BurOmisace 後，我們決定前往 Draklor 實驗室摧毀 Nethicite。",
       "US": "After Judge Bergan invaded Mt.BurOmisace, we decided to go Draklor Laboratory and destory the Nethicite.",
-      "JP": "裁判官ベルガンがBurOmisaceを侵入した後、我々はドラクロール研究所に行き、ネチシットを破壊することを決めた。",
-      "KR": "판사 베르건이 Mt.BurOmisace를 침공 한 후, 우리는 드라클로르 실험실에 가서 네티시트를 파괴하기로 결정했습니다."
+      "JP": "ジャッジ・ベルガが Mt.BurOmisace に侵攻した後、我々は Draklor 研究所に向かい、Nethicite を破壊することを決めた。",
+      "KR": "저지 베르간이 Mt.BurOmisace를 침공한 후, 우리는 Draklor 연구소로 가서 Nethicite를 파괴하기로 했다."
     }
   },
   " After Judge Bergan invaded Mt.Bur-Omisace, we decided to go Draklor Laboratory and destory the Nethicite. ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "法官伯根入侵布尔奥米萨斯山后,我们决定去德拉克罗实验室,摧毁内提西特人。",
-      "TW": "法官伯根入侵布林奧米薩斯山後,我們決定去德拉克羅實驗室,摧毀內提西特人。",
+      "CN": "裁判长伯根入侵 Mt.Bur-Omisace 后，我们决定前往 Draklor 实验室摧毁 Nethicite。",
+      "TW": "裁判長伯根入侵 Mt.Bur-Omisace 後，我們決定前往 Draklor 實驗室摧毀 Nethicite。",
       "US": "After Judge Bergan invaded Mt.Bur-Omisace, we decided to go Draklor Laboratory and destory the Nethicite.",
-      "JP": "裁判官ベルガンがモンタ・ブル・オミサシュに侵入した後、我々はドラクロール研究所に行き、ネチシットを破壊することを決めた。",
-      "KR": "판사 베르건이 오미사스 산에 침입한 후, 우리는 드라클로르 실험실에 가서 네티시트를 파괴하기로 결정했습니다."
+      "JP": "ジャッジ・ベルガが Mt.Bur-Omisace に侵攻した後、我々は Draklor 研究所に向かい、Nethicite を破壊することを決めた。",
+      "KR": "저지 베르간이 Mt.Bur-Omisace를 침공한 후, 우리는 Draklor 연구소로 가서 Nethicite를 파괴하기로 했다."
     }
   },
   " Gate open in 15 sec. ": {
@@ -135,8 +135,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门在15秒内开放。",
-      "TW": "門在15秒內開放。",
+      "CN": "门将在15秒后打开。",
+      "TW": "門將在15秒後開啟。",
       "US": "Gate open in 15 sec.",
       "JP": "ドアは15秒で開きます。",
       "KR": "문은 15초 안에 열립니다."
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "航班准备好了,等待开车。",
-      "TW": "航班準備好了,等待開車。",
+      "CN": "飞空艇已就绪，等待起飞。",
+      "TW": "飛空艇已就緒，等待起飛。",
       "US": "Airship is ready,wait for takeoff.",
-      "JP": "船は準備ができて、引き出しを待つ。",
-      "KR": "배는 준비가 되었고, 납품을 기다리고 있습니다."
+      "JP": "飛空艇の準備ができた。離陸を待て。",
+      "KR": "비공정이 준비되었다. 이륙을 기다려라."
     }
   },
   "Defend 15s": {
