@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "由萨库拉,拥有",
-      "TW": "由薩庫拉,擁有",
+      "CN": "由 sakura、possession 提供支持",
+      "TW": "由 sakura、possession 提供支援",
       "US": "powered by sakura , possession",
-      "JP": "サクルアによって支配され、所有権",
-      "KR": "사쿠라에 의해 지배, 소유"
+      "JP": "協力：sakura、possession",
+      "KR": "지원: sakura, possession"
     }
   },
   "Basedmap by Xquality": {
@@ -61,7 +61,7 @@
       "TW": "難度:輕鬆",
       "US": "Difficulty : Easy",
       "JP": "難易度:簡単",
-      "KR": "단점 : 쉬운"
+      "KR": "난이도: 쉬움"
     }
   },
   "Elevator leaving in 3 seconds!": {
@@ -87,7 +87,7 @@
       "TW": "小列車在5秒內出發!",
       "US": "Mini train leaving in 5 seconds!",
       "JP": "ミニ列車が5秒で出発!",
-      "KR": "5초만에 미니 열차를 떠나다!"
+      "KR": "미니 열차가 5초 후 출발합니다!"
     }
   },
   "Tracks crashed ahead.": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "路线在前面崩溃。",
-      "TW": "路線在前面崩潰。",
+      "CN": "前方轨道已损坏。",
+      "TW": "前方軌道已損壞。",
       "US": "Tracks crashed ahead.",
-      "JP": "トラックが前進。",
-      "KR": "트랙이 앞으로 붕괴됐다."
+      "JP": "前方の線路が破損している。",
+      "KR": "앞쪽 선로가 파손되었습니다."
     }
   },
   "remaining 5 seconds!": {
@@ -139,7 +139,7 @@
       "TW": "火車在10秒內出發!",
       "US": "Tram leaving in 10 seconds!",
       "JP": "電車は10秒で出る!",
-      "KR": "10초 안에 트램을 떠나보세요!"
+      "KR": "트램이 10초 후 출발합니다!"
     }
   },
   "Train leaving in 30 seconds!": {
@@ -151,8 +151,8 @@
       "CN": "火车在30秒内出发!",
       "TW": "火車在30秒內出發!",
       "US": "Train leaving in 30 seconds!",
-      "JP": "30秒で列車を離れる!",
-      "KR": "30초 안에 열차를 떠나보세요!"
+      "JP": "列車は30秒後に発車！",
+      "KR": "열차가 30초 후 출발합니다!"
     }
   },
   "Security doors closing in 10!": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "安全门在10点关闭!",
-      "TW": "安全門在10點關閉!",
+      "CN": "安全门将在10秒后关闭！",
+      "TW": "安全門將在10秒後關閉！",
       "US": "Security doors closing in 10!",
-      "JP": "セキュリティドアは10で閉鎖!",
-      "KR": "안전 문은 10에서 닫습니다!"
+      "JP": "セキュリティドアは10秒後に閉まる！",
+      "KR": "보안문이 10초 후 닫힙니다!"
     }
   },
   "Train leaving in 20 seconds!": {
@@ -177,8 +177,8 @@
       "CN": "火车在20秒内出发!",
       "TW": "火車在20秒內出發!",
       "US": "Train leaving in 20 seconds!",
-      "JP": "20秒で列車を離れる!",
-      "KR": "20초 안에 열차를 떠나보세요!"
+      "JP": "列車は20秒後に発車！",
+      "KR": "열차가 20초 후 출발합니다!"
     }
   },
   "Train leaving in 10 seconds!": {
@@ -190,8 +190,8 @@
       "CN": "火车在10秒内出发!",
       "TW": "火車在10秒內出發!",
       "US": "Train leaving in 10 seconds!",
-      "JP": "10秒で列車を離れる!",
-      "KR": "열차는 10초 안에 떠나고 있다!"
+      "JP": "列車は10秒後に発車！",
+      "KR": "열차가 10초 후 출발합니다!"
     }
   },
   "Train is leaving!": {
@@ -200,10 +200,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "火车离开了!",
-      "TW": "火車離開了!",
+      "CN": "火车正在离开！",
+      "TW": "火車正在離開！",
       "US": "Train is leaving!",
-      "JP": "電車は出る!",
+      "JP": "列車が発車する！",
       "KR": "기차가 떠나고 있습니다!"
     }
   },
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "即将到来的诺基亚!!!",
-      "TW": "即將到來的諾基亞!!!",
+      "CN": "核弹来袭！！！",
+      "TW": "核彈來襲！！！",
       "US": "Incoming nuke!!!",
-      "JP": "来るノキ!!!",
-      "KR": "니키가 오고 싶어요!!"
+      "JP": "核攻撃が来る！！！",
+      "KR": "핵폭탄이 날아옵니다!!!"
     }
   },
   "Based-map by Xquality": {

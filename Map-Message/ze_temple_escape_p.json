@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ 神庙逃避 +",
-      "TW": "+ 神廟逃避 +",
+      "CN": "神庙逃生",
+      "TW": "神廟逃生",
       "US": "++ Ze Temple Escape ++",
       "JP": "神殿からの脱出 ++",
-      "KR": "+ + 제 템플릿 탈출 +"
+      "KR": "신전 탈출"
     }
   },
   "++ Map by Matias-TM ++": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "++ 引入 CS:GO 由 Matias-TM ++",
-      "TW": "++ 引入 CS:GO 由 Matias-TM ++",
+      "CN": "由 Matias-TM 移植至 CS:GO",
+      "TW": "由 Matias-TM 移植至 CS:GO",
       "US": "++ Ported to CS:GO by Matias-TM ++",
-      "JP": "++ マティアス・TM ++ によって CS:GO に導入",
-      "KR": "++ Matias-TM에 의해 CS:GO로 전송 ++"
+      "JP": "CS:GO への移植：Matias-TM",
+      "KR": "CS:GO 이식: Matias-TM"
     }
   },
   "++ Torch prefab by Fibbs ++": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ Torch Prefab 由 Fibbs ++",
-      "TW": "+ Torch Prefab 由 Fibbs ++",
+      "CN": "火把预制件：Fibbs",
+      "TW": "火把預製件：Fibbs",
       "US": "++ Torch prefab by Fibbs ++",
-      "JP": "+ トーク プレファブ によって Fibbs ++",
-      "KR": "+ 토크 프레파브 Fibbs ++"
+      "JP": "松明のプレハブ：Fibbs",
+      "KR": "횃불 프리팹: Fibbs"
     }
   },
   "++ Modified textures by Matias-TM ++": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "++ 由Matias-TM ++ 修改的文本",
-      "TW": "++ 由Matias-TM ++ 修改的文字",
+      "CN": "材质修改：Matias-TM",
+      "TW": "材質修改：Matias-TM",
       "US": "++ Modified textures by Matias-TM ++",
-      "JP": "++ Matias-TM によって変更されたテキスト ++",
-      "KR": "++ Matias-TM에 의해 수정 된 텍스트 ++"
+      "JP": "テクスチャ修正：Matias-TM",
+      "KR": "텍스처 수정: Matias-TM"
     }
   },
   "++ Crates breaks in 30 seconds ++": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ 克拉特在 30 秒内断裂 +",
-      "TW": "+ 克拉特在 30 秒內斷裂 +",
+      "CN": "木箱将在30秒后破碎",
+      "TW": "木箱將在30秒後破碎",
       "US": "++ Crates breaks in 30 seconds ++",
-      "JP": "+ 30秒でクレーターが切断する +",
-      "KR": "+ 30 초 만에 크라테스가 끊어집니다 +"
+      "JP": "木箱は30秒後に壊れる",
+      "KR": "30초 후 상자가 부서집니다."
     }
   },
   "++ 5 seconds left! ++": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ + 回归! +",
-      "TW": "+ + 迴歸! +",
+      "CN": "撤退！",
+      "TW": "撤退！",
       "US": "++ Fall back! ++",
-      "JP": "+ 戻ってくる! +",
-      "KR": "+ + 다시 가져오세요! +"
+      "JP": "後退せよ！",
+      "KR": "후퇴하세요!"
     }
   },
   "++ Wall breaks in 60 seconds ++": {

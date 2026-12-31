@@ -47,8 +47,8 @@
       "CN": "1 级道具需要 100 点，2 级需要 200 点，以此类推。",
       "TW": "1 級道具需要 100 點，2 級需要 200 點，以此類推。",
       "US": "Level 1 item requires 100 points Level 2 item requires 200 points and so on.",
-      "JP": "レベル1の項目は100ポイントを必要とします レベル2の項目は200ポイントを必要とします。",
-      "KR": "레벨 1 항목은 100 포인트를 필요로합니다 레벨 2 항목은 200 포인트를 필요로합니다."
+      "JP": "レベル1のアイテムには100ポイント、レベル2には200ポイントが必要で、以降も同様です。",
+      "KR": "1레벨 아이템은 100포인트, 2레벨은 200포인트가 필요하며 이후도 같은 방식입니다."
     }
   },
   " When round starts you have small amount of time to pick an item before the zombies spawn ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "当旋转开始时,你有很少的时间来选择一个项目,直到僵尸喷发。",
-      "TW": "當旋轉開始時,你有很少的時間來選擇一個專案,直到殭屍噴發。",
+      "CN": "回合开始后，必须在僵尸生成前抓紧时间选择道具。",
+      "TW": "回合開始後，必須在殭屍生成前抓緊時間選擇道具。",
       "US": "When round starts you have small amount of time to pick an item before the zombies spawn",
-      "JP": "ラウンドが始まると、ゾンビがスパイする前にアイテムを選択する時間が少なくなります。",
-      "KR": "라운드가 시작되면 좀비가 흔들리기 전에 항목을 선택할 시간이 거의 없습니다."
+      "JP": "ラウンド開始後、ゾンビが出現するまでの短い間にアイテムを選ぼう。",
+      "KR": "라운드 시작 후 좀비가 생성되기 전 짧은 시간 안에 아이템을 선택하세요."
     }
   },
   " AFTER PICKING UP AN ITEM YOU CAN USE THEIR ATTACKS WITH EITHER LEFT OR RIGHT MOUSE CLICK ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "点击后,您可以用左或右鼠标点击攻击。",
-      "TW": "點選後,您可以用左或右滑鼠點選攻擊。",
+      "CN": "拾取道具后，可用鼠标左键或右键发动攻击。",
+      "TW": "拾取道具後，可用滑鼠左鍵或右鍵發動攻擊。",
       "US": "AFTER PICKING UP AN ITEM YOU CAN USE THEIR ATTACKS WITH EITHER LEFT OR RIGHT MOUSE CLICK",
-      "JP": "アイテムをアップした後、左または右のマウスをクリックして攻撃を使用することができます。",
-      "KR": "항목을 선택한 후에 당신은 왼쪽 또는 오른쪽 마우스 클릭으로 그들의 공격을 사용할 수 있습니다."
+      "JP": "アイテムを拾ったら、マウスの左クリックか右クリックで攻撃を発動できる。",
+      "KR": "아이템을 주운 후 마우스 왼쪽 또는 오른쪽 버튼으로 공격을 발동할 수 있습니다."
     }
   },
   " Shooting the Zombie items in the head will push them back! ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "射击头部的僵尸物品将推他们回来!",
-      "TW": "射擊頭部的殭屍物品將推他們回來!",
+      "CN": "射击僵尸道具的头部可将其击退！",
+      "TW": "射擊殭屍道具的頭部可將其擊退！",
       "US": "Shooting the Zombie items in the head will push them back!",
-      "JP": "頭の中のゾンビのアイテムを撃つと、彼らを押す!",
-      "KR": "머리에있는 좀비 항목을 촬영하면 그들을 뒤로 밀어 넣을 것입니다!"
+      "JP": "ゾンビ側のアイテムの頭部を撃つとノックバックする！",
+      "KR": "좀비 측 아이템의 머리를 쏘면 밀어낼 수 있습니다!"
     }
   },
   " ONLY 1 OF EACH HUMAN ITEMS CAN BE TAKEN AT ONCE ": {
@@ -99,7 +99,7 @@
       "CN": "人类道具每种同时只能拿1件",
       "TW": "人類道具每種同時只能拿1件",
       "US": "ONLY 1 OF EACH HUMAN ITEMS CAN BE TAKEN AT ONCE",
-      "JP": "人間の物件の1つだけが一度に取り上げられる。",
+      "JP": "人間側のアイテムは各種類につき同時に1つしか取得できない。",
       "KR": "인간용 아이템은 종류별로 한 번에 1개만 가져갈 수 있습니다"
     }
   },
@@ -113,7 +113,7 @@
       "TW": "第1關：海爾根",
       "US": "Stage 1 Helgen",
       "JP": "ステージ1 ヘルゲン",
-      "KR": "1단계 헬렌"
+      "KR": "1단계 헬겐"
     }
   },
   " City gate closes in 50 seconds ": {
@@ -126,7 +126,7 @@
       "TW": "城門在50秒內關閉",
       "US": "City gate closes in 50 seconds",
       "JP": "50秒で城門閉鎖",
-      "KR": "도시 문은 50초 만에 닫습니다."
+      "KR": "성문이 50초 후 닫힙니다."
     }
   },
   " Run for the helgen keep NOW! ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "周末的跑步,继续!",
-      "TW": "週末的跑步,繼續!",
+      "CN": "立刻跑向海尔根要塞！",
+      "TW": "立刻跑向海爾根要塞！",
       "US": "Run for the helgen keep NOW!",
-      "JP": "週末を走って、今すぐ!",
-      "KR": "주말을 위해 달리기 지금을 유지!"
+      "JP": "今すぐヘルゲン砦へ走れ！",
+      "KR": "지금 당장 헬겐 요새로 달려가세요!"
     }
   }
 }

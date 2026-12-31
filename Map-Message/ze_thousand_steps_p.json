@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "重量级:EASY++",
-      "TW": "重量級:EASY++",
+      "CN": "难度：简单",
+      "TW": "難度：簡單",
       "US": "++Difficulty level: EASY++",
-      "JP": "問題レベル:EASY++",
-      "KR": "+ 어려움 수준 : EASY +"
+      "JP": "難易度：EASY",
+      "KR": "난이도: 쉬움"
     }
   },
   "++Reaching the end will raise the difficulty++": {
@@ -48,7 +48,7 @@
       "TW": "+ 我們可以看到你在外面. 這些門將需要大約20秒才能下降 + +",
       "US": "++We can see you out there. Those doors will take about 20 seconds to lower++",
       "JP": "そちらの姿は見えている。扉が降りるまで約20秒かかる。",
-      "KR": "+ 우리는 당신을 그곳에서 볼 수 있습니다.이 문은 약 20 초가 걸릴 것입니다."
+      "KR": "바깥에 있는 여러분이 보입니다. 그 문이 내려오기까지 약 20초 걸립니다."
     }
   },
   "++Don't let them get too far or they'll open new spawn points!++": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ 不要让他们走得太远,或者他们会打开新的点! +",
-      "TW": "+ 不要讓他們走得太遠,或者他們會開啟新的點! +",
+      "CN": "别让他们走得太远，否则就会开启新的出生点！",
+      "TW": "別讓他們走得太遠，否則就會開啟新的出生點！",
       "US": "++Don't let them get too far or they'll open new spawn points!++",
-      "JP": "++ 彼らがあまりにも遠くに行くのを許さないで、または彼らは新しいスパウントポイントを開くでしょう! ++",
-      "KR": "+ 그들이 너무 멀리 갈 수 없거나 새로운 스파이 포인트를 열지 마십시오! +"
+      "JP": "奴らを遠くまで進ませるな！新たなスポーン地点が開いてしまう！",
+      "KR": "놈들이 너무 멀리 가지 못하게 막으세요! 새로운 스폰 지점이 열립니다!"
     }
   },
   "++The gate switch will be inside the building++": {
@@ -70,8 +70,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+ 门交换器将位于建筑内 +",
-      "TW": "+ 門交換器將位於建築內 +",
+      "CN": "大门的开关将在建筑内。",
+      "TW": "大門的開關將在建築內。",
       "US": "++The gate switch will be inside the building++",
       "JP": "+ ゲートスイッチは建物内にあります +",
       "KR": "+ 문 스위치가 건물 내부에있을 것입니다 +"

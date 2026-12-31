@@ -21,8 +21,8 @@
       "CN": "基于地图 surf_aura",
       "TW": "基於地圖 surf_aura",
       "US": "Based on the map surf_aura",
-      "JP": "地図に基づいて surf_aura",
-      "KR": "지도를 바탕으로 surf_aura"
+      "JP": "surf_aura を基に制作",
+      "KR": "surf_aura 맵을 기반으로 제작"
     }
   },
   "Activating teleport in 20 seconds": {
@@ -34,8 +34,8 @@
       "CN": "传送门将在20秒后启动",
       "TW": "傳送門將在20秒後啟動",
       "US": "Activating teleport in 20 seconds",
-      "JP": "20秒でテレポートを起動する",
-      "KR": "20초 만에 텔레포트를 활성화"
+      "JP": "20秒後にテレポートが有効になる",
+      "KR": "20초 후 순간이동이 활성화됩니다."
     }
   },
   "Teleport activated": {
@@ -48,7 +48,7 @@
       "TW": "傳送門已啟動",
       "US": "Teleport activated",
       "JP": "テレポートが有効になりました。",
-      "KR": "텔레포트 활동"
+      "KR": "순간이동이 활성화되었습니다."
     }
   },
   "Resist 80 seconds": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "抵抗80秒",
-      "TW": "抵抗80秒",
+      "CN": "坚守80秒！",
+      "TW": "堅守80秒！",
       "US": "Resist 80 seconds",
-      "JP": "80秒の抵抗",
-      "KR": "저항 80초"
+      "JP": "80秒間持ちこたえろ！",
+      "KR": "80초 동안 버텨!"
     }
   },
   "Defend 80 seconds": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "试着通过这个冲浪",
-      "TW": "試著透過這個衝浪",
+      "CN": "试着通过这段滑翔坡道！",
+      "TW": "試著通過這段滑翔坡道！",
       "US": "Try to pass this surf",
-      "JP": "このサーフィンを試してみてください。",
-      "KR": "이 서핑을 통과하십시오."
+      "JP": "このサーフ区間を突破せよ！",
+      "KR": "이 서프 구간을 통과하세요!"
     }
   },
   "Everyone is immune during this time": {
@@ -99,8 +99,8 @@
       "CN": "每个人在这个时候都免疫。",
       "TW": "每個人在這個時候都免疫。",
       "US": "Everyone is immune during this time",
-      "JP": "誰もがこの時期に免疫を持っている。",
-      "KR": "이 시간 동안 모든 사람은 면역이 있습니다."
+      "JP": "この間は全員が無敵です。",
+      "KR": "이 시간 동안 모두 무적입니다."
     }
   },
   "You did it": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你做了",
-      "TW": "你做了",
+      "CN": "成功了！",
+      "TW": "成功了！",
       "US": "You did it",
-      "JP": "あなたはやった",
-      "KR": "당신은 그것을"
+      "JP": "やったぞ！",
+      "KR": "해냈습니다!"
     }
   },
   "Now relax and wait for the time to end": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你赢得了地图祝贺!",
-      "TW": "你贏得了地圖祝賀!",
+      "CN": "恭喜！地图通关！",
+      "TW": "恭喜！地圖通關！",
       "US": "You won the map congratulations!",
-      "JP": "地図を獲得おめでとうございます!",
-      "KR": "당신은 지도를 승리 축하합니다!"
+      "JP": "マップクリアおめでとう！",
+      "KR": "맵 클리어를 축하합니다!"
     }
   }
 }
