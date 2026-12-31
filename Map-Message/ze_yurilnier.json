@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "标签: 冷却",
-      "TW": "標籤: 冷卻",
+      "CN": "阶段：FRIGUS",
+      "TW": "階段：FRIGUS",
       "US": "PHASE : FRIGUS",
       "JP": "ステージ:フリグス",
-      "KR": "단계 : 냉장고"
+      "KR": "단계: FRIGUS"
     }
   },
   " TIP : ESCAPE PATH WILL OPEN BY +USE HANGING LANTERN ON THE WALL ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示: 逃避路径将通过 + 使用在墙上登陆",
-      "TW": "提示: 逃避路徑將透過 + 使用在牆上登陸",
+      "CN": "提示：按使用键（+USE）与墙上悬挂的灯笼互动，打开逃生路线。",
+      "TW": "提示：按使用鍵（+USE）與牆上懸掛的燈籠互動，開啟逃生路線。",
       "US": "TIP : ESCAPE PATH WILL OPEN BY +USE HANGING LANTERN ON THE WALL",
-      "JP": "ヒント : 逃げる道は、壁にランターンを使用して開きます。",
-      "KR": "팁 : 탈출 경로가 + 벽에 착륙하는 사용으로 열립니다"
+      "JP": "ヒント：壁に掛かったランタンを使用（+USE）すると脱出路が開く。",
+      "KR": "팁: 벽에 걸린 랜턴에 사용 키(+USE)를 누르면 탈출 경로가 열립니다."
     }
   },
   " TIP : THERE ARE NO FORCE TELEPORTS ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示:如果你迟到了派对,找到了,并在地面上挖掘。",
-      "TW": "提示:如果你遲到了派對,找到了,並在地面上挖掘。",
+      "CN": "提示：如果迟到了，找到地上的灯笼并跳进去。",
+      "TW": "提示：如果遲到了，找到地上的燈籠並跳進去。",
       "US": "TIP : IF YOU LATE FOR THE PARTY. FIND AND DIVE LANTERN ON THE GROUND",
       "JP": "パーティーに遅れたら、地面にランターンを見つけ、ダイビングする。",
-      "KR": "팁 : 만약 당신이 파티에 늦게 있다면, 땅에 랜터를 찾고 두십시오."
+      "KR": "팁: 늦었다면 바닥에 있는 랜턴을 찾아 뛰어드세요."
     }
   }
 }

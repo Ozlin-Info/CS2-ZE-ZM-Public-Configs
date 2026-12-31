@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Spawn Prefab 由 Dawnter",
-      "TW": "Spawn Prefab 由 Dawnter",
+      "CN": "出生点预制件：Dawnter",
+      "TW": "出生點預製件：Dawnter",
       "US": "Spawn Prefab by Dawnter",
-      "JP": "Spawn Prefab by Dawnter の記事一覧",
-      "KR": "스파운 프레파브 Dawnter"
+      "JP": "スポーンプレハブ：Dawnter",
+      "KR": "스폰 프리팹: Dawnter"
     }
   },
   " Helicopter Prefab by AuroraF ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直升机 由 AuroraF 预备",
-      "TW": "直升機 由 AuroraF 預備",
+      "CN": "直升机预制件：AuroraF",
+      "TW": "直升機預製件：AuroraF",
       "US": "Helicopter Prefab by AuroraF",
-      "JP": "ヘリコプター Prefab by AuroraF",
-      "KR": "헬리콥터 Prefab by AuroraF"
+      "JP": "ヘリコプタープレハブ：AuroraF",
+      "KR": "헬리콥터 프리팹: AuroraF"
     }
   },
   "TIP: You should go to the roof in less than 30 seconds.": {
@@ -44,8 +44,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示:你应该在不到30秒内到达天花板。",
-      "TW": "提示:你應該在不到30秒內到達天花板。",
+      "CN": "提示：请在30秒内到达屋顶。",
+      "TW": "提示：請在30秒內到達屋頂。",
       "US": "TIP: You should go to the roof in less than 30 seconds.",
       "JP": "アドバイス: 30秒以内に屋根に向かうべきです。",
       "KR": "팁: 30 초 이내에 지붕에 가야합니다."
@@ -60,7 +60,7 @@
       "CN": "提示:屋顶入口现在开放!防守50秒!",
       "TW": "提示:屋頂入口現在開放!防守50秒!",
       "US": "TIP: Roof entry is now open. Defend for 50 seconds!",
-      "JP": "タイトル:屋根入り口がオープン! 50秒間防衛!",
+      "JP": "ヒント：屋上への入口が開いた！50秒間守れ！",
       "KR": "팁: 지붕 입구는 이제 열려 있습니다. 50 초 동안 방어하십시오!"
     }
   },
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "提示:准备好落后,直升机在20秒内离开。",
-      "TW": "提示:準備好落後,直升機在20秒內離開。",
+      "CN": "提示：准备撤退，直升机20秒后起飞。",
+      "TW": "提示：準備撤退，直升機20秒後起飛。",
       "US": "TIP: Prepare to fall back. Helicopter leaves in 20 seconds.",
-      "JP": "ヘリコプターは20秒で降りる。",
-      "KR": "헬리콥터는 20초 만에 퇴원합니다."
+      "JP": "ヒント：撤退準備。ヘリは20秒後に出発する。",
+      "KR": "팁: 후퇴 준비. 헬리콥터는 20초 후 출발합니다."
     }
   },
   "TIP: Helicopter departs in 10 seconds!": {

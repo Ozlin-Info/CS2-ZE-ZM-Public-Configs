@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "== 原始材料 由 Antosha ==",
-      "TW": "== 原始材料 由 Antosha ==",
+      "CN": "原始素材：Antosha",
+      "TW": "原始素材：Antosha",
       "US": "== Original Material By Antosha ==",
-      "JP": "オリジナルタイトル: オリジナルタイトル: Antosha",
-      "KR": "== 원본 재료 에 의해 Antosha =="
+      "JP": "オリジナル素材：Antosha",
+      "KR": "원본 소재: Antosha"
     }
   },
   "== SPECIAL THANKS : Hweyeon , Tsukasa , Koen ==": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "此分类上一篇: Hweyeon , Tsukasa , Koen",
-      "TW": "此分類上一篇: Hweyeon , Tsukasa , Koen",
+      "CN": "特别感谢：Hweyeon、Tsukasa、Koen",
+      "TW": "特別感謝：Hweyeon、Tsukasa、Koen",
       "US": "== SPECIAL THANKS : Hweyeon , Tsukasa , Koen ==",
-      "JP": "特別のおかげ : ハウイオン , チュカサ , コエン ==",
-      "KR": "덕분에 덕분에 덕분에 Hweyeon, Tsukasa, Koen"
+      "JP": "特別感謝：Hweyeon、Tsukasa、Koen",
+      "KR": "특별 감사: Hweyeon, Tsukasa, Koen"
     }
   },
   "== THANKS SERVERS : Zeddy Servers ==": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谢谢服务员:Zeddy服务员",
-      "TW": "謝謝服務員:Zeddy服務員",
+      "CN": "感谢服务器：Zeddy Servers",
+      "TW": "感謝伺服器：Zeddy Servers",
       "US": "== THANKS SERVERS : Zeddy Servers ==",
-      "JP": "おかげさまでサーバー:Zeddy Server",
-      "KR": "덕분에 서버 : Zeddy 서버 ="
+      "JP": "感謝：Zeddy Servers",
+      "KR": "서버 감사: Zeddy Servers"
     }
   },
   " HOLD 25 SECONDS ": {
