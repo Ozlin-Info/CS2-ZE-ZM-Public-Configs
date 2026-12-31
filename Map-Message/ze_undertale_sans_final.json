@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "地图 由 Sea_Sedge-",
-      "TW": "地圖 由 Sea_Sedge-",
+      "CN": "地图作者：Sea_Sedge",
+      "TW": "地圖作者：Sea_Sedge",
       "US": "-Map by Sea_Sedge-",
-      "JP": "地図 によって Sea_Sedge-",
-      "KR": "-지도에 의해 Sea_Sedge-"
+      "JP": "マップ制作：Sea_Sedge",
+      "KR": "맵 제작: Sea_Sedge"
     }
   },
   "-Ported by oVo-": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "由 OVO -",
-      "TW": "由 OVO -",
+      "CN": "移植者：oVo",
+      "TW": "移植者：oVo",
       "US": "-Ported by oVo-",
-      "JP": "オブ・オブ・オブ",
-      "KR": "오바마에 의해 옮겨진 - -"
+      "JP": "移植：oVo",
+      "KR": "포팅: oVo"
     }
   },
   "The road will open in 30 seconds": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
-      "TW": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "CN": "你好，Frisk！",
+      "TW": "你好，Frisk！",
       "US": "Howdy,Frisk!",
-      "JP": "フリッシュ、フリッシュ!",
-      "KR": "하디, 프리스크"
+      "JP": "やあ、フリスク！",
+      "KR": "안녕, 프리스크!"
     }
   },
   "You finally made it home.": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你终于把它带回家了。",
-      "TW": "你終於把它帶回家了。",
+      "CN": "你终于到家了。",
+      "TW": "你終於到家了。",
       "US": "You finally made it home.",
-      "JP": "ようやく自宅で作りました。",
-      "KR": "마침내 집으로 만들었다."
+      "JP": "やっと家に帰ってきたね。",
+      "KR": "드디어 집에 왔구나."
     }
   },
   "Remember when we used to play here?": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你还记得我们曾经在这里玩过什么?",
-      "TW": "你還記得我們曾經在這裡玩過什麼?",
+      "CN": "还记得我们以前在这里玩吗？",
+      "TW": "還記得我們以前在這裡玩嗎？",
       "US": "Remember when we used to play here?",
-      "JP": "いつここで遊んだか覚えていますか?",
-      "KR": "우리가 언제 이곳에서 놀았는지 기억하십니까?"
+      "JP": "昔ここで一緒に遊んだのを覚えてる？",
+      "KR": "예전에 여기서 함께 놀았던 거 기억해?"
     }
   },
   "Hee hee hee...": {
@@ -164,8 +164,8 @@
       "CN": "哈哈哈哈哈哈哈",
       "TW": "哈哈哈哈哈哈哈",
       "US": "Hee hee hee...",
-      "JP": "こんにちはこんにちは...",
-      "KR": "헤이 헤이 헤이"
+      "JP": "へへへ……",
+      "KR": "히히히……"
     }
   },
   "Boy!": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "男孩!",
-      "TW": "男孩!",
+      "CN": "哇！",
+      "TW": "哇！",
       "US": "Boy!",
-      "JP": "男の子!",
-      "KR": "꼬마 꼬마!"
+      "JP": "わあ！",
+      "KR": "와!"
     }
   },
   "Today's gonna be just as fun.": {

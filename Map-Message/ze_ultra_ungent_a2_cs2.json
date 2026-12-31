@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+= 阶段 0 : 加热环 =+",
-      "TW": "+= 階段 0 : 加熱環 =+",
+      "CN": "+= 第0关：热身回合 =+",
+      "TW": "+= 第0關：熱身回合 =+",
       "US": "+= Stage 0 : Warmup Round =+",
-      "JP": "+=ステージ 0 : Warmup ラウンド =+",
-      "KR": "+= 단계 0 : 뜨거운 라운드 =+"
+      "JP": "+= ステージ0：ウォームアップラウンド =+",
+      "KR": "+= 0단계: 워밍업 라운드 =+"
     }
   },
   " Warm up Round ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖周围",
-      "TW": "溫暖周圍",
+      "CN": "热身回合",
+      "TW": "熱身回合",
       "US": "Warm up Round",
-      "JP": "温暖化回転",
-      "KR": "뜨거운 회전"
+      "JP": "ウォームアップラウンド",
+      "KR": "워밍업 라운드"
     }
   },
   "+= Map Created By Rio =+": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "+= 由 Kuroki 引导的地图 =+",
-      "TW": "+= 由 Kuroki 引導的地圖 =+",
+      "CN": "+= 地图移植：Kuroki =+",
+      "TW": "+= 地圖移植：Kuroki =+",
       "US": "+= Map ported by Kuroki =+",
-      "JP": "+= クルーキーによってポートされた地図 =+",
-      "KR": "+= 카드에 의해 포트 Kuroki =+"
+      "JP": "+= マップ移植：Kuroki =+",
+      "KR": "+= 맵 이식: Kuroki =+"
     }
   },
   "+= Special thanks for the help in testing the Kotya Way =+": {
@@ -60,7 +60,7 @@
       "CN": "+= 特别感谢您在测试 Kotya Way 的帮助 =+",
       "TW": "+= 特別感謝您在測試 Kotya Way 的幫助 =+",
       "US": "+= Special thanks for the help in testing the Kotya Way =+",
-      "JP": "+=コティア・ウェイのテストに役立つことに特別に感謝します。",
+      "JP": "+= Kotya Wayのテストに協力してくれてありがとう =+",
       "KR": "+= 코티아 웨이 테스트에 도움을 주셔서 특별히 감사합니다 =+"
     }
   },
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "密森(MISSON)检查超级火箭所在的区域,安全逃脱",
-      "TW": "密森(MISSON)檢查超級火箭所在的區域,安全逃脫",
+      "CN": "[任务] 检查 Ultra Ungent 所在区域并安全逃离",
+      "TW": "[任務] 檢查 Ultra Ungent 所在區域並安全逃離",
       "US": "[MISSON] CHEAK THE AREA WHERE THE ULTRA UNGENT IS LOCATED AND ESCAPE SAFELY",
-      "JP": "ミッソン(ミッソン)は、極端なガンが位置している場所をチェックし、安全に逃げる。",
-      "KR": "[미슨] 우트라 빈트가 위치한 지역을 확인하고 안전하게 탈출하십시오"
+      "JP": "[ミッション] Ultra Ungentのあるエリアを確認し、安全に脱出せよ",
+      "KR": "[임무] Ultra Ungent가 있는 지역을 확인하고 안전하게 탈출하세요"
     }
   },
   " MAP STARTING... ": {

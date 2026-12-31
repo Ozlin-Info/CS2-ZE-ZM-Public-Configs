@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖上",
-      "TW": "溫暖上",
+      "CN": "热身",
+      "TW": "熱身",
       "US": "WARM UP",
-      "JP": "温かい上",
-      "KR": "뜨거운 위"
+      "JP": "ウォームアップ",
+      "KR": "워밍업"
     }
   },
   " WARM UP ENDING IN 5 SECONDS ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "温暖在5秒内结束",
-      "TW": "溫暖在5秒內結束",
+      "CN": "热身将在5秒后结束",
+      "TW": "熱身將在5秒後結束",
       "US": "WARM UP ENDING IN 5 SECONDS",
-      "JP": "温暖化が5秒で終わる",
-      "KR": "5초 만에 뜨거움이 끝나고"
+      "JP": "ウォームアップは5秒後に終了",
+      "KR": "워밍업이 5초 후 종료됩니다"
     }
   },
   " IN TO THE FIRE ": {

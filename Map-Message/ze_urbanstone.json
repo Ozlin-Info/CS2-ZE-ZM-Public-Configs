@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "是的,保安箱!!!",
-      "TW": "是的,保安箱!!!",
+      "CN": "!!! 箱子生成器 !!!",
+      "TW": "!!! 箱子生成器 !!!",
       "US": "!!! BOX SPAWNER !!!",
       "JP": "ボックス・スパウナー!!!",
-      "KR": "보스 스파이너!!"
+      "KR": "!!! 상자 생성기 !!!"
     }
   },
   " STEPS OPEN ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "步骤开放",
-      "TW": "步驟開放",
+      "CN": "台阶开放",
+      "TW": "臺階開放",
       "US": "STEPS OPEN",
-      "JP": "ステップオープン",
-      "KR": "단계 오픈"
+      "JP": "階段が開放されました",
+      "KR": "계단 개방"
     }
   },
   " DEFEND HERE ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "印刷和保留",
-      "TW": "印刷和保留",
+      "CN": "按住不放",
+      "TW": "按住不放",
       "US": "PRESS AND HOLD",
-      "JP": "プレスとハンド",
-      "KR": "언론과 홀드"
+      "JP": "長押し",
+      "KR": "길게 누르기"
     }
   },
   " CAUTION : FAN AUTOMATIC START ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "主条目:FAN AUTOMATIC START",
-      "TW": "主條目:FAN AUTOMATIC START",
+      "CN": "注意：风扇自动启动",
+      "TW": "注意：風扇自動啟動",
       "US": "CAUTION : FAN AUTOMATIC START",
-      "JP": "タグ : ファン 自動スタート",
-      "KR": "원래 제목: FAN AUTOMATIC START"
+      "JP": "注意：ファンが自動で起動します",
+      "KR": "주의: 팬 자동 작동"
     }
   },
   " CHECKPOINT 2 ": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "以斯波恩·克莱特",
-      "TW": "以斯波恩·克萊特",
+      "CN": "生成木箱",
+      "TW": "生成木箱",
       "US": "TO SPAWN CRATE",
-      "JP": "スパウン・クライト",
-      "KR": "스파운 크레이트"
+      "JP": "木箱を生成する",
+      "KR": "상자 생성"
     }
   },
   " BOX SPAWNED ": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "盒子保养",
-      "TW": "盒子保養",
+      "CN": "箱子已生成",
+      "TW": "箱子已生成",
       "US": "BOX SPAWNED",
-      "JP": "ボックス スパウナ",
-      "KR": "상자 정리"
+      "JP": "箱が生成されました",
+      "KR": "상자가 생성되었습니다"
     }
   },
   " DOOR OPEN 30 SECONDS ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激活的粉丝",
-      "TW": "啟用的粉絲",
+      "CN": "风扇正在启动",
+      "TW": "風扇正在啟動",
       "US": "FAN ACTIVATING",
-      "JP": "ファンアクティベーション",
-      "KR": "팬 활동"
+      "JP": "ファンが起動中",
+      "KR": "팬 작동 중"
     }
   },
   " USE BLOCKS FOR COVER  ": {
@@ -317,11 +317,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "使用封锁覆盖",
-      "TW": "使用封鎖覆蓋",
+      "CN": "利用方块作为掩体",
+      "TW": "利用方塊作為掩體",
       "US": "USE BLOCKS FOR COVER",
-      "JP": "ブロックをカバーする",
-      "KR": "덮개를 위한 블록 사용"
+      "JP": "ブロックを遮蔽物として使え",
+      "KR": "블록을 엄폐물로 사용하세요"
     }
   },
   " FANS STOPPED ": {
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "粉丝停止",
-      "TW": "粉絲停止",
+      "CN": "风扇已停止",
+      "TW": "風扇已停止",
       "US": "FANS STOPPED",
       "JP": "ファン停止",
-      "KR": "팬들이 멈추었다"
+      "KR": "팬이 멈췄습니다"
     }
   },
   " FINAL DOOR CLOSING 30 SECONDS ": {
@@ -359,8 +359,8 @@
       "CN": "第 1 关：检查点挑战已完成。",
       "TW": "第 1 關：檢查點挑戰已完成。",
       "US": "LEVEL 1 - CHECKPOINTS WON",
-      "JP": "レベル1 - チェックポイント",
-      "KR": "레벨 1 - 체크 포인트 윈"
+      "JP": "レベル1：チェックポイントクリア",
+      "KR": "1단계: 체크포인트 클리어"
     }
   }
 }

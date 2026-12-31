@@ -34,7 +34,7 @@
       "CN": "蓝光将向你展示道路",
       "TW": "藍光將向你展示道路",
       "US": "BLUE LIGHTS WILL SHOW YOU THE WAY",
-      "JP": "ブルーライトがあなたを示す",
+      "JP": "青いライトが進む道を示します",
       "KR": "블루 빛이 당신에게 길을 보여줄 것입니다"
     }
   },
@@ -47,8 +47,8 @@
       "CN": "防御区将作为蓝色保护区",
       "TW": "防禦區將作為藍色保護區",
       "US": "DEFENSE AREAS WILL APPEAR AS BLUE PROTECTION",
-      "JP": "防衛領域は青い保護として開放される。",
-      "KR": "파란색 방어가 될 수 있는 방어 영역"
+      "JP": "防衛エリアは青い保護領域として表示されます",
+      "KR": "방어 구역은 파란색 보호 구역으로 표시됩니다"
     }
   },
   " THE DOOR WILL OPEN IN 20 SECONDS  ": {
@@ -122,11 +122,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "5秒内打开门,回来吧!",
-      "TW": "5秒內開啟門,回來吧!",
+      "CN": "门将在5秒后打开，撤退！",
+      "TW": "門將在5秒後開啟，撤退！",
       "US": "THE DOOR WILL OPEN IN 5 SECONDS, GO BACK",
-      "JP": "ドアが5秒で開きますので、戻ってきます。",
-      "KR": "5초 안에 문이 열리면 다시 오세요."
+      "JP": "5秒後に扉が開く。後退せよ！",
+      "KR": "문이 5초 후 열립니다. 후퇴하세요!"
     }
   },
   " DOOR OPENING , GO BACK ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门,回来",
-      "TW": "開門,回來",
+      "CN": "门正在打开，撤退！",
+      "TW": "門正在開啟，撤退！",
       "US": "DOOR OPENING , GO BACK",
-      "JP": "ドアを開け、戻る。",
-      "KR": "문을 열고 다시 가라"
+      "JP": "扉が開いている。後退せよ！",
+      "KR": "문이 열리고 있습니다. 후퇴하세요!"
     }
   },
   " THE DOOR WILL OPEN IN 35 SECONDS  ": {
@@ -165,7 +165,7 @@
       "TW": "開門!走到下一個防守區。",
       "US": "DOOR OPENING! ,GO TO THE NEXT DEFENSE AREA",
       "JP": "ドアオープン! 次の防衛領域へ",
-      "KR": "문을 열고, 다음 방어 영역으로 가십시오."
+      "KR": "문이 열리고 있습니다! 다음 방어 구역으로 이동하세요."
     }
   },
   " GO BACK!! GO TO THE NEXT DEFENSE AREA ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一篇: 回去防守区!",
-      "TW": "下一篇: 回去防守區!",
+      "CN": "撤退！前往下一个防守区！",
+      "TW": "撤退！前往下一個防守區！",
       "US": "GO BACK!! GO TO THE NEXT DEFENSE AREA",
-      "JP": "次へ! 次へ! 次へ! 次へ! 次へ!",
-      "KR": "다음 방어 영역으로 가라!!"
+      "JP": "後退しろ！次の防衛エリアへ！",
+      "KR": "후퇴! 다음 방어 구역으로 이동하세요!"
     }
   },
   " ZOMBIE TELEPORT 5 SECONDS ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门,回来",
-      "TW": "開門,回來",
+      "CN": "门正在打开，撤退！",
+      "TW": "門正在開啟，撤退！",
       "US": "DOOR OPENING, GO BACK",
-      "JP": "ドアを開け、戻る。",
-      "KR": "문을 열고 다시 가라"
+      "JP": "扉が開いている。後退せよ！",
+      "KR": "문이 열리고 있습니다. 후퇴하세요!"
     }
   },
   " THE DOOR WILL OPEN IN 15 SECONDS  ": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门,回来",
-      "TW": "開門,回來",
+      "CN": "门正在打开，撤退！",
+      "TW": "門正在開啟，撤退！",
       "US": "DOOR OPENING, GO BACK",
-      "JP": "ドアを開け、戻る。",
-      "KR": "문을 열고 다시 가라"
+      "JP": "扉が開いている。後退せよ！",
+      "KR": "문이 열리고 있습니다. 후퇴하세요!"
     }
   },
   " DOOR WILL CLOSE AFTER 10 SECONDS RUN RUN RUN ": {
@@ -242,7 +242,7 @@
       "CN": "门将在10秒后关上，快跑！",
       "TW": "門將在10秒後關上，快跑！",
       "US": "DOOR WILL CLOSE AFTER 10 SECONDS RUN RUN RUN",
-      "JP": "ドアは10秒後に閉鎖",
+      "JP": "10秒後に扉が閉まる！走れ、走れ、走れ！",
       "KR": "문이 10초 후 닫힌다. 뛰어!"
     }
   },
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "查看火星和僵尸蛋糕",
-      "TW": "檢視火星和殭屍蛋糕",
+      "CN": "小心火焰和僵尸笼！",
+      "TW": "小心火焰和殭屍籠！",
       "US": "WATCH OUT FOR FIRES AND ZOMBIE CAGES",
-      "JP": "フェアとゾンビのケーキをチェックする",
-      "KR": "바람과 좀비 케이크를 보세요."
+      "JP": "炎とゾンビのケージに注意！",
+      "KR": "불길과 좀비 우리를 조심하세요!"
     }
   },
   " ZOMBIE GATES OPENING, DEFEND ": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激活火焰启动",
-      "TW": "啟用火焰啟動",
+      "CN": "正在启动火焰喷射",
+      "TW": "正在啟動火焰噴射",
       "US": "ACTIVATING FLAME LAUNCH",
-      "JP": "アクティベーション フラーム スタート",
-      "KR": "활성화 플래그 시작"
+      "JP": "火炎噴射を起動中",
+      "KR": "화염 분사 작동 중"
     }
   },
   "-- The machine was destroyed.--": {
@@ -369,11 +369,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "回归!回归下一个防守区",
-      "TW": "迴歸!迴歸下一個防守區",
+      "CN": "撤退！前往下一个防守区！",
+      "TW": "撤退！前往下一個防守區！",
       "US": "GO BACK! GO TO THE NEXT DEFENSE AREA",
-      "JP": "次へ 次へ 次へ 次へ 次へ 次へ",
-      "KR": "다음 방어 영역으로 가세요!"
+      "JP": "後退しろ！次の防衛エリアへ！",
+      "KR": "후퇴! 다음 방어 구역으로 이동하세요!"
     }
   },
   " ZOMBIE TELEPORT 10 SECONDS  ": {
@@ -395,11 +395,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门,走路",
-      "TW": "開門,走路",
+      "CN": "门正在打开，快跑！",
+      "TW": "門正在開啟，快跑！",
       "US": "DOOR OPENING, RUN RUN",
-      "JP": "ドア・オープン、走り回り",
-      "KR": "문을 열고, 달리기"
+      "JP": "扉が開いている、走れ！",
+      "KR": "문이 열리고 있습니다. 달리세요!"
     }
   },
   " THE DOOR WILL OPEN IN 25 SECONDS  , GO BACK": {
@@ -408,11 +408,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "25秒内打开门,回来吧!",
-      "TW": "25秒內開啟門,回來吧!",
+      "CN": "门将在25秒后打开，撤退！",
+      "TW": "門將在25秒後開啟，撤退！",
       "US": "THE DOOR WILL OPEN IN 25 SECONDS  , GO BACK",
-      "JP": "25秒でドアが開きますので、戻ってきます。",
-      "KR": "25초 안에 문을 열고 다시 오세요."
+      "JP": "25秒後に扉が開く。後退せよ！",
+      "KR": "문이 25초 후 열립니다. 후퇴하세요!"
     }
   },
   " GO TO THE NEXT DEFENSE AREA ": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "开门,回来吧",
-      "TW": "開門,回來吧",
+      "CN": "门正在打开，撤退！",
+      "TW": "門正在開啟，撤退！",
       "US": "THE DOOR OPENING , GO BACK",
-      "JP": "ドアが開いて、戻ってくる。",
-      "KR": "문을 열고 다시 가라"
+      "JP": "扉が開いている。後退せよ！",
+      "KR": "문이 열리고 있습니다. 후퇴하세요!"
     }
   },
   " EVACUATION WILL STOP AFTER 30 SECONDS ": {
@@ -486,11 +486,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "下一篇: 救援!任务完成",
-      "TW": "下一篇: 救援!任務完成",
+      "CN": "疏散已停止！任务完成！",
+      "TW": "疏散已停止！任務完成！",
       "US": "EVACUATION HALTED! MISSION COMPLATED",
-      "JP": "ミッション終了!ミッション終了!",
-      "KR": "미션 완료! - 미션 완료"
+      "JP": "避難終了！ミッション完了！",
+      "KR": "대피가 종료되었습니다! 임무 완료!"
     }
   },
   " EVACUATION HALTED ": {
@@ -529,7 +529,7 @@
       "TW": "鐳射啟用",
       "US": "LASER ACTIVATED",
       "JP": "レーザー活性化",
-      "KR": "레이저 활동"
+      "KR": "레이저 작동"
     }
   },
   " HUMAN WIN ": {

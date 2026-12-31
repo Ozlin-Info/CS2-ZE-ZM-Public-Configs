@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Flamethrower 已被收集。",
-      "TW": "Flamethrower 已被收集。",
+      "CN": "火焰喷射器已被拾取。",
+      "TW": "火焰噴射器已被拾取。",
       "US": "Flamethrower has been picked up.",
-      "JP": "フラメトロワーが取り上げられました。",
-      "KR": "Flamethrower는 꺼져 나왔습니다."
+      "JP": "火炎放射器が拾われました。",
+      "KR": "화염방사기를 획득했습니다."
     }
   },
   " Flamethrower lasts about 16 secs and can be toggled. ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Flamethrower 持续大约 16 秒,可被 toggled。",
-      "TW": "Flamethrower 持續大約 16 秒,可被 toggled。",
+      "CN": "火焰喷射器持续约16秒，可以切换开关。",
+      "TW": "火焰噴射器持續約16秒，可以切換開關。",
       "US": "Flamethrower lasts about 16 secs and can be toggled.",
-      "JP": "フラメトロワーは約16秒の長さで、取り上げることができます。",
-      "KR": "Flamethrower는 약 16 초 동안 지속되며 타고 볼 수 있습니다."
+      "JP": "火炎放射器は約16秒間持続し、オン・オフを切り替えられます。",
+      "KR": "화염방사기는 약 16초간 지속되며 켜고 끌 수 있습니다."
     }
   },
   " Freeze Ring has been picked up. ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "冷冻戒指已被收集。",
-      "TW": "冷凍戒指已被收集。",
+      "CN": "冰冻戒指已被拾取。",
+      "TW": "冰凍戒指已被拾取。",
       "US": "Freeze Ring has been picked up.",
-      "JP": "冷凍指輪が取り上げられました。",
-      "KR": "냉동 반지가 꺼져있다."
+      "JP": "凍結の指輪が拾われました。",
+      "KR": "빙결 반지를 획득했습니다."
     }
   },
   " Freeze Ring has a cooldown of 60 secs. ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "冷冻戒指有60秒的冷冻山。",
-      "TW": "冷凍戒指有60秒的冷凍山。",
+      "CN": "冰冻戒指冷却时间为60秒。",
+      "TW": "冰凍戒指冷卻時間為60秒。",
       "US": "Freeze Ring has a cooldown of 60 secs.",
-      "JP": "冷凍リングには60秒の冷凍があります。",
-      "KR": "냉동 반지는 60초의 냉동산을 가지고 있습니다."
+      "JP": "凍結の指輪のクールダウンは60秒です。",
+      "KR": "빙결 반지의 재사용 대기시간은 60초입니다."
     }
   }
 }
