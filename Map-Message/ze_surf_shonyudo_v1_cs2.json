@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "谁:Hmn",
-      "TW": "誰:Hmn",
+      "CN": "作者：Hmn",
+      "TW": "作者：Hmn",
       "US": "Who : Hmn",
-      "JP": "誰:HMN",
-      "KR": "누가 : Hmn"
+      "JP": "制作：Hmn",
+      "KR": "제작: Hmn"
     }
   },
   "Port: 咸自矜持": {
@@ -34,8 +34,8 @@
       "CN": "Port: 咸自矜持",
       "TW": "Port: 鹹自矜持",
       "US": "Port: Salmon is held.",
-      "JP": "ポート: サル自 ⁇ 持",
-      "KR": "항구 : 샐러드 스스로  ⁇"
+      "JP": "移植：咸自矜持",
+      "KR": "이식: 咸自矜持"
     }
   },
   " Laser_Lv  ???  ": {
@@ -48,7 +48,7 @@
       "TW": "鐳射LV???",
       "US": "Laser_Lv  ???",
       "JP": "レーザー・LV???",
-      "KR": "레이저_Lv에 대한 의견이 있나요?"
+      "KR": "레이저_Lv ???"
     }
   },
   " Destroy the rock 30 SECONDS ": {
@@ -96,8 +96,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激光_Lv - 加油 -",
-      "TW": "鐳射_Lv - 加油 -",
+      "CN": "激光_Lv -- Carnage --",
+      "TW": "雷射_Lv -- Carnage --",
       "US": "Laser_Lv -- Carnage --",
       "JP": "レーザー_Lv - カーナージュ -",
       "KR": "레이저_Lv - 카르나지 -"
@@ -113,7 +113,7 @@
       "TW": "修理電梯30秒",
       "US": "Fixing the elevator 30 SECONDS",
       "JP": "エレベーターを30秒間修理",
-      "KR": "엘리베이터를 30초 동안 정리합니다."
+      "KR": "엘리베이터를 수리하는 데 30초 남았습니다."
     }
   },
   " Fixing the elevator 10 SECONDS ": {
@@ -126,7 +126,7 @@
       "TW": "修理電梯10秒",
       "US": "Fixing the elevator 10 SECONDS",
       "JP": "エレベーターを10秒間修理",
-      "KR": "엘리베이터를 10초 동안 정리합니다."
+      "KR": "엘리베이터를 수리하는 데 10초 남았습니다."
     }
   }
 }

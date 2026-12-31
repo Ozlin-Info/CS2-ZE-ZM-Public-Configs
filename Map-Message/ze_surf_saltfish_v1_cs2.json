@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "~ 由 Kuroki 带来的地图 ~",
-      "TW": "~ 由 Kuroki 帶來的地圖 ~",
+      "CN": "~ 由 Kuroki 移植 ~",
+      "TW": "~ 由 Kuroki 移植 ~",
       "US": "~ Map Ported By Kuroki ~",
-      "JP": "◎ マップ コルコキによって運ばれた",
-      "KR": "~ 카드에 의해 가져온 Kuroki ~"
+      "JP": "~ 移植：Kuroki ~",
+      "KR": "~ 이식: Kuroki ~"
     }
   },
   "~~ Keep away from the door 45S ~~": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "～～ 远离门 45S～",
-      "TW": "～～ 遠離門 45S～",
+      "CN": "～～ 远离门45秒 ～～",
+      "TW": "～～ 遠離門45秒 ～～",
       "US": "~~ Keep away from the door 45S ~~",
-      "JP": "～～ ドアから遠ざかる 45S～～",
-      "KR": "~~ 문에서 멀리 떨어져 45S ~~"
+      "JP": "～～ 45秒間ドアから離れていろ ～～",
+      "KR": "~~ 45초간 문에서 떨어져 있으세요 ~~"
     }
   },
   "run~~~!!!": {
@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "走吧!!!",
-      "TW": "走吧!!!",
+      "CN": "快跑！！！",
+      "TW": "快跑！！！",
       "US": "run~~~!!!",
-      "JP": "走る～～!!!",
+      "JP": "走れ～～!!!",
       "KR": "빨리 달려!"
     }
   }

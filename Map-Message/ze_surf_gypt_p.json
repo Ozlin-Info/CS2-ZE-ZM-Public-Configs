@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这里有 3 点,给了一个彩色轨道,GL 寻找它",
-      "TW": "這裡有 3 點,給了一個彩色軌道,GL 尋找它",
+      "CN": "有3把枪会产生彩色尾迹，祝你找到它们！",
+      "TW": "有3把槍會產生彩色尾跡，祝你找到它們！",
       "US": "THERE 3 GUNS THAT GIVE A COLOURED TRAIL, GL FINDING THEM",
       "JP": "色付きの軌跡が出る銃が3つある。見つけられるといいな！",
-      "KR": "여기 3 개의 색깔 트랙을 제공하는 골, GL 그것을 찾고"
+      "KR": "색깔 궤적을 남기는 총이 3개 있습니다. 잘 찾아보세요!"
     }
   },
   " THERE IS ALSO A SPECIAL SKIN THANKS TO [Pompje] ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "还有一个特殊的皮肤感谢(Pompje)",
-      "TW": "還有一個特殊的皮膚感謝(Pompje)",
+      "CN": "感谢 [Pompje] 提供的特殊皮肤！",
+      "TW": "感謝 [Pompje] 提供的特殊造型！",
       "US": "THERE IS ALSO A SPECIAL SKIN THANKS TO [Pompje]",
-      "JP": "また、特別な皮膚のおかげです(ポンペ)",
-      "KR": "또한 [Pompje]에 대한 특별한 피부 감사"
+      "JP": "特別なスキンもあります。[Pompje] に感謝！",
+      "KR": "특별한 스킨도 있습니다. [Pompje]에게 감사합니다!"
     }
   },
   " ELEVATOR LEAVING IN 15 SECONDS ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在15秒内升降",
-      "TW": "電梯在15秒內升降",
+      "CN": "电梯将在15秒后离开！",
+      "TW": "電梯將在15秒後離開！",
       "US": "ELEVATOR LEAVING IN 15 SECONDS",
-      "JP": "エレベーターが15秒で上昇",
-      "KR": "엘리베이터가 15초 안에 떨어진다"
+      "JP": "エレベーターは15秒後に出発する！",
+      "KR": "엘리베이터가 15초 후 출발합니다!"
     }
   },
   " ELEVATOR LEAVING IN 5 SECONDS ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电梯在5秒内升降",
-      "TW": "電梯在5秒內升降",
+      "CN": "电梯将在5秒后离开！",
+      "TW": "電梯將在5秒後離開！",
       "US": "ELEVATOR LEAVING IN 5 SECONDS",
-      "JP": "エレベーターが5秒で上昇",
-      "KR": "엘리베이터가 5초 안에 떨어진다"
+      "JP": "エレベーターは5秒後に出発する！",
+      "KR": "엘리베이터가 5초 후 출발합니다!"
     }
   },
   " GO TO WHERE THE GREEN LIGHT IS SHINING! ": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸会很快被释放,快点!",
-      "TW": "殭屍會很快被釋放,快點!",
+      "CN": "僵尸即将释放，快滑翔离开！",
+      "TW": "殭屍即將釋放，快滑翔離開！",
       "US": "ZOMBIES WILL BE RELEASED SOON, SURF AWAY!",
-      "JP": "ゾンビはすぐにリリースされます!",
-      "KR": "좀비가 곧 풀려나오고, 서프 아와이!"
+      "JP": "ゾンビがまもなく解放される。サーフで逃げろ！",
+      "KR": "좀비가 곧 풀려납니다. 서핑으로 도망치세요!"
     }
   },
   " ACTIVATE C4 ON THE DOOR TO CONTINUE ": {
@@ -96,10 +96,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "启动 C4 在门口继续",
-      "TW": "啟動 C4 在門口繼續",
+      "CN": "启动门上的C4，继续前进！",
+      "TW": "啟動門上的C4，繼續前進！",
       "US": "ACTIVATE C4 ON THE DOOR TO CONTINUE",
-      "JP": "C4 はドアで動作します。",
+      "JP": "先へ進むにはドアのC4を起動しろ！",
       "KR": "계속 진행하려면 문에 설치된 C4를 작동시키세요."
     }
   },
@@ -109,10 +109,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩家打了红色轨道",
-      "TW": "玩家打了紅色軌道",
+      "CN": "玩家拾取了红色尾迹道具！",
+      "TW": "玩家拾取了紅色尾跡道具！",
       "US": "PLAYER HAS PICKED UP RED TRAIL",
-      "JP": "プレイヤーがレッド・トライルに突入",
+      "JP": "プレイヤーが赤い軌跡のアイテムを拾った！",
       "KR": "플레이어가 레드 트레일을 획득했다."
     }
   },
@@ -126,7 +126,7 @@
       "TW": "此地圖由 --- FuTuRe --- 建立",
       "US": "THIS MAP HAS BEEN CREATED BY  --- FuTuRe ---",
       "JP": "この地図が作成されました --- FuTuRe ---",
-      "KR": "이 카드가 만들어졌습니다 --- FuTuRe ---"
+      "KR": "맵 제작: --- FuTuRe ---"
     }
   },
   " WOODEN BLOCK WILL BE DESTROYED SOON, ACTIVATE C4 WHEN POSSIBLE! ": {
@@ -135,11 +135,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "即将破坏的区块,随时随地启动C4!",
-      "TW": "即將破壞的區塊,隨時隨地啟動C4!",
+      "CN": "木块即将被摧毁，能启动C4时立即启动！",
+      "TW": "木塊即將被摧毀，能啟動C4時立即啟動！",
       "US": "WOODEN BLOCK WILL BE DESTROYED SOON, ACTIVATE C4 WHEN POSSIBLE!",
-      "JP": "ブロックが破壊されるとすぐに、可能な限りC4を起動します!",
-      "KR": "블록이 파괴되면 가능한 한 C4를 활성화하십시오!"
+      "JP": "木のブロックがまもなく壊れる。可能になり次第C4を起動しろ！",
+      "KR": "나무 블록이 곧 파괴됩니다. 가능해지면 C4를 작동시키세요!"
     }
   },
   " EXPLOSIVES HAVE BEEN SET, DETONATION WILL FOLLOW SOON! ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "爆炸物已经准备好了,爆炸将很快继续下去!",
-      "TW": "爆炸物已經準備好了,爆炸將很快繼續下去!",
+      "CN": "炸药已设置，马上引爆！",
+      "TW": "炸藥已設置，馬上引爆！",
       "US": "EXPLOSIVES HAVE BEEN SET, DETONATION WILL FOLLOW SOON!",
-      "JP": "爆発物が発生し、爆発物はもうすぐ続く!",
-      "KR": "폭발물이 정해졌고, 폭발은 곧 계속될 것입니다!"
+      "JP": "爆薬を設置した。まもなく爆発する！",
+      "KR": "폭약 설치 완료! 곧 폭발합니다!"
     }
   },
   " 5 SECONDS LEFT UNTIL DETONATION! ": {
@@ -164,8 +164,8 @@
       "CN": "距离爆炸还有 5 秒！",
       "TW": "距離爆炸還有 5 秒！",
       "US": "5 SECONDS LEFT UNTIL DETONATION!",
-      "JP": "5秒間の無駄なデトナーション!",
-      "KR": "5초간의 퇴근을 멈추게 되었습니다!"
+      "JP": "爆発まであと5秒！",
+      "KR": "폭발까지 5초 남았습니다!"
     }
   },
   " C4 DETONATED, GO GO GO! ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "第4章 打破了,走吧!",
-      "TW": "第4章 打破了,走吧!",
+      "CN": "C4已引爆，快走！",
+      "TW": "C4已引爆，快走！",
       "US": "C4 DETONATED, GO GO GO!",
-      "JP": "C4 解体、行って行け!",
-      "KR": "C4 망설임, 가서 가라!"
+      "JP": "C4が爆発した。進め！",
+      "KR": "C4 폭발! 어서 가세요!"
     }
   },
   " ACTIVATE THE CONSOLE AFTER THE LAVA": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "激活Lava之后的控制台",
-      "TW": "啟用Lava之後的控制檯",
+      "CN": "启动岩浆后方的控制台！",
+      "TW": "啟動岩漿後方的控制台！",
       "US": "ACTIVATE THE CONSOLE AFTER THE LAVA",
-      "JP": "ラヴァの後のコンソールを起動する",
-      "KR": "라바 후 콘솔을 활성화합니다."
+      "JP": "溶岩の先にあるコンソールを起動しろ！",
+      "KR": "용암 너머의 콘솔을 작동시키세요!"
     }
   },
   " WALL WILL BREAK DOWN IN 30 SECONDS  DEFEND THE LAVA ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "威尔将在30秒内打破,将防御狮子",
-      "TW": "威爾將在30秒內打破,將防禦獅子",
+      "CN": "墙将在30秒后倒塌，守住岩浆区域！",
+      "TW": "牆將在30秒後倒塌，守住岩漿區域！",
       "US": "WALL WILL BREAK DOWN IN 30 SECONDS  DEFEND THE LAVA",
-      "JP": "30秒以内に破壊するだろう、ライオンを守る。",
-      "KR": "30초 안에 붕괴될 것 이다 라바를 방어할 것이다."
+      "JP": "壁は30秒後に崩れる。溶岩地帯を守れ！",
+      "KR": "벽이 30초 후 무너집니다. 용암 구역을 방어하세요!"
     }
   },
   " WALL BREAKS IN 5 SECONDS ": {
