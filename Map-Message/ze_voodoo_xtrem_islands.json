@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "游戏开幕式:好运和有乐趣",
-      "TW": "遊戲開幕式:好運和有樂趣",
+      "CN": "游戏开始……祝你好运，玩得开心！",
+      "TW": "遊戲開始……祝你好運，玩得開心！",
       "US": "STARTING GAME.. GOOD LUCK & HAVE FUN",
-      "JP": "スタートゲーム:おめでとう、お楽しみください。",
-      "KR": "게임 시작 : 좋은 행운과 즐거움"
+      "JP": "ゲーム開始。幸運を祈る、楽しんで！",
+      "KR": "게임 시작... 행운을 빌며 즐겁게 플레이하세요!"
     }
   },
   " READ THE CONSOLE COMMANDS ": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "沃多大师挑战了你在3个不同的岛屿上生存",
-      "TW": "沃多大師挑戰了你在3個不同的島嶼上生存",
+      "CN": "巫毒大师向你发起挑战：在三座不同的岛上生存！",
+      "TW": "巫毒大師向你發起挑戰：在三座不同的島上生存！",
       "US": "The voodoo master has challenged you to survive on 3 different islands",
-      "JP": "ヴォドゥーマスターは、3つの異なる島で生き残ることを挑戦しました。",
-      "KR": "VODOO 마스터는 3 개의 다른 섬에서 생존하도록 도전했습니다."
+      "JP": "ヴードゥーのマスターからの挑戦だ。3つの島で生き延びろ！",
+      "KR": "부두 마스터가 도전장을 내밀었다. 서로 다른 세 섬에서 살아남아라!"
     }
   },
   " If you succeed you will enter heaven ": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "幸运的死刑......",
-      "TW": "幸運的死刑......",
+      "CN": "祝你们好运，渺小的凡人们……",
+      "TW": "祝你們好運，渺小的凡人們……",
       "US": "Good luck puny mortals...",
-      "JP": "幸運は死者を罰する。",
-      "KR": "행운은 사망자들을 처벌한다."
+      "JP": "幸運を祈るぞ、ちっぽけな人間ども……",
+      "KR": "행운을 빈다, 하찮은 인간들아..."
     }
   },
   " Muahahaha... ": {
@@ -112,7 +112,7 @@
       "CN": "穆哈哈",
       "TW": "穆哈哈",
       "US": "Muahahaha...",
-      "JP": "ムハンマド...",
+      "JP": "ムハハハハ……",
       "KR": "무하하하..."
     }
   },
@@ -139,7 +139,7 @@
       "TW": "留在那裡90秒",
       "US": "Survive there for 90 secs",
       "JP": "90秒間生き残る",
-      "KR": "90세기 동안 살아남을 수 있다."
+      "KR": "90초 동안 그곳에서 살아남아라."
     }
   },
   " Zombies have been unleashed. Defend against the zombies ": {
@@ -148,11 +148,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸被释放 防守僵尸",
-      "TW": "殭屍被釋放 防守殭屍",
+      "CN": "僵尸已释放，防御僵尸！",
+      "TW": "殭屍已釋放，防禦殭屍！",
       "US": "Zombies have been unleashed. Defend against the zombies",
-      "JP": "ゾンビは解放され、ゾンビに対して防衛",
-      "KR": "좀비가 풀려났습니다. 좀비에 대한 방어"
+      "JP": "ゾンビが解放された。防衛せよ！",
+      "KR": "좀비가 풀려났다. 좀비를 막아라!"
     }
   },
   " 10 seconds till gates will open. Prepare to run ": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒,门打开,准备开门。",
-      "TW": "10秒,門開啟,準備開門。",
+      "CN": "大门10秒后开启，准备撤跑！",
+      "TW": "大門10秒後開啟，準備撤跑！",
       "US": "10 seconds till gates will open. Prepare to run",
-      "JP": "開くまで10秒、ドアが開きます。",
-      "KR": "문이 열리기까지 10초가 걸리는데 준비가 되어 있습니다."
+      "JP": "ゲートが開くまで10秒。走る準備をしろ！",
+      "KR": "10초 후 문이 열린다. 달릴 준비를 해라!"
     }
   },
   " The gates are open and the zombies have been trapped. GOGOGO ": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门是开放的,僵尸被抓住了。",
-      "TW": "門是開放的,殭屍被抓住了。",
+      "CN": "门已打开，僵尸已被困住，快走！",
+      "TW": "門已開啟，殭屍已被困住，快走！",
       "US": "The gates are open and the zombies have been trapped. GOGOGO",
-      "JP": "ゲートが開いて、ゾンビが捕まえられました(ゴゴゴ)",
-      "KR": "문이 열리고 좀비가 잡혀있다. - GOGOGO"
+      "JP": "ゲートが開き、ゾンビは閉じ込められた。急げ！",
+      "KR": "문이 열렸고 좀비가 갇혔다. 어서 가라!"
     }
   },
   " Zombies have been unleashed from the cage ": {
@@ -191,7 +191,7 @@
       "TW": "殭屍從籠子裡被釋放",
       "US": "Zombies have been unleashed from the cage",
       "JP": "ゾンビが檻から抜け出された。",
-      "KR": "좀비들이 상자에서 벗어났다."
+      "KR": "좀비가 우리에서 풀려났다."
     }
   },
   " Boat leaves in 10 seconds ": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在10秒内离开",
-      "TW": "船在10秒內離開",
+      "CN": "船将在10秒后出发",
+      "TW": "船將在10秒後出發",
       "US": "Boat leaves in 10 seconds",
       "JP": "船は10秒で出る。",
-      "KR": "배는 10초 안에 떠나고 있다."
+      "KR": "배는 10초 후 출발한다."
     }
   },
   " Well done humans. You survived the first island ": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "上一篇:你生存了第一座岛",
-      "TW": "上一篇:你生存了第一座島",
+      "CN": "干得好，人类！你们在第一座岛上活了下来。",
+      "TW": "幹得好，人類！你們在第一座島上活了下來。",
       "US": "Well done humans. You survived the first island",
-      "JP": "優秀な人々!あなたは最初の島を生き延びた。",
-      "KR": "훌륭한 인간, 당신은 첫 번째 섬을 살아남았다."
+      "JP": "よくやった、人間たち。最初の島を生き延びたな。",
+      "KR": "잘했다, 인간들아. 첫 번째 섬에서 살아남았다."
     }
   },
   " 10s left till zombies are trapped. Prepare to run to the teleporter ": {
@@ -229,8 +229,8 @@
       "CN": "还有 10 秒就能困住僵尸。准备冲向传送门！",
       "TW": "還有 10 秒就能困住殭屍。準備衝向傳送門！",
       "US": "10s left till zombies are trapped. Prepare to run to the teleporter",
-      "JP": "ゾンビが捕まえるまで残る10年、テレポーターに向かう準備",
-      "KR": "좀비가 잡혀있을 때까지 10 년 남아있다. teleporter에 실행 준비"
+      "JP": "ゾンビが閉じ込められるまであと10秒。テレポーターへ走る準備をしろ！",
+      "KR": "좀비가 갇힐 때까지 10초 남았다. 순간이동기로 달려갈 준비를 해라!"
     }
   },
   " The zombies have been trapped and the teleporter to the next island have been activated. GOGOGO": {
@@ -239,11 +239,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "僵尸被抓获,接下来的岛屿的电报被激活。",
-      "TW": "殭屍被抓獲,接下來的島嶼的電報被啟用。",
+      "CN": "僵尸已被困住，前往下一座岛的传送门已激活，快走！",
+      "TW": "殭屍已被困住，前往下一座島的傳送門已啟用，快走！",
       "US": "The zombies have been trapped and the teleporter to the next island have been activated. GOGOGO",
-      "JP": "ゾンビは捕まえられ、次の島へのテレポーターが活性化されました。",
-      "KR": "좀비가 잡혀 있고 다음 섬의 텔레포터가 활성화되었습니다."
+      "JP": "ゾンビは閉じ込められ、次の島へのテレポーターが作動した。急げ！",
+      "KR": "좀비가 갇혔고 다음 섬으로 가는 순간이동기가 작동했다. 어서 가라!"
     }
   },
   " 12 seconds till zombies are unleashed ": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你把它带到最后的岛屿。",
-      "TW": "你把它帶到最後的島嶼。",
+      "CN": "你们到达了最后一座岛。",
+      "TW": "你們到達了最後一座島。",
       "US": "You made it to the final island",
       "JP": "最後の島へ行った。",
-      "KR": "마지막 섬으로 가서 섬으로 갔다."
+      "KR": "마지막 섬에 도착했다."
     }
   },
   " Survive here for 90 secs ": {
@@ -278,8 +278,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "留在这里90秒",
-      "TW": "留在這裡90秒",
+      "CN": "在这里生存90秒",
+      "TW": "在這裡生存90秒",
       "US": "Survive here for 90 secs",
       "JP": "90秒で生き残る",
       "KR": "여기서 90초 동안 살아남아라."
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "伏道大师将带你到天堂的逃避之路",
-      "TW": "伏道大師將帶你到天堂的逃避之路",
+      "CN": "巫毒大师会带你们前往通向天堂的逃生路线。",
+      "TW": "巫毒大師會帶你們前往通向天堂的逃生路線。",
       "US": "The voodoo master will take you to the escape route to heaven",
       "JP": "ヴォドゥーのマスターがあなたを天国への脱出の道に連れて行きます。",
-      "KR": "VODOO 마스터가 하늘로 도망가는 길로 당신을 데려갈 것입니다."
+      "KR": "부두 마스터가 천국으로 가는 탈출 경로로 안내할 것이다."
     }
   },
   " Voodoo master has created a force field from preventing you from falling off island": {
@@ -304,11 +304,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "Voodoo 主人创造了一个力量领域,阻止你从岛上掉下来",
-      "TW": "Voodoo 主人創造了一個力量領域,阻止你從島上掉下來",
+      "CN": "巫毒大师制造了一个力场，防止你们掉下岛屿。",
+      "TW": "巫毒大師製造了一個力場，防止你們掉下島嶼。",
       "US": "Voodoo master has created a force field from preventing you from falling off island",
-      "JP": "Voodoo マスターは、あなたが島から落ちるのを防ぐ力のフィールドを作成しました",
-      "KR": "Voodoo 마스터는 당신이 섬에서 떨어지는 것을 막는 힘 필드를 만들었습니다."
+      "JP": "ヴードゥーのマスターが島から落ちないように力場を作った。",
+      "KR": "부두 마스터가 섬에서 떨어지지 않도록 역장을 만들었다."
     }
   },
   " 10 seconds till escape route opens ": {
@@ -317,8 +317,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒到逃避路线开通",
-      "TW": "10秒到逃避路線開通",
+      "CN": "逃生路线将在10秒后开启",
+      "TW": "逃生路線將在10秒後開啟",
       "US": "10 seconds till escape route opens",
       "JP": "脱出路線が開くまで10秒",
       "KR": "탈출 경로가 열리기까지 10초"
@@ -330,11 +330,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "逃避路线的入口已经开放,僵尸已经被抓住了。",
-      "TW": "逃避路線的入口已經開放,殭屍已經被抓住了。",
+      "CN": "逃生路线的入口已打开，僵尸已被困住，快走！",
+      "TW": "逃生路線的入口已開啟，殭屍已被困住，快走！",
       "US": "Entrance to escape route is now open and the zombies have been trapped. GOGOGO",
-      "JP": "脱出への入り口は現在開かれ、ゾンビは捕まえられています。",
-      "KR": "탈출 경로의 입구는 이제 열려 있고 좀비가 잡혀있다. - GOGOGO"
+      "JP": "脱出ルートの入口が開き、ゾンビは閉じ込められた。急げ！",
+      "KR": "탈출 경로 입구가 열렸고 좀비가 갇혔다. 어서 가라!"
     }
   },
   " Floating boxes will activate in 15 seconds ": {
@@ -346,8 +346,8 @@
       "CN": "浮动盒子将在15秒内启动",
       "TW": "浮動盒子將在15秒內啟動",
       "US": "Floating boxes will activate in 15 seconds",
-      "JP": "フラワーボックスが15秒で起動します。",
-      "KR": "흐르는 상자는 15 초 안에 활성화됩니다."
+      "JP": "浮遊する箱が15秒後に作動する。",
+      "KR": "떠 있는 상자가 15초 후 작동한다."
     }
   },
   " Floating boxes are activated. GOGOGO ": {
@@ -359,8 +359,8 @@
       "CN": "浮动盒子被激活. GOGOGO",
       "TW": "浮動盒子被啟用. GOGOGO",
       "US": "Floating boxes are activated. GOGOGO",
-      "JP": "フライトボックスがアクティベートです. GOGOGO",
-      "KR": "흐르는 상자가 활성화됩니다.GOGOGO"
+      "JP": "浮遊する箱が作動した。急げ！",
+      "KR": "떠 있는 상자가 작동했다. 어서 가라!"
     }
   },
   " Teleporter activates in 30 seconds ": {
@@ -369,10 +369,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电信在30秒内启动",
-      "TW": "電信在30秒內啟動",
+      "CN": "传送门将在30秒后激活",
+      "TW": "傳送門將在30秒後啟用",
       "US": "Teleporter activates in 30 seconds",
-      "JP": "テレビは30秒で起動します。",
+      "JP": "テレポーターが30秒後に作動する。",
       "KR": "텔레포터는 30초 만에 활성화됩니다."
     }
   },
@@ -408,10 +408,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电信在15秒内启动",
-      "TW": "電信在15秒內啟動",
+      "CN": "传送门将在15秒后激活",
+      "TW": "傳送門將在15秒後啟用",
       "US": "Teleporter activates in 15 seconds",
-      "JP": "テレビは15秒で起動します。",
+      "JP": "テレポーターが15秒後に作動する。",
       "KR": "텔레포터는 15초 만에 활성화됩니다."
     }
   },
@@ -421,10 +421,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "电信在5秒内启动",
-      "TW": "電信在5秒內啟動",
+      "CN": "传送门将在5秒后激活",
+      "TW": "傳送門將在5秒後啟用",
       "US": "Teleporter activates in 5 seconds",
-      "JP": "テレビは5秒で起動します。",
+      "JP": "テレポーターが5秒後に作動する。",
       "KR": "텔레포터는 5초 만에 활성화됩니다."
     }
   },
@@ -434,11 +434,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "你把它带到天上,好吗?",
-      "TW": "你把它帶到天上,好嗎?",
+      "CN": "你们到达天堂了。很美，不是吗？",
+      "TW": "你們到達天堂了。很美，不是嗎？",
       "US": "Well you made it to heaven. Beatiful isnt it?",
-      "JP": "天国へ行ったよ、それでいいのか?",
-      "KR": "하늘로 가서 하늘로 가서 하늘로 가서 하늘로 가서 하늘로 가서 하늘로 가서"
+      "JP": "天国にたどり着いたな。きれいだろう？",
+      "KR": "천국에 도착했군. 아름답지?"
     }
   },
   " Take a look around and explore. Enjoy your stay ": {
@@ -447,11 +447,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "看看周围,探索,享受您的住宿",
-      "TW": "看看周圍,探索,享受您的住宿",
+      "CN": "四处看看，探索一下。祝你们在这里玩得开心。",
+      "TW": "四處看看，探索一下。祝你們在這裡玩得開心。",
       "US": "Take a look around and explore. Enjoy your stay",
-      "JP": "周りを見て、探し出して、ご滞在をお楽しみください",
-      "KR": "주위를 둘러보고 탐험하십시오.당신의 숙박을 즐기십시오."
+      "JP": "周りを見て探索してくれ。ここでの時間を楽しんで。",
+      "KR": "주변을 둘러보고 탐험해 봐. 이곳에서 즐거운 시간 보내."
     }
   },
   " Yeah yeah it was the original map. I'm gonna change the islands ! ": {
@@ -460,8 +460,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的。",
-      "TW": "是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的,是的。",
+      "CN": "是是，这就是原版地图。我要改变这些岛屿！",
+      "TW": "是是，這就是原版地圖。我要改變這些島嶼！",
       "US": "Yeah yeah it was the original map. I'm gonna change the islands !",
       "JP": "オリジナルの地図だったので、島を変えよう!",
       "KR": "예, 예, 그것은 원래의 지도였습니다.나는 섬을 바꿀 것입니다!"
@@ -476,7 +476,7 @@
       "CN": "穆哈哈哈哈哈",
       "TW": "穆哈哈哈哈哈",
       "US": "Muahahahahahah",
-      "JP": "ムハンマド",
+      "JP": "ムハハハハハハ！",
       "KR": "무하하하하하"
     }
   },
@@ -486,11 +486,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "等待什么是这个?!",
-      "TW": "等待什麼是這個?!",
+      "CN": "嘿，等等，这是什么？！",
+      "TW": "嘿，等等，這是什麼？！",
       "US": "HEY WAIT WHAT IS THIS ?!",
       "JP": "待って何だ!?",
-      "KR": "이게 무슨 일이냐고 기다리고 있나?!"
+      "KR": "잠깐, 이게 뭐야?!"
     }
   },
   " OH SHIT !! ": {
@@ -499,11 +499,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
-      "TW": "哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈",
+      "CN": "卧槽！！",
+      "TW": "糟糕！！",
       "US": "OH SHIT !!",
       "JP": "やばい！",
-      "KR": "오 히트 히트!!"
+      "KR": "젠장!!"
     }
   },
   " Level 2  The islands start changing ": {
@@ -529,7 +529,7 @@
       "TW": "殭屍被釋放",
       "US": "Zombies have been unleashed",
       "JP": "ゾンビが解放された。",
-      "KR": "좀비가 쫓겨났다."
+      "KR": "좀비가 풀려났다."
     }
   },
   " Defend against the zombies ": {
@@ -538,11 +538,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "防守僵尸",
-      "TW": "防守殭屍",
+      "CN": "抵挡僵尸！",
+      "TW": "抵擋殭屍！",
       "US": "Defend against the zombies",
-      "JP": "ゾンビに対する防衛",
-      "KR": "좀비에 대한 방어"
+      "JP": "ゾンビを防げ！",
+      "KR": "좀비를 막아라!"
     }
   },
   " GO GO GO !! ": {
@@ -551,8 +551,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "去吧,去吧!!!",
-      "TW": "去吧,去吧!!!",
+      "CN": "快走快走！！",
+      "TW": "快走快走！！",
       "US": "GO GO GO !!",
       "JP": "行って行って!!",
       "KR": "가 가 가 가 가 가!!"
@@ -564,11 +564,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门开放,僵尸被抓住了。",
-      "TW": "門開放,殭屍被抓住了。",
+      "CN": "大门已打开，僵尸已被困住。",
+      "TW": "大門已開啟，殭屍已被困住。",
       "US": "The gates are open and the zombies have been trapped",
-      "JP": "ドアが開いてゾンビが捕まった。",
-      "KR": "문이 열리고 좀비가 잡혀있다."
+      "JP": "ゲートが開き、ゾンビは閉じ込められた。",
+      "KR": "문이 열리고 좀비가 갇혔다."
     }
   },
   " 8 seconds till zombies are unleashed ": {
@@ -590,11 +590,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船在9秒内离开",
-      "TW": "船在9秒內離開",
+      "CN": "船将在9秒后出发",
+      "TW": "船將在9秒後出發",
       "US": "Boat leaves in 9 seconds",
       "JP": "船は9秒で出る。",
-      "KR": "9초 안에 배를 떠나다."
+      "KR": "배는 9초 후 출발한다."
     }
   }
 }

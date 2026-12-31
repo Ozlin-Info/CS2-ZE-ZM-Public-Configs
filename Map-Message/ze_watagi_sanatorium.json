@@ -35,7 +35,7 @@
       "TW": "難道這是一種儀式的場地嗎?",
       "US": "Is this some kind of ritual site...?",
       "JP": "「ここは何かの儀式場...？」",
-      "KR": "이것은 어떤 종류의 리투아니아 사이트인가요...?"
+      "KR": "여기는 어떤 의식이 치러지는 곳인가...?"
     }
   },
   "「この場所は療養所...」": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "这个地方是一个卫生间......",
-      "TW": "這個地方是一個衛生間......",
+      "CN": "这里是一处疗养院……",
+      "TW": "這裡是一處療養院……",
       "US": "This place is a sanatorium...",
       "JP": "「この場所は療養所...」",
-      "KR": "이 곳은 진정한 병원..."
+      "KR": "이곳은 요양소..."
     }
   },
   "「そこに私を知るための何かがあるかもしれないから...」": {
@@ -57,11 +57,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "因为可能有一件事知道我......",
-      "TW": "因為可能有一件事知道我......",
+      "CN": "因为那里或许有能让我了解自己的东西……",
+      "TW": "因為那裡或許有能讓我瞭解自己的東西……",
       "US": "Because there might be something there that knows me...",
       "JP": "「そこに私を知るための何かがあるかもしれないから...」",
-      "KR": "왜냐하면 그곳에 나를 아는 것이 있을지도 모른다."
+      "KR": "그곳에는 나 자신을 알아낼 단서가 있을지도 모르니까..."
     }
   },
   "「なぜだかここにいると落ち着くような...」": {
@@ -74,7 +74,7 @@
       "TW": "因為某種原因,我覺得這裡很平靜......",
       "US": "For some reason I feel calm here...",
       "JP": "「なぜだかここにいると落ち着くような...」",
-      "KR": "그래서 여기서 평화롭게 느껴지는 이유가 있다..."
+      "KR": "왠지 이곳에 있으면 마음이 편안해지는 것 같아..."
     }
   },
   "「一つ分かることと言えば...」": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "一个古老的空袭避难所。",
-      "TW": "一個古老的空襲避難所。",
+      "CN": "一座古老的防空洞……",
+      "TW": "一座古老的防空洞……",
       "US": "An old air raid shelter...",
       "JP": "「古い防空壕...」",
-      "KR": "오래된 공기 공격 피난처 ..."
+      "KR": "오래된 방공호..."
     }
   },
   "「渡木トンネルへ行かなければならないということ...」": {
@@ -109,8 +109,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "我要去瓦塔基隧道。",
-      "TW": "我要去瓦塔基隧道。",
+      "CN": "我必须去渡木隧道……",
+      "TW": "我必須去渡木隧道……",
       "US": "I must go to Wataki Tunnel...",
       "JP": "「渡木トンネルへ行かなければならないということ...」",
       "KR": "나는 워타키 터널에 가야한다."
@@ -161,8 +161,8 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "音乐:水族馆!",
-      "TW": "音樂:水族館!",
+      "CN": "音乐：Aquarius！",
+      "TW": "音樂：Aquarius！",
       "US": "! Music: Aquarius !",
       "JP": "音楽:アクアリウス",
       "KR": "음악 : 아쿠아리우스"
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "音乐:醒来吧!",
-      "TW": "音樂:醒來吧!",
+      "CN": "音乐：Awake！",
+      "TW": "音樂：Awake！",
       "US": "! Music: Awake !",
-      "JP": "音楽:目覚め!",
-      "KR": "음악 : 깨어있다"
+      "JP": "音楽：Awake！",
+      "KR": "음악: Awake!"
     }
   },
   "! ゾンビが入ってきた！ -- Zombies or entered the elevator! !": {
@@ -200,11 +200,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "10秒内开门!",
-      "TW": "10秒內開門!",
+      "CN": "10秒后开门！",
+      "TW": "10秒後開門！",
       "US": "! Opening door in 10 sec !",
       "JP": "! ドアを開く -- Open the door 10 sec !",
-      "KR": "10초 안에 문을 열어보세요!"
+      "KR": "10초 후 문이 열린다!"
     }
   },
   "! ドアを開く -- Open the door 30 sec !": {
@@ -213,11 +213,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "30秒内开门!",
-      "TW": "30秒內開門!",
+      "CN": "30秒后开门！",
+      "TW": "30秒後開門！",
       "US": "! Opening door in 30 sec !",
       "JP": "! ドアを開く -- Open the door 30 sec !",
-      "KR": "30초 안에 문을 열어보세요!"
+      "KR": "30초 후 문이 열린다!"
     }
   },
   "! バリケードを破壊 -- Destroying the barricade 10 sec !": {
@@ -230,7 +230,7 @@
       "TW": "破壞障礙: 10 秒!",
       "US": "! Destroying barricade: 10 sec !",
       "JP": "! バリケードを破壊 -- Destroying the barricade 10 sec !",
-      "KR": "파괴 바리케이드 : 10 초!"
+      "KR": "바리케이드 파괴까지 10초!"
     }
   },
   "! バリケードを破壊 -- Destroying the barricade 15 sec !": {
@@ -243,7 +243,7 @@
       "TW": "破壞障礙:15秒!",
       "US": "! Destroying barricade: 15 sec !",
       "JP": "! バリケードを破壊 -- Destroying the barricade 15 sec !",
-      "KR": "파괴 바리케이드 : 15 초!"
+      "KR": "바리케이드 파괴까지 15초!"
     }
   },
   "! バリケードを破壊 -- Destroying the barricade 30 sec !": {
@@ -256,7 +256,7 @@
       "TW": "破壞障礙: 30 秒!",
       "US": "! Destroying barricade: 30 sec !",
       "JP": "! バリケードを破壊 -- Destroying the barricade 30 sec !",
-      "KR": "파괴 바리케이드 : 30 초!"
+      "KR": "바리케이드 파괴까지 30초!"
     }
   },
   "! バリケードを破壊 -- Destroying the barricade 40 sec !": {
@@ -269,7 +269,7 @@
       "TW": "破壞障礙: 40 秒!",
       "US": "! Destroying barricade: 40 sec !",
       "JP": "! バリケードを破壊 -- Destroying the barricade 40 sec !",
-      "KR": "파괴적인 바리케이드 : 40 초!"
+      "KR": "바리케이드 파괴까지 40초!"
     }
   },
   "! 人間たちは脱出した -- The humans escaped !": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "人类已经逃跑了!",
-      "TW": "人類已經逃跑了!",
+      "CN": "人类已经成功逃脱！",
+      "TW": "人類已經成功逃脫！",
       "US": "! Humans have escaped !",
       "JP": "! 人間たちは脱出した -- The humans escaped !",
-      "KR": "인간은 도망갔다!"
+      "KR": "인간들이 탈출했다!"
     }
   },
   "! 古びたレコードを再生した !": {
@@ -291,11 +291,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "玩了旧纪录!",
-      "TW": "玩了舊紀錄!",
+      "CN": "播放了一张老唱片！",
+      "TW": "播放了一張老唱片！",
       "US": "! Played an old record !",
       "JP": "! 古びたレコードを再生した !",
-      "KR": "오래된 기록을 쌓아 놓았습니다!"
+      "KR": "오래된 음반을 재생했다!"
     }
   },
   "! 最後の防衛だ -- This is the last defense 10 sec !": {
@@ -334,7 +334,7 @@
       "TW": "破壞障礙:20秒!",
       "US": "! Destroying barricade: 20 sec !",
       "JP": "! バリケードを破壊 -- Destroying the barricade 20 sec !",
-      "KR": "파괴 바리케이드 : 20 초!"
+      "KR": "바리케이드 파괴까지 20초!"
     }
   },
   "! 激痛を習得した！ -- ZM skill : sharp pain !": {
@@ -359,8 +359,8 @@
       "CN": "歌曲:Lost_Painting",
       "TW": "歌曲:Lost_Painting",
       "US": "! Music: Lost_Painting !",
-      "JP": "ミュージカル:Lost_Painting!",
-      "KR": "음악 : 잃어버린 그림!"
+      "JP": "音楽：Lost_Painting！",
+      "KR": "음악: Lost_Painting!"
     }
   }
 }
