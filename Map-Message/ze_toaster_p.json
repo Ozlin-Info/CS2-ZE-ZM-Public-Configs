@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "追踪到达Avoid Dead End的途径",
-      "TW": "追蹤到達Avoid Dead End的途徑",
+      "CN": "跟随箭头，避免进入死路！",
+      "TW": "跟隨箭頭，避免進入死路！",
       "US": "FOLLOW THE ARROWS TO AVOID DEAD ENDS",
-      "JP": "死の終わりを追いかける方法",
-      "KR": "죽은 끝을 추구하는 방법을 따르십시오."
+      "JP": "行き止まりを避けるため矢印に従え！",
+      "KR": "막다른 길을 피하려면 화살표를 따라가세요!"
     }
   },
   "LEVER GOING UP IN 5 SECONDS": {
@@ -47,8 +47,8 @@
       "CN": "拉杆将在 5 秒后升起。",
       "TW": "拉桿將在 5 秒後升起。",
       "US": "LEVER GOING UP IN 5 SECONDS",
-      "JP": "5秒で上昇",
-      "KR": "5초 안에 상승하는 것"
+      "JP": "レバーは5秒後に上がる！",
+      "KR": "레버가 5초 후 올라갑니다!"
     }
   },
   "DOOR OPENING IN 10 SECONDS": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "门是开放的落后",
-      "TW": "門是開放的落後",
+      "CN": "门已打开，撤退！",
+      "TW": "門已開啟，撤退！",
       "US": "DOOR IS OPEN  FALL BACK",
-      "JP": "ドアはオープン・ダウン・バック",
-      "KR": "문은 다시 열려 있습니다."
+      "JP": "扉が開いた、後退せよ！",
+      "KR": "문이 열렸습니다. 후퇴하세요!"
     }
   },
   "A JALAPENO HAS BEEN PICKED UP": {
@@ -86,8 +86,8 @@
       "CN": "有人捡起了墨西哥辣椒。",
       "TW": "有人撿起了墨西哥辣椒。",
       "US": "A JALAPENO HAS BEEN PICKED UP",
-      "JP": "ジャラペノが打ち上げられた。",
-      "KR": "한 잔의 잔치가 뽑혀있다."
+      "JP": "ハラペーニョが拾われた！",
+      "KR": "할라페뇨를 주웠습니다!"
     }
   },
   "INCOMING TOAST  LEFT CHAMBER": {
@@ -96,11 +96,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "客房 客房 左",
-      "TW": "客房 客房 左",
+      "CN": "左侧舱室有吐司来袭！",
+      "TW": "左側艙室有吐司來襲！",
       "US": "INCOMING TOAST  LEFT CHAMBER",
-      "JP": "入場室 入場室",
-      "KR": "오른쪽 방에 들어가서"
+      "JP": "左の部屋にトーストが来るぞ！",
+      "KR": "왼쪽 방에 토스트가 들어옵니다!"
     }
   },
   "INCOMING TOAST  RIGHT CHAMBER": {
@@ -109,11 +109,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "房间 房间 房间 房间",
-      "TW": "房間 房間 房間 房間",
+      "CN": "右侧舱室有吐司来袭！",
+      "TW": "右側艙室有吐司來襲！",
       "US": "INCOMING TOAST  RIGHT CHAMBER",
-      "JP": "収入の右の部屋",
-      "KR": "오른쪽 룸 룸 룸"
+      "JP": "右の部屋にトーストが来るぞ！",
+      "KR": "오른쪽 방에 토스트가 들어옵니다!"
     }
   },
   "THE PEANUT BUTTER HAS BEEN PICKED UP": {
@@ -125,8 +125,8 @@
       "CN": "有人捡起了花生酱。",
       "TW": "有人撿起了花生醬。",
       "US": "THE PEANUT BUTTER HAS BEEN PICKED UP",
-      "JP": "ピアノボタンが上昇",
-      "KR": "피아노 버터가 꺼져 나갔다."
+      "JP": "ピーナッツバターが拾われた！",
+      "KR": "땅콩버터를 주웠습니다!"
     }
   },
   "MAP BY - LUFFAREN": {
@@ -161,11 +161,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "房间 - 正确的房间",
-      "TW": "房間 - 正確的房間",
+      "CN": "右侧舱室有吐司来袭！",
+      "TW": "右側艙室有吐司來襲！",
       "US": "INCOMING TOAST - RIGHT CHAMBER",
-      "JP": "タイトル(英名):Right Room",
-      "KR": "오른쪽 방 - 오른쪽 방"
+      "JP": "右の部屋にトーストが来るぞ！",
+      "KR": "오른쪽 방에 토스트가 들어옵니다!"
     }
   },
   "INCOMING TOAST - LEFT CHAMBER": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "客房 - 左房",
-      "TW": "客房 - 左房",
+      "CN": "左侧舱室有吐司来袭！",
+      "TW": "左側艙室有吐司來襲！",
       "US": "INCOMING TOAST - LEFT CHAMBER",
-      "JP": "入場室 - 左室",
-      "KR": "왼쪽 방 - 왼쪽 방"
+      "JP": "左の部屋にトーストが来るぞ！",
+      "KR": "왼쪽 방에 토스트가 들어옵니다!"
     }
   },
   "INCOMING TOAST - BOTH CHAMBERS": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "客房 - 客房 - 客房",
-      "TW": "客房 - 客房 - 客房",
+      "CN": "两侧舱室均有吐司来袭！",
+      "TW": "兩側艙室均有吐司來襲！",
       "US": "INCOMING TOAST - BOTH CHAMBERS",
       "JP": "トーストが来るぞ、両方の部屋に！",
-      "KR": "상품 간략설명 : BOTH CAMERS"
+      "KR": "양쪽 방에 토스트가 들어옵니다!"
     }
   }
 }

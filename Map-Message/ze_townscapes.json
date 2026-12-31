@@ -139,7 +139,7 @@
       "TW": "最後50秒",
       "US": "Last 50 seconds",
       "JP": "最後の50秒",
-      "KR": "지난 50초"
+      "KR": "마지막 50초"
     }
   },
   "Final zombie shortcut opened": {
@@ -152,7 +152,7 @@
       "TW": "殭屍的最後一條捷徑已開放",
       "US": "Final zombie shortcut opened",
       "JP": "最後のゾンビショートカットがオープン",
-      "KR": "최종 좀비 짧은 열기"
+      "KR": "좀비의 마지막 지름길이 열렸습니다."
     }
   },
   "Thanks for playing": {
@@ -187,11 +187,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "市长的财产",
-      "TW": "市長的財產",
+      "CN": "素材来自Townscaper",
+      "TW": "素材來自Townscaper",
       "US": "Assets from townescaper",
-      "JP": "市役所の資産",
-      "KR": "도시의 자산에 대하여"
+      "JP": "素材はTownscaperから",
+      "KR": "Townscaper의 에셋 사용"
     }
   },
   "Some zombies survived the nuke!": {
@@ -203,8 +203,8 @@
       "CN": "有些僵尸在核爆中幸存了下来！",
       "TW": "有些殭屍在核爆中存活了下來！",
       "US": "Some zombies survived the nuke!",
-      "JP": "ゾンビがノックを生き延びた!",
-      "KR": "좀비가 노크를 살아남았다!"
+      "JP": "核爆発を生き延びたゾンビがいる！",
+      "KR": "핵폭발에서 살아남은 좀비가 있습니다!"
     }
   },
   "Go hunt them down!": {
@@ -217,7 +217,7 @@
       "TW": "去追他們吧!",
       "US": "Go hunt them down!",
       "JP": "追いかける!",
-      "KR": "그들을 쫓아내라!"
+      "KR": "그들을 추적해 처치하세요!"
     }
   },
   "Water is now deadly!": {

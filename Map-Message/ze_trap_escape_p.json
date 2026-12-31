@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "欢迎来到逃避",
-      "TW": "歡迎來到逃避",
+      "CN": "欢迎来到TRAP ESCAPE！",
+      "TW": "歡迎來到TRAP ESCAPE！",
       "US": "Welcome to TRAP ESCAPE",
-      "JP": "逃げ出しへようこそ。",
-      "KR": "도망가는 데 오신 것을 환영합니다."
+      "JP": "TRAP ESCAPEへようこそ！",
+      "KR": "TRAP ESCAPE에 오신 것을 환영합니다!"
     }
   },
   " Please do NOT get MAD! This map is JUST A TRIM!!! ": {
@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "请不要疯狂! 这个地图只是一个步骤!!!",
-      "TW": "請不要瘋狂! 這個地圖只是一個步驟!!!",
+      "CN": "请不要生气！这张地图只是个TRIM！！！",
+      "TW": "請不要生氣！這張地圖只是個TRIM！！！",
       "US": "Please do NOT get MAD! This map is JUST A TRIM!!!",
-      "JP": "この地図はただのトリム!!!",
-      "KR": "이 카드는 단지 트림입니다!!!"
+      "JP": "怒らないで！このマップはただのTRIMだ！！！",
+      "KR": "화내지 마세요! 이 맵은 그저 TRIM일 뿐입니다!!!"
     }
   },
   " The TRAP ESCAPE doors will open soon! ": {
@@ -34,7 +34,7 @@
       "CN": "TRAP Escape 门很快就打开了!",
       "TW": "TRAP Escape 門很快就開啟了!",
       "US": "The TRAP ESCAPE doors will open soon!",
-      "JP": "早速、逃げ出したドアがオープン!",
+      "JP": "TRAP ESCAPEの扉はもうすぐ開く！",
       "KR": "트랩 탈출 문은 곧 열릴 것입니다!"
     }
   },
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "尼克入口",
-      "TW": "尼克入口",
+      "CN": "核打击即将到来！",
+      "TW": "核打擊即將到來！",
       "US": "nuke inbound",
-      "JP": "ノックインボウンド",
-      "KR": "니키 잉보드"
+      "JP": "核攻撃が迫っている！",
+      "KR": "핵 공격이 임박했습니다!"
     }
   }
 }

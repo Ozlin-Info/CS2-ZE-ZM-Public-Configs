@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "#30秒绿色球在防守 #",
-      "TW": "#30秒綠色球在防守 #",
+      "CN": "在绿色发光区域防守30秒！",
+      "TW": "在綠色發光區域防守30秒！",
       "US": "# 30 SECONDS GREEN GLOW IN DEFEND #",
       "JP": "# 緑に光る場所で30秒間防衛！ #",
-      "KR": "# 30 초 녹색 점프 방어 #"
+      "KR": "녹색 빛이 나는 곳에서 30초간 방어하세요!"
     }
   },
   "# 5 SECONDS HUMANS TELEPORTING... #": {
@@ -35,7 +35,7 @@
       "TW": "【地圖提示 1/5】等門打開後再跳，別跳得太早。",
       "US": "# (1/5) Map Tip: Jump after the door opens, don't jump too early. #",
       "JP": "#(1/5) 地図のヒント:ドアが開いた後にジャンプし、あまり早くジャンプしないでください。",
-      "KR": "# (1/5) 지도 팁 : 문이 열리면 점프하지 마십시오. #"
+      "KR": "(1/5) 맵 팁: 문이 열린 뒤에 점프하세요. 너무 일찍 점프하지 마세요."
     }
   },
   "# (2/5) Map Tip: Defend in the area surrounded by white neon light, so, defend in the bright area.. #": {
@@ -74,7 +74,7 @@
       "TW": "(4/5) 地圖提示：靠近防守區時重力正常，離得越遠，重力越小。",
       "US": "# (4/5) Map Tip: If you are next to the defensive area, gravity becomes normal. If you are farther away, gravity decreases. #",
       "JP": "(4/5) マップヒント：防衛エリアの近くでは重力が通常どおりですが、離れるほど弱くなります。",
-      "KR": "# (4/5) 지도 팁 : 당신이 방어 영역 옆에 있다면, 중력이 정상이됩니다."
+      "KR": "(4/5) 맵 팁: 방어 구역 근처에서는 중력이 정상으로 돌아오고, 멀어질수록 중력이 약해집니다."
     }
   },
   "# (5/5) Map Tip: Good Lucks! #": {
@@ -83,11 +83,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "#5/5) 地图提示: 好人! #",
-      "TW": "#5/5) 地圖提示: 好人! #",
+      "CN": "(5/5) 地图提示：祝你好运！",
+      "TW": "(5/5) 地圖提示：祝你好運！",
       "US": "# (5/5) Map Tip: Good Lucks! #",
-      "JP": "5 / 5 マップ ヒント: 良い ラッキー! #",
-      "KR": "# (5/5) 지도 팁 : 좋은 루크! #"
+      "JP": "(5/5) マップヒント：幸運を祈る！",
+      "KR": "(5/5) 맵 팁: 행운을 빕니다!"
     }
   },
   "# ZOMBIES TELEPORTED! #": {
@@ -139,7 +139,7 @@
       "TW": "#MAP:殭屍正在得到幫助。",
       "US": "# MAP: zombies are being helped. #",
       "JP": "#MAP:ゾンビは助けられている。",
-      "KR": "#MAP : 좀비가 도움이됩니다. #"
+      "KR": "맵: 좀비가 도움을 받고 있습니다."
     }
   },
   "# HUMANS FALL BACK  DOOR OPENING FOR 10 SECONDS #": {
@@ -151,8 +151,8 @@
       "CN": "人类撤退！门只开10秒",
       "TW": "人類撤退！門只開10秒",
       "US": "# HUMANS FALL BACK  DOOR OPENING FOR 10 SECONDS #",
-      "JP": "ヒューマンズが10秒間ドアを開ける",
-      "KR": "#인간은 10 초 동안 문을 열고 뒤로 떨어집니다 #"
+      "JP": "人間側は後退！扉は10秒間開く！",
+      "KR": "인간은 후퇴하세요! 문은 10초 동안 열립니다!"
     }
   },
   "# TOUCH THE WHITE NEON LIGHT WALL #": {
@@ -226,11 +226,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "所有人都落后了。",
-      "TW": "所有人都落後了。",
+      "CN": "所有人类撤退！",
+      "TW": "所有人類撤退！",
       "US": "# ALL HUMANS FALL BACK #",
-      "JP": "「すべての人間が戻ってくる」",
-      "KR": "#모든 인간은 뒤로 떨어진다"
+      "JP": "人間側は全員後退せよ！",
+      "KR": "모든 인간은 후퇴하세요!"
     }
   },
   "# HUMANS FALL BACK - DOOR OPENING FOR 10 SECONDS #": {
@@ -243,7 +243,7 @@
       "TW": "人類撤退！門只開10秒",
       "US": "# HUMANS FALL BACK - DOOR OPENING FOR 10 SECONDS #",
       "JP": "人間側は後退！扉が開くのは10秒間だ",
-      "KR": "#인간이 뒤로 떨어지는 - 10 초 동안 문을 열어 #"
+      "KR": "인간은 후퇴하세요! 문은 10초 동안 열립니다!"
     }
   },
   "# 20 Seconds For Door Opening... #": {
@@ -252,11 +252,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "#20秒为门打开",
-      "TW": "#20秒為門開啟",
+      "CN": "距离开门还有20秒……",
+      "TW": "距離開門還有20秒……",
       "US": "# 20 Seconds For Door Opening... #",
-      "JP": "ドアを開けるための20秒間・・・",
-      "KR": "# 20 초 문을 열기 위해 #"
+      "JP": "扉が開くまであと20秒…",
+      "KR": "문이 열리기까지 20초…"
     }
   },
   "# 5 Seconds For Door Opening... #": {
@@ -265,11 +265,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "# 5 秒钟为门打开",
-      "TW": "# 5 秒鐘為門開啟",
+      "CN": "距离开门还有5秒……",
+      "TW": "距離開門還有5秒……",
       "US": "# 5 Seconds For Door Opening... #",
-      "JP": "ドアを開けるための5秒間・・・",
-      "KR": "# 5 초 문을 열기 위해 #"
+      "JP": "扉が開くまであと5秒…",
+      "KR": "문이 열리기까지 5초…"
     }
   },
   "# All Humans Fall Back! #": {
@@ -278,11 +278,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "所有人都落后了!",
-      "TW": "所有人都落後了!",
+      "CN": "所有人类撤退！",
+      "TW": "所有人類撤退！",
       "US": "# All Humans Fall Back! #",
-      "JP": "「すべての人間が倒れてくる!」",
-      "KR": "# 모든 인간이 뒤로 떨어지는 것! #"
+      "JP": "人間側は全員後退せよ！",
+      "KR": "모든 인간은 후퇴하세요!"
     }
   }
 }

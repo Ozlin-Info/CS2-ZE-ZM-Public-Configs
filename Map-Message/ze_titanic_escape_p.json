@@ -5,11 +5,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "船正在沉没!你有5分钟到达表面!!!",
-      "TW": "船正在沉沒!你有5分鐘到達表面!!!",
+      "CN": "船正在沉没！你们必须在5分钟内到达水面！！！",
+      "TW": "船正在沉沒！你們必須在5分鐘內到達水面！！！",
       "US": "The ship is sinking! You have 5 minutes to get to the surface!!!",
-      "JP": "船が降りてくる! 表面に到達するのに5分がある!!!",
-      "KR": "배가 떨어지고 있습니다! 5 분이면 표면에 도달 할 수 있습니다!!!"
+      "JP": "船が沈んでいる！5分以内に水面までたどり着け！！！",
+      "KR": "배가 침몰하고 있습니다! 5분 안에 수면에 도달해야 합니다!!!"
     }
   },
   "Map created by DoomsKnight and Mousey. ": {
@@ -44,11 +44,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "主要电梯的第二个门已经关闭",
-      "TW": "主要電梯的第二個門已經關閉",
+      "CN": "主电梯的第二道门已解锁",
+      "TW": "主電梯的第二道門已解鎖",
       "US": "Main elevator's second doors now unlocked",
       "JP": "メインエレベーターの2つ目の扉のロックが解除されました。",
-      "KR": "엘리베이터의 두 번째 문은 이제 열려 있습니다."
+      "KR": "주 엘리베이터의 두 번째 문이 잠금 해제되었습니다."
     }
   },
   "Final Door will open in 30 seconds": {
@@ -86,8 +86,8 @@
       "CN": "船将在2分钟后出发！",
       "TW": "船將在2分鐘後出發！",
       "US": "The boats will leave in 2 minutes!",
-      "JP": "船は2分で出る!",
-      "KR": "배는 2분 안에 떠나야 합니다!"
+      "JP": "救命ボートは2分後に出発する！",
+      "KR": "보트는 2분 후 출발합니다!"
     }
   },
   "The boats will leave in 1 minute!": {
@@ -138,8 +138,8 @@
       "CN": "船只已经离开了!!!",
       "TW": "船隻已經離開了!!!",
       "US": "The boats have left!!!",
-      "JP": "ボートは出てきた!!!",
-      "KR": "배들이 떠나고 있네요!!"
+      "JP": "ボートは出発した！！！",
+      "KR": "보트가 떠났습니다!!!"
     }
   },
   "Tested by FlamedSoul. Oszy. Xblade. Sonic. RmX. BHK. Born2Die and Scarface.": {
@@ -165,7 +165,7 @@
       "TW": "電梯2將在5秒內離開",
       "US": "Elevator 2 is leaving in 5 seconds",
       "JP": "エレベーター2は5秒で離れる。",
-      "KR": "엘리베이터 2는 5초 만에 떠나고 있다."
+      "KR": "2번 엘리베이터는 5초 후 출발합니다."
     }
   },
   "Main elevator is leaving in 15 seconds!!": {
@@ -174,11 +174,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "首席电梯在15秒内离开!!!",
-      "TW": "首席電梯在15秒內離開!!!",
+      "CN": "主电梯将在15秒后出发！！",
+      "TW": "主電梯將在15秒後出發！！",
       "US": "Main elevator is leaving in 15 seconds!!",
-      "JP": "エレベーターは15秒で出る!!!",
-      "KR": "엘리베이터는 15초 안에 떠나고 있습니다!!"
+      "JP": "メインエレベーターは15秒後に出発する！！",
+      "KR": "주 엘리베이터는 15초 후 출발합니다!!"
     }
   },
   "Main elevator is leaving in 5 seconds!!": {
@@ -190,8 +190,8 @@
       "CN": "主要电梯在5秒内离开!!!",
       "TW": "主要電梯在5秒內離開!!!",
       "US": "Main elevator is leaving in 5 seconds!!",
-      "JP": "エレベーターは5秒で出る!!!",
-      "KR": "엘리베이터는 5초 안에 떠나고 있습니다!!"
+      "JP": "メインエレベーターは5秒後に出発する！！",
+      "KR": "주 엘리베이터는 5초 후 출발합니다!!"
     }
   },
   "Lasers will be de-activated in 20 seconds": {

@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "直到城门开放!",
-      "TW": "直到城門開放!",
+      "CN": "守到城门打开！",
+      "TW": "守到城門開啟！",
       "US": "Hold until the City Doors Open!",
-      "JP": "市の扉が開くまで続けてください!",
-      "KR": "도시 문이 열리기 전까지 계속!"
+      "JP": "城門が開くまで防衛せよ！",
+      "KR": "도시의 문이 열릴 때까지 방어하세요!"
     }
   },
   " Cover the windows until we find a way out of here ": {
@@ -31,11 +31,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "关上窗户,直到我们找到出路。",
-      "TW": "關上窗戶,直到我們找到出路。",
+      "CN": "守住窗户，直到我们找到出路！",
+      "TW": "守住窗戶，直到我們找到出路！",
       "US": "Cover the windows until we find a way out of here",
-      "JP": "窓を覆うまで、ここから抜け出す方法を見つける。",
-      "KR": "창문을 덮고 여기서 밖으로 나갈 길을 찾을 때까지"
+      "JP": "脱出路を見つけるまで窓を守れ！",
+      "KR": "탈출로를 찾을 때까지 창문을 방어하세요!"
     }
   },
   " Kitchen and living room windows are broken! ": {
@@ -70,11 +70,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "现在就下楼了。",
-      "TW": "現在就下樓了。",
+      "CN": "立即下到地下室！",
+      "TW": "立即下到地下室！",
       "US": "GET DOWN IN THE BASEMENT NOW",
-      "JP": "ベースに降りて行く。",
-      "KR": "이제 바닥에 내려가서"
+      "JP": "今すぐ地下室へ降りろ！",
+      "KR": "지금 당장 지하실로 내려가세요!"
     }
   }
 }

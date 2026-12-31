@@ -18,11 +18,11 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "max 客房:5",
-      "TW": "max 客房:5",
+      "CN": "最多房间数：5",
+      "TW": "最多房間數：5",
       "US": "max rooms: 5",
-      "JP": "マックス ルーム:5",
-      "KR": "max 객실 : 5개"
+      "JP": "部屋数の上限：5",
+      "KR": "최대 방 개수: 5"
     }
   },
   "--- created by king buzzo ---": {
@@ -31,10 +31,10 @@
     "Value": 0,
     "Timer": -1,
     "MultiLang": {
-      "CN": "由王布佐创建......",
-      "TW": "由王布佐建立......",
+      "CN": "作者：king buzzo",
+      "TW": "作者：king buzzo",
       "US": "--- created by king buzzo ---",
-      "JP": "王・ブズーによって作られた、",
+      "JP": "制作：king buzzo",
       "KR": "--- 제작: king buzzo ---"
     }
   }
